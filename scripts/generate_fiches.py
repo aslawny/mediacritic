@@ -278,6 +278,38 @@ def schema_type(t):
     return types.get(t, "CreativeWork")
 
 
+def duree_iso(sec):
+    """3725 -> « PT1H2M5S » (ISO 8601, attendu par schema.org)."""
+    try:
+        sec = int(sec)
+    except (TypeError, ValueError):
+        return None
+    if sec <= 0 or sec >= 86400:
+        return None
+    hh, mm, ss = sec // 3600, sec % 3600 // 60, sec % 60
+    return "PT" + (f"{hh}H" if hh else "") + (f"{mm}M" if mm else "") + (f"{ss}S" if ss or not (hh or mm) else "")
+
+
+def episodes_ld(eps):
+    """Noeuds PodcastEpisode pour les episodes affiches sur la fiche."""
+    out = []
+    for e in eps:
+        titre = " ".join(str(e.get("titre") or "").split())
+        jour = str(e.get("date") or "")
+        if not titre or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", jour):
+            continue
+        n = {"@type": "PodcastEpisode", "name": titre[:200], "datePublished": jour}
+        audio = e.get("audio") or ""
+        if audio.startswith("https://"):
+            media = {"@type": "AudioObject", "contentUrl": audio}
+            d = duree_iso(e.get("duree"))
+            if d:
+                media["duration"] = d
+            n["associatedMedia"] = media
+        out.append(n)
+    return out
+
+
 def couper(txt, limite):
     """Tronque sur une frontiere de mot et ajoute une ellipse. Couper au
     caractere pres produisait « ...neuroscien » en fin de description."""
@@ -1002,6 +1034,14 @@ def render_fiche(data):
             "bestRating": 5,
             "worstRating": 1,
         }
+    # Episodes visibles dans « Derniers contenus publiés » (lot 1 de la
+    # refonte, item P3, 29/11/2026) : balisage PodcastEpisode, SEULEMENT pour
+    # les podcasts et SEULEMENT ce que la page affiche (titre, date, et le
+    # fichier audio publie par le podcasteur quand on l'a). Rien d'invente.
+    if content_type == "podcast":
+        _eps = episodes_ld(data.get("episodes_recents") or [])
+        if _eps:
+            schema["episode"] = _eps
     breadcrumb_schema = {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
