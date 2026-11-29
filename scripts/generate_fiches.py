@@ -1304,6 +1304,45 @@ def update_sitemap(slugs, modifies=None):
     print(f"  sitemap.xml → {len(new_urls)} nouvelle(s) URL(s) ajoutée(s)")
 
 
+# ─── Index « rien a ecouter » (refonte, lot 2) ─────────────────────────────────
+# Le bouton ▶ ne doit pas s'afficher sur une emission dont on ne peut rien lire
+# (decision de l'utilisateur, 28/11/2026). Meme regle que depuisFiche() dans
+# assets/liste.js : un episode recent avec audio https ou video YouTube, une
+# video, ou a defaut un trackId Apple (episode cherche au clic). On publie la
+# liste COURTE (les emissions sans rien, ~150 sur ~10 900, quelques Ko) plutot
+# que celle des lisibles. FR et international, puisque les fiches des deux
+# catalogues portent le bouton.
+_RE_AUDIO = re.compile(r"^https://")
+_RE_VIDEO = re.compile(r"^[\w-]{11}$")
+
+
+def lisible(data):
+    for e in data.get("episodes_recents") or []:
+        if isinstance(e, dict) and (_RE_AUDIO.match(e.get("audio") or "") or _RE_VIDEO.match(e.get("video") or "")):
+            return True
+    for v in data.get("videos") or []:
+        if isinstance(v, dict) and _RE_VIDEO.match(v.get("video") or ""):
+            return True
+    return bool(((data.get("platforms") or {}).get("apple") or {}).get("trackId"))
+
+
+def ecrire_non_lisibles():
+    non = set()
+    for dossier in (DATA_DIR, ROOT / "data" / "content_intl"):
+        for p in dossier.glob("*.json"):
+            try:
+                d = json.loads(p.read_text(encoding="utf-8"))
+            except (json.JSONDecodeError, OSError):
+                continue
+            if isinstance(d, dict) and d.get("slug") and not lisible(d):
+                non.add(d["slug"])
+    sortie = ROOT / "data" / "non-lisible.json"
+    texte = json.dumps(sorted(non), ensure_ascii=False, separators=(",", ":")) + "\n"
+    if not sortie.exists() or sortie.read_text(encoding="utf-8") != texte:
+        sortie.write_text(texte, encoding="utf-8", newline="\n")
+        print(f"  data/non-lisible.json : {len(non)} emissions sans rien a ecouter")
+
+
 # ─── Main ──────────────────────────────────────────────────────────────────────
 
 def main():
@@ -1392,6 +1431,8 @@ def main():
 
     # Update catalog.json
     update_catalog(all_data)
+
+    ecrire_non_lisibles()
 
     # Update sitemap.xml
     update_sitemap(processed_slugs, slugs_modifies)

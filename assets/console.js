@@ -16,8 +16,14 @@
 
   /* 1. « + » sous l'image */
   // ▶ jumeau du « + » (lot 2) : même cible, lu par assets/barre.js.
+  // Émissions sans rien à écouter (data/non-lisible.json, écrit par
+  // generate_fiches.py) : pas de ▶. Index absent ou illisible : ▶ partout,
+  // et la barre retire le bouton au clic si rien n'est lisible.
+  var MUETTES = {};
+  function muette(slug) { return !!slug && MUETTES.hasOwnProperty(slug); }
   function lire(b) {
     if (!window.MCBarre || !MCBarre.dispo()) return;
+    if (muette(b.getAttribute('data-mc-fiche'))) return;
     if (b.previousElementSibling && b.previousElementSibling.classList.contains('cs-lire')) return;
     if (b.parentElement && b.parentElement.classList.contains('cs-duo')) return;
     var p = d.createElement('button'); p.type = 'button'; p.className = 'cs-lire'; p.textContent = '▶';
@@ -49,7 +55,7 @@
     if (!window.MCBarre || !MCBarre.dispo()) return;
     var m = /\/(fiches|episodes)\/([a-z0-9][a-z0-9-]*)\.html$/.exec(location.pathname);
     var h = d.querySelector(m && m[1] === 'fiches' ? '.fiche-header' : '.ep-header');
-    if (!m || !h || h.querySelector('.cs-lire')) return;
+    if (!m || !h || h.querySelector('.cs-lire') || (m[1] === 'fiches' && muette(m[2]))) return;
     var p = d.createElement('button'); p.type = 'button'; p.className = 'cs-lire cs-lire-tete';
     p.setAttribute(m[1] === 'fiches' ? 'data-mc-fiche' : 'data-mc-critique', m[1] === 'fiches' ? m[2] : m[2] + '.html');
     p.textContent = m[1] === 'fiches' ? '▶ Écouter' : '▶ Écouter notre critique';
@@ -128,10 +134,17 @@
   }
 
   function demarrer() { accueil(); plusSousImage(); enTete(); }
-  // Barre de lecture (lot 2) : chargée avant le reste pour que les ▶ la trouvent.
-  var sb = d.createElement('script'); sb.src = '/assets/barre.js';
-  sb.onload = sb.onerror = function () {
+  // Barre de lecture (lot 2) et index des émissions muettes : chargés avant
+  // le reste pour que les ▶ les trouvent.
+  var attente = 2;
+  function pret() {
+    if (--attente) return;
     if (d.readyState === 'loading') d.addEventListener('DOMContentLoaded', demarrer); else demarrer();
-  };
+  }
+  fetch('/data/non-lisible.json').then(function (r) { return r.ok ? r.json() : []; })
+    .then(function (l) { if (Array.isArray(l)) l.forEach(function (s) { MUETTES[s] = 1; }); })
+    .catch(function () {}).then(pret);
+  var sb = d.createElement('script'); sb.src = '/assets/barre.js';
+  sb.onload = sb.onerror = pret;
   d.head.appendChild(sb);
 })();
