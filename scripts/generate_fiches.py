@@ -63,6 +63,11 @@ LANGUES_EMISSION = {"fr": ("fr", "Français"), "en": ("gb", "Anglais"), "es": ("
                     "de": ("de", "Allemand"), "it": ("it", "Italien"), "pt": ("pt", "Portugais")}
 
 
+# Bouton « Lire la critique … » quand le type de la fiche ne dit pas tout
+# (29/11/2026 : l'episode 56 critique le site SensCritique ET sa chaine).
+QUOI_CRITIQUE = {"senscritique": "du site et de la chaîne YouTube"}
+
+
 def category_href(cat):
     import urllib.parse
     page = CATEGORY_ALIASES.get(cat, cat)
@@ -923,7 +928,7 @@ def render_fiche(data):
   <div class="mc-block">
   <h2>✦ L'avis MediaCritic — Épisode {ep_num}</h2>{note_html}
   <p>Alex, Lolo et leurs invité·e·s ont analysé <strong>{h(title)}</strong> dans l'épisode&nbsp;{ep_num} de MediaCritic. Fond, forme, intentions — le verdict complet est disponible en écoute libre.</p>
-  <div style="margin-top:16px"><a href="{h(href)}" class="btn btn-mc">📖 Lire la critique {"de la chaîne YouTube" if content_type == "youtube" else "du podcast"}</a></div>
+  <div style="margin-top:16px"><a href="{h(href)}" class="btn btn-mc">📖 Lire la critique {QUOI_CRITIQUE.get(slug) or ("de la chaîne YouTube" if content_type == "youtube" else "du podcast")}</a></div>
 </div>
 """
 

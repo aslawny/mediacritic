@@ -73,6 +73,12 @@ def type_contenu(txt):
     return json.loads(src.read_text(encoding="utf-8")).get("type")
 
 
+# Ce que la critique porte, quand le type de la fiche ne suffit pas (decision
+# de l'utilisateur, 29/11/2026 : l'episode 56 critique le SITE SensCritique
+# autant que sa chaine YouTube). Cle : nom de la page episode.
+QUOI_PAR_PAGE = {"senscritique": "critique du site et de la chaîne YouTube"}
+
+
 def titre_critique(txt):
     """« Les Grosses Têtes : critique du podcast | MediaCritic ».
 
@@ -89,7 +95,10 @@ def titre_critique(txt):
     nom = " ".join(html.unescape(re.sub(r"<[^>]+>", "", h1.group(1))).split())
     if not nom:
         return None
-    if nom.lower().startswith("les podcasts de"):   # ep. 29 : quatre podcasts
+    c = re.search(r'<link rel="canonical" href="[^"]*/episodes/([^"/]+)\.html"', txt)
+    if c and c.group(1) in QUOI_PAR_PAGE:
+        quoi = QUOI_PAR_PAGE[c.group(1)]
+    elif nom.lower().startswith("les podcasts de"):   # ep. 29 : quatre podcasts
         quoi = "critique des podcasts"
     elif typ == "youtube":
         quoi = "critique de la chaîne YouTube"
