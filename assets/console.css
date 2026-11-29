@@ -1,14 +1,16 @@
 /* =====================================================================
-   Style « Console » — APERÇU derrière l'interrupteur ?apparence=console
-   (lot 1 de la refonte, 29/11/2026). Forme seulement : aucun contenu,
+   Style « Console » — apparence PAR DÉFAUT du site depuis la bascule
+   (refonte, lots 1-2 du 29/11/2026). Forme seulement : aucun contenu,
    aucun identifiant, aucune fonction ne change.
 
-   Chargée par assets/liste.js UNIQUEMENT quand l'interrupteur est actif
-   (classe html.mc-console). Sans lui, ce fichier n'est jamais téléchargé.
-   Toutes les règles sont préfixées par html.mc-console : elles priment
-   sur mc.css et sur les styles propres aux pages sans les modifier.
+   Posée sur chaque page par charte.CONSOLE_BLOC (juste avant mc.css),
+   avec un script de tête qui met la classe html.mc-console AVANT
+   l'affichage, sauf si le visiteur a choisi ?apparence=classique.
+   Toutes les règles sont préfixées par html.mc-console : sans la classe,
+   rien ne s'applique (apparence classique intacte).
+   Polices : Doto, JetBrains Mono et Inter seulement, hébergées ici
+   (ci_validate §9 ter, règle validée avec l'utilisateur le 29/11).
    Maquette de référence : maquette/console.css (direction validée le 28/11).
-   À la bascule (8/12, sur go), ces valeurs passeront dans la charte.
    ===================================================================== */
 
 /* Polices hébergées sur le site (SIL Open Font License 1.1, voir assets/polices/LICENCES.txt) */

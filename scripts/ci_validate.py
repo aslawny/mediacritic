@@ -357,6 +357,56 @@ if _hors_logo:
 if not any(e.startswith("mc.css") for e in errors):
     print("  ✓ une seule police : Inter partout, Syne réservée au logo")
 
+# 9 ter. Charte Console (bascule, regle reecrite avec l'utilisateur le 29/11/2026).
+#    Apparence classique : 9 bis inchange. Console : TROIS polices seulement,
+#    Doto (chiffres facon ecran), JetBrains Mono (etiquettes, boutons), Inter
+#    (texte), toutes hebergees dans assets/polices/ (jamais Google Fonts) ;
+#    Syne reste reservee au logo (console.css n'y touche pas).
+_cs_css = re.sub(r"/\*.*?\*/", "", (ROOT / "assets" / "console.css").read_text(encoding="utf-8"), flags=re.S)
+_CS_FAMILLES = {"Doto", "JetBrains Mono", "Inter"}
+_CS_PERMIS = _CS_FAMILLES | {"var(--cs-mono)", "var(--cs-led-font)", "var(--mc-font)",  # = Inter (mc.css)
+                             "ui-monospace", "Consolas", "monospace",
+                             "system-ui", "-apple-system", "Segoe UI", "Roboto", "sans-serif", "inherit"}
+_cs_err = []
+_faces = re.findall(r"@font-face\s*\{([^}]*)\}", _cs_css)
+_noms = set()
+for _fc in _faces:
+    _nm = re.search(r"font-family:\s*\"?([^\";]+)\"?", _fc)
+    _src = re.findall(r"url\(([^)]+)\)", _fc)
+    _noms.add(_nm.group(1).strip() if _nm else "?")
+    for _u in _src:
+        _u = _u.strip("'\"")
+        if not _u.startswith("/assets/polices/") or not (ROOT / _u.lstrip("/")).exists():
+            _cs_err.append(f"police non hébergée ou absente : {_u}")
+if _noms != _CS_FAMILLES:
+    _cs_err.append(f"@font-face : {sorted(_noms)} au lieu de {sorted(_CS_FAMILLES)}")
+if re.search(r"fonts\.(googleapis|gstatic)\.com|@import", _cs_css):
+    _cs_err.append("appel à Google Fonts ou @import")
+if re.search(r"Syne|--mc-font-brand", _cs_css):
+    _cs_err.append("Syne utilisée (réservée au logo, via mc.css)")
+
+
+def _familles(v):
+    return [x.strip().strip("'\"") for x in re.sub(r"!important", "", v).split(",") if x.strip()]
+
+
+_hors = set()
+for _v in re.findall(r"(?:font-family|--cs-mono|--cs-led-font)\s*:\s*([^;}]+)", _cs_css):
+    _hors |= {f for f in _familles(_v) if f not in _CS_PERMIS}
+for _v in re.findall(r"(?<![-\w])font\s*:\s*([^;}]+)", _cs_css):
+    # Famille = ce qui suit la TAILLE (nombre + unite), pas la graisse.
+    _m = re.search(r"\d[\d.]*(?:px|r?em|%|pt|vw|vh)(?:/[\w.%]+)?\s+(.+)$", re.sub(r"!important", "", _v).strip())
+    if not _m:
+        _hors.add("font: " + _v.strip())
+    else:
+        _hors |= {f for f in _familles(_m.group(1)) if f not in _CS_PERMIS}
+if _hors:
+    _cs_err.append(f"police hors charte Console : {sorted(_hors)[:5]}")
+for _e in _cs_err:
+    err("console.css : " + _e)
+if not _cs_err:
+    print("  ✓ charte Console : Doto, JetBrains Mono et Inter seulement, hébergées sur le site")
+
 # 10. Securite et hygiene d'indexation (audit du 18/10/2026)
 from datetime import datetime, timedelta, timezone  # noqa: E402
 _sec = (ROOT / ".well-known" / "security.txt")
