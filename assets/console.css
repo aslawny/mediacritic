@@ -112,6 +112,7 @@ html.mc-console .mcj-cache{outline:2px dashed rgba(0,0,0,.25);outline-offset:-8p
 html.mc-console .mc-block{border-left:6px solid var(--cs-orange)!important}
 html.mc-console .card>h2,html.mc-console .mc-block>h2{color:var(--cs-orange-txt)!important;font-size:12px!important;border-bottom-color:rgba(0,0,0,.14)!important}
 html.mc-console .card p,html.mc-console .mc-block p{color:#3b3a37}
+html.mc-console .mcj-raisons{background:var(--cs-touche)!important;border:1px solid rgba(0,0,0,.12)!important}
 html.mc-console .trait-list li{background:var(--cs-touche)!important;border:1px solid rgba(0,0,0,.12)!important}
 html.mc-console .highlight-box{background:var(--cs-ecran)!important;border:0!important;border-radius:10px!important}
 html.mc-console .highlight-box p{color:#f3f1ec!important}
