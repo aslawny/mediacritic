@@ -31,8 +31,14 @@ CSS_LIEN = '<link rel="stylesheet" href="/assets/mc.css" />'
 # est le seul moyen. `frame-ancestors` y est ignore par les navigateurs, il
 # n'est donc pas repris. img-src en https: : les couvertures viennent
 # d'Apple, YouTube, Spotify, podCloud... et le bot peut en ajouter.
+# Lot 2 de la refonte (29/11/2026) : la barre de lecture du site lit sur
+# TOUTES les pages. La politique « lecteurs » (Mystere, /ecouter) devient donc
+# la politique unique. Ajouts, et SEULEMENT ceux-ci, par rapport a l'audit du
+# 18/10 : frame-src = lecteurs OFFICIELS des plateformes (au lieu de 'none') ;
+# media-src = l'audio publie par les podcasteurs chez leur hebergeur (https) ;
+# script-src = le script officiel de pilotage du lecteur YouTube.
 CSP = ("default-src 'self'; "
-       "script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://cdn.jsdelivr.net; "
+       "script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://cdn.jsdelivr.net https://www.youtube.com; "
        "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; "
        "font-src 'self' https://fonts.gstatic.com; "
        "img-src 'self' data: https:; "
@@ -40,25 +46,18 @@ CSP = ("default-src 'self'; "
        # demande sur les fiches (lecteur du site, etape 3, 21/11/2026).
        "connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com "
        "https://*.analytics.google.com https://analytics.google.com https://itunes.apple.com; "
-       "frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; "
+       "frame-src https://open.spotify.com https://embed.podcasts.apple.com "
+       "https://widget.deezer.com https://www.youtube-nocookie.com https://www.youtube.com; "
+       "media-src 'self' https:; "
+       "object-src 'none'; base-uri 'self'; form-action 'self' mailto:; "
        "upgrade-insecure-requests")
 CSP_META = '<meta http-equiv="Content-Security-Policy" content="%s" />' % CSP
-# Variante « lecteurs » (21/11/2026) : Le Mystere du Jour et le lecteur du
-# site (/ecouter). Differences, et SEULEMENT celles-ci : frame-src autorise les
-# lecteurs OFFICIELS des plateformes ; media-src l'audio publie par les
-# podcasteurs chez leur hebergeur (https) ; script-src le script officiel de
-# pilotage du lecteur YouTube. Posee sur toute page portant MARQUEUR_LECTEURS ;
-# ci_validate verifie exactement celle-ci.
+# Le marqueur « lecteurs » reste pose par le Mystere et /ecouter (et controle
+# par ci_validate) ; il donne desormais la meme politique que partout.
 MARQUEUR_LECTEURS = "<!-- mc-lecteurs -->"
-CSP_LECTEURS = CSP.replace(
-    "frame-src 'none'",
-    "frame-src https://open.spotify.com https://embed.podcasts.apple.com "
-    "https://widget.deezer.com https://www.youtube-nocookie.com https://www.youtube.com; "
-    "media-src 'self' https:").replace(
-    "https://cdn.jsdelivr.net; ",
-    "https://cdn.jsdelivr.net https://www.youtube.com; ")
-assert CSP_LECTEURS.count("media-src") == 1 and "cdn.jsdelivr.net https://www.youtube.com" in CSP_LECTEURS
-CSP_META_LECTEURS = '<meta http-equiv="Content-Security-Policy" content="%s" />' % CSP_LECTEURS
+CSP_LECTEURS = CSP
+assert CSP.count("media-src") == 1 and "frame-src 'none'" not in CSP
+CSP_META_LECTEURS = CSP_META
 SCRIPT_LISTE = '<script defer src="/assets/liste.js"></script>'
 # Langue du site (23/11/2026) : selecteur Francais / English dans l'en-tete
 # (rempli par assets/i18n.js). La ligne en ligne masque la page le temps de la
