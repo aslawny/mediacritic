@@ -360,6 +360,10 @@ def main():
         run([sys.executable, "scripts/du_jour.py", "--episode", args.manifest])
         run([sys.executable, "scripts/generate_fiches.py"])
         run([sys.executable, "scripts/generate_du_jour.py"])
+        # Le Mystere derive du choix du jour : sans cette ligne, le dimanche
+        # de sortie n'avait aucune partie (constate le 29/11/2026, ep. 56) —
+        # du-jour.yml ne repasse pas, le choix du jour existant deja.
+        run([sys.executable, "scripts/generate_mystere.py"])
         run(["git", "add", "-A"])
         run(["git", "commit", "-m", f"Podcast du jour : emission de l'episode {ep}\n\n"
              "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n"], check=False, capture=True)
