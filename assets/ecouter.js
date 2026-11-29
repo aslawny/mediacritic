@@ -22,6 +22,16 @@
   var liste, courant = null, yt = null, ytPret = false, ytCharge = false;
   var audio = $('ecl-audio');
   var dernierSave = 0, glisse = false;
+  // Apercu Console (lot 2, 29/11/2026) : la page ne garde que la gestion des
+  // listes ; la lecture passe par la barre du bas (assets/barre.js), lecteur
+  // unique du site. Le lecteur de la page est alors masque et muet.
+  var BARRE = document.documentElement.classList.contains('mc-console');
+  function barrePrete(fn) {
+    if (window.MCBarre && window.MCBarre.dispo()) { fn(); return; }
+    var n = 0, t = setInterval(function () {
+      if ((window.MCBarre && window.MCBarre.dispo()) || ++n > 50) { clearInterval(t); if (window.MCBarre && window.MCBarre.dispo()) fn(); }
+    }, 100);
+  }
 
   /* ---------- stockage protege ---------- */
   // DOIT rester identique a migrer() de assets/liste.js.
@@ -52,6 +62,14 @@
     return memoire ? equiper(JSON.parse(JSON.stringify(memoire))) : equiper(migrer(null));
   }
   function sauver() {
+    if (BARRE) {
+      // La barre ecrit positions, courant, vitesse, ecoutes, lecture : on
+      // reprend les siennes avant d'ecrire les listes.
+      try {
+        var f = JSON.parse(localStorage.getItem(CLE) || 'null');
+        if (f) ['positions', 'ecoutes', 'courant', 'vitesse', 'lecture'].forEach(function (k) { if (k in f) liste[k] = f[k]; });
+      } catch (e) {}
+    }
     memoire = JSON.parse(JSON.stringify(liste));
     try { localStorage.setItem(CLE, JSON.stringify(liste)); } catch (e) { stockageOk = false; }
     $('ecl-stockage').hidden = stockageOk;
@@ -128,6 +146,13 @@
   }
 
   function preparer(item, jouer) {
+    if (BARRE) {
+      if (jouer) {
+        courant = item; liste.courant = item.id; sauver(); rendreListe();
+        barrePrete(function () { window.MCBarre.jouer(item.id); });
+      } else rendreListe();
+      return;
+    }
     if (courant && courant.id !== item.id) memoriser(true);
     courant = item; liste.courant = item.id; sauver();
     var depart = liste.positions[item.id] || 0;
@@ -409,7 +434,22 @@
   }
 
   /* ---------- synchronisation avec les autres onglets ---------- */
+  function trouverPartout(id) {
+    for (var i = 0; i < liste.listes.length; i++) {
+      var x = liste.listes[i].items.find(function (y) { return y.id === id; });
+      if (x) return x;
+    }
+    return null;
+  }
+  // Mode barre : on relit tout (la barre tient l'etat de lecture) et on
+  // redessine, sans jamais lancer de son ici.
+  function relireBarre() {
+    liste = lire(); delete liste.aJouer;
+    courant = liste.courant ? trouverPartout(liste.courant) : null;
+    rendreListe();
+  }
   function relire() {
+    if (BARRE) { relireBarre(); return; }
     var nouv = lire();
     var pos = Object.assign({}, nouv.positions, liste.positions);
     liste.listes = nouv.listes; liste.active = nouv.active; liste.positions = pos;
@@ -427,7 +467,17 @@
     var aJouer = liste.aJouer; delete liste.aJouer; sauver();
     var depart = (aJouer && liste.items[index(aJouer)]) || liste.items[index(liste.courant)] || liste.items[0];
     rendreListe();
-    if (depart) preparer(depart, false);
+    if (BARRE) {
+      // Le message de la page reste visible hors du lecteur masque.
+      var lec = $('ecl-lecteur'), msg = $('ecl-message');
+      lec.parentNode.insertBefore(msg, lec); lec.hidden = true;
+      document.documentElement.classList.add('ecl-avec-barre');
+      var intro = document.querySelector('.ecl-intro');
+      if (intro) intro.textContent = "Les épisodes que tu ajoutes avec ▶ ou +, partout sur le site, s'enchaînent dans la barre de lecture en bas de page. Elle te suit d'une page à l'autre : ici, tu ranges tes listes.";
+      if (aJouer && depart) barrePrete(function () { window.MCBarre.jouer(depart.id); });
+      document.addEventListener('mc-barre', relireBarre);
+      relireBarre();
+    } else if (depart) preparer(depart, false);
     $('ecl-vitesse').value = String(liste.vitesse || 1);
 
     $('ecl-play').addEventListener('click', function () { enLecture() ? pause() : lecture(); setTimeout(majBouton, 200); });

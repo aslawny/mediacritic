@@ -17,7 +17,7 @@
   if (window.MCBarre) return;
   var d = document, CLE = 'mc-liste-v1';
   var csp = (d.querySelector('meta[http-equiv="Content-Security-Policy"]') || {}).content || '';
-  var DISPO = !d.getElementById('ecl') && (!csp || /media-src[^;]*https:/.test(csp));
+  var DISPO = !csp || /media-src[^;]*https:/.test(csp);
   var YT_OK = !csp || /frame-src[^;]*youtube-nocookie/.test(csp);
   window.MCBarre = { dispo: function () { return false; }, jouer: function () {} };
   if (!DISPO) return;
@@ -81,6 +81,7 @@
   function etat(joue) {
     if (quitte) return;
     maj(function (l) { l.lecture = { id: courant ? courant.id : null, joue: !!joue, t: Date.now() }; });
+    signaler();
   }
   function lecture() {
     if (!courant) return;
@@ -169,12 +170,13 @@
       audio.addEventListener('loadedmetadata', poser);
       if (jouer) lecture();
     }
-    medias(item); majTemps(); majBouton(); majCompte();
+    medias(item); majTemps(); majBouton(); majCompte(); signaler();
   }
   function fin() {
     if (!courant) return;
     var id = courant.id;
     var l = maj(function (x) { x.positions[id] = 0; x.ecoutes[id] = 1; });
+    signaler();
     var items = active(l).items, i = items.findIndex(function (x) { return x.id === id; });
     if (i < 0 && items.length) preparer(items[0], true);
     else if (i >= 0 && i < items.length - 1) preparer(items[i + 1], true);
@@ -223,6 +225,8 @@
     q.liste.setAttribute('aria-label', 'Ouvrir « ' + a.nom + ' » (' + a.items.length + ')');
     q.liste.title = a.nom;
   }
+  // /ecouter (et toute page intéressée) suit l'épisode en cours.
+  function signaler() { try { d.dispatchEvent(new CustomEvent('mc-barre', { detail: { id: courant && courant.id } })); } catch (e) {} }
   function montrer() { barre.hidden = false; d.documentElement.classList.add('cs-avec-barre'); }
 
   function construire() {
