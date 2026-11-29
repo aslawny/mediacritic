@@ -399,6 +399,80 @@ if _hors:
 if not (_dedans or _hors):
     print("  ✓ sitemap ⇔ pages indexables : correspondance exacte")
 
+# 11. Non-regression (29/11/2026, skill mediacritic-nonreg). La refonte ne
+#     touche que la forme : ces fonctions doivent rester presentes dans le HTML
+#     genere. Bloquant : un robot ne doit pas publier un accueil sans podcast
+#     du jour ni bouton « Charger plus ». Ne pas assouplir : si la charte
+#     change, reecrire le controle pour la nouvelle charte, avec l'utilisateur.
+_nr = []
+_idx = (ROOT / "index.html").read_text(encoding="utf-8")
+for _id in ("search-input", "filters-container", "load-more-btn", "stat-total", "grid",
+            "results-info", "empty-state", "clear-filters"):
+    if f'id="{_id}"' not in _idx:
+        _nr.append(f"index.html : #{_id} absent")
+if "<!-- du-jour -->" not in _idx or "<!-- /du-jour -->" not in _idx:
+    _nr.append("index.html : repères <!-- du-jour --> / <!-- /du-jour --> absents (generate_du_jour ne peut plus écrire)")
+elif "mcj-verrou" not in _idx.split("<!-- du-jour -->", 1)[1].split("<!-- /du-jour -->", 1)[0]:
+    _nr.append("index.html : bloc du jour sans verrou du Mystère (.mcj-verrou)")
+if "épisodes publiés" not in _idx:
+    _nr.append("index.html : compteur « épisodes publiés » absent (publish_episode s'ancre dessus)")
+# Pas de scroll infini (decision de l'utilisateur, 28/11/2026) : le bouton reste.
+if not re.search(r'id="load-more-btn"[^>]*>[^<]*Charger', _idx):
+    _nr.append("index.html : le bouton « Charger … contenus de plus » a changé ou disparu")
+_cat = (ROOT / "catalogue.html").read_text(encoding="utf-8")
+for _id in ("search-input", "filters-container", "load-more-btn", "grid", "langues"):
+    if f'id="{_id}"' not in _cat:
+        _nr.append(f"catalogue.html : #{_id} absent")
+if "<!-- mc-lecteurs -->" not in (ROOT / "ecouter.html").read_text(encoding="utf-8"):
+    _nr.append("ecouter.html : marqueur mc-lecteurs absent (CSP des lecteurs officiels)")
+# Le Mystere derive du choix du jour : chaque jour choisi doit avoir sa partie
+# (dimanche 29/11/2026 : publication d'episode sans partie, jeu en erreur).
+try:
+    _dj = json.loads((ROOT / "data" / "du_jour.json").read_text(encoding="utf-8"))["historique"][0]["date"]
+    _mys = json.loads((ROOT / "data" / "mystere.json").read_text(encoding="utf-8"))["jours"]
+    if _dj not in _mys:
+        _nr.append(f"mystere.json : pas de partie pour le podcast du jour du {_dj} (lancer generate_mystere.py)")
+except (OSError, KeyError, IndexError, ValueError) as _e:
+    _nr.append(f"du_jour.json / mystere.json illisibles : {_e}")
+# « Tous les episodes » : present sur les fiches qui ont une source. 13 sur
+# 10 229 n'en ont pas le 29/11 (ecart toleré) ; une refonte qui casse le bloc
+# le ferait disparaitre partout.
+_elig = _sans = 0
+for _f in (ROOT / "data" / "content").glob("*.json"):
+    try:
+        _c = json.loads(_f.read_text(encoding="utf-8"))
+    except ValueError:
+        continue
+    if not ((_c.get("platforms", {}).get("apple") or {}).get("trackId") or _c.get("videos")):
+        continue
+    _p = ROOT / "fiches" / (_f.stem + ".html")
+    if _p.exists():
+        _elig += 1
+        if 'id="ep-tous"' not in _p.read_text(encoding="utf-8"):
+            _sans += 1
+if _elig and _sans > _elig * 0.02:
+    _nr.append(f"fiches : « Tous les épisodes » absent sur {_sans}/{_elig} fiches (> 2 %)")
+# Chaque critique renvoie vers sa fiche (boucle podcast <-> site, 24/08/2026)
+_eps = [f for f in (ROOT / "episodes").glob("*.html")
+        if 'http-equiv="refresh"' not in f.read_text(encoding="utf-8")]
+_hs = {v.get("page") for v in json.loads((ROOT / "data" / "mc_reviews.json").read_text(encoding="utf-8")).values()
+       if isinstance(v, dict) and v.get("hors_serie")}  # hors-serie : aucun contenu analyse, donc pas de fiche
+_sans_fiche = [f.name for f in _eps if f.name not in _hs and "fiches/" not in f.read_text(encoding="utf-8")]
+if _sans_fiche:
+    _nr.append(f"{len(_sans_fiche)} critique(s) sans lien vers leur fiche : {_sans_fiche[:3]}")
+for _m in _nr:
+    err(_m)
+if not _nr:
+    print(f"  ✓ non-régression : accueil, annuaire, lecteur, Mystère, « Tous les épisodes » ({_elig - _sans}/{_elig}), critiques → fiche")
+# Rapport non bloquant : critique publiee mais pas encore traduite en anglais
+try:
+    _en_pages = set(json.loads((ROOT / "i18n" / "en.json").read_text(encoding="utf-8")).get("pages", []))
+    _non_trad = [f.name for f in _eps if "episodes/" + f.name not in _en_pages]
+    if _non_trad:
+        print(f"  ⚠ {len(_non_trad)} critique(s) sans traduction anglaise : {_non_trad[:3]} (i18n_extraire.py)")
+except (OSError, ValueError):
+    pass
+
 if errors:
     print(f"\n{len(errors)} erreur(s).")
     sys.exit(1)
