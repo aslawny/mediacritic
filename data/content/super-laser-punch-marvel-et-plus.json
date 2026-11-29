@@ -61,25 +61,29 @@
   "derniere_activite": "2026-08-12",
   "frequence_jours": 87,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-10-30",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mosthelpful",
+    "releve": "2026-11-29",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "Clooner",
+        "titre": "Fan de Strange? Ce podcast est pour vous!",
+        "texte": "Comme Patrick je suis un (ancien) fan des comics Strange et tout ses dérivés. Comme beaucoup j’ai commencé à regarder la série Wandavision que j’ai adoré sans tout saisir au départ.…"
+      },
+      {
+        "note": 5,
+        "auteur": "Cruche allo",
+        "titre": "Et si c’était…",
+        "texte": "Bon, pour commencer : très bon podcast, merci. Dans l’épisode 6 de WandaVision, après l’arrivée de Pietro, nous avons les 3 en costumes version comics/x-men,c’est fabuleux et un énorme clin d’œil car ça nous rapproche d’un scénario culte pour les connaisseurs.…"
+      },
+      {
+        "note": 5,
+        "auteur": "Tom4sk",
+        "titre": "Un After sauce Marvel",
+        "texte": "Déjà grand aficionado des podcast de Patrick (Rdv Jeux / Rdv Tech), que je vous conseille d’ailleurs, ce podcast est tout simplement réussi. Pas toujours ok avec les analyses mais globalement les échanges sont assez objectifs.…"
+      }
     ]
   }
 }

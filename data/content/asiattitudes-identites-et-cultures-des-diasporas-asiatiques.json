@@ -61,25 +61,29 @@
   "derniere_activite": "2026-10-16",
   "frequence_jours": 10,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-10-30",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mosthelpful",
+    "releve": "2026-11-29",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "BookBinderIC",
+        "titre": "Un podcast essentiel pour les liens entre l’Asie et l’Occident",
+        "texte": "Je suis depuis pas mal de temps ce podcast et je suis contente de pouvoir écouter les parcours de toutes les personnes interviewées. Les partages et les témoignages m’ont beaucoup apportés pour connaître d’autres parcours de vie. Je suis heureuse que ce média existe.…"
+      },
+      {
+        "note": 5,
+        "auteur": "Shermane005",
+        "titre": "Un podcast utile, pédagogique et enrichissant",
+        "texte": "Asiattitudes est un podcast vraiment intéressant qui multiplie les points de vue et les formats (interviews, tables rondes, témoignages, etc.) pour rendre compte de la diversité des Asiatiques de France et d’Occident. C’est un média enrichissant qui m’apporte beaucoup, merci ! 😚"
+      },
+      {
+        "note": 5,
+        "auteur": "Li Xin Wei",
+        "titre": "Enfin un podcast qui donne de la voix aux asiatiques de France trop souvent invisibles",
+        "texte": "Les thèmes sont variés, à chaque épisode une surprise à découvrir avec plaisir, que ce soit un talent, un très bon restaurant ou de belles initiatives. Merci d’être le porte parole pour les asiatiques de France qui sont trop souvent invisibles !"
+      }
     ]
   }
 }

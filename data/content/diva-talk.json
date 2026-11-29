@@ -61,25 +61,29 @@
   "derniere_activite": "2026-10-04",
   "frequence_jours": 21,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-10-30",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mosthelpful",
+    "releve": "2026-11-29",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "Zosiasophie",
+        "titre": "QUEEN 👑",
+        "texte": "Comment mettre les bons (beaux) mots sur les choses de la vie. Vraiment reconnaissante de découvrir que ce podcast existe à ce moment précis de la mienne. Le monde irait bien mieux avec plus de voix comme la sienne. Merci pour la douceur et la sincérité."
+      },
+      {
+        "note": 5,
+        "auteur": "vana8484",
+        "titre": "Quel Incroyable Podcast 🤩🎉",
+        "texte": "Un pur moment de bonheur à chaque fois ! J’écoute chaque minute avec délectation … et termine toujours en ayant le sourire ! 😙😬 Merci Laetitia pour tes interventions qui résonnent tant ! Longue vie à ce Podcast !!! 🎉"
+      },
+      {
+        "note": 5,
+        "auteur": "Cyberhugo",
+        "titre": "Excellent",
+        "texte": "Bravo pour ce podcast ! Une préparation quasi militaire 🫡, des références de qualité, et toujours une voix et une parole super agréables à écouter. Merci 🙏"
+      }
     ]
   }
 }

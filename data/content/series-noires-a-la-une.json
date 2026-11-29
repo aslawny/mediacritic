@@ -61,25 +61,23 @@
   "derniere_activite": "2025-09-30",
   "frequence_jours": 29,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-10-30",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mosthelpful",
+    "releve": "2026-11-29",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "Javhac",
+        "titre": "Formidable",
+        "texte": "Très bien réalisée, très bien documentée, des intervenants de qualité. « Affaires » à suivre assidûment."
+      },
+      {
+        "note": 5,
+        "auteur": "cleode5a7",
+        "titre": "Rigoureux et passionnant",
+        "texte": "Avec la contribution d’historiens, c’est rigoureux, bien Illustré et passionnant m."
+      }
     ]
   }
 }

@@ -61,25 +61,29 @@
   "derniere_activite": "2026-11-20",
   "frequence_jours": 14,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-10-30",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mosthelpful",
+    "releve": "2026-11-29",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "Marieme chevalier",
+        "titre": "Yasmina Khadra",
+        "texte": "Lire Yasmina Khadra c’est comme être touché par la grâce mais écouter Yasmina Khadra, c’est entrer dans un territoire où chaque mot porte une justesse rare, où la liberté de ton devient un espace de respiration et de vérité.…"
+      },
+      {
+        "note": 1,
+        "auteur": "Clemence Fdley",
+        "titre": "Tres mauvaise podcaster",
+        "texte": "Nadia coupe constamment la parole de ses invités, elle parle en même temps, donc on entend pas bien,"
+      },
+      {
+        "note": 5,
+        "auteur": "Ninon&moi",
+        "titre": "Tellement beau",
+        "texte": "Écouter une conversation comme on allume un grand feu pour soi et vers le monde. Les mots d’Estelle Meyer qui réveillent si fort la beauté des cœurs. Merci ♥️"
+      }
     ]
   }
 }

@@ -63,25 +63,29 @@
   "derniere_activite": "2025-10-02",
   "frequence_jours": 44,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-10-30",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mosthelpful",
+    "releve": "2026-11-29",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "Acxio",
+        "titre": "Au top",
+        "texte": "Team « Darons » donc qui n’a pas le temps de se poser devant YouTube mais du temps pour écouter pendant diverses tâches c’est un plaisir d’avoir ces reportages en podcasts ;)"
+      },
+      {
+        "note": 5,
+        "auteur": "LAMENTVLIT3",
+        "titre": "LE NÉON KEBAB",
+        "texte": "Quel plaisir de replonger dans les reportages de Sylvqin en version podcast, à quand l’épisode sur Megaupload ? 😁"
+      },
+      {
+        "note": 5,
+        "auteur": "ManuMemories",
+        "titre": "Merci",
+        "texte": "Merci de rendre les vidéos en podcast. Au travail c’est super ;)"
+      }
     ]
   }
 }

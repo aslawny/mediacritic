@@ -63,25 +63,29 @@
   "derniere_activite": "2026-11-18",
   "frequence_jours": 7,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-10-30",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mosthelpful",
+    "releve": "2026-11-29",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "alicenewton",
+        "titre": "Réel",
+        "texte": "Le complot des personnes petites est réel. J'ai racheté l'appart de ma grand-mère qui mesurait 1,60m AVANT de se tasser, et laissez-moi vous dire que le matin quand j'suis rouillée comme un clou plein de tétanos, j'ai un mal fou à me laver les mains.…"
+      },
+      {
+        "note": 1,
+        "auteur": "Ma Qiang (maha tchiang)",
+        "titre": "Boullette?",
+        "texte": "Les meilleurs films de 2025 ce ne serait pas en fait une rediffusion du courier des Durandos suite à l’épisode Commando?"
+      },
+      {
+        "note": 5,
+        "auteur": "Fromage Tartine",
+        "titre": "Mes amis imaginaires",
+        "texte": "Écouter cette bande c’est un peu retrouver ses cousins chelous pour un repas en famille entre foie gras tartiné sur un toast charbonneux et fraisier délicieux. En gros je suis pas toujours d’accord mais je passe toujours un bon moment.…"
+      }
     ]
   }
 }

@@ -61,25 +61,29 @@
   "derniere_activite": "2026-11-20",
   "frequence_jours": 4,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-10-30",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mosthelpful",
+    "releve": "2026-11-29",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "Debomen",
+        "titre": "Merci !",
+        "texte": "Nouvelle swiftie fraîchement débarquée à 35 ans après l’album the Life of a Show girl, et après avoir vu différents documentaires sur notre reine, c’est tout naturellement que je suis tombée sur votre podcast.…"
+      },
+      {
+        "note": 5,
+        "auteur": "Jérémy Parayre",
+        "titre": "Super !",
+        "texte": "Podcast vraiment bien construit et agréable à écouter qui raconte en profondeur non seulement le contexte dans lequel a été écrite une chanson mais aussi de façon plus générale quelle place elle tient dans la discographie de l’artiste.…"
+      },
+      {
+        "note": 5,
+        "auteur": "Lady P Official",
+        "titre": "That podcast you needed but you didnt know",
+        "texte": "Je suis tombé dessus par hasard et j’en redemande. Les voix de Charles et d’Armand m’ont faites rire et m’ont surtout présenté The Great TS ! C’est comme si tu discutais avec tes potes ! Hâte d’en apprendre plus sur ce phénomène pop culture !"
+      }
     ]
   }
 }

@@ -61,25 +61,29 @@
   "derniere_activite": "2026-11-17",
   "frequence_jours": 7,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-10-30",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mosthelpful",
+    "releve": "2026-11-29",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "Mi Mu Mu",
+        "titre": "Justesse et clarté 🫶",
+        "texte": "Bonjour Marie, un grand merci pour tous vos podcasts,et en particulier pour ceux sur les notions qui forment les 8 pétales de la philosophie du Yoga : j’admire toujours leur justesse, la clarté de leur présentation et d’analyse, l’insertion de votre propre expérience et leur conc…"
+      },
+      {
+        "note": 5,
+        "auteur": "Damien Cabaussel",
+        "titre": "Être Soi",
+        "texte": "Quel plaisir de te retrouver et de t’entendre pour cette rentrée. Merci pour ce travail de vulgarisation qui rend un peu plus accessible la richesse du Yoga. Y’a plus qu’à."
+      },
+      {
+        "note": 5,
+        "auteur": "caro_line75",
+        "titre": "J’adore",
+        "texte": "Je cherchais à en savoir plus sur l’origine, l’essence et le sens du yoga et je suis ravie ! Merci"
+      }
     ]
   }
 }
