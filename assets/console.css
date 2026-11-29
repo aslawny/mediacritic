@@ -1,0 +1,191 @@
+/* =====================================================================
+   Style « Console » — APERÇU derrière l'interrupteur ?apparence=console
+   (lot 1 de la refonte, 29/11/2026). Forme seulement : aucun contenu,
+   aucun identifiant, aucune fonction ne change.
+
+   Chargée par assets/liste.js UNIQUEMENT quand l'interrupteur est actif
+   (classe html.mc-console). Sans lui, ce fichier n'est jamais téléchargé.
+   Toutes les règles sont préfixées par html.mc-console : elles priment
+   sur mc.css et sur les styles propres aux pages sans les modifier.
+   Maquette de référence : maquette/console.css (direction validée le 28/11).
+   À la bascule (8/12, sur go), ces valeurs passeront dans la charte.
+   ===================================================================== */
+
+html.mc-console{
+  /* Palette Console : texte ≥ 4,5:1 sur les panneaux #eceae5 */
+  --cs-fond:#d8d5ce; --cs-panneau:#eceae5; --cs-touche:#f6f5f1; --cs-encre:#121212;
+  --cs-orange:#ff4f12; --cs-orange-txt:#b8380a; --cs-led:#ff6a2e; --cs-ecran:#141414;
+  --cs-mono:"JetBrains Mono",ui-monospace,Consolas,monospace;
+  --cs-led-font:Doto,"JetBrains Mono",ui-monospace,monospace;
+  --cs-relief:inset 0 1px 0 #fff,inset 0 -2px 0 rgba(0,0,0,.12),0 2px 0 rgba(0,0,0,.18),0 18px 30px rgba(0,0,0,.08);
+  --cs-touche-ombre:inset 0 1px 0 #fff,0 3px 0 #a9a49a,0 4px 8px rgba(0,0,0,.12);
+
+  /* Jetons de la charte et anciennes variables des pages, ramenés sur la Console */
+  --mc-bg:var(--cs-fond); --mc-surface:var(--cs-panneau); --mc-surface-2:var(--cs-touche);
+  --mc-line:rgba(0,0,0,.12); --mc-line-2:rgba(0,0,0,.22);
+  --mc-text:#121212; --mc-text-2:#3b3a37; --mc-text-3:#5c5952;
+  --mc-accent:var(--cs-orange); --mc-accent-hover:#ff6a2e; --mc-on-accent:#121212; --mc-gold:var(--cs-orange-txt);
+  --c-bg:var(--cs-fond); --c-bg2:#cfccc4; --c-bg3:#c9c5bc; --c-card:var(--cs-panneau);
+  --c-glass:var(--cs-touche); --c-border:rgba(0,0,0,.12); --c-border2:rgba(0,0,0,.22);
+  --c-orange:var(--cs-orange-txt); --c-orange2:var(--cs-orange); --c-gold:var(--cs-orange-txt);
+  --c-text:#121212; --c-muted:#3b3a37; --c-muted2:#5c5952; --c-glow:rgba(255,79,18,.15);
+  color-scheme:light;
+}
+
+/* ---------- Fond : la façade perforée -------------------------------- */
+html.mc-console body{background:var(--cs-fond)!important;color:var(--cs-encre);
+  background-image:radial-gradient(rgba(0,0,0,.06) 1px,transparent 1.2px)!important;background-size:6px 6px!important}
+html.mc-console body::before{display:none!important}
+
+/* ---------- Typographies : mono pour l'interface, Doto pour les afficheurs */
+html.mc-console body .mch-links a,html.mc-console body .hero-eyebrow,html.mc-console body .mcj-eyebrow,
+html.mc-console body .hstat .lbl,html.mc-console body .filter-btn,html.mc-console body .sort-btn,
+html.mc-console body .sort-lbl,html.mc-console body .mc-langue,html.mc-console body .plat-btn,
+html.mc-console body .btn,html.mc-console body .ep-btn,html.mc-console body .pt-btn,html.mc-console body .mcj-btn,
+html.mc-console body .mc-btn,html.mc-console body #load-more-btn,html.mc-console body .results-info,
+html.mc-console body .mc-legende,html.mc-console body .card-cat,html.mc-console body .card-analyse,
+html.mc-console body .badge,html.mc-console body .ep-num-badge,html.mc-console body .ep-new-badge,
+html.mc-console body .breadcrumb,html.mc-console body .ep-breadcrumb,html.mc-console body .stat-lbl,
+html.mc-console body .mcf-t,html.mc-console body .mc-btn-tous,html.mc-console body .card>h2,
+html.mc-console body .mc-block>h2,html.mc-console body .hero-socials .label,html.mc-console body .card-author,
+html.mc-console body .ep-date,html.mc-console body .mc-raccourci,html.mc-console body .mys-appel span,
+html.mc-console body .mcj-s-t,html.mc-console body .mcj-raisons-t,html.mc-console body .nav-ep-btn span,
+html.mc-console body .mch-lang-btn,html.mc-console body .mc-liste-pill,html.mc-console body .mc-ec-btn,
+html.mc-console body .mc-apparence-bandeau{font-family:var(--cs-mono)!important}
+html.mc-console body .mch-links a,html.mc-console body .hero-eyebrow,html.mc-console body .mcj-eyebrow,
+html.mc-console body .hstat .lbl,html.mc-console body .filter-btn,html.mc-console body .sort-btn,
+html.mc-console body .plat-btn,html.mc-console body .btn,html.mc-console body .ep-btn,html.mc-console body .pt-btn,
+html.mc-console body .mcj-btn,html.mc-console body #load-more-btn,html.mc-console body .card-cat,
+html.mc-console body .card-analyse,html.mc-console body .badge,html.mc-console body .ep-num-badge,
+html.mc-console body .stat-lbl,html.mc-console body .mcf-t,html.mc-console body .mc-btn-tous,
+html.mc-console body .card>h2,html.mc-console body .mc-block>h2,html.mc-console body .mc-langue{
+  text-transform:uppercase;letter-spacing:.05em}
+
+/* Afficheurs à LED : chiffres de l'accueil, notes /10 */
+html.mc-console body .hstat .num,html.mc-console body .card-mcnote,html.mc-console body .mcj-note,
+html.mc-console body .mc-note-block>div:first-child,html.mc-console body .rank-note,html.mc-console body .podium-note,
+html.mc-console body .stat-val,html.mc-console body .sim-mc,html.mc-console body .mc-badge{
+  font-family:var(--cs-led-font)!important;font-weight:900!important;background:var(--cs-ecran)!important;
+  color:var(--cs-led)!important;text-shadow:0 0 8px rgba(255,90,30,.55);border:0!important;border-radius:6px!important;
+  box-shadow:inset 0 2px 6px rgba(0,0,0,.6)}
+/* Note /10 des blocs « L'avis MediaCritic » : dégradé en ligne dans la page */
+html.mc-console body [style*="background-clip:text"]{background:var(--cs-ecran)!important;-webkit-background-clip:border-box!important;
+  background-clip:border-box!important;-webkit-text-fill-color:var(--cs-led)!important;color:var(--cs-led)!important;
+  font-family:var(--cs-led-font)!important;font-weight:900!important;padding:6px 10px;border-radius:6px;display:inline-block;
+  text-shadow:0 0 8px rgba(255,90,30,.55);box-shadow:inset 0 2px 6px rgba(0,0,0,.6)}
+html.mc-console body .hstat{background:var(--cs-ecran);border-radius:8px;padding:10px 14px;box-shadow:inset 0 2px 6px rgba(0,0,0,.6)}
+html.mc-console body .hstat .num{box-shadow:none;padding:0;font-size:clamp(26px,3vw,36px)!important;line-height:1}
+html.mc-console body .hstat .lbl{color:#a8a397;font-size:10px;margin-top:6px}
+html.mc-console body .card-mcnote{padding:3px 7px;font-size:13px}
+html.mc-console body .stat-val{display:inline-block;padding:4px 9px}
+html.mc-console body .mcj-note{display:inline-block;padding:3px 8px;font-size:14px}
+
+/* ---------- En-tête et pied de page ---------------------------------- */
+html.mc-console .mch{background:rgba(216,213,206,.94)!important;border-bottom:2px solid var(--cs-encre)!important;backdrop-filter:blur(6px)}
+html.mc-console .mch-links a{font-size:12px!important;font-weight:700!important;color:var(--cs-encre)!important}
+html.mc-console .mch-links a[aria-current="page"]{color:var(--cs-orange-txt)!important;box-shadow:inset 0 -3px 0 var(--cs-orange)}
+html.mc-console .mch-listen,html.mc-console .mc-btn-primary{background:var(--cs-encre)!important;color:#f3f1ec!important;
+  border-radius:6px!important;box-shadow:0 3px 0 var(--cs-orange)!important}
+html.mc-console .mch-logo img{border-radius:50%}
+html.mc-console .mcf{--mc-text:#eceae5;--mc-text-2:#c9c5bc;--mc-text-3:#a8a397;--mc-line:rgba(255,255,255,.12);
+  background:var(--cs-encre)!important;color:#c9c5bc;border-top:4px solid var(--cs-orange)!important}
+html.mc-console .mcf a:hover{color:var(--cs-led)!important}
+
+/* ---------- Panneaux : boîtiers en relief ----------------------------- */
+html.mc-console .hero-left,html.mc-console .hero-right,html.mc-console .mcj,html.mc-console .mcj-cache,
+html.mc-console .mys-appel,html.mc-console .c-card,html.mc-console .card,html.mc-console .mc-block,
+html.mc-console .nav-ep-btn,html.mc-console .ep-tous,html.mc-console .mc-rang{
+  background:var(--cs-panneau)!important;border:0!important;border-radius:14px!important;box-shadow:var(--cs-relief)!important}
+html.mc-console .hero-left{padding:clamp(20px,3vw,32px)}
+html.mc-console .hero-left h1,html.mc-console h1{color:var(--cs-encre)}
+html.mc-console .hero-left h1 span,html.mc-console .hero-left h1 em{color:var(--cs-orange-txt)}
+html.mc-console .hero-eyebrow{background:none!important;border:0!important;padding:0!important;color:var(--cs-orange-txt)!important}
+html.mc-console .mcj,html.mc-console .mys-appel{border-left:6px solid var(--cs-orange)!important}
+html.mc-console .mcj-cache{outline:2px dashed rgba(0,0,0,.25);outline-offset:-8px}
+html.mc-console .mc-block{border-left:6px solid var(--cs-orange)!important}
+html.mc-console .card>h2,html.mc-console .mc-block>h2{color:var(--cs-orange-txt)!important;font-size:12px!important;border-bottom-color:rgba(0,0,0,.14)!important}
+html.mc-console .card p,html.mc-console .mc-block p{color:#3b3a37}
+html.mc-console .trait-list li{background:var(--cs-touche)!important;border:1px solid rgba(0,0,0,.12)!important}
+html.mc-console .highlight-box{background:var(--cs-ecran)!important;border:0!important;border-radius:10px!important}
+html.mc-console .highlight-box p{color:#f3f1ec!important}
+html.mc-console .fiche-cover,html.mc-console .ep-cover-lg,html.mc-console .mcj-cover img{border-radius:10px;box-shadow:0 0 0 2px var(--cs-encre),0 8px 20px rgba(0,0,0,.2)!important}
+
+/* ---------- Cartes de l'annuaire -------------------------------------- */
+html.mc-console .c-card{padding:8px;transition:transform .15s}
+html.mc-console .c-card:hover{transform:translateY(-2px)}
+html.mc-console .c-card.mc{border-left:0!important;box-shadow:var(--cs-relief),inset 0 0 0 2px var(--cs-orange)!important}
+html.mc-console .card-cover{border-radius:8px;box-shadow:inset 0 0 0 2px var(--cs-encre);background:#c9c5bc}
+html.mc-console .card-body{padding:10px 4px 4px}
+html.mc-console .card-title{font-weight:800;color:var(--cs-encre)}
+html.mc-console .card-author{color:#5c5952;font-size:11px}
+html.mc-console .card-cat{background:none!important;border:1.5px solid var(--cs-encre)!important;color:var(--cs-encre)!important;font-size:10px}
+html.mc-console .card-rating{color:#8a5a00}
+html.mc-console .card-analyse{color:var(--cs-orange-txt)!important;font-size:11px}
+html.mc-console .sim-cover{box-shadow:inset 0 0 0 2px var(--cs-encre)}
+html.mc-console .skeleton{background:linear-gradient(90deg,#c9c5bc 25%,#e2dfd8 50%,#c9c5bc 75%);background-size:200% 100%}
+
+/* ---------- Touches : boutons, filtres, liens d'écoute ---------------- */
+html.mc-console .filter-btn,html.mc-console .sort-btn,html.mc-console .mc-langue,html.mc-console .plat-btn,
+html.mc-console .btn,html.mc-console .ep-btn,html.mc-console .pt-btn,html.mc-console .mcj-btn,
+html.mc-console #load-more-btn,html.mc-console .mc-btn-tous,html.mc-console .mc-raccourci,
+html.mc-console .hero-socials a,html.mc-console .mch-lang-btn,html.mc-console .ep-tous-plus{
+  background:var(--cs-touche)!important;color:var(--cs-encre)!important;border:0!important;border-radius:8px!important;
+  box-shadow:var(--cs-touche-ombre)!important;font-weight:700!important}
+html.mc-console .filter-btn,html.mc-console .sort-btn,html.mc-console .mc-langue{font-size:11px!important}
+html.mc-console .filter-btn:active,html.mc-console .sort-btn:active,html.mc-console .plat-btn:active,
+html.mc-console .btn:active,html.mc-console .ep-btn:active,html.mc-console .mcj-btn:active,
+html.mc-console #load-more-btn:active,html.mc-console .mc-btn-tous:active{transform:translateY(2px);box-shadow:0 1px 0 #a9a49a!important}
+html.mc-console .filter-btn.active,html.mc-console .sort-btn.active,html.mc-console .mc-langue.active,
+html.mc-console .filter-btn.indep-btn.active,html.mc-console .filter-btn.desirs-btn.active,
+html.mc-console .filter-btn.type-podcast.active,html.mc-console .filter-btn.type-youtube.active{
+  background:var(--cs-encre)!important;color:var(--cs-led)!important;box-shadow:0 3px 0 #000!important}
+/* Action principale : touche orange, texte sombre (6:1) */
+html.mc-console .mcj-btn-1,html.mc-console .btn-mc,html.mc-console .ep-btn-episode,html.mc-console .mc-liste-pill{
+  background:var(--cs-orange)!important;color:#121212!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 3px 0 #a8330a!important}
+/* Couleur des plateformes : seulement l'icône */
+html.mc-console .plat-btn.spotify svg,html.mc-console .btn-spotify svg{color:#1db954}
+html.mc-console .plat-btn.deezer svg,html.mc-console .btn-deezer svg{color:#a238ff}
+html.mc-console .plat-btn.apple svg,html.mc-console .btn-apple svg{color:#b150e2}
+html.mc-console .plat-btn.youtube svg,html.mc-console .btn-youtube svg{color:#e00000}
+html.mc-console .hero-socials a{border-radius:50%!important;background:var(--cs-encre)!important;color:#eceae5!important}
+
+/* ▶ et + : touches rondes */
+html.mc-console .mc-ec-btn{background:var(--cs-touche)!important;color:var(--cs-encre)!important;border:0!important;box-shadow:var(--cs-touche-ombre)!important}
+html.mc-console .mc-ec-play{background:var(--cs-orange)!important;color:#121212!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 3px 0 #a8330a!important}
+html.mc-console .mc-ec-carte{background:var(--cs-encre)!important;color:#f3f1ec!important;border:0!important;box-shadow:0 2px 0 var(--cs-orange)!important}
+
+/* ---------- Recherche : la fenêtre de saisie -------------------------- */
+html.mc-console #search-input{background:var(--cs-panneau)!important;border:0!important;border-radius:12px!important;
+  color:var(--cs-encre)!important;font-family:var(--cs-mono)!important;font-weight:700;box-shadow:var(--cs-relief)!important;min-height:56px}
+html.mc-console #search-input::placeholder{color:#6f6b63!important}
+html.mc-console #search-input:focus{box-shadow:var(--cs-relief),0 0 0 3px var(--cs-orange)!important}
+html.mc-console .search-icon{color:var(--cs-orange-txt)!important}
+html.mc-console .results-info strong{color:var(--cs-orange-txt)!important}
+html.mc-console .ep-tous-cherche{background:var(--cs-touche)!important;color:var(--cs-encre)!important;border:1px solid rgba(0,0,0,.2)!important}
+
+/* ---------- Étiquettes -------------------------------------------------- */
+html.mc-console .mc-indep{background:#2fbf71!important;color:#04190d!important;border-color:transparent!important}
+html.mc-console .badge-type,html.mc-console .badge-cat,html.mc-console .ep-new-badge{background:none!important;border:1.5px solid var(--cs-encre)!important;color:var(--cs-encre)!important}
+html.mc-console .badge-mc,html.mc-console .ep-num-badge{background:var(--cs-ecran)!important;color:var(--cs-led)!important;border:0!important}
+html.mc-console .breadcrumb a,html.mc-console .ep-breadcrumb a,html.mc-console .mc-legende a,html.mc-console .hero p a,
+html.mc-console .card p a,html.mc-console .mc-block p a,html.mc-console .mc-dujour-mention a,
+html.mc-console .hero-right-more a{color:var(--cs-orange-txt)!important}
+html.mc-console .stars{color:#8a5a00!important}
+/* Textes posés en orange de la charte : orange foncé lisible (≥ 4,5:1) sur les panneaux clairs */
+html.mc-console .mcj-eyebrow,html.mc-console .mcj-titre a:hover,html.mc-console .mcj-s-t,html.mc-console .mcj-l>a:not(.mc-indep):hover,
+html.mc-console .mc-btn-secondary:hover,html.mc-console .mc-rang-n,html.mc-console .mch-lang-menu li[aria-selected="true"],
+html.mc-console .mys-sur,html.mc-console .mys-indice-cle,html.mc-console .mys-coup b,html.mc-console .ecl-emission{color:var(--cs-orange-txt)!important}
+html.mc-console .mc-toast{background:var(--cs-encre)!important;color:#f3f1ec!important}
+
+/* ---------- Bandeau d'aperçu (visible seulement avec l'interrupteur) --- */
+.mc-apparence-bandeau{position:fixed;left:12px;bottom:12px;z-index:70;display:flex;gap:8px;align-items:center;
+  padding:6px 10px;border-radius:8px;background:#121212;color:#f3f1ec;font:700 11px/1.2 "JetBrains Mono",monospace;
+  text-transform:uppercase;letter-spacing:.05em;box-shadow:0 3px 0 #ff4f12}
+.mc-apparence-bandeau a{color:#ff6a2e;text-decoration:underline}
+
+@media (max-width:560px){
+  html.mc-console .hstat{padding:8px 10px}
+  html.mc-console .hstat .num{font-size:24px!important}
+  html.mc-console .c-card{padding:6px}
+}
+@media (prefers-reduced-motion:reduce){html.mc-console .c-card:hover{transform:none}}

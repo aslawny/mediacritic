@@ -6,6 +6,35 @@
  * changer de page sur le site ne coupe donc pas le son.
  * Donnees des episodes : blocs <script type="application/json"
  * class="mc-ecoute-data"> (jamais de texte tiers dans un attribut). */
+
+/* Interrupteur d'apparence (refonte, lot 1, 29/11/2026) — APERCU seulement.
+ * ?apparence=console l'allume (retenu dans localStorage « mc-apparence »
+ * pour naviguer de page en page), ?apparence=classique l'eteint. Sans lui :
+ * rien n'est charge, rien ne change. Place ici parce que ce fichier est deja
+ * charge sur toutes les pages (aucun gabarit touche). */
+(function () {
+  if (window.MCApparence) return;
+  window.MCApparence = true;
+  var CLE = 'mc-apparence', m = /[?&]apparence=(console|classique)\b/.exec(location.search), on = false;
+  try {
+    if (m) { if (m[1] === 'console') localStorage.setItem(CLE, 'console'); else localStorage.removeItem(CLE); }
+    on = m ? m[1] === 'console' : localStorage.getItem(CLE) === 'console';
+  } catch (e) { on = !!m && m[1] === 'console'; }
+  if (!on) return;
+  var d = document, h = d.documentElement;
+  h.classList.add('mc-console');
+  ['https://fonts.googleapis.com/css2?family=Doto:wght@700;900&family=JetBrains+Mono:wght@500;700&display=swap',
+   '/assets/console.css'].forEach(function (u) {
+    var l = d.createElement('link'); l.rel = 'stylesheet'; l.href = u; d.head.appendChild(l);
+  });
+  function bandeau() {
+    var b = d.createElement('div'); b.className = 'mc-apparence-bandeau'; b.setAttribute('role', 'note');
+    var a = d.createElement('a'); a.href = location.pathname + '?apparence=classique' + location.hash; a.textContent = 'quitter';
+    b.appendChild(d.createTextNode('Aperçu Console · ')); b.appendChild(a); d.body.appendChild(b);
+  }
+  if (d.body) bandeau(); else d.addEventListener('DOMContentLoaded', bandeau);
+})();
+
 (function () {
   'use strict';
   // Charge sur TOUTES les pages par l'en-tete commun (charte.py) et parfois
