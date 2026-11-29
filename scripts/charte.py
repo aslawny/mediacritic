@@ -24,6 +24,25 @@ from datetime import date
 
 CSS_LIEN = '<link rel="stylesheet" href="/assets/mc.css" />'
 
+# Bascule de la refonte (style « Console » par defaut, go de l'utilisateur).
+# Pose dans le <head>, juste AVANT mc.css (qui reste la derniere feuille) :
+# le script en ligne decide l'apparence AVANT le premier affichage (plus de
+# flash de l'ancien style), console.css est une feuille bloquante. Toutes ses
+# regles sont prefixees html.mc-console : sans la classe (?apparence=classique,
+# retenu dans localStorage « mc-apparence »), elle ne s'applique pas.
+# assets/liste.js voit ce lien et ne fait plus que charger console.js.
+CONSOLE_LIEN = '<link rel="stylesheet" href="/assets/console.css" />'
+CONSOLE_BLOC = (
+    r"<script>/*mc-apparence*/(function(){var c='';try{"
+    r"var m=/[?&]apparence=(console|classique)\b/.exec(location.search);"
+    r"if(m){if(m[1]==='classique')localStorage.setItem('mc-apparence','classique');"
+    r"else localStorage.removeItem('mc-apparence')}"
+    r"c=localStorage.getItem('mc-apparence')}catch(e){}"
+    r"if(c!=='classique')document.documentElement.classList.add('mc-console')})()</script>"
+    "\n" + CONSOLE_LIEN)
+_RE_CONSOLE = re.compile(r"[ \t]*<script>/\*mc-apparence\*/.*?</script>\n?"
+                         r"|[ \t]*" + re.escape(CONSOLE_LIEN) + r"\n?", re.S)
+
 # Politique de securite UNIQUE (audit du 18/10/2026). Avant : 7 pages
 # seulement avaient une CSP, chacune la sienne ; les 9 428 fiches -- qui
 # affichent des avis tiers -- les 50 episodes et les 13 categories n'en
@@ -351,9 +370,10 @@ def appliquer(html, actif=None, palette=None):
     html = html[:m.end()] + "\n" + csp + html[m.end():]
     # Feuille de la charte : derniere chose du <head>, pour primer.
     html = html.replace(CSS_LIEN + "\n", "").replace(CSS_LIEN, "")
+    html = _RE_CONSOLE.sub("", html)
     if html.count("</head>") != 1:
         return orig, None
-    html = html.replace("</head>", CSS_LIEN + "\n</head>", 1)
+    html = html.replace("</head>", CONSOLE_BLOC + "\n" + CSS_LIEN + "\n</head>", 1)
     # Palette b : pages episodes et fiches, ou muted/muted2 ont le sens inverse.
     html = re.sub(r'(<html\b[^>]*?)\s+data-mc-pal="[^"]*"', r"\1", html, count=1)
     if palette:

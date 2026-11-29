@@ -15,6 +15,15 @@
 (function () {
   if (window.MCApparence) return;
   window.MCApparence = true;
+  // Apres la bascule : la page porte console.css et un script de tete
+  // (charte.CONSOLE_BLOC) qui a deja choisi l'apparence avant l'affichage.
+  // Ici, seulement la disposition et la barre, si la Console est active.
+  if (document.querySelector('link[href="/assets/console.css"]')) {
+    if (document.documentElement.classList.contains('mc-console')) {
+      var sc = document.createElement('script'); sc.src = '/assets/console.js'; sc.defer = true; document.head.appendChild(sc);
+    }
+    return;
+  }
   var CLE = 'mc-apparence', m = /[?&]apparence=(console|classique)\b/.exec(location.search), on = false;
   try {
     if (m) { if (m[1] === 'console') localStorage.setItem(CLE, 'console'); else localStorage.removeItem(CLE); }
