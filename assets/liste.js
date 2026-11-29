@@ -23,10 +23,8 @@
   if (!on) return;
   var d = document, h = d.documentElement;
   h.classList.add('mc-console');
-  ['https://fonts.googleapis.com/css2?family=Doto:wght@700;900&family=JetBrains+Mono:wght@500;700&display=swap',
-   '/assets/console.css'].forEach(function (u) {
-    var l = d.createElement('link'); l.rel = 'stylesheet'; l.href = u; d.head.appendChild(l);
-  });
+  var l = d.createElement('link'); l.rel = 'stylesheet'; l.href = '/assets/console.css'; d.head.appendChild(l);
+  var s = d.createElement('script'); s.src = '/assets/console.js'; s.defer = true; d.head.appendChild(s);
   function bandeau() {
     var b = d.createElement('div'); b.className = 'mc-apparence-bandeau'; b.setAttribute('role', 'note');
     var a = d.createElement('a'); a.href = location.pathname + '?apparence=classique' + location.hash; a.textContent = 'quitter';
