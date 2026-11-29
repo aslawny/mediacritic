@@ -113,6 +113,8 @@
   }
 
   function ouvrirLecteur(id) {
+    // Apercu Console (lot 2) : la barre de lecture en bas de page lit sur place.
+    if (window.MCBarre && window.MCBarre.dispo()) { window.MCBarre.jouer(id); return; }
     var l = lire();
     if (id) { l.aJouer = id; ecrire(l); }
     try { var c = new BroadcastChannel('mc-lecteur'); if (id) c.postMessage({ jouer: id }); c.close(); } catch (e) {}
@@ -283,6 +285,10 @@
   window.MCListe = {
     ajouter: function (item) { return ajouter(item, false); },
     ecouter: function (item) { ajouter(item, true); ouvrirLecteur(item.id); },
+    // Barre de lecture (apercu Console) : dernier episode lisible d'une fiche
+    // ou de notre critique, meme resolution que le « + ».
+    resoudre: function (slug, page) { return slug ? depuisFiche(slug) : depuisCritique(page); },
+    pastille: pastille,
     toast: toast,
     nomActif: nomActif
   };

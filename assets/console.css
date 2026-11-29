@@ -217,6 +217,84 @@ html.cs-recherche-haut .mch-ic{display:none}
 /* « + » sous l'image, en bas à droite de la carte (jamais sur l'image) */
 html.mc-console a.cs-plus-bas{position:relative;padding-bottom:50px!important}
 html.mc-console a.cs-plus-bas>.mc-ec-carte{position:absolute;top:auto!important;bottom:6px!important;right:6px!important;width:40px;height:40px}
+/* ▶ à gauche du « + » (lot 2) */
+.cs-lire{border:0;cursor:pointer;display:grid;place-items:center;padding:0;border-radius:10px;
+  background:var(--cs-orange);color:#121212;font:700 15px/1 var(--cs-mono);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 3px 0 #a8330a}
+.cs-lire:active{transform:translateY(2px);box-shadow:0 1px 0 #a8330a}
+.cs-lire:focus-visible{outline:3px solid var(--cs-encre);outline-offset:2px}
+.cs-lire[aria-busy="true"]{opacity:.6;cursor:progress}
+html.mc-console a.cs-plus-bas>.cs-lire{position:absolute;bottom:6px;right:52px;width:40px;height:40px}
+.cs-lire.cs-lire-ligne{flex:none;width:44px;height:44px;margin-left:8px;align-self:center}
+.cs-duo{display:flex;gap:8px;flex:none;align-self:center;margin-left:8px}
+html.mc-console .cs-duo>.cs-lire,html.mc-console .cs-duo>.mc-ec-carte{margin:0!important}
+@media (max-width:560px){
+  .cs-duo{flex-direction:column;gap:8px;margin-left:6px}
+  html.mc-console .cs-duo>.cs-lire,html.mc-console .cs-duo>.mc-ec-carte{width:38px;height:38px}
+}
+.cs-lire.cs-lire-tete{width:auto;height:44px;padding:0 16px;margin:14px 0 0;font-size:13px;text-transform:uppercase;letter-spacing:.04em}
+.cs-en-lecture>.cs-lire,.cs-en-lecture .cs-lire{background:var(--cs-encre);color:var(--cs-led);box-shadow:0 3px 0 #000}
+html.mc-console .c-card.cs-en-lecture,html.mc-console a.cs-en-lecture{box-shadow:0 0 0 2px var(--cs-orange)!important}
+
+/* ---------- Barre de lecture unique (lot 2) ----------------------------- */
+.cs-barre{position:fixed;z-index:65;left:0;right:0;bottom:0;display:flex;align-items:center;gap:14px;padding:10px 20px;
+  background:var(--cs-panneau);color:var(--cs-encre);border-top:2px solid var(--cs-encre);box-shadow:0 -10px 30px rgba(0,0,0,.15);
+  font:500 14px/1.3 var(--mc-font)}
+.cs-barre[hidden]{display:none}
+.cs-barre-img{width:48px;height:48px;object-fit:cover;flex:none;border-radius:6px;box-shadow:0 0 0 2px var(--cs-encre)}
+.cs-barre-img[hidden]{display:none}
+.cs-barre-txt{display:flex;flex-direction:column;min-width:0;width:220px}
+.cs-barre-titre,.cs-barre-sous{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cs-barre-titre{font-weight:800;font-size:15px;letter-spacing:-.01em}
+.cs-barre-sous{font:700 10px var(--cs-mono);text-transform:uppercase;letter-spacing:.06em;color:#5f5b54!important;margin-top:3px;text-decoration:none}
+a.cs-barre-sous[href]:hover{text-decoration:underline}
+.cs-barre-cmd{display:flex;gap:6px;flex:none}
+.cs-barre button,.cs-b-liste{border:0;cursor:pointer;height:38px;min-width:42px;padding:0 10px;border-radius:8px;display:grid;place-items:center;
+  background:var(--cs-touche);color:var(--cs-encre);font:700 11px var(--cs-mono);text-transform:uppercase;text-decoration:none;
+  box-shadow:inset 0 1px 0 #fff,0 3px 0 #a9a49a}
+.cs-barre button:active,.cs-b-liste:active{transform:translateY(2px);box-shadow:0 1px 0 #a9a49a}
+.cs-barre button:focus-visible,.cs-b-liste:focus-visible,.cs-piste:focus-visible{outline:3px solid var(--cs-orange);outline-offset:2px}
+.cs-barre .cs-b-play{width:50px;font-size:15px;background:var(--cs-orange);color:#121212;box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 3px 0 #a8330a}
+.cs-b-liste{display:flex;gap:8px;align-items:center;flex:none}
+.cs-n-liste{background:var(--cs-ecran);color:var(--cs-led);font:900 13px Doto,monospace;padding:3px 6px;border-radius:4px}
+.cs-barre-temps{flex:1;display:flex;align-items:center;gap:10px;min-width:120px;background:var(--cs-ecran);border-radius:8px;padding:8px 12px;
+  box-shadow:inset 0 2px 6px rgba(0,0,0,.6)}
+.cs-t{font:900 16px Doto,monospace;color:var(--cs-led);text-shadow:0 0 8px rgba(255,90,30,.55);min-width:44px}
+.cs-t:last-child{text-align:right}
+.cs-piste{flex:1;min-width:0;height:18px;margin:0;background:transparent;accent-color:var(--cs-led);cursor:pointer}
+.cs-barre-msg{position:absolute;left:20px;bottom:100%;margin-bottom:6px;font:700 11px var(--cs-mono);color:var(--cs-encre);
+  background:var(--cs-touche);padding:3px 8px;border-radius:6px}
+.cs-barre-msg:empty{display:none}
+html.cs-avec-barre body{padding-bottom:84px!important}
+html.cs-avec-barre .mc-liste-pill{display:none!important}
+html.cs-avec-barre .mc-toast{bottom:96px}
+html.cs-avec-barre .mc-apparence-bandeau{bottom:auto;top:70px}
+
+/* Vidéo YouTube flottante au-dessus de la barre : ≥ 200×200, jamais cachée */
+.cs-video{position:fixed;z-index:66;right:16px;bottom:84px;width:400px;background:#000;border:2px solid var(--cs-encre);
+  border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.35);overflow:hidden}
+.cs-video[hidden]{display:none}
+.cs-video-cadre{width:100%;aspect-ratio:16/9;min-height:225px}
+.cs-video-cadre>*{display:block;width:100%;height:100%;border:0}
+.cs-video.cs-reduite{width:204px}
+.cs-video.cs-reduite .cs-video-cadre{aspect-ratio:auto;height:200px;min-height:200px}
+.cs-video-haut{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:3px 4px 3px 10px;background:var(--cs-encre);
+  color:#cfcbc2;font:700 10px var(--cs-mono);text-transform:uppercase;letter-spacing:.06em}
+.cs-video-taille{width:32px;height:28px;border:0;border-radius:6px;cursor:pointer;background:#2a2a2a;color:#f3f1ec;font:700 14px/1 var(--cs-mono)}
+.cs-video-taille:focus-visible{outline:3px solid var(--cs-orange)}
+
+@media (max-width:760px){
+  .cs-barre{flex-wrap:wrap;gap:8px 10px;padding:8px 12px}
+  .cs-barre-txt{flex:1;width:auto}
+  .cs-barre-temps{order:5;flex-basis:100%;padding:6px 10px}
+  .cs-barre .cs-b-moins,.cs-barre .cs-b-plus,.cs-barre .cs-b-prec,.cs-barre .cs-b-vit{display:none}
+  .cs-b-liste-txt{display:none}
+  html.cs-avec-barre body{padding-bottom:124px!important}
+  html.cs-avec-barre .mc-toast{bottom:136px}
+  .cs-video{right:8px;left:8px;bottom:124px;width:auto}
+  .cs-video.cs-reduite{left:auto;width:204px}
+  .cs-barre-msg{left:12px}
+}
 
 /* Mobile : blocs promo après la 1re rangée, thèmes en ligne défilante */
 .cs-dans-grille{grid-column:1/-1;margin:4px 0}

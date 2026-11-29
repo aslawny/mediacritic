@@ -1,0 +1,370 @@
+/* Style « Console » — lot 2 (29/11/2026). APERÇU, chargé par assets/console.js.
+ * Barre de lecture en bas de page : le lecteur UNIQUE du site.
+ *  - Lit la liste active de « Ma liste » (localStorage « mc-liste-v1 », même
+ *    format que assets/liste.js et assets/ecouter.js ; on relit le stockage
+ *    avant chaque écriture pour ne jamais écraser un « + » fait entre-temps).
+ *  - Au changement de page, se recharge sur l'épisode en cours, à la seconde
+ *    près ; relance seule si le navigateur l'accepte, sinon attend un ▶.
+ *  - Audio : fichier publié par le podcasteur. Vidéo : lecteur OFFICIEL
+ *    YouTube (youtube-nocookie), en petite vidéo flottante ≥ 200×200,
+ *    réductible, jamais cachée.
+ *  - Ne fonctionne que si la CSP de la page autorise l'audio extérieur
+ *    (media-src) ; sinon le site garde l'ancien comportement (onglet /ecouter).
+ *  - ▶ sur les vignettes : reprend le dernier épisode commencé et non fini
+ *    (< 95 %) de l'émission, sinon lit le dernier publié. */
+(function () {
+  'use strict';
+  if (window.MCBarre) return;
+  var d = document, CLE = 'mc-liste-v1';
+  var csp = (d.querySelector('meta[http-equiv="Content-Security-Policy"]') || {}).content || '';
+  var DISPO = !d.getElementById('ecl') && (!csp || /media-src[^;]*https:/.test(csp));
+  var YT_OK = !csp || /frame-src[^;]*youtube-nocookie/.test(csp);
+  window.MCBarre = { dispo: function () { return false; }, jouer: function () {} };
+  if (!DISPO) return;
+
+  var memoire = null, courant = null, yt = null, ytPret = false, ytCharge = false;
+  var dernierSave = 0, glisse = false, canal = null, quitte = false;
+  var audio, barre, video, q = {};
+
+  /* ---------- stockage (relu à chaque écriture) ---------- */
+  function migrer(l) {
+    if (!l || typeof l !== 'object') l = {};
+    if (l.v === 2 && Array.isArray(l.listes) && l.listes.length) return l;
+    return { v: 2, listes: [{ id: 'l1', nom: 'Ma liste', items: Array.isArray(l.items) ? l.items : [] }],
+             active: 'l1', courant: l.courant || null, positions: l.positions || {},
+             vitesse: l.vitesse || 1, ecoutes: l.ecoutes || {}, aJouer: l.aJouer };
+  }
+  function lire() {
+    try { var s = localStorage.getItem(CLE); if (s) return migrer(JSON.parse(s)); } catch (e) {}
+    return memoire ? JSON.parse(JSON.stringify(memoire)) : migrer(null);
+  }
+  function maj(fn) {
+    var l = lire(); l.positions = l.positions || {}; l.ecoutes = l.ecoutes || {};
+    fn(l); memoire = l;
+    try { localStorage.setItem(CLE, JSON.stringify(l)); } catch (e) {}
+    return l;
+  }
+  function active(l) { return l.listes.find(function (x) { return x.id === l.active; }) || l.listes[0]; }
+  function trouver(l, id) {
+    for (var i = 0; i < l.listes.length; i++) {
+      var it = l.listes[i].items.find(function (x) { return x.id === id; });
+      if (it) return it;
+    }
+    return null;
+  }
+
+  /* ---------- outils ---------- */
+  function el(tag, cls, txt) { var n = d.createElement(tag); if (cls) n.className = cls; if (txt != null) n.textContent = txt; return n; }
+  function bouton(cls, txt, label) { var b = el('button', cls, txt); b.type = 'button'; b.setAttribute('aria-label', label); b.title = label; return b; }
+  function hms(s) {
+    s = Math.max(0, Math.floor(s || 0));
+    var h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60), x = String(s % 60).padStart(2, '0');
+    return h ? h + ':' + String(m).padStart(2, '0') + ':' + x : m + ':' + x;
+  }
+  function ga(nom, p) { try { if (window.gtag) window.gtag('event', nom, p || {}); } catch (e) {} }
+  function toast(t) { if (window.MCListe && window.MCListe.toast) window.MCListe.toast(t); }
+
+  /* ---------- moteur ---------- */
+  function estVideo() { return courant && courant.type === 'youtube'; }
+  function position() {
+    if (estVideo()) return (yt && ytPret && yt.getCurrentTime) ? yt.getCurrentTime() : 0;
+    return audio.currentTime || 0;
+  }
+  function duree() {
+    if (estVideo()) return (yt && ytPret && yt.getDuration && yt.getDuration()) || (courant.duree || 0);
+    return isFinite(audio.duration) && audio.duration ? audio.duration : (courant ? courant.duree || 0 : 0);
+  }
+  function enLecture() {
+    if (estVideo()) return !!(yt && ytPret && yt.getPlayerState && yt.getPlayerState() === 1);
+    return !audio.paused && !audio.ended;
+  }
+  function etat(joue) {
+    if (quitte) return;
+    maj(function (l) { l.lecture = { id: courant ? courant.id : null, joue: !!joue, t: Date.now() }; });
+  }
+  function lecture() {
+    if (!courant) return;
+    if (canal) try { canal.postMessage({ joue: 1 }); } catch (e) {}
+    if (estVideo()) { if (yt && ytPret) yt.playVideo(); return; }
+    var p = audio.play();
+    if (p && p.catch) p.catch(function () { majBouton(); });
+  }
+  function pause() { if (estVideo()) { if (yt && ytPret) yt.pauseVideo(); } else audio.pause(); etat(false); }
+  function aller(s) {
+    s = Math.max(0, Math.min(s, duree() || s));
+    if (estVideo()) { if (yt && ytPret) yt.seekTo(s, true); } else audio.currentTime = s;
+    memoriser(true);
+  }
+  var VITESSES = [1, 1.25, 1.5, 2];
+  function vitesse(v) {
+    maj(function (l) { l.vitesse = v; });
+    audio.playbackRate = v;
+    if (yt && ytPret && yt.setPlaybackRate) yt.setPlaybackRate(v);
+    q.vit.textContent = String(v).replace('.', ',') + '×';
+  }
+  function memoriser(force) {
+    if (!courant || quitte) return;
+    var t = Date.now();
+    if (!force && t - dernierSave < 5000) return;
+    dernierSave = t;
+    // « joue » n'est changé que par une lecture ou une pause VOULUE (etat()) :
+    // le navigateur coupe le son en quittant la page, sans prévenir à temps.
+    var p = Math.floor(position()), id = courant.id;
+    maj(function (l) {
+      l.positions[id] = p;
+      var j = l.lecture && l.lecture.id === id ? l.lecture.joue : enLecture();
+      l.lecture = { id: id, joue: !!j, t: t };
+    });
+  }
+  function chargerYouTube(pret) {
+    if (window.YT && window.YT.Player) { pret(); return; }
+    var prec = window.onYouTubeIframeAPIReady;
+    window.onYouTubeIframeAPIReady = function () { if (prec) prec(); pret(); };
+    if (!ytCharge) {
+      ytCharge = true;
+      var s = d.createElement('script'); s.src = 'https://www.youtube.com/iframe_api'; s.async = true;
+      d.head.appendChild(s);
+    }
+  }
+
+  function preparer(item, jouer) {
+    if (courant && courant.id !== item.id) memoriser(true);
+    courant = item;
+    var l = maj(function (x) { x.courant = item.id; });
+    var depart = l.positions[item.id] || 0;
+    if (item.duree && depart > item.duree - 5) depart = 0;
+    montrer();
+    q.titre.textContent = item.titre || 'Épisode';
+    q.sous.textContent = item.emission || '';
+    if (item.lien) q.sous.href = item.lien; else q.sous.removeAttribute('href');
+    if (item.image) { q.img.src = item.image; q.img.hidden = false; } else q.img.hidden = true;
+    q.msg.textContent = '';
+    d.querySelectorAll('.cs-en-lecture').forEach(function (n) { n.classList.remove('cs-en-lecture'); });
+    if (item.type === 'youtube') {
+      audio.pause(); audio.removeAttribute('src'); audio.load();
+      if (!YT_OK) { q.msg.textContent = 'Vidéo : ouvre « Ma liste » pour la regarder.'; return; }
+      video.hidden = false; d.documentElement.classList.add('cs-avec-video');
+      chargerYouTube(function () {
+        if (yt && ytPret) {
+          if (jouer) yt.loadVideoById({ videoId: item.src, startSeconds: depart });
+          else yt.cueVideoById({ videoId: item.src, startSeconds: depart });
+          return;
+        }
+        yt = new YT.Player('cs-yt', {
+          host: 'https://www.youtube-nocookie.com', videoId: item.src, width: '100%', height: '100%',
+          playerVars: { start: Math.floor(depart), playsinline: 1, rel: 0 },
+          events: {
+            onReady: function () { ytPret = true; vitesse(lire().vitesse || 1); if (jouer) lecture(); },
+            onStateChange: function (e) { if (e.data === 0) fin(); majBouton(); if (e.data === 1 || e.data === 2) etat(e.data === 1); },
+            onError: function () { q.msg.textContent = 'Vidéo non lisible ici (intégration refusée par la chaîne).'; }
+          }
+        });
+      });
+    } else {
+      if (yt && ytPret) yt.pauseVideo();
+      video.hidden = true; d.documentElement.classList.remove('cs-avec-video');
+      audio.src = item.src; audio.preload = 'metadata';
+      audio.playbackRate = l.vitesse || 1;
+      var poser = function () { try { if (depart) audio.currentTime = depart; } catch (e) {} audio.removeEventListener('loadedmetadata', poser); majTemps(); };
+      audio.addEventListener('loadedmetadata', poser);
+      if (jouer) lecture();
+    }
+    medias(item); majTemps(); majBouton(); majCompte();
+  }
+  function fin() {
+    if (!courant) return;
+    var id = courant.id;
+    var l = maj(function (x) { x.positions[id] = 0; x.ecoutes[id] = 1; });
+    var items = active(l).items, i = items.findIndex(function (x) { return x.id === id; });
+    if (i < 0 && items.length) preparer(items[0], true);
+    else if (i >= 0 && i < items.length - 1) preparer(items[i + 1], true);
+    else { q.msg.textContent = 'Fin de la liste.'; etat(false); majBouton(); }
+  }
+  function voisin(dx) {
+    if (!courant) return;
+    var items = active(lire()).items, i = items.findIndex(function (x) { return x.id === courant.id; }) + dx;
+    if (i >= 0 && i < items.length) preparer(items[i], true);
+  }
+  function medias(item) {
+    if (!('mediaSession' in navigator)) return;
+    try {
+      navigator.mediaSession.metadata = new MediaMetadata({
+        title: item.titre, artist: item.emission, album: 'MediaCritic',
+        artwork: item.image ? [{ src: item.image, sizes: '512x512' }] : []
+      });
+      var a = navigator.mediaSession;
+      a.setActionHandler('play', lecture);
+      a.setActionHandler('pause', pause);
+      a.setActionHandler('seekbackward', function () { aller(position() - 15); });
+      a.setActionHandler('seekforward', function () { aller(position() + 30); });
+      a.setActionHandler('previoustrack', function () { voisin(-1); });
+      a.setActionHandler('nexttrack', function () { voisin(1); });
+    } catch (e) {}
+  }
+
+  /* ---------- affichage ---------- */
+  function majBouton() {
+    var on = enLecture();
+    q.play.textContent = on ? '❚❚' : '▶';
+    q.play.setAttribute('aria-label', on ? 'Pause' : 'Lecture'); q.play.title = on ? 'Pause' : 'Lecture';
+    barre.classList.toggle('cs-joue', on);
+  }
+  function majTemps() {
+    if (glisse || !courant) return;
+    var dd = duree(), p = position();
+    q.ecoule.textContent = hms(p);
+    q.total.textContent = dd ? hms(dd) : '--:--';
+    q.piste.value = dd ? Math.round(1000 * p / dd) : 0;
+    q.piste.setAttribute('aria-valuetext', hms(p) + ' sur ' + (dd ? hms(dd) : 'durée inconnue'));
+  }
+  function majCompte() {
+    var a = active(lire());
+    q.n.textContent = a.items.length;
+    q.liste.setAttribute('aria-label', 'Ouvrir « ' + a.nom + ' » (' + a.items.length + ')');
+    q.liste.title = a.nom;
+  }
+  function montrer() { barre.hidden = false; d.documentElement.classList.add('cs-avec-barre'); }
+
+  function construire() {
+    audio = el('audio'); audio.preload = 'none';
+    barre = el('div', 'cs-barre'); barre.hidden = true;
+    barre.setAttribute('role', 'region'); barre.setAttribute('aria-label', 'Lecteur MediaCritic');
+    q.img = el('img', 'cs-barre-img'); q.img.alt = ''; q.img.width = 48; q.img.height = 48;
+    q.img.referrerPolicy = 'no-referrer'; q.img.hidden = true;
+    var txt = el('div', 'cs-barre-txt');
+    q.titre = el('span', 'cs-barre-titre'); q.sous = el('a', 'cs-barre-sous');
+    txt.appendChild(q.titre); txt.appendChild(q.sous);
+    var cmd = el('div', 'cs-barre-cmd');
+    q.prec = bouton('cs-b-prec', '⏮', 'Épisode précédent de la liste');
+    q.moins = bouton('cs-b-moins', '−15', 'Reculer de 15 secondes');
+    q.play = bouton('cs-b-play', '▶', 'Lecture');
+    q.plus = bouton('cs-b-plus', '+30', 'Avancer de 30 secondes');
+    q.suiv = bouton('cs-b-suiv', '⏭', 'Épisode suivant de la liste');
+    [q.prec, q.moins, q.play, q.plus, q.suiv].forEach(function (b) { cmd.appendChild(b); });
+    var temps = el('div', 'cs-barre-temps');
+    q.ecoule = el('span', 'cs-t', '0:00'); q.total = el('span', 'cs-t', '--:--');
+    q.piste = el('input', 'cs-piste'); q.piste.type = 'range'; q.piste.min = 0; q.piste.max = 1000; q.piste.value = 0;
+    q.piste.setAttribute('aria-label', 'Position dans l\'épisode');
+    temps.appendChild(q.ecoule); temps.appendChild(q.piste); temps.appendChild(q.total);
+    q.vit = bouton('cs-b-vit', '1×', 'Vitesse de lecture');
+    q.liste = el('a', 'cs-b-liste'); q.liste.href = '/ecouter.html';
+    q.liste.appendChild(el('span', 'cs-b-liste-txt', 'Ma liste'));
+    q.n = el('span', 'cs-n-liste', '0'); q.liste.appendChild(q.n);
+    q.msg = el('span', 'cs-barre-msg'); q.msg.setAttribute('role', 'status');
+    [q.img, txt, cmd, temps, q.vit, q.liste, q.msg].forEach(function (n) { barre.appendChild(n); });
+
+    video = el('div', 'cs-video'); video.hidden = true;
+    var cadre = el('div', 'cs-video-cadre'); var cible = el('div'); cible.id = 'cs-yt'; cadre.appendChild(cible);
+    var taille = bouton('cs-video-taille', '▾', 'Réduire la vidéo');
+    // Taille retenue d'une page à l'autre ; réduite par défaut sur téléphone.
+    function reduire(r, garder) {
+      video.classList.toggle('cs-reduite', r);
+      taille.textContent = r ? '▴' : '▾';
+      taille.setAttribute('aria-label', r ? 'Agrandir la vidéo' : 'Réduire la vidéo'); taille.title = taille.getAttribute('aria-label');
+      if (garder) try { localStorage.setItem('mc-video-reduite', r ? '1' : '0'); } catch (e) {}
+    }
+    var pref = null; try { pref = localStorage.getItem('mc-video-reduite'); } catch (e) {}
+    reduire(pref ? pref === '1' : matchMedia('(max-width:760px)').matches, false);
+    taille.addEventListener('click', function () { reduire(!video.classList.contains('cs-reduite'), true); });
+    // Bandeau au-dessus de la vidéo : rien ne recouvre le lecteur YouTube.
+    var haut = el('div', 'cs-video-haut'); haut.appendChild(el('span', '', 'Vidéo · YouTube')); haut.appendChild(taille);
+    video.appendChild(haut); video.appendChild(cadre);
+    d.body.appendChild(audio); d.body.appendChild(video); d.body.appendChild(barre);
+
+    q.play.addEventListener('click', function () {
+      if (enLecture()) pause();
+      else { lecture(); ga('ecoute_lancer', { type: courant && courant.type, depuis: 'barre' }); }
+      setTimeout(majBouton, 200);
+    });
+    q.moins.addEventListener('click', function () { aller(position() - 15); });
+    q.plus.addEventListener('click', function () { aller(position() + 30); });
+    q.prec.addEventListener('click', function () { voisin(-1); });
+    q.suiv.addEventListener('click', function () { voisin(1); });
+    q.vit.addEventListener('click', function () {
+      var v = lire().vitesse || 1, i = VITESSES.indexOf(v);
+      vitesse(VITESSES[(i + 1) % VITESSES.length]);
+    });
+    q.piste.addEventListener('input', function () { glisse = true; q.ecoule.textContent = hms(duree() * q.piste.value / 1000); });
+    q.piste.addEventListener('change', function () { glisse = false; aller(duree() * q.piste.value / 1000); });
+
+    audio.addEventListener('timeupdate', function () { majTemps(); memoriser(false); });
+    audio.addEventListener('play', function () { majBouton(); etat(true); });
+    audio.addEventListener('pause', function () { majBouton(); if (!audio.ended) memoriser(true); });
+    audio.addEventListener('ended', fin);
+    audio.addEventListener('loadedmetadata', majTemps);
+    audio.addEventListener('error', function () {
+      if (!courant || estVideo() || !audio.getAttribute('src')) return;
+      q.msg.textContent = 'Épisode indisponible chez son hébergeur.';
+    });
+    setInterval(function () { if (estVideo()) { majTemps(); memoriser(false); majBouton(); } }, 1000);
+    // En quittant la page, le navigateur coupe le son : cette pause-là ne
+    // doit pas être retenue, sinon la page suivante ne reprendrait pas.
+    window.addEventListener('pagehide', function () { memoriser(true); quitte = true; });
+    window.addEventListener('pageshow', function (e) { if (e.persisted) quitte = false; });
+    window.addEventListener('storage', function (e) { if (e.key === CLE) majCompte(); });
+    // Deux onglets : un seul joue à la fois.
+    try { canal = new BroadcastChannel('mc-barre'); canal.onmessage = function (m) { if (m.data && m.data.joue && enLecture()) { if (estVideo()) yt.pauseVideo(); else audio.pause(); } }; } catch (e) {}
+  }
+
+  /* ---------- ▶ demandé par le site ---------- */
+  function jouerId(id) {
+    var l = lire(), it = id ? trouver(l, id) : null;
+    if (!it) { var a = active(l).items; it = trouver(l, l.courant) || a[0]; }
+    if (!it) { location.href = '/ecouter.html'; return; }
+    preparer(it, true);
+  }
+  // Épisode commencé et pas fini de cette émission (toutes listes confondues).
+  function enCours(lien) {
+    var l = lire(), best = null;
+    l.listes.forEach(function (li) {
+      li.items.forEach(function (x) {
+        var p = l.positions[x.id] || 0;
+        if (x.lien !== lien || !p || l.ecoutes[x.id]) return;
+        if (x.duree && p >= 0.95 * x.duree) return;
+        if (!best || x.id === l.courant) best = x;
+      });
+    });
+    return best;
+  }
+  function lireCarte(b) {
+    var slug = b.getAttribute('data-mc-fiche'), page = b.getAttribute('data-mc-critique');
+    var lien = slug ? '/fiches/' + slug + '.html' : '/episodes/' + page;
+    var reprise = enCours(lien);
+    if (reprise) { MCListe.ecouter(reprise); ga('ecoute_lancer', { type: reprise.type, depuis: 'carte' }); return; }
+    if (b.getAttribute('aria-busy') === 'true') return;
+    b.setAttribute('aria-busy', 'true');
+    MCListe.resoudre(slug, page).then(function (item) {
+      if (!item) {
+        toast('Rien à écouter ici pour l\'instant : ouvre la fiche pour l\'écouter sur ta plateforme.');
+        b.remove(); return;
+      }
+      MCListe.ecouter(item);
+      var hote = b.closest('a, li, .fiche-header, .ep-header'); if (hote) hote.classList.add('cs-en-lecture');
+      ga('ecoute_lancer', { type: item.type, depuis: 'carte' });
+    }, function () { toast('Impossible de récupérer l\'épisode. Vérifie ta connexion et réessaie.'); })
+      .then(function () { b.removeAttribute('aria-busy'); });
+  }
+  d.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('.cs-lire');
+    if (!b) return;
+    e.preventDefault(); e.stopPropagation();
+    if (window.MCListe && MCListe.resoudre) lireCarte(b);
+  }, true);
+
+  function demarrer() {
+    construire();
+    window.MCBarre = { dispo: function () { return true; }, jouer: jouerId };
+    var l = lire(), it = l.courant ? trouver(l, l.courant) : null;
+    if (it) {
+      var rel = l.lecture && l.lecture.id === it.id && l.lecture.joue && Date.now() - l.lecture.t < 120000;
+      preparer(it, false);
+      if (rel) {
+        // Reprise après un changement de page : le navigateur peut refuser la
+        // lecture sans geste ; la barre reste alors en pause à la bonne seconde.
+        if (it.type === 'youtube') { /* onReady lancera si accepté */ setTimeout(function () { if (ytPret) lecture(); }, 1500); }
+        else { var p = audio.play(); if (p && p.catch) p.catch(function () { q.msg.textContent = 'Touche ▶ pour reprendre.'; majBouton(); }); }
+      }
+    }
+  }
+  if (d.readyState === 'loading') d.addEventListener('DOMContentLoaded', demarrer); else demarrer();
+})();

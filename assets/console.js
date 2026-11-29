@@ -15,12 +15,47 @@
   function el(cls) { var e = d.createElement('div'); e.className = cls; return e; }
 
   /* 1. « + » sous l'image */
+  // ▶ jumeau du « + » (lot 2) : même cible, lu par assets/barre.js.
+  function lire(b) {
+    if (!window.MCBarre || !MCBarre.dispo()) return;
+    if (b.previousElementSibling && b.previousElementSibling.classList.contains('cs-lire')) return;
+    if (b.parentElement && b.parentElement.classList.contains('cs-duo')) return;
+    var p = d.createElement('button'); p.type = 'button'; p.className = 'cs-lire'; p.textContent = '▶';
+    ['data-mc-fiche', 'data-mc-critique'].forEach(function (k) { if (b.hasAttribute(k)) p.setAttribute(k, b.getAttribute(k)); });
+    var lab = (b.getAttribute('aria-label') || '').replace(/^Ajouter (le dernier épisode de |notre critique de )/, '').replace(/ à ma liste d'écoute$/, '');
+    p.setAttribute('aria-label', (b.hasAttribute('data-mc-fiche') ? 'Écouter ' : 'Écouter notre critique de ') + (lab || 'ce contenu'));
+    p.title = b.hasAttribute('data-mc-fiche') ? 'Écouter maintenant' : 'Écouter notre critique';
+    if (b.classList.contains('mc-ec-carte-ligne')) {
+      // Ligne de classement : ▶ et + groupés (empilés sur téléphone).
+      p.classList.add('cs-lire-ligne');
+      var duo = d.createElement('span'); duo.className = 'cs-duo';
+      b.before(duo); duo.appendChild(p); duo.appendChild(b);
+      return;
+    }
+    b.before(p);
+  }
   function deplacer(b) {
+    lire(b);
     if (b.classList.contains('mc-ec-carte-ligne')) return;
     var a = b.parentElement && b.parentElement.closest('a');
     if (!a || (b.parentElement === a && a.classList.contains('cs-plus-bas'))) return;
     a.classList.add('cs-plus-bas');
+    var p = b.previousElementSibling && b.previousElementSibling.classList.contains('cs-lire') ? b.previousElementSibling : null;
+    if (p) a.appendChild(p);
     a.appendChild(b);
+  }
+  // ▶ de l'en-tête : la fiche lit l'émission, la page critique notre épisode.
+  function enTete() {
+    if (!window.MCBarre || !MCBarre.dispo()) return;
+    var m = /\/(fiches|episodes)\/([a-z0-9][a-z0-9-]*)\.html$/.exec(location.pathname);
+    var h = d.querySelector(m && m[1] === 'fiches' ? '.fiche-header' : '.ep-header');
+    if (!m || !h || h.querySelector('.cs-lire')) return;
+    var p = d.createElement('button'); p.type = 'button'; p.className = 'cs-lire cs-lire-tete';
+    p.setAttribute(m[1] === 'fiches' ? 'data-mc-fiche' : 'data-mc-critique', m[1] === 'fiches' ? m[2] : m[2] + '.html');
+    p.textContent = m[1] === 'fiches' ? '▶ Écouter' : '▶ Écouter notre critique';
+    // Dans la colonne de texte, sous les boutons de plateformes.
+    var img = h.querySelector('.fiche-cover, .ep-cover-lg'), col = img && img.nextElementSibling;
+    if (col) col.appendChild(p); else h.appendChild(p);
   }
   function plusSousImage() {
     d.querySelectorAll('.mc-ec-carte').forEach(deplacer);
@@ -92,6 +127,11 @@
     }
   }
 
-  function demarrer() { accueil(); plusSousImage(); }
-  if (d.readyState === 'loading') d.addEventListener('DOMContentLoaded', demarrer); else demarrer();
+  function demarrer() { accueil(); plusSousImage(); enTete(); }
+  // Barre de lecture (lot 2) : chargée avant le reste pour que les ▶ la trouvent.
+  var sb = d.createElement('script'); sb.src = '/assets/barre.js';
+  sb.onload = sb.onerror = function () {
+    if (d.readyState === 'loading') d.addEventListener('DOMContentLoaded', demarrer); else demarrer();
+  };
+  d.head.appendChild(sb);
 })();
