@@ -407,3 +407,5 @@ html.mc-console.cs-sombre .mch-maj,html.mc-console.cs-sombre .card-author{color:
 html.mc-console.cs-sombre .card-rating{color:#e3a63a!important}
 html.mc-console.cs-sombre .mys-paliers li.ouvert,html.mc-console.cs-sombre .mys-paliers li.ouvert *{color:#121212!important}
 html.mc-console.cs-sombre .card-mc-badge{color:#121212!important}
+/* Podium du palmarès : ▶ et + dans la carte, centrés sous le verdict (30/11). */
+html.mc-console .cs-duo-podium{display:flex!important;flex-direction:row!important;justify-content:center;gap:8px;margin-top:12px}

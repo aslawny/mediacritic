@@ -36,6 +36,10 @@
       p.classList.add('cs-lire-ligne');
       var duo = d.createElement('span'); duo.className = 'cs-duo';
       b.before(duo); duo.appendChild(p); duo.appendChild(b);
+      // Podium du palmarès : la paire allait occuper une case de la grille,
+      // entre les cartes (30/11). On la range DANS la carte, sous le verdict.
+      var carte = duo.previousElementSibling;
+      if (carte && carte.matches('a.podium-card')) { carte.appendChild(duo); duo.classList.add('cs-duo-podium'); }
       return;
     }
     b.before(p);
@@ -161,6 +165,8 @@
     // Médailles du podium : elles PORTENT le rang, on garde le chiffre.
     if (/^\s*[🥇🥈🥉]\s*$/u.test(v)) { n.nodeValue = { '🥇': '1', '🥈': '2', '🥉': '3' }[v.trim()]; return; }
     var w = v.replace(RE_DEBUT, '$1').replace(RE_FIN, '$1');
+    // Messages éphémères (« Ajouté à Ma liste 🎧 · … ») : toutes les icônes.
+    if (p.closest('.mc-toast')) w = w.replace(new RegExp('\\s*' + EMO, 'gu'), '');
     if (w === v) return;
     var bouton = p.closest('a,button');
     if (bouton && !w.trim() && !(bouton.textContent.replace(v, '').trim())) return;  // bouton-icône seul
