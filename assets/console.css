@@ -223,17 +223,17 @@ html.mc-console .mc-part-menu a,html.mc-console .mc-part-menu button{color:var(-
 html.mc-console .mc-part-menu a:hover,html.mc-console .mc-part-menu button:hover{background:var(--cs-touche)!important;color:var(--cs-orange-txt)!important}
 html.mc-console .mc-part-ic{display:none!important}
 
-/* Podcast du jour révélé : pleine largeur sous le titre (ordinateur). */
-@media (min-width:901px){
-  .cs-haut.cs-jour-ouvert{grid-template-columns:1fr}
-  .cs-jour-ouvert .cs-cote .mcj{flex-direction:row!important;align-items:flex-start;gap:22px}
-  .cs-jour-ouvert .cs-cote .mcj-cover{width:110px;flex:none}
-  .cs-jour-ouvert .mcj-txt{flex:1;min-width:0;display:grid;grid-template-columns:minmax(220px,1fr) 2.3fr;column-gap:28px;align-items:start}
-  .cs-jour-ouvert .mcj-txt>*{grid-column:1}
-  .cs-jour-ouvert .mcj-txt>.mcj-raisons{grid-column:2;grid-row:1/span 6;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:0}
-  .cs-jour-ouvert .mcj-raisons-t{grid-column:1/-1;margin:0}
-  .cs-jour-ouvert .mcj-s{margin:0}
-}
+/* Podcast du jour révélé (30/11, décision de l'utilisateur) : il reste À
+   DROITE du bloc titre, même hauteur ; « Pourquoi ce choix » est replié et
+   s'ouvre au clic (console.js), pour que le bloc garde une taille compacte. */
+.cs-cote .mcj-raisons .cs-raisons-btn{all:unset;cursor:pointer;display:flex;align-items:center;justify-content:space-between;
+  gap:8px;width:100%;box-sizing:border-box}
+.cs-cote .mcj-raisons .cs-raisons-btn:focus-visible{outline:2px solid var(--cs-orange);outline-offset:3px;border-radius:4px}
+.cs-cote .mcj-raisons .cs-raisons-btn::after{content:"▾";font:700 13px var(--cs-mono)}
+.cs-cote .mcj-raisons.cs-raisons-ouvertes .cs-raisons-btn::after{content:"▴"}
+.cs-cote .mcj-raisons:not(.cs-raisons-ouvertes) .mcj-s{display:none}
+.cs-cote .mcj-raisons:not(.cs-raisons-ouvertes) .mcj-raisons-t{margin-bottom:0!important}
+.cs-haut.cs-raisons-vues>.hero-left{align-self:start}
 
 /* Bouton mode sombre (en-tête). */
 html.mc-console .cs-theme{width:36px;height:36px;display:inline-flex;align-items:center;justify-content:center;flex:none;

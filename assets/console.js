@@ -93,12 +93,21 @@
     cote.appendChild(jour); if (oreille) cote.appendChild(oreille);
     if (notre) { notre.classList.add('cs-bande'); bande.appendChild(notre); haut.after(bande); }
     d.documentElement.classList.add('cs-accueil');
-    // Podcast du jour REVELE (jeu fini ou « découvrir sans jouer ») : il passe
-    // en pleine largeur sous le titre, au lieu d'etirer la colonne de gauche
-    // (541 px vides constates le 30/11). Verrouille : cote a cote.
-    function ouvert() { haut.classList.toggle('cs-jour-ouvert', !jour.querySelector('.mcj-ferme')); }
-    new MutationObserver(ouvert).observe(jour, { subtree: true, attributes: true, attributeFilter: ['class', 'hidden'] });
-    ouvert();
+    // Podcast du jour révélé : il reste à droite du bloc titre (décision du
+    // 30/11) ; « Pourquoi ce choix » se replie et s'ouvre au clic, sinon le
+    // bloc montait à ~900 px et étirait le bloc titre.
+    var raisons = jour.querySelector('.mcj-raisons'), rt = raisons && raisons.querySelector('.mcj-raisons-t');
+    if (raisons && rt && !raisons.querySelector('.cs-raisons-btn')) {
+      var bt = d.createElement('button'); bt.type = 'button'; bt.className = 'cs-raisons-btn';
+      bt.setAttribute('aria-expanded', 'false');
+      while (rt.firstChild) bt.appendChild(rt.firstChild);
+      rt.appendChild(bt);
+      bt.addEventListener('click', function () {
+        var o = raisons.classList.toggle('cs-raisons-ouvertes');
+        bt.setAttribute('aria-expanded', o ? 'true' : 'false');
+        haut.classList.toggle('cs-raisons-vues', o);   // le bloc titre garde sa hauteur
+      });
+    }
 
     // Mobile : après la 2e vignette (1re rangée). La grille est réécrite à chaque
     // recherche ou filtre : l'observateur remet les blocs en place.
