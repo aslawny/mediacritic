@@ -112,6 +112,32 @@ h1{font-family:'Syne',sans-serif;font-size:clamp(1.5rem,4vw,2.2rem);font-weight:
 .ep-date{flex:none}
 }
 @media(max-width:600px){.fiche-header{flex-direction:column}.fiche-cover{width:100%;height:200px}.container{padding:40px 18px 60px}}
+/* Fusion fiche + critique (pilote du 30/11/2026) */
+.mc-onglets{position:sticky;top:64px;z-index:40;display:flex;gap:6px;overflow-x:auto;margin:0 0 20px;padding:8px;border-radius:12px;background:rgba(9,18,32,.94);border:1px solid var(--c-border);scrollbar-width:none}
+.mc-onglets::-webkit-scrollbar{display:none}
+.mc-onglets a{flex:none;padding:8px 14px;border-radius:8px;font-size:.85rem;font-weight:600;color:var(--c-muted);text-decoration:none;white-space:nowrap}
+.mc-onglets a:hover,.mc-onglets a.actif{background:rgba(232,98,45,.16);color:var(--c-text)}
+#critique,#episodes,#a-propos,#decouvrir{scroll-margin-top:130px}
+.mc-critique h2 .mc-crit-num{font-weight:600;color:var(--c-muted2);font-size:.8em}
+.mc-crit-hotes{color:var(--c-muted);margin-bottom:12px}
+.mc-crit-ecoute{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:4px 0 18px}
+.mc-crit-ecoute .mc-ec{display:flex;flex-wrap:wrap;gap:8px;max-width:100%;margin:0}
+.mc-crit-ecoute .ep-btn{display:inline-flex;align-items:center;gap:6px;padding:9px 16px;border-radius:10px;border:1px solid var(--c-border2);color:var(--c-text);font-size:.85rem;font-weight:600;text-decoration:none}
+.mc-crit-bloc{margin-top:18px}
+.mc-critique p{margin:0 0 12px}.mc-critique .trait-list li p,.mc-critique .highlight-box p{margin:4px 0 0}
+.mc-crit-bloc h3{font-size:1.05rem;margin:0 0 10px}
+.mc-crit-nav{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;margin-top:22px}
+.mc-crit-nav .btn{display:flex;flex-direction:column;gap:2px;align-items:flex-start}
+.mc-crit-nav .btn span{font-size:.72rem;opacity:.75}
+.mc-crit-nav .mc-crit-suiv{margin-left:auto;align-items:flex-end}
+details.mc-officielle summary{cursor:pointer;font-weight:600;color:var(--c-muted);margin-bottom:8px}
+details.mc-officielle summary span{font-weight:400;font-size:.85em}
+.mc-critique .trait-list{list-style:none;margin-top:16px;display:flex;flex-direction:column;gap:12px;padding:0}
+.mc-critique .trait-list li{background:rgba(255,255,255,.03);border:1px solid var(--c-border);border-radius:10px;padding:14px 18px}
+.mc-critique .trait-list li strong{color:var(--c-text);font-size:.95rem}
+.mc-critique .trait-list li p{color:var(--c-muted2);font-size:.87rem;line-height:1.6;margin-top:4px}
+.mc-critique .highlight-box{background:rgba(245,166,35,.06);border:1px solid rgba(245,166,35,.2);border-radius:12px;padding:16px 20px;margin-top:16px}
+.mc-critique .highlight-box p{color:var(--c-gold);font-size:.88rem;font-style:italic}
 /* Badges MediaCritic pour les editeurs (vague 2 SEO) */
 .bd-card p{color:var(--c-muted2);font-size:.9rem;margin-bottom:12px}
 .bd-apercu{margin:4px 0 12px}
