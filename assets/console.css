@@ -403,6 +403,7 @@ html.mc-console .mc-toast{background:var(--cs-noir)!important;color:#f3f1ec!impo
 @media (prefers-reduced-motion:reduce){html.mc-console .c-card:hover{transform:none}}
 /* Sombre : couleurs écrites en dur ailleurs (en-tête, auteur, étoiles Apple). */
 html.mc-console.cs-sombre .mch{background:rgba(21,21,21,.94)!important}
+html.mc-console.cs-sombre .cs-barre-sous{color:var(--mc-text-3)!important}
 html.mc-console.cs-sombre .mch-maj,html.mc-console.cs-sombre .card-author{color:var(--mc-text-3)!important}
 html.mc-console.cs-sombre .card-rating{color:#e3a63a!important}
 html.mc-console.cs-sombre .mys-paliers li.ouvert,html.mc-console.cs-sombre .mys-paliers li.ouvert *{color:#121212!important}
