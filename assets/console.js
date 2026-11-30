@@ -133,7 +133,53 @@
     }
   }
 
-  function demarrer() { accueil(); plusSousImage(); enTete(); }
+  /* 3. Icônes (décision de l'utilisateur, 30/11/2026) : la Console n'affiche
+   * plus les icônes décoratives. Restent : réseaux sociaux, plateformes,
+   * drapeaux, logo (images/SVG, non touchés), étoiles Apple, et les commandes
+   * (▶ ⏮ ⏭ ✕ ↺ ↻). Les étoiles de NOTRE note partent. Le contenu (noms
+   * d'émissions, titres d'épisodes, avis, descriptions) n'est jamais modifié.
+   * Seules les icônes en début ou fin de texte sont retirées. */
+  var EMO = '(?:(?![©®™▶◀⏮⏭⏸✕↺↻])\\p{Extended_Pictographic}|[★☆])[\\uFE0F\\u200D\\u20E3]*';
+  var RE_DEBUT = new RegExp('^(\\s*)(?:' + EMO + '\\s*)+', 'u');
+  var RE_FIN = new RegExp('(?:\\s*' + EMO + ')+(\\s*)$', 'u');
+  var INTACT = 'script,style,textarea,noscript,svg,' +
+    '.stars,.av-note,.card-rating,' +                                   // étoiles Apple
+    '.cs-barre,.cs-video,.cs-lire,.ecl-btn,.mc-ec-carte,' +              // commandes
+    '.card-title,.c-title,.sim-title,.rank-title,.podium-title,.cl-titre,.top-titre,' +
+    '.ep-titre,.mcj-titre,.mcj-l-quoi,.mcj-pourquoi,.av-titre,.av-texte,.ep-list,' +
+    '.ep-tous-corps,.ecl-el-jouer,.fiche-header h1,.ep-header h1';      // contenu
+  function epurerNoeud(n) {
+    var p = n.parentElement, v = n.nodeValue;
+    if (!p || !v || !/[^\s\w]/.test(v) || p.closest(INTACT)) return;
+    if (p.tagName === 'P' && v.length > 120) return;                    // prose
+    // Médailles du podium : elles PORTENT le rang, on garde le chiffre.
+    if (/^\s*[🥇🥈🥉]\s*$/u.test(v)) { n.nodeValue = { '🥇': '1', '🥈': '2', '🥉': '3' }[v.trim()]; return; }
+    var w = v.replace(RE_DEBUT, '$1').replace(RE_FIN, '$1');
+    if (w === v) return;
+    var bouton = p.closest('a,button');
+    if (bouton && !w.trim() && !(bouton.textContent.replace(v, '').trim())) return;  // bouton-icône seul
+    n.nodeValue = w;
+    if (!w.trim() && !p.textContent.trim() && !p.children.length && !/^(A|BUTTON)$/.test(p.tagName))
+      p.classList.add('cs-icone-vide');
+  }
+  function epurer(racine) {
+    if (racine.nodeType === 3) { epurerNoeud(racine); return; }
+    if (racine.nodeType !== 1) return;
+    var w = d.createTreeWalker(racine, NodeFilter.SHOW_TEXT), n, l = [];
+    while ((n = w.nextNode())) l.push(n);
+    l.forEach(epurerNoeud);
+  }
+  function icones() {
+    epurer(d.body);
+    new MutationObserver(function (ms) {
+      ms.forEach(function (m) {
+        if (m.type === 'characterData') epurerNoeud(m.target);
+        else m.addedNodes.forEach(epurer);
+      });
+    }).observe(d.body, { childList: true, subtree: true, characterData: true });
+  }
+
+  function demarrer() { accueil(); plusSousImage(); enTete(); icones(); }
   // Barre de lecture (lot 2) et index des émissions muettes : chargés avant
   // le reste pour que les ▶ les trouvent.
   var attente = 2;
