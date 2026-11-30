@@ -335,6 +335,11 @@ html.mc-console .mc-toast{background:var(--cs-encre)!important;color:#f3f1ec!imp
 @media (max-width:560px){
   html.mc-console .hstat{padding:8px 10px}
   html.mc-console .hstat .num{font-size:24px!important}
+  /* Trois chiffres sur UNE rangée (décision du 28/11, corrigé le 30/11). */
+  html.mc-console .hero-stats{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px!important}
+  html.mc-console .hero-stats .hstat{padding:8px 6px;min-width:0}
+  html.mc-console .hero-stats .hstat .num{font-size:clamp(15px,5.2vw,22px)!important;white-space:nowrap}
+  html.mc-console .hero-stats .hstat .lbl{font-size:9px;overflow-wrap:anywhere}
   html.mc-console .c-card{padding:6px}
 }
 @media (prefers-reduced-motion:reduce){html.mc-console .c-card:hover{transform:none}}
