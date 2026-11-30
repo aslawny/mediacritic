@@ -136,7 +136,7 @@ def patch(txt):
 
 
 def main():
-    cibles = [Path(a) for a in sys.argv[1:]] or sorted((ROOT / "episodes").glob("*.html"))
+    cibles = [Path(a) for a in sys.argv[1:]] or [f for f in sorted((ROOT / "episodes").glob("*.html")) if 'http-equiv="refresh"' not in f.read_text(encoding="utf-8")]  # renvois de la fusion : sautes
     faits = 0
     for f in cibles:
         out, change = patch(f.read_text(encoding="utf-8"))

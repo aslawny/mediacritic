@@ -18,6 +18,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 from badges import BASE, code_badge, svg_du_jour, svg_note, svg_reference  # noqa: E402
 from charte import appliquer as charte_appliquer  # noqa: E402
+from fusion import lien_critique  # noqa: E402  fusion fiche + critique
 
 ROOT = Path(__file__).parent.parent
 DOSSIER = ROOT / "assets" / "badges"
@@ -44,7 +45,7 @@ def analyses():
             continue
         page = page_de.get(c["slug"])
         out.append((c["slug"], c.get("title") or c["slug"], c["mcNote"],
-                    f"{BASE}/episodes/{page}" if page else None))
+                    lien_critique(page, absolu=True) if page else None))
     return sorted(out, key=lambda x: (-float(x[2]), x[1].lower()))
 
 

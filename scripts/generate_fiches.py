@@ -21,6 +21,7 @@ from urllib.parse import quote
 import ecoute  # noqa: E402  lecteur du site (boutons Ecouter / + Ma liste)
 import rangs  # noqa: E402  bulletin du createur (encart « N° x », image de partage)
 from desirs import section as desirs_section  # noqa: E402  categorie « Désirs & intimité »
+import fusion  # noqa: E402  fusion fiche + critique (pilote du 30/11/2026)
 
 # ─── Chemins ──────────────────────────────────────────────────────────────────
 ROOT       = Path(__file__).parent.parent
@@ -231,7 +232,33 @@ footer a:hover{color:var(--c-orange)}
 .ep-list li{flex-direction:column;gap:2px}
 .ep-date{flex:none}
 }
-@media(max-width:600px){.fiche-header{flex-direction:column}.fiche-cover{width:100%;height:200px}.container{padding:40px 18px 60px}}"""
+@media(max-width:600px){.fiche-header{flex-direction:column}.fiche-cover{width:100%;height:200px}.container{padding:40px 18px 60px}}
+/* Fusion fiche + critique (pilote du 30/11/2026) */
+.mc-onglets{position:sticky;top:64px;z-index:40;display:flex;gap:6px;overflow-x:auto;margin:0 0 20px;padding:8px;border-radius:12px;background:rgba(9,18,32,.94);border:1px solid var(--c-border);scrollbar-width:none}
+.mc-onglets::-webkit-scrollbar{display:none}
+.mc-onglets a{flex:none;padding:8px 14px;border-radius:8px;font-size:.85rem;font-weight:600;color:var(--c-muted);text-decoration:none;white-space:nowrap}
+.mc-onglets a:hover,.mc-onglets a.actif{background:rgba(232,98,45,.16);color:var(--c-text)}
+#critique,#episodes,#a-propos,#decouvrir{scroll-margin-top:130px}
+.mc-critique h2 .mc-crit-num{font-weight:600;color:var(--c-muted2);font-size:.8em}
+.mc-crit-hotes{color:var(--c-muted);margin-bottom:12px}
+.mc-crit-ecoute{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:4px 0 18px}
+.mc-crit-ecoute .mc-ec{display:flex;flex-wrap:wrap;gap:8px;max-width:100%;margin:0}
+.mc-crit-ecoute .ep-btn{display:inline-flex;align-items:center;gap:6px;padding:9px 16px;border-radius:10px;border:1px solid var(--c-border2);color:var(--c-text);font-size:.85rem;font-weight:600;text-decoration:none}
+.mc-crit-bloc{margin-top:18px}
+.mc-critique p{margin:0 0 12px}.mc-critique .trait-list li p,.mc-critique .highlight-box p{margin:4px 0 0}
+.mc-crit-bloc h3{font-size:1.05rem;margin:0 0 10px}
+.mc-crit-nav{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;margin-top:22px}
+.mc-crit-nav .btn{display:flex;flex-direction:column;gap:2px;align-items:flex-start}
+.mc-crit-nav .btn span{font-size:.72rem;opacity:.75}
+.mc-crit-nav .mc-crit-suiv{margin-left:auto;align-items:flex-end}
+details.mc-officielle summary{cursor:pointer;font-weight:600;color:var(--c-muted);margin-bottom:8px}
+details.mc-officielle summary span{font-weight:400;font-size:.85em}
+.mc-critique .trait-list{list-style:none;margin-top:16px;display:flex;flex-direction:column;gap:12px;padding:0}
+.mc-critique .trait-list li{background:rgba(255,255,255,.03);border:1px solid var(--c-border);border-radius:10px;padding:14px 18px}
+.mc-critique .trait-list li strong{color:var(--c-text);font-size:.95rem}
+.mc-critique .trait-list li p{color:var(--c-muted2);font-size:.87rem;line-height:1.6;margin-top:4px}
+.mc-critique .highlight-box{background:rgba(245,166,35,.06);border:1px solid rgba(245,166,35,.2);border-radius:12px;padding:16px 20px;margin-top:16px}
+.mc-critique .highlight-box p{color:var(--c-gold);font-size:.88rem;font-style:italic}"""
 
 # En-tete, pied de page et regles mobiles : charte.py + assets/mc.css.
 # Les styles de l'ancien en-tete encore presents ci-dessus sont retires a
@@ -334,6 +361,14 @@ def titre_page(titre, t_label, data):
         notre critique, reléguée en 42e position).
     Degradation : complet + « | MediaCritic », complet, version courte, nom."""
     titre = " ".join((titre or "").split())
+    # Fiche FUSIONNEE (porte notre critique) : c'est desormais elle qui dit
+    # « critique » (decision du 28/11/2026, forme courte au-dela de 60 car.).
+    if data.get("slug") in fusion.FUSION and note_mc(data) is not None:
+        n = str(note_mc(data)).replace(".", ",").replace(",0", "")
+        for t in (f"{titre} : critique et avis MediaCritic ({n}/10)", f"{titre} : critique et avis ({n}/10)"):
+            if len(t) <= 60:
+                return t
+        return titre
     yt = t_label != "Podcast"
     avis = bool((data.get("avis_publics") or {}).get("extraits"))
     note_mc_ = note_mc(data)
@@ -767,11 +802,83 @@ def bloc_badge(data):
     if n is not None:
         page = next((v.get("page") for v in MC_REVIEWS.values() if v.get("slug") == slug), None)
         if page:
-            cible = f"{BASE_URL}/episodes/{page}"
+            cible = fusion.lien_critique(page, absolu=True)
     return badges.bloc_fiche(slug, data.get("title") or slug, n, slug in DU_JOUR, cible=cible)
 
 
 DESC_PARTAGEES = set()   # rempli par main() avant le rendu
+
+
+# ─── Fusion fiche + critique (lot 3, pilote du 30/11/2026) ─────────────────────
+# Pour un slug de data/fusion.json, la fiche porte « Notre critique » : le
+# contenu de l'ancienne page episode, extrait tel quel (data/critiques/<slug>.json,
+# scripts/fusionner.py). Rien n'est reecrit ni ajoute ; seuls les renvois entre
+# les deux anciennes pages disparaissent.
+def _sans_balises(s):
+    return re.sub(r"<[^>]+>", "", s or "")
+
+
+def bloc_critique_fusion(slug, title):
+    c = fusion.critique(slug)
+    if not c:
+        return ""
+    ep = c["ep"]
+    cartes = []
+    for k, carte in enumerate(c.get("cartes_html") or []):
+        inner = re.sub(r"^<div[^>]*>", "", carte.strip(), count=1)
+        inner = re.sub(r"</div>\s*$", "", inner, count=1)
+        if k == 0:   # « À propos de X » (notre texte) : à ne pas confondre avec l'onglet À propos
+            inner = re.sub(r"<h2>.*?</h2>", "<h3>Notre présentation</h3>", inner, count=1, flags=re.S)
+        else:
+            inner = re.sub(r"<h2>(.*?)</h2>", r"<h3>\1</h3>", inner, count=1, flags=re.S)
+        cartes.append(f'<div class="mc-crit-bloc">{inner}</div>')
+    ecoute_html = (c.get("ecoute_html") or "").replace(
+        ">▶ Écouter</button>", ">▶ Écouter notre critique</button>").replace(
+        "Écouter l'épisode dans le lecteur du site", "Écouter notre critique dans le lecteur du site").replace(
+        "Ajouter l'épisode à ma liste", "Ajouter notre critique à ma liste")
+    liens = "".join(c.get("liens_html") or [])
+    # Critique precedente / suivante (numeros d'episodes notes, hors-series exclus)
+    nums = sorted(int(k) for k, v in MC_REVIEWS.items() if str(k).isdigit() and v.get("note") is not None)
+    nav = []
+    if ep in nums:
+        i = nums.index(ep)
+        for j, sens, cls in ((i - 1, "← Critique précédente", "prec"), (i + 1, "Critique suivante →", "suiv")):
+            if 0 <= j < len(nums):
+                r = MC_REVIEWS[str(nums[j])]
+                nav.append(f'<a class="btn mc-crit-{cls}" href="/{fusion.lien_critique(r["page"])}">'
+                           f'<span>{sens}</span>Ép. {nums[j]} — {h(r.get("title") or "")}</a>')
+    hotes = c.get("hotes_html") or ""
+    return (f'\n  <section class="card mc-critique" id="critique">'
+            f'\n    <h2>Notre critique <span class="mc-crit-num"><span aria-hidden="true">· </span>Épisode {ep} — Saison {c["saison"]}</span></h2>'
+            + (f'\n    <p class="mc-crit-hotes">{hotes}</p>' if hotes else "")
+            + f'\n    <div class="mc-crit-ecoute">{ecoute_html}{liens}</div>\n    '
+            + "\n    ".join(cartes)
+            + (f'\n    <nav class="mc-crit-nav" aria-label="Autres critiques">{"".join(nav)}</nav>' if nav else "")
+            + "\n  </section>\n" + "".join(c.get("ecoute_donnees") or []) + "\n")
+
+
+def onglets_fusion(content_type, avec_episodes):
+    liens = ['<a href="#critique">Notre critique</a>']
+    if avec_episodes:
+        liens.append('<a href="#episodes">%s</a>' % ("Ses vidéos" if content_type == "youtube" else "Ses épisodes"))
+    liens += ['<a href="#a-propos">À propos</a>', '<a href="#decouvrir">À découvrir</a>']
+    # Onglet de la section visible allumé (les deux apparences).
+    js = ("<script>(function(){var n=document.querySelector('.mc-onglets');if(!n)return;"
+          "var l=[].slice.call(n.querySelectorAll('a')),s=l.map(function(a){return document.querySelector(a.getAttribute('href'))});"
+          "function m(){var i=0;s.forEach(function(x,k){if(x&&x.getBoundingClientRect().top<170)i=k});"
+          "l.forEach(function(a,k){a.classList.toggle('actif',k===i)})}"
+          "addEventListener('scroll',m,{passive:true});m()})();</script>")
+    return ('\n  <nav class="mc-onglets" aria-label="Sections de la page">' + "".join(liens) + "</nav>" + js + "\n")
+
+
+def image_grande(url):
+    """Image de partage ≥ 1200 px quand l'hebergeur sait la fournir (Discover)."""
+    u = url or ""
+    if "mzstatic.com" in u:
+        return re.sub(r"/\d{3,4}x\d{3,4}(bb|bf|sr|cc)?\.(jpg|jpeg|png|webp)$", r"/1200x1200\1.\2", u)
+    if re.search(r"//yt3\.(googleusercontent|ggpht)\.com/", u):
+        return re.sub(r"=s\d{3,4}(-|$)", r"=s1200\1", u)
+    return u
 
 
 def render_fiche(data):
@@ -963,6 +1070,10 @@ def render_fiche(data):
   <div style="margin-top:16px"><a href="{h(href)}" class="btn btn-mc">📖 Lire la critique {QUOI_CRITIQUE.get(slug) or ("de la chaîne YouTube" if content_type == "youtube" else "du podcast")}</a></div>
 </div>
 """
+        if slug in fusion.FUSION and fusion.critique(slug):
+            # La critique est SUR cette page : le bouton y descend.
+            mc_block = mc_block.replace(f'href="{h(href)}" class="btn btn-mc">', 'href="#critique" class="btn btn-mc">', 1)
+            mc_block = re.sub(r"📖 Lire la critique [^<]*</a>", "Lire notre critique ↓</a>", mc_block, count=1)
 
     # Stats row
     stats_items = []
@@ -1052,6 +1163,27 @@ def render_fiche(data):
         ],
     }
 
+    # Fusion fiche + critique : la page porte notre critique (voir bloc_critique_fusion).
+    fus = bool(mediacritic) and slug in fusion.FUSION and bool(fusion.critique(slug))
+    episodes_html = bloc_episodes(data)
+    similaires_html = bloc_similaires(data)
+    desc_html = f"<p>{h(desc_full).replace(chr(10), '<br>')}</p>"
+    onglets_html = critique_html = apropos_id = ""
+    robots_meta = "index, follow"
+    og_image = rangs.og(slug, image or BASE_URL + '/assets/banner.png')
+    if fus:
+        robots_meta = "index, follow, max-image-preview:large"   # Discover (lot 3)
+        og_image = rangs.og(slug, image_grande(image) or BASE_URL + '/assets/banner.png')
+        onglets_html = onglets_fusion(content_type, bool(episodes_html.strip()))
+        critique_html = bloc_critique_fusion(slug, title)
+        apropos_id = ' id="a-propos"'
+        if desc_full.strip():   # notre presentation est dans la critique ; la leur, repliee ici
+            desc_html = ('<details class="mc-officielle"><summary>Sa présentation officielle '
+                         "<span>(texte de l'émission)</span></summary>" + desc_html + "</details>")
+        if episodes_html.strip():
+            episodes_html = f'<div id="episodes">{episodes_html}</div>'
+        similaires_html = f'<div id="decouvrir">{similaires_html}</div>'
+
     html = f"""<!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -1059,7 +1191,7 @@ def render_fiche(data):
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>{h(titre_page(title, t_label, data))}</title>
   <meta name="description" content="{h(desc_meta)}" />
-  <meta name="robots" content="index, follow" />
+  <meta name="robots" content="{robots_meta}" />
   <link rel="canonical" href="{BASE_URL}/fiches/{slug}.html" />
   <link rel="icon" href="../assets/logo.png" type="image/png" />
 
@@ -1067,14 +1199,14 @@ def render_fiche(data):
   <meta property="og:url" content="{BASE_URL}/fiches/{slug}.html" />
   <meta property="og:title" content="{h(titre_page(title, t_label, data))}" />
   <meta property="og:description" content="{h(desc_meta)}" />
-  <meta property="og:image" content="{h(rangs.og(slug, image or BASE_URL + '/assets/banner.png'))}" />
+  <meta property="og:image" content="{h(og_image)}" />
   <meta property="og:site_name" content="MediaCritic" />
   <meta property="og:locale" content="fr_FR" />
 
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="{h(titre_page(title, t_label, data))}" />
   <meta name="twitter:description" content="{h(desc_meta)}" />
-  <meta name="twitter:image" content="{h(rangs.og(slug, image or BASE_URL + '/assets/banner.png'))}" />
+  <meta name="twitter:image" content="{h(og_image)}" />
 
   <script type="application/ld+json">{json.dumps(schema, ensure_ascii=False)}</script>
   <script type="application/ld+json">{json.dumps(breadcrumb_schema, ensure_ascii=False)}</script>{mc_review_ld}
@@ -1114,15 +1246,15 @@ def render_fiche(data):
       <div class="actions">{actions_html}</div>
     </div>
   </div>
-{mc_block}
+{mc_block}{onglets_html}
 {rangs.bloc(slug)}
-{bloc_avertissement(data)}  <div class="card">
+{bloc_avertissement(data)}{critique_html}  <div class="card"{apropos_id}>
     <h2>À propos de {h(title)}</h2>
-    <p>{h(desc_full).replace(chr(10), '<br>')}</p>{stats_html}{cats_html}
+    {desc_html}{stats_html}{cats_html}
   </div>
 
-{bloc_episodes(data)}
-{_avis}{bloc_similaires(data)}
+{episodes_html}
+{_avis}{similaires_html}
 {bloc_partage(data)}
 {bloc_badge(data)}
   <div class="card">
@@ -1151,6 +1283,11 @@ def render_fiche(data):
 def needs_update(json_path, html_path):
     """Return True if HTML doesn't exist or JSON is newer than HTML."""
     if os.environ.get("MC_FORCE_REGEN") == "1":
+        return True
+    # Fiches fusionnees : leur contenu depend aussi de data/critiques et de
+    # data/mc_reviews (critique precedente/suivante). Toujours rendues ; elles ne
+    # sont reecrites que si le resultat differe (comparaison dans main()).
+    if html_path.stem in fusion.FUSION:
         return True
     if not html_path.exists():
         return True

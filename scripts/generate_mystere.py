@@ -254,7 +254,7 @@ def notre_avis(slug):
             except Exception:
                 sp = ""
         m = re.search(r"open\.spotify\.com/episode/(\w+)", sp)
-        return {"note": r["note"], "episode": int(num), "url": f"episodes/{page}",
+        return {"note": r["note"], "episode": int(num), "url": __import__("fusion").lien_critique(page),
                 "lecteur": f"https://open.spotify.com/embed/episode/{m.group(1)}" if m else None}
     return None
 

@@ -442,3 +442,22 @@ html.mc-console .cs-b-replier{flex:none}
 html.cs-avec-barre.cs-barre-reduite body{padding-bottom:56px!important}
 html.cs-avec-barre.cs-barre-reduite .mc-toast{bottom:66px}
 html.cs-barre-reduite .cs-video{bottom:56px}
+/* ---------- Fiche fusionnée (fiche + critique, pilote du 30/11/2026) ------ */
+html.mc-console .mc-onglets{top:62px;background:var(--cs-panneau)!important;border:1.5px solid var(--cs-trait)!important;
+  box-shadow:0 3px 0 var(--cs-trait);border-radius:10px!important;padding:6px!important}
+html.mc-console .mc-onglets a{font:700 12px/1 var(--cs-mono)!important;text-transform:uppercase;letter-spacing:.05em;
+  color:var(--cs-encre)!important;padding:10px 14px!important;border-radius:7px!important}
+html.mc-console .mc-onglets a:hover{background:var(--cs-touche)!important}
+html.mc-console .mc-onglets a.actif{background:var(--cs-noir)!important;color:#f3f1ec!important}
+html.mc-console .mc-critique h2 .mc-crit-num{font:700 12px var(--cs-mono);letter-spacing:.04em;color:var(--mc-text-3)}
+html.mc-console .mc-crit-ecoute .ep-btn{background:var(--cs-touche)!important;color:var(--cs-encre)!important;border:1.5px solid var(--cs-trait)!important;
+  box-shadow:0 2px 0 var(--cs-trait);font:700 12px var(--cs-mono)!important;text-transform:uppercase}
+html.mc-console .mc-critique .trait-list li{background:var(--cs-touche)!important;border:1px solid var(--mc-line)!important}
+html.mc-console .mc-critique .highlight-box{background:var(--cs-ecran)!important;border:0!important;border-radius:10px}
+html.mc-console .mc-critique .highlight-box p{color:#f3f1ec!important;font-style:normal}
+html.mc-console .mc-crit-nav .btn{background:var(--cs-touche)!important;color:var(--cs-encre)!important;border:1.5px solid var(--cs-trait)!important}
+html.mc-console details.mc-officielle summary{font:700 12px var(--cs-mono);text-transform:uppercase;letter-spacing:.04em;color:var(--mc-text-2)}
+@media (max-width:760px){html.mc-console .mc-onglets{top:58px}}
+html.mc-console .mc-critique p{margin:0 0 12px!important}html.mc-console .mc-critique .trait-list li p,html.mc-console .mc-critique .highlight-box p{margin:4px 0 0!important}
+html.mc-console .mc-crit-ecoute .mc-ec{flex-wrap:wrap!important;max-width:100%;gap:8px}html.mc-console .mc-crit-ecoute{min-width:0}
+html.mc-console .mc-crit-ecoute .mc-ec{margin:0!important}

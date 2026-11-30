@@ -29,7 +29,8 @@ def cibles_par_defaut():
     for motif in dossiers:
         vus.extend(sorted(ROOT.glob(motif)))
     vus.append(ROOT / "templates" / "episode.html")
-    return [f for f in vus if f.exists()]
+    # Renvois de la fusion fiche + critique : pas de bouton Partager.
+    return [f for f in vus if f.exists() and 'http-equiv="refresh"' not in f.read_text(encoding="utf-8")]
 
 
 def patch(txt):

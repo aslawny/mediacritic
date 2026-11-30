@@ -15,6 +15,7 @@ from pathlib import Path
 import sys as _sys_charte
 _sys_charte.path.insert(0, str(Path(__file__).parent))
 from charte import appliquer as charte_appliquer  # noqa: E402  en-tete/pied uniques
+from fusion import lien_critique  # noqa: E402  fusion fiche + critique (pilote 30/11/2026)
 
 ROOT = Path(__file__).parent.parent
 BASE = "https://www.mediacritic.fr"
@@ -139,7 +140,7 @@ def build():
         img = (f'<img src="{h(r["image"])}" alt="{h(r["title"])}" loading="lazy">' if r["image"]
                else '<div class="rank-cover-ph" style="margin:0 auto 12px;width:88px;height:88px;font-size:2rem;">🎙️</div>')
         cls = "podium-card first" if i == 0 else "podium-card"
-        podium += (f'<a class="{cls}" href="episodes/{h(r["page"])}">'
+        podium += (f'<a class="{cls}" href="{h(lien_critique(r["page"]))}">'
                    f'<div class="podium-rank">{medals[i]}</div>{img}'
                    f'<div class="podium-note">{fmt_note(r["note"])}<span style="font-size:.9rem;">/10</span></div>'
                    f'<div class="podium-title">{h(r["title"])}</div>'
@@ -152,7 +153,7 @@ def build():
                else f'<div class="rank-cover-ph">{"📺" if r["type"]=="youtube" else "🎙️"}</div>')
         fam = family_of(r["cats"])
         cat0 = h((r["cats"] or [""])[0])
-        rank_rows += (f'<a class="rank-row" data-fam="{fam}" href="episodes/{h(r["page"])}">'
+        rank_rows += (f'<a class="rank-row" data-fam="{fam}" href="{h(lien_critique(r["page"]))}">'
                       f'<div class="rank-pos">{i}</div>{img}'
                       f'<div class="rank-main"><div class="rank-title">{h(r["title"])}</div>'
                       f'<div class="rank-verdict">{h(r["verdict"])}</div>'

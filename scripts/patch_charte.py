@@ -38,6 +38,8 @@ def cibles():
     for nom, reglage in PAGES.items():
         yield ROOT / nom, reglage
     for f in sorted((ROOT / "episodes").glob("*.html")):
+        if not ('http-equiv="refresh"' not in f.read_text(encoding="utf-8")):
+            continue   # renvoi de la fusion fiche + critique : pas de charte
         yield f, ("palmares", "b")
 
 

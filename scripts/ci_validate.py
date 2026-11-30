@@ -64,11 +64,35 @@ if "<<<<<<<" in smap:
 
 # 4. Cohérence mc_reviews ↔ pages ↔ sitemap ↔ index
 reviews = data.get("mc_reviews.json", {})
+# Fusion fiche + critique (pilote du 30/11/2026, regle prevue au plan du
+# 28/11) : pour une critique de data/fusion.json, l'ancienne page est un
+# RENVOI vers la fiche (#critique), hors du sitemap ; la fiche existe, est dans
+# le sitemap et porte la section « Notre critique » (id="critique").
+from fusion import FUSION as _FUSION, est_renvoi as _est_renvoi, critique as _critique  # noqa: E402
 for ep, r in reviews.items():
-    if not (ROOT / "episodes" / r["page"]).exists():
+    _pg = ROOT / "episodes" / r["page"]
+    if not _pg.exists():
         err(f"mc_reviews ep{ep} : episodes/{r['page']} manquant")
+        continue
+    _s = r["page"].removesuffix(".html")
+    if _s in _FUSION:
+        _tx = _pg.read_text(encoding="utf-8")
+        _fi = ROOT / "fiches" / f"{_s}.html"
+        if not _est_renvoi(_tx) or f"/fiches/{_s}.html#critique" not in _tx:
+            err(f"fusion ep{ep} : episodes/{r['page']} n'est pas un renvoi vers fiches/{_s}.html#critique")
+        if f"/episodes/{r['page']}" in smap:
+            err(f"fusion ep{ep} : le renvoi episodes/{r['page']} est encore dans le sitemap")
+        if f"/fiches/{_s}.html" not in smap:
+            err(f"fusion ep{ep} : fiches/{_s}.html absente du sitemap")
+        if not _fi.exists() or 'id="critique"' not in _fi.read_text(encoding="utf-8"):
+            err(f"fusion ep{ep} : fiches/{_s}.html ne porte pas « Notre critique »")
+        if not _critique(_s):
+            err(f"fusion ep{ep} : data/critiques/{_s}.json manquant")
+        continue
     if f"/episodes/{r['page']}" not in smap:
         err(f"mc_reviews ep{ep} : absent du sitemap")
+if _FUSION:
+    print(f"  ✓ fusion fiche + critique : {len(_FUSION)} critique(s) sur leur fiche, renvois hors sitemap")
 if reviews:
     last = max(int(k) for k in reviews)
     idx = (ROOT / "index.html").read_text(encoding="utf-8")
@@ -256,7 +280,8 @@ else:
 _sans_partage = []
 for _f in (list(ROOT.glob("*.html")) + list((ROOT / "categories").glob("*.html"))
            + list((ROOT / "episodes").glob("*.html"))):
-    if "partage.js" not in _f.read_text(encoding="utf-8"):
+    _tx = _f.read_text(encoding="utf-8")
+    if "partage.js" not in _tx and not _est_renvoi(_tx):   # un renvoi n'affiche rien
         _sans_partage.append(_f.name)
 if _sans_partage:
     err("bouton Partager absent : " + ", ".join(sorted(_sans_partage)[:5]))
