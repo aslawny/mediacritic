@@ -38,7 +38,9 @@ CONSOLE_BLOC = (
     r"if(m){if(m[1]==='classique')localStorage.setItem('mc-apparence','classique');"
     r"else localStorage.removeItem('mc-apparence')}"
     r"c=localStorage.getItem('mc-apparence')}catch(e){}"
-    r"if(c!=='classique')document.documentElement.classList.add('mc-console')})()</script>"
+    r"if(c!=='classique'){var h=document.documentElement;h.classList.add('mc-console');"
+    # Mode sombre (30/11/2026) : choix du bouton lune, applique avant l'affichage.
+    r"try{if(localStorage.getItem('mc-theme')==='sombre')h.classList.add('cs-sombre')}catch(e){}}})()</script>"
     "\n" + CONSOLE_LIEN)
 _RE_CONSOLE = re.compile(r"[ \t]*<script>/\*mc-apparence\*/.*?</script>\n?"
                          r"|[ \t]*" + re.escape(CONSOLE_LIEN) + r"\n?", re.S)
@@ -182,7 +184,7 @@ def entete(actif=None):
         ICONE_LOUPE, '</a>',
         '<a class="mc-btn mc-btn-primary mch-listen" href="%s" target="_blank" ' % SPOTIFY,
         'rel="noopener noreferrer" aria-label="Écouter MediaCritic">', ICONE_CASQUE,
-        '<span class="mc-lib">Écouter</span></a>',
+        '<span class="mc-lib">Nous écouter</span></a>',  # « Nous écouter » : 30/11/2026
         '<button type="button" class="mch-burger" aria-controls="mch-menu" aria-expanded="false" ',
         'aria-label="Ouvrir le menu" onclick="%s">' % _BURGER_JS, ICONE_MENU, '</button>',
         '</div></div></header>',

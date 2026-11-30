@@ -177,6 +177,15 @@
     var id = courant.id;
     var l = maj(function (x) { x.positions[id] = 0; x.ecoutes[id] = 1; });
     signaler();
+    if (direct() === id) {
+      var fini = courant;
+      etat(false); majBouton();
+      if (window.MCListe && MCListe.suiteEmission) MCListe.suiteEmission(fini).then(function (s) {
+        if (!s) { q.msg.textContent = 'Fin de ' + (fini.emission || 'cette émission') + '.'; return; }
+        direct(s.id); MCListe.ecouter(s);
+      });
+      return;
+    }
     var items = active(l).items, i = items.findIndex(function (x) { return x.id === id; });
     if (i < 0 && items.length) preparer(items[0], true);
     else if (i >= 0 && i < items.length - 1) preparer(items[i + 1], true);
@@ -330,11 +339,20 @@
     });
     return best;
   }
+  // Ecoute lancee par ▶ (et non depuis la liste) : a la fin, on reste sur la
+  // MEME emission (episode precedent), sinon on s'arrete — retour de
+  // l'utilisateur du 30/11/2026. Cle a part pour survivre aux changements de
+  // page sans toucher au format de « mc-liste-v1 ».
+  var CLE_DIRECT = 'mc-barre-direct';
+  function direct(id) {
+    try { if (id === undefined) return localStorage.getItem(CLE_DIRECT); localStorage.setItem(CLE_DIRECT, id); } catch (e) {}
+    return null;
+  }
   function lireCarte(b) {
     var slug = b.getAttribute('data-mc-fiche'), page = b.getAttribute('data-mc-critique');
     var lien = slug ? '/fiches/' + slug + '.html' : '/episodes/' + page;
     var reprise = enCours(lien);
-    if (reprise) { MCListe.ecouter(reprise); ga('ecoute_lancer', { type: reprise.type, depuis: 'carte' }); return; }
+    if (reprise) { direct(reprise.id); MCListe.ecouter(reprise); ga('ecoute_lancer', { type: reprise.type, depuis: 'carte' }); return; }
     if (b.getAttribute('aria-busy') === 'true') return;
     b.setAttribute('aria-busy', 'true');
     MCListe.resoudre(slug, page).then(function (item) {
@@ -342,6 +360,7 @@
         toast('Rien à écouter ici pour l\'instant : ouvre la fiche pour l\'écouter sur ta plateforme.');
         b.remove(); return;
       }
+      direct(item.id);
       MCListe.ecouter(item);
       var hote = b.closest('a, li, .fiche-header, .ep-header'); if (hote) hote.classList.add('cs-en-lecture');
       ga('ecoute_lancer', { type: item.type, depuis: 'carte' });

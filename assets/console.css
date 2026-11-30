@@ -20,7 +20,7 @@
 
 html.mc-console{
   /* Palette Console : texte ≥ 4,5:1 sur les panneaux #eceae5 */
-  --cs-fond:#d8d5ce; --cs-panneau:#eceae5; --cs-touche:#f6f5f1; --cs-encre:#121212;
+  --cs-fond:#d8d5ce; --cs-panneau:#eceae5; --cs-touche:#f6f5f1; --cs-encre:#121212; --cs-noir:#121212; --cs-trait:#121212; --cs-or:#8a5a00;
   --cs-orange:#ff4f12; --cs-orange-txt:#b8380a; --cs-led:#ff6a2e; --cs-ecran:#141414;
   --cs-mono:"JetBrains Mono",ui-monospace,Consolas,monospace;
   --cs-led-font:Doto,"JetBrains Mono",ui-monospace,monospace;
@@ -90,14 +90,14 @@ html.mc-console body .stat-val{display:inline-block;padding:4px 9px}
 html.mc-console body .mcj-note{display:inline-block;padding:3px 8px;font-size:14px}
 
 /* ---------- En-tête et pied de page ---------------------------------- */
-html.mc-console .mch{background:rgba(216,213,206,.94)!important;border-bottom:2px solid var(--cs-encre)!important;backdrop-filter:blur(6px)}
+html.mc-console .mch{background:rgba(216,213,206,.94)!important;border-bottom:2px solid var(--cs-trait)!important;backdrop-filter:blur(6px)}
 html.mc-console .mch-links a{font-size:12px!important;font-weight:700!important;color:var(--cs-encre)!important}
 html.mc-console .mch-links a[aria-current="page"]{color:var(--cs-orange-txt)!important;box-shadow:inset 0 -3px 0 var(--cs-orange)}
-html.mc-console .mch-listen,html.mc-console .mc-btn-primary{background:var(--cs-encre)!important;color:#f3f1ec!important;
+html.mc-console .mch-listen,html.mc-console .mc-btn-primary{background:var(--cs-noir)!important;color:#f3f1ec!important;
   border-radius:6px!important;box-shadow:0 3px 0 var(--cs-orange)!important}
 html.mc-console .mch-logo img{border-radius:50%}
 html.mc-console .mcf{--mc-text:#eceae5;--mc-text-2:#c9c5bc;--mc-text-3:#a8a397;--mc-line:rgba(255,255,255,.12);
-  background:var(--cs-encre)!important;color:#c9c5bc;border-top:4px solid var(--cs-orange)!important}
+  background:var(--cs-noir)!important;color:#c9c5bc;border-top:4px solid var(--cs-orange)!important}
 html.mc-console .mcf a:hover{color:var(--cs-led)!important}
 
 /* ---------- Panneaux : boîtiers en relief ----------------------------- */
@@ -113,7 +113,7 @@ html.mc-console .mcj,html.mc-console .mys-appel{border-left:6px solid var(--cs-o
 html.mc-console .mcj-cache{outline:2px dashed rgba(0,0,0,.25);outline-offset:-8px}
 html.mc-console .mc-block{border-left:6px solid var(--cs-orange)!important}
 html.mc-console .card>h2,html.mc-console .mc-block>h2{color:var(--cs-orange-txt)!important;font-size:12px!important;border-bottom-color:rgba(0,0,0,.14)!important}
-html.mc-console .card p,html.mc-console .mc-block p{color:#3b3a37}
+html.mc-console .card p,html.mc-console .mc-block p{color:var(--mc-text-2)}
 html.mc-console .mcj-raisons{background:var(--cs-touche)!important;border:1px solid rgba(0,0,0,.12)!important}
 html.mc-console .trait-list li{background:var(--cs-touche)!important;border:1px solid rgba(0,0,0,.12)!important}
 html.mc-console .highlight-box{background:var(--cs-ecran)!important;border:0!important;border-radius:10px!important}
@@ -127,9 +127,9 @@ html.mc-console .c-card.mc{border-left:0!important;box-shadow:var(--cs-relief),i
 html.mc-console .card-cover{border-radius:8px;box-shadow:inset 0 0 0 2px var(--cs-encre);background:#c9c5bc}
 html.mc-console .card-body{padding:10px 4px 4px}
 html.mc-console .card-title{font-weight:800;color:var(--cs-encre)}
-html.mc-console .card-author{color:#5c5952;font-size:11px}
-html.mc-console .card-cat{background:none!important;border:1.5px solid var(--cs-encre)!important;color:var(--cs-encre)!important;font-size:10px}
-html.mc-console .card-rating{color:#8a5a00}
+html.mc-console .card-author{color:var(--mc-text-3);font-size:11px}
+html.mc-console .card-cat{background:none!important;border:1.5px solid var(--cs-trait)!important;color:var(--cs-encre)!important;font-size:10px}
+html.mc-console .card-rating{color:var(--cs-or)}
 html.mc-console .card-analyse{color:var(--cs-orange-txt)!important;font-size:11px}
 html.mc-console .sim-cover{box-shadow:inset 0 0 0 2px var(--cs-encre)}
 html.mc-console .skeleton{background:linear-gradient(90deg,#c9c5bc 25%,#e2dfd8 50%,#c9c5bc 75%);background-size:200% 100%}
@@ -148,7 +148,7 @@ html.mc-console #load-more-btn:active,html.mc-console .mc-btn-tous:active{transf
 html.mc-console .filter-btn.active,html.mc-console .sort-btn.active,html.mc-console .mc-langue.active,
 html.mc-console .filter-btn.indep-btn.active,html.mc-console .filter-btn.desirs-btn.active,
 html.mc-console .filter-btn.type-podcast.active,html.mc-console .filter-btn.type-youtube.active{
-  background:var(--cs-encre)!important;color:var(--cs-led)!important;box-shadow:0 3px 0 #000!important}
+  background:var(--cs-noir)!important;color:var(--cs-led)!important;box-shadow:0 3px 0 #000!important}
 /* Action principale : touche orange, texte sombre (6:1) */
 html.mc-console .mcj-btn-1,html.mc-console .btn-mc,html.mc-console .ep-btn-episode,html.mc-console .mc-liste-pill{
   background:var(--cs-orange)!important;color:#121212!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 3px 0 #a8330a!important}
@@ -157,12 +157,12 @@ html.mc-console .plat-btn.spotify svg,html.mc-console .btn-spotify svg{color:#1d
 html.mc-console .plat-btn.deezer svg,html.mc-console .btn-deezer svg{color:#a238ff}
 html.mc-console .plat-btn.apple svg,html.mc-console .btn-apple svg{color:#b150e2}
 html.mc-console .plat-btn.youtube svg,html.mc-console .btn-youtube svg{color:#e00000}
-html.mc-console .hero-socials a{border-radius:50%!important;background:var(--cs-encre)!important;color:#eceae5!important}
+html.mc-console .hero-socials a{border-radius:50%!important;background:var(--cs-noir)!important;color:#eceae5!important}
 
 /* ▶ et + : touches rondes */
 html.mc-console .mc-ec-btn{background:var(--cs-touche)!important;color:var(--cs-encre)!important;border:0!important;box-shadow:var(--cs-touche-ombre)!important}
 html.mc-console .mc-ec-play{background:var(--cs-orange)!important;color:#121212!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 3px 0 #a8330a!important}
-html.mc-console .mc-ec-carte{background:var(--cs-encre)!important;color:#f3f1ec!important;border:0!important;box-shadow:0 2px 0 var(--cs-orange)!important}
+html.mc-console .mc-ec-carte{background:var(--cs-noir)!important;color:#f3f1ec!important;border:0!important;box-shadow:0 2px 0 var(--cs-orange)!important}
 
 /* ---------- Recherche : la fenêtre de saisie -------------------------- */
 html.mc-console #search-input{background:var(--cs-ecran)!important;border:0!important;border-radius:12px!important;
@@ -208,7 +208,56 @@ html.mc-console .cs-accueil .mys-appel-zone,html.cs-accueil .cs-cote .mys-appel-
 /* Icones decoratives retirees par console.js (section 3) : element vide masque ;
    pictogramme du bouton « Ecouter » de l'en-tete (le texte suffit). */
 html.mc-console .cs-icone-vide{display:none!important}
-html.mc-console .mch-listen svg{display:none!important}
+/* « Nous écouter » (en-tête) : l'icône casque REVIENT (30/11 : sans elle le
+   bouton était vide et inutilisable sur téléphone, où seule l'icône s'affiche). */
+html.mc-console .mch-listen{gap:7px}
+html.mc-console .mch-listen svg{display:inline-block!important;width:17px;height:17px;flex:none}
+@media (max-width:640px){html.mc-console .mch-listen svg{display:block!important}}
+
+/* Menu « Partager » : panneau clair, libellés lisibles (ils étaient encre sur
+   fond noir, donc invisibles). Pas de pictogrammes : les libellés suffisent. */
+html.mc-console .mc-part-menu{background:var(--cs-panneau)!important;border:1.5px solid var(--cs-trait)!important;
+  box-shadow:0 3px 0 var(--cs-trait),0 14px 30px rgba(0,0,0,.18)!important;border-radius:10px!important}
+html.mc-console .mc-part-menu a,html.mc-console .mc-part-menu button{color:var(--cs-encre)!important;
+  font:700 12px/1.2 var(--cs-mono)!important;text-transform:uppercase;letter-spacing:.04em}
+html.mc-console .mc-part-menu a:hover,html.mc-console .mc-part-menu button:hover{background:var(--cs-touche)!important;color:var(--cs-orange-txt)!important}
+html.mc-console .mc-part-ic{display:none!important}
+
+/* Podcast du jour révélé : pleine largeur sous le titre (ordinateur). */
+@media (min-width:901px){
+  .cs-haut.cs-jour-ouvert{grid-template-columns:1fr}
+  .cs-jour-ouvert .cs-cote .mcj{flex-direction:row!important;align-items:flex-start;gap:22px}
+  .cs-jour-ouvert .cs-cote .mcj-cover{width:110px;flex:none}
+  .cs-jour-ouvert .mcj-txt{flex:1;min-width:0;display:grid;grid-template-columns:minmax(220px,1fr) 2.3fr;column-gap:28px;align-items:start}
+  .cs-jour-ouvert .mcj-txt>*{grid-column:1}
+  .cs-jour-ouvert .mcj-txt>.mcj-raisons{grid-column:2;grid-row:1/span 6;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:0}
+  .cs-jour-ouvert .mcj-raisons-t{grid-column:1/-1;margin:0}
+  .cs-jour-ouvert .mcj-s{margin:0}
+}
+
+/* Bouton mode sombre (en-tête). */
+html.mc-console .cs-theme{width:36px;height:36px;display:inline-flex;align-items:center;justify-content:center;flex:none;
+  border:1.5px solid var(--cs-trait);border-radius:8px;background:var(--cs-touche);color:var(--cs-encre);cursor:pointer;
+  box-shadow:0 2px 0 var(--cs-trait)}
+html.mc-console .cs-theme svg{width:17px;height:17px;fill:currentColor}
+html.mc-console .cs-theme:hover{color:var(--cs-orange-txt)}
+html:not(.mc-console) .cs-theme{display:none}
+
+/* ---------- Mode sombre (« écriture claire sur fond sombre ») ----------
+   Mêmes règles, autre palette : on ne redéfinit que les jetons, plus les
+   quelques couleurs écrites en dur pour du texte foncé sur panneau clair. */
+html.mc-console.cs-sombre{
+  --cs-fond:#151515; --cs-panneau:#202020; --cs-touche:#2b2b2b; --cs-encre:#ece9e2; --cs-noir:#0a0a0a; --cs-trait:#000; --cs-or:#e3a63a;
+  --cs-orange:#ff5a1f; --cs-orange-txt:#ff8a5c; --cs-led:#ff6a2e; --cs-ecran:#0b0b0b;
+  --cs-relief:inset 0 1px 0 rgba(255,255,255,.06),inset 0 -2px 0 rgba(0,0,0,.4),0 2px 0 rgba(0,0,0,.6),0 18px 30px rgba(0,0,0,.35);
+  --cs-touche-ombre:inset 0 1px 0 rgba(255,255,255,.08),0 3px 0 #000,0 4px 8px rgba(0,0,0,.4);
+  --mc-line:rgba(255,255,255,.12); --mc-line-2:rgba(255,255,255,.22);
+  --mc-text:#ece9e2; --mc-text-2:#c9c5bc; --mc-text-3:#a8a397; --mc-on-accent:#121212;
+  --c-bg2:#1b1b1b; --c-bg3:#262626; --c-border:rgba(255,255,255,.12); --c-border2:rgba(255,255,255,.22);
+  --c-text:#ece9e2; --c-muted:#c9c5bc; --c-muted2:#a8a397;
+  color-scheme:dark;
+}
+html.mc-console.cs-sombre body{background-image:radial-gradient(rgba(255,255,255,.05) 1px,transparent 1.2px)!important}
 
 /* Recherche qui monte dans l'en-tête */
 .cs-mini{display:none;flex:1;min-width:0;align-items:center;gap:10px;height:40px;padding:0 14px;border-radius:8px;background:#141414;
@@ -242,12 +291,12 @@ html.mc-console .cs-duo>.cs-lire,html.mc-console .cs-duo>.mc-ec-carte{margin:0!i
   html.mc-console .cs-duo>.cs-lire,html.mc-console .cs-duo>.mc-ec-carte{width:38px;height:38px}
 }
 .cs-lire.cs-lire-tete{width:auto;height:44px;padding:0 16px;margin:14px 0 0;font-size:13px;text-transform:uppercase;letter-spacing:.04em}
-.cs-en-lecture>.cs-lire,.cs-en-lecture .cs-lire{background:var(--cs-encre);color:var(--cs-led);box-shadow:0 3px 0 #000}
+.cs-en-lecture>.cs-lire,.cs-en-lecture .cs-lire{background:var(--cs-noir);color:var(--cs-led);box-shadow:0 3px 0 #000}
 html.mc-console .c-card.cs-en-lecture,html.mc-console a.cs-en-lecture{box-shadow:0 0 0 2px var(--cs-orange)!important}
 
 /* ---------- Barre de lecture unique (lot 2) ----------------------------- */
 .cs-barre{position:fixed;z-index:65;left:0;right:0;bottom:0;display:flex;align-items:center;gap:14px;padding:10px 20px;
-  background:var(--cs-panneau);color:var(--cs-encre);border-top:2px solid var(--cs-encre);box-shadow:0 -10px 30px rgba(0,0,0,.15);
+  background:var(--cs-panneau);color:var(--cs-encre);border-top:2px solid var(--cs-trait);box-shadow:0 -10px 30px rgba(0,0,0,.15);
   font:500 14px/1.3 var(--mc-font)}
 .cs-barre[hidden]{display:none}
 .cs-barre-img{width:48px;height:48px;object-fit:cover;flex:none;border-radius:6px;box-shadow:0 0 0 2px var(--cs-encre)}
@@ -280,14 +329,14 @@ html.cs-avec-barre .mc-toast{bottom:96px}
 html.cs-avec-barre .mc-apparence-bandeau{bottom:auto;top:70px}
 
 /* Vidéo YouTube flottante au-dessus de la barre : ≥ 200×200, jamais cachée */
-.cs-video{position:fixed;z-index:66;right:16px;bottom:84px;width:400px;background:#000;border:2px solid var(--cs-encre);
+.cs-video{position:fixed;z-index:66;right:16px;bottom:84px;width:400px;background:#000;border:2px solid var(--cs-trait);
   border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.35);overflow:hidden}
 .cs-video[hidden]{display:none}
 .cs-video-cadre{width:100%;aspect-ratio:16/9;min-height:225px}
 .cs-video-cadre>*{display:block;width:100%;height:100%;border:0}
 .cs-video.cs-reduite{width:204px}
 .cs-video.cs-reduite .cs-video-cadre{aspect-ratio:auto;height:200px;min-height:200px}
-.cs-video-haut{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:3px 4px 3px 10px;background:var(--cs-encre);
+.cs-video-haut{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:3px 4px 3px 10px;background:var(--cs-noir);
   color:#cfcbc2;font:700 10px var(--cs-mono);text-transform:uppercase;letter-spacing:.06em}
 .cs-video-taille{width:32px;height:28px;border:0;border-radius:6px;cursor:pointer;background:#2a2a2a;color:#f3f1ec;font:700 14px/1 var(--cs-mono)}
 .cs-video-taille:focus-visible{outline:3px solid var(--cs-orange)}
@@ -323,17 +372,17 @@ html.mc-console .ep-tous-cherche{background:var(--cs-touche)!important;color:var
 
 /* ---------- Étiquettes -------------------------------------------------- */
 html.mc-console .mc-indep{background:#2fbf71!important;color:#04190d!important;border-color:transparent!important}
-html.mc-console .badge-type,html.mc-console .badge-cat,html.mc-console .ep-new-badge{background:none!important;border:1.5px solid var(--cs-encre)!important;color:var(--cs-encre)!important}
+html.mc-console .badge-type,html.mc-console .badge-cat,html.mc-console .ep-new-badge{background:none!important;border:1.5px solid var(--cs-trait)!important;color:var(--cs-encre)!important}
 html.mc-console .badge-mc,html.mc-console .ep-num-badge{background:var(--cs-ecran)!important;color:var(--cs-led)!important;border:0!important}
 html.mc-console .breadcrumb a,html.mc-console .ep-breadcrumb a,html.mc-console .mc-legende a,html.mc-console .hero p a,
 html.mc-console .card p a,html.mc-console .mc-block p a,html.mc-console .mc-dujour-mention a,
 html.mc-console .hero-right-more a{color:var(--cs-orange-txt)!important}
-html.mc-console .stars{color:#8a5a00!important}
+html.mc-console .stars{color:var(--cs-or)!important}
 /* Textes posés en orange de la charte : orange foncé lisible (≥ 4,5:1) sur les panneaux clairs */
 html.mc-console .mcj-eyebrow,html.mc-console .mcj-titre a:hover,html.mc-console .mcj-s-t,html.mc-console .mcj-l>a:not(.mc-indep):hover,
 html.mc-console .mc-btn-secondary:hover,html.mc-console .mc-rang-n,html.mc-console .mch-lang-menu li[aria-selected="true"],
 html.mc-console .mys-sur,html.mc-console .mys-indice-cle,html.mc-console .mys-coup b,html.mc-console .ecl-emission{color:var(--cs-orange-txt)!important}
-html.mc-console .mc-toast{background:var(--cs-encre)!important;color:#f3f1ec!important}
+html.mc-console .mc-toast{background:var(--cs-noir)!important;color:#f3f1ec!important}
 
 /* ---------- Bandeau d'aperçu (visible seulement avec l'interrupteur) --- */
 .mc-apparence-bandeau{position:fixed;left:12px;bottom:12px;z-index:70;display:flex;gap:8px;align-items:center;
@@ -352,3 +401,9 @@ html.mc-console .mc-toast{background:var(--cs-encre)!important;color:#f3f1ec!imp
   html.mc-console .c-card{padding:6px}
 }
 @media (prefers-reduced-motion:reduce){html.mc-console .c-card:hover{transform:none}}
+/* Sombre : couleurs écrites en dur ailleurs (en-tête, auteur, étoiles Apple). */
+html.mc-console.cs-sombre .mch{background:rgba(21,21,21,.94)!important}
+html.mc-console.cs-sombre .mch-maj,html.mc-console.cs-sombre .card-author{color:var(--mc-text-3)!important}
+html.mc-console.cs-sombre .card-rating{color:#e3a63a!important}
+html.mc-console.cs-sombre .mys-paliers li.ouvert,html.mc-console.cs-sombre .mys-paliers li.ouvert *{color:#121212!important}
+html.mc-console.cs-sombre .card-mc-badge{color:#121212!important}

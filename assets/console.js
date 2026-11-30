@@ -89,6 +89,12 @@
     cote.appendChild(jour); if (oreille) cote.appendChild(oreille);
     if (notre) { notre.classList.add('cs-bande'); bande.appendChild(notre); haut.after(bande); }
     d.documentElement.classList.add('cs-accueil');
+    // Podcast du jour REVELE (jeu fini ou « découvrir sans jouer ») : il passe
+    // en pleine largeur sous le titre, au lieu d'etirer la colonne de gauche
+    // (541 px vides constates le 30/11). Verrouille : cote a cote.
+    function ouvert() { haut.classList.toggle('cs-jour-ouvert', !jour.querySelector('.mcj-ferme')); }
+    new MutationObserver(ouvert).observe(jour, { subtree: true, attributes: true, attributeFilter: ['class', 'hidden'] });
+    ouvert();
 
     // Mobile : après la 2e vignette (1re rangée). La grille est réécrite à chaque
     // recherche ou filtre : l'observateur remet les blocs en place.
@@ -179,7 +185,66 @@
     }).observe(d.body, { childList: true, subtree: true, characterData: true });
   }
 
-  function demarrer() { accueil(); plusSousImage(); enTete(); icones(); }
+  /* 4. Vignettes plus légères (retour des visiteurs, 30/11/2026 : « les images
+   * mettent du temps ») : les couvertures Apple (600 px) et YouTube (800 px)
+   * s'affichent vers 190 px. On demande 400 px (net en écran haute densité).
+   * Retour à l'adresse d'origine si la petite taille échoue. Couvertures
+   * d'en-tête des fiches et critiques : inchangées. */
+  function reduireUrl(u) {
+    if (/^https:\/\/is\d-ssl\.mzstatic\.com\//.test(u)) return u.replace(/\/(\d{3,4})x\1(bb|bf|sr|cc)?\.(jpg|jpeg|png|webp)$/, function (m, t, s, e) { return +t > 400 ? '/400x400' + (s || 'bb') + '.' + e : m; });
+    if (/^https:\/\/yt3\.(googleusercontent|ggpht)\.com\//.test(u)) return u.replace(/=s(\d{3,4})(-|$)/, function (m, t, f) { return +t > 400 ? '=s400' + f : m; });
+    return u;
+  }
+  function alleger(img) {
+    if (img.dataset.csLeger || img.closest('.fiche-header,.ep-header')) return;
+    img.dataset.csLeger = '1';
+    var o = img.getAttribute('src') || '', n = reduireUrl(o);
+    if (n === o) return;
+    img.addEventListener('error', function retour() { img.removeEventListener('error', retour); img.src = o; });
+    if (/\/\/yt3\./.test(n)) img.referrerPolicy = 'no-referrer';   // comme les fiches
+    img.src = n;
+  }
+  function vignettes() {
+    d.querySelectorAll('img').forEach(alleger);
+    new MutationObserver(function (ms) {
+      ms.forEach(function (m) {
+        m.addedNodes.forEach(function (n) {
+          if (n.nodeType !== 1) return;
+          if (n.tagName === 'IMG') alleger(n); else n.querySelectorAll('img').forEach(alleger);
+        });
+      });
+    }).observe(d.body, { childList: true, subtree: true });
+  }
+
+  /* 5. Mode sombre (demande des visiteurs, 30/11/2026) : bouton lune / soleil
+   * dans l'en-tête ; choix retenu dans localStorage « mc-theme ». La classe
+   * html.cs-sombre est posée AVANT l'affichage par le script de tête
+   * (charte.CONSOLE_BLOC) ; ici seulement le bouton. */
+  var LUNE = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>';
+  var SOLEIL = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>';
+  function theme() {
+    var actions = d.querySelector('.mch-actions'), burger = d.querySelector('.mch-burger');
+    if (!actions || d.querySelector('.cs-theme')) return;
+    var h = d.documentElement, b = d.createElement('button');
+    b.type = 'button'; b.className = 'cs-theme';
+    function maj() {
+      var s = h.classList.contains('cs-sombre');
+      b.innerHTML = s ? SOLEIL : LUNE;
+      b.setAttribute('aria-label', s ? 'Passer en mode clair' : 'Passer en mode sombre');
+      b.title = b.getAttribute('aria-label');
+      b.setAttribute('aria-pressed', s ? 'true' : 'false');
+    }
+    b.addEventListener('click', function () {
+      var s = h.classList.toggle('cs-sombre');
+      try { localStorage.setItem('mc-theme', s ? 'sombre' : 'clair'); } catch (e) {}
+      maj();
+      if (window.gtag) try { gtag('event', 'theme_choisir', { theme: s ? 'sombre' : 'clair' }); } catch (e) {}
+    });
+    maj();
+    if (burger) actions.insertBefore(b, burger); else actions.appendChild(b);
+  }
+
+  function demarrer() { accueil(); plusSousImage(); enTete(); icones(); vignettes(); theme(); }
   // Barre de lecture (lot 2) et index des émissions muettes : chargés avant
   // le reste pour que les ▶ les trouvent.
   var attente = 2;

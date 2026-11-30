@@ -178,7 +178,10 @@
     return fetch(url, { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); });
   }
   function texte(s) { return typeof s === 'string' ? s : ''; }
-  function depuisFiche(slug) {
+  // Tous les episodes lisibles d'une fiche, du plus recent au plus ancien
+  // (meme ordre de preference qu'avant : episodes recents, puis videos, puis
+  // a defaut l'API publique d'Apple).
+  function episodesFiche(slug) {
     // Fiche francaise, sinon catalogue international (data/content_intl, 23/11/2026).
     return jsonDe('/data/content/' + slug + '.json').catch(function () {
       return jsonDe('/data/content_intl/' + slug + '.json');
@@ -189,22 +192,46 @@
         return { id: cyrb(src), type: type, src: src, titre: texte(titre), emission: base.emission,
                  lien: base.lien, image: base.image, date: texte(date), duree: typeof duree === 'number' ? duree : null };
       }
+      var vus = {}, l = [];
+      function garder(x) { if (x && !vus[x.src]) { vus[x.src] = 1; l.push(x); } }
       var eps = (d.episodes_recents || []).slice().sort(function (a, b) { return (a.date || '') < (b.date || '') ? 1 : -1; });
-      for (var i = 0; i < eps.length; i++) {
-        if (/^https:\/\//.test(eps[i].audio || '')) return fait('audio', eps[i].audio, eps[i].titre, eps[i].date, eps[i].duree);
-        if (/^[\w-]{11}$/.test(eps[i].video || '')) return fait('youtube', eps[i].video, eps[i].titre, eps[i].date, null);
+      eps.forEach(function (e) {
+        if (/^https:\/\//.test(e.audio || '')) garder(fait('audio', e.audio, e.titre, e.date, e.duree));
+        else if (/^[\w-]{11}$/.test(e.video || '')) garder(fait('youtube', e.video, e.titre, e.date, null));
+      });
+      // Chaine YouTube : les 15 dernieres videos prolongent la liste.
+      if (l.every(function (x) { return x.type === 'youtube'; })) {
+        (d.videos || []).slice().sort(function (a, b) { return (a.date || '') < (b.date || '') ? 1 : -1; })
+          .forEach(function (v) {
+            if (/^[\w-]{11}$/.test(v.video || '')) garder(fait('youtube', v.video, v.titre, v.date, null));
+          });
       }
-      var vids = d.videos || [];
-      for (var j = 0; j < vids.length; j++) if (/^[\w-]{11}$/.test(vids[j].video || '')) return fait('youtube', vids[j].video, vids[j].titre, vids[j].date, null);
       var tid = ((d.platforms || {}).apple || {}).trackId;
-      if (!tid) return null;
+      if (l.length || !tid) return l;
       return jsonDe('https://itunes.apple.com/lookup?id=' + encodeURIComponent(tid) + '&country=fr&entity=podcastEpisode&limit=10').then(function (j) {
-        var r = (j.results || []).filter(function (x) { return x.wrapperType === 'podcastEpisode' && /^https:\/\//.test(x.episodeUrl || ''); })
-          .sort(function (a, b) { return (a.releaseDate || '') < (b.releaseDate || '') ? 1 : -1; })[0];
-        return r ? fait('audio', r.episodeUrl, r.trackName, (r.releaseDate || '').slice(0, 10),
-                        r.trackTimeMillis ? Math.round(r.trackTimeMillis / 1000) : null) : null;
+        (j.results || []).filter(function (x) { return x.wrapperType === 'podcastEpisode' && /^https:\/\//.test(x.episodeUrl || ''); })
+          .sort(function (a, b) { return (a.releaseDate || '') < (b.releaseDate || '') ? 1 : -1; })
+          .forEach(function (r) {
+            garder(fait('audio', r.episodeUrl, r.trackName, (r.releaseDate || '').slice(0, 10),
+                        r.trackTimeMillis ? Math.round(r.trackTimeMillis / 1000) : null));
+          });
+        return l;
       });
     });
+  }
+  function depuisFiche(slug) {
+    return episodesFiche(slug).then(function (l) { return l[0] || null; });
+  }
+  // Episode suivant DE LA MEME EMISSION (le precedent dans le temps), pour la
+  // barre de lecture quand l'ecoute a ete lancee par ▶ (retour de
+  // l'utilisateur, 30/11/2026). null : plus rien a lire pour cette emission.
+  function suiteEmission(item) {
+    var m = item && (item.lien || '').match(RE_FICHE);
+    if (!m) return Promise.resolve(null);
+    return episodesFiche(m[1]).then(function (l) {
+      var i = l.findIndex(function (x) { return x.src === item.src; });
+      return i >= 0 ? (l[i + 1] || null) : null;
+    }).catch(function () { return null; });
   }
   function depuisCritique(page) {
     cacheMC = cacheMC || jsonDe('/data/ecoute-mc.json');
@@ -297,6 +324,7 @@
     // Barre de lecture (apercu Console) : dernier episode lisible d'une fiche
     // ou de notre critique, meme resolution que le « + ».
     resoudre: function (slug, page) { return slug ? depuisFiche(slug) : depuisCritique(page); },
+    suiteEmission: suiteEmission,
     pastille: pastille,
     toast: toast,
     nomActif: nomActif
