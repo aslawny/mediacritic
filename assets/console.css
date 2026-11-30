@@ -200,6 +200,19 @@ html.mc-console .cs-bande .hero-socials a{width:32px;height:32px}
 html.cs-accueil .controls{max-width:1200px;padding-top:14px}
 @media (max-width:1000px){.cs-bande{flex-wrap:wrap}.cs-bande>p{flex-basis:100%;order:3}}
 @media (max-width:900px){.cs-haut{grid-template-columns:1fr}}
+/* Deux colonnes (30/11, remarque de l'utilisateur) : le bloc titre + chiffres
+   s'etirait a la hauteur du podcast du jour + L'Oreille et laissait ~190 px
+   vides sous les chiffres. L'Oreille passe sous les chiffres ; le podcast du
+   jour occupe toute la hauteur a droite. CSS seul : le DOM (et donc le
+   placement mobile de console.js) ne change pas. */
+@media (min-width:901px){
+  .cs-haut{grid-template-areas:"gauche jour" "oreille jour";grid-template-rows:auto 1fr;align-items:stretch}
+  .cs-haut>.hero-left{grid-area:gauche}
+  .cs-haut>.cs-cote{display:contents}
+  .cs-haut .mcj-zone{grid-area:jour}
+  .cs-haut .mys-appel-zone{grid-area:oreille;align-self:start}
+  .cs-haut .mys-appel{margin:0!important}
+}
 
 /* Recherche qui monte dans l'en-tête */
 .cs-mini{display:none;flex:1;min-width:0;align-items:center;gap:10px;height:40px;padding:0 14px;border-radius:8px;background:#141414;
