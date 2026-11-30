@@ -42,7 +42,7 @@
     bouton.setAttribute('aria-haspopup', 'listbox'); bouton.setAttribute('aria-expanded', 'false');
     bouton.setAttribute('aria-label', langue === 'en' ? 'Language: English' : 'Langue : Français');
     bouton.innerHTML = '<img src="' + actuelle.drapeau + '" alt="" width="20" height="14" />' +
-      '<span class="mch-lang-nom">' + actuelle.nom + '</span><span aria-hidden="true">▾</span>';
+      '<span class="mch-lang-nom">' + langue.toUpperCase() + '</span><span aria-hidden="true">▾</span>';
     var liste = document.createElement('ul');
     liste.className = 'mch-lang-menu'; liste.setAttribute('role', 'listbox'); liste.hidden = true;
     liste.setAttribute('aria-label', langue === 'en' ? 'Choose the language' : 'Choisir la langue');

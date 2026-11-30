@@ -410,3 +410,35 @@ html.mc-console.cs-sombre .mys-paliers li.ouvert,html.mc-console.cs-sombre .mys-
 html.mc-console.cs-sombre .card-mc-badge{color:#121212!important}
 /* Podium du palmarès : ▶ et + dans la carte, centrés sous le verdict (30/11). */
 html.mc-console .cs-duo-podium{display:flex!important;flex-direction:row!important;justify-content:center;gap:8px;margin-top:12px}
+/* ---------- En-tête (30/11) : langue en 2 lettres, menu replié plus tôt ----
+   « Partager » chevauchait le sélecteur de langue entre 1040 et ~1290 px
+   (liens en capitales monospace, plus larges qu'en Inter). La Console replie
+   les liens dans ☰ jusqu'à 1299 px, avec les mêmes règles que mc.css < 1040. */
+html.mc-console .mch-lang-nom{display:inline!important;font:700 12px/1 var(--cs-mono);letter-spacing:.04em}
+html.mc-console .mch-lang-btn{gap:6px}
+@media (min-width:1040px) and (max-width:1299px){
+  html.mc-console .mch-in{gap:8px}
+  html.mc-console .mch-burger{display:grid}
+  html.mc-console .mch-actions{margin-left:auto}
+  html.mc-console .mch-links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;
+    gap:2px;padding:8px 16px 16px;background:var(--mc-bg);border-bottom:1px solid var(--mc-line);z-index:510;
+    box-shadow:0 24px 48px rgba(0,0,0,.25);max-height:calc(100vh - 64px);overflow-y:auto}
+  html.mc-console .mch.open .mch-links{display:flex}
+  html.mc-console .mch-links a{font-size:14px!important;padding:12px;min-height:44px;display:flex;align-items:center}
+  html.mc-console .mch-extra{display:flex;flex-direction:column;gap:2px;border-top:1px solid var(--mc-line);margin-top:6px;padding-top:6px}
+  html.mc-console #mc-partage-slot{margin:6px 0 0}
+  html.mc-console .mch .mc-part{width:100%;display:flex;flex-direction:column}
+  html.mc-console .mch .mc-part-btn{width:100%;justify-content:flex-start;height:44px}
+  html.mc-console .mch .mc-part-menu{position:static;left:auto;right:auto;min-width:0;padding:4px 0 0;border:0!important;background:none!important;box-shadow:none!important}
+}
+/* ---------- Barre de lecture repliée (30/11) : fine bande titre + lecture -- */
+html.mc-console .cs-b-replier{flex:none}
+.cs-barre.cs-barre-mini{padding:6px 14px;gap:10px;flex-wrap:nowrap!important}
+.cs-barre.cs-barre-mini .cs-barre-img,.cs-barre.cs-barre-mini .cs-barre-sous,.cs-barre.cs-barre-mini .cs-barre-temps,
+.cs-barre.cs-barre-mini .cs-b-vit,.cs-barre.cs-barre-mini .cs-b-liste,.cs-barre.cs-barre-mini .cs-b-prec,
+.cs-barre.cs-barre-mini .cs-b-moins,.cs-barre.cs-barre-mini .cs-b-plus,.cs-barre.cs-barre-mini .cs-b-suiv{display:none!important}
+.cs-barre.cs-barre-mini .cs-barre-txt{flex:1;min-width:0}
+.cs-barre.cs-barre-mini .cs-barre-cmd{order:-1}
+html.cs-avec-barre.cs-barre-reduite body{padding-bottom:56px!important}
+html.cs-avec-barre.cs-barre-reduite .mc-toast{bottom:66px}
+html.cs-barre-reduite .cs-video{bottom:56px}

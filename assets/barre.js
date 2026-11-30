@@ -264,7 +264,22 @@
     q.liste.appendChild(el('span', 'cs-b-liste-txt', 'Ma liste'));
     q.n = el('span', 'cs-n-liste', '0'); q.liste.appendChild(q.n);
     q.msg = el('span', 'cs-barre-msg'); q.msg.setAttribute('role', 'status');
-    [q.img, txt, cmd, temps, q.vit, q.liste, q.msg].forEach(function (n) { barre.appendChild(n); });
+    // Barre repliable (30/11/2026, demande de l'utilisateur) : une fine bande
+    // (titre + lecture/pause) ; choix retenu d'une page à l'autre.
+    q.replier = bouton('cs-b-replier', '▾', 'Réduire la barre de lecture');
+    [q.img, txt, cmd, temps, q.vit, q.liste, q.replier, q.msg].forEach(function (n) { barre.appendChild(n); });
+    function replier(r, garder) {
+      barre.classList.toggle('cs-barre-mini', r);
+      d.documentElement.classList.toggle('cs-barre-reduite', r);
+      q.replier.textContent = r ? '▴' : '▾';
+      q.replier.setAttribute('aria-label', r ? 'Agrandir la barre de lecture' : 'Réduire la barre de lecture');
+      q.replier.title = q.replier.getAttribute('aria-label');
+      q.replier.setAttribute('aria-expanded', r ? 'false' : 'true');
+      if (garder) try { localStorage.setItem('mc-barre-reduite', r ? '1' : '0'); } catch (e) {}
+    }
+    var prefB = null; try { prefB = localStorage.getItem('mc-barre-reduite'); } catch (e) {}
+    replier(prefB === '1', false);
+    q.replier.addEventListener('click', function () { replier(!barre.classList.contains('cs-barre-mini'), true); });
 
     video = el('div', 'cs-video'); video.hidden = true;
     var cadre = el('div', 'cs-video-cadre'); var cible = el('div'); cible.id = 'cs-yt'; cadre.appendChild(cible);
