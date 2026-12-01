@@ -227,6 +227,7 @@ def pied():
         '<li><a href="/comparer.html">Comparateur</a></li>',
         '<li><a href="/qui-sommes-nous.html">L&#39;équipe</a></li>',
         '<li><a href="/contact.html">Contact</a></li>',
+        '<li><a href="/contact.html#proposer">Proposer une émission</a></li>',  # 30/11/2026
         '<li><a href="/mentions-legales.html">Mentions légales</a></li>',
         '</ul></div>',
         '<div><p class="mcf-t">Catégories</p><ul>', cats, '</ul></div>',
