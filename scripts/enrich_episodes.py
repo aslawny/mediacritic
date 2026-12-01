@@ -39,6 +39,10 @@ import urllib.request
 import zlib
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import date, datetime, timedelta
+import sys as _sys
+from pathlib import Path as _Path
+_sys.path.insert(0, str(_Path(__file__).parent))
+from entites import noms  # noqa: E402  « Aussi chez » (01/12/2026)
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 
@@ -64,6 +68,9 @@ INTERVALLE_DORMANT = 90   # rien depuis plus d'un an
 # fois, quel que soit son intervalle (21/11/2026 : adresse audio et video des
 # episodes, pour le lecteur du site). Changer la date = nouvelle passe complete.
 FORMAT_DEPUIS = "2026-11-22"     # 22/11 : + 15 dernieres videos des chaines
+# 01/12/2026 : + noms des descriptions (« Aussi chez »). Volontairement SANS
+# nouvelle passe complete : ils arrivent au rythme normal des relectures
+# (2 semaines pour les emissions actives), sans retarder les autres.
 
 
 def _texte(x):
@@ -128,6 +135,12 @@ def episodes_podcast(feed_url):
                 dt = None
         if titre:
             ep = {"titre": titre, "date": dt.date().isoformat() if dt else None}
+            # « Aussi chez » (01/12/2026) : seulement les NOMS cites dans la
+            # description (invites, oeuvres, sujets), pas le texte entier.
+            de = re.search(r"<(itunes:summary|description)>(.*?)</\1>", it, re.S)
+            n = noms(_texte(de.group(2))[:1500]) if de else []
+            if n:
+                ep["noms"] = n
             # Lecteur du site (21/11/2026) : fichier audio PUBLIE par le
             # podcasteur dans son flux (jamais copie chez nous) + duree.
             enc = re.search(r"<enclosure\b[^>]*\burl=[\"']([^\"']+)[\"'][^>]*>", it)
@@ -176,6 +189,10 @@ def episodes_youtube(channel_id):
                 dt = None
         if titre:
             ep = {"titre": titre, "date": dt.date().isoformat() if dt else None}
+            de = re.search(r"<media:description>(.*?)</media:description>", e, re.S)
+            n = noms(_texte(de.group(1))[:1500]) if de else []
+            if n:
+                ep["noms"] = n
             if v:
                 ep["video"] = v.group(1)     # lecteur officiel YouTube (lecteur du site)
             eps.append(ep)

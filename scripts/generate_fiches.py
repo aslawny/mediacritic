@@ -20,6 +20,7 @@ from independance import INFOBULLE as INDEP_INFOBULLE, est_independant, libelle 
 from urllib.parse import quote
 import ecoute  # noqa: E402  lecteur du site (boutons Ecouter / + Ma liste)
 import rangs  # noqa: E402  bulletin du createur (encart « N° x », image de partage)
+import liens_episodes  # noqa: E402  « Aussi chez » sous les episodes (01/12/2026)
 from desirs import section as desirs_section  # noqa: E402  categorie « Désirs & intimité »
 import fusion  # noqa: E402  fusion fiche + critique (pilote du 30/11/2026)
 
@@ -215,6 +216,7 @@ footer a:hover{color:var(--c-orange)}
 .ep-list{list-style:none;margin-top:12px;display:flex;flex-direction:column;gap:8px}
 .ep-list li{display:flex;gap:12px;align-items:baseline;font-size:.88rem;color:var(--c-muted2);padding-bottom:8px;border-bottom:1px solid var(--c-border)}
 .ep-list li:last-child{border-bottom:0;padding-bottom:0}
+.ep-list li{flex-wrap:wrap}.ep-aussi{flex:1 0 100%;order:9;display:block;font-size:.78rem;color:var(--c-muted2);margin-top:2px}.ep-aussi a{color:var(--c-orange);font-weight:600;text-decoration:none}.ep-aussi a:hover{text-decoration:underline}
 .ep-date{flex:0 0 84px;font-size:.75rem;color:var(--c-muted);font-variant-numeric:tabular-nums}
 /* Avis publics : extraits reels cites, jamais de texte redige ni de
    repartition de notes (voir bloc_avis) */
@@ -590,6 +592,17 @@ def bloc_criteres(review):
     return '<div class="crit-bloc">%s</div>' % "".join(out)
 
 
+def ligne_aussi(slug, e):
+    """« Teddy Riner » aussi chez : A · B · C (01/12/2026). Chaque lien est
+    prouve par un episode reel de l'autre emission (titre en infobulle)."""
+    r = liens_episodes.lien(slug, e)
+    if not r:
+        return ""
+    nom, autres = r
+    liens = " · ".join('<a href="%s.html" title="%s">%s</a>' % (h(s), h(t), h(tit)) for s, tit, t, _ in autres)
+    return '<span class="ep-aussi">« %s » aussi chez : %s</span>' % (h(nom), liens)
+
+
 def bloc_episodes(data):
     """Derniers episodes, frequence et derniere activite. Rien n'est affiche
     si la donnee manque : certains flux ne l'exposent pas."""
@@ -623,8 +636,9 @@ def bloc_episodes(data):
         el = ecoute.element(e, data.get("title"), f"/fiches/{data.get('slug')}.html", data.get("image"))
         if el:
             lisibles.append(el)
-        lignes += ('<li><span class="ep-date">%s</span><span class="ep-titre">%s</span>%s</li>'
-                   % (h(e.get("date") or ""), h(e.get("titre") or ""), ecoute.boutons(el) if el else ""))
+        lignes += ('<li><span class="ep-date">%s</span><span class="ep-titre">%s</span>%s%s</li>'
+                   % (h(e.get("date") or ""), h(e.get("titre") or ""), ecoute.boutons(el) if el else "",
+                      ligne_aussi(data.get("slug"), e)))
     liste = '<ul class="ep-list">%s</ul>' % lignes if lignes else ""
     intro = '<p>%s.</p>' % h(" — ".join(meta)) if meta else ""
     lecteur = ecoute.donnees(lisibles) + tous + (ecoute.SCRIPT if (lisibles or tous) else "")
@@ -1528,6 +1542,7 @@ def main():
     # Le bloc « similaires » a besoin de TOUT le corpus : impossible de rendre
     # une fiche avant d'avoir lu les autres. D'ou ces deux passes.
     construire_index(all_data)
+    liens_episodes.construire(all_data)   # « Aussi chez » : index des noms communs
     # Descriptions d'editeur partagees par plusieurs fiches (voir render_fiche).
     _vues = {}
     for _d in all_data:

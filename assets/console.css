@@ -466,3 +466,5 @@ html.mc-console .mc-crit-ecoute .mc-ec{margin:0!important}
 html.mc-console .cs-b-video{flex:none;font:700 11px var(--cs-mono);text-transform:uppercase;padding:0 10px}
 .cs-barre.cs-barre-mini .cs-b-video:not([hidden]){display:inline-flex!important}
 .cs-b-video[hidden]{display:none!important}
+html.mc-console .ep-aussi{font:600 11px/1.5 var(--cs-mono)!important;color:var(--mc-text-3)!important;text-transform:none}html.mc-console .ep-aussi a{color:var(--cs-orange-txt)!important}
+html.mc-console .ep-list li{flex-wrap:wrap!important}html.mc-console .ep-list li .ep-aussi{flex:1 0 100%!important;order:9;margin-top:4px}

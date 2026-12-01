@@ -135,6 +135,7 @@
   "podcast": "podcast"
  },
  "regles": [
+    ["^« (.+) » aussi chez :$", "“$1” also on:"],
   [
    "^(Podcast|Chaîne YouTube|Site culturel|Émission radio|Émission) · (.+)$",
    "{tr:1} · {liste:2}"
