@@ -206,7 +206,8 @@
    * Retour à l'adresse d'origine si la petite taille échoue. Couvertures
    * d'en-tête des fiches et critiques : inchangées. */
   function reduireUrl(u) {
-    if (/^https:\/\/is\d-ssl\.mzstatic\.com\//.test(u)) return u.replace(/\/(\d{3,4})x\1(bb|bf|sr|cc)?\.(jpg|jpeg|png|webp)$/, function (m, t, s, e) { return +t > 400 ? '/400x400' + (s || 'bb') + '.' + e : m; });
+    // Apple : 400 px au plus, en WebP (3 fois plus léger que le JPEG, 01/12/2026).
+    if (/^https:\/\/is\d-ssl\.mzstatic\.com\//.test(u)) return u.replace(/\/(\d{2,4})x\1(bb|bf|sr|cc)?\.(jpg|jpeg|png|webp)$/, function (m, t, s) { var n = Math.min(+t, 400); return '/' + n + 'x' + n + (s || 'bb') + '.webp'; });
     if (/^https:\/\/yt3\.(googleusercontent|ggpht)\.com\//.test(u)) return u.replace(/=s(\d{3,4})(-|$)/, function (m, t, f) { return +t > 400 ? '=s400' + f : m; });
     return u;
   }

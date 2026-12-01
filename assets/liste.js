@@ -330,3 +330,11 @@
     nomActif: nomActif
   };
 })();
+
+/* Réserve d'images du navigateur (sw.js, 01/12/2026) : vignettes et fichiers
+ * fixes servis sans réseau dès la 2e vue. Jamais les pages. */
+(function () {
+  if (!('serviceWorker' in navigator)) return;
+  if (location.protocol !== 'https:' && location.hostname !== 'localhost') return;
+  try { navigator.serviceWorker.register('/sw.js').catch(function () {}); } catch (e) {}
+})();
