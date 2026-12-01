@@ -62,25 +62,29 @@
   "derniere_activite": "2026-11-04",
   "frequence_jours": 23,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-01",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mosthelpful",
+    "releve": "2026-12-01",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "Kitashino",
+        "titre": "Un super podcast mangas!!",
+        "texte": "Animé par deux passionnés, YPDLM, pour les intimes, est un podcast qui permet de découvrir le 1er chapitre d’un titre. Super concept qui permet d’en apprendre beaucoup sur l’auteur, son style, ses influences… Accompagnés souvent d’invités, Seb et Val nous délivre dans la bonne hu…"
+      },
+      {
+        "note": 5,
+        "auteur": "Bat-Naru-FanGirl",
+        "titre": "Podcast manga qu’on aiiiime",
+        "texte": "On aime écouter Seb & Val, qui, parfois ensemble, parfois ensemble avec des invités, parfois seul(s) avec un invité 😂décryptent, décortiquent et analysent le premier chapitre d’un manga (plutôt récent), ou reviennent sur des mangas plus « anciens » qu’on a oubliés au fond du gren…"
+      },
+      {
+        "note": 5,
+        "auteur": "Pavaiis",
+        "titre": "Accessible, passionnant et sans prétention !",
+        "texte": "J’ai découvert ce podcast grâce à High Kick dans ton podcast (que je recommande au passage) et c'est une très belle surprise. Bien que je connaisse mal l’univers du manga, les épisodes que j'ai écoutés sont intéressants et instructifs.…"
+      }
     ]
   }
 }

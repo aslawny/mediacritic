@@ -61,25 +61,29 @@
   "derniere_activite": "2025-07-21",
   "frequence_jours": 7,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-01",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mosthelpful",
+    "releve": "2026-12-01",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "loloakira",
+        "titre": "Une bonne découverte",
+        "texte": "Ça fait quelques temps que je cherchais du contenu sur le traitement de la data étant moi même dans la tech et je suis très content d’être tombé ici.…"
+      },
+      {
+        "note": 5,
+        "auteur": "Fefou",
+        "titre": "Pour tous les tech leaders qui voudraient voir plus de data dans leur entreprise",
+        "texte": "Ce podcast trouver parfaitement l’équilibre entre contenu actionnable, précis, avec des exemples et plaisir d’écoute. Sans doute grâce à la maitrise des enjeux business du host et à la qualité de ses interlocuteurs. Bonne longueur.…"
+      },
+      {
+        "note": 5,
+        "auteur": "Stéphaane Laanglt",
+        "titre": "Excellent podcast",
+        "texte": "J’ai beaucoup aimé le dernier épisode « Ritavan, expert en data et auteur du livre Data Impact est l’invité de l’épisode 86 du podcast Data Driven 101 ».…"
+      }
     ]
   }
 }

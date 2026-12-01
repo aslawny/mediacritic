@@ -61,25 +61,29 @@
   "derniere_activite": "2020-03-30",
   "frequence_jours": 25,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-01",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mosthelpful",
+    "releve": "2026-12-01",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "mora003",
+        "titre": "Excellent!!!",
+        "texte": "Merci!!! Vous êtes géniaux!!! J’habite dans l’Uruguay, où il n’y a rien qui se passe, alors je renvoie vos podcast à tous les copains qui comprennent le français, question de se redonner la pèche.…"
+      },
+      {
+        "note": 5,
+        "auteur": "Poney 45770",
+        "titre": "Merci!!",
+        "texte": "J’Adore vos émissions sur la Chine et les terres rares et les autres aussi 😁 (« salut le turfu » aussi est une tuerie) Résolution 2019, m abonner au magazine! 6,90€ pour un numéro, et même pas 25€ pour les 4 numéros. 👌 Merci à vous !!"
+      },
+      {
+        "note": 5,
+        "auteur": "Cosette S.",
+        "titre": "Génial !",
+        "texte": "Tous vos podcasts sont tops et s’écoutent sans fin... Merci ! :)"
+      }
     ]
   }
 }

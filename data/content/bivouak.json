@@ -62,25 +62,23 @@
   "derniere_activite": "2026-11-02",
   "frequence_jours": 27,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-01",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mosthelpful",
+    "releve": "2026-12-01",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "CabraStudio",
+        "titre": "! Le bon format !",
+        "texte": "Je viens d’écouter l’épisode sur le tour d’Europe… je vous confirme que le format podcast est vraiment génial pour ce que vous faites. C’est tellement top de vous écouter en terminant l’aménagement de notre van… alors banKo 😀👍"
+      },
+      {
+        "note": 5,
+        "auteur": "La duchesse de Santiago",
+        "titre": "Longue vie à Bivouak!",
+        "texte": "J’ai super hâte de vous écouter via ce nouveau format!!!! À bientôt. Elodie"
+      }
     ]
   }
 }

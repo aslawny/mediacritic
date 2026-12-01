@@ -61,25 +61,29 @@
   "derniere_activite": "2026-11-22",
   "frequence_jours": 7,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-01",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mosthelpful",
+    "releve": "2026-12-01",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "Akuna_life",
+        "titre": "De l’or en barre",
+        "texte": "L'Instant Swimrun a vraiment mis le paquet pour se tailler une place de choix dans le paysage du swimrun francophone. Lorsque vous avez Matthieu Poullain, Champion du monde 2024, et Vincent, un habitué du Top 5 mondial, qui vous délivrent leurs conseils, vous pouvez être sûr que…"
+      },
+      {
+        "note": 5,
+        "auteur": "Côme D.",
+        "titre": "Super Podcast !",
+        "texte": "Chaque écoute des épisodes de ce podcast sur le swimrun est vraiment un super moment ! Le choix des intervenants est toujours pertinent, et leur sincérité rend chaque épisode captivant. Super état d’esprit de Matthieu et Vincent avec leur bonne humeur qui est contagieuse.…"
+      },
+      {
+        "note": 5,
+        "auteur": "Yoann PÉRIGNON",
+        "titre": "Excellent Podcast",
+        "texte": "Podcast tout nouveau, avec comme hôtes 2 experts dans leur domaine. Super intéressant pour ceux qui souhaiteraient découvrir la discipline du swimrun ou alors les experts qui ont déjà plus d’expérience. Hâte d’écouter la suite !"
+      }
     ]
   }
 }

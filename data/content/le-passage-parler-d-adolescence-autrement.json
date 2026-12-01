@@ -63,25 +63,29 @@
   "derniere_activite": "2026-11-18",
   "frequence_jours": 14,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-01",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mosthelpful",
+    "releve": "2026-12-01",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "Laloulio",
+        "titre": "Sans gluten",
+        "texte": "Moi c’est ce qui m’arrive actuellement (11 ans), j’ai fait une crise tellement forte l’année dernière qu’on a appelé le 15. Et encore merci 👍🏼"
+      },
+      {
+        "note": 5,
+        "auteur": "Alexnutnut",
+        "titre": "Merci et bravo",
+        "texte": "Merci pour ces épisodes tout en douceur qui nous aident à voir un peu plus clair sur comment accompagner au mieux le passage 🙏"
+      },
+      {
+        "note": 5,
+        "auteur": "mora003",
+        "titre": "Super podcast!",
+        "texte": "Merci de nous aider avec les relations ado-parent. L’épisode sur les compétences psicosociales m’a donné des bonnes pistes.🙏"
+      }
     ]
   }
 }
