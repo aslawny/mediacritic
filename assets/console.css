@@ -461,3 +461,8 @@ html.mc-console details.mc-officielle summary{font:700 12px var(--cs-mono);text-
 html.mc-console .mc-critique p{margin:0 0 12px!important}html.mc-console .mc-critique .trait-list li p,html.mc-console .mc-critique .highlight-box p{margin:4px 0 0!important}
 html.mc-console .mc-crit-ecoute .mc-ec{flex-wrap:wrap!important;max-width:100%;gap:8px}html.mc-console .mc-crit-ecoute{min-width:0}
 html.mc-console .mc-crit-ecoute .mc-ec{margin:0!important}
+/* Vidéo masquée (01/12) : invisible et en pause ; « Vidéo » dans la barre la rétablit. */
+.cs-video.cs-masquee{visibility:hidden!important;pointer-events:none!important}
+html.mc-console .cs-b-video{flex:none;font:700 11px var(--cs-mono);text-transform:uppercase;padding:0 10px}
+.cs-barre.cs-barre-mini .cs-b-video:not([hidden]){display:inline-flex!important}
+.cs-b-video[hidden]{display:none!important}

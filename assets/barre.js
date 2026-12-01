@@ -86,11 +86,23 @@
   function lecture() {
     if (!courant) return;
     if (canal) try { canal.postMessage({ joue: 1 }); } catch (e) {}
-    if (estVideo()) { if (yt && ytPret) yt.playVideo(); return; }
+    if (estVideo()) { if (masquee()) masquer(false); if (yt && ytPret) yt.playVideo(); return; }
     var p = audio.play();
     if (p && p.catch) p.catch(function () { majBouton(); });
   }
   function pause() { if (estVideo()) { if (yt && ytPret) yt.pauseVideo(); } else audio.pause(); etat(false); }
+  // Vidéo masquée (01/12/2026, demande de l'utilisateur) : la fenêtre disparaît
+  // entièrement, et la lecture se met en PAUSE — les conditions du lecteur
+  // YouTube interdisent de jouer une vidéo invisible. Bouton « Vidéo » dans la
+  // barre pour la rétablir ; état retenu d'une page à l'autre.
+  function masquee() { return !!video && video.classList.contains('cs-masquee'); }
+  function masquer(m) {
+    if (!video) return;
+    video.classList.toggle('cs-masquee', m);
+    try { localStorage.setItem('mc-video-masquee', m ? '1' : '0'); } catch (e) {}
+    if (m && estVideo() && enLecture()) pause();
+    if (q.video) q.video.hidden = !(m && estVideo());
+  }
   function aller(s) {
     s = Math.max(0, Math.min(s, duree() || s));
     if (estVideo()) { if (yt && ytPret) yt.seekTo(s, true); } else audio.currentTime = s;
@@ -145,6 +157,8 @@
       audio.pause(); audio.removeAttribute('src'); audio.load();
       if (!YT_OK) { q.msg.textContent = 'Vidéo : ouvre « Ma liste » pour la regarder.'; return; }
       video.hidden = false; d.documentElement.classList.add('cs-avec-video');
+      var pm = null; try { pm = localStorage.getItem('mc-video-masquee'); } catch (e) {}
+      masquer(jouer ? false : pm === '1');
       chargerYouTube(function () {
         if (yt && ytPret) {
           if (jouer) yt.loadVideoById({ videoId: item.src, startSeconds: depart });
@@ -164,6 +178,7 @@
     } else {
       if (yt && ytPret) yt.pauseVideo();
       video.hidden = true; d.documentElement.classList.remove('cs-avec-video');
+      video.classList.remove('cs-masquee'); if (q.video) q.video.hidden = true;
       audio.src = item.src; audio.preload = 'metadata';
       audio.playbackRate = l.vitesse || 1;
       var poser = function () { try { if (depart) audio.currentTime = depart; } catch (e) {} audio.removeEventListener('loadedmetadata', poser); majTemps(); };
@@ -267,7 +282,9 @@
     // Barre repliable (30/11/2026, demande de l'utilisateur) : une fine bande
     // (titre + lecture/pause) ; choix retenu d'une page à l'autre.
     q.replier = bouton('cs-b-replier', '▾', 'Réduire la barre de lecture');
-    [q.img, txt, cmd, temps, q.vit, q.liste, q.replier, q.msg].forEach(function (n) { barre.appendChild(n); });
+    q.video = bouton('cs-b-video', 'Vidéo', 'Afficher la vidéo et reprendre la lecture'); q.video.hidden = true;
+    q.video.addEventListener('click', function () { masquer(false); lecture(); });
+    [q.img, txt, cmd, q.video, temps, q.vit, q.liste, q.replier, q.msg].forEach(function (n) { barre.appendChild(n); });
     function replier(r, garder) {
       barre.classList.toggle('cs-barre-mini', r);
       d.documentElement.classList.toggle('cs-barre-reduite', r);
@@ -283,17 +300,10 @@
 
     video = el('div', 'cs-video'); video.hidden = true;
     var cadre = el('div', 'cs-video-cadre'); var cible = el('div'); cible.id = 'cs-yt'; cadre.appendChild(cible);
-    var taille = bouton('cs-video-taille', '▾', 'Réduire la vidéo');
-    // Taille retenue d'une page à l'autre ; réduite par défaut sur téléphone.
-    function reduire(r, garder) {
-      video.classList.toggle('cs-reduite', r);
-      taille.textContent = r ? '▴' : '▾';
-      taille.setAttribute('aria-label', r ? 'Agrandir la vidéo' : 'Réduire la vidéo'); taille.title = taille.getAttribute('aria-label');
-      if (garder) try { localStorage.setItem('mc-video-reduite', r ? '1' : '0'); } catch (e) {}
-    }
-    var pref = null; try { pref = localStorage.getItem('mc-video-reduite'); } catch (e) {}
-    reduire(pref ? pref === '1' : matchMedia('(max-width:760px)').matches, false);
-    taille.addEventListener('click', function () { reduire(!video.classList.contains('cs-reduite'), true); });
+    var taille = bouton('cs-video-taille', '▾', 'Masquer la vidéo (la lecture se met en pause)');
+    // Petite taille automatique sur téléphone ; le bouton masque la vidéo (01/12).
+    video.classList.toggle('cs-reduite', matchMedia('(max-width:760px)').matches);
+    taille.addEventListener('click', function () { masquer(true); });
     // Bandeau au-dessus de la vidéo : rien ne recouvre le lecteur YouTube.
     var haut = el('div', 'cs-video-haut'); haut.appendChild(el('span', '', 'Vidéo · YouTube')); haut.appendChild(taille);
     video.appendChild(haut); video.appendChild(cadre);
