@@ -125,6 +125,17 @@
     }
   }
 
+  // Loupe de l'en-tête : sur une page qui a déjà un champ de recherche, on y va
+  // au lieu de recharger l'annuaire.
+  function loupe() {
+    var a = d.querySelector('.mch-actions a.mch-ic'), champ = d.getElementById('search-input');
+    if (!a || !champ) return;
+    a.addEventListener('click', function (e) {
+      if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+      e.preventDefault(); champ.scrollIntoView({ block: 'center', behavior: 'instant' }); champ.focus({ preventScroll: true });
+    });
+  }
+
   /* 3. Icônes (décision de l'utilisateur, 30/11/2026) : la Console n'affiche
    * plus les icônes décoratives. Restent : réseaux sociaux, plateformes,
    * drapeaux, logo (images/SVG, non touchés), étoiles Apple, et les commandes
@@ -229,7 +240,7 @@
 
   // Sans attendre le réseau : disposition, « + », icônes, vignettes, thème.
   function quandPret(f) { if (d.readyState === 'loading') d.addEventListener('DOMContentLoaded', f); else f(); }
-  quandPret(function () { theme(); accueil(); plusSousImage(); vignettes();
+  quandPret(function () { theme(); loupe(); accueil(); plusSousImage(); vignettes();
     // En anglais, les clés de traduction portent les icônes : traduire d'abord.
     var h = d.documentElement;
     if (!h.classList.contains('mc-i18n')) { icones(); return; }

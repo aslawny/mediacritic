@@ -474,14 +474,18 @@ html.mc-console .ep-aussi{font:600 11px/1.5 var(--cs-mono)!important;color:var(-
 html.mc-console .ep-list li{flex-wrap:wrap!important}html.mc-console .ep-list li .ep-aussi{flex:1 0 100%!important;order:9;margin-top:4px}
 
 /* Téléphone étroit (02/12/2026) : le bouton menu ☰ sortait de l'écran (419 px
-   pour 375). La loupe laisse sa place : « Annuaire » est en tête du menu. */
+   pour 375). Tout reste visible, la loupe comprise (demande de l'utilisateur :
+   la recherche est TOUJOURS visible sur mobile) : on resserre, on ne masque pas. */
 html.mc-console .mch-lang{min-width:75px}
 @media (max-width:430px){
   html.mc-console .mch-in{padding:0 12px;gap:6px}
   html.mc-console .mch-actions{gap:5px}
-  html.mc-console .mch-actions .mch-ic{display:none}
+  html.mc-console .mch-logo{gap:6px}
+  html.mc-console .mch-logo span{font-size:14px}
+  html.mc-console .mch-maj{font-size:10px}
   html.mc-console .mch-lang{min-width:0}
   html.mc-console .mch-lang-btn{padding:0 7px;gap:5px}
   html.mc-console .mch-lang-btn>span[aria-hidden]{display:none}
 }
-@media (max-width:350px){html.mc-console .mch-maj{display:none}}
+@media (max-width:370px){html.mc-console .mch-lang-nom{display:none!important}}
+@media (max-width:350px){html.mc-console .mch-maj,html.mc-console .mch-logo span{display:none}}
