@@ -2,7 +2,8 @@
 # -*- coding: utf-8 -*-
 """
 Catalogue international (decision de l'utilisateur, 23/11/2026) : podcasts
-en anglais, espagnol, allemand, italien et portugais, plafond 10 000.
+en anglais, espagnol, allemand, italien et portugais. Sans plafond depuis le
+02/12/2026 (decision de l'utilisateur ; 10 000 avant).
 
 ISOLE du catalogue francophone : donnees dans data/content_intl/ (jamais
 data/content/), catalogue data/catalog-intl.json (generate_fiches_intl.py).
@@ -14,9 +15,16 @@ lus en rotation. Un contenu n'entre que si :
   - la langue DECLAREE dans son flux RSS fait partie des langues retenues
     (preuve positive : flux illisible = rejete, jamais accepte par defaut ;
     lecon du 16/11/2026, ou un filtre muet avait tout laisse passer) ;
-  - il n'est pas deja au catalogue francais (meme trackId Apple) ;
-  - le quota de sa langue n'est pas atteint (QUOTAS, total 10 000).
+  - il n'est pas deja au catalogue francais (meme trackId Apple).
 Les rejets sont memorises (data/_intl_state.json) 90 jours.
+
+Rafraichissement (02/12/2026) : apres l'import, les fiches les plus anciennement
+relues sont mises a jour (note Apple, nombre d'episodes, pochette, derniers
+episodes). Une source muette N'EFFACE RIEN. Date dans `rafraichiLe` :
+`updatedAt` ne bouge pas (il sert au tri par date d'ajout).
+
+Apple bride les appels rapproches : reponse illisible = on attend et on
+reessaie, puis on s'arrete sans avancer dans la rotation.
 
 Reseau : urllib, puis curl en secours (le Python de la machine locale echoue
 sur les certificats HTTPS).
@@ -42,9 +50,9 @@ INTL = DATA / "content_intl"
 ETAT = DATA / "_intl_state.json"
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"}
 
-# Langue -> quota (total = plafond de 10 000 valide par l'utilisateur).
-QUOTAS = {"en": 4000, "es": 1700, "de": 1500, "it": 1300, "pt": 1500}
-PLAFOND = 10000
+LANGUES = ("en", "es", "de", "it", "pt")
+# Etape GitHub limitee a 15 min, tout compris : on s'arrete avant, etat ecrit.
+DUREE_IMPORT, DUREE_RAFRAICHIR = 6 * 60, 4 * 60
 # Pays dont on lit les classements, par langue visee.
 PAYS = {"en": ["us", "gb", "ca", "au", "ie"], "es": ["es", "mx", "ar", "co"],
         "de": ["de", "at", "ch"], "it": ["it"], "pt": ["br", "pt"]}
@@ -92,6 +100,16 @@ def lire_json(url):
         return json.loads(t)
     except Exception:
         return {}
+
+
+def lire_json_patient(url, pauses=(5, 15, 30)):
+    """Comme lire_json, mais attend quand Apple bride. {} = toujours rien."""
+    for p in pauses:
+        r = lire_json(url)
+        if r:
+            return r
+        time.sleep(p)
+    return lire_json(url)
 
 
 def slugify(t):
@@ -147,7 +165,7 @@ def importer_desirs(a, etat, fr, intl, ids_fr, ids_intl, compte, total):
     print(f"  desirs : {deja} (quotas {desirs_intl.QUOTAS})")
     ajoutes = 0
     for lg, recherches in desirs_intl.RECHERCHES.items():
-        if deja[lg] >= desirs_intl.QUOTAS[lg] or compte[lg] >= QUOTAS[lg]:
+        if deja[lg] >= desirs_intl.QUOTAS[lg]:
             continue
         candidats = []          # (trackId, pays)
         for pays in PAYS[lg]:
@@ -215,11 +233,81 @@ def importer_desirs(a, etat, fr, intl, ids_fr, ids_intl, compte, total):
     print(f"  desirs : +{ajoutes}, maintenant {deja}")
 
 
+def relire(d, infos):
+    """Met a jour une fiche ; renvoie la liste des champs changes."""
+    from enrich_episodes import episodes_podcast
+    ap, faits = d["platforms"]["apple"], []
+
+    def poser(cible, champ, v):
+        if v not in (None, "", []) and cible.get(champ) != v:
+            cible[champ] = v
+            faits.append(champ)
+
+    note, avis = note_apple(ap["trackId"], (d.get("pays") or "us").lower())
+    poser(ap, "rating", note)
+    poser(ap, "ratingCount", avis)
+    r = infos.get(str(ap["trackId"])) or {}
+    poser(ap, "episodeCount", r.get("trackCount"))
+    poser(ap, "feedUrl", r.get("feedUrl"))
+    poser(d, "image", r.get("artworkUrl600"))
+    if (ap.get("feedUrl") or "").startswith("http"):
+        try:
+            eps, derniere, freq = episodes_podcast(ap["feedUrl"])
+        except Exception:
+            eps, derniere, freq = [], None, None
+        for e in eps:
+            e.pop("noms", None)          # « Aussi chez » : catalogue francais seulement
+        # Flux lu en partie ou redate : ne jamais reculer.
+        if eps and (derniere or "") >= (d.get("derniere_activite") or ""):
+            poser(d, "episodes_recents", eps)
+            poser(d, "derniere_activite", derniere)
+            poser(d, "frequence_jours", freq)
+    return faits
+
+
+def rafraichir(intl, nombre, dry_run):
+    """Relit les fiches les plus anciennement relues (au moins 1/10 du catalogue)."""
+    from concurrent.futures import ThreadPoolExecutor
+    auj = date.today().isoformat()
+    dues = [d for d in intl.values() if ((d.get("platforms") or {}).get("apple") or {}).get("trackId")
+            and (d.get("rafraichiLe") or d.get("addedAt") or "") < auj]
+    dues.sort(key=lambda d: (d.get("rafraichiLe") or d.get("addedAt") or "", d["slug"]))
+    dues = dues[:max(nombre, len(intl) // 10)]
+    fin, infos, par_pays = time.time() + DUREE_RAFRAICHIR, {}, {}
+    for d in dues:
+        par_pays.setdefault((d.get("pays") or "us").lower(), []).append(str(d["platforms"]["apple"]["trackId"]))
+    for pays, ids in par_pays.items():
+        for i in range(0, len(ids), 100):
+            if time.time() > fin:
+                break
+            res = lire_json_patient(f"https://itunes.apple.com/lookup?country={pays}&id=" + ",".join(ids[i:i + 100]), (5, 15))
+            for r in res.get("results") or []:
+                infos[str(r.get("collectionId"))] = r
+
+    def un(d):
+        if time.time() > fin:
+            return None
+        faits = relire(d, infos)
+        d["rafraichiLe"] = auj
+        if not dry_run:
+            (INTL / f"{d['slug']}.json").write_text(json.dumps(d, ensure_ascii=False, indent=2), encoding="utf-8")
+        return faits
+
+    with ThreadPoolExecutor(4) as ex:
+        res = [x for x in ex.map(un, dues) if x is not None]
+    champs = {}
+    for f in res:
+        for c in f:
+            champs[c] = champs.get(c, 0) + 1
+    print(f"  international : {len(res)}/{len(dues)} fiches relues, {sum(1 for f in res if f)} changees {champs}")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--max", type=int, default=400, help="nouveaux contenus par passage")
     ap.add_argument("--combinaisons", type=int, default=60, help="classements (pays x genre) lus par passage")
     ap.add_argument("--par-classement", type=int, default=25, help="nouveaux contenus au plus par classement")
+    ap.add_argument("--rafraichir", type=int, default=200, help="fiches existantes relues par passage (0 = aucune)")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--desirs", action="store_true", help="section sensuelle de chaque langue seulement")
     a = ap.parse_args()
@@ -236,15 +324,12 @@ def main():
     intl = charger(INTL)
     ids_fr = {str(((d.get("platforms") or {}).get("apple") or {}).get("trackId")) for d in fr.values()}
     ids_intl = {str(((d.get("platforms") or {}).get("apple") or {}).get("trackId")) for d in intl.values()}
-    compte = {k: 0 for k in QUOTAS}
+    compte = {k: 0 for k in LANGUES}
     for d in intl.values():
         if d.get("langue") in compte:
             compte[d["langue"]] += 1
     total = sum(compte.values())
-    print(f"  international : {total} contenus ({compte}), plafond {PLAFOND}")
-    if total >= PLAFOND:
-        print("  plafond atteint : rien a importer")
-        return
+    print(f"  international : {total} contenus ({compte})")
 
     if a.desirs:
         importer_desirs(a, etat, fr, intl, ids_fr, ids_intl, compte, total)
@@ -254,33 +339,37 @@ def main():
 
     # Genre par genre, tous les pays : chaque passage nourrit toutes les langues.
     combos = [(lg, pays, gid) for gid, _ in GENRES for lg, lp in PAYS.items() for pays in lp]
-    ajoutes, lus = 0, 0
+    ajoutes, lus, fin = 0, 0, time.time() + DUREE_IMPORT
     for k in range(min(a.combinaisons, len(combos))):
+        if time.time() > fin:
+            print("  duree d'import atteinte")
+            break
         lg_vise, pays, gid = combos[(etat["idx"] + k) % len(combos)]
-        if compte[lg_vise] >= QUOTAS[lg_vise]:
-            continue
-        feed = lire_json(f"https://itunes.apple.com/{pays}/rss/toppodcasts/limit=200/genre={gid}/json")
+        feed = lire_json_patient(f"https://itunes.apple.com/{pays}/rss/toppodcasts/limit=200/genre={gid}/json")
+        if not feed:
+            print(f"  ! classement illisible ({pays}/{gid}) : Apple bride, arret sans avancer")
+            break
         entrees = (feed.get("feed") or {}).get("entry") or []
-        ids, pris = [], 0
+        ids, pris, bride = [], 0, False
         for e in entrees:
             tid = ((e.get("id") or {}).get("attributes") or {}).get("im:id")
             if tid and tid not in ids_fr and tid not in ids_intl and tid not in etat["vus"]:
                 ids.append(tid)
-        lus += 1
         for i in range(0, len(ids), 100):
             lot = ",".join(ids[i:i + 100])
-            res = lire_json(f"https://itunes.apple.com/lookup?country={pays}&id=" + lot)
+            res = lire_json_patient(f"https://itunes.apple.com/lookup?country={pays}&id=" + lot)
+            if not res:
+                bride = True
+                break
             genres_fr = {str(x.get("collectionId")): x.get("genres") or []
-                         for x in (lire_json("https://itunes.apple.com/lookup?country=fr&id=" + lot).get("results") or [])}
+                         for x in (lire_json_patient("https://itunes.apple.com/lookup?country=fr&id=" + lot).get("results") or [])}
             for r in res.get("results") or []:
                 tid = str(r.get("collectionId") or r.get("trackId") or "")
                 if not tid or tid in ids_intl:
                     continue
                 code, desc = flux(r.get("feedUrl"))
-                if code not in QUOTAS:
+                if code not in LANGUES:
                     etat["vus"][tid] = f"{date.today().isoformat()}:langue {code or 'illisible'}"
-                    continue
-                if compte[code] >= QUOTAS[code] or total >= PLAFOND:
                     continue
                 nom = (r.get("collectionName") or "").strip()
                 slug = slugify(nom)
@@ -321,17 +410,23 @@ def main():
                 ajoutes += 1
                 pris += 1
                 print(f"    + [{code}] {nom[:60]} ({pays})")
-                if ajoutes >= a.max or pris >= a.par_classement:
+                if ajoutes >= a.max or pris >= a.par_classement or time.time() > fin:
                     break
                 time.sleep(0.1)
-            if ajoutes >= a.max or pris >= a.par_classement:
+            if ajoutes >= a.max or pris >= a.par_classement or time.time() > fin:
                 break
+        if bride:
+            print(f"  ! fiches illisibles ({pays}/{gid}) : Apple bride, arret sans avancer")
+            break
+        lus += 1
         if ajoutes >= a.max:
             break
     etat["idx"] = (etat["idx"] + lus) % len(combos)
     if not a.dry_run:
         ETAT.write_text(json.dumps(etat, ensure_ascii=False, separators=(",", ":"), sort_keys=True), encoding="utf-8")
     print(f"  international : +{ajoutes} ({lus} classement(s) lu(s)), total {total} : {compte}")
+    if a.rafraichir:
+        rafraichir(intl, a.rafraichir, a.dry_run)
 
 
 if __name__ == "__main__":
