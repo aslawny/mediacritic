@@ -19,7 +19,8 @@
   // (charte.CONSOLE_BLOC) qui a deja choisi l'apparence avant l'affichage.
   // Ici, seulement la disposition et la barre, si la Console est active.
   if (document.querySelector('link[href="/assets/console.css"]')) {
-    if (document.documentElement.classList.contains('mc-console')) {
+    // Page d'avant la consolidation (cache) : elle ne demande pas console.js elle-meme.
+    if (document.documentElement.classList.contains('mc-console') && !document.querySelector('script[src="/assets/console.js"]')) {
       var sc = document.createElement('script'); sc.src = '/assets/console.js'; sc.defer = true; document.head.appendChild(sc);
     }
     return;

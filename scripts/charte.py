@@ -80,6 +80,53 @@ CSP_LECTEURS = CSP
 assert CSP.count("media-src") == 1 and "frame-src 'none'" not in CSP
 CSP_META_LECTEURS = CSP_META
 SCRIPT_LISTE = '<script defer src="/assets/liste.js"></script>'
+# Consolidation (02/12/2026) : console.js etait charge en cascade par liste.js ;
+# la page le demande maintenant elle-meme (il ne fait rien en classique).
+SCRIPT_CONSOLE = '<script defer src="/assets/console.js"></script>'
+# Bouton lune / soleil ecrit dans l'en-tete : il n'arrive plus apres coup.
+BOUTON_THEME = (
+    '<button type="button" class="cs-theme" aria-label="Passer en mode sombre" title="Passer en mode sombre" aria-pressed="false">'
+    '<svg class="cs-lune" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>'
+    '<svg class="cs-soleil" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.5"/>'
+    '<path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1" '
+    'stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg></button>')
+
+
+# Vignettes demandees a la bonne taille des le depart (consolidation). Meme
+# regle que console.js : Apple 400 px WebP au plus, YouTube 400 px. L'adresse
+# d'origine reste en secours (data-o) si la petite echoue.
+_SECOURS = "this.onerror=null;this.src=this.dataset.o"
+
+
+def reduire_image(u):
+    u = u or ""
+    if re.match(r"https://is\d-ssl\.mzstatic\.com/", u):
+        return re.sub(r"/(\d{2,4})x\1(bb|bf|sr|cc)?\.(?:jpg|jpeg|png|webp)$",
+                      lambda m: "/%dx%d%s.webp" % (min(int(m[1]), 400), min(int(m[1]), 400), m[2] or "bb"), u)
+    if re.match(r"https://yt3\.(googleusercontent|ggpht)\.com/", u):
+        return re.sub(r"=s(\d{3,4})(-|$)", lambda m: "=s400" + m[2] if int(m[1]) > 400 else m[0], u)
+    return u
+
+
+def src_vignette(u):
+    """Attributs src (+ secours) d'une vignette, echappes."""
+    import html as _h
+    e, r = _h.escape(u or "", quote=True), reduire_image(u)
+    if r == (u or ""):
+        return 'src="%s"' % e
+    ref = ' referrerpolicy="no-referrer"' if "//yt3." in r else ""
+    return 'src="%s" data-o="%s" onerror="%s"%s' % (_h.escape(r, quote=True), e, _SECOURS, ref)
+
+
+# Copie JavaScript, pour les cartes construites par la page (accueil, annuaire,
+# comparateur) : texte IDENTIQUE partout, controle par ci_validate.
+JS_VIGNETTE = r"""function mcVignette(u){
+  var e=function(s){return String(s).replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;')},r=u;
+  if(/^https:\/\/is\d-ssl\.mzstatic\.com\//.test(u))r=u.replace(/\/(\d{2,4})x\1(bb|bf|sr|cc)?\.(jpg|jpeg|png|webp)$/,function(m,t,s){var n=Math.min(+t,400);return '/'+n+'x'+n+(s||'bb')+'.webp'});
+  else if(/^https:\/\/yt3\.(googleusercontent|ggpht)\.com\//.test(u))r=u.replace(/=s(\d{3,4})(-|$)/,function(m,t,f){return +t>400?'=s400'+f:m});
+  if(r===u)return 'src="'+e(u)+'"';
+  return 'src="'+e(r)+'" data-o="'+e(u)+'" onerror="this.onerror=null;this.src=this.dataset.o"'+(/\/\/yt3\./.test(r)?' referrerpolicy="no-referrer"':'');
+}"""
 # Langue du site (23/11/2026) : selecteur Francais / English dans l'en-tete
 # (rempli par assets/i18n.js). La ligne en ligne masque la page le temps de la
 # traduire quand l'anglais est choisi (reaffichage force par mc.css apres 1,5 s).
@@ -185,6 +232,7 @@ def entete(actif=None):
         '<a class="mc-btn mc-btn-primary mch-listen" href="%s" target="_blank" ' % SPOTIFY,
         'rel="noopener noreferrer" aria-label="Écouter MediaCritic">', ICONE_CASQUE,
         '<span class="mc-lib">Nous écouter</span></a>',  # « Nous écouter » : 30/11/2026
+        BOUTON_THEME,
         '<button type="button" class="mch-burger" aria-controls="mch-menu" aria-expanded="false" ',
         'aria-label="Ouvrir le menu" onclick="%s">' % _BURGER_JS, ICONE_MENU, '</button>',
         '</div></div></header>',
@@ -192,6 +240,7 @@ def entete(actif=None):
         # « Ma liste » sur TOUTES les pages : pastille, et bouton « + » greffe
         # sur chaque carte de contenu (lecteur du site, 22/11/2026).
         SCRIPT_LISTE,
+        SCRIPT_CONSOLE,
         SCRIPT_I18N,
         FIN_H,
     ])

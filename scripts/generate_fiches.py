@@ -15,7 +15,7 @@ from pathlib import Path
 
 import sys as _sys_charte
 _sys_charte.path.insert(0, str(Path(__file__).parent))
-from charte import appliquer as charte_appliquer  # noqa: E402  en-tete/pied uniques
+from charte import src_vignette, appliquer as charte_appliquer  # noqa: E402  en-tete/pied uniques
 from independance import INFOBULLE as INDEP_INFOBULLE, est_independant, libelle as indep_libelle  # noqa: E402
 from urllib.parse import quote
 import ecoute  # noqa: E402  lecteur du site (boutons Ecouter / + Ma liste)
@@ -538,7 +538,7 @@ def bloc_similaires(data):
     cartes = []
     for f in items:
         if f["image"]:
-            vign = '<img src="%s" alt="%s" loading="lazy" />' % (h(f["image"]), h(f["title"]))
+            vign = '<img %s alt="%s" loading="lazy" />' % (src_vignette(f["image"]), h(f["title"]))
         else:
             ini = "".join(w[0].upper() for w in f["title"].split()[:2]) or "?"
             vign = '<span class="sim-ph">%s</span>' % h(ini)
@@ -1189,6 +1189,10 @@ def render_fiche(data):
         desc_html += (chr(10) + f'<p class="mc-origine">{h(_o["texte"])} '
                       f'<a href="{h(_o["url"])}" target="_blank" rel="noopener">'
                       f'{h(_o.get("lien") or "Voir")}</a></p>')
+    # ▶ d'en-tete ecrit dans la page (consolidation, 02/12/2026) : console.js
+    # l'ajoutait apres coup. Masque en classique (console.css) ; clic : barre.js.
+    lire_tete = (chr(10) + f'      <button type="button" class="cs-lire cs-lire-tete" data-mc-fiche="{h(slug)}">▶ Écouter</button>'
+                 if lisible(data) else "")
     onglets_html = critique_html = apropos_id = ""
     robots_meta = "index, follow"
     og_image = rangs.og(slug, image or BASE_URL + '/assets/banner.png')
@@ -1264,7 +1268,7 @@ def render_fiche(data):
       <h1>{h(title)}</h1>
       <div class="author">par {h(author_display)}</div>
       {rating_html}
-      <div class="actions">{actions_html}</div>
+      <div class="actions">{actions_html}</div>{lire_tete}
     </div>
   </div>
 {mc_block}{onglets_html}

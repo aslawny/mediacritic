@@ -30,7 +30,7 @@ from pathlib import Path
 
 import sys as _sys_charte
 _sys_charte.path.insert(0, str(Path(__file__).parent))
-from charte import appliquer as charte_appliquer  # noqa: E402  en-tete/pied uniques
+from charte import JS_VIGNETTE, appliquer as charte_appliquer  # noqa: E402  en-tete/pied uniques
 
 ROOT = Path(__file__).parent.parent
 BASE = "https://www.mediacritic.fr"
@@ -189,11 +189,13 @@ function majUrl(){
   history.replaceState(null,'',location.pathname+(p.length?'?'+p.join('&'):''));
 }
 
+__JS_VIGNETTE__
+
 function slot(i){
   var x=sel[i], d=document.createElement('div');
   d.className='cmp-slot'+(x?'':' vide');
   if(x){
-    var img=x.image?'<img src="'+esc(x.image)+'" alt="" loading="lazy">':'';
+    var img=x.image?'<img '+mcVignette(x.image)+' alt="" loading="lazy">':'';
     d.innerHTML='<div class="cmp-choisi">'+img+'<div><h3><a href="fiches/'+esc(x.slug)+
       '.html">'+esc(x.title)+'</a></h3><p>'+esc((x.author||'').slice(0,46))+'</p></div>'+
       '<button class="cmp-vider" aria-label="Retirer ce contenu">&#215;</button></div>';
@@ -207,7 +209,7 @@ function slot(i){
       var r=chercher(inp.value); ul.innerHTML='';
       r.forEach(function(x){
         var li=document.createElement('li');
-        li.innerHTML=(x.image?'<img src="'+esc(x.image)+'" alt="" loading="lazy">':'')+
+        li.innerHTML=(x.image?'<img '+mcVignette(x.image)+' alt="" loading="lazy">':'')+
           '<span>'+esc(x.title)+'</span>';
         li.onclick=function(){choisir(i,x);};
         ul.appendChild(li);
@@ -448,6 +450,7 @@ l&rsquo;&eacute;pisode consacr&eacute; au contenu. Le rythme de publication est 
         "sugg": sugg, "annee": date.today().year, "ga": GA,
     }
 
+    page = page.replace("__JS_VIGNETTE__", JS_VIGNETTE)
     page, _ = charte_appliquer(page, "comparateur")
     (ROOT / "comparer.html").write_text(page, encoding="utf-8")
     print("comparer.html généré")
