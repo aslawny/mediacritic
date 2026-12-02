@@ -276,6 +276,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 .mys-appel span{color:var(--mc-text-2);font-size:var(--mc-fs-small)}
 /* Lecteur du site : boutons Ecouter / + Ma liste, pastille, message (21/11/2026) */
 .mc-ec{display:inline-flex;gap:6px;flex:none;margin-left:auto;align-self:center}
+/* Rangée de boutons (bloc du jour, page critique) : le groupe démarre à gauche. */
+.mcj-actions .mc-ec,.ep-actions-row .mc-ec{margin-left:0}
 .mc-ec-btn{min-width:44px;min-height:44px;padding:0 12px;border-radius:999px;border:1px solid rgba(232,98,45,.55);background:rgba(232,98,45,.12);color:var(--mc-text);font:inherit;font-weight:700;font-size:15px;line-height:1;cursor:pointer;display:inline-flex;align-items:center;justify-content:center}
 .mc-ec-btn:hover{border-color:var(--mc-accent)}
 .mc-ec-btn:focus-visible{outline:2px solid var(--mc-accent);outline-offset:2px}
