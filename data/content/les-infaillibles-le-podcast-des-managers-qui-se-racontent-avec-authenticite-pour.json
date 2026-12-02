@@ -61,25 +61,29 @@
   "derniere_activite": "2026-11-04",
   "frequence_jours": 7,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-02",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mosthelpful",
+    "releve": "2026-12-02",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "Mpandax",
+        "titre": "Podcast très inspirant",
+        "texte": "Merci Estelle et Sandy d’avoir lancé ce podcast qui donne les clefs pour devenir ou rester un bon manager qui embarque ses équipes. Ce podcast permet de découvrir de super conseils, ou simplement avoir des piqures de rappel qui font du bien …"
+      },
+      {
+        "note": 5,
+        "auteur": "P-drolito",
+        "titre": "A ne pas rater !",
+        "texte": "Super série de podcasts ! Les invité(e)s sont varié(e)s et inspirant(e)s tout en restant accessibles et humbles. Les interview se déroulent dans une ambiance à la fois chaleureuse mais aussi très pro, ça donne envie d’être en studio pour participer à la discussion.…"
+      },
+      {
+        "note": 5,
+        "auteur": "Hg75003",
+        "titre": "Podcast genial !!!",
+        "texte": "Merci pour votre podcast. Tres utile pour un manager comme moi qui voit son equipe grandir , changer, avec toute son equipe de l’autre cote de l’atlantique Thomas L"
+      }
     ]
   }
 }

@@ -62,25 +62,29 @@
   "derniere_activite": "2026-07-31",
   "frequence_jours": 14,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-02",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mosthelpful",
+    "releve": "2026-12-02",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "SunriseQueen119",
+        "titre": "Super",
+        "texte": "Je trouve que ce podcast est très bien rédigé et nous livre des secrets incontournables et bien caché que l’on aurait jamais pu deviner. J’adore et je suis une fan, je vous encourage à écouter.…"
+      },
+      {
+        "note": 5,
+        "auteur": "Chocolatine du 31❤️",
+        "titre": "Génial",
+        "texte": "Je trouve que le podcast est vraiment super y’a plein de petits détails auquel je n’aurais jamais pensé donc ,je vous le conseille vraiment."
+      },
+      {
+        "note": 5,
+        "auteur": "Will minecraftien 🥐",
+        "titre": "👍🏻👍🏻👍🏻",
+        "texte": "Ce podcast est vraiment génial, j’encourage vraiment à écouter et vous souhaite un bonne chance 🍀 pour continuer."
+      }
     ]
   }
 }

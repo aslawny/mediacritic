@@ -63,25 +63,29 @@
   "derniere_activite": "2025-02-04",
   "frequence_jours": 7,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-02",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mosthelpful",
+    "releve": "2026-12-02",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "inesmlt",
+        "titre": "The most authentic bts of entrepreneurship !",
+        "texte": "I cannot recommend this podcast enough ! To any aspirational business owner this is the podcast to listen to. In fact, even if you don’t aspire to be an entrepreneur m, this gives such an extended image of the reality of a business owner, as an employee it truly gives you a diffe…"
+      },
+      {
+        "note": 2,
+        "auteur": "FashionMaven123",
+        "titre": "Fast. Too much selling.",
+        "texte": "She speaks very fast. Solo episodes are not authentic as they are always selling something."
+      },
+      {
+        "note": 5,
+        "auteur": "Joueyzeh",
+        "titre": "Best podcast ever!",
+        "texte": "So I started listening this podcast on 31st march 2021 exactly. I loved how I could get advice literally from so many inspiring successful women in so many domaines. From huge brands CEOs, to influencers, to marketing strategists, to therapists!! Only the best.…"
+      }
     ]
   }
 }

@@ -61,25 +61,29 @@
   "derniere_activite": "2022-02-17",
   "frequence_jours": 14,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-02",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mosthelpful",
+    "releve": "2026-12-02",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "François gironde",
+        "titre": "Un podcast essentiel 👍",
+        "texte": "Joboscope est particulièrement instructif pour comprendre les enjeux des différents parcours proposés chez Openclassrooms. Comprendre les tenants et les aboutissants des différents métiers permettent de mieux appréhender leurs caractéristiques, leurs objectifs, leurs défauts et l…"
+      },
+      {
+        "note": 5,
+        "auteur": "DavidAhamed",
+        "titre": "Excellent",
+        "texte": "Super podcast qui m'éclaire sur la différence entre ces 2 postes. Je ne voyais pas cette différence hiérarchique aussi marqué !!! Les échanges sont vivant... Je veux bien en écouter d'autre !!!"
+      },
+      {
+        "note": 5,
+        "auteur": "LisJanis11",
+        "titre": "Sans tabous",
+        "texte": "Super podcast où on parle vraiment de tout, du salaire, des inconvénients d'un poste... Ça m'a permis de me procheter dans le job de chef de projet. Merci c'est super intéressant !"
+      }
     ]
   }
 }
