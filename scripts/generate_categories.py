@@ -37,7 +37,7 @@ CSS = re.search(r"<style>.*?</style>", _model, re.DOTALL).group(0)
 
 # En-tete, pied de page et regles mobiles : charte.py + assets/mc.css.
 sys.path.insert(0, str(Path(__file__).parent))
-from charte import appliquer as charte_appliquer  # noqa: E402
+from charte import src_vignette, appliquer as charte_appliquer  # noqa: E402
 
 BURGER_BTN = ('<button class="nav-burger" aria-label="Ouvrir le menu" aria-expanded="false" '
               'onclick="var l=document.querySelector(\'.nav-links\');l.classList.toggle(\'open\');'
@@ -287,7 +287,7 @@ def card(item):
     slug = item["slug"]
     img = item.get("image")
     if img:
-        cover = f'<div class="card-cover"><img src="{h(img)}" alt="{h(item.get("title"))}" loading="lazy" decoding="async"></div>'
+        cover = f'<div class="card-cover"><img {src_vignette(img)} alt="{h(item.get("title"))}" loading="lazy" decoding="async"></div>'
     else:
         emoji = "📺" if item.get("type") == "youtube" else "🎙️"
         cover = f'<div class="card-cover"><div class="card-cover-ph">{emoji}</div></div>'
@@ -351,7 +351,7 @@ def bloc_top(cfg, classement, plancher, nb_eligibles):
     for i, x in enumerate(classement, 1):
         img = x.get("image")
         if img:
-            vign = f'<img src="{h(img)}" alt="{h(x.get("title"))}" loading="lazy" decoding="async">'
+            vign = f'<img {src_vignette(img)} alt="{h(x.get("title"))}" loading="lazy" decoding="async">'
         else:
             ini = "".join(w[0].upper() for w in (x.get("title") or "?").split()[:2])
             vign = f'<span class="top-ph">{h(ini)}</span>'

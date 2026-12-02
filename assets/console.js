@@ -8,7 +8,7 @@
  *     La recherche monte dans l'en-tête quand elle sort de l'écran.
  *     Mobile : podcast du jour et notre podcast après la 1re rangée de vignettes. */
 (function () {
-  if (window.MCConsole) return;
+  if (window.MCConsole || !document.documentElement.classList.contains('mc-console')) return;
   window.MCConsole = true;
   var d = document;
 
@@ -59,7 +59,7 @@
     if (!window.MCBarre || !MCBarre.dispo()) return;
     var m = /\/(fiches|episodes)\/([a-z0-9][a-z0-9-]*)\.html$/.exec(location.pathname);
     var h = d.querySelector(m && m[1] === 'fiches' ? '.fiche-header' : '.ep-header');
-    if (!m || !h || h.querySelector('.cs-lire') || (m[1] === 'fiches' && muette(m[2]))) return;
+    if (!m || !h || h.querySelector('.cs-lire-tete') || (m[1] === 'fiches' && muette(m[2]))) return;
     var p = d.createElement('button'); p.type = 'button'; p.className = 'cs-lire cs-lire-tete';
     p.setAttribute(m[1] === 'fiches' ? 'data-mc-fiche' : 'data-mc-critique', m[1] === 'fiches' ? m[2] : m[2] + '.html');
     p.textContent = m[1] === 'fiches' ? '▶ Écouter' : '▶ Écouter notre critique';
@@ -80,19 +80,12 @@
     }).observe(d.body, { childList: true, subtree: true });
   }
 
-  /* 2. Accueil */
+  /* 2. Accueil : la disposition elle-même (blocs du haut, place sur mobile) est
+   * posée avant l'affichage par le script « mc-disposition » de index.html. */
   function accueil() {
-    var hero = d.querySelector('body > .hero'), gauche = d.querySelector('.hero-left'),
-        notre = d.querySelector('.hero-right'), jour = d.querySelector('body > .mcj-zone'),
-        oreille = d.querySelector('body > .mys-appel-zone'), grille = d.getElementById('grid'),
+    var haut = d.querySelector('.cs-haut'), jour = d.querySelector('.cs-cote .mcj-zone'),
         grande = d.getElementById('search-input');
-    if (!hero || !gauche || !jour || !grille || !grande) return;
-    var haut = el('cs-haut'), cote = el('cs-cote'), bande = el('cs-bande-zone');
-    hero.before(haut);
-    haut.appendChild(gauche); haut.appendChild(cote);
-    cote.appendChild(jour); if (oreille) cote.appendChild(oreille);
-    if (notre) { notre.classList.add('cs-bande'); bande.appendChild(notre); haut.after(bande); }
-    d.documentElement.classList.add('cs-accueil');
+    if (!haut || !jour || !grande) return;
     // Podcast du jour révélé : il reste à droite du bloc titre (décision du
     // 30/11) ; « Pourquoi ce choix » se replie et s'ouvre au clic, sinon le
     // bloc montait à ~900 px et étirait le bloc titre.
@@ -108,26 +101,6 @@
         haut.classList.toggle('cs-raisons-vues', o);   // le bloc titre garde sa hauteur
       });
     }
-
-    // Mobile : après la 2e vignette (1re rangée). La grille est réécrite à chaque
-    // recherche ou filtre : l'observateur remet les blocs en place.
-    var mq = matchMedia('(max-width:560px)');
-    function placer() {
-      var cartes = grille.querySelectorAll('.c-card');
-      if (mq.matches && cartes.length) {
-        var ref = cartes[Math.min(1, cartes.length - 1)];
-        if (ref.nextElementSibling !== cote) ref.after(cote);
-        if (notre && cote.nextElementSibling !== bande) cote.after(bande);
-        cote.classList.add('cs-dans-grille'); bande.classList.add('cs-dans-grille');
-      } else {
-        if (cote.parentNode !== haut) haut.appendChild(cote);
-        if (notre && haut.nextElementSibling !== bande) haut.after(bande);
-        cote.classList.remove('cs-dans-grille'); bande.classList.remove('cs-dans-grille');
-      }
-    }
-    new MutationObserver(placer).observe(grille, { childList: true });
-    if (mq.addEventListener) mq.addEventListener('change', placer); else mq.addListener(placer);
-    placer();
 
     // Recherche dans l'en-tête : même texte que la grande, qui reste la seule à chercher.
     var brand = d.querySelector('.mch-brand');
@@ -236,16 +209,11 @@
    * dans l'en-tête ; choix retenu dans localStorage « mc-theme ». La classe
    * html.cs-sombre est posée AVANT l'affichage par le script de tête
    * (charte.CONSOLE_BLOC) ; ici seulement le bouton. */
-  var LUNE = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>';
-  var SOLEIL = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>';
   function theme() {
-    var actions = d.querySelector('.mch-actions'), burger = d.querySelector('.mch-burger');
-    if (!actions || d.querySelector('.cs-theme')) return;
-    var h = d.documentElement, b = d.createElement('button');
-    b.type = 'button'; b.className = 'cs-theme';
+    var b = d.querySelector('.cs-theme'), h = d.documentElement;   // écrit par charte.BOUTON_THEME
+    if (!b) return;
     function maj() {
       var s = h.classList.contains('cs-sombre');
-      b.innerHTML = s ? SOLEIL : LUNE;
       b.setAttribute('aria-label', s ? 'Passer en mode clair' : 'Passer en mode sombre');
       b.title = b.getAttribute('aria-label');
       b.setAttribute('aria-pressed', s ? 'true' : 'false');
@@ -257,16 +225,24 @@
       if (window.gtag) try { gtag('event', 'theme_choisir', { theme: s ? 'sombre' : 'clair' }); } catch (e) {}
     });
     maj();
-    if (burger) actions.insertBefore(b, burger); else actions.appendChild(b);
   }
 
-  function demarrer() { accueil(); plusSousImage(); enTete(); icones(); vignettes(); theme(); }
-  // Barre de lecture (lot 2) et index des émissions muettes : chargés avant
-  // le reste pour que les ▶ les trouvent.
+  // Sans attendre le réseau : disposition, « + », icônes, vignettes, thème.
+  function quandPret(f) { if (d.readyState === 'loading') d.addEventListener('DOMContentLoaded', f); else f(); }
+  quandPret(function () { theme(); accueil(); plusSousImage(); vignettes();
+    // En anglais, les clés de traduction portent les icônes : traduire d'abord.
+    var h = d.documentElement;
+    if (!h.classList.contains('mc-i18n')) { icones(); return; }
+    var mo = new MutationObserver(function () {
+      if (!h.classList.contains('mc-i18n')) { mo.disconnect(); icones(); }
+    });
+    mo.observe(h, { attributes: true, attributeFilter: ['class'] });
+  });
+  // Les ▶ attendent la barre de lecture (lot 2) et l'index des émissions muettes.
   var attente = 2;
   function pret() {
     if (--attente) return;
-    if (d.readyState === 'loading') d.addEventListener('DOMContentLoaded', demarrer); else demarrer();
+    quandPret(function () { d.querySelectorAll('.mc-ec-carte').forEach(deplacer); enTete(); });
   }
   fetch('/data/non-lisible.json').then(function (r) { return r.ok ? r.json() : []; })
     .then(function (l) { if (Array.isArray(l)) l.forEach(function (s) { MUETTES[s] = 1; }); })

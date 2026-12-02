@@ -14,7 +14,7 @@ from pathlib import Path
 
 import sys as _sys_charte
 _sys_charte.path.insert(0, str(Path(__file__).parent))
-from charte import appliquer as charte_appliquer  # noqa: E402  en-tete/pied uniques
+from charte import src_vignette, appliquer as charte_appliquer  # noqa: E402  en-tete/pied uniques
 from fusion import lien_critique  # noqa: E402  fusion fiche + critique (pilote 30/11/2026)
 
 ROOT = Path(__file__).parent.parent
@@ -137,7 +137,7 @@ def build():
     medals = ["🥇", "🥈", "🥉"]
     podium = ""
     for i, r in enumerate(rows[:3]):
-        img = (f'<img src="{h(r["image"])}" alt="{h(r["title"])}" loading="lazy">' if r["image"]
+        img = (f'<img {src_vignette(r["image"])} alt="{h(r["title"])}" loading="lazy">' if r["image"]
                else '<div class="rank-cover-ph" style="margin:0 auto 12px;width:88px;height:88px;font-size:2rem;">🎙️</div>')
         cls = "podium-card first" if i == 0 else "podium-card"
         podium += (f'<a class="{cls}" href="{h(lien_critique(r["page"]))}">'
@@ -149,7 +149,7 @@ def build():
     # Classement complet
     rank_rows = ""
     for i, r in enumerate(rows, 1):
-        img = (f'<img src="{h(r["image"])}" alt="{h(r["title"])}" loading="lazy">' if r["image"]
+        img = (f'<img {src_vignette(r["image"])} alt="{h(r["title"])}" loading="lazy">' if r["image"]
                else f'<div class="rank-cover-ph">{"📺" if r["type"]=="youtube" else "🎙️"}</div>')
         fam = family_of(r["cats"])
         cat0 = h((r["cats"] or [""])[0])

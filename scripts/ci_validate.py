@@ -545,6 +545,25 @@ for _m in _nr:
     err(_m)
 if not _nr:
     print(f"  ✓ non-régression : accueil, annuaire, lecteur, Mystère, « Tous les épisodes » ({_elig - _sans}/{_elig}), critiques → fiche")
+# Consolidation (02/12/2026) : ce que la Console posait apres coup est dans les pages.
+from charte import JS_VIGNETTE as _JSV, SCRIPT_CONSOLE as _SCC, BOUTON_THEME as _BTH  # noqa: E402
+_co = []
+for _n in ("index.html", "catalogue.html", "comparer.html"):
+    if (ROOT / _n).read_text(encoding="utf-8").count(_JSV) != 1:
+        _co.append(f"{_n} : mcVignette (charte.JS_VIGNETTE) absent ou différent")
+_acc = (ROOT / "index.html").read_text(encoding="utf-8")
+if _acc.count("<!-- mc-disposition") != 1 or _acc.count("mcDispoGrille(document.getElementById('grid'))") != 1:
+    _co.append("accueil : script mc-disposition absent ou double")
+elif not (_acc.index("<!-- /du-jour -->") < _acc.index("<!-- mc-disposition") < _acc.index('id="search-input"')):
+    _co.append("accueil : script mc-disposition mal placé (après le podcast du jour, avant la recherche)")
+for _n in ("index.html", "catalogue.html", "palmares.html", "fiche.html"):
+    _t = (ROOT / _n).read_text(encoding="utf-8")
+    if _t.count(_SCC) != 1 or _t.count(_BTH) != 1:
+        _co.append(f"{_n} : console.js ou bouton lune absent de l'en-tête")
+for _m in _co:
+    err(_m)
+if not _co:
+    print("  ✓ consolidation : disposition, vignettes et bouton lune écrits dans les pages")
 # Rapport non bloquant : critique publiee mais pas encore traduite en anglais
 try:
     _en_pages = set(json.loads((ROOT / "i18n" / "en.json").read_text(encoding="utf-8")).get("pages", []))

@@ -33,7 +33,7 @@ from pathlib import Path
 
 import sys as _sys_charte
 _sys_charte.path.insert(0, str(Path(__file__).parent))
-from charte import appliquer as charte_appliquer  # noqa: E402  en-tete/pied uniques
+from charte import src_vignette, appliquer as charte_appliquer  # noqa: E402  en-tete/pied uniques
 
 ROOT = Path(__file__).parent.parent
 BASE = "https://www.mediacritic.fr"
@@ -66,7 +66,7 @@ def ligne(rang, item, valeur, legende):
     slug = item.get("slug")
     img = item.get("image")
     if img:
-        vign = f'<img src="{h(img)}" alt="{h(item.get("title"))}" loading="lazy" />'
+        vign = f'<img {src_vignette(img)} alt="{h(item.get("title"))}" loading="lazy" />'
     else:
         ini = "".join(w[0].upper() for w in (item.get("title") or "?").split()[:2])
         vign = f'<span class="cl-ph">{h(ini)}</span>'
