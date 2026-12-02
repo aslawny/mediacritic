@@ -94,6 +94,7 @@ h1{font-family:'Syne',sans-serif;font-size:clamp(1.5rem,4vw,2.2rem);font-weight:
 .ep-list{list-style:none;margin-top:12px;display:flex;flex-direction:column;gap:8px}
 .ep-list li{display:flex;gap:12px;align-items:baseline;font-size:.88rem;color:var(--c-muted2);padding-bottom:8px;border-bottom:1px solid var(--c-border)}
 .ep-list li:last-child{border-bottom:0;padding-bottom:0}
+.ep-list li{flex-wrap:wrap}.ep-aussi{flex:1 0 100%;order:9;display:block;font-size:.78rem;color:var(--c-muted2);margin-top:2px}.ep-aussi a{color:var(--c-orange);font-weight:600;text-decoration:none}.ep-aussi a:hover{text-decoration:underline}
 .ep-date{flex:0 0 84px;font-size:.75rem;color:var(--c-muted);font-variant-numeric:tabular-nums}
 /* Avis publics : extraits reels cites, jamais de texte redige ni de
    repartition de notes (voir bloc_avis) */
