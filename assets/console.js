@@ -19,10 +19,10 @@
   // Émissions sans rien à écouter (data/non-lisible.json, écrit par
   // generate_fiches.py) : pas de ▶. Index absent ou illisible : ▶ partout,
   // et la barre retire le bouton au clic si rien n'est lisible.
-  var MUETTES = {};
+  var MUETTES = {}, PRET = false;
   function muette(slug) { return !!slug && MUETTES.hasOwnProperty(slug); }
   function lire(b) {
-    if (!window.MCBarre || !MCBarre.dispo()) return;
+    if (!PRET || !window.MCBarre || !MCBarre.dispo()) return;   // index des muettes pas encore lu
     if (muette(b.getAttribute('data-mc-fiche'))) return;
     if (b.previousElementSibling && b.previousElementSibling.classList.contains('cs-lire')) return;
     if (b.parentElement && b.parentElement.classList.contains('cs-duo')) return;
@@ -242,6 +242,7 @@
   var attente = 2;
   function pret() {
     if (--attente) return;
+    PRET = true;
     quandPret(function () { d.querySelectorAll('.mc-ec-carte').forEach(deplacer); enTete(); });
   }
   fetch('/data/non-lisible.json').then(function (r) { return r.ok ? r.json() : []; })
