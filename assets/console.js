@@ -175,13 +175,13 @@
 
   /* 4. Vignettes plus légères (retour des visiteurs, 30/11/2026 : « les images
    * mettent du temps ») : les couvertures Apple (600 px) et YouTube (800 px)
-   * s'affichent vers 190 px. On demande 400 px (net en écran haute densité).
+   * s'affichent vers 190 px. On demande 300 px (décision du 02/12/2026 ; 400 avant), YouTube en JPEG qualité 75.
    * Retour à l'adresse d'origine si la petite taille échoue. Couvertures
    * d'en-tête des fiches et critiques : inchangées. */
   function reduireUrl(u) {
-    // Apple : 400 px au plus, en WebP (3 fois plus léger que le JPEG, 01/12/2026).
-    if (/^https:\/\/is\d-ssl\.mzstatic\.com\//.test(u)) return u.replace(/\/(\d{2,4})x\1(bb|bf|sr|cc)?\.(jpg|jpeg|png|webp)$/, function (m, t, s) { var n = Math.min(+t, 400); return '/' + n + 'x' + n + (s || 'bb') + '.webp'; });
-    if (/^https:\/\/yt3\.(googleusercontent|ggpht)\.com\//.test(u)) return u.replace(/=s(\d{3,4})(-|$)/, function (m, t, f) { return +t > 400 ? '=s400' + f : m; });
+    // Apple : 300 px au plus, en WebP (3 fois plus léger que le JPEG, 01/12/2026).
+    if (/^https:\/\/is\d-ssl\.mzstatic\.com\//.test(u)) return u.replace(/\/(\d{2,4})x\1(bb|bf|sr|cc)?\.(jpg|jpeg|png|webp)$/, function (m, t, s) { var n = Math.min(+t, 300); return '/' + n + 'x' + n + (s || 'bb') + '.webp'; });
+    if (/^https:\/\/yt3\.(googleusercontent|ggpht)\.com\//.test(u)) return u.replace(/=s(\d{3,4})(-.*?)?(-rj)?$/, function (m, t, f, j) { return +t > 300 ? '=s300' + (f || '') + (j ? '-rj-l75' : '') : m; });
     return u;
   }
   function alleger(img) {

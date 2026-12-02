@@ -102,9 +102,10 @@ def reduire_image(u):
     u = u or ""
     if re.match(r"https://is\d-ssl\.mzstatic\.com/", u):
         return re.sub(r"/(\d{2,4})x\1(bb|bf|sr|cc)?\.(?:jpg|jpeg|png|webp)$",
-                      lambda m: "/%dx%d%s.webp" % (min(int(m[1]), 400), min(int(m[1]), 400), m[2] or "bb"), u)
+                      lambda m: "/%dx%d%s.webp" % (min(int(m[1]), 300), min(int(m[1]), 300), m[2] or "bb"), u)
     if re.match(r"https://yt3\.(googleusercontent|ggpht)\.com/", u):
-        return re.sub(r"=s(\d{3,4})(-|$)", lambda m: "=s400" + m[2] if int(m[1]) > 400 else m[0], u)
+        return re.sub(r"=s(\d{3,4})(-.*?)?(-rj)?$",
+                      lambda m: "=s300" + (m[2] or "") + ("-rj-l75" if m[3] else "") if int(m[1]) > 300 else m[0], u)
     return u
 
 
@@ -122,8 +123,8 @@ def src_vignette(u):
 # comparateur) : texte IDENTIQUE partout, controle par ci_validate.
 JS_VIGNETTE = r"""function mcVignette(u){
   var e=function(s){return String(s).replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;')},r=u;
-  if(/^https:\/\/is\d-ssl\.mzstatic\.com\//.test(u))r=u.replace(/\/(\d{2,4})x\1(bb|bf|sr|cc)?\.(jpg|jpeg|png|webp)$/,function(m,t,s){var n=Math.min(+t,400);return '/'+n+'x'+n+(s||'bb')+'.webp'});
-  else if(/^https:\/\/yt3\.(googleusercontent|ggpht)\.com\//.test(u))r=u.replace(/=s(\d{3,4})(-|$)/,function(m,t,f){return +t>400?'=s400'+f:m});
+  if(/^https:\/\/is\d-ssl\.mzstatic\.com\//.test(u))r=u.replace(/\/(\d{2,4})x\1(bb|bf|sr|cc)?\.(jpg|jpeg|png|webp)$/,function(m,t,s){var n=Math.min(+t,300);return '/'+n+'x'+n+(s||'bb')+'.webp'});
+  else if(/^https:\/\/yt3\.(googleusercontent|ggpht)\.com\//.test(u))r=u.replace(/=s(\d{3,4})(-.*?)?(-rj)?$/,function(m,t,f,j){return +t>300?'=s300'+(f||'')+(j?'-rj-l75':''):m});
   if(r===u)return 'src="'+e(u)+'"';
   return 'src="'+e(r)+'" data-o="'+e(u)+'" onerror="this.onerror=null;this.src=this.dataset.o"'+(/\/\/yt3\./.test(r)?' referrerpolicy="no-referrer"':'');
 }"""
