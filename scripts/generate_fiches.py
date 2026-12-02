@@ -1182,6 +1182,13 @@ def render_fiche(data):
     episodes_html = bloc_episodes(data)
     similaires_html = bloc_similaires(data)
     desc_html = f"<p>{h(desc_full).replace(chr(10), '<br>')}</p>"
+    # Origine declaree par les createurs (champ `origine` : texte + lien), ex.
+    # une chaine dont les chansons viennent d'une serie de livres (02/12/2026).
+    _o = data.get("origine") or {}
+    if _o.get("texte") and str(_o.get("url", "")).startswith("https://"):
+        desc_html += (chr(10) + f'<p class="mc-origine">{h(_o["texte"])} '
+                      f'<a href="{h(_o["url"])}" target="_blank" rel="noopener">'
+                      f'{h(_o.get("lien") or "Voir")}</a></p>')
     onglets_html = critique_html = apropos_id = ""
     robots_meta = "index, follow"
     og_image = rangs.og(slug, image or BASE_URL + '/assets/banner.png')
