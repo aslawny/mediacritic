@@ -164,10 +164,18 @@ try:
 except Exception:
     pass
 
+# Emissions produites par un media ou un studio alors que l'editeur declare
+# est une personne (le filtre par nom ne peut pas le voir). Preuve exigee.
+PRODUITES_PAR_UN_MEDIA = {
+    # Flux gere par une adresse @bangumi.fr (societe de production de
+    # Quotidien) ; « c'est Quotidien qui lance le podcast » (ep. 57, 02/12/2026).
+    "liste-de-lecture",
+}
+
 
 def est_independant(item):
     """True si le podcast ou la chaine passe le filtre d'independance."""
-    if item.get("slug") in COMPLOTISTES:
+    if item.get("slug") in COMPLOTISTES or item.get("slug") in PRODUITES_PAR_UN_MEDIA:
         return False
     yt = item.get("type") == "youtube"
     # Pour une chaine, l'« editeur » est le nom de la chaine (le bot y
