@@ -364,3 +364,15 @@ html.mc-i18n body{opacity:0;animation:mcI18nVoir 0s 1.5s forwards}
 .mc-langue-emission img{width:18px;height:12px;border-radius:2px;box-shadow:0 0 0 1px rgba(255,255,255,.15)}
 .mc-langue img{width:18px;height:12px;border-radius:2px;margin-right:6px;box-shadow:0 0 0 1px rgba(255,255,255,.15)}
 .mc-langue{display:inline-flex;align-items:center}
+/* App installable (03/12/2026) : invitation discrète et retour dans l'app iPhone. */
+.mc-app-invite{position:fixed;left:12px;right:12px;bottom:76px;z-index:62;max-width:440px;margin:0 auto;display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:12px 14px;border-radius:14px;background:var(--mc-surface-2);border:1px solid var(--mc-line-2);color:var(--mc-text);box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.mc-app-invite img{width:40px;height:40px;border-radius:10px;flex:none}
+.mc-app-invite p{flex:1;min-width:180px;margin:0;font-size:14px;line-height:1.35}
+.mc-app-invite-bts{display:flex;gap:8px;margin-left:auto}
+.mc-app-invite button{min-height:40px;padding:0 14px;border-radius:999px;font:inherit;font-size:14px;font-weight:700;cursor:pointer}
+.mc-app-non{background:transparent;border:1px solid var(--mc-line-2);color:var(--mc-text)}
+.mc-app-oui{background:var(--mc-accent);border:1px solid var(--mc-accent);color:var(--mc-on-accent)}
+.mc-app-invite button:focus-visible,.mc-app-retour:focus-visible{outline:2px solid var(--mc-accent);outline-offset:2px}
+.mc-app-retour{flex:none;width:36px;height:36px;display:grid;place-items:center;border-radius:var(--mc-r-sm);border:1px solid var(--mc-line-2);background:transparent;color:var(--mc-text);font:700 26px/1 inherit;cursor:pointer;padding:0 0 3px}
+html.mc-app-ios .mch-logo span{display:none}
+

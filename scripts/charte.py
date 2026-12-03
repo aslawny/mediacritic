@@ -42,6 +42,16 @@ CONSOLE_BLOC = (
     # Mode sombre (30/11/2026) : choix du bouton lune, applique avant l'affichage.
     r"try{if(localStorage.getItem('mc-theme')==='sombre')h.classList.add('cs-sombre')}catch(e){}}})()</script>"
     "\n" + CONSOLE_LIEN)
+# App installable (etape 1 de l'app mobile, 03/12/2026, skill mediacritic-mobile) :
+# manifeste, icone Apple, couleur de la barre du telephone (clair / sombre).
+# Pose juste avant CONSOLE_BLOC ; les anciennes icones Apple des pages sont retirees.
+APP_BLOC = ('<!--mc-app--><link rel="manifest" href="/manifest.webmanifest" />'
+            '<link rel="apple-touch-icon" href="/assets/app/apple-touch-180.png" />'
+            '<meta name="apple-mobile-web-app-title" content="MediaCritic" />'
+            '<meta name="theme-color" content="#d8d5ce" media="(prefers-color-scheme: light)" />'
+            '<meta name="theme-color" content="#151515" media="(prefers-color-scheme: dark)" /><!--/mc-app-->')
+_RE_APP = re.compile(r"[ \t]*<!--mc-app-->.*?<!--/mc-app-->\n?"
+                     r"|[ \t]*<link rel=\"apple-touch-icon\"[^>]*>\n?", re.S)
 _RE_CONSOLE = re.compile(r"[ \t]*<script>/\*mc-apparence\*/.*?</script>\n?"
                          r"|[ \t]*" + re.escape(CONSOLE_LIEN) + r"\n?", re.S)
 
@@ -424,9 +434,10 @@ def appliquer(html, actif=None, palette=None):
     # Feuille de la charte : derniere chose du <head>, pour primer.
     html = html.replace(CSS_LIEN + "\n", "").replace(CSS_LIEN, "")
     html = _RE_CONSOLE.sub("", html)
+    html = _RE_APP.sub("", html)
     if html.count("</head>") != 1:
         return orig, None
-    html = html.replace("</head>", CONSOLE_BLOC + "\n" + CSS_LIEN + "\n</head>", 1)
+    html = html.replace("</head>", APP_BLOC + "\n" + CONSOLE_BLOC + "\n" + CSS_LIEN + "\n</head>", 1)
     # Palette b : pages episodes et fiches, ou muted/muted2 ont le sens inverse.
     html = re.sub(r'(<html\b[^>]*?)\s+data-mc-pal="[^"]*"', r"\1", html, count=1)
     if palette:

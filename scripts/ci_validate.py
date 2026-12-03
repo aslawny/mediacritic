@@ -320,6 +320,7 @@ if not errors:
 from charte import entete as _entete, pied as _pied, CSS_LIEN as _CSS_LIEN, CSP_META as _CSP_META  # noqa: E402
 from charte import CSP_META_LECTEURS as _CSP_LECT, MARQUEUR_LECTEURS as _MARQ_LECT  # noqa: E402
 from charte import CONSOLE_BLOC as _CONSOLE  # noqa: E402  bascule de la refonte
+from charte import APP_BLOC as _APP  # noqa: E402  app installable (03/12/2026)
 _norm = lambda s: re.sub(r"©\s*\d{4}", "©", re.sub(r'\s*aria-current="page"', "", s))
 _H_REF, _F_REF = _norm(_entete()), _norm(_pied())
 _pages_charte = (sorted(ROOT.glob("*.html")) + sorted((ROOT / "categories").glob("*.html"))
@@ -327,7 +328,8 @@ _pages_charte = (sorted(ROOT.glob("*.html")) + sorted((ROOT / "categories").glob
                  + [ROOT / "templates" / "episode.html"])
 _ecarts = {"en-tête": [], "pied de page": [], "mc.css absente ou pas en dernier": [], "anciens styles de nav": [],
            "CSP absente ou différente de charte.CSP": [],
-           "style Console (charte.CONSOLE_BLOC) absent, double ou mal placé": []}
+           "style Console (charte.CONSOLE_BLOC) absent, double ou mal placé": [],
+           "app installable (charte.APP_BLOC) absente, double ou mal placée": []}
 _vues = 0
 for _f in _pages_charte:
     _t = _f.read_text(encoding="utf-8")
@@ -353,6 +355,10 @@ for _f in _pages_charte:
     if (_tete.count("/*mc-apparence*/") != 1 or _tete.count("/assets/console.css") != 1
             or not _tete.rstrip().endswith(_CONSOLE + "\n" + _CSS_LIEN)):
         _ecarts["style Console (charte.CONSOLE_BLOC) absent, double ou mal placé"].append(_nom)
+    # App installable : manifeste et icone, une fois, juste avant le style Console.
+    if (_tete.count("<!--mc-app-->") != 1 or _tete.count('rel="manifest"') != 1
+            or _tete.count('rel="apple-touch-icon"') != 1 or _APP + "\n" + _CONSOLE not in _tete):
+        _ecarts["app installable (charte.APP_BLOC) absente, double ou mal placée"].append(_nom)
     if ('id="mc-nav-mobile"' in _t or "mc-burger" in _t
             or re.search(r"<style[^>]*>[^<]*?(?:^|[}\s])nav\s*\{", _t, re.S | re.M)):
         _ecarts["anciens styles de nav"].append(_nom)
@@ -364,7 +370,7 @@ for _k, _v in _ko.items():
     err(f"charte — {_k} : {len(_v)} page(s), ex. {_v[:3]} — relancer patch_charte.py "
         f"ou le générateur concerné")
 if not _ko:
-    print(f"  ✓ charte : même en-tête, même pied, même CSP, style Console et mc.css en dernier sur {_vues} pages")
+    print(f"  ✓ charte : même en-tête, même pied, même CSP, app installable, style Console et mc.css en dernier sur {_vues} pages")
 
 # 9 bis. Une seule police : Inter partout, Syne pour le seul logo.
 #    Les notes /10 etaient restees en Syne (« ancien format ») parce que la

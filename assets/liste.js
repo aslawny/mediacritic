@@ -339,3 +339,102 @@
   if (location.protocol !== 'https:' && location.hostname !== 'localhost') return;
   try { navigator.serviceWorker.register('/sw.js').catch(function () {}); } catch (e) {}
 })();
+
+/* App installable (étape 1 de l'app mobile, 03/12/2026, skill mediacritic-mobile).
+ *  - Invitation discrète, seulement sur téléphone, jamais au premier écran :
+ *    après 2 minutes d'écoute cumulées dans le lecteur du site. Refusable
+ *    (« Pas maintenant » : plus rien pendant 60 jours).
+ *  - Android : bouton « Installer » (invite du navigateur). iPhone : pas
+ *    d'invite possible, mode d'emploi en une ligne.
+ *  - App ouverte depuis l'icône : classe html.mc-app ; sur iPhone, bouton
+ *    retour dans l'en-tête (l'app n'a pas de bouton retour).
+ *  - Mesure GA4 : app_ouverture, app_invite, app_invite_refus,
+ *    app_installer_clic, app_installee. */
+(function () {
+  var d = document, h = d.documentElement, CLE = 'mc-app', SEUIL = 120, PAUSE_J = 60;
+  var mode = window.matchMedia && matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+  var ios = /iPhone|iPad|iPod/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
+  var tel = window.matchMedia && matchMedia('(pointer: coarse)').matches;
+  function ga(n, p) { try { if (window.gtag) window.gtag('event', n, p || {}); } catch (e) {} }
+  function etat() { try { return JSON.parse(localStorage.getItem(CLE)) || {}; } catch (e) { return {}; } }
+  function garder(e) { try { localStorage.setItem(CLE, JSON.stringify(e)); } catch (x) {} }
+
+  if (mode) {
+    h.classList.add('mc-app');
+    try { if (!sessionStorage.getItem(CLE)) { sessionStorage.setItem(CLE, '1'); ga('app_ouverture', { plateforme: ios ? 'ios' : 'autre' }); } } catch (e) {}
+    if (ios) {
+      h.classList.add('mc-app-ios');
+      var poserRetour = function () {
+        var hd = d.querySelector('.mch-in');
+        if (!hd || hd.querySelector('.mc-app-retour') || location.pathname === '/' || location.pathname === '/index.html') return;
+        var b = d.createElement('button'); b.type = 'button'; b.className = 'mc-app-retour';
+        b.setAttribute('aria-label', 'Retour'); b.title = 'Retour'; b.textContent = '‹';
+        b.addEventListener('click', function () { if (history.length > 1) history.back(); else location.href = '/'; });
+        hd.insertBefore(b, hd.firstChild);
+      };
+      if (d.readyState === 'loading') d.addEventListener('DOMContentLoaded', poserRetour); else poserRetour();
+    }
+    return;
+  }
+  if (!tel) return;
+
+  var invite = null;                     // Android : invite du navigateur, gardée pour le clic
+  window.addEventListener('beforeinstallprompt', function (e) { e.preventDefault(); invite = e; verifier(); });
+  window.addEventListener('appinstalled', function () {
+    var e = etat(); e.installee = 1; garder(e); fermer(); ga('app_installee');
+  });
+
+  function permis() {
+    var e = etat();
+    if (e.installee || (e.ecoute || 0) < SEUIL) return false;
+    if (e.refus && Date.now() - e.refus < PAUSE_J * 864e5) return false;
+    try { if (sessionStorage.getItem(CLE + '-vue')) return false; } catch (x) {}
+    return ios || !!invite;
+  }
+  var bloc = null;
+  function fermer() { if (bloc) { bloc.remove(); bloc = null; } }
+  function verifier() {
+    if (bloc || !permis() || !d.body) return;
+    try { sessionStorage.setItem(CLE + '-vue', '1'); } catch (x) {}
+    bloc = d.createElement('div'); bloc.className = 'mc-app-invite'; bloc.setAttribute('role', 'dialog');
+    bloc.setAttribute('aria-label', 'Installer MediaCritic sur ton téléphone');
+    var img = d.createElement('img'); img.src = '/assets/app/icone-192.png'; img.alt = ''; img.width = 40; img.height = 40;
+    var txt = d.createElement('p');
+    var fort = d.createElement('strong'); fort.textContent = 'MediaCritic sur ton écran d\u2019accueil';
+    txt.appendChild(fort); txt.appendChild(d.createElement('br'));
+    txt.appendChild(d.createTextNode(ios ? 'Touche Partager \u2191 puis \u00ab Sur l\u2019\u00e9cran d\u2019accueil \u00bb.'
+                                         : 'Ouvre tes \u00e9coutes en un geste, en plein \u00e9cran.'));
+    var bts = d.createElement('div'); bts.className = 'mc-app-invite-bts';
+    var non = d.createElement('button'); non.type = 'button'; non.className = 'mc-app-non'; non.textContent = 'Pas maintenant';
+    non.addEventListener('click', function () { var e = etat(); e.refus = Date.now(); garder(e); fermer(); ga('app_invite_refus', { plateforme: ios ? 'ios' : 'android' }); });
+    bts.appendChild(non);
+    if (!ios) {
+      var oui = d.createElement('button'); oui.type = 'button'; oui.className = 'mc-app-oui'; oui.textContent = 'Installer';
+      oui.addEventListener('click', function () {
+        if (!invite) { fermer(); return; }
+        invite.prompt();
+        invite.userChoice.then(function (r) { ga('app_installer_clic', { resultat: r && r.outcome }); }, function () {});
+        invite = null; fermer();
+      });
+      bts.appendChild(oui);
+    }
+    bloc.appendChild(img); bloc.appendChild(txt); bloc.appendChild(bts);
+    d.body.appendChild(bloc);
+    ga('app_invite', { plateforme: ios ? 'ios' : 'android' });
+  }
+
+  // Écoute cumulée : le lecteur audio du site (les vidéos YouTube ne comptent pas).
+  var dernier = {};
+  d.addEventListener('timeupdate', function (ev) {
+    var a = ev.target;
+    if (!a || a.tagName !== 'AUDIO' || a.paused) return;
+    var t = a.currentTime, p = dernier[a.src];
+    dernier[a.src] = t;
+    if (p == null || t <= p || t - p > 5) return;           // saut ou retour en arrière
+    var e = etat(); e.ecoute = Math.min((e.ecoute || 0) + (t - p), 36000); garder(e);
+    if (e.ecoute >= SEUIL) verifier();
+  }, true);
+  if (d.readyState === 'loading') d.addEventListener('DOMContentLoaded', function () { setTimeout(verifier, 1500); });
+  else setTimeout(verifier, 1500);
+})();
+
