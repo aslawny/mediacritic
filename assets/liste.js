@@ -351,6 +351,8 @@
  *  - Mesure GA4 : app_ouverture, app_invite, app_invite_refus,
  *    app_installer_clic, app_installee. */
 (function () {
+  if (window.MCAppInstall) return;
+  window.MCAppInstall = 1;
   var d = document, h = d.documentElement, CLE = 'mc-app', SEUIL = 120, PAUSE_J = 60;
   var mode = window.matchMedia && matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
   var ios = /iPhone|iPad|iPod/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
