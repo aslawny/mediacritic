@@ -602,4 +602,9 @@ html.mc-app.cs-avec-barre.cs-barre-reduite .mc-toast{bottom:calc(var(--mc-nav-h)
 .mc-hl-bandeau{position:fixed;left:12px;right:12px;top:calc(64px + env(safe-area-inset-top));z-index:520;max-width:560px;margin:0 auto;
   padding:10px 14px;border-radius:10px;background:var(--cs-noir);color:#f3f1ec;font:600 13px/1.4 var(--mc-font);
   box-shadow:0 8px 24px rgba(0,0,0,.3)}
+/* Vignettes en attente (03/12/2026) : fond neutre, puis léger fondu. */
+html.mc-console img.cs-vign{background-color:var(--cs-touche)}
+html.mc-console img.cs-vu{animation:cs-fondu .3s ease-out}
+@keyframes cs-fondu{from{opacity:.25}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){html.mc-console img.cs-vu{animation:none}}
 
