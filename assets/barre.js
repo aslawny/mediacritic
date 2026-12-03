@@ -117,7 +117,7 @@
     q.vit.textContent = String(v).replace('.', ',') + '×';
   }
   function memoriser(force) {
-    if (!courant || quitte) return;
+    if (!courant || quitte || deblocage) return;
     var t = Date.now();
     if (!force && t - dernierSave < 5000) return;
     dernierSave = t;
@@ -141,8 +141,24 @@
     }
   }
 
+  /* iPhone (retour de l'utilisateur, 03/12/2026) : au premier ▶ d'une carte,
+   * l'épisode est cherché sur le réseau AVANT de jouer ; trop lent, iOS
+   * refusait le son et il fallait toucher deux fois. On joue donc, pendant le
+   * toucher, un silence d'un quart de seconde (fichier du site) : le lecteur
+   * est alors autorisé pour la suite. Ses événements sont ignorés. */
+  var deblocage = false, debloque = false;
+  function debloquer() {
+    if (debloque || !audio || enLecture()) return;
+    debloque = deblocage = true;
+    try {
+      audio.src = '/assets/app/silence.wav';
+      var p = audio.play();
+      if (p && p.then) p.then(function () { if (deblocage) audio.pause(); }, function () { deblocage = false; });
+    } catch (x) { deblocage = false; }
+  }
   function preparer(item, jouer) {
-    if (courant && courant.id !== item.id) memoriser(true);
+    if (courant && courant.id !== item.id) memoriser(true);   // ignoré pendant le déblocage : position déjà gardée
+    deblocage = false;
     courant = item;
     var l = maj(function (x) { x.courant = item.id; });
     var depart = l.positions[item.id] || 0;
@@ -557,12 +573,13 @@
     q.piste.addEventListener('input', function () { glisse = true; q.ecoule.textContent = hms(duree() * q.piste.value / 1000); });
     q.piste.addEventListener('change', function () { glisse = false; aller(duree() * q.piste.value / 1000); });
 
-    audio.addEventListener('timeupdate', function () { majTemps(); memoriser(false); verifierDodo(); });
-    audio.addEventListener('play', function () { majBouton(); etat(true); });
-    audio.addEventListener('pause', function () { majBouton(); if (!audio.ended) memoriser(true); });
-    audio.addEventListener('ended', fin);
-    audio.addEventListener('loadedmetadata', majTemps);
+    audio.addEventListener('timeupdate', function () { if (deblocage) return; majTemps(); memoriser(false); verifierDodo(); });
+    audio.addEventListener('play', function () { if (deblocage) return; majBouton(); etat(true); });
+    audio.addEventListener('pause', function () { if (deblocage) return; majBouton(); if (!audio.ended) memoriser(true); });
+    audio.addEventListener('ended', function () { if (!deblocage) fin(); });
+    audio.addEventListener('loadedmetadata', function () { if (!deblocage) majTemps(); });
     audio.addEventListener('error', function () {
+      if (deblocage) { deblocage = false; return; }
       if (!courant || estVideo() || !audio.getAttribute('src')) return;
       q.msg.textContent = 'Épisode indisponible chez son hébergeur.';
     });
@@ -615,8 +632,10 @@
     if (reprise) { direct(reprise.id); MCListe.ecouter(reprise); ga('ecoute_lancer', { type: reprise.type, depuis: 'carte' }); return; }
     if (b.getAttribute('aria-busy') === 'true') return;
     b.setAttribute('aria-busy', 'true');
+    debloquer();
     MCListe.resoudre(slug, page).then(function (item) {
       if (!item) {
+        rendre();
         toast('Rien à écouter ici pour l\'instant : ouvre la fiche pour l\'écouter sur ta plateforme.');
         b.remove(); return;
       }
@@ -624,9 +643,11 @@
       MCListe.ecouter(item);
       var hote = b.closest('a, li, .fiche-header, .ep-header'); if (hote) hote.classList.add('cs-en-lecture');
       ga('ecoute_lancer', { type: item.type, depuis: 'carte' });
-    }, function () { toast('Impossible de récupérer l\'épisode. Vérifie ta connexion et réessaie.'); })
+    }, function () { rendre(); toast('Impossible de récupérer l\'épisode. Vérifie ta connexion et réessaie.'); })
       .then(function () { b.removeAttribute('aria-busy'); });
   }
+  // Déblocage sans suite : l'épisode qui était dans la barre retrouve sa source.
+  function rendre() { if (deblocage || audio.getAttribute('src') === '/assets/app/silence.wav') { deblocage = false; if (courant) preparer(courant, false); else audio.removeAttribute('src'); } }
   d.addEventListener('click', function (e) {
     var b = e.target.closest && e.target.closest('.cs-lire');
     if (!b) return;
