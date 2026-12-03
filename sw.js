@@ -1,7 +1,10 @@
-/* MediaCritic — réserve d'images dans le navigateur (01/12/2026).
+/* MediaCritic — réserve du navigateur (images 01/12/2026 ; hors ligne 03/12/2026).
  *
- * Seulement des IMAGES et des fichiers fixes ; jamais les pages : le contenu
- * reste toujours à jour.
+ * Images et fichiers fixes : servis depuis la réserve (ci-dessous).
+ * Pages, scripts, styles et données légères (app mobile, étape 3) : TOUJOURS
+ * le réseau d'abord, donc toujours à jour ; la copie gardée ne sert que sans
+ * réseau. Au plus MAX_PAGES pages (les plus anciennes sortent). Sans réseau
+ * et sans copie : /hors-ligne.html. Aucun épisode audio n'est gardé.
  *  - Vignettes des hébergeurs (Apple, YouTube, Spotify) : servies depuis la
  *    réserve dès la 2e vue. Vérifiées au-delà de 30 jours (en tâche de fond).
  *    Une image qui change chez l'hébergeur change d'adresse : rechargée d'office.
@@ -17,15 +20,33 @@
  */
 'use strict';
 var RESERVE = 'mc-images-v1';
+var PAGES = 'mc-pages-v1', FIXES = 'mc-fixes-v1', MAX_PAGES = 40;
+var HORS_LIGNE = '/hors-ligne.html';
+var GARDEES = ['/', '/ecouter.html', HORS_LIGNE];                 // pages prêtes dès l'installation
+var A_GARDER = ['/assets/mc.css', '/assets/console.css', '/assets/ecouter.css', '/assets/liste.js', '/assets/console.js',
+  '/assets/barre.js', '/assets/app.js', '/assets/ecouter.js', '/assets/i18n.js', '/assets/partage.js',
+  '/data/catalog-lite.json', '/data/non-lisible.json', '/manifest.webmanifest'];
+var FIXES_RE = /^\/(assets\/[\w.\/-]+\.(js|css)|assets\/app\/[\w.-]+|data\/(catalog-lite|non-lisible|mc_reviews)\.json|manifest\.webmanifest)$/;
 var MAX = 800;
 var TRENTE_JOURS = 30 * 24 * 3600 * 1000;
 var HOTES = /^https:\/\/(is\d-ssl\.mzstatic\.com|yt3\.(ggpht|googleusercontent)\.com|i\.ytimg\.com|image-cdn-(ak|fa)\.spotifycdn\.com|i\.scdn\.co)\//;
 var LOCAUX = /^\/assets\/(polices\/|drapeaux\/|logo\.png$)/;
 
-self.addEventListener('install', function () { self.skipWaiting(); });
+function remplir(nom, urls) {
+  return caches.open(nom).then(function (c) {
+    return Promise.all(urls.map(function (u) {
+      return fetch(u, { cache: 'no-cache' }).then(function (res) { if (res.ok) return c.put(u, res); }).catch(function () {});
+    }));
+  });
+}
+self.addEventListener('install', function (e) {
+  self.skipWaiting();
+  // Une ressource absente ne bloque jamais l'installation.
+  e.waitUntil(Promise.all([remplir(PAGES, GARDEES), remplir(FIXES, A_GARDER)]).catch(function () {}));
+});
 self.addEventListener('activate', function (e) {
   e.waitUntil(caches.keys().then(function (noms) {
-    return Promise.all(noms.filter(function (n) { return n.indexOf('mc-images-') === 0 && n !== RESERVE; })
+    return Promise.all(noms.filter(function (n) { return /^mc-(images|pages|fixes)-/.test(n) && [RESERVE, PAGES, FIXES].indexOf(n) < 0; })
       .map(function (n) { return caches.delete(n); }));
   }).then(function () { return self.clients.claim(); }));
 });
@@ -34,6 +55,10 @@ self.addEventListener('fetch', function (e) {
   var r = e.request;
   if (r.method !== 'GET') return;
   var u = new URL(r.url);
+  if (u.origin === self.location.origin && r.mode === 'navigate') { e.respondWith(page(e, r, u)); return; }
+  if (u.origin === self.location.origin && FIXES_RE.test(u.pathname) && !LOCAUX.test(u.pathname)) {
+    e.respondWith(reseauDabord(e, r, FIXES, u.pathname)); return;
+  }
   var externe = HOTES.test(r.url) && (r.destination === 'image' || r.destination === '');
   var local = u.origin === self.location.origin && LOCAUX.test(u.pathname);
   if (!externe && !local) return;
@@ -80,3 +105,44 @@ function servir(e, r, externe) {
     });
   });
 }
+
+/* ---------- Hors ligne (app mobile, étape 3, 03/12/2026) ---------- */
+// Une page = son chemin, sans paramètres (?source=app, ?a=&b= : même HTML).
+function cle(u) { var c = u.pathname.replace(/\/index\.html$/, '/'); return self.location.origin + c; }
+function page(e, r, u) {
+  var k = cle(u);
+  return fetch(r).then(function (res) {
+    var type = res.headers.get('content-type') || '';
+    if (res.ok && res.status === 200 && type.indexOf('text/html') >= 0) {
+      var copie = res.clone();
+      e.waitUntil(caches.open(PAGES).then(function (c) {
+        return c.delete(k).then(function () { return c.put(k, copie); }).then(function () { return elaguerPages(c); });
+      }).catch(function () {}));
+    }
+    return res;
+  }).catch(function (err) {
+    return caches.open(PAGES).then(function (c) {
+      return c.match(k).then(function (t) { return t || c.match(self.location.origin + HORS_LIGNE); });
+    }).then(function (t) { if (t) return t; throw err; });
+  });
+}
+function elaguerPages(c) {
+  return c.keys().then(function (cles) {
+    var libres = cles.filter(function (q) { return GARDEES.indexOf(new URL(q.url).pathname) < 0; });
+    var trop = libres.length - MAX_PAGES;
+    if (trop <= 0) return;
+    return Promise.all(libres.slice(0, trop).map(function (q) { return c.delete(q); }));
+  });
+}
+function reseauDabord(e, r, nom, chemin) {
+  return fetch(r).then(function (res) {
+    if (res.ok && res.status === 200) {
+      var copie = res.clone();
+      e.waitUntil(caches.open(nom).then(function (c) { return c.put(chemin, copie); }).catch(function () {}));
+    }
+    return res;
+  }).catch(function (err) {
+    return caches.open(nom).then(function (c) { return c.match(chemin); }).then(function (t) { if (t) return t; throw err; });
+  });
+}
+

@@ -598,4 +598,8 @@ html.mc-app.cs-avec-barre.cs-barre-reduite .mc-toast{bottom:calc(var(--mc-nav-h)
   box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 3px 0 #a8330a}
 .mc-co-play:active{transform:translateY(2px)}
 .mc-co-play:focus-visible{outline:3px solid var(--cs-orange);outline-offset:3px}
+/* Sans réseau (app mobile, étape 3, 03/12/2026) : bandeau sous l'en-tête. */
+.mc-hl-bandeau{position:fixed;left:12px;right:12px;top:calc(64px + env(safe-area-inset-top));z-index:520;max-width:560px;margin:0 auto;
+  padding:10px 14px;border-radius:10px;background:var(--cs-noir);color:#f3f1ec;font:600 13px/1.4 var(--mc-font);
+  box-shadow:0 8px 24px rgba(0,0,0,.3)}
 
