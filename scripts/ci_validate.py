@@ -321,6 +321,7 @@ from charte import entete as _entete, pied as _pied, CSS_LIEN as _CSS_LIEN, CSP_
 from charte import CSP_META_LECTEURS as _CSP_LECT, MARQUEUR_LECTEURS as _MARQ_LECT  # noqa: E402
 from charte import CONSOLE_BLOC as _CONSOLE  # noqa: E402  bascule de la refonte
 from charte import APP_BLOC as _APP  # noqa: E402  app installable (03/12/2026)
+from charte import IMG_BLOC as _IMG  # noqa: E402  images plus rapides (03/12/2026)
 _norm = lambda s: re.sub(r"©\s*\d{4}", "©", re.sub(r'\s*aria-current="page"', "", s))
 _H_REF, _F_REF = _norm(_entete()), _norm(_pied())
 _pages_charte = (sorted(ROOT.glob("*.html")) + sorted((ROOT / "categories").glob("*.html"))
@@ -329,7 +330,8 @@ _pages_charte = (sorted(ROOT.glob("*.html")) + sorted((ROOT / "categories").glob
 _ecarts = {"en-tête": [], "pied de page": [], "mc.css absente ou pas en dernier": [], "anciens styles de nav": [],
            "CSP absente ou différente de charte.CSP": [],
            "style Console (charte.CONSOLE_BLOC) absent, double ou mal placé": [],
-           "app installable (charte.APP_BLOC) absente, double ou mal placée": []}
+           "app installable (charte.APP_BLOC) absente, double ou mal placée": [],
+           "connexions images (charte.IMG_BLOC) absentes, doubles ou mal placées": []}
 _vues = 0
 for _f in _pages_charte:
     _t = _f.read_text(encoding="utf-8")
@@ -359,6 +361,8 @@ for _f in _pages_charte:
     if (_tete.count("<!--mc-app-->") != 1 or _tete.count('rel="manifest"') != 1
             or _tete.count('rel="apple-touch-icon"') != 1 or _APP + "\n" + _CONSOLE not in _tete):
         _ecarts["app installable (charte.APP_BLOC) absente, double ou mal placée"].append(_nom)
+    if _tete.count("<!--mc-img-->") != 1 or _IMG + "\n" + _APP not in _tete:
+        _ecarts["connexions images (charte.IMG_BLOC) absentes, doubles ou mal placées"].append(_nom)
     if ('id="mc-nav-mobile"' in _t or "mc-burger" in _t
             or re.search(r"<style[^>]*>[^<]*?(?:^|[}\s])nav\s*\{", _t, re.S | re.M)):
         _ecarts["anciens styles de nav"].append(_nom)

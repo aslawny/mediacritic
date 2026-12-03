@@ -195,7 +195,20 @@
     if (/^https:\/\/yt3\.(googleusercontent|ggpht)\.com\//.test(u)) return u.replace(/=s(\d{3,4})(-.*?)?(-rj)?$/, function (m, t, f, j) { return +t > 300 ? '=s300' + (f || '') + (j ? '-rj-l75' : '') : m; });
     return u;
   }
+  // Attente des vignettes (03/12/2026) : fond neutre pendant le chargement,
+  // léger fondu à l'arrivée. Images des hébergeurs seulement.
+  var HOTES_IMG = /^https:\/\/(is\d-ssl\.mzstatic\.com|yt3\.(ggpht|googleusercontent)\.com|i\.ytimg\.com|image-cdn-(ak|fa)\.spotifycdn\.com|i\.scdn\.co)\//;
+  function attendre(img) {
+    if (img.dataset.csAtt || !HOTES_IMG.test(img.getAttribute('src') || '')) return;
+    img.dataset.csAtt = '1';
+    img.classList.add('cs-vign');
+    if (img.complete && img.naturalWidth) return;
+    img.classList.add('cs-att');
+    var fini = function () { img.classList.remove('cs-att'); img.classList.add('cs-vu'); img.removeEventListener('load', fini); };
+    img.addEventListener('load', fini);
+  }
   function alleger(img) {
+    attendre(img);
     if (img.dataset.csLeger || img.closest('.fiche-header,.ep-header')) return;
     img.dataset.csLeger = '1';
     var o = img.getAttribute('src') || '', n = reduireUrl(o);
