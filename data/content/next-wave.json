@@ -25,7 +25,7 @@
     "business"
   ],
   "addedAt": "2026-05-20",
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-03",
   "episodes_recents": [
     {
       "titre": "#89 - Badr Belkeziz - Agenz - Le vrai prix de l’immobilier",
@@ -61,25 +61,23 @@
   "derniere_activite": "2026-11-20",
   "frequence_jours": 7,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-02",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mosthelpful",
+    "releve": "2026-12-03",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "Mehdi Lic.",
+        "titre": "Excellent podcast, je recommande !",
+        "texte": "Des invités passionnants, des échanges de grande qualité et des sujets toujours enrichissants. Franchement, un podcast au top !"
+      },
+      {
+        "note": 4,
+        "auteur": "Al Nounn",
+        "titre": "Podcast prometteur",
+        "texte": "Très belle initiative avec des invités intéressants ! J’ai découvert votre podcast avec l’épisode de Larbi, passionnant mais parfois frustrant : il n’a pas toujours l’espace pour développer ses idées et raconter ses histoires, souvent interrompu ou reformulé.…"
+      }
     ]
   }
 }

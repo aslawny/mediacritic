@@ -25,7 +25,7 @@
     "societe"
   ],
   "addedAt": "2026-08-26",
-  "updatedAt": "2026-11-27",
+  "updatedAt": "2026-12-03",
   "episodes_recents": [
     {
       "titre": "POLE DANCE : « TROP VIEILLE POUR DANSER À 40 ANS, CHAMPIONNE DE FRANCE À 51 ANS » Delphine Gault",
@@ -61,25 +61,23 @@
   "derniere_activite": "2026-11-17",
   "frequence_jours": 7,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-03",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mosthelpful",
+    "releve": "2026-12-03",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "popie198419",
+        "titre": "Bravo",
+        "texte": "J’adore ce podcast! Que des invités inspirants, avec des histoires vibrantes et une émotion folle! Bravo Alexia Mayer. Vos questions sont intelligentes et délicates, parfaites pour permettre à l’invité de se dévoiler sans curiosité mal placée.…"
+      },
+      {
+        "note": 1,
+        "auteur": "Nick12022019",
+        "titre": "?",
+        "texte": "À quoi ça sert de mettre 9mn sur le podcast alors qu’il faut aller sur YouTube pour écouter l’épisode ? Du mal a comprendre cette logique"
+      }
     ]
   }
 }

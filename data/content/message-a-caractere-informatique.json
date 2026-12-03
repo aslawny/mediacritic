@@ -24,7 +24,7 @@
     "gaming",
     "rétro"
   ],
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-03",
   "episodes_recents": [
     {
       "titre": "MACI #168 - Vivons-nous déjà l'âge d'or de l'IA ? - Avec Mehdi Medjaoui",
@@ -60,25 +60,23 @@
   "derniere_activite": "2026-10-30",
   "frequence_jours": 14,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-02",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mosthelpful",
+    "releve": "2026-12-03",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "vhariational",
+        "titre": "👌",
+        "texte": "Du contenu (très) poussé mais expliqué clairement, de la bonne humeur et une vision très pragmatique (dans le bon sens) de l’écosystème tech"
+      },
+      {
+        "note": 5,
+        "auteur": "Meuja",
+        "titre": "Tres complet et instructif",
+        "texte": "Tres bien comme toujours. Par contre dommage que les liens évoqués ne sont pas disponibles dans les notes et même sur la page web."
+      }
     ]
   }
 }
