@@ -489,3 +489,11 @@ html.mc-console .mch-lang{min-width:75px}
 }
 @media (max-width:370px){html.mc-console .mch-lang-nom{display:none!important}}
 @media (max-width:350px){html.mc-console .mch-maj,html.mc-console .mch-logo span{display:none}}
+/* Invitation « app » au-dessus de la barre de lecture (03/12/2026). */
+html.cs-avec-barre .mc-app-invite{bottom:96px}
+html.cs-avec-barre.cs-barre-reduite .mc-app-invite{bottom:66px}
+@media (max-width:760px){html.cs-avec-barre .mc-app-invite{bottom:136px}}
+@media (max-width:760px){html.cs-avec-barre.cs-barre-reduite .mc-app-invite{bottom:66px}}
+html.mc-console .mc-app-invite{background:var(--cs-panneau);border:2px solid var(--cs-encre);box-shadow:var(--cs-relief)}
+html.mc-console .mc-app-oui{background:var(--cs-orange,#ff5a1f);border-color:var(--cs-orange,#ff5a1f);color:#fff}
+
