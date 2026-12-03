@@ -433,6 +433,96 @@
     });
   }
 
+  /* ---------- sauvegarde dans un fichier (app mobile, étape 3, 03/12/2026) ----------
+   * Sans compte : toutes les listes, positions et « écouté » dans un fichier
+   * JSON, à garder ou à rouvrir sur un autre appareil. À l'import, chaque
+   * élément passe par valider() (mêmes contrôles qu'un lien partagé) et le
+   * contenu est montré avant d'être ajouté (jamais de remplacement). */
+  var FORMAT = 'mediacritic-listes';
+  function exporter() {
+    var f = null;
+    try { f = JSON.parse(localStorage.getItem(CLE) || 'null'); } catch (e) {}
+    var pos = (f && f.positions) || liste.positions || {}, ec = (f && f.ecoutes) || liste.ecoutes || {};
+    var ids = {}, data = { format: FORMAT, version: 1, exporte: new Date().toISOString(), listes: [], positions: {}, ecoutes: {} };
+    liste.listes.forEach(function (l) {
+      data.listes.push({ n: l.nom, i: l.items.slice(0, 500).map(function (x) {
+        ids[x.id] = 1;
+        return [x.type === 'youtube' ? 'y' : 'a', x.src, x.titre, x.emission, x.lien || '', x.image || '', x.duree || 0, x.id];
+      }) });
+    });
+    Object.keys(ids).forEach(function (id) {
+      if (pos[id]) data.positions[id] = Math.floor(pos[id]);
+      if (ec[id]) data.ecoutes[id] = 1;
+    });
+    var n = data.listes.reduce(function (s, l) { return s + l.i.length; }, 0);
+    var blob = new Blob([JSON.stringify(data, null, 1)], { type: 'application/json' });
+    var a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'mediacritic-ma-liste-' + new Date().toISOString().slice(0, 10) + '.json';
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function () { URL.revokeObjectURL(a.href); }, 5000);
+    $('ecl-partage-retour').textContent = 'Fichier enregistré : ' + data.listes.length + ' liste' + (data.listes.length > 1 ? 's' : '') +
+      ', ' + n + ' épisode' + (n > 1 ? 's' : '') + '. Rouvre-le ici avec « Importer un fichier ».';
+    try { if (window.gtag) window.gtag('event', 'liste_exporter', { nombre: n }); } catch (e) {}
+  }
+  function lireFichier(fichier) {
+    var zone = $('ecl-import');
+    function erreur(t) { zone.textContent = ''; zone.appendChild(el('p', { texte: t })); zone.hidden = false; }
+    if (!fichier) return;
+    if (fichier.size > 2e6) { erreur('Ce fichier est trop gros pour être une sauvegarde de Ma liste.'); return; }
+    fichier.text().then(function (t) {
+      var d = null;
+      try { d = JSON.parse(t); } catch (e) {}
+      if (!d || d.format !== FORMAT || !Array.isArray(d.listes)) { erreur('Ce fichier n\'est pas une sauvegarde de Ma liste MediaCritic.'); return; }
+      var listes = d.listes.slice(0, 50).map(function (l) { return l && valider({ n: l.n, i: Array.isArray(l.i) ? l.i.slice(0, 500) : [] }); })
+        .filter(Boolean);
+      if (!listes.length) { erreur('Ce fichier ne contient aucun épisode lisible.'); return; }
+      var n = listes.reduce(function (s, l) { return s + l.items.length; }, 0);
+      zone.textContent = '';
+      zone.appendChild(el('h2', { id: 'ecl-import-titre', texte: 'Sauvegarde à importer' }));
+      zone.appendChild(el('p', { classe: 'ecl-import-nom', texte: listes.length + ' liste' + (listes.length > 1 ? 's' : '') + ' · ' + n + ' épisode' + (n > 1 ? 's' : '') }));
+      var ul = el('ul', { classe: 'ecl-import-liste' });
+      listes.slice(0, 8).forEach(function (l) { ul.appendChild(el('li', { texte: '« ' + l.nom + ' » · ' + l.items.length + ' épisode' + (l.items.length > 1 ? 's' : '') })); });
+      if (listes.length > 8) ul.appendChild(el('li', { texte: '… et ' + (listes.length - 8) + ' autre(s)' }));
+      zone.appendChild(ul);
+      var oui = el('button', { type: 'button', classe: 'ecl-btn ecl-btn-plein ecl-btn-txt', texte: 'Ajouter à mes listes' });
+      var non = el('button', { type: 'button', classe: 'ecl-btn ecl-btn-txt', texte: 'Ignorer' });
+      oui.addEventListener('click', function () {
+        // Positions et « écouté » : seulement là où on n'a rien (jamais écrasés).
+        var ids = {};
+        listes.forEach(function (l) { l.items.forEach(function (x) { ids[x.id] = 1; }); });
+        var pos = {}, ec = {};
+        Object.keys(ids).forEach(function (id) {
+          var p = d.positions && parseInt(d.positions[id], 10);
+          if (p > 0 && p < 86400) pos[id] = p;
+          if (d.ecoutes && d.ecoutes[id] === 1) ec[id] = 1;
+        });
+        try {
+          var f = JSON.parse(localStorage.getItem(CLE) || 'null');
+          if (f) {
+            f.positions = f.positions || {}; f.ecoutes = f.ecoutes || {};
+            Object.keys(pos).forEach(function (id) { if (!(id in f.positions)) f.positions[id] = pos[id]; });
+            Object.keys(ec).forEach(function (id) { if (!(id in f.ecoutes)) f.ecoutes[id] = 1; });
+            localStorage.setItem(CLE, JSON.stringify(f));
+          }
+        } catch (e) {}
+        liste.positions = liste.positions || {}; liste.ecoutes = liste.ecoutes || {};
+        Object.keys(pos).forEach(function (id) { if (!(id in liste.positions)) liste.positions[id] = pos[id]; });
+        Object.keys(ec).forEach(function (id) { if (!(id in liste.ecoutes)) liste.ecoutes[id] = 1; });
+        var premiere = null;
+        listes.forEach(function (l) { var nl = nouvelleListe(l.nom, l.items); if (!premiere) premiere = nl; });
+        liste.active = premiere.id; sauver(); rendreListe();
+        zone.hidden = true;
+        message(listes.length + ' liste' + (listes.length > 1 ? 's' : '') + ' ajoutée' + (listes.length > 1 ? 's' : '') + ' depuis le fichier.');
+        try { if (window.gtag) window.gtag('event', 'liste_importer_fichier', { nombre: n }); } catch (e) {}
+      });
+      non.addEventListener('click', function () { zone.hidden = true; });
+      zone.appendChild(el('div', { classe: 'ecl-import-actions' }, [oui, non]));
+      zone.hidden = false;
+      oui.focus();
+    }, function () { erreur('Lecture du fichier impossible.'); });
+  }
+
   /* ---------- synchronisation avec les autres onglets ---------- */
   function trouverPartout(id) {
     for (var i = 0; i < liste.listes.length; i++) {
@@ -520,6 +610,11 @@
       liste.active = liste.listes[0].id; sauver(); rendreListe();
     });
     $('ecl-partager').addEventListener('click', partager);
+    if ($('ecl-exporter')) {
+      $('ecl-exporter').addEventListener('click', exporter);
+      $('ecl-importer').addEventListener('click', function () { $('ecl-fichier').value = ''; $('ecl-fichier').click(); });
+      $('ecl-fichier').addEventListener('change', function () { lireFichier(this.files && this.files[0]); });
+    }
 
     audio.addEventListener('timeupdate', function () { majTemps(); memoriser(false); });
     audio.addEventListener('play', majBouton);

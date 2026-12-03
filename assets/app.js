@@ -124,9 +124,46 @@
     carte.appendChild(bt);
   }
 
+  /* ---------- sans réseau (étape 3) ---------- */
+  var bandeau = null;
+  function reseau() {
+    var hors = navigator.onLine === false;
+    h.classList.toggle('mc-hors-ligne', hors);
+    if (hors && !bandeau && d.body && !d.getElementById('hors-ligne')) {
+      bandeau = el('p', 'mc-hl-bandeau');
+      bandeau.setAttribute('role', 'status');
+      bandeau.textContent = 'Pas de réseau : tu vois la dernière version gardée. Ma liste reste disponible ; l\'écoute reprendra avec le réseau.';
+      d.body.appendChild(bandeau);
+      ga('hors_ligne', { page: location.pathname });
+    } else if (!hors && bandeau) { bandeau.remove(); bandeau = null; }
+  }
+  // Page /hors-ligne.html : liste des pages gardées par sw.js, avec leur titre.
+  function pagesGardees() {
+    var zone = d.getElementById('hl-vues'), ul = d.getElementById('hl-liste'), bt = d.getElementById('hl-reessayer');
+    if (bt) bt.addEventListener('click', function () { location.reload(); });
+    if (!zone || !ul || !window.caches) return;
+    caches.open('mc-pages-v1').then(function (c) {
+      return c.keys().then(function (cles) {
+        var autres = cles.filter(function (q) { return !/\/hors-ligne\.html$/.test(q.url); }).reverse().slice(0, 30);
+        return Promise.all(autres.map(function (q) {
+          return c.match(q).then(function (r) { return r ? r.text() : ''; }).then(function (t) {
+            var m = /<title>([^<]*)<\/title>/.exec(t), tmp = d.createElement('textarea');
+            tmp.innerHTML = m ? m[1] : '';
+            return { url: new URL(q.url).pathname, titre: (tmp.value || '').replace(/\s*\|\s*MediaCritic\s*$/, '') };
+          });
+        }));
+      });
+    }).then(function (l) {
+      if (!l.length) return;
+      l.forEach(function (x) { var li = el('li'), a = el('a', '', x.titre || x.url); a.href = x.url; li.appendChild(a); ul.appendChild(li); });
+      zone.hidden = false;
+    }).catch(function () {});
+  }
+
   function tout() { majCompte(); continuer(); }
   function demarrer() {
-    navigation(); continuer();
+    navigation(); continuer(); reseau(); pagesGardees();
+    window.addEventListener('online', reseau); window.addEventListener('offline', reseau);
     d.addEventListener('mc-barre', tout);
     window.addEventListener('storage', function (e) { if (e.key === CLE) tout(); });
     window.addEventListener('pageshow', function (e) { if (e.persisted) tout(); });

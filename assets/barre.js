@@ -581,7 +581,8 @@
     audio.addEventListener('error', function () {
       if (deblocage) { deblocage = false; return; }
       if (!courant || estVideo() || !audio.getAttribute('src')) return;
-      q.msg.textContent = 'Épisode indisponible chez son hébergeur.';
+      q.msg.textContent = navigator.onLine === false ? 'Pas de réseau : l\'écoute reprendra quand tu seras connecté.'
+        : 'Épisode indisponible chez son hébergeur.';
     });
     setInterval(function () {
       if (estVideo()) { majTemps(); memoriser(false); majBouton(); }
