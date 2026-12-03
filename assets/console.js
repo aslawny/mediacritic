@@ -262,4 +262,7 @@
   var sb = d.createElement('script'); sb.src = '/assets/barre.js';
   sb.onload = sb.onerror = pret;
   d.head.appendChild(sb);
+  // App mobile, étape 2 : navigation du bas, « Continuer l'écoute » (03/12/2026).
+  var sa = d.createElement('script'); sa.src = '/assets/app.js';
+  d.head.appendChild(sa);
 })();
