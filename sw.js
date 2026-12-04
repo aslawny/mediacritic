@@ -14,6 +14,12 @@
  * Les hébergeurs autorisent la lecture croisée (Access-Control-Allow-Origin: *),
  * donc les réponses sont « normales » (pas opaques) et pèsent leur vrai poids.
  *
+ * Réseau lent (04/12/2026, iPhone, app installée : le 1er appui « ne faisait
+ * rien » à chaque ouverture) : la requête part dès l'appui, sans attendre le
+ * réveil de ce fichier (navigationPreload) ; si le réseau ne répond pas en
+ * DELAI_PAGE / DELAI_FIXE, la copie gardée est servie et la réponse du réseau,
+ * quand elle arrive, remplace la copie. Sans copie : on attend le réseau.
+ *
  * ARRÊT D'URGENCE : remplacer ce fichier par
  *   self.addEventListener('install',()=>self.skipWaiting());
  *   self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.map(n=>caches.delete(n)))).then(()=>self.registration.unregister())));
@@ -28,6 +34,7 @@ var A_GARDER = ['/assets/mc.css', '/assets/console.css', '/assets/ecouter.css', 
   '/data/catalog-lite.json', '/data/non-lisible.json', '/manifest.webmanifest'];
 var FIXES_RE = /^\/(assets\/[\w.\/-]+\.(js|css)|assets\/app\/[\w.-]+|data\/(catalog-lite|non-lisible|mc_reviews)\.json|manifest\.webmanifest)$/;
 var MAX = 800;
+var DELAI_PAGE = 3000, DELAI_FIXE = 2000;     // ms avant de servir la copie gardée
 var TRENTE_JOURS = 30 * 24 * 3600 * 1000;
 var HOTES = /^https:\/\/(is\d-ssl\.mzstatic\.com|yt3\.(ggpht|googleusercontent)\.com|i\.ytimg\.com|image-cdn-(ak|fa)\.spotifycdn\.com|i\.scdn\.co)\//;
 var LOCAUX = /^\/assets\/(polices\/|drapeaux\/|logo\.png$)/;
@@ -48,6 +55,8 @@ self.addEventListener('activate', function (e) {
   e.waitUntil(caches.keys().then(function (noms) {
     return Promise.all(noms.filter(function (n) { return /^mc-(images|pages|fixes)-/.test(n) && [RESERVE, PAGES, FIXES].indexOf(n) < 0; })
       .map(function (n) { return caches.delete(n); }));
+  }).then(function () {
+    if (self.registration.navigationPreload) return self.registration.navigationPreload.enable().catch(function () {});
   }).then(function () { return self.clients.claim(); }));
 });
 
@@ -109,9 +118,25 @@ function servir(e, r, externe) {
 /* ---------- Hors ligne (app mobile, étape 3, 03/12/2026) ---------- */
 // Une page = son chemin, sans paramètres (?source=app, ?a=&b= : même HTML).
 function cle(u) { var c = u.pathname.replace(/\/index\.html$/, '/'); return self.location.origin + c; }
+// Le réseau d'abord ; s'il tarde plus que « delai », la copie gardée (s'il y en a une).
+function course(e, reseau, copie, delai) {
+  return new Promise(function (ok, ko) {
+    var fini = false, attente = setTimeout(function () {
+      copie().then(function (t) {
+        if (t && !fini) { fini = true; e.waitUntil(reseau.catch(function () {})); ok(t); }
+      }).catch(function () {});
+    }, delai);
+    reseau.then(function (res) { clearTimeout(attente); if (!fini) { fini = true; ok(res); } }, function (err) {
+      clearTimeout(attente);
+      if (fini) return;
+      copie().then(function (t) { fini = true; if (t) ok(t); else ko(err); }, function () { fini = true; ko(err); });
+    });
+  });
+}
 function page(e, r, u) {
   var k = cle(u);
-  return fetch(r).then(function (res) {
+  var depart = Promise.resolve(e.preloadResponse).then(function (p) { return p || fetch(r); });
+  var reseau = depart.then(function (res) {
     var type = res.headers.get('content-type') || '';
     if (res.ok && res.status === 200 && type.indexOf('text/html') >= 0) {
       var copie = res.clone();
@@ -120,10 +145,12 @@ function page(e, r, u) {
       }).catch(function () {}));
     }
     return res;
-  }).catch(function (err) {
-    return caches.open(PAGES).then(function (c) {
-      return c.match(k).then(function (t) { return t || c.match(self.location.origin + HORS_LIGNE); });
-    }).then(function (t) { if (t) return t; throw err; });
+  });
+  return course(e, reseau, function () {
+    return caches.open(PAGES).then(function (c) { return c.match(k); });
+  }, DELAI_PAGE).catch(function (err) {
+    return caches.open(PAGES).then(function (c) { return c.match(self.location.origin + HORS_LIGNE); })
+      .then(function (t) { if (t) return t; throw err; });
   });
 }
 function elaguerPages(c) {
@@ -135,14 +162,13 @@ function elaguerPages(c) {
   });
 }
 function reseauDabord(e, r, nom, chemin) {
-  return fetch(r).then(function (res) {
+  var reseau = fetch(r).then(function (res) {
     if (res.ok && res.status === 200) {
       var copie = res.clone();
       e.waitUntil(caches.open(nom).then(function (c) { return c.put(chemin, copie); }).catch(function () {}));
     }
     return res;
-  }).catch(function (err) {
-    return caches.open(nom).then(function (c) { return c.match(chemin); }).then(function (t) { if (t) return t; throw err; });
   });
+  return course(e, reseau, function () { return caches.open(nom).then(function (c) { return c.match(chemin); }); }, DELAI_FIXE);
 }
 
