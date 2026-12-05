@@ -376,3 +376,12 @@ html.mc-i18n body{opacity:0;animation:mcI18nVoir 0s 1.5s forwards}
 .mc-app-retour{flex:none;width:36px;height:36px;display:grid;place-items:center;border-radius:var(--mc-r-sm);border:1px solid var(--mc-line-2);background:transparent;color:var(--mc-text);font:700 26px/1 inherit;cursor:pointer;padding:0 0 3px}
 html.mc-app-ios .mch-logo span{display:none}
 
+
+/* Écrans tactiles (05/12/2026) : sur iPhone, un effet de survol qui fait
+   bouger l'élément (carte qui se soulève, image qui grossit) transforme le
+   1er appui en simple « survol » : l'image bouge, la page ne s'ouvre pas.
+   Sans souris, aucun mouvement ni transition au survol ; l'appui ouvre tout
+   de suite. Les ordinateurs gardent leurs effets. */
+@media (hover:none),(pointer:coarse){
+  a:hover:not(:active),a:hover img,.c-card:hover,.c-card:hover img{transform:none!important;transition:none!important}
+}
