@@ -160,14 +160,118 @@
     }).catch(function () {});
   }
 
+  /* ---------- gestes au pouce (05/12/2026, app installée seulement) ----------
+   * Comme Facebook / Instagram : balayer vers la droite = page précédente ;
+   * vers la gauche = podcast (fiche ou critique) suivant de la liste d'où l'on vient (résultats,
+   * catégorie, classement…), retenue au clic dans sessionStorage « mc-suite ».
+   * Jamais sur une rangée qui défile sur le côté, un champ, une vidéo, la
+   * barre ou l'écran de lecture. Lien « Podcast suivant » visible aussi. */
+  var SUITE = 'mc-suite';
+  function slugDe(href) {
+    try { var u = new URL(href, location.href); } catch (e) { return null; }
+    if (u.origin !== location.origin) return null;
+    // Fiche d'un podcast ou page critique : la clé est le chemin.
+    return /^\/(fiches|episodes)\/[\w-]+\.html$/.test(u.pathname) ? u.pathname : null;
+  }
+  function titreDe(a) {
+    var n = a.querySelector('.card-title,h2,h3,h4,strong'), i = a.querySelector('img[alt]');
+    var t = (n && n.textContent) || (i && i.alt) || a.getAttribute('aria-label') || a.textContent || '';
+    return t.replace(/\s+/g, ' ').trim().slice(0, 80);
+  }
+  function memoriserSuite(ev) {
+    if (!h.classList.contains('mc-app') || ev.defaultPrevented) return;
+    var a = ev.target.closest && ev.target.closest('a[href]');
+    if (!a || !slugDe(a.href)) return;
+    var zone = a.parentElement, liens = [];
+    for (; zone && zone !== d.body; zone = zone.parentElement) {
+      liens = [].slice.call(zone.querySelectorAll('a[href]')).filter(function (x) { return slugDe(x.href); });
+      if (liens.length >= 3) break;
+    }
+    var vus = {}, slugs = [], titres = [];
+    liens.forEach(function (x) { var k = slugDe(x.href); if (!vus[k]) { vus[k] = 1; slugs.push(k); titres.push(titreDe(x)); } });
+    if (slugs.length < 2) return;
+    try { sessionStorage.setItem(SUITE, JSON.stringify({ slugs: slugs.slice(0, 300), titres: titres.slice(0, 300) })); } catch (e) {}
+  }
+  function suivant() {
+    var ici = slugDe(location.href), l = null;
+    if (!ici) return null;
+    try { l = JSON.parse(sessionStorage.getItem(SUITE) || 'null'); } catch (e) {}
+    if (!l || !Array.isArray(l.slugs)) return null;
+    var i = l.slugs.indexOf(ici);
+    return i >= 0 && i + 1 < l.slugs.length ? { slug: l.slugs[i + 1], titre: l.titres[i + 1] || '' } : null;
+  }
+  function allerSuivant(s, comment) {
+    ga('app_geste', { sens: 'suivant', par: comment });
+    location.href = s.slug;
+  }
+  function retour() {
+    ga('app_geste', { sens: 'retour', par: 'geste' });
+    if (history.length > 1) history.back(); else location.href = '/';
+  }
+  function lienSuivant() {
+    var s = suivant();
+    if (!s || !h.classList.contains('mc-app') || d.querySelector('.mc-suite-lien')) return;
+    var a = el('a', 'mc-suite-lien'); a.href = s.slug;
+    a.appendChild(el('span', 'mc-suite-eyebrow', 'Podcast suivant · ou balaie vers la gauche'));
+    a.appendChild(el('span', 'mc-suite-titre', (s.titre || 'Suivant') + ' ›'));
+    a.addEventListener('click', function (e) { e.preventDefault(); allerSuivant(s, 'lien'); });
+    var pied = d.querySelector('footer');
+    if (pied) pied.before(a); else d.body.appendChild(a);
+  }
+  function defilable(n) {
+    for (; n && n !== d.body && n !== h; n = n.parentElement) {
+      if (n.scrollWidth > n.clientWidth + 4) { var o = getComputedStyle(n).overflowX; if (o === 'auto' || o === 'scroll') return true; }
+    }
+    return false;
+  }
+  var g = null, pastille = null;
+  function montrer(sens, force, texte) {
+    if (!pastille) { pastille = el('div', 'mc-geste'); pastille.setAttribute('aria-hidden', 'true'); d.body.appendChild(pastille); }
+    pastille.className = 'mc-geste ' + (sens === 'retour' ? 'mc-geste-g' : 'mc-geste-d') + (force >= 1 ? ' mc-geste-pret' : '');
+    pastille.textContent = texte;
+    pastille.style.opacity = String(Math.min(1, 0.25 + force));
+  }
+  function cacher() { if (pastille) pastille.style.opacity = '0'; }
+  function gestes() {
+    var SEUIL = 80;
+    d.addEventListener('touchstart', function (e) {
+      g = null;
+      if (!h.classList.contains('mc-app') || e.touches.length !== 1 || h.classList.contains('cs-ecran-ouvert')) return;
+      var t = e.touches[0], n = e.target;
+      if (t.clientX < 24) return;                    // bord gauche : laissé au système
+      if (n.closest && n.closest('input,textarea,select,video,iframe,.cs-ecran,.cs-barre,.cs-video,.mc-app-nav')) return;
+      if (defilable(n)) return;
+      g = { x: t.clientX, y: t.clientY, t: Date.now(), ok: null, s: suivant(), accueil: /^\/(index\.html)?$/.test(location.pathname) };
+    }, { passive: true });
+    d.addEventListener('touchmove', function (e) {
+      if (!g) return;
+      var t = e.touches[0], dx = t.clientX - g.x, dy = t.clientY - g.y;
+      if (g.ok === null && (Math.abs(dx) > 12 || Math.abs(dy) > 12)) g.ok = Math.abs(dx) > 1.5 * Math.abs(dy);
+      if (!g.ok) return;
+      g.dx = dx;
+      if (dx > 0 && !g.accueil) montrer('retour', dx / SEUIL, '‹ Retour');
+      else if (dx < 0 && g.s) montrer('suivant', -dx / SEUIL, (g.s.titre || 'Suivant') + ' ›');
+      else cacher();
+    }, { passive: true });
+    function fin() {
+      var x = g; g = null; cacher();
+      if (!x || !x.ok || !x.dx || Date.now() - x.t > 900 || Math.abs(x.dx) < SEUIL) return;
+      if (x.dx > 0 && !x.accueil) retour();
+      else if (x.dx < 0 && x.s) allerSuivant(x.s, 'geste');
+    }
+    d.addEventListener('touchend', fin, { passive: true });
+    d.addEventListener('touchcancel', function () { g = null; cacher(); }, { passive: true });
+  }
+
   function tout() { majCompte(); continuer(); }
   function demarrer() {
-    navigation(); continuer(); reseau(); pagesGardees();
+    navigation(); continuer(); reseau(); pagesGardees(); lienSuivant(); gestes();
+    d.addEventListener('click', memoriserSuite);
     window.addEventListener('online', reseau); window.addEventListener('offline', reseau);
     d.addEventListener('mc-barre', tout);
     window.addEventListener('storage', function (e) { if (e.key === CLE) tout(); });
     window.addEventListener('pageshow', function (e) { if (e.persisted) tout(); });
   }
-  window.MCApp = { navigation: navigation, continuer: continuer };
+  window.MCApp = { navigation: navigation, continuer: continuer, suite: lienSuivant };
   if (d.readyState === 'loading') d.addEventListener('DOMContentLoaded', demarrer); else demarrer();
 })();

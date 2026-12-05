@@ -607,4 +607,16 @@ html.mc-console img.cs-vign{background-color:var(--cs-touche)}
 html.mc-console img.cs-vu{animation:cs-fondu .3s ease-out}
 @keyframes cs-fondu{from{opacity:.25}to{opacity:1}}
 @media (prefers-reduced-motion:reduce){html.mc-console img.cs-vu{animation:none}}
-
+/* Gestes au pouce (05/12/2026, app installée) : pastille de retour / suivant
+   et lien « Podcast suivant » en bas de fiche. */
+.mc-geste{position:fixed;top:45%;z-index:690;max-width:70vw;padding:10px 14px;border-radius:999px;pointer-events:none;
+  background:var(--cs-panneau,#f1ede4);color:var(--cs-encre,#141414);border:2px solid var(--cs-encre,#141414);
+  font:700 14px var(--cs-mono);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;opacity:0;transition:opacity .12s}
+.mc-geste-g{left:10px}
+.mc-geste-d{right:10px}
+.mc-geste-pret{background:var(--cs-orange,#ff5a1f);border-color:var(--cs-orange,#ff5a1f);color:#fff}
+.mc-suite-lien{display:flex;flex-direction:column;gap:2px;margin:24px 16px;padding:14px 16px;border-radius:12px;text-decoration:none!important;
+  background:var(--cs-panneau,#f1ede4);color:var(--cs-encre,#141414)!important;border:2px solid var(--cs-encre,#141414)}
+.mc-suite-eyebrow{font:600 12px var(--cs-mono);opacity:.7}
+.mc-suite-titre{font:800 16px var(--cs-mono)}
+@media (prefers-reduced-motion:reduce){.mc-geste{transition:none}}
