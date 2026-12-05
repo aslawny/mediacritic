@@ -666,4 +666,5 @@ html.mc-glisse-fin body>:not(.mc-app-nav):not(.cs-barre):not(.cs-video):not(.mc-
 .mc-app-nav-neuf{position:absolute;top:6px;left:calc(50% - 18px);width:9px;height:9px;border-radius:50%;background:var(--cs-orange)}
 @media (max-width:760px){.mc-nv{margin:12px 16px;padding:12px}.mc-nv-h{font-size:13px}}
 @media (max-width:480px){.mc-nv-l{gap:8px}.mc-nv-img{width:44px;height:44px}.mc-nv-b{width:36px;height:36px}.mc-nv .mc-nv-vu{display:none}.mc-suivis .mc-nv-vu{display:inline-block}}
-
+/* ▶ de notre critique déjà dans l'en-tête (« ▶ Notre critique ») : pas de doublon (05/12/2026). */
+html.mc-console .mc-ec-play.cs-doublon{display:none!important}
