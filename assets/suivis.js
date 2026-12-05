@@ -202,7 +202,7 @@
     if (window.MCListe && MCListe.chargerCritiques) MCListe.chargerCritiques().then(function () { setTimeout(function () { poser(MCListe.slugCritique(m[2] + '.html')); }, 400); });
   }
 
-  // Accueil : après « Continuer l'écoute ».
+  // Accueil : en tête, avant .cs-haut.
   var blocAccueil = null;
   function accueil() {
     if (!/^\/(index\.html)?$/.test(location.pathname) || !suivis().length) return;

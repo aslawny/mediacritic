@@ -65,65 +65,9 @@
     compte.parentNode.setAttribute('aria-label', 'Ma liste' + (n ? ' (' + n + ')' : ''));
   }
 
-  /* ---------- « Continuer l'écoute » (accueil) ---------- */
-  function aReprendre() {
-    var l = liste();
-    if (!l) return null;
-    var pos = l.positions, ec = l.ecoutes, tous = [];
-    l.listes.forEach(function (x) { tous = tous.concat(x.items || []); });
-    function commence(x) {
-      var p = pos[x.id] || 0;
-      return p > 0 && !ec[x.id] && !(x.duree && p >= 0.95 * x.duree);
-    }
-    var c = l.courant && tous.find(function (x) { return x.id === l.courant; });
-    if (c && commence(c)) return { item: c, pos: pos[c.id], mode: 'reprendre' };
-    var autre = tous.find(commence);
-    if (autre) return { item: autre, pos: pos[autre.id], mode: 'reprendre' };
-    var a = active(l), reste = (a.items || []).filter(function (x) { return !ec[x.id]; });
-    return reste.length ? { item: reste[0], pos: 0, mode: 'liste', n: reste.length } : null;
-  }
-  var carte = null;
-  function continuer() {
-    if (!/^\/(index\.html)?$/.test(location.pathname)) return;
-    var ref = d.querySelector('.cs-haut') || d.querySelector('body > .hero');
-    var r = aReprendre();
-    if (!r || !ref) { if (carte) { carte.remove(); carte = null; } return; }
-    var it = r.item, b = window.MCBarre, e = b && b.etat ? b.etat() : {};
-    var enCours = e.id === it.id && e.joue;
-    if (!carte) { carte = el('section', 'mc-continuer'); carte.setAttribute('aria-label', 'Continuer l\'écoute'); ref.before(carte); }
-    carte.textContent = '';
-    if (it.image) {
-      var img = el('img', 'mc-co-img'); img.alt = ''; img.width = 64; img.height = 64;
-      img.referrerPolicy = 'no-referrer'; img.src = it.image;
-      carte.appendChild(img);
-    }
-    var txt = el('div', 'mc-co-txt');
-    txt.appendChild(el('p', 'mc-co-eyebrow', enCours ? 'En cours d\'écoute'
-      : r.mode === 'reprendre' ? 'Continuer l\'écoute' : 'Ta liste · ' + r.n + ' à écouter'));
-    txt.appendChild(el('p', 'mc-co-titre', it.titre || 'Épisode'));
-    if (it.emission) {
-      var s = el(it.lien ? 'a' : 'span', 'mc-co-sous', it.emission);
-      if (it.lien) s.href = it.lien;
-      txt.appendChild(s);
-    }
-    if (r.mode === 'reprendre' && it.duree) {
-      var barre = el('div', 'mc-co-prog'), plein = el('span');
-      plein.style.width = Math.min(100, Math.round(100 * r.pos / it.duree)) + '%';
-      barre.appendChild(plein); txt.appendChild(barre);
-      txt.appendChild(el('p', 'mc-co-reste', 'Reste ' + duree(it.duree - r.pos)));
-    }
-    carte.appendChild(txt);
-    var bt = el('button', 'mc-co-play', enCours ? '⤢' : '▶'); bt.type = 'button';
-    var lab = enCours ? 'Ouvrir le lecteur' : (r.mode === 'reprendre' ? 'Reprendre « ' : 'Écouter « ') + (it.titre || 'l\'épisode') + ' »';
-    bt.setAttribute('aria-label', lab); bt.title = lab;
-    bt.addEventListener('click', function () {
-      var m = window.MCBarre;
-      if (enCours && m && m.ecran) { m.ecran(); return; }
-      ga('continuer_ecoute', { mode: r.mode, type: it.type });
-      if (m && m.dispo()) m.jouer(it.id); else location.href = '/ecouter.html';
-    });
-    carte.appendChild(bt);
-  }
+  /* « Continuer l'écoute » en tête de l'accueil : retiré le 05/12/2026, il
+   * doublait la barre de lecture du bas (décision de l'utilisateur). Le temps
+   * restant est désormais affiché dans la barre (barre.js). */
 
   /* ---------- sans réseau (étape 3) ---------- */
   var bandeau = null;
@@ -287,9 +231,9 @@
     window.addEventListener('pageshow', function () { h.classList.remove('mc-glisse', 'mc-glisse-fin'); h.style.removeProperty('--mc-dx'); });
   }
 
-  function tout() { majCompte(); continuer(); }
+  function tout() { majCompte(); }
   function demarrer() {
-    navigation(); continuer(); reseau(); pagesGardees(); lienSuivant();
+    navigation(); reseau(); pagesGardees(); lienSuivant();
     // Suivre et Nouveautés (étape 4a, 05/12/2026) : assets/suivis.js.
     if (!window.MCSuivis && !d.querySelector('script[src="/assets/suivis.js"]')) {
       var sv = d.createElement('script'); sv.src = '/assets/suivis.js'; sv.async = true; d.head.appendChild(sv);
@@ -300,6 +244,6 @@
     window.addEventListener('storage', function (e) { if (e.key === CLE) tout(); });
     window.addEventListener('pageshow', function (e) { if (e.persisted) tout(); });
   }
-  window.MCApp = { navigation: navigation, continuer: continuer, suite: lienSuivant };
+  window.MCApp = { navigation: navigation, suite: lienSuivant };
   if (d.readyState === 'loading') d.addEventListener('DOMContentLoaded', demarrer); else demarrer();
 })();
