@@ -290,6 +290,10 @@
   function tout() { majCompte(); continuer(); }
   function demarrer() {
     navigation(); continuer(); reseau(); pagesGardees(); lienSuivant();
+    // Suivre et Nouveautés (étape 4a, 05/12/2026) : assets/suivis.js.
+    if (!window.MCSuivis && !d.querySelector('script[src="/assets/suivis.js"]')) {
+      var sv = d.createElement('script'); sv.src = '/assets/suivis.js'; sv.async = true; d.head.appendChild(sv);
+    }
     d.addEventListener('click', memoriserSuite);
     window.addEventListener('online', reseau); window.addEventListener('offline', reseau);
     d.addEventListener('mc-barre', tout);

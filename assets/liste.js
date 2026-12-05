@@ -182,7 +182,9 @@
   // Tous les episodes lisibles d'une fiche, du plus recent au plus ancien
   // (meme ordre de preference qu'avant : episodes recents, puis videos, puis
   // a defaut l'API publique d'Apple).
-  function episodesFiche(slug) {
+  // frais (Suivre, 05/12/2026) : podcasts, l'API Apple est interrogée en plus
+  // des épisodes gardés (mis à jour par le robot, parfois en retard).
+  function episodesFiche(slug, frais) {
     // Fiche francaise, sinon catalogue international (data/content_intl, 23/11/2026).
     return jsonDe('/data/content/' + slug + '.json').catch(function () {
       return jsonDe('/data/content_intl/' + slug + '.json');
@@ -208,7 +210,7 @@
           });
       }
       var tid = ((d.platforms || {}).apple || {}).trackId;
-      if (l.length || !tid) return l;
+      if (!tid || (l.length && !frais)) return l;
       return jsonDe('https://itunes.apple.com/lookup?id=' + encodeURIComponent(tid) + '&country=fr&entity=podcastEpisode&limit=10').then(function (j) {
         (j.results || []).filter(function (x) { return x.wrapperType === 'podcastEpisode' && /^https:\/\//.test(x.episodeUrl || ''); })
           .sort(function (a, b) { return (a.releaseDate || '') < (b.releaseDate || '') ? 1 : -1; })
@@ -216,8 +218,9 @@
             garder(fait('audio', r.episodeUrl, r.trackName, (r.releaseDate || '').slice(0, 10),
                         r.trackTimeMillis ? Math.round(r.trackTimeMillis / 1000) : null));
           });
+        if (frais) l.sort(function (a, b) { return (a.date || '') < (b.date || '') ? 1 : -1; });
         return l;
-      });
+      }, function (e) { if (frais) return l; throw e; });
     });
   }
   function depuisFiche(slug) {
@@ -361,6 +364,7 @@
     slugCritique: slugCritique,
     pageCritique: pageCritique,
     suiteEmission: suiteEmission,
+    episodes: episodesFiche,
     pastille: pastille,
     toast: toast,
     nomActif: nomActif
