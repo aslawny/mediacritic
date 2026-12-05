@@ -238,6 +238,37 @@
     cacheMC = cacheMC || jsonDe('/data/ecoute-mc.json');
     return cacheMC.then(function (t) { return t[page] || null; });
   }
+  /* ▶ et + lisent L'ÉMISSION, même sur une carte de critique (décision de
+   * l'utilisateur, 05/12/2026) ; notre épisode se lance par « Notre critique ».
+   * Page critique -> fiche de l'émission : data/mc_reviews.json (page, slug). */
+  var critiques = null, critiquesPrets = null;
+  function chargerCritiques() {
+    if (!critiquesPrets) {
+      critiquesPrets = jsonDe('/data/mc_reviews.json').then(function (t) {
+        var m = {};
+        Object.keys(t || {}).forEach(function (k) { var x = t[k]; if (x && x.page && x.slug && !x.hors_serie) m[x.page] = x.slug; });
+        critiques = m; return m;
+      }).catch(function () { critiquesPrets = null; return {}; });
+    }
+    return critiquesPrets;
+  }
+  function slugCritique(page) { return critiques && critiques[page] || null; }   // synchrone si déjà chargé
+  function pageCritique(slug) {
+    if (!critiques) return null;
+    for (var p in critiques) if (critiques[p] === slug) return p;
+    return null;
+  }
+  // Dernier épisode lisible de l'émission d'une critique ; à défaut, notre critique.
+  function emissionDeCritique(page) {
+    return chargerCritiques().then(function (m) {
+      return m[page] ? depuisFiche(m[page]).catch(function () { return null; }) : null;
+    }).then(function (it) { return it || depuisCritique(page); });
+  }
+  function resoudre(slug, page, notre) {
+    if (notre) return depuisCritique(page);
+    if (slug) return depuisFiche(slug).then(function (it) { return it || (page ? depuisCritique(page) : null); });
+    return emissionDeCritique(page);
+  }
   function nomCarte(a) {
     var t = a.querySelector('.card-title,.cl-titre,.top-titre,.sim-title,.c-title,h2,h3');
     var img = a.querySelector('img');
@@ -257,8 +288,9 @@
     var b = document.createElement('button');
     b.type = 'button'; b.className = 'mc-ec-carte'; b.textContent = '+';
     b.setAttribute(m ? 'data-mc-fiche' : 'data-mc-critique', m ? m[1] : e[1]);
-    b.setAttribute('aria-label', (m ? 'Ajouter le dernier épisode de ' : 'Ajouter notre critique de ') + (nom || 'ce contenu') + ' à ma liste d\'écoute');
-    b.title = m ? 'Ajouter le dernier épisode à ma liste' : 'Ajouter notre épisode à ma liste';
+    if (!m) chargerCritiques();
+    b.setAttribute('aria-label', 'Ajouter le dernier épisode de ' + (nom || 'ce contenu') + ' à ma liste d\'écoute');
+    b.title = 'Ajouter le dernier épisode à ma liste';
     // Petite vignette (lignes de classement) : bouton a cote du lien ;
     // grande vignette (cartes) : bouton pose dans le coin de l'image.
     var hote = img.parentElement === a ? a : img.parentElement;
@@ -289,7 +321,7 @@
     if (b.getAttribute('aria-busy') === 'true') return;
     b.setAttribute('aria-busy', 'true'); b.textContent = '…';
     var slug = b.getAttribute('data-mc-fiche'), page = b.getAttribute('data-mc-critique');
-    (slug ? depuisFiche(slug) : depuisCritique(page)).then(function (item) {
+    resoudre(slug, page, false).then(function (item) {
       if (!item) { toast('Pas encore d\'épisode lisible ici : ouvre la fiche pour l\'écouter sur ta plateforme.'); b.textContent = '+'; return; }
       var r = ajouter(item, false);
       toast(r === 'deja' ? 'Déjà dans « ' + nomActif() + ' »' : 'Ajouté à « ' + nomActif() + ' » 🎧 ' + (item.titre ? '· ' + item.titre.slice(0, 60) : ''));
@@ -324,7 +356,10 @@
     ecouter: function (item) { ajouter(item, true); ouvrirLecteur(item.id); },
     // Barre de lecture (apercu Console) : dernier episode lisible d'une fiche
     // ou de notre critique, meme resolution que le « + ».
-    resoudre: function (slug, page) { return slug ? depuisFiche(slug) : depuisCritique(page); },
+    resoudre: resoudre,
+    chargerCritiques: chargerCritiques,
+    slugCritique: slugCritique,
+    pageCritique: pageCritique,
     suiteEmission: suiteEmission,
     pastille: pastille,
     toast: toast,
