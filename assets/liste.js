@@ -179,6 +179,15 @@
     return fetch(url, { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); });
   }
   function texte(s) { return typeof s === 'string' ? s : ''; }
+  // Videos recentes des chaines actives, un seul fichier lu une fois par page.
+  // Absent ou illisible : objet vide, on garde les videos de la fiche.
+  var ytCache = null;
+  function ytRecentes() {
+    if (!ytCache) ytCache = jsonDe('/data/yt-recentes.json').then(function (j) {
+      return j && typeof j === 'object' ? j : {};
+    }, function () { return {}; });
+    return ytCache;
+  }
   // Tous les episodes lisibles d'une fiche, du plus recent au plus ancien
   // (meme ordre de preference qu'avant : episodes recents, puis videos, puis
   // a defaut l'API publique d'Apple).
@@ -202,13 +211,23 @@
         if (/^https:\/\//.test(e.audio || '')) garder(fait('audio', e.audio, e.titre, e.date, e.duree));
         else if (/^[\w-]{11}$/.test(e.video || '')) garder(fait('youtube', e.video, e.titre, e.date, null));
       });
-      // Chaine YouTube : les 15 dernieres videos prolongent la liste.
-      if (l.every(function (x) { return x.type === 'youtube'; })) {
-        (d.videos || []).slice().sort(function (a, b) { return (a.date || '') < (b.date || '') ? 1 : -1; })
-          .forEach(function (v) {
-            if (/^[\w-]{11}$/.test(v.video || '')) garder(fait('youtube', v.video, v.titre, v.date, null));
-          });
-      }
+      // Chaine YouTube : les 15 dernieres videos prolongent la liste, et les
+      // videos de la nuit (data/yt-recentes.json, robot du 05/12/2026) passent
+      // devant : les videos gardees dans la fiche ont parfois des semaines.
+      var chaine = l.every(function (x) { return x.type === 'youtube'; });
+      return (chaine ? ytRecentes() : Promise.resolve(null)).then(function (r) {
+        if (r) {
+          var vids = (d.videos || []).slice();
+          (r[slug] || []).forEach(function (v) { vids.push({ video: v[0], date: v[1], titre: v[2] }); });
+          vids.sort(function (a, b) { return (a.date || '') < (b.date || '') ? 1 : -1; })
+            .forEach(function (v) {
+              if (/^[\w-]{11}$/.test(v.video || '')) garder(fait('youtube', v.video, v.titre, v.date, null));
+            });
+          l.sort(function (a, b) { return (a.date || '') < (b.date || '') ? 1 : -1; });
+        }
+        return apple();
+      });
+      function apple() {
       var tid = ((d.platforms || {}).apple || {}).trackId;
       if (!tid || (l.length && !frais)) return l;
       return jsonDe('https://itunes.apple.com/lookup?id=' + encodeURIComponent(tid) + '&country=fr&entity=podcastEpisode&limit=10').then(function (j) {
@@ -221,6 +240,7 @@
         if (frais) l.sort(function (a, b) { return (a.date || '') < (b.date || '') ? 1 : -1; });
         return l;
       }, function (e) { if (frais) return l; throw e; });
+      }
     });
   }
   function depuisFiche(slug) {
