@@ -620,3 +620,13 @@ html.mc-console img.cs-vu{animation:cs-fondu .3s ease-out}
 .mc-suite-eyebrow{font:600 12px var(--cs-mono);opacity:.7}
 .mc-suite-titre{font:800 16px var(--cs-mono)}
 @media (prefers-reduced-motion:reduce){.mc-geste{transition:none}}
+/* La page suit le pouce (05/12/2026), puis glisse hors de l'écran ou revient
+   en place ; à l'arrivée, la nouvelle page apparaît en fondu (app installée). */
+html.mc-glisse body>:not(.mc-app-nav):not(.cs-barre):not(.cs-video):not(.mc-geste):not(.cs-ecran):not(.mc-toast):not(script):not(style){transform:translate3d(var(--mc-dx,0px),0,0)}
+html.mc-glisse-fin body>:not(.mc-app-nav):not(.cs-barre):not(.cs-video):not(.mc-geste):not(.cs-ecran):not(.mc-toast):not(script):not(style){transition:transform .18s ease-out}
+@media (display-mode:standalone){
+  @view-transition{navigation:auto}
+  ::view-transition-group(root){animation-duration:.2s}
+}
+@media (prefers-reduced-motion:reduce){html.mc-glisse-fin body>*{transition:none!important}}
+
