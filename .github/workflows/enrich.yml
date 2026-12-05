@@ -212,6 +212,19 @@ jobs:
             python scripts/generate_fiches_intl.py
           fi
 
+      # 6-yt. Videos recentes des chaines YouTube actives (05/12/2026) : un
+      #     seul fichier compact, data/yt-recentes.json, lu par le lecteur
+      #     pour que ▶ et « Nouveautés de tes suivis » aient la video du jour.
+      #     Borne dans le temps ; une panne garde le fichier de la veille.
+      - name: Videos YouTube recentes
+        working-directory: site
+        continue-on-error: true
+        timeout-minutes: 8
+        run: |
+          if [ -f "scripts/yt_recentes.py" ]; then
+            python scripts/yt_recentes.py
+          fi
+
       # 6a. Pages categories. Elles n etaient regenerees qu a la main : le bot
       #     ajoutant ~50 entrees par nuit, leurs compteurs derivaient. C est
       #     exactement l incoherence relevee en relecture (« 94 contenus
