@@ -581,23 +581,6 @@ html.mc-app.cs-avec-barre.cs-barre-reduite body{padding-bottom:calc(var(--mc-nav
 html.mc-app.cs-barre-reduite .cs-video{bottom:calc(var(--mc-nav-h) + 56px)}
 html.mc-app.cs-avec-barre.cs-barre-reduite .mc-toast{bottom:calc(var(--mc-nav-h) + 66px)}
 
-/* « Continuer l'écoute » en tête de l'accueil (app.js). */
-.mc-continuer{display:flex;align-items:center;gap:14px;box-sizing:border-box;width:calc(100% - 32px);max-width:1200px;margin:14px auto 4px;
-  padding:12px 14px;border-radius:12px;background:var(--cs-panneau);color:var(--cs-encre);border:2px solid var(--cs-trait);box-shadow:0 3px 0 var(--cs-trait)}
-.mc-co-img{width:64px;height:64px;flex:none;object-fit:cover;border-radius:8px;box-shadow:0 0 0 2px var(--cs-encre)}
-.mc-co-txt{flex:1;min-width:0}
-.mc-co-txt p{margin:0}
-.mc-co-eyebrow{font:700 10px var(--cs-mono);text-transform:uppercase;letter-spacing:.08em;color:var(--cs-orange-txt)}
-.mc-co-titre{font:800 15px/1.3 var(--mc-font);margin-top:2px!important;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.mc-co-sous{display:inline-block;max-width:100%;font:700 10px var(--cs-mono);text-transform:uppercase;letter-spacing:.06em;color:var(--mc-text-2)!important;
-  text-decoration:none;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.mc-co-prog{height:4px;border-radius:2px;background:var(--mc-line);margin-top:8px;overflow:hidden}
-.mc-co-prog span{display:block;height:100%;background:var(--cs-orange)}
-.mc-co-reste{font:700 10px var(--cs-mono);color:var(--mc-text-3);margin-top:4px!important}
-.mc-co-play{flex:none;width:52px;height:52px;border-radius:50%;border:0;cursor:pointer;background:var(--cs-orange);color:#121212;font-size:18px;
-  box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 3px 0 #a8330a}
-.mc-co-play:active{transform:translateY(2px)}
-.mc-co-play:focus-visible{outline:3px solid var(--cs-orange);outline-offset:3px}
 /* Sans réseau (app mobile, étape 3, 03/12/2026) : bandeau sous l'en-tête. */
 .mc-hl-bandeau{position:fixed;left:12px;right:12px;top:calc(64px + env(safe-area-inset-top));z-index:520;max-width:560px;margin:0 auto;
   padding:10px 14px;border-radius:10px;background:var(--cs-noir);color:#f3f1ec;font:600 13px/1.4 var(--mc-font);

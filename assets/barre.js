@@ -263,7 +263,10 @@
     if (glisse || !courant) return;
     var dd = duree(), p = position();
     q.ecoule.textContent = hms(p);
-    q.total.textContent = dd ? hms(dd) : '--:--';
+    // Temps restant plutôt que durée totale (05/12/2026) : remplace le bloc
+    // « Continuer l'écoute » de l'accueil, retiré. La durée reste dans l'infobulle.
+    q.total.textContent = dd ? '-' + hms(dd - p) : '--:--';
+    q.total.title = dd ? 'Reste ' + hms(dd - p) + ' sur ' + hms(dd) : '';
     q.piste.value = dd ? Math.round(1000 * p / dd) : 0;
     q.piste.setAttribute('aria-valuetext', hms(p) + ' sur ' + (dd ? hms(dd) : 'durée inconnue'));
     majEcranTemps();
