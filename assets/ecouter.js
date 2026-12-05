@@ -454,6 +454,8 @@
       if (pos[id]) data.positions[id] = Math.floor(pos[id]);
       if (ec[id]) data.ecoutes[id] = 1;
     });
+    // Suivis (étape 4a, 05/12/2026) : voyagent avec la sauvegarde.
+    if (window.MCSuivis) data.suivis = MCSuivis.exporter();
     var n = data.listes.reduce(function (s, l) { return s + l.i.length; }, 0);
     var blob = new Blob([JSON.stringify(data, null, 1)], { type: 'application/json' });
     var a = document.createElement('a');
@@ -476,11 +478,13 @@
       if (!d || d.format !== FORMAT || !Array.isArray(d.listes)) { erreur('Ce fichier n\'est pas une sauvegarde de Ma liste MediaCritic.'); return; }
       var listes = d.listes.slice(0, 50).map(function (l) { return l && valider({ n: l.n, i: Array.isArray(l.i) ? l.i.slice(0, 500) : [] }); })
         .filter(Boolean);
-      if (!listes.length) { erreur('Ce fichier ne contient aucun épisode lisible.'); return; }
+      var nSuivis = d.suivis && typeof d.suivis === 'object' ? Object.keys(d.suivis).length : 0;
+      if (!listes.length && !nSuivis) { erreur('Ce fichier ne contient aucun épisode lisible.'); return; }
       var n = listes.reduce(function (s, l) { return s + l.items.length; }, 0);
       zone.textContent = '';
       zone.appendChild(el('h2', { id: 'ecl-import-titre', texte: 'Sauvegarde à importer' }));
-      zone.appendChild(el('p', { classe: 'ecl-import-nom', texte: listes.length + ' liste' + (listes.length > 1 ? 's' : '') + ' · ' + n + ' épisode' + (n > 1 ? 's' : '') }));
+      zone.appendChild(el('p', { classe: 'ecl-import-nom', texte: listes.length + ' liste' + (listes.length > 1 ? 's' : '') + ' · ' + n + ' épisode' + (n > 1 ? 's' : '') +
+        (nSuivis ? ' · ' + nSuivis + ' émission' + (nSuivis > 1 ? 's' : '') + ' suivie' + (nSuivis > 1 ? 's' : '') : '') }));
       var ul = el('ul', { classe: 'ecl-import-liste' });
       listes.slice(0, 8).forEach(function (l) { ul.appendChild(el('li', { texte: '« ' + l.nom + ' » · ' + l.items.length + ' épisode' + (l.items.length > 1 ? 's' : '') })); });
       if (listes.length > 8) ul.appendChild(el('li', { texte: '… et ' + (listes.length - 8) + ' autre(s)' }));
@@ -511,9 +515,12 @@
         Object.keys(ec).forEach(function (id) { if (!(id in liste.ecoutes)) liste.ecoutes[id] = 1; });
         var premiere = null;
         listes.forEach(function (l) { var nl = nouvelleListe(l.nom, l.items); if (!premiere) premiere = nl; });
-        liste.active = premiere.id; sauver(); rendreListe();
+        if (premiere) liste.active = premiere.id;
+        sauver(); rendreListe();
+        var ns = nSuivis && window.MCSuivis ? MCSuivis.importer(d.suivis) : 0;   // jamais de remplacement
         zone.hidden = true;
-        message(listes.length + ' liste' + (listes.length > 1 ? 's' : '') + ' ajoutée' + (listes.length > 1 ? 's' : '') + ' depuis le fichier.');
+        message(listes.length + ' liste' + (listes.length > 1 ? 's' : '') + ' ajoutée' + (listes.length > 1 ? 's' : '') +
+          (ns ? ', ' + ns + ' suivi' + (ns > 1 ? 's' : '') : '') + ' depuis le fichier.');
         try { if (window.gtag) window.gtag('event', 'liste_importer_fichier', { nombre: n }); } catch (e) {}
       });
       non.addEventListener('click', function () { zone.hidden = true; });

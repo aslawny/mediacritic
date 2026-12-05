@@ -30,7 +30,7 @@ var PAGES = 'mc-pages-v1', FIXES = 'mc-fixes-v1', MAX_PAGES = 40;
 var HORS_LIGNE = '/hors-ligne.html';
 var GARDEES = ['/', '/ecouter.html', HORS_LIGNE];                 // pages prêtes dès l'installation
 var A_GARDER = ['/assets/mc.css', '/assets/console.css', '/assets/ecouter.css', '/assets/liste.js', '/assets/console.js',
-  '/assets/barre.js', '/assets/app.js', '/assets/ecouter.js', '/assets/i18n.js', '/assets/partage.js',
+  '/assets/barre.js', '/assets/app.js', '/assets/suivis.js', '/assets/ecouter.js', '/assets/i18n.js', '/assets/partage.js',
   '/data/catalog-lite.json', '/data/non-lisible.json', '/manifest.webmanifest'];
 var FIXES_RE = /^\/(assets\/[\w.\/-]+\.(js|css)|assets\/app\/[\w.-]+|data\/(catalog-lite|non-lisible|mc_reviews)\.json|manifest\.webmanifest)$/;
 var MAX = 800;
