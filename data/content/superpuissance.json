@@ -61,25 +61,29 @@
   "derniere_activite": "2026-11-17",
   "frequence_jours": 29,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-04",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mosthelpful",
+    "releve": "2026-12-05",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "Claude denis laubriet",
+        "titre": "Bravo !",
+        "texte": "Merci pour cet excellent podcast, à la fois pour son sujet et pour son format. Ayant travaille 16 ans en Chine au sein d’une SOE ( CHEMchina ) , j’ai retrouvé dans l’intervention de Julien, toutes les raisons pour lesquelles on aime la Chine, on la respecte et comme il le dit trè…"
+      },
+      {
+        "note": 5,
+        "auteur": "Bruno Grangier",
+        "titre": "Superpuissance = Superpodcast",
+        "texte": "Podcast intelligent pour ceux qui veulent savoir comment fonctionne la Chine, ses entreprises, et prendre conscience de ce qu’elle représente. Première épisode sur Tencent : un géant méconnu de la tech, du jeux vidéo, de l’IA…"
+      },
+      {
+        "note": 5,
+        "auteur": "Sabina Cristova",
+        "titre": "Intéressant et utile !",
+        "texte": "Très intéressant ! Des éclairages utiles pour tous ceux qui se développent sur le marché chinois ou qui qui s’intéressent à l’économie mondiale."
+      }
     ]
   }
 }

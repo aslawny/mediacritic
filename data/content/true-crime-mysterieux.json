@@ -61,25 +61,29 @@
   "derniere_activite": "2025-07-09",
   "frequence_jours": 0,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-03",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mosthelpful",
+    "releve": "2026-12-05",
+    "extraits": [
+      {
+        "note": 4,
+        "auteur": "Helenebones",
+        "titre": "Beaucoup trop de pub",
+        "texte": "Les podcast sont intéressants, bien narrés mais alors, il y a beaucoup beaucoup trop de pub !! 45’ de posts, 4 coupures pour pub ! Je comprends le besoin de sponsors pour nous livrer du contenu gratuit mais la, c’est abusé…"
+      },
+      {
+        "note": 1,
+        "auteur": "384ar",
+        "titre": "Folie pure !",
+        "texte": "Des pubs interminables qui coupent le discours abusivement EN ANGLAIS ... Adieu."
+      },
+      {
+        "note": 2,
+        "auteur": "Tyskrel",
+        "titre": "Très belle idée mais",
+        "texte": "🤔 pourquoi autant de pubs ; l’idée est super car en français mais les AI n’ont pas besoin d’être payés donc vous pourriez les supprimer !!!!! Et de 6 pubs en anglais et j’en suis pas à la moitié du podcast !"
+      }
     ]
   }
 }

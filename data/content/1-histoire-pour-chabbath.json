@@ -51,25 +51,23 @@
   "derniere_activite": "2026-11-19",
   "frequence_jours": 7,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-03",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mosthelpful",
+    "releve": "2026-12-05",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "Ifergan.A",
+        "titre": "Histoire du vendredi",
+        "texte": "Chaque jeudi nous sommes contents de recevoir l’histoire captivante . Merci pour votre investissement."
+      },
+      {
+        "note": 5,
+        "auteur": "AaTe2012",
+        "titre": "Les histoires",
+        "texte": "J'adore ces histoires Très interessantes et très instructives"
+      }
     ]
   }
 }

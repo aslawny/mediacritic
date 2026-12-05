@@ -61,25 +61,29 @@
   "derniere_activite": "2021-06-19",
   "frequence_jours": 21,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-03",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mosthelpful",
+    "releve": "2026-12-05",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "ptitelaet",
+        "titre": "Merci.",
+        "texte": "Merci pour ce podcast vraiment très intéressant... C’est comme si j’avais attendu ça depuis longtemps, comme si cette évidence en moi attendait confirmation.…"
+      },
+      {
+        "note": 5,
+        "auteur": "delphilo",
+        "titre": "Peut on considérer la pratique du yoga comme soumission?",
+        "texte": "Bonjour Audrey, Ce podcast m’a beaucoup touchée. Je suis enseignante de Yoga postural depuis une dizaine d’années. Je me suis blessée sévèrement dans toute ma jambe à forcer d’être écartelée contre le mur avec les profs et les élèves qui pressaient mes cuisses avec leurs pieds, q…"
+      },
+      {
+        "note": 5,
+        "auteur": "lolifromthesea",
+        "titre": "Justesse et simplicité, un rayon de bonheur!",
+        "texte": "Merci beaucoup Audrey pour tes podcasts que je trouve tellement justes, fluides, qui parlent de sujets dont on a souvent conscience mais qu’on ne verbalise pas assez! Mine de rien ça lève un voile, et remet à sa juste place ce qu’est ou devrait être le yoga.…"
+      }
     ]
   }
 }

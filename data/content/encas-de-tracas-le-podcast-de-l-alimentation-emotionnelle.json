@@ -63,25 +63,29 @@
   "derniere_activite": "2026-11-17",
   "frequence_jours": 7,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-03",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mosthelpful",
+    "releve": "2026-12-05",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "PeggyLou Vinay",
+        "titre": "Un autre éclairage",
+        "texte": "Julie transmets avec grâce et compétences ses connaissances. J ai eu grande joie à suivre sa formation qui m’a énormément apporté, notamment des outils pour répondre au plus près à mes consultant.es.…"
+      },
+      {
+        "note": 5,
+        "auteur": "LesMotsdanslePlat",
+        "titre": "Très intéressant",
+        "texte": "Julie aborde très bien les relations que nous avons avec notre alimentation, nous éclaire sur nos comportements et ce qu’ils disent de nous et de nos émotions. On y apprend beaucoup… sur soi, comme dans mes ateliers de Cuisine Thérapie d’ailleurs."
+      },
+      {
+        "note": 5,
+        "auteur": "Vnessa_c",
+        "titre": "Top !!",
+        "texte": "J’ai adoré écouter, beaucoup d’informations, de rappels, de conseils. Julie est experte et maman et réponds aux questions qu’on peut se poser au quotidien pour envisager de nouvelles réflexions et de nouvelles pistes !"
+      }
     ]
   }
 }

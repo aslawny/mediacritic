@@ -59,25 +59,29 @@
   "derniere_activite": "2026-11-10",
   "frequence_jours": 35,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-03",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mosthelpful",
+    "releve": "2026-12-05",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "-----yyyyyyaaaaaaammmm",
+        "titre": "Meilleur podcast !",
+        "texte": "D’habitude, j’ai du mal à accrocher avec les podcasts, mais là vraiment c’est la meilleure découverte que j’ai pu faire, elle est si douce et c’est tellement intéressant ça sort de l’ordinaire c’est différent de ce qu’on peut entendre habituellement sur l’application 💗"
+      },
+      {
+        "note": 5,
+        "auteur": "Marieta 92",
+        "titre": "Alhamdoulilahi",
+        "texte": "Je viens de tomber sur ce podcast et c’est exactement ce dont j’avais besoin. La tarbibiya la tafjinya le soufisme tout est tellement bien expliqué je me retrouve vraiment dans cette épisode j’espère qu’il y aura souvent des podcasts sur ce sujets."
+      },
+      {
+        "note": 5,
+        "auteur": "Djidiaa",
+        "titre": "🤍",
+        "texte": "Je viens de finir vivre le moment présent j’ai beaucoup aimé. Dès fois on se plaint toujours mais on savoure pas le bonheur le moment qu’on a à l’instant. Merci de me l’avoir rappelé 🥹"
+      }
     ]
   }
 }
