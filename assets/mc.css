@@ -385,3 +385,7 @@ html.mc-app-ios .mch-logo span{display:none}
 @media (hover:none),(pointer:coarse){
   a:hover:not(:active),a:hover img,.c-card:hover,.c-card:hover img{transform:none!important;transition:none!important}
 }
+/* Message avec action (« Annuler », « Lire ensuite ») : étape 4b, 05/12/2026. */
+.mc-toast.mc-toast-action.mc-toast-on{pointer-events:auto}
+.mc-toast-btn{margin-left:10px;padding:6px 12px;min-height:36px;border-radius:8px;border:0;background:var(--mc-accent,#e8622d);color:#121212;font:inherit;font-weight:700;cursor:pointer}
+.mc-toast-btn:focus-visible{outline:2px solid currentColor;outline-offset:2px}

@@ -198,7 +198,7 @@
       if (e.touches.length !== 1 || h.classList.contains('cs-ecran-ouvert')) return;
       var t = e.touches[0], n = e.target;
       if (t.clientX < 24) return;                    // bord gauche : laissé au système
-      if (n.closest && n.closest('input,textarea,select,video,iframe,.cs-ecran,.cs-barre,.cs-video,.mc-app-nav')) return;
+      if (n.closest && n.closest('input,textarea,select,video,iframe,.cs-ecran,.cs-barre,.cs-video,.mc-app-nav,.ecl-el,.ecl-filtres')) return;
       if (defilable(n)) return;
       g = { x: t.clientX, y: t.clientY, t: Date.now(), ok: null, s: suivant(), accueil: /^\/(index\.html)?$/.test(location.pathname) };
     }, { passive: true });

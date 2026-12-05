@@ -57,3 +57,25 @@ body{margin:0;background:var(--mc-bg);color:var(--mc-text)}
 .ecl-import-nom{margin:0 0 8px;font-weight:700}
 .ecl-import-liste{margin:0 0 var(--mc-s3);padding-left:20px;color:var(--mc-text-2);font-size:var(--mc-fs-small);line-height:1.6}
 .ecl-import-actions{display:flex;flex-wrap:wrap;gap:var(--mc-s2)}
+/* La file, au pouce (étape 4b, 05/12/2026) */
+.ecl-filtres{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:0 0 10px}
+.ecl-filtres-lib{font-size:13px;font-weight:700;color:var(--mc-text-2);margin-right:2px}
+.ecl-puce{min-height:36px;padding:0 12px;border-radius:999px;border:1.5px solid var(--mc-line-2,var(--mc-line));background:var(--mc-surface);color:inherit;font:inherit;font-size:13px;font-weight:600;cursor:pointer}
+.ecl-puce[aria-pressed="true"]{background:var(--mc-accent,#e8622d);border-color:var(--mc-accent,#e8622d);color:#121212}
+.ecl-puce:focus-visible{outline:2px solid var(--mc-accent);outline-offset:2px}
+.ecl-selection{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 10px;font-size:14px;font-weight:600}
+.ecl-selection[hidden]{display:none}
+.ecl-el{position:relative;touch-action:pan-y;transition:transform .18s,opacity .18s}
+.ecl-el.ecl-balaye,.ecl-el.ecl-tire{transition:none}
+.ecl-el.ecl-tire{z-index:2;box-shadow:0 8px 24px rgba(0,0,0,.25);opacity:.95}
+.ecl-el.ecl-hors{opacity:.45}
+.ecl-el.ecl-choisi{border-color:var(--mc-accent);box-shadow:inset 4px 0 0 var(--mc-accent)}
+.ecl-el[data-geste]::after{content:attr(data-geste);position:absolute;top:50%;transform:translateY(-50%);left:-92px;width:84px;text-align:right;
+  font-size:13px;font-weight:700;color:#2fbf71;pointer-events:none}
+.ecl-el.ecl-g-retirer[data-geste]::after{left:auto;right:-92px;text-align:left;color:#e5484d}
+.ecl-el.ecl-g-pret{background:rgba(47,191,113,.15)}
+.ecl-el.ecl-g-retirer.ecl-g-pret{background:rgba(229,72,77,.15)}
+.ecl-poignee{touch-action:none;cursor:grab;font-size:18px!important;letter-spacing:0}
+.ecl-tire .ecl-poignee{cursor:grabbing}
+.ecl-liste{overflow-x:hidden}
+@media (prefers-reduced-motion:reduce){.ecl-el{transition:none}}

@@ -67,7 +67,7 @@
       // reprend les siennes avant d'ecrire les listes.
       try {
         var f = JSON.parse(localStorage.getItem(CLE) || 'null');
-        if (f) ['positions', 'ecoutes', 'courant', 'vitesse', 'lecture'].forEach(function (k) { if (k in f) liste[k] = f[k]; });
+        if (f) ['positions', 'ecoutes', 'courant', 'vitesse', 'lecture', 'emissions'].forEach(function (k) { if (k in f) liste[k] = f[k]; });
       } catch (e) {}
     }
     memoire = JSON.parse(JSON.stringify(liste));
@@ -262,6 +262,7 @@
     $('ecl-partager').disabled = liste.items.length === 0;
   }
   function rendreListe() {
+    if (tire) return;                       // pas de rendu pendant un glisser-déposer
     rendreListes();
     var ol = $('ecl-liste'); ol.textContent = '';
     var n = liste.items.length;
@@ -270,6 +271,7 @@
     $('ecl-ecoutes').hidden = $('ecl-vider').hidden = n === 0;
     if (!n && !courant) { $('ecl-lecteur').hidden = true; }
     var ecoutes = liste.ecoutes || {};
+    var sel = selection();
     liste.items.forEach(function (it, i) {
       var pos = liste.positions[it.id];
       var meta = it.emission + (it.duree ? ' · ' + hms(it.duree) : '') +
@@ -278,18 +280,19 @@
       var jouer = el('button', { type: 'button', classe: 'ecl-el-jouer' }, [
         el('span', { classe: 'ecl-el-titre', texte: it.titre }), el('span', { classe: 'ecl-el-meta', texte: meta })]);
       jouer.addEventListener('click', function () { preparer(it, true); });
-      var haut = el('button', { type: 'button', classe: 'ecl-btn', texte: '↑', 'aria-label': 'Monter « ' + it.titre + ' »' });
-      var bas = el('button', { type: 'button', classe: 'ecl-btn', texte: '↓', 'aria-label': 'Descendre « ' + it.titre + ' »' });
       var suppr = el('button', { type: 'button', classe: 'ecl-btn', texte: '✕', 'aria-label': 'Retirer « ' + it.titre + ' » de la liste' });
-      haut.disabled = i === 0; bas.disabled = i === n - 1;
-      haut.addEventListener('click', function () { deplacer(i, -1); });
-      bas.addEventListener('click', function () { deplacer(i, 1); });
-      suppr.addEventListener('click', function () { retirer(it.id); });
-      ol.appendChild(el('li', { classe: 'ecl-el' + (courant && courant.id === it.id ? ' ecl-courant' : ''),
+      suppr.addEventListener('click', function () { retirerAvecAnnuler(it); });
+      var etat = '';
+      if (sel) etat = sel.ids.indexOf(it.id) >= 0 ? ' ecl-choisi' : ' ecl-hors';
+      else if (liste.ecranEteint && it.type === 'youtube') etat = ' ecl-hors';
+      var li = el('li', { classe: 'ecl-el' + (courant && courant.id === it.id ? ' ecl-courant' : '') + etat,
         'aria-current': courant && courant.id === it.id ? 'true' : 'false' }, [
         it.image ? el('img', { src: it.image, alt: '', width: '48', height: '48', loading: 'lazy', referrerpolicy: 'no-referrer' }) : null,
-        jouer, el('div', { classe: 'ecl-el-actions' }, [haut, bas, suppr])]));
+        jouer, el('div', { classe: 'ecl-el-actions' }, [poignee(it, i), suppr])]);
+      balayer(li, it);
+      ol.appendChild(li);
     });
+    majFiltres(sel);
   }
   function deplacer(i, d) {
     var j = i + d; if (j < 0 || j >= liste.items.length) return;
@@ -304,6 +307,189 @@
       if (liste.items.length) preparer(liste.items[Math.min(i, liste.items.length - 1)], false);
     }
     sauver(); rendreListe();
+  }
+
+  /* ---------- 4b : la file, au pouce (05/12/2026) ----------
+   * Balayer un élément : gauche = retirer (annulable), droite = lire ensuite.
+   * Poignée ⠿ : glisser pour réordonner (flèches haut/bas au clavier).
+   * « J'ai 10/20/45 min » : ce qui tient dans ce temps, dans l'ordre de la
+   * file ; « Écran éteint » : audio seul (règle YouTube : jamais de vidéo
+   * cachée), respecté aussi par la barre de lecture en fin d'épisode. */
+  var FILTRES = [0, 10, 20, 45], filtre = 0, tire = false, SEUIL = 80;
+  function ga(n, p) { try { if (window.gtag) window.gtag('event', n, p || {}); } catch (e) {} }
+  function court(t) { t = t || 'Épisode'; return t.length > 40 ? t.slice(0, 38) + '…' : t; }
+  function annonce(t, action) {
+    if (window.MCListe && MCListe.toast) MCListe.toast(t, action); else message(t);
+  }
+  function courantId() {
+    if (BARRE) { try { var f = JSON.parse(localStorage.getItem(CLE) || 'null'); if (f && f.courant) return f.courant; } catch (e) {} }
+    return courant ? courant.id : liste.courant;
+  }
+  function reste(it) {
+    var p = liste.positions[it.id] || 0;
+    return it.duree ? Math.max(0, it.duree - p) : null;
+  }
+  function selection() {
+    if (!filtre) return null;
+    var budget = filtre * 60, total = 0, ids = [], ec = liste.ecoutes || {};
+    liste.items.forEach(function (it) {
+      if (ec[it.id] || (liste.ecranEteint && it.type === 'youtube')) return;
+      var r = reste(it);
+      if (r == null || r < 30) return;
+      if (total + r <= budget) { total += r; ids.push(it.id); }
+    });
+    return { ids: ids, total: total };
+  }
+  function minutes(s) { var m = Math.round(s / 60); return m < 60 ? m + ' min' : Math.floor(m / 60) + ' h ' + String(m % 60).padStart(2, '0'); }
+  var zoneF = null, resumeF = null;
+  function poserFiltres() {
+    var ol = $('ecl-liste');
+    if (!ol || zoneF) return;
+    zoneF = el('div', { classe: 'ecl-filtres', role: 'group', 'aria-label': 'Composer selon le temps disponible' });
+    zoneF.appendChild(el('span', { classe: 'ecl-filtres-lib', texte: 'J\'ai…' }));
+    FILTRES.forEach(function (m) {
+      var b = el('button', { type: 'button', classe: 'ecl-puce', 'data-min': String(m), texte: m ? m + ' min' : 'Tout' });
+      b.addEventListener('click', function () {
+        filtre = filtre === m ? 0 : m; rendreListe();
+        if (filtre) ga('file_filtre', { minutes: filtre, nombre: selection().ids.length });
+      });
+      zoneF.appendChild(b);
+    });
+    var eteint = el('button', { type: 'button', classe: 'ecl-puce ecl-eteint', texte: '🔒 Écran éteint',
+      title: 'Audio seulement : les vidéos YouTube sont sautées (elles ne se lisent jamais écran éteint).' });
+    eteint.addEventListener('click', function () {
+      liste.ecranEteint = !liste.ecranEteint; sauver(); rendreListe();
+      ga('file_filtre', { ecran_eteint: liste.ecranEteint ? 1 : 0 });
+      annonce(liste.ecranEteint ? 'Écran éteint : la lecture saute les vidéos.' : 'Vidéos de nouveau dans la file.');
+    });
+    zoneF.appendChild(eteint);
+    resumeF = el('div', { classe: 'ecl-selection', role: 'status', 'aria-live': 'polite' });
+    ol.parentNode.insertBefore(zoneF, ol);
+    ol.parentNode.insertBefore(resumeF, ol);
+  }
+  function majFiltres(sel) {
+    if (!zoneF) return;
+    zoneF.hidden = liste.items.length === 0;
+    zoneF.querySelectorAll('[data-min]').forEach(function (b) { b.setAttribute('aria-pressed', String(+b.getAttribute('data-min') === filtre)); });
+    zoneF.querySelector('.ecl-eteint').setAttribute('aria-pressed', String(!!liste.ecranEteint));
+    resumeF.textContent = '';
+    resumeF.hidden = !sel;
+    if (!sel) return;
+    if (!sel.ids.length) {
+      resumeF.appendChild(el('span', { texte: 'Rien ne tient en ' + filtre + ' min (épisodes non écoutés, durée connue' + (liste.ecranEteint ? ', audio seul' : '') + ').' }));
+      return;
+    }
+    resumeF.appendChild(el('span', { texte: sel.ids.length + ' épisode' + (sel.ids.length > 1 ? 's' : '') + ' · ' + minutes(sel.total) }));
+    var go = el('button', { type: 'button', classe: 'ecl-btn ecl-btn-plein', texte: '▶ Lire cette sélection' });
+    go.addEventListener('click', lireSelection);
+    resumeF.appendChild(go);
+  }
+  function lireSelection() {
+    var s = selection();
+    if (!s || !s.ids.length) return;
+    var pris = s.ids.map(function (id) { return liste.items[index(id)]; });
+    liste.items = pris.concat(liste.items.filter(function (x) { return s.ids.indexOf(x.id) < 0; }));
+    var m = filtre; filtre = 0;
+    sauver(); rendreListe(); preparer(pris[0], true);
+    ga('file_filtre', { minutes: m, nombre: pris.length, lancer: 1 });
+  }
+  function lireEnsuite(it) {
+    var cur = courantId(), i = index(it.id);
+    if (i < 0) return;
+    if (it.id === cur) { annonce('Déjà en cours d\'écoute.'); return; }
+    var x = liste.items.splice(i, 1)[0], j = index(cur);
+    liste.items.splice(j >= 0 ? j + 1 : 0, 0, x);
+    sauver(); rendreListe();
+    annonce('« ' + court(x.titre) + ' » passe juste après' + (j >= 0 ? ' l\'épisode en cours.' : ', en tête.'));
+    ga('file_reordonner', { mode: 'ensuite' });
+  }
+  function retirerAvecAnnuler(it) {
+    var i = index(it.id), pos = liste.positions[it.id];
+    if (i < 0) return;
+    retirer(it.id);
+    ga('file_retirer', {});
+    annonce('« ' + court(it.titre) + ' » retiré.', { label: 'Annuler', fn: function () {
+      if (index(it.id) >= 0) return;
+      liste.items.splice(Math.min(i, liste.items.length), 0, it);
+      if (pos) liste.positions[it.id] = pos;
+      sauver(); rendreListe();
+    } });
+  }
+  function balayer(li, it) {
+    var g = null;
+    li.addEventListener('touchstart', function (e) {
+      g = null;
+      if (e.touches.length !== 1 || (e.target.closest && e.target.closest('.ecl-poignee'))) return;
+      g = { x: e.touches[0].clientX, y: e.touches[0].clientY, ok: null, dx: 0 };
+    }, { passive: true });
+    li.addEventListener('touchmove', function (e) {
+      if (!g) return;
+      var dx = e.touches[0].clientX - g.x, dy = e.touches[0].clientY - g.y;
+      if (g.ok === null && (Math.abs(dx) > 10 || Math.abs(dy) > 10)) g.ok = Math.abs(dx) > 1.5 * Math.abs(dy);
+      if (!g.ok) return;
+      if (e.cancelable) e.preventDefault();
+      g.dx = dx;
+      li.classList.add('ecl-balaye');
+      li.style.transform = 'translateX(' + dx + 'px)';
+      li.setAttribute('data-geste', dx < 0 ? 'Retirer ✕' : 'Lire ensuite ↑');
+      li.classList.toggle('ecl-g-retirer', dx < 0);
+      li.classList.toggle('ecl-g-pret', Math.abs(dx) > SEUIL);
+    }, { passive: false });
+    function fin() {
+      if (!g) return;
+      var dx = g.dx; g = null;
+      li.style.transform = ''; li.removeAttribute('data-geste');
+      li.classList.remove('ecl-balaye', 'ecl-g-retirer', 'ecl-g-pret');
+      if (dx < -SEUIL) retirerAvecAnnuler(it);
+      else if (dx > SEUIL) lireEnsuite(it);
+    }
+    li.addEventListener('touchend', fin);
+    li.addEventListener('touchcancel', function () { g = { dx: 0 }; fin(); });
+  }
+  function poignee(it, i) {
+    var b = el('button', { type: 'button', classe: 'ecl-btn ecl-poignee', texte: '⠿',
+      'aria-label': 'Déplacer « ' + it.titre + ' » : glisser, ou flèches haut et bas', title: 'Glisser pour réordonner' });
+    b.addEventListener('keydown', function (e) {
+      var d = e.key === 'ArrowUp' ? -1 : e.key === 'ArrowDown' ? 1 : 0;
+      if (!d) return;
+      e.preventDefault();
+      var j = i + d;
+      if (j < 0 || j >= liste.items.length) return;
+      deplacer(i, d); ga('file_reordonner', { mode: 'clavier' });
+      var p = $('ecl-liste').querySelectorAll('.ecl-poignee')[j]; if (p) p.focus();
+    });
+    b.addEventListener('pointerdown', function (e) {
+      if (e.button) return;
+      e.preventDefault();
+      var li = b.closest('li'), lis = Array.prototype.slice.call($('ecl-liste').children);
+      var pas = lis.length > 1 ? lis[1].getBoundingClientRect().top - lis[0].getBoundingClientRect().top : li.offsetHeight;
+      var y0 = e.clientY, cible = i;
+      try { b.setPointerCapture(e.pointerId); } catch (x) {}
+      tire = true; li.classList.add('ecl-tire');
+      function bouge(ev) {
+        var dy = ev.clientY - y0;
+        li.style.transform = 'translateY(' + dy + 'px)';
+        cible = Math.max(0, Math.min(lis.length - 1, i + Math.round(dy / pas)));
+        lis.forEach(function (n, k) {
+          if (n === li) return;
+          n.style.transform = k > i && k <= cible ? 'translateY(' + (-pas) + 'px)' : k < i && k >= cible ? 'translateY(' + pas + 'px)' : '';
+        });
+      }
+      function lache() {
+        b.removeEventListener('pointermove', bouge);
+        b.removeEventListener('pointerup', lache); b.removeEventListener('pointercancel', lache);
+        lis.forEach(function (n) { n.style.transform = ''; });
+        li.classList.remove('ecl-tire'); tire = false;
+        if (cible !== i) {
+          var x = liste.items.splice(i, 1)[0]; liste.items.splice(cible, 0, x);
+          sauver(); ga('file_reordonner', { mode: 'glisser' });
+        }
+        rendreListe();
+      }
+      b.addEventListener('pointermove', bouge);
+      b.addEventListener('pointerup', lache); b.addEventListener('pointercancel', lache);
+    });
+    return b;
   }
 
   /* ---------- plusieurs listes ---------- */
@@ -561,6 +747,7 @@
   function init() {
     liste = lire();
     $('ecl-stockage').hidden = stockageOk;
+    poserFiltres();
     var aJouer = liste.aJouer; delete liste.aJouer; sauver();
     var depart = (aJouer && liste.items[index(aJouer)]) || liste.items[index(liste.courant)] || liste.items[0];
     rendreListe();

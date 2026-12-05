@@ -110,11 +110,36 @@
     memoriser(true);
   }
   var VITESSES = [1, 1.25, 1.5, 2];
-  function vitesse(v) {
-    maj(function (l) { l.vitesse = v; });
-    audio.playbackRate = v;
+  // Réglages par émission (étape 4b, 05/12/2026) : l.emissions[clé] = { v, intro }.
+  // Clé : la fiche de l'émission, sinon son nom. La vitesse choisie devient
+  // aussi celle par défaut des émissions sans réglage (comme avant).
+  function cleEm(it) { return it ? (it.lien || (it.emission ? 'e:' + it.emission : '')) : ''; }
+  function reglage(l, it) { var k = cleEm(it); return (k && l.emissions && l.emissions[k]) || {}; }
+  function vitesseDe(l, it) { return reglage(l, it).v || l.vitesse || 1; }
+  function appliquerVitesse(v) {
+    audio.defaultPlaybackRate = v; audio.playbackRate = v;
     if (yt && ytPret && yt.setPlaybackRate) yt.setPlaybackRate(v);
     q.vit.textContent = String(v).replace('.', ',') + '×';
+  }
+  function vitesse(v) {
+    var k = cleEm(courant);
+    maj(function (l) {
+      l.vitesse = v;
+      if (k) { l.emissions = l.emissions || {}; (l.emissions[k] = l.emissions[k] || {}).v = v; }
+    });
+    appliquerVitesse(v);
+  }
+  var INTROS = [0, 15, 30, 60, 90];
+  function intro(sec) {
+    var k = cleEm(courant);
+    if (!k) return;
+    maj(function (l) { l.emissions = l.emissions || {}; (l.emissions[k] = l.emissions[k] || {}).intro = sec; });
+    if (sec && position() < sec) aller(sec);
+  }
+  // Écran éteint (Ma liste) : en enchaînant, la barre saute les vidéos.
+  function lisible(items, i, pas) {
+    if (lire().ecranEteint) while (i >= 0 && i < items.length && items[i].type === 'youtube') i += pas;
+    return i;
   }
   function memoriser(force) {
     if (!courant || quitte || deblocage) return;
@@ -163,6 +188,9 @@
     var l = maj(function (x) { x.courant = item.id; });
     var depart = l.positions[item.id] || 0;
     if (item.duree && depart > item.duree - 5) depart = 0;
+    var sautIntro = reglage(l, item).intro || 0;
+    if (!depart && sautIntro && (!item.duree || sautIntro < item.duree / 2)) depart = sautIntro;
+    var vit = vitesseDe(l, item);
     montrer();
     q.titre.textContent = item.titre || 'Épisode';
     q.sous.textContent = item.emission || '';
@@ -180,13 +208,14 @@
         if (yt && ytPret) {
           if (jouer) yt.loadVideoById({ videoId: item.src, startSeconds: depart });
           else yt.cueVideoById({ videoId: item.src, startSeconds: depart });
+          appliquerVitesse(vit);
           return;
         }
         yt = new YT.Player('cs-yt', {
           host: 'https://www.youtube-nocookie.com', videoId: item.src, width: '100%', height: '100%',
           playerVars: { start: Math.floor(depart), playsinline: 1, rel: 0 },
           events: {
-            onReady: function () { ytPret = true; vitesse(lire().vitesse || 1); if (jouer) lecture(); },
+            onReady: function () { ytPret = true; appliquerVitesse(vitesseDe(lire(), courant)); if (jouer) lecture(); },
             onStateChange: function (e) { if (e.data === 0) fin(); majBouton(); if (e.data === 1 || e.data === 2) etat(e.data === 1); },
             onError: function () { q.msg.textContent = 'Vidéo non lisible ici (intégration refusée par la chaîne).'; }
           }
@@ -197,7 +226,7 @@
       video.hidden = true; d.documentElement.classList.remove('cs-avec-video');
       video.classList.remove('cs-masquee'); if (q.video) q.video.hidden = true;
       audio.src = item.src; audio.preload = 'metadata';
-      audio.playbackRate = l.vitesse || 1;
+      appliquerVitesse(vit);
       var poser = function () { try { if (depart) audio.currentTime = depart; } catch (e) {} audio.removeEventListener('loadedmetadata', poser); majTemps(); };
       audio.addEventListener('loadedmetadata', poser);
       if (jouer) lecture();
@@ -207,6 +236,7 @@
   function fin() {
     if (!courant) return;
     var id = courant.id;
+    ga('ecoute_finie', { type: courant.type });
     var l = maj(function (x) { x.positions[id] = 0; x.ecoutes[id] = 1; });
     signaler();
     var s = dodo();
@@ -225,13 +255,13 @@
       return;
     }
     var items = active(l).items, i = items.findIndex(function (x) { return x.id === id; });
-    if (i < 0 && items.length) preparer(items[0], true);
-    else if (i >= 0 && i < items.length - 1) preparer(items[i + 1], true);
-    else { q.msg.textContent = 'Fin de la liste.'; etat(false); majBouton(); }
+    var j = lisible(items, i < 0 ? 0 : i + 1, 1);
+    if (j < items.length && items.length) preparer(items[j], true);
+    else { q.msg.textContent = 'Fin de la liste' + (l.ecranEteint ? ' (vidéos sautées : écran éteint).' : '.'); etat(false); majBouton(); }
   }
   function voisin(dx) {
     if (!courant) return;
-    var items = active(lire()).items, i = items.findIndex(function (x) { return x.id === courant.id; }) + dx;
+    var items = active(lire()).items, i = lisible(items, items.findIndex(function (x) { return x.id === courant.id; }) + dx, dx);
     if (i >= 0 && i < items.length) preparer(items[i], true);
   }
   function medias(item) {
@@ -333,8 +363,9 @@
     var opt = el('div', 'cs-e-opt');
     e.vit = bouton('cs-e-vit', 'Vitesse 1×', 'Vitesse de lecture');
     e.dodo = bouton('cs-e-dodo', 'Minuterie', 'Minuterie de sommeil : touche pour choisir la durée');
+    e.intro = bouton('cs-e-intro', 'Intro : lue', 'Sauter le début de chaque épisode de cette émission');
     e.vid = bouton('cs-e-vid', 'Afficher la vidéo', 'Afficher la vidéo et reprendre la lecture'); e.vid.hidden = true;
-    opt.appendChild(e.vit); opt.appendChild(e.dodo); opt.appendChild(e.vid);
+    opt.appendChild(e.vit); opt.appendChild(e.intro); opt.appendChild(e.dodo); opt.appendChild(e.vid);
     e.file = el('div', 'cs-e-file');
     e.fileT = el('h3', 'cs-e-file-t'); e.fileL = el('ol', 'cs-e-file-l');
     e.file.appendChild(e.fileT); e.file.appendChild(e.fileL);
@@ -349,6 +380,10 @@
     e.prec.addEventListener('click', function () { voisin(-1); });
     e.suiv.addEventListener('click', function () { voisin(1); });
     e.vit.addEventListener('click', function () { q.vit.click(); majEcran(); });
+    e.intro.addEventListener('click', function () {
+      var s = reglage(lire(), courant).intro || 0, n = INTROS[(INTROS.indexOf(s) + 1) % INTROS.length];
+      intro(n); majEcran(); ga('intro_choisir', { secondes: n });
+    });
     e.vid.addEventListener('click', function () { masquer(false); lecture(); majEcran(); });
     e.dodo.addEventListener('click', function () {
       var s = dodo(), n = ((s && s.choix) || 0) + 1, m = DODO[n % DODO.length];
@@ -430,7 +465,11 @@
     var vid = estVideo() && !masquee() && !video.hidden;
     e.media.classList.toggle('cs-e-avec-video', vid);
     e.vid.hidden = !(estVideo() && masquee());
-    e.vit.textContent = 'Vitesse ' + String(lire().vitesse || 1).replace('.', ',') + '×';
+    var lr = lire(), si = reglage(lr, courant).intro || 0;
+    e.vit.textContent = 'Vitesse ' + String(vitesseDe(lr, courant)).replace('.', ',') + '×';
+    e.vit.title = 'Vitesse de lecture, retenue pour ' + (courant.emission || 'cette émission');
+    e.intro.textContent = si ? 'Intro : sautée (' + si + ' s)' : 'Intro : lue';
+    e.intro.title = (si ? 'Chaque épisode de ' : 'Sauter le début de chaque épisode de ') + (courant.emission || 'cette émission') + (si ? ' démarre à ' + si + ' s' : '');
     majEcranTemps(); majEcranBouton(); majDodo(); majFile();
     if (vid) requestAnimationFrame(placerVideo); else libererVideo();
   }
@@ -570,8 +609,9 @@
     q.prec.addEventListener('click', function () { voisin(-1); });
     q.suiv.addEventListener('click', function () { voisin(1); });
     q.vit.addEventListener('click', function () {
-      var v = lire().vitesse || 1, i = VITESSES.indexOf(v);
+      var v = vitesseDe(lire(), courant), i = VITESSES.indexOf(v);
       vitesse(VITESSES[(i + 1) % VITESSES.length]);
+      ga('vitesse_emission', { vitesse: VITESSES[(i + 1) % VITESSES.length] });
     });
     q.piste.addEventListener('input', function () { glisse = true; q.ecoule.textContent = hms(duree() * q.piste.value / 1000); });
     q.piste.addEventListener('change', function () { glisse = false; aller(duree() * q.piste.value / 1000); });

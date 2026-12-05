@@ -79,7 +79,9 @@
     return tout;
   }
 
-  function toast(texte) {
+  // action (4b, 05/12/2026) : { label, fn } ajoute un bouton au message
+  // (« Annuler », « Lire ensuite ») et le laisse affiché plus longtemps.
+  function toast(texte, action) {
     var t = document.getElementById('mc-toast');
     if (!t) {
       t = document.createElement('div'); t.id = 'mc-toast'; t.className = 'mc-toast';
@@ -87,7 +89,14 @@
       document.body.appendChild(t);
     }
     t.textContent = texte; t.classList.add('mc-toast-on');
-    clearTimeout(t._h); t._h = setTimeout(function () { t.classList.remove('mc-toast-on'); }, 2200);
+    t.classList.toggle('mc-toast-action', !!(action && action.label));
+    if (action && action.label) {
+      var b = document.createElement('button');
+      b.type = 'button'; b.className = 'mc-toast-btn'; b.textContent = action.label;
+      b.addEventListener('click', function () { t.classList.remove('mc-toast-on'); action.fn(); });
+      t.appendChild(document.createTextNode(' ')); t.appendChild(b);
+    }
+    clearTimeout(t._h); t._h = setTimeout(function () { t.classList.remove('mc-toast-on'); }, action ? 5000 : 2200);
   }
 
   function pastille() {
@@ -140,6 +149,16 @@
   }
 
   function nomActif() { return active(lire()).nom; }
+  // « + » = plus tard (fin de liste) ; le message propose « Lire ensuite »
+  // (juste après l'épisode en cours). Étape 4b, 05/12/2026.
+  function toastAjout(item, r) {
+    if (r === 'deja') { toast('Déjà dans « ' + nomActif() + ' »'); return; }
+    toast('Ajouté à la fin de « ' + nomActif() + ' » 🎧', { label: 'Lire ensuite', fn: function () {
+      ajouter(item, true);
+      toast("Passe juste après l'épisode en cours.");
+      try { if (window.gtag) window.gtag('event', 'file_reordonner', { mode: 'ensuite_message' }); } catch (x) {}
+    } });
+  }
 
   function clic(e) {
     var b = e.target.closest('[data-mc-ec]');
@@ -152,7 +171,7 @@
       try { if (window.gtag) window.gtag('event', 'ecoute_lancer', { type: item.type }); } catch (x) {}
     } else {
       var r = ajouter(item, false);
-      toast(r === 'deja' ? 'Déjà dans « ' + nomActif() + ' »' : 'Ajouté à « ' + nomActif() + ' » 🎧');
+      toastAjout(item, r);
       try { if (window.gtag) window.gtag('event', 'ecoute_ajouter', { type: item.type }); } catch (x) {}
     }
   }
