@@ -78,8 +78,24 @@
       if (h.querySelector('.cs-lire-tetes')) return;
       if (deja) deja.before(duo); else if (col) col.appendChild(duo); else h.appendChild(duo);
       if (deja || (slug && !muette(slug))) bouton(deja, '▶ L\'émission', { 'data-mc-fiche': slug || deja.getAttribute('data-mc-fiche') }, 'Écouter le dernier épisode de l\'émission');
-      if (page) bouton(null, '▶ Notre critique', { 'data-mc-critique': page, 'data-mc-notre': '' }, 'Écouter notre critique (MediaCritic)');
+      if (page) {
+        bouton(null, '▶ Notre critique', { 'data-mc-critique': page, 'data-mc-notre': '' }, 'Écouter notre critique (MediaCritic)');
+        sansDoublon(page);
+      }
       if (!duo.children.length) duo.remove();
+    }
+    // « ▶ Notre critique » de l'en-tête suffit (utilisateur, 05/12/2026) : le ▶
+    // du bloc de la critique (même épisode, même identifiant) est masqué ;
+    // son « + Ma liste » reste. Rien ne change ailleurs : seuls les boutons
+    // qui lisent NOTRE épisode sont visés, jamais ceux de l'émission.
+    function sansDoublon(page) {
+      if (!h.closest || !d.documentElement.classList.contains('mc-console') || !window.MCListe) return;
+      MCListe.resoudre(null, page, true).then(function (it) {
+        if (!it || !it.id) return;
+        d.querySelectorAll('.mc-ec-play[data-mc-ec]').forEach(function (b) {
+          if (b.getAttribute('data-mc-ec') === it.id) b.classList.add('cs-doublon');
+        });
+      }).catch(function () {});
     }
     var L = window.MCListe;
     if (!L || !L.chargerCritiques) { if (m[1] === 'fiches') poser(m[2], null); else poser(null, m[2] + '.html'); return; }
