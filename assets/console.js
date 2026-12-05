@@ -29,8 +29,9 @@
     var p = d.createElement('button'); p.type = 'button'; p.className = 'cs-lire'; p.textContent = '▶';
     ['data-mc-fiche', 'data-mc-critique'].forEach(function (k) { if (b.hasAttribute(k)) p.setAttribute(k, b.getAttribute(k)); });
     var lab = (b.getAttribute('aria-label') || '').replace(/^Ajouter (le dernier épisode de |notre critique de )/, '').replace(/ à ma liste d'écoute$/, '');
-    p.setAttribute('aria-label', (b.hasAttribute('data-mc-fiche') ? 'Écouter ' : 'Écouter notre critique de ') + (lab || 'ce contenu'));
-    p.title = b.hasAttribute('data-mc-fiche') ? 'Écouter maintenant' : 'Écouter notre critique';
+    // ▶ lit toujours l'émission, carte de critique comprise (05/12/2026).
+    p.setAttribute('aria-label', 'Écouter ' + (lab || 'ce contenu'));
+    p.title = 'Écouter maintenant';
     if (b.classList.contains('mc-ec-carte-ligne')) {
       // Ligne de classement : ▶ et + groupés (empilés sur téléphone).
       p.classList.add('cs-lire-ligne');
@@ -54,18 +55,38 @@
     if (p) a.appendChild(p);
     a.appendChild(b);
   }
-  // ▶ de l'en-tête : la fiche lit l'émission, la page critique notre épisode.
+  // En-tête de fiche et de page critique (05/12/2026) : « ▶ L'émission » lit
+  // le dernier épisode de l'émission analysée ; « ▶ Notre critique » notre
+  // épisode, quand il existe. Les deux côte à côte. Sur les fiches, le ▶ écrit
+  // dans la page par generate_fiches.py est repris et renommé.
   function enTete() {
     if (!window.MCBarre || !MCBarre.dispo()) return;
     var m = /\/(fiches|episodes)\/([a-z0-9][a-z0-9-]*)\.html$/.exec(location.pathname);
     var h = d.querySelector(m && m[1] === 'fiches' ? '.fiche-header' : '.ep-header');
-    if (!m || !h || h.querySelector('.cs-lire-tete') || (m[1] === 'fiches' && muette(m[2]))) return;
-    var p = d.createElement('button'); p.type = 'button'; p.className = 'cs-lire cs-lire-tete';
-    p.setAttribute(m[1] === 'fiches' ? 'data-mc-fiche' : 'data-mc-critique', m[1] === 'fiches' ? m[2] : m[2] + '.html');
-    p.textContent = m[1] === 'fiches' ? '▶ Écouter' : '▶ Écouter notre critique';
-    // Dans la colonne de texte, sous les boutons de plateformes.
+    if (!m || !h || h.querySelector('.cs-lire-tetes')) return;
+    var deja = h.querySelector('.cs-lire-tete');
     var img = h.querySelector('.fiche-cover, .ep-cover-lg'), col = img && img.nextElementSibling;
-    if (col) col.appendChild(p); else h.appendChild(p);
+    var duo = d.createElement('span'); duo.className = 'cs-lire-tetes';
+    function bouton(p, txt, attrs, titre) {
+      p = p || d.createElement('button');
+      p.type = 'button'; p.className = 'cs-lire cs-lire-tete'; p.textContent = txt;
+      Object.keys(attrs).forEach(function (k) { p.setAttribute(k, attrs[k]); });
+      p.title = titre; p.setAttribute('aria-label', titre);
+      duo.appendChild(p);
+    }
+    function poser(slug, page) {
+      if (h.querySelector('.cs-lire-tetes')) return;
+      if (deja) deja.before(duo); else if (col) col.appendChild(duo); else h.appendChild(duo);
+      if (deja || (slug && !muette(slug))) bouton(deja, '▶ L\'émission', { 'data-mc-fiche': slug || deja.getAttribute('data-mc-fiche') }, 'Écouter le dernier épisode de l\'émission');
+      if (page) bouton(null, '▶ Notre critique', { 'data-mc-critique': page, 'data-mc-notre': '' }, 'Écouter notre critique (MediaCritic)');
+      if (!duo.children.length) duo.remove();
+    }
+    var L = window.MCListe;
+    if (!L || !L.chargerCritiques) { if (m[1] === 'fiches') poser(m[2], null); else poser(null, m[2] + '.html'); return; }
+    L.chargerCritiques().then(function () {
+      if (m[1] === 'fiches') poser(m[2], L.pageCritique(m[2]));
+      else poser(L.slugCritique(m[2] + '.html'), m[2] + '.html');
+    });
   }
   function plusSousImage() {
     d.querySelectorAll('.mc-ec-carte').forEach(deplacer);

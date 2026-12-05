@@ -627,19 +627,22 @@
     return null;
   }
   function lireCarte(b) {
-    var slug = b.getAttribute('data-mc-fiche'), page = b.getAttribute('data-mc-critique');
-    var lien = slug ? '/fiches/' + slug + '.html' : '/episodes/' + page;
+    var slug = b.getAttribute('data-mc-fiche'), page = b.getAttribute('data-mc-critique'), notre = b.hasAttribute('data-mc-notre');
+    // Carte de critique : on lit l'émission (05/12/2026) ; sa fiche, si déjà connue.
+    if (!slug && page && !notre && MCListe.slugCritique) slug = MCListe.slugCritique(page);
+    var lien = slug && !notre ? '/fiches/' + slug + '.html' : '/episodes/' + page;
     var reprise = enCours(lien);
     if (reprise) { direct(reprise.id); MCListe.ecouter(reprise); ga('ecoute_lancer', { type: reprise.type, depuis: 'carte' }); return; }
     if (b.getAttribute('aria-busy') === 'true') return;
     b.setAttribute('aria-busy', 'true');
     debloquer();
-    MCListe.resoudre(slug, page).then(function (item) {
+    MCListe.resoudre(slug, page, notre).then(function (item) {
       if (!item) {
         rendre();
         toast('Rien à écouter ici pour l\'instant : ouvre la fiche pour l\'écouter sur ta plateforme.');
         b.remove(); return;
       }
+      if (!notre && page && /^\/episodes\//.test(item.lien || '')) toast('Rien à écouter de l\'émission ici : voici notre critique.');
       direct(item.id);
       MCListe.ecouter(item);
       var hote = b.closest('a, li, .fiche-header, .ep-header'); if (hote) hote.classList.add('cs-en-lecture');

@@ -629,4 +629,8 @@ html.mc-glisse-fin body>:not(.mc-app-nav):not(.cs-barre):not(.cs-video):not(.mc-
   ::view-transition-group(root){animation-duration:.2s}
 }
 @media (prefers-reduced-motion:reduce){html.mc-glisse-fin body>*{transition:none!important}}
+/* En-tête : « ▶ L'émission » et « ▶ Notre critique » côte à côte (05/12/2026). */
+.cs-lire-tetes{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.cs-lire-tetes .cs-lire-tete{margin:0!important}
+.cs-lire-tetes .cs-lire-tete[data-mc-notre]{background:var(--cs-ecran)!important;color:var(--cs-led)!important}
 
