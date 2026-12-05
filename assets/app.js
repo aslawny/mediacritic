@@ -54,6 +54,7 @@
         nav.appendChild(a);
       });
     d.body.appendChild(nav);
+    gestes();
     majCompte();
   }
   function majCompte() {
@@ -232,40 +233,63 @@
     pastille.style.opacity = String(Math.min(1, 0.25 + force));
   }
   function cacher() { if (pastille) pastille.style.opacity = '0'; }
+  // La page suit le doigt (05/12/2026 : « pas naturel comme une app ») :
+  // tout le contenu glisse, sauf les éléments fixes (navigation, barre…).
+  function decaler(px, anime) {
+    h.classList.add('mc-glisse');
+    h.classList.toggle('mc-glisse-fin', !!anime);
+    h.style.setProperty('--mc-dx', Math.round(px) + 'px');
+  }
+  function remettre() {
+    decaler(0, true);
+    setTimeout(function () { if (!g) { h.classList.remove('mc-glisse', 'mc-glisse-fin'); h.style.removeProperty('--mc-dx'); } }, 220);
+  }
+  var gestesPoses = false;
   function gestes() {
+    if (gestesPoses || !h.classList.contains('mc-app')) return;   // app installée seulement
+    gestesPoses = true;
     var SEUIL = 80;
     d.addEventListener('touchstart', function (e) {
       g = null;
-      if (!h.classList.contains('mc-app') || e.touches.length !== 1 || h.classList.contains('cs-ecran-ouvert')) return;
+      if (e.touches.length !== 1 || h.classList.contains('cs-ecran-ouvert')) return;
       var t = e.touches[0], n = e.target;
       if (t.clientX < 24) return;                    // bord gauche : laissé au système
       if (n.closest && n.closest('input,textarea,select,video,iframe,.cs-ecran,.cs-barre,.cs-video,.mc-app-nav')) return;
       if (defilable(n)) return;
       g = { x: t.clientX, y: t.clientY, t: Date.now(), ok: null, s: suivant(), accueil: /^\/(index\.html)?$/.test(location.pathname) };
     }, { passive: true });
+    // Non passif : une fois le geste reconnu horizontal, la page ne défile plus en même temps.
     d.addEventListener('touchmove', function (e) {
       if (!g) return;
       var t = e.touches[0], dx = t.clientX - g.x, dy = t.clientY - g.y;
-      if (g.ok === null && (Math.abs(dx) > 12 || Math.abs(dy) > 12)) g.ok = Math.abs(dx) > 1.5 * Math.abs(dy);
+      if (g.ok === null && (Math.abs(dx) > 10 || Math.abs(dy) > 10)) g.ok = Math.abs(dx) > 1.5 * Math.abs(dy);
       if (!g.ok) return;
+      if (e.cancelable) e.preventDefault();
       g.dx = dx;
-      if (dx > 0 && !g.accueil) montrer('retour', dx / SEUIL, '‹ Retour');
-      else if (dx < 0 && g.s) montrer('suivant', -dx / SEUIL, (g.s.titre || 'Suivant') + ' ›');
+      var possible = dx > 0 ? !g.accueil : !!g.s;
+      decaler(possible ? dx : dx * 0.2, false);       // rien à faire : petite résistance
+      if (dx > 0 && possible) montrer('retour', dx / SEUIL, '‹ Retour');
+      else if (dx < 0 && possible) montrer('suivant', -dx / SEUIL, (g.s.titre || 'Suivant') + ' ›');
       else cacher();
-    }, { passive: true });
+    }, { passive: false });
     function fin() {
       var x = g; g = null; cacher();
-      if (!x || !x.ok || !x.dx || Date.now() - x.t > 900 || Math.abs(x.dx) < SEUIL) return;
-      if (x.dx > 0 && !x.accueil) retour();
-      else if (x.dx < 0 && x.s) allerSuivant(x.s, 'geste');
+      if (!x || !x.ok) return;
+      var vite = Date.now() - x.t < 300 && Math.abs(x.dx || 0) > 40;   // petit coup de pouce rapide
+      var part = x.dx && (Math.abs(x.dx) >= SEUIL || vite) && (x.dx > 0 ? !x.accueil : !!x.s);
+      if (!part) { remettre(); return; }
+      decaler(x.dx > 0 ? innerWidth : -innerWidth, true);
+      setTimeout(function () { if (x.dx > 0) retour(); else allerSuivant(x.s, 'geste'); }, 170);
     }
     d.addEventListener('touchend', fin, { passive: true });
-    d.addEventListener('touchcancel', function () { g = null; cacher(); }, { passive: true });
+    d.addEventListener('touchcancel', function () { g = null; cacher(); remettre(); }, { passive: true });
+    // Retour par l'historique : la page revient de la mémoire du navigateur, remise en place.
+    window.addEventListener('pageshow', function () { h.classList.remove('mc-glisse', 'mc-glisse-fin'); h.style.removeProperty('--mc-dx'); });
   }
 
   function tout() { majCompte(); continuer(); }
   function demarrer() {
-    navigation(); continuer(); reseau(); pagesGardees(); lienSuivant(); gestes();
+    navigation(); continuer(); reseau(); pagesGardees(); lienSuivant();
     d.addEventListener('click', memoriserSuite);
     window.addEventListener('online', reseau); window.addEventListener('offline', reseau);
     d.addEventListener('mc-barre', tout);
