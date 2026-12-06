@@ -135,7 +135,10 @@
   "podcast": "podcast"
  },
  "regles": [
-    ["^« (.+) » aussi chez :$", "“$1” also on:"],
+  [
+   "^« (.+) » aussi chez :$",
+   "“$1” also on:"
+  ],
   [
    "^(Podcast|Chaîne YouTube|Site culturel|Émission radio|Émission) · (.+)$",
    "{tr:1} · {liste:2}"
@@ -1359,6 +1362,7 @@
   "episodes/les-veilleurs-au-rempart.html",
   "episodes/lesprit-critique.html",
   "episodes/lheure-du-crime.html",
+  "episodes/liste-de-lecture.html",
   "episodes/naufrages-une-histoire-vraie.html",
   "episodes/notabene.html",
   "episodes/on-va-deguster.html",
@@ -1376,8 +1380,13 @@
   "episodes/trashtalk.html",
   "episodes/un-bon-moment.html",
   "episodes/underscore.html",
+  "fiches/blockbusters.html",
+  "fiches/les-veilleurs-au-rempart.html",
+  "fiches/lheure-du-crime.html",
+  "fiches/safepace.html",
+  "fiches/trashtalk.html",
   "mentions-legales.html",
-  "qui-sommes-nous.html", "fiches/blockbusters.html", "fiches/les-veilleurs-au-rempart.html", "fiches/lheure-du-crime.html", "fiches/safepace.html", "fiches/trashtalk.html"
+  "qui-sommes-nous.html"
  ],
  "regles_paragraphes": [
   [
