@@ -23,6 +23,7 @@ import rangs  # noqa: E402  bulletin du createur (encart « N° x », image de p
 import liens_episodes  # noqa: E402  « Aussi chez » sous les episodes (01/12/2026)
 from desirs import section as desirs_section  # noqa: E402  categorie « Désirs & intimité »
 import fusion  # noqa: E402  fusion fiche + critique (pilote du 30/11/2026)
+import reco  # noqa: E402  « A decouvrir aussi » par ressemblance (06/12/2026)
 
 # ─── Chemins ──────────────────────────────────────────────────────────────────
 ROOT       = Path(__file__).parent.parent
@@ -194,6 +195,8 @@ footer a:hover{color:var(--c-orange)}
 .sim-mc{position:absolute;top:5px;right:5px;font-size:.7rem;color:var(--c-gold);background:rgba(6,11,20,.82);border-radius:99px;padding:1px 5px;line-height:1.4}
 .sim-title{font-size:.82rem;font-weight:600;line-height:1.3;transition:color .2s;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .sim-author{font-size:.72rem;color:var(--c-muted)}
+.sim-why{font-size:.68rem;line-height:1.3;color:var(--c-muted);opacity:.85;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.sim-why::first-letter{text-transform:uppercase}
 /* Sous-notes et points forts / faibles d'une critique */
 .crit-bloc{margin-top:18px;padding-top:16px;border-top:1px solid rgba(232,98,45,.2)}
 .crit-list{list-style:none;display:flex;flex-direction:column;gap:9px;margin-bottom:16px}
@@ -381,7 +384,11 @@ def titre_page(titre, t_label, data):
                    else f"podcast noté {n}/10, où l'écouter")
         court = f"notée {n}/10" if yt else f"noté {n}/10"
     elif yt:
-        complet = "chaîne YouTube, " + ("avis, vidéos et abonnés" if avis else "vidéos et abonnés")
+        # 06/12/2026 : les recherches qui cliquent sont « X avis », « X fiable »,
+        # « X c'est quoi ». Sans avis d'auditeurs, la fiche repond par ses
+        # elements de jugement (abonnes, rythme, rang, chaines similaires).
+        complet = ("chaîne YouTube, avis, vidéos et abonnés" if avis
+                   else "que vaut cette chaîne YouTube ?")
         court = "chaîne YouTube"
     elif desirs_section(data) and (data.get("description") or "").strip():
         # Categorie « Desirs & intimite » (16/11/2026) : les mots que tapent
@@ -391,8 +398,8 @@ def titre_page(titre, t_label, data):
                    + ("avis et épisodes" if avis else "écoute et épisodes"))
         court = "podcast érotique" if fiction else "podcast sexualité"
     else:
-        complet = "podcast, " + ("avis, note et épisodes" if avis else
-                                 "note et épisodes" if note_apple else "épisodes et écoute")
+        complet = ("podcast, avis, note et épisodes" if avis
+                   else "que vaut ce podcast ?")
         court = "podcast"
     for essai in (f"{titre} : {complet} | MediaCritic", f"{titre} : {complet}",
                   f"{titre} : {court} | MediaCritic", f"{titre} : {court}",
@@ -444,6 +451,24 @@ def accroche_meta(data, t_label):
     return " " + phrase[0].upper() + phrase[1:] + "."
 
 
+def aussi_meta(data, t_label):
+    """« À écouter aussi : A, B. » — les deux premieres recommandations par
+    ressemblance (pas le renfort par categorie), si leurs noms sont courts."""
+    noms = []
+    for f in similaires(data):
+        if not f.get("pourquoi") or f["pourquoi"].startswith("même thème"):
+            continue
+        n = nettoyer_meta(f["title"])
+        if 2 < len(n) <= 28:
+            noms.append(n)
+        if len(noms) == 2:
+            break
+    if len(noms) < 2:
+        return ""
+    verbe = "À voir aussi" if t_label != "Podcast" else "À écouter aussi"
+    return f" {verbe} : {noms[0]}, {noms[1]}."
+
+
 def stars_html(rating):
     if not rating:
         return ""
@@ -460,10 +485,17 @@ def stars_html(rating):
 # comme pour le crawl. Cet index alimente le bloc « à découvrir aussi ».
 INDEX_SIMILAIRES = {}
 ANNEAU = {}
+FICHES_SIM = {}
+RECO = None
 
 
 def construire_index(all_data):
+    global RECO
     INDEX_SIMILAIRES.clear()
+    FICHES_SIM.clear()
+    # Ressemblance reelle (reco.py) : vocabulaire des descriptions et des
+    # titres d'episodes. L'ancien classement par categorie reste en renfort.
+    RECO = reco.Index(all_data)
     for d in all_data:
         pf = d.get("platforms") or {}
         pop = (int((pf.get("apple") or {}).get("ratingCount") or 0)
@@ -471,7 +503,9 @@ def construire_index(all_data):
         fiche = {"slug": d.get("slug"), "title": d.get("title", ""),
                  "image": d.get("image"), "type": d.get("type", "podcast"),
                  "auteur": d.get("author", ""), "pop": pop,
-                 "mc": bool(d.get("mediacritic"))}
+                 "mc": bool(d.get("mediacritic")),
+                 "averti": bool(d.get("avertissement"))}
+        FICHES_SIM[fiche["slug"]] = fiche
         # « Desirs & intimite » : ces fiches se recommandent ENTRE ELLES et
         # sortent des categories generiques (un podcast erotique ne doit pas
         # etre suggere sur une fiche d'education ou de societe).
@@ -506,18 +540,47 @@ def similaires(data, maxi=6):
     # pertinence. Deux suffisent a ramener vers le podcast.
     MAX_MC = 2
     nb_mc = 0
-    cats_sim = ["__desirs__"] if desirs_section(data) else (data.get("categories") or [])
+    # 1) Ressemblance reelle (reco.py), avec sa raison. La section « Desirs »
+    # reste fermee dans les deux sens ; les fiches sous avertissement ne sont
+    # jamais suggerees.
+    src_desirs = bool(desirs_section(data))
+    if RECO is not None:
+        admis = lambda d: bool(desirs_section(d)) == src_desirs and not d.get("avertissement")
+        for autre, _s, mots in RECO.voisins(data.get("slug"), admis):
+            f = FICHES_SIM.get(autre)
+            if not f or autre in vus or (f["mc"] and nb_mc >= MAX_MC):
+                continue
+            vus.add(autre)
+            choix.append(dict(f, pourquoi=RECO.raison(data.get("slug"), autre, mots)))
+            nb_mc += f["mc"]
+            if len(choix) >= maxi:
+                break
+        # Une place gardee pour une emission que nous avons critiquee (★) :
+        # elle ramene vers le podcast. La plus suivie de la meme categorie.
+        if len(choix) >= maxi and nb_mc == 0:
+            for c in (["__desirs__"] if src_desirs else (data.get("categories") or [])):
+                f = next((f for f in INDEX_SIMILAIRES.get(c, [])
+                          if f["mc"] and f["slug"] not in vus and not f.get("averti")), None)
+                if f:
+                    theme = "" if c == "__desirs__" else c
+                    choix[-1] = dict(f, pourquoi=("même thème : " + reco.LIB_CAT.get(theme, theme)) if theme else "")
+                    break
+        if len(choix) >= maxi:
+            return choix
+    # 2) Renfort : meme categorie, les plus suivis d'abord (ancienne methode).
+    cats_sim = ["__desirs__"] if src_desirs else (data.get("categories") or [])
     for meme_type in (True, False):
         for c in cats_sim:
             for f in INDEX_SIMILAIRES.get(c, []):
-                if f["slug"] in vus:
+                if f["slug"] in vus or f.get("averti"):
                     continue
                 if meme_type and f["type"] != data.get("type", "podcast"):
                     continue
                 if f["mc"] and nb_mc >= MAX_MC:
                     continue
                 vus.add(f["slug"])
-                choix.append(f)
+                theme = "" if c == "__desirs__" else c
+                choix.append(dict(f, pourquoi=("même thème : " + reco.LIB_CAT.get(theme, theme)) if theme else ""))
                 nb_mc += f["mc"]
                 if len(choix) >= maxi:
                     return choix
@@ -545,8 +608,9 @@ def bloc_similaires(data):
         etoile = '<span class="sim-mc" title="Analysé par MediaCritic">★</span>' if f["mc"] else ""
         cartes.append(
             '<a class="sim-item" href="%s.html"><span class="sim-cover">%s%s</span>'
-            '<span class="sim-title">%s</span><span class="sim-author">%s</span></a>'
-            % (h(f["slug"]), vign, etoile, h(f["title"]), h(f["auteur"][:30])))
+            '<span class="sim-title">%s</span><span class="sim-author">%s</span>%s</a>'
+            % (h(f["slug"]), vign, etoile, h(f["title"]), h(f["auteur"][:30]),
+               ('<span class="sim-why">%s</span>' % h(f["pourquoi"])) if f.get("pourquoi") else ""))
     cats = data.get("categories") or []
     lien = ""
     if desirs_section(data):
@@ -938,6 +1002,9 @@ def render_fiche(data):
         # tete regle aussi les descriptions d'editeur partagees (audit 18/10).
         nom = " ".join(title.split())
         fin = accroche_meta(data, t_label)
+        _aussi = aussi_meta(data, t_label)
+        if len(fin + _aussi) <= 95:   # garder au moins 65 car. de vraie description
+            fin += _aussi
         texte = nettoyer_meta(description).replace('"', "'")
         if texte.lower().startswith(nom.lower()):
             texte = texte[len(nom):].lstrip(" :—-,")
