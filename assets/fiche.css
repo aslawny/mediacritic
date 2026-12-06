@@ -74,6 +74,10 @@ h1{font-family:'Syne',sans-serif;font-size:clamp(1.5rem,4vw,2.2rem);font-weight:
 .sim-author{font-size:.72rem;color:var(--c-muted)}
 .sim-why{font-size:.68rem;line-height:1.3;color:var(--c-muted);opacity:.85;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .sim-why::first-letter{text-transform:uppercase}
+.mc-ailleurs ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.mc-ailleurs li{font-size:.88rem;line-height:1.5}
+.mc-ailleurs li a{color:var(--c-orange);text-decoration:underline;text-underline-offset:2px}
+.mc-ailleurs-intro{font-size:.8rem;color:var(--c-muted);margin:0 0 12px}
 /* Sous-notes et points forts / faibles d'une critique */
 .crit-bloc{margin-top:18px;padding-top:16px;border-top:1px solid rgba(232,98,45,.2)}
 .crit-list{list-style:none;display:flex;flex-direction:column;gap:9px;margin-bottom:16px}

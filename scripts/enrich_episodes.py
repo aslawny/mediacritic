@@ -67,7 +67,12 @@ INTERVALLE_DORMANT = 90   # rien depuis plus d'un an
 # Changement de format : toute fiche lue AVANT cette date est a relire une
 # fois, quel que soit son intervalle (21/11/2026 : adresse audio et video des
 # episodes, pour le lecteur du site). Changer la date = nouvelle passe complete.
-FORMAT_DEPUIS = "2026-11-22"     # 22/11 : + 15 dernieres videos des chaines
+FORMAT_DEPUIS = "2026-12-07"     # 22/11 : + 15 dernieres videos des chaines
+# 07/12/2026 : + champ `passages` (noms des 50 derniers episodes, preuve a
+# l'appui) pour « Ils sont aussi passes chez… ». Passe complete voulue
+# (decision de l'utilisateur, 06/12/2026) : ~9 nuits a 1 200 fiches.
+PASSAGES_EPISODES = 50    # episodes lus pour les noms (podcasts ; YouTube : 15, limite du flux)
+PASSAGES_KO = 700         # lecture du flux RSS : 50 episodes tiennent rarement dans 140 Ko
 # 01/12/2026 : + noms des descriptions (« Aussi chez »). Volontairement SANS
 # nouvelle passe complete : ils arrivent au rythme normal des relectures
 # (2 semaines pour les emissions actives), sans retarder les autres.
@@ -120,10 +125,53 @@ def _synthese(eps, dates):
     return eps[:MAX_EPISODES], derniere, freq
 
 
-def episodes_podcast(feed_url):
-    x = _lire(feed_url)
+def _passage(titre, dt, desc):
+    """Episode -> {t, d, n} si des noms y figurent : titre (preuve), date,
+    noms du titre et de la description. Rien d'autre n'est garde."""
+    n = []
+    for x in noms(titre or "") + (noms(desc[:1500]) if desc else []):
+        if x not in n:
+            n.append(x)
+    return {"t": titre, "d": dt, "n": n[:8]} if n else None
+
+
+def _sans_habitues(passages):
+    """Retire les noms presents dans plus de 40 % des episodes de l'emission
+    (animateurs, generique, producteur) : ils ne disent rien d'un passage."""
+    if len(passages) < 5:
+        return passages
+    compte = {}
+    for p in passages:
+        for x in p["n"]:
+            compte[x] = compte.get(x, 0) + 1
+    out = []
+    for p in passages:
+        n = [x for x in p["n"] if compte[x] <= 0.4 * len(passages)][:5]
+        if n:
+            out.append(dict(p, n=n))
+    return out
+
+
+def episodes_podcast(feed_url, ko=140):
+    x = _lire(feed_url, ko=ko)
     eps, dates = [], []
-    for it in re.findall(r"<item[ >](.*?)</item>", x, re.S)[:12]:
+    items = re.findall(r"<item[ >](.*?)</item>", x, re.S)
+    passages = []
+    for it in items[:PASSAGES_EPISODES]:
+        t = re.search(r"<title>(.*?)</title>", it, re.S)
+        if not t:
+            continue
+        d = re.search(r"<pubDate>(.*?)</pubDate>", it, re.S)
+        de = re.search(r"<(itunes:summary|description)>(.*?)</\1>", it, re.S)
+        try:
+            jour = parsedate_to_datetime(d.group(1).strip()).date().isoformat() if d else None
+        except Exception:
+            jour = None
+        p = _passage(_texte(t.group(1))[:110], jour, _texte(de.group(2)) if de else "")
+        if p:
+            passages.append(p)
+    PASSAGES[feed_url] = _sans_habitues(passages)
+    for it in items[:12]:
         t = re.search(r"<title>(.*?)</title>", it, re.S)
         d = re.search(r"<pubDate>(.*?)</pubDate>", it, re.S)
         titre = _texte(t.group(1))[:110] if t else None
@@ -199,12 +247,16 @@ def episodes_youtube(channel_id):
         if dt:
             dates.append(dt)
     videos = sorted([e for e in eps if e.get("video")], key=lambda e: e.get("date") or "", reverse=True)
+    PASSAGES[channel_id] = _sans_habitues([{"t": e["titre"], "d": e.get("date"), "n": e["noms"][:8]}
+                                           for e in eps if e.get("noms")])
     VIDEOS[channel_id] = [{"titre": e["titre"], "date": e.get("date"), "video": e["video"]} for e in videos]
     return _synthese(eps[:12], dates[:12])
 
 
 # channelId -> 15 dernieres videos, rempli par episodes_youtube().
 VIDEOS = {}
+# flux RSS ou channelId -> passages (episodes ou des noms sont cites).
+PASSAGES = {}
 
 
 def audience(d):
@@ -307,7 +359,7 @@ def enrich(limit=300, dry_run=False):
             u = feeds.get(d["slug"])
             if not u:
                 return path, d, None
-            return path, d, episodes_podcast(u)
+            return path, d, episodes_podcast(u, ko=PASSAGES_KO)
         except Exception:
             return path, d, None
 
@@ -329,8 +381,10 @@ def enrich(limit=300, dry_run=False):
             # ne doit bouger que pour de vraies nouveautes.
             cid_d = ((d.get("platforms") or {}).get("youtube") or {}).get("channelId")
             videos = VIDEOS.get(cid_d) if cid_d else None
+            passages = PASSAGES.get(cid_d) if cid_d else PASSAGES.get(feeds.get(d["slug"]))
             if (d.get("episodes_recents") == eps and d.get("derniere_activite") == derniere
-                    and d.get("frequence_jours") == freq and (not videos or d.get("videos") == videos)):
+                    and d.get("frequence_jours") == freq and (not videos or d.get("videos") == videos)
+                    and (passages is None or d.get("passages") == passages)):
                 inchangees += 1
                 continue
             remplies += 1
@@ -338,6 +392,8 @@ def enrich(limit=300, dry_run=False):
                 d["episodes_recents"] = eps
                 if videos:
                     d["videos"] = videos
+                if passages is not None:
+                    d["passages"] = passages
                 if derniere:
                     d["derniere_activite"] = derniere
                 if freq is not None:

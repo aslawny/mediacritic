@@ -11,6 +11,7 @@ Index construit une fois par passage de generate_fiches.py (construire()),
 puis lien(slug, episode) -> (nom, [(slug, titre emission, titre episode, date), ...]).
 """
 import json
+import re
 from pathlib import Path
 
 from entites import cle, noms
@@ -22,6 +23,7 @@ TROP_REPANDU = 40        # un nom present dans plus d'emissions est trop general
 _INDEX = {}              # cle -> {slug: (date, titre episode)}
 _NOM = {}                # cle -> forme affichee (la plus frequente)
 _TITRES = {}             # slug -> titre de l'emission
+_AUTEURS = {}            # slug -> auteur (cle)
 
 
 def noms_episode(e):
@@ -66,10 +68,25 @@ def _compter(textes):
                 _MAJ[w.lower()] = _MAJ.get(w.lower(), 0) + 1
 
 
+def _episodes(d):
+    """Episodes d'une fiche : les recents, puis les `passages` (noms des 50
+    derniers episodes, collecte du 07/12/2026), sans doublon de titre."""
+    vus = set()
+    for e in d.get("episodes_recents") or []:
+        if isinstance(e, dict):
+            vus.add(e.get("titre"))
+            yield e
+    for p in d.get("passages") or []:
+        if isinstance(p, dict) and p.get("t") not in vus:
+            vus.add(p.get("t"))
+            yield {"titre": p.get("t"), "date": p.get("d"), "noms": p.get("n") or []}
+
+
 def construire(donnees):
     """donnees : liste de dicts de fiches (data/content)."""
-    _INDEX.clear(); _NOM.clear(); _TITRES.clear()
+    _INDEX.clear(); _NOM.clear(); _TITRES.clear(); _PRENOMS.clear(); _AUTEURS.clear()
     donnees = list(donnees)
+    _apprendre_prenoms(donnees)
     _compter(e.get("titre") for d in donnees for e in (d.get("episodes_recents") or []) if isinstance(e, dict))
     formes = {}
     for d in donnees:
@@ -77,10 +94,9 @@ def construire(donnees):
         if not s:
             continue
         _TITRES[s] = d.get("title") or s
+        _AUTEURS[s] = cle(d.get("author") or "")
         propre = cle(d.get("title") or "")
-        for e in d.get("episodes_recents") or []:
-            if not isinstance(e, dict):
-                continue
+        for e in _episodes(d):
             for n in noms_episode(e):
                 k = cle(n)
                 if not k or k == propre or not valable(n):   # l'emission qui se nomme elle-meme
@@ -92,6 +108,81 @@ def construire(donnees):
                 formes[k][n] += 1
     for k, f in formes.items():
         _NOM[k] = max(f.items(), key=lambda x: x[1])[0]
+
+
+# ─── « Ils sont aussi passés chez… » (idée 4, 06/12/2026) ─────────────────────
+# Une PERSONNE (pas un sujet) citée dans un épisode de cette émission et dans
+# un épisode d'une autre. Deux formulations, selon la preuve :
+#   - « aussi au micro de … » : le titre de l'autre épisode montre un invité
+#     (« avec X », « ft. X », « X : … », « … - X ») ;
+#   - « on en parle aussi chez … » : le nom est seulement cité.
+# En cas de doute, la seconde. Formulations neutres (pas de genre deviné).
+_PRENOMS = set()
+_PAS_PRENOM = {"one", "game", "let's", "paris", "france", "claude", "louie", "saint", "sainte",
+               "san", "santa", "mont", "lac", "cap", "port", "fort", "grand", "grande", "petit",
+               "petite", "new", "big", "super", "radio", "studio", "label", "notre", "dame", "sciences"}
+MAX_PERSONNES = 6
+
+
+def _apprendre_prenoms(donnees):
+    """Prénoms appris sur les noms d'auteurs du catalogue (« Pierre Bellemare »),
+    vus au moins 3 fois. Aucune liste écrite à la main, sauf les exclusions."""
+    vus = {}
+    for d in donnees:
+        for part in re.split(r",|&| et ", d.get("author") or ""):
+            w = part.strip().split(" ")
+            if len(w) in (2, 3) and len(w[0]) > 2 and w[0][:1].isupper() and w[0][1:].islower():
+                vus[w[0].lower()] = vus.get(w[0].lower(), 0) + 1
+    _PRENOMS.update(p for p, n in vus.items() if n >= 3 and p not in _PAS_PRENOM)
+
+
+def est_personne(nom):
+    mots = nom.split()
+    return (2 <= len(mots) <= 3 and mots[0].lower() in _PRENOMS
+            and _ratio(mots[-1]) <= 0.2 and valable(nom))
+
+
+def _invite(nom, titre):
+    n = re.escape(nom)
+    t = titre or ""
+    # « X : … » peut etre une actualite SUR la personne (« Clara Luciani : la
+    # reedition de son album ») : non retenu. Dans le doute, « on en parle ».
+    return bool(re.search(r"\b(avec|feat\.?|ft\.?|re[çc]oit|invit[ée]e?s?\s*:|en compagnie de)\s+(?:[\w’'-]+\s+){0,2}?" + n, t, re.I))
+
+
+def personnes(slug, donnees_fiche):
+    """[(nom, [(slug, titre emission, titre episode, date, invite)...])] pour la
+    fiche `slug` : personnes citees chez elle ET ailleurs. Les plus rares
+    d'abord (un invite rare parle plus qu'un president cite partout)."""
+    # Animateurs et equipe : cites dans la description ou l'auteur de la
+    # fiche. Ils ne sont pas « passes » chez eux.
+    soi = cle((donnees_fiche.get("description") or "") + " " + (donnees_fiche.get("author") or ""))
+    propre = cle(donnees_fiche.get("title") or "")
+    auteur = cle(donnees_fiche.get("author") or "")
+    ici = {}
+    for e in _episodes(donnees_fiche):
+        for n in noms_episode(e):
+            if est_personne(n) and cle(n) not in soi:
+                ici.setdefault(cle(n), n)
+
+    def meme_emission(s):
+        """Doublon de l'annuaire (« C ce soir » / « C Ce Soir - France
+        Télévisions ») : meme titre en tete, ou meme auteur et titre proche."""
+        t2 = cle(_TITRES.get(s, ""))
+        return bool(propre and t2 and (t2.startswith(propre) or propre.startswith(t2)
+                                       or (auteur and _AUTEURS.get(s) == auteur and propre[:8] == t2[:8])))
+    res = []
+    for k, n in ici.items():
+        autres = {s: v for s, v in (_INDEX.get(k) or {}).items() if s != slug and not meme_emission(s)}
+        if not autres or len(_INDEX.get(k) or {}) > TROP_REPANDU:
+            continue
+        nom = _NOM.get(k, n)
+        lst = [(s, _TITRES.get(s, s), t, dt, _invite(nom, t)) for s, (dt, t) in autres.items()]
+        # Invites d'abord, puis les plus recents.
+        lst.sort(key=lambda x: (not x[4], -(int((x[3] or "0").replace("-", "") or 0))))
+        res.append((len(_INDEX[k]), nom, lst[:MAX_EMISSIONS]))
+    res.sort(key=lambda x: (not any(i for *_, i in x[2]), x[0], x[1]))
+    return [(nom, lst) for _, nom, lst in res[:MAX_PERSONNES]]
 
 
 def lien(slug, e):

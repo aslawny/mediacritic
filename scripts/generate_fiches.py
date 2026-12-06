@@ -197,6 +197,10 @@ footer a:hover{color:var(--c-orange)}
 .sim-author{font-size:.72rem;color:var(--c-muted)}
 .sim-why{font-size:.68rem;line-height:1.3;color:var(--c-muted);opacity:.85;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .sim-why::first-letter{text-transform:uppercase}
+.mc-ailleurs ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.mc-ailleurs li{font-size:.88rem;line-height:1.5}
+.mc-ailleurs li a{color:var(--c-orange);text-decoration:underline;text-underline-offset:2px}
+.mc-ailleurs-intro{font-size:.8rem;color:var(--c-muted);margin:0 0 12px}
 /* Sous-notes et points forts / faibles d'une critique */
 .crit-bloc{margin-top:18px;padding-top:16px;border-top:1px solid rgba(232,98,45,.2)}
 .crit-list{list-style:none;display:flex;flex-direction:column;gap:9px;margin-bottom:16px}
@@ -665,6 +669,31 @@ def ligne_aussi(slug, e):
     nom, autres = r
     liens = " · ".join('<a href="%s.html" title="%s">%s</a>' % (h(s), h(t), h(tit)) for s, tit, t, _ in autres)
     return '<span class="ep-aussi">« %s » aussi chez : %s</span>' % (h(nom), liens)
+
+
+def bloc_personnes(data):
+    """« Ailleurs dans l'annuaire » (idee 4, 06/12/2026) : les personnes citees
+    dans les episodes de cette emission, et les autres emissions ou elles
+    apparaissent. « au micro de » seulement si le titre de l'episode le prouve
+    (« avec X », « X : … ») ; sinon « on en parle aussi chez ». Titre de
+    l'episode en infobulle : la preuve est toujours a portee de clic."""
+    lignes = []
+    for nom, autres in liens_episodes.personnes(data.get("slug"), data):
+        micro = [a for a in autres if a[4]]
+        cite = [a for a in autres if not a[4]]
+        morceaux = []
+        for libelle, lst in (("au micro de", micro), ("on en parle aussi chez", cite)):
+            if lst:
+                liens = ", ".join('<a href="%s.html" title="%s%s">%s</a>' % (
+                    h(s), h(t), (" (%s)" % h(dt)) if dt else "", h(couper(tit, 45))) for s, tit, t, dt, _ in lst)
+                morceaux.append("%s %s" % (libelle, liens))
+        lignes.append('<li><strong>%s</strong> : %s</li>' % (h(nom), " · ".join(morceaux)))
+    if not lignes:
+        return ""
+    return ('  <div class="card mc-ailleurs">    <h2>Ailleurs dans l\'annuaire</h2>'
+            '    <p class="mc-ailleurs-intro">Des personnes citées dans les épisodes de cette émission, '
+            'et d\'autres émissions où elles apparaissent.</p>'
+            '    <ul>%s</ul>  </div>' % "".join(lignes))
 
 
 def bloc_episodes(data):
@@ -1247,7 +1276,7 @@ def render_fiche(data):
     # Fusion fiche + critique : la page porte notre critique (voir bloc_critique_fusion).
     fus = bool(mediacritic) and slug in fusion.FUSION and bool(fusion.critique(slug))
     episodes_html = bloc_episodes(data)
-    similaires_html = bloc_similaires(data)
+    similaires_html = bloc_personnes(data) + bloc_similaires(data)
     desc_html = f"<p>{h(desc_full).replace(chr(10), '<br>')}</p>"
     # Origine declaree par les createurs (champ `origine` : texte + lien), ex.
     # une chaine dont les chansons viennent d'une serie de livres (02/12/2026).
