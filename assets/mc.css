@@ -1,0 +1,391 @@
+/* =====================================================================
+   Charte MediaCritic — source unique (validée le 18/10/2026)
+   ---------------------------------------------------------------------
+   Chargée EN DERNIER sur toutes les pages (scripts/charte.py), elle prime
+   sur les styles propres à chaque page. Ne pas dupliquer ces valeurs
+   ailleurs : toute nouvelle page lit ces jetons.
+
+   Règles de la charte :
+   - Inter pour TOUT le texte (titres, notes /10, boutons, champs).
+     Syne est réservée au seul logo « MediaCritic ».
+   - Sept tailles : titre d'accueil, H1, H2, H3, texte, secondaire, étiquette.
+   - Une seule palette ; trois niveaux de texte, tous ≥ 4,5:1 (WCAG AA).
+   - Texte sombre sur l'orange (5,8:1) : le blanc n'y faisait que 3,4:1.
+   - Un en-tête et un pied de page identiques partout (.mch / .mcf).
+   ===================================================================== */
+
+:root{
+  /* Couleurs */
+  --mc-bg:#060b14;
+  --mc-surface:#0d1a2e;
+  --mc-surface-2:#13233b;
+  --mc-line:rgba(255,255,255,.09);
+  --mc-line-2:rgba(255,255,255,.16);
+  --mc-text:#eef2f7;                    /* 17,5:1 sur le fond */
+  --mc-text-2:rgba(238,242,247,.72);    /* 8,5:1 sur une carte */
+  --mc-text-3:rgba(238,242,247,.56);    /* 5,6:1 sur une carte : plancher */
+  --mc-accent:#e8622d;                  /* orange de la marque, inchangé */
+  --mc-accent-hover:#f47b3a;
+  --mc-on-accent:#060b14;               /* texte posé sur l'orange */
+  --mc-gold:#f5a623;                    /* réservé aux notes */
+
+  /* Typographie */
+  --mc-font:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --mc-font-brand:"Syne","Inter",system-ui,sans-serif;
+  --mc-fs-display:clamp(26px,1.99vw + 18.5px,44px);  /* 26 px à 375, 44 px à 1 280 */
+  --mc-fs-h1:clamp(24px,1.33vw + 19px,36px);
+  --mc-fs-h2:clamp(20px,.66vw + 17.5px,26px);
+  --mc-fs-h3:18px;
+  --mc-fs-body:16px;
+  --mc-fs-small:14px;
+  --mc-fs-label:12px;
+
+  /* Espacements (grille de 4) et arrondis */
+  --mc-s1:4px;--mc-s2:8px;--mc-s3:12px;--mc-s4:16px;--mc-s5:24px;--mc-s6:32px;--mc-s7:48px;--mc-s8:64px;
+  --mc-r-sm:8px;   /* boutons, champs */
+  --mc-r-md:12px;  /* cartes */
+  --mc-r-lg:16px;  /* blocs mis en avant */
+  --mc-r-pill:999px;
+
+  /* Anciennes variables des pages, ramenées sur la palette unique.
+     L'accueil et l'annuaire les déclaraient en blanc froid, les épisodes et
+     les fiches en crème ; « muted2 » y était plus SOMBRE que « muted »
+     d'un côté et plus CLAIR de l'autre (voir data-mc-pal plus bas). */
+  --c-bg:var(--mc-bg);
+  --c-text:var(--mc-text);
+  --c-muted:var(--mc-text-2);
+  --c-muted2:var(--mc-text-3);
+  --c-orange:var(--mc-accent);
+  --c-gold:var(--mc-gold);
+}
+/* Épisodes et fiches : sens inverse de muted / muted2 (muted = le plus discret). */
+:root[data-mc-pal="b"]{--c-muted:var(--mc-text-3);--c-muted2:var(--mc-text-2)}
+
+body{font-family:var(--mc-font);color:var(--mc-text)}
+
+/* ---------- Titres ----------------------------------------------------
+   !important : les pages portent leurs propres règles (et parfois des
+   styles en ligne) en Syne 800. La charte doit l'emporter partout. */
+h1,h2,h3,h4{font-family:var(--mc-font)!important;text-wrap:balance}
+h1{font-size:var(--mc-fs-h1)!important;font-weight:700!important;line-height:1.15!important;letter-spacing:-.02em!important}
+.hero h1{font-size:var(--mc-fs-display)!important;line-height:1.12!important}
+h2{font-size:var(--mc-fs-h2)!important;font-weight:700!important;line-height:1.25!important;letter-spacing:-.01em!important}
+h3,h4{font-weight:600!important}
+
+/* ---------- Une seule police ----------------------------------------
+   Inter PARTOUT, y compris les notes /10 (décision de l'utilisateur, après
+   la refonte : en Syne, elles paraissaient « à l'ancien format »).
+   Règle GLOBALE plutôt qu'une liste de classes : une liste en oubliait
+   toujours une (notes des épisodes écrites en style en ligne, cartes et
+   résultats créés par JavaScript, boutons et champs de formulaire).
+   Seule exception : le logo « MediaCritic » (Syne). Le code (code, pre,
+   kbd, samp) garde une police à chasse fixe. ci_validate vérifie la règle. */
+body *:not(code,pre,kbd,samp){font-family:var(--mc-font)!important}
+.mch-logo span,.mcf-logo span{font-family:var(--mc-font-brand)!important}
+
+/* Graisse harmonisée des anciens éléments « display » (chiffres, rangs,
+   initiales) et des notes : Inter 700, chiffres à chasse fixe. */
+.s-title,.hstat .num,.stat .num,.host-name,.host-av,.guest-av,.hero-right-head .name,
+.email-address,.rank-pos,.cl-rang,.sim-ph,.cl-ph,.fiche-cover-ph,.ep-cover-ph-lg,
+.rank-note,.podium-note,.mc-note-block>div:first-child{
+  font-weight:700!important;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+
+/* ---------- Reprises de l'ancien nav_mobile.py (corrections 320–420 px) ---- */
+/* Bloc « Note MediaCritic » des épisodes (styles en ligne, d'où !important) :
+   le texte refusait de passer sous la largeur de son plus long mot. */
+.mc-note-block>div:first-child{flex:none;min-width:auto}   /* la note « 8,5/10 » ne se coupe jamais */
+.mc-note-block>div:last-child{min-width:0}               /* le verdict, lui, passe à la ligne */
+@media (max-width:420px){.mc-note-block{padding:18px!important;gap:14px!important}}
+/* À 320 px, un mot long d'un titre (« francophones ») dépassait l'écran. */
+/* Label « Indépendant » (25/10/2026) : une seule définition pour les vignettes
+   de l'accueil et de l'annuaire, la légende et les fiches. Vert : seule couleur
+   libre à côté de l'orange (MediaCritic) et de l'or (notes). Texte sombre sur
+   le vert, comme sur l'orange. */
+.mc-indep{display:inline-flex;align-items:center;gap:4px;background:#34c77b;color:#062012!important;font-size:10px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;line-height:1.3;padding:2px 6px;border-radius:4px;text-decoration:none!important;white-space:nowrap}
+.mc-indep::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor;flex:none}
+.card-cover .mc-indep{position:absolute;left:7px;bottom:7px;box-shadow:0 1px 4px rgba(0,0,0,.35)}
+.mc-indep-lg{font-size:12px;padding:4px 10px;border-radius:999px}
+a.mc-indep-lg:hover{background:#4fd890}
+.mc-indep-ep{margin:0 0 12px;vertical-align:top}
+.ep-num-badge{margin-right:8px}
+/* Filtre « Indépendants » (accueil, annuaire) : même vert que le label. */
+.filter-btn.indep-btn,.filter-btn.indep-only{display:inline-flex;align-items:center;gap:6px;color:#34c77b;border-color:rgba(52,199,123,.45)}
+.filter-btn.indep-btn::before,.filter-btn.indep-only::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor;flex:none}
+.filter-btn.indep-btn.active,.filter-btn.indep-only.active{background:#34c77b;border-color:#34c77b;color:#062012}
+.filter-btn.desirs-btn{color:#d9a0c8;border-color:rgba(217,160,200,.45)}
+.filter-btn.desirs-btn.active{background:#d9a0c8;border-color:#d9a0c8;color:#2a0f22}
+.mc-raccourci{display:block;margin:12px 0 0;padding:12px 16px;border:1px solid rgba(217,160,200,.45);border-radius:12px;background:rgba(217,160,200,.08);color:var(--mc-text);text-decoration:none;font-size:14px}
+.mc-raccourci:hover{border-color:#d9a0c8}
+.mc-raccourci[hidden]{display:none}
+.mc-legende{display:flex;align-items:center;flex-wrap:wrap;gap:6px 8px;font-size:13px;color:var(--mc-text-2);margin:8px 0 0}
+.mc-legende a{color:var(--mc-text);text-decoration:underline;text-underline-offset:2px}
+/* Le podcast du jour (25/10/2026) : bloc de l'accueil, haut de l'archive, kit. */
+.mcj-zone{max-width:1100px;margin:0 auto;padding:0 clamp(16px,4vw,48px) clamp(24px,4vw,40px)}
+.mcj{display:flex;gap:clamp(16px,3vw,28px);align-items:flex-start;background:linear-gradient(135deg,rgba(232,98,45,.10),rgba(232,98,45,.02) 60%),var(--mc-surface);border:1px solid rgba(232,98,45,.35);border-radius:var(--mc-r-lg);padding:clamp(16px,3vw,24px)}
+.mcj-cover{flex:none;width:clamp(96px,16vw,160px);aspect-ratio:1;border-radius:var(--mc-r-md);overflow:hidden;background:var(--mc-surface-2);display:flex;align-items:center;justify-content:center;font-size:32px}
+.mcj-cover img{width:100%;height:100%;object-fit:cover;display:block}
+.mcj-txt{min-width:0;flex:1}
+.mcj-eyebrow{margin:0 0 6px;font-size:var(--mc-fs-label);font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--mc-accent)}
+.mcj-titre{margin:0 0 8px!important}
+.mcj-titre a{text-decoration:none;color:var(--mc-text)}
+.mcj-titre a:hover{color:var(--mc-accent)}
+.mcj-labels{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}
+.mcj-labels:empty{display:none}
+.mcj-note{font-size:12px;font-weight:700;color:var(--mc-gold)}
+.mcj-pourquoi{margin:0 0 8px;color:var(--mc-text);line-height:1.6}
+.mcj-raisons{margin:0 0 12px;padding:12px 14px;border-radius:var(--mc-r-md);background:rgba(6,11,20,.45);border:1px solid var(--mc-line)}
+.mcj-raisons-t{margin:0 0 6px;font-size:var(--mc-fs-label);font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--mc-text-3)}
+.mcj-raisons ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.mcj-raisons li{font-size:var(--mc-fs-small);line-height:1.5;color:var(--mc-text-2)}
+.mcj-raisons li strong{color:var(--mc-text);font-weight:600;margin-right:4px}
+.mcj-s{margin:0 0 10px}.mcj-s:last-child{margin-bottom:0}
+.mcj-s-t{margin:0 0 2px;font-size:var(--mc-fs-small);font-weight:700;color:var(--mc-accent)}
+.mcj-s-p{margin:0;font-size:var(--mc-fs-small);line-height:1.55;color:var(--mc-text)}
+.mcj-pres{margin:0 0 14px;color:var(--mc-text-2);font-size:var(--mc-fs-small);line-height:1.6}
+.mcj-actions{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center}
+.mcj-btn{display:inline-flex;align-items:center;padding:8px 14px;border-radius:var(--mc-r-sm);border:1px solid var(--mc-line-2);color:var(--mc-text);text-decoration:none;font-size:14px;font-weight:600}
+.mcj-btn:hover{border-color:var(--mc-accent)}
+.mcj-btn-1{background:var(--mc-accent);border-color:var(--mc-accent);color:var(--mc-on-accent)!important}
+.mcj-btn-1:hover{background:var(--mc-accent-hover)}
+.mcj-btn-lien{border:0;padding:8px 0;color:var(--mc-text-2);font-weight:500;text-decoration:underline;text-underline-offset:2px}
+@media (max-width:560px){.mcj{flex-direction:column}.mcj-cover{width:96px}}
+.mcj-archive{margin-top:40px}
+.mcj-liste{list-style:none;padding:0;margin:16px 0 0;display:flex;flex-direction:column;gap:2px}
+.mcj-l{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;padding:10px 0;border-bottom:1px solid var(--mc-line)}
+.mcj-l-date{flex:0 0 150px;color:var(--mc-text-3);font-size:14px}
+.mcj-l>a:not(.mc-indep){font-weight:600;color:var(--mc-text);text-decoration:none}
+.mcj-l>a:not(.mc-indep):hover{color:var(--mc-accent)}
+.mcj-l-quoi{flex-basis:100%;color:var(--mc-text-2);font-size:14px}
+.mc-dujour-mention{margin:0 0 14px;font-size:14px;color:var(--mc-text-2)}
+.mc-dujour-mention a{color:var(--mc-accent)}
+/* Une URL longue dans un texte (descriptions d'editeurs) faisait deborder la page sur telephone. */
+p,li{overflow-wrap:break-word}
+/* Liens dans un texte courant : reconnaissables sans survol. */
+.hero p a{color:var(--mc-text);text-decoration:underline;text-underline-offset:2px}
+@media (max-width:380px){.hero>*{min-width:0}h1{hyphens:auto;-webkit-hyphens:auto;overflow-wrap:break-word}}
+
+/* ---------- Listes répétées (anciens styles en ligne) ---------------- */
+.mc-meta{color:var(--mc-text-3);font-size:var(--mc-fs-small)}   /* liste des épisodes de l'accueil */
+.mc-sur10{font-size:.8rem}                                       /* « /10 » des notes du palmarès */
+
+/* ---------- Boutons -------------------------------------------------- */
+.mc-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;height:36px;padding:0 14px;
+  border-radius:var(--mc-r-sm);border:1px solid transparent;font:600 14px/1 var(--mc-font);
+  text-decoration:none;white-space:nowrap;cursor:pointer;transition:background .15s,border-color .15s,color .15s}
+.mc-btn-primary{background:var(--mc-accent);color:var(--mc-on-accent)}
+.mc-btn-primary:hover{background:var(--mc-accent-hover);color:var(--mc-on-accent)}
+.mc-btn-secondary{background:transparent;color:var(--mc-text);border-color:var(--mc-line-2)}
+.mc-btn-secondary:hover{border-color:var(--mc-accent);color:var(--mc-accent)}
+/* Boutons existants sur fond orange : texte sombre (contraste 5,8:1 au lieu de 3,4:1) */
+.cta-btn,.email-btn,.filter-btn.active,.propose-btn,.sort-btn.active,.cta-block a,.mc-badge,
+.pal-btn:hover,.pal-btn.active,.ep-btn-episode,.btn-mc{color:var(--mc-on-accent)!important}
+
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--mc-accent);outline-offset:2px}
+
+/* ---------- En-tête unique ------------------------------------------- */
+.mch{position:sticky;top:0;z-index:500;background:rgba(6,11,20,.92);
+  -webkit-backdrop-filter:saturate(1.4) blur(14px);backdrop-filter:saturate(1.4) blur(14px);
+  border-bottom:1px solid var(--mc-line);font-family:var(--mc-font);margin:0;padding:0}
+.mch *{box-sizing:border-box}
+.mch-in{max-width:1200px;margin:0 auto;height:64px;padding:0 24px;display:flex;align-items:center;gap:20px}
+/* Logo + date de dernière mise à jour en dessous (exigence : visible sur toutes
+   les pages, y compris sur téléphone, sans élargir la barre). */
+.mch-brand{display:flex;flex-direction:column;justify-content:center;gap:2px;flex:none;min-width:0}
+.mch-maj{font-size:11px;line-height:1.2;color:var(--mc-text-3);white-space:nowrap;font-variant-numeric:tabular-nums}
+.mch-maj:empty{display:none}
+.mch-logo{display:flex;align-items:center;gap:10px;color:var(--mc-text);text-decoration:none;flex:none}
+.mch-logo img{width:28px;height:28px;border-radius:7px;display:block}
+.mch-logo span{font-weight:700;font-size:17px;line-height:1;letter-spacing:-.01em}
+.mch-links{display:flex;align-items:center;gap:2px;flex:1;min-width:0}
+.mch-links a{color:var(--mc-text-2);font-size:14px;font-weight:500;line-height:20px;padding:8px 10px;
+  border-radius:var(--mc-r-sm);text-decoration:none;white-space:nowrap}
+.mch-links a:hover{color:var(--mc-text);background:rgba(255,255,255,.05)}
+.mch-links a[aria-current="page"]{color:var(--mc-text);border-radius:0;box-shadow:inset 0 -2px 0 var(--mc-accent)}
+.mch-extra{display:none}
+#mc-partage-slot{margin-left:auto;display:flex;align-items:center}
+.mch .mc-part-btn{height:36px;padding:0 12px;border-radius:var(--mc-r-sm);font:600 14px/1 var(--mc-font);
+  background:transparent;border:1px solid var(--mc-line-2);color:var(--mc-text)}
+.mch-actions{display:flex;align-items:center;gap:8px;flex:none}
+.mch-ic{width:36px;height:36px;display:grid;place-items:center;border-radius:var(--mc-r-sm);
+  border:1px solid var(--mc-line-2);color:var(--mc-text-2);text-decoration:none}
+.mch-ic:hover{color:var(--mc-text);border-color:var(--mc-accent)}
+.mch-ic svg,.mch-burger svg,.mc-btn svg{width:18px;height:18px;display:block}
+.mch-burger{display:none;width:40px;height:40px;place-items:center;border-radius:var(--mc-r-sm);
+  border:1px solid var(--mc-line-2);background:none;color:var(--mc-text);cursor:pointer;padding:0}
+.mch-listen .mc-lib{display:inline}
+.mch-listen svg{display:none}
+
+/* Moins de 1040 px : menu ☰, mêmes liens, plus Contact, YouTube et Partager.
+   Seuil releve de 960 a 1040 le 21/11/2026 : l'entree « Ma liste » ajoutee au
+   menu faisait chevaucher « Partager » et la loupe jusqu'a 997 px (mesure). */
+@media (max-width:1039px){
+  .mch-in{height:56px;padding:0 16px;gap:8px}
+  .mch-burger{display:grid}
+  .mch-actions{margin-left:auto}
+  .mch-links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;
+    gap:2px;padding:8px 16px 16px;background:var(--mc-bg);border-bottom:1px solid var(--mc-line);z-index:510;box-shadow:0 24px 48px rgba(0,0,0,.55);
+    max-height:calc(100vh - 56px);overflow-y:auto}
+  .mch.open .mch-links{display:flex}
+  .mch-links a{font-size:16px;padding:12px;min-height:44px;display:flex;align-items:center}
+  .mch-links a[aria-current="page"]{box-shadow:none;color:var(--mc-accent)}
+  .mch-extra{display:flex;flex-direction:column;gap:2px;border-top:1px solid var(--mc-line);margin-top:6px;padding-top:6px}
+  #mc-partage-slot{margin:6px 0 0}
+  .mch .mc-part{width:100%;display:flex;flex-direction:column}
+  .mch .mc-part-btn{width:100%;justify-content:flex-start;height:44px;font-size:16px}
+  .mch .mc-part-btn span.mc-lib{display:inline!important}
+  /* La liste de partage s insere dans le panneau (sinon coupee par son defilement) */
+  .mch .mc-part-menu{position:static;left:auto;right:auto;min-width:0;padding:4px 0 0;border:0;background:none;box-shadow:none}
+}
+/* Téléphones étroits : « Écouter » devient une icône pour que tout tienne à 320 px */
+@media (max-width:400px){
+  .mch-logo span{font-size:16px}
+  .mch-listen{width:36px;padding:0}
+  .mch-listen .mc-lib{display:none}
+  .mch-listen svg{display:block}
+}
+
+/* ---------- Pied de page unique ------------------------------------- */
+.mcf{border-top:1px solid var(--mc-line);background:var(--mc-bg);color:var(--mc-text-2);
+  font-family:var(--mc-font);font-size:14px;line-height:1.5;text-align:left;padding:48px 0 32px;margin:0}
+.mcf *{box-sizing:border-box}
+.mcf-in{max-width:1200px;margin:0 auto;padding:0 24px;display:grid;gap:32px;
+  grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr))}
+.mcf-logo{display:flex;align-items:center;gap:10px;color:var(--mc-text);text-decoration:none;margin-bottom:12px}
+.mcf-logo img{width:28px;height:28px;border-radius:7px;display:block}
+.mcf-logo span{font-weight:700;font-size:17px}
+.mcf-brand p{margin:0 0 12px;max-width:34ch}
+.mcf-t{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--mc-text-3);margin:0 0 12px}
+.mcf ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.mcf a{color:var(--mc-text-2);text-decoration:none}
+.mcf a:hover{color:var(--mc-accent)}
+.mcf-social{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.mcf-social a{width:36px;height:36px;display:grid;place-items:center;border:1px solid var(--mc-line-2);border-radius:var(--mc-r-sm)}
+.mcf-social svg{width:16px;height:16px;fill:currentColor}
+.mcf-bas{max-width:1200px;margin:32px auto 0;padding:20px 24px 0;border-top:1px solid var(--mc-line);
+  display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;color:var(--mc-text-3);font-size:13px}
+.mcf-bas p{margin:0}
+@media (max-width:900px){.mcf-in{grid-template-columns:repeat(2,minmax(0,1fr))}.mcf-brand{grid-column:1/-1}}
+@media (max-width:480px){.mcf-in{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){.mc-btn,.mch *{transition:none!important}}
+/* Le Mystere du Jour : encart d'appel (accueil, podcast du jour) */
+.mys-appel-zone{max-width:1100px;margin:0 auto;padding:0 clamp(16px,4vw,48px)}
+.mys-appel{display:flex;align-items:center;gap:12px;margin:var(--mc-s4) 0;padding:14px 16px;min-height:44px;border-radius:var(--mc-r-lg);border:1px solid rgba(232,98,45,.5);background:linear-gradient(90deg,rgba(232,98,45,.16),rgba(232,98,45,.04));color:var(--mc-text);text-decoration:none}
+.mys-appel:hover{border-color:var(--mc-accent)}
+.mys-appel-ico{font-size:28px;flex:none}
+.mys-appel strong{display:block;color:var(--mc-text);font-size:16px}
+.mys-appel span{color:var(--mc-text-2);font-size:var(--mc-fs-small)}
+/* Lecteur du site : boutons Ecouter / + Ma liste, pastille, message (21/11/2026) */
+.mc-ec{display:inline-flex;gap:6px;flex:none;margin-left:auto;align-self:center}
+/* Rangée de boutons (bloc du jour, page critique) : le groupe démarre à gauche. */
+.mcj-actions .mc-ec,.ep-actions-row .mc-ec{margin-left:0}
+.mc-ec-btn{min-width:44px;min-height:44px;padding:0 12px;border-radius:999px;border:1px solid rgba(232,98,45,.55);background:rgba(232,98,45,.12);color:var(--mc-text);font:inherit;font-weight:700;font-size:15px;line-height:1;cursor:pointer;display:inline-flex;align-items:center;justify-content:center}
+.mc-ec-btn:hover{border-color:var(--mc-accent)}
+.mc-ec-btn:focus-visible{outline:2px solid var(--mc-accent);outline-offset:2px}
+.mc-ec-play{background:var(--mc-accent);border-color:var(--mc-accent);color:var(--mc-on-accent)}
+.ep-list li .ep-titre{flex:1;min-width:0}
+.mc-liste-pill{position:fixed;right:16px;bottom:16px;z-index:60;min-height:48px;padding:0 18px;border-radius:999px;border:0;background:var(--mc-accent);color:var(--mc-on-accent);font:inherit;font-weight:800;box-shadow:0 6px 24px rgba(0,0,0,.45);cursor:pointer}
+.mc-liste-pill[hidden]{display:none}
+.mc-liste-pill:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.mc-toast{position:fixed;left:50%;bottom:76px;transform:translate(-50%,20px);z-index:61;padding:10px 16px;border-radius:12px;background:var(--mc-surface-2);border:1px solid var(--mc-line-2);color:var(--mc-text);font-weight:600;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s}
+.mc-toast-on{opacity:1;transform:translate(-50%,0)}
+@media (prefers-reduced-motion:reduce){.mc-toast{transition:none}}
+/* « + » greffe sur toute carte de contenu (assets/liste.js, 22/11/2026) */
+.mc-ec-hote{position:relative}
+.mc-ec-carte{position:absolute;right:6px;bottom:6px;z-index:3;width:40px;height:40px;padding:0;border-radius:999px;border:1px solid rgba(255,255,255,.35);background:rgba(10,14,22,.78);color:#fff;font:inherit;font-weight:800;font-size:22px;line-height:1;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.45);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
+.mc-ec-carte:hover{background:var(--mc-accent);border-color:var(--mc-accent);color:var(--mc-on-accent)}
+.mc-ec-carte:focus-visible{outline:3px solid var(--mc-accent);outline-offset:2px}
+.mc-ec-carte[aria-busy="true"]{cursor:progress;opacity:.8}
+.mc-ec-carte.mc-ec-carte-coin{top:8px;bottom:auto;right:8px}
+.mc-ec-carte.mc-ec-carte-ligne{position:static;flex:none;width:44px;height:44px;margin-left:8px;align-self:center;background:rgba(232,98,45,.12);border-color:rgba(232,98,45,.55);color:var(--mc-text);box-shadow:none;font-size:20px}
+.mc-ec-carte.mc-ec-carte-ligne:hover{background:var(--mc-accent);color:var(--mc-on-accent)}
+/* Podcast du jour cache tant que le Mystere du Jour n'est pas joue (22/11/2026) */
+.mcj-verrou.mcj-ferme>.mcj{display:none}
+.mcj-verrou:not(.mcj-ferme)>.mcj-cache{display:none}
+.mcj-cache{display:flex;gap:clamp(14px,3vw,24px);align-items:center;background:linear-gradient(135deg,rgba(232,98,45,.14),rgba(232,98,45,.03) 60%),var(--mc-surface);border:1px dashed rgba(232,98,45,.55);border-radius:var(--mc-r-lg);padding:clamp(16px,3vw,24px)}
+.mcj-cache-ico{flex:none;width:96px;height:96px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:44px;background:rgba(255,255,255,.05)}
+.mcj-cache p{margin:0 0 6px;color:var(--mc-text-2);line-height:1.55}
+.mcj-cache .mcj-cache-titre{font-family:Syne,Inter,sans-serif;font-weight:800;font-size:clamp(20px,3vw,26px);color:var(--mc-text);margin:2px 0 6px}
+.mcj-cache .mcj-actions{margin-top:12px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.mcj-btn-sans-jeu{background:transparent;font:inherit;font-size:14px;font-weight:600;cursor:pointer}
+.mcj-btn-sans-jeu:focus-visible{outline:2px solid var(--mc-accent);outline-offset:2px}
+@media (max-width:560px){.mcj-cache{flex-direction:column;align-items:flex-start}.mcj-cache-ico{width:64px;height:64px;font-size:30px}}
+/* Lecteur du site, etape 3 : tous les episodes d'une fiche (21/11/2026) */
+.ep-tous{margin-top:14px}
+.mc-btn-tous{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--mc-line-2);background:var(--mc-surface-2);color:var(--mc-text);font:inherit;font-weight:700;cursor:pointer}
+.mc-btn-tous:hover{border-color:var(--mc-accent)}
+.mc-btn-tous:focus-visible{outline:2px solid var(--mc-accent);outline-offset:2px}
+.ep-tous-corps{margin-top:12px}
+.ep-tous-cherche{width:100%;box-sizing:border-box;min-height:44px;padding:0 14px;font:inherit;color:var(--mc-text);background:var(--mc-surface-2);border:1px solid var(--mc-line-2);border-radius:var(--mc-r-md)}
+.ep-tous-cherche:focus{outline:2px solid var(--mc-accent);outline-offset:1px}
+.ep-tous-info{margin:8px 0 0;font-size:13px;color:var(--mc-text-2)}
+.ep-tous-plus{margin-top:12px}
+.ep-tous-plus[hidden]{display:none}
+.ep-tous-source{margin:10px 0 0;font-size:12px;color:var(--mc-text-3)}
+/* Bulletin du createur : encart « N° x » des fiches (scripts/rangs.py, 22/11/2026) */
+.mc-rang{border:1px solid rgba(232,98,45,.45)!important;background:linear-gradient(135deg,rgba(232,98,45,.14),rgba(232,98,45,.03) 60%),var(--mc-surface)!important}
+.mc-rang-titre{display:flex;gap:14px;align-items:center;margin:0;font-size:18px;line-height:1.35;color:var(--mc-text)}
+.mc-rang-ico{font-size:34px;flex:none}
+.mc-rang-n{color:var(--mc-accent);font-size:26px;font-weight:800;margin-right:6px;white-space:nowrap}
+.mc-rang-titre a{color:var(--mc-text);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.mc-rang-src{margin:8px 0 0;font-size:13px;color:var(--mc-text-2)}
+.mc-rang-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:12px 0 0}
+.mc-rang-prog{font-weight:700;color:#3ddc84;font-size:14px}
+.mc-rang-partager{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--mc-accent);background:var(--mc-accent);color:var(--mc-on-accent);font:inherit;font-weight:700;cursor:pointer;margin-left:auto}
+.mc-rang-partager:focus-visible{outline:3px solid #fff;outline-offset:2px}
+@media (max-width:560px){.mc-rang-partager{margin-left:0;width:100%}}
+/* Catalogue international : langue parlee (23/11/2026) */
+.mc-langues{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+.mc-langue{min-height:36px;padding:0 14px;border-radius:999px;border:1px solid var(--mc-line-2);background:transparent;color:var(--mc-text-2);font:inherit;font-size:14px;font-weight:600;cursor:pointer}
+.mc-langue:hover{border-color:var(--mc-accent);color:var(--mc-text)}
+.mc-langue.active{background:var(--mc-text);border-color:var(--mc-text);color:var(--mc-bg)}
+.mc-langue:focus-visible{outline:2px solid var(--mc-accent);outline-offset:2px}
+.card-langue{position:absolute;left:8px;top:8px;z-index:2;padding:2px 7px;border-radius:6px;background:rgba(10,14,22,.82);color:#fff;font-size:11px;font-weight:800;letter-spacing:.04em}
+@media (max-width:640px){.mc-langues{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.mc-langue{flex:none}}
+a.mc-langue,span.mc-langue{display:inline-flex;align-items:center;text-decoration:none}
+.filter-btn[hidden]{display:none!important}
+/* Langue du site : selecteur de l'en-tete (assets/i18n.js, 23/11/2026) */
+html.mc-i18n body{opacity:0;animation:mcI18nVoir 0s 1.5s forwards}
+@keyframes mcI18nVoir{to{opacity:1}}
+.mch-lang{position:relative;display:flex;align-items:center}
+.mch-lang-btn{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 10px;border-radius:10px;border:1px solid var(--mc-line-2);background:transparent;color:var(--mc-text);font:inherit;font-size:14px;font-weight:600;cursor:pointer}
+.mch-lang-btn:hover{border-color:var(--mc-accent)}
+.mch-lang-btn:focus-visible{outline:2px solid var(--mc-accent);outline-offset:2px}
+.mch-lang-btn img,.mch-lang-menu img{width:20px;height:14px;border-radius:2px;object-fit:cover;box-shadow:0 0 0 1px rgba(255,255,255,.15)}
+.mch-lang-menu{position:absolute;right:0;top:calc(100% + 6px);z-index:80;margin:0;padding:6px;list-style:none;min-width:160px;background:var(--mc-surface-2);border:1px solid var(--mc-line-2);border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.45)}
+.mch-lang-menu[hidden]{display:none}
+.mch-lang-menu li{display:flex;align-items:center;gap:10px;min-height:40px;padding:0 10px;border-radius:8px;cursor:pointer;color:var(--mc-text);font-size:14px;font-weight:600}
+.mch-lang-menu li:hover,.mch-lang-menu li:focus{background:rgba(232,98,45,.15);outline:none}
+.mch-lang-menu li[aria-selected="true"]{color:var(--mc-accent)}
+@media (max-width:1039px){.mch-lang-nom{display:none}.mch-lang-btn{padding:0 8px}}
+/* Langue de l'emission (vignettes, fiches) */
+.card-langue{display:inline-flex;align-items:center;gap:4px}
+.card-langue img{width:16px;height:11px;border-radius:2px;display:block}
+.mc-langue-emission{display:inline-flex;align-items:center;gap:6px}
+.mc-langue-emission img{width:18px;height:12px;border-radius:2px;box-shadow:0 0 0 1px rgba(255,255,255,.15)}
+.mc-langue img{width:18px;height:12px;border-radius:2px;margin-right:6px;box-shadow:0 0 0 1px rgba(255,255,255,.15)}
+.mc-langue{display:inline-flex;align-items:center}
+/* App installable (03/12/2026) : invitation discrète et retour dans l'app iPhone. */
+.mc-app-invite{position:fixed;left:12px;right:12px;bottom:76px;z-index:62;max-width:440px;margin:0 auto;display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:12px 14px;border-radius:14px;background:var(--mc-surface-2);border:1px solid var(--mc-line-2);color:var(--mc-text);box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.mc-app-invite img{width:40px;height:40px;border-radius:10px;flex:none}
+.mc-app-invite p{flex:1;min-width:180px;margin:0;font-size:14px;line-height:1.35}
+.mc-app-invite-bts{display:flex;gap:8px;margin-left:auto}
+.mc-app-invite button{min-height:40px;padding:0 14px;border-radius:999px;font:inherit;font-size:14px;font-weight:700;cursor:pointer}
+.mc-app-non{background:transparent;border:1px solid var(--mc-line-2);color:var(--mc-text)}
+.mc-app-oui{background:var(--mc-accent);border:1px solid var(--mc-accent);color:var(--mc-on-accent)}
+.mc-app-invite button:focus-visible,.mc-app-retour:focus-visible{outline:2px solid var(--mc-accent);outline-offset:2px}
+.mc-app-retour{flex:none;width:36px;height:36px;display:grid;place-items:center;border-radius:var(--mc-r-sm);border:1px solid var(--mc-line-2);background:transparent;color:var(--mc-text);font:700 26px/1 inherit;cursor:pointer;padding:0 0 3px}
+html.mc-app-ios .mch-logo span{display:none}
+
+
+/* Écrans tactiles (05/12/2026) : sur iPhone, un effet de survol qui fait
+   bouger l'élément (carte qui se soulève, image qui grossit) transforme le
+   1er appui en simple « survol » : l'image bouge, la page ne s'ouvre pas.
+   Sans souris, aucun mouvement ni transition au survol ; l'appui ouvre tout
+   de suite. Les ordinateurs gardent leurs effets. */
+@media (hover:none),(pointer:coarse){
+  a:hover:not(:active),a:hover img,.c-card:hover,.c-card:hover img{transform:none!important;transition:none!important}
+}
+/* Message avec action (« Annuler », « Lire ensuite ») : étape 4b, 05/12/2026. */
+.mc-toast.mc-toast-action.mc-toast-on{pointer-events:auto}
+.mc-toast-btn{margin-left:10px;padding:6px 12px;min-height:36px;border-radius:8px;border:0;background:var(--mc-accent,#e8622d);color:#121212;font:inherit;font-weight:700;cursor:pointer}
+.mc-toast-btn:focus-visible{outline:2px solid currentColor;outline-offset:2px}

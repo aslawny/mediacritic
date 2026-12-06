@@ -1,0 +1,1558 @@
+{
+ "_": "Dictionnaire FR -> EN du site (assets/i18n.js). textes : correspondance exacte (texte nettoyé des espaces). regles : [regex, remplacement] avec $n, {cat:n} (catégorie), {tr:n} (texte du dictionnaire). Ne jamais traduire ici un nom d'émission.",
+ "categories": {
+  "actualite": "news",
+  "news": "news",
+  "tech": "tech",
+  "numerique": "digital",
+  "sciences": "science",
+  "vulgarisation": "popular science",
+  "societe": "society",
+  "culture": "culture",
+  "sport": "sports",
+  "sante": "health",
+  "bien-etre": "wellbeing",
+  "true crime": "true crime",
+  "humour": "comedy",
+  "comedie": "comedy",
+  "education": "education",
+  "enfants": "kids",
+  "famille": "family",
+  "cinema": "film",
+  "series": "TV series",
+  "musique": "music",
+  "arts": "arts",
+  "business": "business",
+  "entrepreneuriat": "entrepreneurship",
+  "histoire": "history",
+  "gaming": "gaming",
+  "voyage": "travel",
+  "cuisine": "food",
+  "gastronomie": "gastronomy",
+  "economie": "economics",
+  "investissement": "investing",
+  "politique": "politics",
+  "geopolitique": "geopolitics",
+  "international": "international",
+  "interview": "interviews",
+  "loisirs": "leisure",
+  "spiritualite": "spirituality",
+  "fiction": "fiction",
+  "litterature": "literature",
+  "livres": "books",
+  "dessin": "drawing",
+  "football": "football",
+  "documentaire": "documentary",
+  "divertissement": "entertainment",
+  "stand-up": "stand-up",
+  "renovation": "home renovation",
+  "psychologie": "psychology",
+  "temoignage": "personal stories",
+  "philosophie": "philosophy",
+  "design": "design",
+  "mode": "fashion",
+  "lifestyle": "lifestyle",
+  "spectacle": "performing arts",
+  "science-fiction": "science fiction",
+  "critique": "reviews",
+  "analyse": "analysis",
+  "jeu video": "video games",
+  "jeu vidéo": "video games",
+  "manga": "manga",
+  "anime": "anime",
+  "animation": "animation",
+  "nature": "nature",
+  "ecologie": "ecology",
+  "environnement": "environment",
+  "religion": "religion",
+  "astronomie": "astronomy",
+  "espace": "space",
+  "cinéma & séries": "film & TV",
+  "cinéma et séries": "film & TV",
+  "culture & société": "culture & society",
+  "cuisine & gastronomie": "food & gastronomy",
+  "cinéma": "film",
+  "musique et culture": "music & culture",
+  "parentalite": "parenting",
+  "couple": "relationships",
+  "sexualite": "sexuality",
+  "feminisme": "feminism",
+  "debat": "debate",
+  "jeunes": "youth",
+  "coulisses": "behind the scenes",
+  "medias": "media",
+  "langues": "languages",
+  "automobile": "cars",
+  "motos": "motorcycles",
+  "finance": "finance",
+  "immobilier": "real estate",
+  "marketing": "marketing",
+  "management": "management",
+  "carriere": "careers",
+  "developpement personnel": "personal development",
+  "meditation": "meditation",
+  "nutrition": "nutrition",
+  "running": "running",
+  "cyclisme": "cycling",
+  "basket": "basketball",
+  "rugby": "rugby",
+  "tennis": "tennis",
+  "mma": "MMA",
+  "catch": "wrestling",
+  "golf": "golf",
+  "jardinage": "gardening",
+  "animaux": "animals",
+  "bd": "comics",
+  "comics": "comics",
+  "radio": "radio",
+  "theatre": "theatre",
+  "danse": "dance",
+  "photographie": "photography",
+  "architecture": "architecture",
+  "art": "art",
+  "mythologie": "mythology",
+  "paranormal": "paranormal",
+  "mystere": "mystery",
+  "horreur": "horror",
+  "enquete": "investigation",
+  "faits divers": "true stories",
+  "justice": "justice",
+  "droit": "law",
+  "sante mentale": "mental health",
+  "medecine": "medicine",
+  "neurosciences": "neuroscience",
+  "psy": "psychology",
+  "spatial": "space",
+  "crypto": "crypto",
+  "ia": "AI",
+  "dev": "software development",
+  "programmation": "programming",
+  "musique classique": "classical music",
+  "rap": "rap",
+  "jazz": "jazz",
+  "rock": "rock",
+  "electro": "electronic",
+  "podcast": "podcast"
+ },
+ "regles": [
+    ["^« (.+) » aussi chez :$", "“$1” also on:"],
+  [
+   "^(Podcast|Chaîne YouTube|Site culturel|Émission radio|Émission) · (.+)$",
+   "{tr:1} · {liste:2}"
+  ],
+  [
+   "^Pour découvrir le verdict complet (?:d'|de )(.+) — fond, forme, intentions — écoutez l'épisode complet sur votre plateforme préférée\\.$",
+   "For the full verdict from $1 — substance, form, intentions — listen to the full episode on your favourite platform."
+  ],
+  [
+   "^(\\S+) À propos (?:d'|du |de la |des )(.+)$",
+   "$1 About $2"
+  ],
+  [
+   "^(\\S+) À propos de (.+)$",
+   "$1 About $2"
+  ],
+  [
+   "^🗂️ La fiche de (.+)$",
+   "🗂️ The profile of $1"
+  ],
+  [
+   "^Retrouvez (.+) dans notre annuaire : plateformes, note, catégories, et les contenus similaires à découvrir\\.$",
+   "Find $1 in our directory: platforms, rating, categories, and similar shows to discover."
+  ],
+  [
+   "^(.+) : podcast audio érotique, (avis et épisodes|écoute et épisodes)( \\| MediaCritic)?$",
+   "$1: erotic audio podcast, {tr:2}$3"
+  ],
+  [
+   "^(.+) : podcast sur la sexualité, (avis et épisodes|écoute et épisodes)( \\| MediaCritic)?$",
+   "$1: podcast about sexuality, {tr:2}$3"
+  ],
+  [
+   "^MàJ (\\d\\d/\\d\\d/\\d\\d) · (\\d\\d)h(\\d\\d)$",
+   "Updated $1 · $2:$3"
+  ],
+  [
+   "^Dernière mise à jour : (\\d\\d/\\d\\d/\\d{4}) à (\\d\\d)h(\\d\\d)$",
+   "Last updated: $1 at $2:$3"
+  ],
+  [
+   "^Dernière mise à jour du site : (\\d\\d/\\d\\d/\\d{4}) à (\\d\\d)h(\\d\\d)$",
+   "Site last updated: $1 at $2:$3"
+  ],
+  [
+   "^Répertoire collaboratif de (\\d[\\d  ]*)\\+ podcasts et chaînes YouTube de langue française$",
+   "A collaborative directory of $1+ French-language podcasts and YouTube channels"
+  ],
+  [
+   "^Quatre classements tirés de notre annuaire de (\\d[\\d  ]*)\\+ contenus\\. Les notes et les audiences viennent des plateformes ; les pépites, de nos propres critiques\\. Mis à jour automatiquement\\.$",
+   "Four rankings drawn from our directory of $1+ shows. Ratings and audiences come from the platforms; the gems, from our own reviews. Updated automatically."
+  ],
+  [
+   "^À côté du podcast, MediaCritic référence un catalogue de plus de (\\d[\\d  ]*) podcasts et chaînes YouTube francophones, filtrables par thème : true crime, histoire, culture, tech, gaming, gastronomie, sciences, sport et bien d'autres\\.$",
+   "Alongside the podcast, MediaCritic lists a directory of over $1 French-language podcasts and YouTube channels — and a growing selection in English, Spanish, German, Italian and Portuguese — filterable by theme: true crime, history, culture, tech, gaming, food, science, sports and many more."
+  ],
+  [
+   "^podcasts sur (\\d[\\d  ]*) et$",
+   "podcasts out of $1 and"
+  ],
+  [
+   "^chaînes YouTube sur (\\d[\\d  ]*) sont indépendants : ils ne sont publiés ni par une radio, une télévision ou un titre de presse, ni par une institution, un club ou une marque, ni par un studio, un réseau ou une maison de disques\\. Des créateurs et de petites structures, souvent sans budget de promotion, que les classements des plateformes laissent dans l'ombre des grands médias\\.$",
+   "YouTube channels out of $1 are independent: they're published neither by a radio station, a TV channel or a newspaper, nor by an institution, a club or a brand, nor by a studio, a network or a record label. Creators and small outfits, often with no promotion budget, that platform charts leave in the shadow of big media."
+  ],
+  [
+   "^Pour toutes les émissions de l'annuaire : plus de (\\d[\\d  ]*) podcasts et chaînes YouTube francophones\\.$",
+   "For every show in the directory: over $1 podcasts and YouTube channels."
+  ],
+  [
+   "^(\\d+) critiques publiées : autant de podcasts et chaînes YouTube francophones écoutés, décortiqués et$",
+   "$1 reviews published: as many French-language podcasts and YouTube channels listened to, dissected and"
+  ],
+  [
+   "^par Alex, Lolo et leurs invité·e·s\\. Pas d'algorithme, pas de sponsor — juste des oreilles exigeantes et des avis assumés\\. Mis à jour (\\S+) (\\d{4})\\.$",
+   "by Alex, Lolo and their guests. No algorithm, no sponsor — just demanding ears and bold opinions. Updated {tr:1} $2."
+  ],
+  [
+   "^Indice (\\d), (.+) : (.+)$",
+   "Clue $1, {tr:2}: $3"
+  ],
+  [
+   "^(\\d{1,2}|1er) (janvier|février|mars|avril|mai|juin|juillet|août|septembre|octobre|novembre|décembre) (\\d{4})$",
+   "{tr:2} {tr:1}, $3"
+  ],
+  [
+   "^(\\d{1,2}|1er) (janvier|février|mars|avril|mai|juin|juillet|août|septembre|octobre|novembre|décembre)$",
+   "{tr:2} {tr:1}"
+  ],
+  [
+   "^(janvier|février|mars|avril|mai|juin|juillet|août|septembre|octobre|novembre|décembre) (\\d{4})$",
+   "{tr:1} $2"
+  ],
+  [
+   "^Le podcast du jour · (\\d{1,2}|1er) (janvier|février|mars|avril|mai|juin|juillet|août|septembre|octobre|novembre|décembre)$",
+   "Podcast of the day · {tr:2} {tr:1}"
+  ],
+  [
+   "^🔥 Le podcast du jour · (\\d{1,2}|1er) (janvier|février|mars|avril|mai|juin|juillet|août|septembre|octobre|novembre|décembre)$",
+   "🔥 Podcast of the day · {tr:2} {tr:1}"
+  ],
+  [
+   "^🔥 La chaîne du jour · (\\d{1,2}|1er) (janvier|février|mars|avril|mai|juin|juillet|août|septembre|octobre|novembre|décembre)$",
+   "🔥 Channel of the day · {tr:2} {tr:1}"
+  ],
+  [
+   "^🔥 (Podcast|Chaîne) du jour le (\\d{1,2}|1er) (janvier|février|mars|avril|mai|juin|juillet|août|septembre|octobre|novembre|décembre) (\\d{4}) ·$",
+   "🔥 {tr:1} of the day on {tr:3} {tr:2}, $4 ·"
+  ],
+  [
+   "^Mis à jour (janvier|février|mars|avril|mai|juin|juillet|août|septembre|octobre|novembre|décembre) (\\d{4})$",
+   "Updated {tr:1} $2"
+  ],
+  [
+   "^\\((\\d[\\d  ]*) notes?\\)$",
+   "($1 ratings)"
+  ],
+  [
+   "^MC Ép\\.(\\d+)$",
+   "MC Ep.$1"
+  ],
+  [
+   "^Ép\\. (\\d+) — (.+)$",
+   "Ep. $1 — $2"
+  ],
+  [
+   "^Épisode (\\d+) — Saison (\\d+)$",
+   "Episode $1 — Season $2"
+  ],
+  [
+   "^Épisode (\\d+) · Saison (\\d+)$",
+   "Episode $1 · Season $2"
+  ],
+  [
+   "^› Saison (\\d+) › Épisode (\\d+)$",
+   "› Season $1 › Episode $2"
+  ],
+  [
+   "^Saison (\\d+) · (\\d+) épisodes$",
+   "Season $1 · $2 episodes"
+  ],
+  [
+   "^MediaCritic, épisode (\\d+)$",
+   "MediaCritic, episode $1"
+  ],
+  [
+   "^✦ L'avis MediaCritic — Épisode (\\d+)$",
+   "✦ MediaCritic's verdict — Episode $1"
+  ],
+  [
+   "^résultats? — affichage de (.+)$",
+   "results — showing $1"
+  ],
+  [
+   "^résultats? — (.+) affichés?$",
+   "results — $1 shown"
+  ],
+  [
+   "^(\\d[\\d  ]*) résultats? — affichage de (.+)$",
+   "$1 results — showing $2"
+  ],
+  [
+   "^(\\d[\\d  ]*) résultats? — (.+) affichés?$",
+   "$1 results — $2 shown"
+  ],
+  [
+   "^(\\d[\\d  ]*) affichés sur (\\d[\\d  ]*)$",
+   "$1 shown out of $2"
+  ],
+  [
+   "^(\\d+) épisodes$",
+   "$1 episodes"
+  ],
+  [
+   "^(\\d+) épisode$",
+   "$1 episode"
+  ],
+  [
+   "^(.+) : podcast, (avis, note et épisodes|note et épisodes|avis et épisodes|avis et note|note|épisodes|avis)( \\| MediaCritic)?$",
+   "$1: podcast, {tr:2}$3"
+  ],
+  [
+   "^(.+) : podcast$",
+   "$1: podcast"
+  ],
+  [
+   "^(.+) : podcast noté ([\\d,]+)/10, où l'écouter$",
+   "$1: podcast rated $2/10, where to listen"
+  ],
+  [
+   "^(.+) : chaîne YouTube, vidéos et abonnés( \\| MediaCritic)?$",
+   "$1: YouTube channel, videos & subscribers$2"
+  ],
+  [
+   "^(.+) : chaîne YouTube notée ([\\d,]+)/10, où la regarder$",
+   "$1: YouTube channel rated $2/10, where to watch"
+  ],
+  [
+   "^(.+) : critique du podcast \\| MediaCritic$",
+   "$1: podcast review | MediaCritic"
+  ],
+  [
+   "^(.+) : critique de la chaîne YouTube \\| MediaCritic$",
+   "$1: YouTube channel review | MediaCritic"
+  ],
+  [
+   "^(.+) : critique des podcasts \\| MediaCritic$",
+   "$1: podcasts review | MediaCritic"
+  ],
+  [
+   "^À propos de (.+)$",
+   "About $1"
+  ],
+  [
+   "^par ([^.]{1,60})$",
+   "by $1"
+  ],
+  [
+   "^Tout voir en (.+) →$",
+   "See all in {cat:1} →"
+  ],
+  [
+   "^(.+) · analysé dans l'épisode (\\d+)$",
+   "{cat:1} · reviewed in episode $2"
+  ],
+  [
+   "^(.+) · ([\\d,]+)/10 contre ([\\d,]+)/10$",
+   "{cat:1} · $2/10 vs $3/10"
+  ],
+  [
+   "^Publie chaque semaine environ — dernier contenu le (.+)\\.$",
+   "Publishes roughly every week — latest content on $1."
+  ],
+  [
+   "^Publie quotidiennement — dernier contenu le (.+)\\.$",
+   "Publishes daily — latest content on $1."
+  ],
+  [
+   "^Publie environ tous les (\\d+) jours — dernier contenu le (.+)\\.$",
+   "Publishes roughly every $1 days — latest content on $2."
+  ],
+  [
+   "^Publie chaque mois environ — dernier contenu le (.+)\\.$",
+   "Publishes roughly every month — latest content on $1."
+  ],
+  [
+   "^Publie environ deux fois par semaine — dernier contenu le (.+)\\.$",
+   "Publishes about twice a week — latest content on $1."
+  ],
+  [
+   "^Note Apple Podcasts pondérée, parmi les (\\d[\\d  ]*) podcasts (.+) comptant au moins (\\d+) avis\\.$",
+   "Weighted Apple Podcasts rating, among the $1 {cat:2} podcasts with at least $3 reviews."
+  ],
+  [
+   "^Note Apple Podcasts pondérée, parmi les (\\d[\\d  ]*) podcasts (.+) comptant au moins (\\d+) avis\\. En dessous de ce seuil, une moyenne parfaite ne veut rien dire\\.$",
+   "Weighted Apple Podcasts rating, among the $1 {cat:2} podcasts with at least $3 reviews. Below that threshold, a perfect average means nothing."
+  ],
+  [
+   "^Note Apple Podcasts, parmi les (\\d[\\d  ]*) podcasts comptant au moins (\\d+) avis\\.( En dessous de ce seuil, une moyenne parfaite ne veut rien dire\\.)?$",
+   "Apple Podcasts rating, among the $1 podcasts with at least $2 reviews. Below that threshold, a perfect average means nothing."
+  ],
+  [
+   "^Note Apple Podcasts, parmi les (\\d[\\d  ]*) podcasts indépendants comptant au moins (\\d+) avis\\.( En dessous, une moyenne parfaite ne veut rien dire\\.)?$",
+   "Apple Podcasts rating, among the $1 independent podcasts with at least $2 reviews. Below that, a perfect average means nothing."
+  ],
+  [
+   "^Les (\\d+) meilleurs podcasts (.+)$",
+   "The $1 best {cat:2} podcasts"
+  ],
+  [
+   "^Les meilleures chaînes YouTube (.+)$",
+   "The best {cat:1} YouTube channels"
+  ],
+  [
+   "^Les meilleurs podcasts et chaînes (.+) francophones$",
+   "The best French-language {cat:1} podcasts and channels"
+  ],
+  [
+   "^Meilleurs podcasts et chaînes (.+) francophones — (\\d{4})$",
+   "Best French-language {cat:1} podcasts and channels — $2"
+  ],
+  [
+   "^Quel podcast (.+) écouter \\?$",
+   "Which {cat:1} podcast should you listen to?"
+  ],
+  [
+   "^Podcast ou chaîne YouTube pour l'(.+) \\?$",
+   "Podcast or YouTube channel for {cat:1}?"
+  ],
+  [
+   "^Une sélection de podcasts (.+)$",
+   "A selection of {cat:1} podcasts"
+  ],
+  [
+   "^N° (\\d+)$",
+   "No. $1"
+  ],
+  [
+   "^N° (\\d+) · (.+) — sur MediaCritic$",
+   "No. $1 · {tr:2} — on MediaCritic"
+  ],
+  [
+   "^Les (\\d+) premières par nombre d'abonnés, parmi les (.+) chaînes de l'annuaire\\.$",
+   "The top $1 by subscribers, among the $2 channels in the directory."
+  ],
+  [
+   "^Classées par nombre d'abonnés, parmi les (.+) chaînes indépendantes de l'annuaire\\.$",
+   "Ranked by subscribers, among the $1 independent channels in the directory."
+  ],
+  [
+   "^↑ (\\d+) places? depuis le (.+)$",
+   "↑ $1 place(s) since {tr:2}"
+  ],
+  [
+   "^✨ Nouvelle entrée depuis le (.+)$",
+   "✨ New entry since {tr:1}"
+  ],
+  [
+   "^Ajouté à « (.+) » 🎧(.*)$",
+   "Added to “$1” 🎧$2"
+  ],
+  [
+   "^Déjà dans « (.+) »$",
+   "Already in “$1”"
+  ],
+  [
+   "^🎧 Ma liste \\((\\d+)\\)$",
+   "🎧 My list ($1)"
+  ],
+  [
+   "^Ouvrir la liste d'écoute « Ma liste », (\\d+) éléments?$",
+   "Open the “My list” playlist, $1 item(s)"
+  ],
+  [
+   "^Ajouter le dernier épisode de (.+) à ma liste d'écoute$",
+   "Add the latest episode of $1 to my playlist"
+  ],
+  [
+   "^Ajouter notre critique de (.+) à ma liste d'écoute$",
+   "Add our review of $1 to my playlist"
+  ],
+  [
+   "^Plus de (\\d[\\d  ]*) contenus$",
+   "Over $1 shows"
+  ],
+  [
+   "^(\\d[\\d  ]*) contenus$",
+   "$1 shows"
+  ],
+  [
+   "^(\\d[\\d  ]*)\\+ podcasts et chaînes YouTube francophones$",
+   "$1+ French-language podcasts and YouTube channels"
+  ],
+  [
+   "^Annuaire : (\\d[\\d  ]*)\\+ podcasts et chaînes YouTube francophones référencés$",
+   "Directory: $1+ French-language podcasts and YouTube channels, plus shows in English, Spanish, German, Italian and Portuguese"
+  ],
+  [
+   "^Annuaire podcast : (\\d[\\d  ]*)\\+ podcasts et chaînes YouTube$",
+   "Podcast directory: $1+ podcasts and YouTube channels"
+  ],
+  [
+   "^Podcasts & chaînes YouTube (.+) \\| Catalogue MediaCritic$",
+   "{cat:1} podcasts & YouTube channels | MediaCritic directory"
+  ],
+  [
+   "^Indice (\\d) · (.+)$",
+   "Clue $1 · {tr:2}"
+  ],
+  [
+   "^Indice (\\d) : se dévoile après une mauvaise réponse$",
+   "Clue $1: revealed after a wrong answer"
+  ],
+  [
+   "^Mystère n°(\\d+) · devine le podcast du jour en 6 indices$",
+   "Mystery #$1 · guess the podcast of the day in 6 clues"
+  ],
+  [
+   "^Non, ce n'est pas « (.+) »\\. Nouvel indice dévoilé\\.$",
+   "No, it's not “$1”. New clue revealed."
+  ],
+  [
+   "^Supprimer la liste « (.+) » \\?$",
+   "Delete the list “$1”?"
+  ],
+  [
+   "^Vider la liste « (.+) » \\?$",
+   "Empty the list “$1”?"
+  ],
+  [
+   "^🎬 Les (\\d+) dernières vidéos$",
+   "🎬 The $1 latest videos"
+  ],
+  [
+   "^(.+) · vidéo$",
+   "$1 · video"
+  ],
+  [
+   "^Podcast · (.+)$",
+   "Podcast · {cat:1}"
+  ],
+  [
+   "^Chaîne YouTube · (.+)$",
+   "YouTube channel · {cat:1}"
+  ],
+  [
+   "^Tous les podcasts (.+)$",
+   "All {cat:1} podcasts"
+  ],
+  [
+   "^Partie n°(\\d+) · reconnais le podcast du jour au son$",
+   "Game #$1 · recognise the podcast of the day by ear"
+  ],
+  [
+   "^Partie n°(\\d+) · pas de son aujourd'hui : c'est une chaîne YouTube, devine-la en 6 indices$",
+   "Game #$1 · no sound today: it's a YouTube channel, guess it in 6 clues"
+  ],
+  [
+   "^Écouter (\\d+) secondes?$",
+   "Listen for $1 s"
+  ],
+  [
+   "^Non, ce n'est pas « (.+) »\\. Tu as droit à (\\d+) s de son\\.$",
+   "No, it's not “$1”. You now get $2 s of sound."
+  ],
+  [
+   "^Passé\\. Tu as droit à (\\d+) s de son\\.$",
+   "Skipped. You now get $1 s of sound."
+  ],
+  [
+   "^Bien entendu ! Trouvé en (\\d+) s 👂$",
+   "Well heard! Found in $1 s 👂"
+  ]
+ ],
+ "textes": {
+  "janvier": "January",
+  "février": "February",
+  "mars": "March",
+  "avril": "April",
+  "mai": "May",
+  "juin": "June",
+  "juillet": "July",
+  "août": "August",
+  "septembre": "September",
+  "octobre": "October",
+  "novembre": "November",
+  "décembre": "December",
+  "1er": "1",
+  "Podcast": "Podcast",
+  "Chaîne": "Channel",
+  "avis, note et épisodes": "reviews, rating & episodes",
+  "note et épisodes": "rating & episodes",
+  "avis et épisodes": "reviews & episodes",
+  "avis et note": "reviews & rating",
+  "note": "rating",
+  "épisodes": "episodes",
+  "avis": "reviews",
+  "Annuaire": "Directory",
+  "Classement": "Rankings",
+  "Palmarès": "Top reviews",
+  "Indépendants": "Independents",
+  "Ma liste": "My list",
+  "L'équipe": "The team",
+  "Contact": "Contact",
+  "Écouter": "Listen",
+  "Nous écouter": "Listen to us",
+  "Proposer une émission": "Suggest a show",
+  "Une émission vous manque ?": "Missing a show?",
+  "Proposez-la": "Suggest it",
+  "proposez-la": "suggest it",
+  "à l'annuaire": "for the directory",
+  "Une émission vous manque ? Podcast, chaîne YouTube, TikTok, Instagram ou Twitch :": "Missing a show? Podcast, YouTube channel, TikTok, Instagram or Twitch:",
+  "Un podcast, une chaîne YouTube, un compte TikTok, Instagram ou Twitch que vous ne trouvez pas chez nous ? Dites-nous lequel : le formulaire prépare un e-mail pour mediacriticinc@gmail.com, vous n'avez plus qu'à l'envoyer.": "A podcast, YouTube channel, TikTok, Instagram or Twitch account you can't find here? Tell us which one: the form prepares an email to mediacriticinc@gmail.com, you just have to send it.",
+  "Nom de l'émission *": "Show name *",
+  "Lien (facultatif)": "Link (optional)",
+  "Un mot sur l'émission (facultatif)": "A word about the show (optional)",
+  "Je fais partie de cette émission": "I'm part of this show",
+  "Préparer l'e-mail →": "Prepare the email →",
+  "Copier le message": "Copy the message",
+  "Rien n'est envoyé ni enregistré par le site : c'est votre messagerie qui envoie le message.": "Nothing is sent or stored by the site: your own email app sends the message.",
+  "Autre": "Other",
+  "Notre critique": "Our review",
+  "Notre présentation": "Our take",
+  "Ce que MediaCritic en a pensé": "What MediaCritic thought",
+  "Ses épisodes": "Episodes",
+  "Ses vidéos": "Videos",
+  "À propos": "About",
+  "À découvrir": "Discover",
+  "Lire notre critique ↓": "Read our review ↓",
+  "Sa présentation officielle": "Its official description",
+  "(texte de l'émission)": "(the show's own text)",
+  "▶ Écouter notre critique": "▶ Listen to our review",
+  "← Critique précédente": "← Previous review",
+  "Critique suivante →": "Next review →",
+  "Écouter MediaCritic": "Listen to MediaCritic",
+  "Ouvrir le menu": "Open the menu",
+  "Fermer le menu": "Close the menu",
+  "Navigation principale": "Main navigation",
+  "Rechercher dans l'annuaire": "Search the directory",
+  "MediaCritic, accueil": "MediaCritic, home",
+  "Fil d'Ariane": "Breadcrumb",
+  "Accueil": "Home",
+  "Catalogue": "Directory",
+  "Partager": "Share",
+  "Partager cette page": "Share this page",
+  "Copier le lien": "Copy link",
+  "Lien copié !": "Link copied!",
+  "Lien copié ✓": "Link copied ✓",
+  "Partager sur X": "Share on X",
+  "Partager sur Facebook": "Share on Facebook",
+  "Partager sur LinkedIn": "Share on LinkedIn",
+  "Partager sur WhatsApp": "Share on WhatsApp",
+  "Le podcast qui donne son avis, même quand on ne lui a pas demandé, et l'annuaire des podcasts et chaînes YouTube francophones.": "The podcast that gives its opinion even when nobody asked, and a directory of podcasts and YouTube channels in six languages.",
+  "MediaCritic": "MediaCritic",
+  "Classement des podcasts et chaînes YouTube francophones": "Ranking of French-language podcasts and YouTube channels",
+  "Les indépendants": "Independents",
+  "Chaînes YouTube": "YouTube channels",
+  "Badges MediaCritic": "MediaCritic badges",
+  "Le podcast du jour": "Podcast of the day",
+  "Palmarès des critiques": "Top reviews",
+  "Comparateur": "Compare",
+  "Mentions légales": "Legal notice",
+  "Catégories": "Categories",
+  "Histoire": "History",
+  "True crime": "True crime",
+  "Culture & société": "Culture & society",
+  "Sciences": "Science",
+  "Tech": "Tech",
+  "Gaming": "Gaming",
+  "Cinéma & séries": "Film & TV",
+  "Musique": "Music",
+  "Humour": "Comedy",
+  "Sport": "Sports",
+  "Business": "Business",
+  "Cuisine": "Food",
+  "Voyage": "Travel",
+  "Apple Podcasts": "Apple Podcasts",
+  "Spotify": "Spotify",
+  "Deezer": "Deezer",
+  "YouTube": "YouTube",
+  "Dernière mise à jour :": "Last updated:",
+  "© 2026 MediaCritic ·": "© 2026 MediaCritic ·",
+  "🗂️ MediaCritic — le catalogue de référence": "🗂️ MediaCritic — the reference directory",
+  "L'annuaire et les": "The directory and",
+  "critiques": "reviews",
+  "des podcasts et chaînes YouTube francophones": "of podcasts and YouTube channels, in six languages",
+  "Répertoire collaboratif de": "A collaborative directory of",
+  "podcasts et chaînes YouTube francophones": "French-language podcasts and YouTube channels",
+  ", filtrés par thème et notés — doublé du": ", filtered by theme and rated — plus the",
+  "guide des podcasts indépendants": "guide to independent podcasts",
+  ", avec les critiques que MediaCritic publie chaque semaine.": ", a growing selection in English, Spanish, German, Italian and Portuguese, and the reviews MediaCritic publishes every week.",
+  "contenus": "shows",
+  "catégories": "categories",
+  "épisodes publiés": "episodes published",
+  "Le Podcast MediaCritic": "The MediaCritic podcast",
+  "Chaque semaine, Alex et Lolo décortiquent un podcast ou une chaîne YouTube en 5 à 7 minutes — fond, forme, intentions.": "Every week, Alex and Lolo dissect a podcast or a YouTube channel in 5 to 7 minutes — substance, form, intentions.",
+  "Suivez-nous": "Follow us",
+  "Le Mystère du Jour": "The Daily Mystery",
+  "Devine-le avant de l'écouter : le podcast du jour en 6 indices →": "Guess it before you listen: the podcast of the day in 6 clues →",
+  "Chercher un podcast, un créateur, un thème…": "Search for a podcast, a creator, a theme…",
+  "Chercher un podcast, un créateur…": "Search for a podcast, a creator…",
+  "Rechercher dans le catalogue": "Search the directory",
+  "Langue parlée dans l'émission": "Language spoken in the show",
+  "Français": "French",
+  "English": "English",
+  "Español": "Spanish",
+  "Deutsch": "German",
+  "Italiano": "Italian",
+  "Português": "Portuguese",
+  "🌍 Toutes": "🌍 All",
+  "Tous": "All",
+  "⭐ Analysés par MediaCritic": "⭐ Reviewed by MediaCritic",
+  "Analysés par MediaCritic": "Reviewed by MediaCritic",
+  "🎙️ Podcasts": "🎙️ Podcasts",
+  "📺 Chaînes YouTube": "📺 YouTube channels",
+  "🌙 Désirs & intimité": "🌙 Desire & intimacy",
+  "Désirs & intimité": "Desire & intimacy",
+  "Indépendant": "Independent",
+  "podcast ou chaîne YouTube publiés hors médias, studios, marques et institutions ·": "podcast or YouTube channel published outside media groups, studios, brands and institutions ·",
+  "le guide des indépendants": "the independents guide",
+  ": tous les podcasts érotiques, sensuels et sur la sexualité →": ": all erotic and sensual podcasts, and podcasts about sexuality →",
+  "Tri :": "Sort:",
+  "Aucun": "None",
+  "A–Z": "A–Z",
+  "🕐 Date": "🕐 Date",
+  "⭐ Note": "⭐ Rating",
+  "👥 Abonnés": "👥 Subscribers",
+  "✕ Effacer les filtres": "✕ Clear filters",
+  "Charger plus": "Load more",
+  "Charger 60 contenus de plus": "Load 60 more shows",
+  "Aucun résultat. Essayez un autre terme ou changez de filtre.": "No results. Try another term or change the filter.",
+  "Aucun contenu trouvé pour cette recherche.": "No show found for this search.",
+  "Essayez un autre terme ou changez de catégorie.": "Try another term or change the category.",
+  "Erreur lors du chargement du catalogue.": "Error while loading the directory.",
+  "📖 Lire l'analyse": "📖 Read the review",
+  "abonnés": "subscribers",
+  "abon.": "subs",
+  "Note Apple Podcasts, sur 5": "Apple Podcasts rating, out of 5",
+  "Note MediaCritic": "MediaCritic rating",
+  "Indépendant : hors médias, studios, marques et institutions": "Independent: outside media groups, studios, brands and institutions",
+  "Langue de l'émission": "Language of the show",
+  "Catalogue des contenus": "Directory of shows",
+  "🎙️ Catalogue MediaCritic": "🎙️ MediaCritic directory",
+  "L'": "The ",
+  "annuaire": "directory",
+  "des podcasts": "of podcasts",
+  "& chaînes YouTube francophones": "& YouTube channels, in six languages",
+  "Plus de": "Over",
+  "contenus référencés": "shows listed",
+  "contenus analysés par MediaCritic": "shows reviewed by MediaCritic",
+  "référencés, triés et notés. Filtrez par thème, cherchez par nom — et repérez les contenus dont on a parlé dans nos épisodes.": "listed, sorted and rated. Filter by theme, search by name — and spot the shows we've talked about in our episodes.",
+  "Qui est le podcast du jour ?": "Who is the podcast of the day?",
+  "Le podcast du jour est caché": "The podcast of the day is hidden",
+  "Il se dévoile quand tu as joué au": "It's revealed once you've played",
+  "Mystère du Jour": "The Daily Mystery",
+  ": devine-le en 6 indices, puis reviens l’écouter ici.": ": guess it in 6 clues, then come back here to listen.",
+  "🕵️ Jouer au Mystère du Jour": "🕵️ Play The Daily Mystery",
+  "👀 Découvrir le podcast du jour sans jouer": "👀 Reveal the podcast of the day without playing",
+  "Pourquoi ce choix": "Why this pick",
+  "L'actu qui a fait le buzz": "The news everyone talked about",
+  "L'émission": "The show",
+  "Pourquoi l'écouter": "Why listen",
+  "▶ Écouter l'épisode": "▶ Listen to the episode",
+  "▶ Voir la vidéo": "▶ Watch the video",
+  "▶ Notre critique": "▶ Our review",
+  "Voir la fiche": "See the profile",
+  "Les sélections précédentes →": "Previous picks →",
+  "Les sélections précédentes": "Previous picks",
+  "🔥 Le podcast du jour": "🔥 Podcast of the day",
+  "🔥 La chaîne du jour": "🔥 Channel of the day",
+  "Pépite indépendante": "Independent gem",
+  "Le podcast du jour : l'actu en podcast et sur YouTube": "Podcast of the day: the news in podcasts and on YouTube",
+  "Chaque jour, l'actu qui fait le buzz et l'émission de": "Every day, the news everyone is talking about and the show from",
+  "notre annuaire": "our directory",
+  "qui en parle : un podcast ou une chaîne YouTube francophone à écouter pour aller plus loin que les gros titres.": "that covers it: a French-language podcast or YouTube channel to go beyond the headlines.",
+  "▶ Écouter": "▶ Listen",
+  "Passer en mode sombre": "Switch to dark mode",
+  "Passer en mode clair": "Switch to light mode",
+  "+ Ma liste": "+ My list",
+  "▶": "▶",
+  "+": "+",
+  "Écouter l'épisode dans le lecteur du site": "Play the episode in the site player",
+  "Écouter la vidéo dans le lecteur du site": "Play the video in the site player",
+  "Ajouter l'épisode à ma liste d'écoute": "Add the episode to my playlist",
+  "Ajouter la vidéo à ma liste d'écoute": "Add the video to my playlist",
+  "Ajouter le dernier épisode à ma liste": "Add the latest episode to my list",
+  "Ajouter notre épisode à ma liste": "Add our episode to my list",
+  "Pas encore d'épisode lisible ici : ouvre la fiche pour l'écouter sur ta plateforme.": "No playable episode here yet: open the profile to listen on your platform.",
+  "Impossible de récupérer l'épisode. Vérifie ta connexion et réessaie.": "Couldn't fetch the episode. Check your connection and try again.",
+  "📚 Tous les épisodes": "📚 All episodes",
+  "Afficher plus": "Show more",
+  "Chercher un épisode…": "Search for an episode…",
+  "Ma liste d'écoute": "My playlist",
+  "Ma liste d'écoute | MediaCritic": "My playlist | MediaCritic",
+  "Les épisodes que tu ajoutes avec": "The episodes you add with",
+  "ou": "or",
+  ", partout sur le site, s'enchaînent ici. Garde cet onglet ouvert : tu peux continuer à naviguer sur le site sans couper le son.": ", anywhere on the site, play one after another here. Keep this tab open: you can keep browsing the site without stopping the sound.",
+  "Lecteur": "Player",
+  "Lecture": "Play",
+  "Pause": "Pause",
+  "Élément précédent": "Previous item",
+  "Élément suivant": "Next item",
+  "Reculer de 15 secondes": "Back 15 seconds",
+  "Avancer de 30 secondes": "Forward 30 seconds",
+  "Position dans l'épisode": "Position in the episode",
+  "Vitesse": "Speed",
+  "Mes listes": "My lists",
+  "+ Nouvelle": "+ New",
+  "Renommer": "Rename",
+  "Supprimer": "Delete",
+  "🔗 Partager cette liste": "🔗 Share this list",
+  "À suivre": "Up next",
+  "Retirer les écoutés": "Remove played",
+  "Vider": "Empty",
+  "Ta liste est vide.": "Your list is empty.",
+  "Chaque vignette de podcast ou de chaîne YouTube du site porte un bouton": "Every podcast or YouTube channel thumbnail on the site has a",
+  "qui ajoute son dernier épisode ; sur une fiche, chaque épisode a aussi": "button that adds its latest episode; on a profile, each episode also has",
+  "(écouter tout de suite) et": "(listen now) and",
+  "L'annuaire": "The directory",
+  "Ton navigateur bloque l'enregistrement : la liste ne sera pas conservée après fermeture.": "Your browser blocks storage: the list won't be kept after closing.",
+  "Les podcasts sont lus directement depuis le fichier publié par leur auteur, chez son hébergeur ; les vidéos, dans le lecteur officiel de YouTube. MediaCritic n'héberge aucun de ces contenus. Ta liste reste dans ton navigateur.": "Podcasts are played straight from the file published by their creator, on their host; videos, in YouTube's official player. MediaCritic hosts none of this content. Your list stays in your browser.",
+  "Voir la fiche ": "See the profile",
+  "Lien copié ! Colle-le où tu veux.": "Link copied! Paste it wherever you like.",
+  "📥 Une liste t'a été partagée": "📥 A list has been shared with you",
+  "Ajouter à mes listes": "Add to my lists",
+  "Ignorer": "Ignore",
+  "Nouvelle liste": "New list",
+  "Nom de la liste": "List name",
+  "Liste partagée": "Shared list",
+  "Derniers contenus publiés": "Latest releases",
+  "Épisodes": "Episodes",
+  "Ce qu'en pense le public": "What listeners think",
+  "Ce qu'en dit la presse": "What the press says",
+  "À découvrir aussi": "You might also like",
+  "🔗 Partager cette fiche": "🔗 Share this profile",
+  "🏅 Vous faites cette émission ?": "🏅 Do you make this show?",
+  "📻 MediaCritic, c'est quoi ?": "📻 What is MediaCritic?",
+  "MediaCritic est le podcast francophone indépendant qui analyse et critique des podcasts, émissions et chaînes YouTube. Chaque semaine, Alex et Lolo décortiquent un média avec méthode, passion et humour.": "MediaCritic is an independent podcast, recorded in French, that analyses and reviews podcasts, shows and YouTube channels. Every week, Alex and Lolo dissect a media outlet with method, passion and humour.",
+  "← Retour au catalogue": "← Back to the directory",
+  "Catégories :": "Categories:",
+  "notes": "ratings",
+  "sur Apple Podcasts": "on Apple Podcasts",
+  "épisodes ": "episodes",
+  "PODCAST": "PODCAST",
+  "CHAÎNE YOUTUBE": "YOUTUBE CHANNEL",
+  "Chaîne YouTube": "YouTube channel",
+  "Podcast indépendant": "Independent podcast",
+  "Chaîne indépendante": "Independent channel",
+  "Publié hors médias, studios, marques et institutions : voir le guide": "Published outside media groups, studios, brands and institutions: see the guide",
+  "Publié hors radios, presse, studios et institutions : voir le guide": "Published outside radio, press, studios and institutions: see the guide",
+  "abonnés YouTube": "YouTube subscribers",
+  "vidéos": "videos",
+  "Copier le code": "Copy the code",
+  "Code copié !": "Code copied!",
+  "Référencé sur MediaCritic": "Listed on MediaCritic",
+  "Critiqué par MediaCritic": "Reviewed by MediaCritic",
+  "✦ Analysé par MediaCritic": "✦ Reviewed by MediaCritic",
+  "Analysé par MediaCritic": "Reviewed by MediaCritic",
+  "📖 Lire la critique du podcast": "📖 Read the podcast review",
+  "📖 Lire la critique de la chaîne": "📖 Read the channel review",
+  "Avis publiés par des auditeurs sur": "Reviews posted by listeners on",
+  "Quelques avis d'auditeurs, repris tels quels :": "A few listener reviews, quoted as is:",
+  "et reproduits sans modification. MediaCritic n'a analysé ce contenu dans aucun de ses épisodes.": "and reproduced unchanged. MediaCritic hasn't reviewed this show in any of its episodes.",
+  "⚠️ Note de MediaCritic": "⚠️ Note from MediaCritic",
+  "Cette chaîne relaie des thèses contestées, présentées comme de l’information mais sans vérification avérée.": "This channel relays disputed claims, presented as news but without proven verification.",
+  "Cette émission relaie des thèses contestées, présentées comme de l’information mais sans vérification avérée.": "This show relays disputed claims, presented as news but without proven verification.",
+  "Référencer n’est pas recommander : MediaCritic recense, il ne cautionne pas.": "Listing is not endorsing: MediaCritic catalogues, it doesn't vouch.",
+  "Partager ce classement": "Share this ranking",
+  "Voir la fiche complète →": "See the full profile →",
+  "Affichez votre badge MediaCritic sur votre site, votre page de liens ou la description de vos épisodes.": "Display your MediaCritic badge on your website, your link page or your episode descriptions.",
+  "▶ YouTube": "▶ YouTube",
+  "🎙️ Le podcast": "🎙️ The podcast",
+  "Voir le classement général →": "See the overall ranking →",
+  "Le classement des podcasts et chaînes YouTube francophones": "The ranking of French-language podcasts and YouTube channels",
+  "Les mieux notés": "Top rated",
+  "Les plus populaires": "Most popular",
+  "Top YouTube": "Top YouTube",
+  "Pépites MediaCritic": "MediaCritic gems",
+  "Les podcasts les mieux notés": "Top-rated podcasts",
+  "Les podcasts les plus populaires": "Most popular podcasts",
+  "Les chaînes YouTube francophones les plus suivies": "Most-followed French-language YouTube channels",
+  "Les pépites MediaCritic": "MediaCritic gems",
+  "sur 5 · Apple": "out of 5 · Apple",
+  "sur 10 · MediaCritic": "out of 10 · MediaCritic",
+  "avis Apple": "Apple reviews",
+  "sur 10": "out of 10",
+  "Classés par nombre d'avis déposés sur Apple Podcasts, la mesure la plus objective de l'audience d'un podcast.": "Ranked by number of reviews on Apple Podcasts, the most objective measure of a podcast's audience.",
+  "Classés par nombre d'avis déposés sur Apple Podcasts — la mesure la plus objective de l'audience d'un podcast.": "Ranked by number of reviews on Apple Podcasts — the most objective measure of a podcast's audience.",
+  "Classées par nombre d'abonnés.": "Ranked by subscribers.",
+  "Ceux que nous avons écoutés, critiqués et notés dans le podcast. Notre avis, pas celui d'un algorithme.": "The ones we listened to, reviewed and rated on the podcast. Our opinion, not an algorithm's.",
+  "Le guide des podcasts et chaînes YouTube indépendants": "The guide to independent podcasts and YouTube channels",
+  "Les plus écoutés": "Most listened to",
+  "Les podcasts indépendants les mieux notés": "Top-rated independent podcasts",
+  "Les podcasts indépendants les plus écoutés": "Most-listened independent podcasts",
+  "Les chaînes YouTube indépendantes les plus suivies": "Most-followed independent YouTube channels",
+  "Les indépendants analysés par MediaCritic": "Independents reviewed by MediaCritic",
+  "Classement général": "Overall ranking",
+  "Analysés par MediaCritic ": "Reviewed by MediaCritic",
+  "L'annuaire des chaînes YouTube francophones": "The directory of French-language YouTube channels",
+  "Les plus suivies": "Most followed",
+  "Indépendantes": "Independent",
+  "Critiquées par MediaCritic": "Reviewed by MediaCritic",
+  "Les chaînes YouTube critiquées par MediaCritic": "YouTube channels reviewed by MediaCritic",
+  "Celles que nous avons regardées, analysées et notées dans le podcast.": "The ones we watched, reviewed and rated on the podcast.",
+  "Autres catégories": "Other categories",
+  "Jeu vidéo": "Video games",
+  "Cinéma et séries": "Film & TV",
+  "Culture": "Culture",
+  "⭐ Analysés en détail par MediaCritic": "⭐ Reviewed in detail by MediaCritic",
+  "Questions fréquentes": "FAQ",
+  "Les contenus que nous avons écoutés, analysés et notés en détail dans le podcast. Notre avis, pas celui d'un algorithme.": "Shows we listened to, analysed and rated in detail on the podcast. Our opinion, not an algorithm's.",
+  "Les deux formats sont représentés ici. Les contenus analysés par MediaCritic apparaissent en premier.": "Both formats are represented here. Shows reviewed by MediaCritic come first.",
+  "Comment jouer": "How to play",
+  "Les indices": "The clues",
+  "Ta proposition": "Your guess",
+  "Tes propositions": "Your guesses",
+  "Valider": "Submit",
+  "Je donne ma langue au chat": "I give up",
+  "Prochain mystère dans": "Next mystery in",
+  "Tes statistiques": "Your stats",
+  "Répartition des essais": "Guess distribution",
+  "Parties": "Played",
+  "Victoires": "Wins",
+  "Série": "Streak",
+  "Record": "Best",
+  "Nom du podcast ou de la chaîne…": "Name of the podcast or channel…",
+  "Accents et majuscules ne comptent pas.": "Accents and capitals don't count.",
+  "Le mystère du jour se prépare": "Today's mystery is being prepared",
+  "Il arrive avec le podcast du jour, avant 10 h (heure de Paris). Reviens tout à l'heure !": "It arrives with the podcast of the day, before 10 a.m. (Paris time). Come back later!",
+  "Le mystère du jour arrive avant 10 h": "Today's mystery arrives before 10 a.m.",
+  "La réponse est": "The answer is",
+  "le podcast du jour": "the podcast of the day",
+  "Déjà proposé ! Essaie autre chose.": "Already guessed! Try something else.",
+  "Écris le nom d'un podcast ou d'une chaîne.": "Type the name of a podcast or channel.",
+  "Ce nom ne contient ni lettre ni chiffre.": "This name has no letters or digits.",
+  "Sûr ? Ça compte comme une défaite (cliquer pour confirmer)": "Sure? It counts as a loss (click to confirm)",
+  "Du premier coup. Même Alex a mis 4 essais.": "First try. Even Alex needed 4 guesses.",
+  "Deux essais. Lolo est déjà jaloux, et il le cache mal.": "Two guesses. Lolo is already jealous, and hides it badly.",
+  "Trois essais : la moyenne de la rédaction. Pile dans le générique.": "Three guesses: the team average. Right on cue.",
+  "Quatre essais, comme Alex. Ce n'est pas un compliment, mais ce n'est pas une insulte.": "Four guesses, like Alex. Not a compliment, but not an insult either.",
+  "Cinq essais. Ça s'est joué au générique de fin.": "Five guesses. It came down to the end credits.",
+  "Au sixième indice ! Même le podcast n'y croyait plus.": "On the sixth clue! Even the podcast had given up hope.",
+  "Lolo non plus n'a pas trouvé. Il a fait un PowerPoint pour s'en remettre.": "Lolo didn't get it either. He made a PowerPoint to get over it.",
+  "Catégorie": "Category",
+  "Année de création": "Year created",
+  "Durée moyenne": "Average length",
+  "Pochette": "Cover",
+  "Initiales de l'auteur": "Creator's initials",
+  "Audience": "Audience",
+  "Pochette floutée de l'émission": "Blurred cover of the show",
+  "Partager mon résultat": "Share my result",
+  "Copié ! Colle-le où tu veux.": "Copied! Paste it wherever you like.",
+  "Devine le podcast du jour en 6 indices.": "Guess the podcast of the day in 6 clues.",
+  "Ton navigateur bloque l'enregistrement : la partie fonctionne, mais ta série ne sera pas conservée.": "Your browser blocks storage: the game works, but your streak won't be kept.",
+  "Le Mystère du Jour — devine le podcast | MediaCritic": "The Daily Mystery — guess the podcast | MediaCritic",
+  "🕵️ Le jeu quotidien de MediaCritic": "🕵️ MediaCritic's daily game",
+  "Comparer deux podcasts ou chaînes YouTube": "Compare two podcasts or YouTube channels",
+  "Comparaisons suggérées": "Suggested comparisons",
+  "Inverser": "Swap",
+  "vs": "vs",
+  "Comparateur de podcasts et chaînes YouTube | MediaCritic": "Podcast and YouTube channel comparison | MediaCritic",
+  "Les badges MediaCritic": "MediaCritic badges",
+  "Tous les badges": "All badges",
+  "Contact & Réseaux sociaux — MediaCritic": "Contact & social media — MediaCritic",
+  "Réseaux sociaux": "Social media",
+  "Écrivez-nous": "Write to us",
+  "✉️ Nous écrire": "✉️ Write to us",
+  "Envoyer un email →": "Send an email →",
+  "Email": "Email",
+  "On répond en général sous 48h 🙂": "We usually reply within 48h 🙂",
+  "Nous suivre →": "Follow us →",
+  "S'abonner →": "Subscribe →",
+  "🎙️ Proposez un podcast à analyser": "🎙️ Suggest a podcast to review",
+  "Proposer →": "Suggest →",
+  "Cette page n'existe pas, ou plus": "This page doesn't exist, or no longer does",
+  "Page introuvable | MediaCritic": "Page not found | MediaCritic",
+  "parcourir l’annuaire": "browse the directory",
+  "Le lien est peut-être ancien ou mal recopié. Tous les podcasts et chaînes YouTube de l'annuaire, et toutes nos critiques, sont à un clic.": "The link may be old or mistyped. Every podcast and YouTube channel in the directory, and all our reviews, are one click away.",
+  "Palmarès des critiques de podcasts et chaînes YouTube": "Top reviews of podcasts and YouTube channels",
+  "🏆 Palmarès des critiques de podcasts et chaînes YouTube": "🏆 Top reviews of podcasts and YouTube channels",
+  "Critiques de podcasts & YouTube — Palmarès MediaCritic 2026": "Podcast & YouTube reviews — MediaCritic top list 2026",
+  "Culture & Histoire": "Culture & History",
+  "Gaming & Geek": "Gaming & Geek",
+  "Humour & Société": "Comedy & Society",
+  "Sciences & Tech": "Science & Tech",
+  "Gastronomie & Vie": "Food & Life",
+  "Chaque note a son épisode": "Every rating has its episode",
+  "★ Note MediaCritic": "★ MediaCritic rating",
+  "Animé par": "Hosted by",
+  "🔍 Ce que MediaCritic en a pensé": "🔍 What MediaCritic thought",
+  "🔗 Partager cet épisode": "🔗 Share this episode",
+  "← Précédent": "← Previous",
+  "Suivant →": "Next →",
+  "🎧 Écouter MediaCritic": "🎧 Listen to MediaCritic",
+  "🎧 Écouter sur Spotify": "🎧 Listen on Spotify",
+  "Écouter notre épisode": "Listen to our episode",
+  "✨ Nouveau": "✨ New",
+  "Les animateurs": "The hosts",
+  "Notre mission": "Our mission",
+  "Co-animateur": "Co-host",
+  "Vous voulez nous contacter ?": "Want to get in touch?",
+  "Nous contacter →": "Contact us →",
+  "Anglais": "English",
+  "Espagnol": "Spanish",
+  "Allemand": "German",
+  "Italien": "Italian",
+  "Portugais": "Portuguese",
+  "MediaCritic — Annuaire et critiques podcasts et YouTube": "MediaCritic — Podcast & YouTube directory and reviews, in 6 languages",
+  "Podcasts et chaînes YouTube indépendants | MediaCritic": "Independent podcasts and YouTube channels | MediaCritic",
+  "Annuaire des chaînes YouTube francophones | MediaCritic": "Directory of French-language YouTube channels | MediaCritic",
+  "Badges MediaCritic pour podcasts et chaînes YouTube": "MediaCritic badges for podcasts and YouTube channels",
+  "Le podcast": "The podcast",
+  "Metacritic francophone des podcasts": "Metacritic of podcasts",
+  "est le podcast francophone indépendant qui analyse et critique des podcasts, des émissions et des chaînes YouTube — un peu le": "is an independent podcast, recorded in French, that analyses and reviews podcasts, shows and YouTube channels — a bit like the",
+  ", en moins condescendant et avec bien plus d'humour. Chaque semaine, Alex et Lolo (et parfois leurs invité·e·s) décortiquent un média audio ou vidéo comme on analyserait un film : la forme, le fond et les intentions.": ", minus the condescension and with far more humour. Every week, Alex and Lolo (sometimes with guests) dissect an audio or video outlet the way you'd analyse a film: form, substance and intentions.",
+  "Tous les épisodes analysés": "All reviewed episodes",
+  "Les épisodes de MediaCritic": "MediaCritic episodes",
+  "Dans": "Among",
+  "Le tri se fait sur le nom de l'éditeur ou de la chaîne. Il peut se tromper : si un contenu est mal classé,": "Sorting is based on the publisher's or channel's name. It can be wrong: if a show is misclassified,",
+  "dites-le-nous": "let us know",
+  ". Les notes et les audiences des podcasts viennent d'Apple Podcasts, celles des chaînes de YouTube ; les pépites, de nos propres critiques. Mis à jour automatiquement.": ". Podcast ratings and audiences come from Apple Podcasts, channel figures from YouTube; the gems, from our own reviews. Updated automatically.",
+  "chaînes YouTube de langue française référencées dans": "French-language YouTube channels listed in",
+  ", aux côtés des podcasts : gaming, humour, histoire, sciences, tech, cuisine, sport… Classées par nombre d'abonnés, avec les chaînes indépendantes et celles que nous avons critiquées dans notre podcast. Mis à jour automatiquement.": ", alongside the podcasts: gaming, comedy, history, science, tech, food, sports… Ranked by subscribers, with the independent channels and the ones we've reviewed on our podcast. Updated automatically.",
+  "Des créateurs et de petites structures : ni médias, ni marques, ni maisons de disques.": "Creators and small outfits: no media groups, no brands, no record labels.",
+  "Le guide des indépendants": "The independents guide",
+  "Chaque jour, un podcast ou une chaîne YouTube francophone se cache derrière six indices, du plus flou au plus évident : la catégorie, l'année de création, le format, l'actu du jour, les initiales de l'auteur, puis la pochette floutée. Chaque mauvaise réponse dévoile l'indice suivant.": "Every day, a French-language podcast or YouTube channel hides behind six clues, from vaguest to most obvious: the category, the year it started, the format, the day's news, the creator's initials, then the blurred cover. Each wrong answer reveals the next clue.",
+  "de MediaCritic, choisi chaque matin parce qu'il parle de l'actualité. Une partie par jour, nouveau mystère à minuit (heure de Paris). Tes séries et statistiques restent dans ton navigateur : aucune inscription, aucune donnée envoyée.": "of MediaCritic, picked every morning because it covers the news. One game a day, new mystery at midnight (Paris time). Your streaks and stats stay in your browser: no sign-up, no data sent.",
+  "Choisissez deux contenus de l’annuaire : notes MediaCritic et Apple Podcasts, nombre d’avis, abonnés, rythme de publication et dernière activité s’affichent côte à côte. Le lien de la comparaison est partageable.": "Pick two shows from the directory: MediaCritic and Apple Podcasts ratings, number of reviews, subscribers, release rhythm and latest activity appear side by side. The comparison link can be shared.",
+  "Des contenus que nous avons analysés dans le podcast et qui partagent un thème.": "Shows we've reviewed on the podcast that share a theme.",
+  "Une ligne n’apparaît que si au moins un des deux contenus porte la donnée. Les notes Apple Podcasts et le nombre d’abonnés proviennent des plateformes ; la note sur 10 est la nôtre, attribuée dans l’épisode consacré au contenu. Le rythme de publication est calculé à partir du flux et n’est connu que pour une partie de l’annuaire. —": "A row only appears if at least one of the two shows has the data. Apple Podcasts ratings and subscriber counts come from the platforms; the score out of 10 is ours, given in the episode devoted to the show. Release rhythm is computed from the feed and is only known for part of the directory. —",
+  "Voir les classements": "See the rankings",
+  "Chercher un podcast ou une chaîne…": "Search for a podcast or a channel…",
+  "Chercher le contenu 1 à comparer": "Search for show 1 to compare",
+  "Chercher le contenu 2 à comparer": "Search for show 2 to compare",
+  "Une idée de podcast à analyser ? Une collaboration ? Un message d'encouragement ? On est joignables ici.": "An idea for a podcast to review? A collaboration? A word of encouragement? You can reach us here.",
+  "Photos, stories, coulisses et actus de l'émission.": "Photos, stories, behind the scenes and show news.",
+  "Extraits, formats courts et contenus exclusifs.": "Clips, short formats and exclusive content.",
+  "Les épisodes en vidéo, disponibles gratuitement.": "The episodes on video, free to watch.",
+  "Actus, prises de position et réactions à chaud.": "News, opinions and hot takes.",
+  "Actualités professionnelles et coulisses du projet.": "Professional news and behind the scenes of the project.",
+  "Écoutez et abonnez-vous sur Spotify.": "Listen and subscribe on Spotify.",
+  "Écouter →": "Listen →",
+  "Vous avez un podcast ou une chaîne YouTube que vous aimez et dont vous voulez qu'on parle ? Envoyez-nous le nom, un lien, et quelques mots sur pourquoi on devrait l'analyser. On lit tout.": "Got a podcast or YouTube channel you love and want us to talk about? Send us the name, a link and a few words on why we should review it. We read everything.",
+  "Votre émission figure dans": "Is your show listed in",
+  "ou a été critiquée dans notre podcast ? Affichez-le : sur votre site, votre page de liens, la description de vos épisodes ou de votre chaîne. Le code se copie depuis la fiche de votre émission, avec le bon lien et, pour les émissions critiquées, votre note.": "or has it been reviewed on our podcast? Show it off: on your website, your link page, your episode or channel description. Copy the code from your show's profile, with the right link and, for reviewed shows, your score.",
+  "Pour les émissions que nous avons critiquées dans le podcast, avec leur note sur 10. Le lien mène à notre critique.": "For shows we've reviewed on the podcast, with their score out of 10. The link leads to our review.",
+  "Podcast du jour": "Podcast of the day",
+  "Pour les émissions choisies comme podcast du jour sur notre page d'accueil.": "For shows picked as podcast of the day on our home page.",
+  "Les émissions critiquées par MediaCritic": "Shows reviewed by MediaCritic",
+  "Chacune dispose de son badge avec sa note, à copier depuis sa fiche.": "Each has its own badge with its score, to copy from its profile.",
+  "notés sur 10": "rated out of 10",
+  "Derrière chaque note, il y a 5 à 7 minutes d'analyse en audio : fond, forme, intentions. Cliquez sur une ligne pour lire le verdict complet — ou écoutez l'épisode.": "Behind every score there are 5 to 7 minutes of audio analysis: substance, form, intentions. Click a row to read the full verdict — or listen to the episode.",
+  "Restons en": "Let's stay in",
+  "suivre": "touch",
+  "· Catégorie ·": "· Category ·",
+  "analysés par MediaCritic": "reviewed by MediaCritic",
+  "Alex, Lolo et leurs invité·e·s ont analysé": "Alex, Lolo and their guests reviewed",
+  "Mis à jour automatiquement.": "Updated automatically.",
+  "Tous les podcasts érotiques et sensuels →": "All erotic and sensual podcasts →",
+  "écoute et épisodes": "listen & episodes",
+  "Désirs &amp; intimité": "Desire & intimacy",
+  "Une plongée exigeante dans la BD, portée par une vraie qualité d'écriture — la niche assumée jusqu'au bout.": "A demanding dive into comics, carried by genuinely good writing — a niche owned all the way.",
+  "La zététique en podcast, méthodique et nécessaire — une autorité qui se construit épisode après épisode.": "Scientific skepticism as a podcast, methodical and necessary — an authority built episode after episode.",
+  "Des histoires vraies transformées en récits quasi cinématographiques — ça accroche dès la première minute.": "True stories turned into near-cinematic narratives — it hooks you from the first minute.",
+  "Trois minutes chaque samedi qui donnent envie d'écouter ce qu'on n'aurait jamais découvert seul.": "Three minutes every Saturday that make you want to listen to things you'd never have found on your own.",
+  "L'actu économique analysée avec rigueur et clarté — comprendre sans jargon, chaque jour.": "Business news analysed with rigour and clarity — understanding without jargon, every day.",
+  "La culture populaire décortiquée avec intelligence, des blockbusters à Victor Hugo — brillant.": "Pop culture dissected with intelligence, from blockbusters to Victor Hugo — brilliant.",
+  "La tech remise en contexte avec rigueur et équilibre, loin du simple relais d'annonces.": "Tech put back in context with rigour and balance, far from just relaying announcements.",
+  "Les neurosciences vulgarisées avec sérieux et accessibilité — comprendre son cerveau, enfin.": "Neuroscience explained seriously and accessibly — finally understanding your own brain.",
+  "Le podcast qui prend le jeu vidéo au sérieux : sens, histoire, impact culturel. Une référence.": "The podcast that takes video games seriously: meaning, history, cultural impact. A benchmark.",
+  "De l'humour sincère et générationnel enregistré avec des bouts de ficelle — et le charme opère.": "Sincere, generational humour recorded on a shoestring — and the charm works.",
+  "Immersif, intime, troublant de justesse : une vraie introspection en quelques dizaines de minutes.": "Immersive, intimate, unsettlingly accurate: real introspection in a few dozen minutes.",
+  "L'endurance racontée par ceux qui la vivent — un rendez-vous solide pour les passionnés d'effort.": "Endurance told by those who live it — a solid date for anyone who loves a good effort.",
+  "L'Histoire racontée comme une fiction, de Churchill à Solitude — captivant de bout en bout.": "History told like fiction, from Churchill to Solitude — gripping from start to finish.",
+  "La référence absolue du jeu indé francophone : une veille passionnée que personne d'autre ne fait.": "The absolute reference for indie games in French: passionate scouting nobody else does.",
+  "Une rénovation documentée avec sincérité et méthode — le projet perso qui inspire des milliers d'amateurs.": "A renovation documented with sincerity and method — the personal project inspiring thousands of DIYers.",
+  "La chaîne fondatrice de la vulgarisation manga en France — un apport immense à la culture francophone.": "The founding channel of manga explainers in France — a huge contribution to French-language culture.",
+  "Le true crime sans sensationnalisme : rigoureux, respectueux, addictif.": "True crime without sensationalism: rigorous, respectful, addictive.",
+  "La cuisine replacée dans l'histoire et la société — l'érudition gourmande de Gaudry fait mouche.": "Food put back into history and society — Gaudry's gourmet erudition hits the mark.",
+  "Le contrepoint critique à la mythologie de la Silicon Valley : incarné, constant, nécessaire.": "The critical counterpoint to Silicon Valley mythology: personal, consistent, necessary.",
+  "Le dépassement de soi sans stats ni tactique : uniquement l'état d'esprit des sportifs de l'extrême.": "Pushing your limits without stats or tactics: just the mindset of extreme athletes.",
+  "Le pionnier du débat sportif français : une école entière de journalisme… avec ses excès assumés.": "The pioneer of French sports talk: a whole school of journalism… excesses included.",
+  "Monument de la vulgarisation historique : sérieux sans être austère, original sans se forcer.": "A monument of popular history: serious without being stuffy, original without trying too hard.",
+  "Un OVNI à la croisée de l'animation, du doublage et de la parodie — singulier et exécuté avec talent.": "An oddity at the crossroads of animation, dubbing and parody — unique and skilfully done.",
+  "Des arguments solides pour comprendre pourquoi les légendes trop simples sont fausses — salutaire.": "Solid arguments for understanding why overly simple legends are wrong — refreshing.",
+  "Le doudou générationnel du gaming français : une chaîne qui a grandi avec sa communauté sans se trahir.": "The generational comfort blanket of French gaming: a channel that grew up with its community without selling out.",
+  "L'Histoire pour enfants si bien racontée qu'on jalouse les enfants.": "History for kids, told so well you end up jealous of the kids.",
+  "Le podcast dev préféré de ceux qui jurent ne plus avoir le temps d'écouter des podcasts.": "The favourite dev podcast of people who swear they no longer have time for podcasts.",
+  "Le podcast zombie par excellence : terminé, mais immortel — comme les nanars qu'il critiquait.": "The ultimate zombie podcast: finished, yet immortal — like the B-movies it reviewed.",
+  "Sur 50 formats, la qualité est inégale — mais Step Back, Big 5 et L'Avenir leur appartient sont excellents.": "Across 50 formats the quality is uneven — but Step Back, Big 5 and L'Avenir leur appartient are excellent.",
+  "Une voix, une histoire : Dussollier transforme le récit radiophonique en confidence. Magistral.": "One voice, one story: Dussollier turns radio storytelling into a confidence. Masterful.",
+  "Un journal de création en direct, drôle et lucide — l'improvisation totale comme mise en danger publique.": "A live creative diary, funny and clear-eyed — total improvisation as a public high-wire act.",
+  "Amateur dans la production, expert dans le fond : la passion structurée d'une vraie communauté.": "Amateur production, expert substance: the organised passion of a real community.",
+  "Pertinent, clivant, mystérieux — le fantôme le plus cohérent de YouTube gaming.": "Sharp, divisive, mysterious — the most consistent ghost on gaming YouTube.",
+  "Baffie en grand interviewer : l'humour sans en abuser, et de vrais morceaux d'émotion.": "Baffie as a great interviewer: humour without overdoing it, and real moments of emotion.",
+  "Du comique en temps réel, imprévisible et baroque — le bar d'après-match dont on rêvait.": "Real-time comedy, unpredictable and baroque — the post-match bar we'd always dreamed of.",
+  "La référence NBA francophone : une tribu qui remplit le Grand Rex à 2h du matin.": "The French-language NBA reference: a tribe that fills the Grand Rex at 2 a.m.",
+  "Des questions posées par quelqu'un qui connaît son sujet, à des experts qui maîtrisent le leur — l'interview qui informe vraiment. Kazakhstan compris.": "Questions from someone who knows their subject, put to experts who master theirs — the interview that genuinely informs. Kazakhstan included.",
+  "Le format immuable au service du fond : la tech française racontée par ceux qui la dirigent, sans ego et sans boule de cristal.": "An unchanging format in the service of substance: French tech told by the people running it, no ego and no crystal ball.",
+  "L'immersion sonore poussée à son sommet : on n'écoute pas ces survies, on les vit — et on ressort reconnaissant pour son canapé.": "Sound immersion at its peak: you don't listen to these survival stories, you live them — and come out grateful for your sofa.",
+  "Enlever tout le superflu jusqu'à ce qu'il ne reste que l'essentiel — et obtenir souvent la meilleure version de la chanson.": "Strip away everything superfluous until only the essential remains — and often get the best version of the song.",
+  "L'enquête journalistique appliquée à l'Histoire : un podcast qui se mérite, et dont on ressort en ayant compris plutôt que récité.": "Investigative journalism applied to history: a podcast you have to earn, and you come out understanding rather than reciting.",
+  "De la vulgarisation avec de la matière : 90 minutes qui font vraiment comprendre — à condition de savoir quelle version on regarde.": "Explainers with real substance: 90 minutes that genuinely make you understand — as long as you know which version you're watching.",
+  "Du savoir-faire déguisé en oisiveté : le format le plus difficile à réussir, tenu par deux orfèvres qui ont choisi de ne plus faire court.": "Craft disguised as idleness: the hardest format to pull off, held by two master craftsmen who chose to stop keeping it short.",
+  "Dix-neuf ans sans se renier et une bande qu'on reconnaît en trois secondes : ils ont préféré avoir un goût plutôt qu'un maximum d'auditeurs.": "Nineteen years without selling out and a crew you recognise in three seconds: they chose having taste over maximising listeners.",
+  "Un podcast de marque qui ne triche pas, porté par des passionnés — mais un épisode par mois et un périmètre plus étroit que son titre.": "A branded podcast that doesn't cheat, carried by enthusiasts — but one episode a month and a narrower scope than its title.",
+  "Quarante-neuf ans, une reprise que personne ne croyait possible et le podcast n°1 de France : ce n'est pas une survivance, c'est une performance.": "Forty-nine years, a revival nobody thought possible and France's number-one podcast: it's not survival, it's a performance.",
+  "Donner envie aux jeunes de s'écouter être en désaccord : presque un service public — à condition que la muraille entre le média et ses agences reste très haute.": "Making young people want to listen to each other disagree: almost a public service — provided the wall between the outlet and its agencies stays very high.",
+  "Un documentaire par jour depuis 2014 : la preuve qu'on peut faire de l'exigence en plein après-midi, devant un public immense.": "A documentary a day since 2014: proof you can be demanding in the middle of the afternoon, in front of a huge audience.",
+  "Trois ingénieurs qui n'ont rien à prouver et parlent enfin librement : numéro un de la tech francophone en quatre mois, et ce n'est pas un accident.": "Three engineers with nothing to prove, finally speaking freely: number one in French-language tech within four months, and it's no accident.",
+  "Dans un paysage où tout le monde commente, un média qui se tait vingt-cinq minutes pour écouter quelqu'un : presque un acte politique.": "In a landscape where everyone comments, an outlet that stays quiet for twenty-five minutes to listen to someone: almost a political act.",
+  "Jean aurait jamais marre du JeanBaptisteShow! Jamais le plus gros ni le plus bruyant : juste là, excellent et depuis bien, longtemps. Douze ans d'écriture soignée, plus dur encore qu'un PC gamer à 500 euros.": "You never get tired of the JeanBaptisteShow! Never the biggest or the loudest: just there, excellent, and for a long, long time. Twelve years of careful writing, harder still than a €500 gaming PC.",
+  "Le GOAT du podcast business : deux heures pour faire tomber les masques, quitte à parler de son boucher à un patron du CAC 40.": "The GOAT of business podcasts: two hours to make the masks fall, even if it means talking about your butcher with a CAC 40 CEO.",
+  "Le podcast qui a rendu l'argent discutable à voix haute. Pas un conseil en investissement : un cours de vocabulaire. Et quand on comprend le vocabulaire, on se fait moins avoir.": "The podcast that made money something you can talk about out loud. Not investment advice: a vocabulary lesson. And once you understand the vocabulary, you get fooled less.",
+  "Du true crime fait par une artisane : écrit, raconté et réalisé seule, chaque semaine, sans labo pour sauver l'enquête. Le fait divers devient une leçon d'histoire.": "True crime by a one-woman workshop: written, narrated and produced alone, every week, with no lab to save the investigation. The crime story becomes a history lesson.",
+  "L'experte qui sait de quoi elle parle — ce qui tranche radicalement avec le reste de l'émission.": "The expert who knows what she's talking about — which sets her radically apart from the rest of the show.",
+  "Passionnée de true crime et de podcasts pour enfants — ce qui dit beaucoup sur la complexité de sa personnalité. Elle connaît plus d'affaires non résolues que la plupart des commissaires, et plus de personnages historiques que la plupart des adultes.": "A fan of true crime and kids' podcasts — which says a lot about the complexity of her personality. She knows more unsolved cases than most police chiefs, and more historical figures than most adults.",
+  "Le super dev qui chasse le bug comme l'injustice — et dont le talent de tech est aussi bon que son talent d'invité sur la chaîne.": "The super dev who hunts bugs like he hunts injustice — and whose tech skills are as good as his talent as a guest on the channel.",
+  "Le flegme fait homme : pendant que toute la NBA s'enflamme sur un buzzer beater, Jael hausse un sourcil — grand maximum. Un calme qui rebondit mieux qu'un ballon de basket. Cap que co ?": "Composure in human form: while the whole NBA goes wild over a buzzer-beater, Jael raises an eyebrow — tops. A calm that bounces better than a basketball. Dare you?",
+  "Qui sommes-nous — MediaCritic, le podcast francophone": "About us — MediaCritic, the French-language podcast",
+  "Mentions légales — MediaCritic": "Legal notice — MediaCritic",
+  "Les meilleurs podcasts business et entrepreneuriat francophones": "The best French-language business and entrepreneurship podcasts",
+  "Entrepreneuriat, finance, stratégie, économie, parcours de fondateurs… Le business est l'une des catégories les plus fournies du podcast francophone. Voici les formats de référence pour apprendre, s'inspirer et décrypter le monde de l'entreprise.": "Entrepreneurship, finance, strategy, economics, founders' journeys… Business is one of the richest categories in French-language podcasting. Here are the go-to formats to learn, get inspired and decode the business world.",
+  "Quel podcast pour entreprendre ?": "Which podcast for starting a business?",
+  "Les podcasts d'entrepreneuriat partagent des parcours, des méthodes et des retours d'expérience de fondateurs et dirigeants. Cette page liste les meilleurs formats francophones.": "Entrepreneurship podcasts share the journeys, methods and lessons learned of founders and executives. This page lists the best French-language formats.",
+  "Quels podcasts pour comprendre l'économie ?": "Which podcasts help you understand the economy?",
+  "Plusieurs podcasts décryptent l'actualité économique et financière de façon accessible. Les contenus analysés par MediaCritic sont signalés en haut de page.": "Several podcasts break down economic and financial news in an accessible way. The shows reviewed by MediaCritic are flagged at the top of the page.",
+  "Les meilleurs podcasts de critique cinéma et séries": "The best film and TV review podcasts",
+  "Critiques de films et de séries, débats sur les sorties de la semaine, analyses de fond, histoire du 7e art et coulisses de tournage… Voici les podcasts et chaînes YouTube francophones de critique cinéma, classés par note et par audience, avec ceux que MediaCritic a lui-même critiqués.": "Film and TV reviews, debates on the week's releases, in-depth analysis, film history and behind-the-scenes stories… Here are the French-language film review podcasts and YouTube channels, ranked by rating and audience, with the ones MediaCritic has reviewed itself.",
+  "Quel est le meilleur podcast de critique cinéma ?": "What's the best film review podcast?",
+  "Tout dépend du ton recherché. Les plus suivis sont classés ici par note Apple Podcasts et par nombre d'avis ; ceux que MediaCritic a analysés en détail, comme 2 Heures De Perdues ou BlockBusters, portent notre note sur 10 et renvoient vers notre critique complète.": "It depends on the tone you're after. The most followed are ranked here by Apple Podcasts rating and number of reviews; the ones MediaCritic has reviewed in detail, such as 2 Heures De Perdues or BlockBusters, carry our score out of 10 and link to our full review.",
+  "Quel podcast pour les amateurs de cinéma ?": "Which podcast for film lovers?",
+  "Du débat critique à l'analyse de fond, les podcasts cinéma francophones couvrent tous les styles : critique des sorties, cinéma de genre, nanars, histoire du cinéma, entretiens avec des réalisateurs. Cette page les référence tous, avec le badge MediaCritic pour ceux que nous avons analysés.": "From critical debate to in-depth analysis, French-language film podcasts cover every style: new-release reviews, genre cinema, B-movies, film history, interviews with directors. This page lists them all, with the MediaCritic badge on the ones we've reviewed.",
+  "Existe-t-il des podcasts de critique de séries ?": "Are there TV series review podcasts?",
+  "Oui, de nombreux formats suivent l'actualité des séries, critiquent les sorties des plateformes et reviennent sur les classiques. Ils sont référencés sur cette page avec le cinéma.": "Yes, many formats follow TV news, review streaming releases and revisit the classics. They're listed on this page alongside film.",
+  "Podcast ou chaîne YouTube pour la critique de films ?": "Podcast or YouTube channel for film reviews?",
+  "Les deux formats sont représentés ici : les podcasts pour l'écoute en mobilité, les chaînes YouTube pour les analyses illustrées par les images des films.": "Both formats are represented here: podcasts for listening on the go, YouTube channels for analyses illustrated with footage from the films.",
+  "Les meilleurs podcasts cuisine et gastronomie francophones": "The best French-language food and gastronomy podcasts",
+  "La cuisine est la catégorie qui a le plus explosé sur les plateformes audio ces trois dernières années. Entre les chefs qui se lancent, les food writers qui réfléchissent l'alimentation, et les podcasts conversationnels autour de la table, il y a de quoi trier. MediaCritic a décortiqué Chef Otaku (la passion technique) et On va déguster (l'institution France Inter).": "Food is the category that has exploded the most on audio platforms over the past three years. Between chefs starting out, food writers thinking about what we eat and conversational podcasts around the table, there's plenty to sort through. MediaCritic has dissected Chef Otaku (technical passion) and On va déguster (the France Inter institution).",
+  "Quel est le meilleur podcast pour apprendre la cuisine ?": "What's the best podcast for learning to cook?",
+  "Pour l'apprentissage technique, les podcasts de chefs comme Chef Otaku sont précieux car ils expliquent les gestes, les choix, les erreurs à éviter. Pour la culture culinaire générale, On va déguster reste une référence — moins technique, plus contextuelle.": "For technique, chefs' podcasts like Chef Otaku are invaluable because they explain the gestures, the choices and the mistakes to avoid. For general food culture, On va déguster remains a reference — less technical, more contextual.",
+  "Y a-t-il des podcasts gastronomie indépendants à découvrir ?": "Are there independent food podcasts worth discovering?",
+  "Oui, beaucoup. Le catalogue MediaCritic référence de nombreux podcasts cuisine et gastronomie, incluant des indépendants méconnus mais excellents.": "Yes, plenty. The MediaCritic directory lists many food and gastronomy podcasts, including little-known but excellent independents.",
+  "Les meilleurs podcasts culture et société francophones": "The best French-language culture and society podcasts",
+  "Idées, débats, faits de société, philosophie, arts… La culture et la société forment la catégorie la plus vaste du podcast francophone. Voici une sélection des formats qui éclairent le monde et nourrissent la réflexion.": "Ideas, debates, social issues, philosophy, the arts… Culture and society is the broadest category in French-language podcasting. Here's a selection of formats that shed light on the world and feed the mind.",
+  "Quels sont les meilleurs podcasts de société ?": "What are the best society podcasts?",
+  "Les podcasts culture et société abordent les grandes questions contemporaines avec recul et profondeur. Cette page met en avant les références francophones.": "Culture and society podcasts tackle today's big questions with perspective and depth. This page highlights the French-language references.",
+  "Podcast culture : par où commencer ?": "Culture podcasts: where to start?",
+  "Commencez par les contenus analysés par MediaCritic, signalés en haut de page, puis explorez le reste du catalogue référencé.": "Start with the shows reviewed by MediaCritic, flagged at the top of the page, then explore the rest of the directory.",
+  "Le gaming est la catégorie où l'audio et la vidéo se mélangent le plus : entre les podcasts de discussion long-format, les chaînes YouTube qui font de l'analyse pure, et les hybrides en live sur Twitch reuploadés en podcast, il y a de tout — et beaucoup de redondance. MediaCritic a analysé plusieurs références du paysage français.": "Gaming is the category where audio and video blend the most: between long-form discussion podcasts, YouTube channels doing pure analysis and Twitch live shows re-uploaded as podcasts, there's a bit of everything — and a lot of overlap. MediaCritic has reviewed several references of the French scene.",
+  "Quelle est la meilleure chaîne YouTube gaming française ?": "What's the best French gaming YouTube channel?",
+  "Le Joueur du Grenier reste la référence sans équivalent en termes de longévité (depuis 2009) et d'audience. Mais pour l'analyse pure, des chaînes plus récentes offrent une approche éditoriale différente.": "Le Joueur du Grenier remains the unrivalled reference in terms of longevity (since 2009) and audience. But for pure analysis, newer channels offer a different editorial approach.",
+  "Comment MediaCritic note-t-il les podcasts gaming ?": "How does MediaCritic rate gaming podcasts?",
+  "Comme tous les autres : fond (qualité de l'analyse, des sources, des opinions), forme (montage, rythme, son), intentions (clarté du positionnement éditorial). Le format YouTube est traité avec les mêmes critères que le podcast audio.": "Like all the others: substance (quality of analysis, sources, opinions), form (editing, pace, sound), intentions (clarity of editorial positioning). YouTube formats are judged by the same criteria as audio podcasts.",
+  "Les meilleurs podcasts d'histoire francophones": "The best French-language history podcasts",
+  "L'histoire est l'une des catégories les plus saturées du podcast francophone — et l'une des plus inégales. Entre les vulgarisateurs YouTube qui passent au podcast, les historiens de métier qui s'essaient au micro et les médias publics qui produisent des séries léchées, comment faire le tri ? MediaCritic a écouté et analysé en détail plusieurs références du genre.": "History is one of the most crowded categories in French-language podcasting — and one of the most uneven. Between YouTube explainers moving to podcasts, professional historians trying the mic and public broadcasters producing polished series, how do you sort it out? MediaCritic has listened to and reviewed several references of the genre in detail.",
+  "Quel est le meilleur podcast d'histoire francophone pour débuter ?": "What's the best French-language history podcast for beginners?",
+  "Pour s'initier, Nota Bene et Quelle Histoire sont accessibles, bien produits, et adoptent un ton vulgarisateur sans être condescendants. Entrez dans l'Histoire offre une approche plus immersive, et C'est plus compliqué que ça pousse plus loin la nuance pour les auditeurs déjà familiers du genre.": "To get started, Nota Bene and Quelle Histoire are accessible, well produced and explanatory without being condescending. Entrez dans l'Histoire offers a more immersive approach, and C'est plus compliqué que ça goes further into nuance for listeners already familiar with the genre.",
+  "Les podcasts d'histoire sont-ils fiables historiquement ?": "Are history podcasts historically reliable?",
+  "Cela dépend du créateur. Les podcasts d'historiens diplômés (Nota Bene a un comité scientifique, certaines productions Radio France collaborent avec des chercheurs) sont en général solides. Méfiez-vous des podcasts qui ne citent jamais leurs sources.": "It depends on the creator. Podcasts by trained historians (Nota Bene has a scientific committee, some Radio France productions work with researchers) are generally solid. Be wary of podcasts that never cite their sources.",
+  "Stand-up, talk décalés, sketchs, comédie… L'humour est partout dans le podcast et sur YouTube francophone. Voici les formats qui font rire, du grand n'importe quoi assumé à la satire fine.": "Stand-up, offbeat talk shows, sketches, comedy… Humour is everywhere in French-language podcasts and on French YouTube. Here are the formats that make people laugh, from gleeful nonsense to sharp satire.",
+  "Des talks délirants aux formats plus écrits, l'humour francophone est très riche en podcast comme sur YouTube. Cette page liste les références.": "From wild talk shows to more scripted formats, French-language comedy is very rich on podcasts and YouTube alike. This page lists the references.",
+  "Les meilleurs podcasts musique francophones": "The best French-language music podcasts",
+  "Histoire des genres, portraits d'artistes, décryptage de morceaux, actualité musicale… Voici les podcasts et chaînes francophones pour les mélomanes, du rap au classique en passant par la pop et l'électro.": "Genre histories, artist portraits, song breakdowns, music news… Here are the French-language podcasts and channels for music lovers, from rap to classical by way of pop and electronic.",
+  "Quel podcast pour les passionnés de musique ?": "Which podcast for music fans?",
+  "Les podcasts musique vont du documentaire sonore au talk entre passionnés. Cette page référence les meilleurs formats francophones, notés et classés.": "Music podcasts range from audio documentaries to fan conversations. This page lists the best French-language formats, rated and ranked.",
+  "Des podcasts sur un genre musical précis ?": "Podcasts about a specific music genre?",
+  "Oui, beaucoup se spécialisent (rap, jazz, électro, classique…). Utilisez le catalogue complet pour affiner par thème.": "Yes, many specialise (rap, jazz, electronic, classical…). Use the full directory to narrow down by theme.",
+  "Les meilleurs podcasts sciences et vulgarisation francophones": "The best French-language science and popular science podcasts",
+  "Physique, biologie, espace, climat, neurosciences… La vulgarisation scientifique francophone est riche, du grand format pédagogique aux pastilles courtes. Voici les podcasts et chaînes qui rendent la science accessible et passionnante.": "Physics, biology, space, climate, neuroscience… French-language science communication is rich, from long educational formats to short bites. Here are the podcasts and channels that make science accessible and exciting.",
+  "Quel podcast pour apprendre des sciences ?": "Which podcast for learning science?",
+  "Les podcasts de vulgarisation scientifique permettent de comprendre des sujets complexes sans bagage technique. Cette page référence les meilleurs formats francophones, classés et notés.": "Popular science podcasts let you understand complex subjects without a technical background. This page lists the best French-language formats, ranked and rated.",
+  "Podcast ou chaîne YouTube pour la science ?": "Podcast or YouTube channel for science?",
+  "Les deux : certains créateurs privilégient l'audio long-format, d'autres la vidéo avec schémas et animations. MediaCritic référence et analyse les deux.": "Both: some creators favour long-form audio, others video with diagrams and animations. MediaCritic lists and reviews both.",
+  "Les meilleurs podcasts sport francophones": "The best French-language sports podcasts",
+  "Le podcast sport francophone, c'est encore largement le football. Mais des formats émergent autour du trail, du running, des sports outdoor, et des conversations plus larges sur la performance et la santé sportive. MediaCritic a analysé plusieurs références complémentaires.": "French-language sports podcasting is still largely about football. But formats are emerging around trail running, running, outdoor sports and broader conversations about performance and athletes' health. MediaCritic has reviewed several complementary references.",
+  "Quel est le meilleur podcast football en français ?": "What's the best football podcast in French?",
+  "L'After Foot (RMC) reste la référence par sa longévité et son audience, mais le format radio peut peser. Pour du long-format plus posé, des podcasts indépendants émergent — le catalogue MediaCritic en référence plusieurs.": "L'After Foot (RMC) remains the reference for its longevity and audience, but the radio format can feel heavy. For calmer long-form content, independent podcasts are emerging — the MediaCritic directory lists several.",
+  "Y a-t-il des podcasts running ou trail à recommander ?": "Are there running or trail podcasts to recommend?",
+  "Oui. SafePace propose un format accessible autour du running. Extraterrien creuse les disciplines d'ultra-endurance avec des interviews approfondies d'athlètes.": "Yes. SafePace offers an accessible running format. Extraterrien digs into ultra-endurance disciplines with in-depth athlete interviews.",
+  "Les meilleurs podcasts tech francophones": "The best French-language tech podcasts",
+  "Le podcast tech francophone se partage entre trois familles : les podcasts d'actualité (Le Rendez-vous Tech), les podcasts d'opinion (Silicon Carne), et les podcasts métier pour développeurs (IFTTD, Hardisk Stories). MediaCritic a analysé les références de chaque famille.": "French-language tech podcasting falls into three families: news podcasts (Le Rendez-vous Tech), opinion podcasts (Silicon Carne) and trade podcasts for developers (IFTTD, Hardisk Stories). MediaCritic has reviewed the references of each family.",
+  "Quel podcast tech écouter pour rester à jour ?": "Which tech podcast to stay up to date?",
+  "Pour l'actualité large et grand public, Le Rendez-vous Tech reste la référence. Pour un ton plus tranché et une vraie opinion éditoriale, Silicon Carne. Pour le détail technique côté dev, IFTTD - If This Then Dev.": "For broad, mainstream news, Le Rendez-vous Tech remains the reference. For a sharper tone and a real editorial opinion, Silicon Carne. For technical detail on the dev side, IFTTD - If This Then Dev.",
+  "MediaCritic est-il un podcast tech ?": "Is MediaCritic a tech podcast?",
+  "Non. MediaCritic est un podcast de méta-analyse qui décortique d'autres podcasts et chaînes YouTube — toutes catégories confondues. Le tech est l'une des nombreuses verticales qu'on analyse régulièrement.": "No. MediaCritic is a meta-analysis podcast that dissects other podcasts and YouTube channels — across all categories. Tech is one of the many areas we review regularly.",
+  "Les meilleurs podcasts true crime francophones": "The best French-language true crime podcasts",
+  "Le true crime est l'un des genres les plus écoutés du podcast francophone : affaires criminelles, disparitions, enquêtes non résolues, profils de tueurs… Voici les podcasts true crime de référence, des grands formats journalistiques aux récits plus intimes.": "True crime is one of the most listened-to genres in French-language podcasting: criminal cases, disappearances, unsolved investigations, killer profiles… Here are the reference true crime podcasts, from major journalistic formats to more intimate narratives.",
+  "C'est quoi un podcast true crime ?": "What is a true crime podcast?",
+  "Un podcast true crime raconte des affaires criminelles réelles : meurtres, disparitions, enquêtes judiciaires, parfois résolues, parfois non. Le genre mêle journalisme d'investigation, narration immersive et analyse.": "A true crime podcast tells real criminal cases: murders, disappearances, judicial investigations, sometimes solved, sometimes not. The genre blends investigative journalism, immersive storytelling and analysis.",
+  "Quels sont les meilleurs podcasts true crime français ?": "What are the best French true crime podcasts?",
+  "Parmi les références francophones, on retrouve des formats produits par de grands médias comme par des indépendants. Les contenus analysés par MediaCritic sont mis en avant en haut de cette page.": "Among the French-language references are formats produced by major media outlets as well as by independents. The shows reviewed by MediaCritic are highlighted at the top of this page.",
+  "Les meilleurs podcasts de voyage francophones": "The best French-language travel podcasts",
+  "Récits d'aventure, carnets de route, conseils pratiques, portraits de grands voyageurs… Le voyage est l'une des catégories les plus vivantes du podcast francophone, et l'une des plus inégales : entre le journal de bord bricolé et le documentaire sonore ciselé, l'écart est immense. Voici les formats qui donnent vraiment envie de partir.": "Adventure stories, travel diaries, practical tips, portraits of great travellers… Travel is one of the liveliest categories in French-language podcasting, and one of the most uneven: between the home-made logbook and the finely crafted audio documentary, the gap is huge. Here are the formats that really make you want to go.",
+  "Quel podcast de voyage écouter avant de partir ?": "Which travel podcast to listen to before you leave?",
+  "Selon ce que vous cherchez : les podcasts de récit racontent une aventure de bout en bout, les formats pratiques préparent un itinéraire précis. Cette page référence les deux familles, notées et classées.": "It depends on what you're after: storytelling podcasts tell an adventure from start to finish, practical formats help you plan a specific itinerary. This page lists both families, rated and ranked.",
+  "Des podcasts sur une destination précise ?": "Podcasts about a specific destination?",
+  "Beaucoup se consacrent à une région ou à un type de voyage (randonnée, tour du monde, voyage en famille…). Le catalogue complet permet d'affiner.": "Many focus on a region or a type of trip (hiking, round-the-world, family travel…). The full directory lets you narrow it down.",
+  "hier": "yesterday",
+  "avant-hier": "the day before yesterday",
+  "c'est aujourd'hui": "it's today",
+  "c'est demain": "it's tomorrow",
+  "c'était il y a quelques jours": "it was a few days ago",
+  "son épisode": "its episode",
+  "sa vidéo": "its video",
+  "publié": "released",
+  "publiée": "released",
+  "podcast": "podcast",
+  "chaîne YouTube": "YouTube channel",
+  "Format": "Format",
+  "L'actu du jour": "Today's news",
+  "Vidéos": "Videos",
+  "tous les jours": "every day",
+  "chaque semaine": "every week",
+  "tous les quinze jours": "every two weeks",
+  "publiés": "released",
+  "publiées": "released",
+  "Rythme": "Release rhythm",
+  "Volume": "Volume",
+  "C'est l'émission du nouvel épisode de MediaCritic, sorti ce matin": "It's the show featured in MediaCritic's new episode, out this morning",
+  "Pas de donnée sur ce point : essaie au flair !": "No data on this one: go with your gut!",
+  "— Alex": "— Alex",
+  "— Lolo": "— Lolo",
+  "— Alex & Lolo": "— Alex & Lolo",
+  "🎧 Écouter notre épisode": "🎧 Listen to our episode",
+  "Précédent ←": "Previous ←",
+  "Récit": "Storytelling",
+  "Hebdomadaire": "Weekly",
+  "Quotidien": "Daily",
+  "Mensuel": "Monthly",
+  "Narratif": "Narrative",
+  "Interview": "Interview",
+  "Interviews": "Interviews",
+  "Documentaire": "Documentary",
+  "Débat": "Debate",
+  "Société": "Society",
+  "Finances personnelles": "Personal finance",
+  "Investissement": "Investing",
+  "Cinéma": "Film",
+  "Talk-show": "Talk show",
+  "Twitch": "Twitch",
+  "Site culturel": "Culture website",
+  "Basket": "Basketball",
+  "Football": "Football",
+  "Vulgarisation": "Popular science",
+  "Neurosciences": "Neuroscience",
+  "Manga": "Manga",
+  "BD": "Comics",
+  "Comics": "Comics",
+  "Géopolitique": "Geopolitics",
+  "Économie": "Economics",
+  "Survie": "Survival",
+  "Jeux vidéo": "Video games",
+  "Entretiens": "Interviews",
+  "Entrepreneuriat": "Entrepreneurship",
+  "Running": "Running",
+  "Rénovation": "Renovation",
+  "Gastronomie": "Gastronomy",
+  "Animation": "Animation",
+  "Parodie": "Parody",
+  "Doublage": "Dubbing",
+  "Zététique": "Scientific skepticism",
+  "Cybersécurité": "Cybersecurity",
+  "Enfants": "Kids",
+  "Dessin": "Drawing",
+  "Livres": "Books",
+  "Fantasy": "Fantasy",
+  "NBA": "NBA",
+  "Émission radio": "Radio show",
+  "Émission": "Show",
+  "Analyse de l'industrie": "Industry analysis",
+  "Analyse littéraire": "Literary analysis",
+  "Cinéma & Humour": "Film & Comedy",
+  "Communauté": "Community",
+  "Création": "Creation",
+  "Final de saison": "Season finale",
+  "French Tech": "French Tech",
+  "Histoire & Éducation": "History & Education",
+  "Humour geek": "Geek humour",
+  "Invité Jael": "Guest: Jael",
+  "Invitée Gaëlle": "Guest: Gaëlle",
+  "Invitée Steph": "Guest: Steph",
+  "Japon": "Japan",
+  "Journalisme audio": "Audio journalism",
+  "Le Trône de Fer": "A Song of Ice and Fire",
+  "Libre antenne RMC": "RMC call-in show",
+  "Live": "Live",
+  "Mythes & idées reçues": "Myths & received ideas",
+  "Questions-réponses": "Q&A",
+  "Quotidienne": "Daily",
+  "Radio RTL": "RTL radio",
+  "Rétro Gaming & Nostalgie": "Retro gaming & nostalgia",
+  "Tech & Numérique": "Tech & digital",
+  "Tests & analyses": "Reviews & analyses",
+  "Twitch, YouTube & podcast": "Twitch, YouTube & podcast",
+  "Épisode spécial": "Special episode",
+  "Catalogue podcasts et chaînes YouTube francophones | MediaCritic": "Directory of podcasts and YouTube channels | MediaCritic",
+  "L'Oreille — reconnais le podcast du jour au son | MediaCritic": "L'Oreille — recognise the podcast of the day by ear | MediaCritic",
+  "👂 Le jeu quotidien de MediaCritic": "👂 MediaCritic's daily game",
+  "Reconnais le podcast du jour au son.": "Recognise the podcast of the day by ear.",
+  "Je ne sais pas, plus de son ▸": "No idea, more sound ▸",
+  "La partie du jour se prépare": "Today's game is being prepared",
+  "Prochaine partie dans": "Next game in",
+  "Écouter la suite de l'épisode": "Keep listening to the episode",
+  "Au sixième essai ! Même le podcast n'y croyait plus.": "On the sixth try! Even the podcast had given up hope.",
+  "Dernier coup de pouce · titre de l'épisode": "Last nudge · episode title",
+  "Coup de pouce · catégorie": "Nudge · category",
+  "passé": "skipped",
+  "Reconnais-le au son avant de l'écouter : le jeu du podcast du jour →": "Recognise it by ear before you listen: the podcast of the day game →",
+  "Il se dévoile quand tu as joué à": "It is revealed once you have played",
+  ": reconnais-le au son, puis reviens l’écouter ici.": ": recognise it by ear, then come back here to listen.",
+  "Chaque jour, appuie sur le bouton et écoute : 1 seconde d'un vrai épisode. Tu reconnais le podcast ? Chaque mauvaise réponse (ou « plus de son ») allonge l'extrait : 3, 6, 10, 16 puis 25 secondes. Deux coups de pouce arrivent en route : la catégorie, puis le titre de l'épisode.": "Every day, press the button and listen: 1 second of a real episode. Do you recognise the podcast? Each wrong answer (or “more sound”) makes the clip longer: 3, 6, 10, 16, then 25 seconds. Two nudges come along the way: the category, then the episode title.",
+  "Les jours où le podcast du jour est une chaîne YouTube, pas de son : il se cache derrière six indices écrits, du plus flou au plus évident (catégorie, année de création, format, actu du jour, initiales de l'auteur, pochette floutée).": "On days when the podcast of the day is a YouTube channel, there's no sound: it hides behind six written clues, from vaguest to most obvious (category, launch year, format, today's news, the creator's initials, blurred cover).",
+  "de MediaCritic, choisi chaque matin parce qu'il parle de l'actualité. Les extraits sont lus directement depuis le flux officiel de l'émission. Une partie par jour, nouvelle partie à minuit (heure de Paris). Tes séries et statistiques restent dans ton navigateur : aucune inscription, aucune donnée envoyée.": "of MediaCritic, picked every morning because it covers the news. Clips play straight from the show's official feed. One game a day, new game at midnight (Paris time). Your streaks and stats stay in your browser: no sign-up, no data sent.",
+  "👂 Jouer à L’Oreille": "👂 Play L'Oreille",
+  "Le bouche-à-oreille culturel sans boutique : une communauté construite autour du goût, pas du panier. Exigeante à l'entrée, précieuse une fois dedans.": "Cultural word of mouth without a shop: a community built around taste, not the shopping basket. Demanding at the door, precious once inside."
+ },
+ "blocs": {
+  "MediaCritic est le podcast francophone indépendant qui analyse, critique et note des podcasts, émissions et chaînes YouTube. Chaque semaine, Alex et Lolo (et parfois leurs invité·e·s) décortiquent un média comme on analyserait un film — avec méthode, passion et humour. Retrouvez toutes nos notes au Palmarès. Disponible sur Spotify, Deezer, Apple Podcasts et YouTube.": "MediaCritic is an independent podcast, recorded in French, that analyses, reviews and rates podcasts, shows and YouTube channels. Every week, Alex and Lolo (sometimes with guests) dissect a media outlet the way you'd analyse a film — with method, passion and humour. Find all our scores in the <a href=\"../palmares.html\" style=\"color:var(--c-orange)\">Top reviews</a>. Available on Spotify, Deezer, Apple Podcasts and YouTube.",
+  "MediaCritic est le podcast francophone indépendant qui analyse et critique des podcasts, émissions et chaînes YouTube. Chaque semaine, Alex et Lolo décortiquent un média comme on analyserait un film — avec méthode, passion et humour. Disponible sur Spotify, Deezer, Apple Podcasts et YouTube.": "MediaCritic is an independent podcast, recorded in French, that analyses and reviews podcasts, shows and YouTube channels. Every week, Alex and Lolo dissect a media outlet the way you'd analyse a film — with method, passion and humour. Available on Spotify, Deezer, Apple Podcasts and YouTube.",
+  "MediaCritic est le podcast francophone indépendant qui analyse et critique des podcasts, émissions et chaînes YouTube. En 5 à 7 minutes chaque semaine, Alex et Lolo décortiquent un média comme on analyserait un film — avec méthode, passion et humour. Disponible sur Spotify, Deezer, Apple Podcasts et YouTube.": "MediaCritic is an independent podcast, recorded in French, that analyses and reviews podcasts, shows and YouTube channels. In 5 to 7 minutes every week, Alex and Lolo dissect a media outlet the way you'd analyse a film — with method, passion and humour. Available on Spotify, Deezer, Apple Podcasts and YouTube.",
+  "Pour découvrir le verdict complet d'Alex, Lolo et leurs invité·e·s — fond, forme, intentions — écoutez l'épisode complet sur votre plateforme préférée.": "For the full verdict from Alex, Lolo and their guests — substance, form, intentions — listen to the full episode on your favourite platform.",
+  "MediaCritic est le podcast francophone indépendant qui analyse et critique des podcasts, émissions et chaînes YouTube. Chaque semaine, Alex et Lolo (et parfois leurs invité·e·s) décortiquent un média comme on analyserait un film — avec méthode, passion et humour. Disponible sur Spotify, Deezer, Apple Podcasts et YouTube.": "MediaCritic is an independent podcast, recorded in French, that analyses and reviews podcasts, shows and YouTube channels. Every week, Alex and Lolo (sometimes with guests) dissect a media outlet the way you'd analyse a film — with method, passion and humour. Available on Spotify, Deezer, Apple Podcasts and YouTube."
+ },
+ "pages": [
+  "episodes/2-heures-de-perdues.html",
+  "episodes/a-la-french.html",
+  "episodes/affaires-sensibles.html",
+  "episodes/blockbusters.html",
+  "episodes/bouletcorp.html",
+  "episodes/braincast.html",
+  "episodes/cest-plus-complique-que-ca.html",
+  "episodes/chef-otaku.html",
+  "episodes/coloscopie.html",
+  "episodes/crimes-oublies.html",
+  "episodes/crossover.html",
+  "episodes/emotions.html",
+  "episodes/entrez-dans-lhistoire.html",
+  "episodes/extraterrien.html",
+  "episodes/face-a-l-histoire.html",
+  "episodes/faq-saison-1.html",
+  "episodes/fin-du-game.html",
+  "episodes/floodcast.html",
+  "episodes/generation-do-it-yourself.html",
+  "episodes/hardisk-stories.html",
+  "episodes/ifttd-if-this-then-dev.html",
+  "episodes/jeanbaptisteshow.html",
+  "episodes/kombo.html",
+  "episodes/l-entretien-geopolitique.html",
+  "episodes/la-5e-de-couv.html",
+  "episodes/la-martingale.html",
+  "episodes/la-story-des-echos.html",
+  "episodes/lafter-foot.html",
+  "episodes/le-crayon.html",
+  "episodes/le-grand-recit.html",
+  "episodes/le-joueur-du-grenier.html",
+  "episodes/le-podcast-du-weekend.html",
+  "episodes/le-rendez-vous-tech.html",
+  "episodes/les-grosses-tetes.html",
+  "episodes/les-nuits-du-cazarre-enchaine.html",
+  "episodes/les-podcasts-de-lequipe.html",
+  "episodes/les-veilleurs-au-rempart.html",
+  "episodes/lesprit-critique.html",
+  "episodes/lheure-du-crime.html",
+  "episodes/naufrages-une-histoire-vraie.html",
+  "episodes/notabene.html",
+  "episodes/on-va-deguster.html",
+  "episodes/passion-renovation.html",
+  "episodes/quelle-histoire.html",
+  "episodes/re-take.html",
+  "episodes/safepace.html",
+  "episodes/seldell.html",
+  "episodes/senscritique.html",
+  "episodes/silence-on-joue.html",
+  "episodes/silicon-carne.html",
+  "episodes/tech-45.html",
+  "episodes/the-first-take.html",
+  "episodes/transfert.html",
+  "episodes/trashtalk.html",
+  "episodes/un-bon-moment.html",
+  "episodes/underscore.html",
+  "mentions-legales.html",
+  "qui-sommes-nous.html", "fiches/blockbusters.html", "fiches/les-veilleurs-au-rempart.html", "fiches/lheure-du-crime.html", "fiches/safepace.html", "fiches/trashtalk.html"
+ ],
+ "regles_paragraphes": [
+  [
+   "^(.+) — (podcast|chaîne YouTube)(?: de (.+?))?\\. Notre verdict : « (.+) »$",
+   "$1 — {tr:2}$3. Our verdict: “{tr:4}”"
+  ],
+  [
+   "^Parce que nous venons de lui consacrer l'épisode (\\d+) de MediaCritic, à écouter dès aujourd'hui\\. Notre note : ([\\d,]+)/10\\. Notre verdict : « (.+) »$",
+   "Because we've just devoted MediaCritic episode $1 to it, out today. Our score: $2/10. Our verdict: “{tr:3}”"
+  ],
+  [
+   "^Notre verdict : « (.+) »$",
+   "Our verdict: “{tr:1}”"
+  ]
+ ],
+ "regles_phrases": [
+  [
+   "^« (.+) » a été l'un des sujets les plus lus de Wikipédia (hier|avant-hier) \\((.+) lectures\\)\\.$",
+   "“$1” was one of the most-read topics on Wikipedia {tr:2} ($3 reads)."
+  ],
+  [
+   "^« (.+) » s'envole dans les recherches Google en France \\((.+)\\+ recherches\\)\\.$",
+   "“$1” is soaring in Google searches in France ($2+ searches)."
+  ],
+  [
+   "^« (.+) » fait l'actu\\.$",
+   "“$1” is in the news."
+  ],
+  [
+   "^« (.+) » : c'est le (\\d{1,2}|1er) (\\S+)\\.$",
+   "“$1”: it's on {tr:3} {tr:2}."
+  ],
+  [
+   "^« (.+) » : (c'est aujourd'hui|c'est demain|c'était il y a quelques jours)\\.$",
+   "“$1”: {tr:2}."
+  ],
+  [
+   "^À la une : (.+)\\.$",
+   "In the headlines: $1."
+  ],
+  [
+   "^(.+) — podcast de (.+)\\.$",
+   "$1 — podcast by $2."
+  ],
+  [
+   "^(.+) — chaîne YouTube de (.+)\\.$",
+   "$1 — YouTube channel by $2."
+  ],
+  [
+   "^(.+) — podcast\\.$",
+   "$1 — podcast."
+  ],
+  [
+   "^(.+) — chaîne YouTube\\.$",
+   "$1 — YouTube channel."
+  ],
+  [
+   "^Pour prolonger l'actu : dans (son épisode|sa vidéo) « (.+) », (publié|publiée) le (.+?), (.+) revient justement sur « (.+) »\\.$",
+   "To go further: in {tr:1} “$2”, released on {date:4}, $5 tackles “$6” head-on."
+  ],
+  [
+   "^Une émission indépendante suivie par (.+) abonnés sur YouTube, ([\\d,]+)/10 dans notre critique\\.$",
+   "An independent show followed by $1 subscribers on YouTube, $2/10 in our review."
+  ],
+  [
+   "^Une émission indépendante suivie par (.+) abonnés sur YouTube\\.$",
+   "An independent show followed by $1 subscribers on YouTube."
+  ],
+  [
+   "^Une émission suivie par (.+) abonnés sur YouTube, ([\\d,]+)/10 dans notre critique\\.$",
+   "A show followed by $1 subscribers on YouTube, $2/10 in our review."
+  ],
+  [
+   "^Une émission suivie par (.+) abonnés sur YouTube\\.$",
+   "A show followed by $1 subscribers on YouTube."
+  ],
+  [
+   "^Une émission indépendante notée ([\\d,]+)/5 sur Apple Podcasts \\((.+) notes\\), ([\\d,]+)/10 dans notre critique\\.$",
+   "An independent show rated $1/5 on Apple Podcasts ($2 ratings), $3/10 in our review."
+  ],
+  [
+   "^Une émission indépendante notée ([\\d,]+)/5 sur Apple Podcasts \\((.+) notes\\)\\.$",
+   "An independent show rated $1/5 on Apple Podcasts ($2 ratings)."
+  ],
+  [
+   "^Une émission notée ([\\d,]+)/5 sur Apple Podcasts \\((.+) notes\\), ([\\d,]+)/10 dans notre critique\\.$",
+   "A show rated $1/5 on Apple Podcasts ($2 ratings), $3/10 in our review."
+  ],
+  [
+   "^Une émission notée ([\\d,]+)/5 sur Apple Podcasts \\((.+) notes\\)\\.$",
+   "A show rated $1/5 on Apple Podcasts ($2 ratings)."
+  ],
+  [
+   "^Une émission indépendante, ([\\d,]+)/10 dans notre critique\\.$",
+   "An independent show, $1/10 in our review."
+  ],
+  [
+   "^Une émission indépendante\\.$",
+   "An independent show."
+  ],
+  [
+   "^Pour souffler entre deux actus avec une pépite indépendante, notée ([\\d,]+)/5 sur Apple Podcasts par (.+) auditeurs\\.$",
+   "For a breather between two news stories: an independent gem, rated $1/5 on Apple Podcasts by $2 listeners."
+  ],
+  [
+   "^Notre nouvel épisode sort aujourd'hui : l'épisode (\\d+) de MediaCritic est consacré à (.+)\\.$",
+   "Our new episode is out today: MediaCritic episode $1 is devoted to $2."
+  ],
+  [
+   "^Notre nouvel épisode sort aujourd'hui : MediaCritic critique (.+)\\.$",
+   "Our new episode is out today: MediaCritic reviews $1."
+  ],
+  [
+   "^Parce que nous venons de lui consacrer l'épisode (\\d+) de MediaCritic, à écouter dès aujourd'hui\\.$",
+   "Because we've just devoted MediaCritic episode $1 to it, out today."
+  ],
+  [
+   "^Notre note : ([\\d,]+)/10\\.$",
+   "Our score: $1/10."
+  ],
+  [
+   "^« (.+) » fait l'actu : (.+) y a consacré (son épisode|sa vidéo) « (.+) », (publié|publiée) le (.+)\\.$",
+   "“$1” is in the news: $2 devoted {tr:3} “$4” to it, released on {date:6}."
+  ],
+  [
+   "^La pépite du jour : (.+), podcast indépendant noté ([\\d,]+)/5 sur Apple Podcasts \\((.+) notes\\)\\.$",
+   "Today's gem: $1, an independent podcast rated $2/5 on Apple Podcasts ($3 ratings)."
+  ],
+  [
+   "^(Podcast|Chaîne YouTube) · (.+)$",
+   "{tr:1} · {cat:2}"
+  ],
+  [
+   "^Lancé en (\\d{4})$",
+   "Launched in $1"
+  ],
+  [
+   "^Existe depuis au moins (\\d{4})$",
+   "Around since at least $1"
+  ],
+  [
+   "^(Épisodes|Vidéos) d'environ (\\d+) min, (publiés|publiées) (tous les jours|chaque semaine|tous les quinze jours)$",
+   "{tr:1} of about $2 min, released {tr:4}"
+  ],
+  [
+   "^(Épisodes|Vidéos) d'environ (\\d+) min, (publiés|publiées) tous les (\\d+) jours environ$",
+   "{tr:1} of about $2 min, released roughly every $4 days"
+  ],
+  [
+   "^(Épisodes|Vidéos) d'environ (\\d+) min$",
+   "{tr:1} of about $2 min"
+  ],
+  [
+   "^Il a parlé ces jours-ci de « (.+) »$",
+   "It recently talked about “$1”"
+  ],
+  [
+   "^(.+) d'abonnés sur YouTube$",
+   "$1 subscribers on YouTube"
+  ],
+  [
+   "^(.+) notes sur Apple Podcasts$",
+   "$1 ratings on Apple Podcasts"
+  ],
+  [
+   "^Publie (tous les jours|chaque semaine|tous les quinze jours)$",
+   "Releases {tr:1}"
+  ],
+  [
+   "^Publie tous les (\\d+) jours environ$",
+   "Releases roughly every $1 days"
+  ],
+  [
+   "^Plus de (\\d+) (vidéos|épisodes)$",
+   "Over $1 {tr:2}"
+  ]
+ ]
+}

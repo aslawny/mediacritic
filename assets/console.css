@@ -1,0 +1,671 @@
+/* =====================================================================
+   Style « Console » — apparence PAR DÉFAUT du site depuis la bascule
+   (refonte, lots 1-2 du 29/11/2026). Forme seulement : aucun contenu,
+   aucun identifiant, aucune fonction ne change.
+
+   Posée sur chaque page par charte.CONSOLE_BLOC (juste avant mc.css),
+   avec un script de tête qui met la classe html.mc-console AVANT
+   l'affichage, sauf si le visiteur a choisi ?apparence=classique.
+   Toutes les règles sont préfixées par html.mc-console : sans la classe,
+   rien ne s'applique (apparence classique intacte).
+   Polices : Doto, JetBrains Mono et Inter seulement, hébergées ici
+   (ci_validate §9 ter, règle validée avec l'utilisateur le 29/11).
+   Maquette de référence : maquette/console.css (direction validée le 28/11).
+   ===================================================================== */
+
+/* Polices hébergées sur le site (SIL Open Font License 1.1, voir assets/polices/LICENCES.txt) */
+@font-face{font-family:Doto;src:url(/assets/polices/doto.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"JetBrains Mono";src:url(/assets/polices/jetbrains-mono.woff2) format("woff2");font-weight:100 800;font-display:swap}
+@font-face{font-family:Inter;src:url(/assets/polices/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
+
+html.mc-console{
+  /* Palette Console : texte ≥ 4,5:1 sur les panneaux #eceae5 */
+  --cs-fond:#d8d5ce; --cs-panneau:#eceae5; --cs-touche:#f6f5f1; --cs-encre:#121212; --cs-noir:#121212; --cs-trait:#121212; --cs-or:#8a5a00;
+  --cs-orange:#ff4f12; --cs-orange-txt:#b8380a; --cs-led:#ff6a2e; --cs-ecran:#141414;
+  --cs-mono:"JetBrains Mono",ui-monospace,Consolas,monospace;
+  --cs-led-font:Doto,"JetBrains Mono",ui-monospace,monospace;
+  --cs-relief:inset 0 1px 0 #fff,inset 0 -2px 0 rgba(0,0,0,.12),0 2px 0 rgba(0,0,0,.18),0 18px 30px rgba(0,0,0,.08);
+  --cs-touche-ombre:inset 0 1px 0 #fff,0 3px 0 #a9a49a,0 4px 8px rgba(0,0,0,.12);
+
+  /* Jetons de la charte et anciennes variables des pages, ramenés sur la Console */
+  --mc-bg:var(--cs-fond); --mc-surface:var(--cs-panneau); --mc-surface-2:var(--cs-touche);
+  --mc-line:rgba(0,0,0,.12); --mc-line-2:rgba(0,0,0,.22);
+  --mc-text:#121212; --mc-text-2:#3b3a37; --mc-text-3:#5c5952;
+  --mc-accent:var(--cs-orange); --mc-accent-hover:#ff6a2e; --mc-on-accent:#121212; --mc-gold:var(--cs-orange-txt);
+  --c-bg:var(--cs-fond); --c-bg2:#cfccc4; --c-bg3:#c9c5bc; --c-card:var(--cs-panneau);
+  --c-glass:var(--cs-touche); --c-border:rgba(0,0,0,.12); --c-border2:rgba(0,0,0,.22);
+  --c-orange:var(--cs-orange-txt); --c-orange2:var(--cs-orange); --c-gold:var(--cs-orange-txt);
+  --c-text:#121212; --c-muted:#3b3a37; --c-muted2:#5c5952; --c-glow:rgba(255,79,18,.15);
+  color-scheme:light;
+}
+
+/* ---------- Fond : la façade perforée -------------------------------- */
+html.mc-console body{background:var(--cs-fond)!important;color:var(--cs-encre);
+  background-image:radial-gradient(rgba(0,0,0,.06) 1px,transparent 1.2px)!important;background-size:6px 6px!important}
+html.mc-console body::before{display:none!important}
+
+/* ---------- Typographies : mono pour l'interface, Doto pour les afficheurs */
+html.mc-console body .mch-links a,html.mc-console body .hero-eyebrow,html.mc-console body .mcj-eyebrow,
+html.mc-console body .hstat .lbl,html.mc-console body .filter-btn,html.mc-console body .sort-btn,
+html.mc-console body .sort-lbl,html.mc-console body .mc-langue,html.mc-console body .plat-btn,
+html.mc-console body .btn,html.mc-console body .ep-btn,html.mc-console body .pt-btn,html.mc-console body .mcj-btn,
+html.mc-console body .mc-btn,html.mc-console body #load-more-btn,html.mc-console body .results-info,
+html.mc-console body .mc-legende,html.mc-console body .card-cat,html.mc-console body .card-analyse,
+html.mc-console body .badge,html.mc-console body .ep-num-badge,html.mc-console body .ep-new-badge,
+html.mc-console body .breadcrumb,html.mc-console body .ep-breadcrumb,html.mc-console body .stat-lbl,
+html.mc-console body .mcf-t,html.mc-console body .mc-btn-tous,html.mc-console body .card>h2,
+html.mc-console body .mc-block>h2,html.mc-console body .hero-socials .label,html.mc-console body .card-author,
+html.mc-console body .ep-date,html.mc-console body .mc-raccourci,html.mc-console body .mys-appel span,
+html.mc-console body .mcj-s-t,html.mc-console body .mcj-raisons-t,html.mc-console body .nav-ep-btn span,
+html.mc-console body .mch-lang-btn,html.mc-console body .mc-liste-pill,html.mc-console body .mc-ec-btn,
+html.mc-console body .mc-apparence-bandeau{font-family:var(--cs-mono)!important}
+html.mc-console body .mch-links a,html.mc-console body .hero-eyebrow,html.mc-console body .mcj-eyebrow,
+html.mc-console body .hstat .lbl,html.mc-console body .filter-btn,html.mc-console body .sort-btn,
+html.mc-console body .plat-btn,html.mc-console body .btn,html.mc-console body .ep-btn,html.mc-console body .pt-btn,
+html.mc-console body .mcj-btn,html.mc-console body #load-more-btn,html.mc-console body .card-cat,
+html.mc-console body .card-analyse,html.mc-console body .badge,html.mc-console body .ep-num-badge,
+html.mc-console body .stat-lbl,html.mc-console body .mcf-t,html.mc-console body .mc-btn-tous,
+html.mc-console body .card>h2,html.mc-console body .mc-block>h2,html.mc-console body .mc-langue{
+  text-transform:uppercase;letter-spacing:.05em}
+
+/* Afficheurs à LED : chiffres de l'accueil, notes /10 */
+html.mc-console body .hstat .num,html.mc-console body .card-mcnote,html.mc-console body .mcj-note,
+html.mc-console body .mc-note-block>div:first-child,html.mc-console body .rank-note,html.mc-console body .podium-note,
+html.mc-console body .stat-val,html.mc-console body .sim-mc,html.mc-console body .mc-badge{
+  font-family:var(--cs-led-font)!important;font-weight:900!important;background:var(--cs-ecran)!important;
+  color:var(--cs-led)!important;text-shadow:0 0 8px rgba(255,90,30,.55);border:0!important;border-radius:6px!important;
+  box-shadow:inset 0 2px 6px rgba(0,0,0,.6);-webkit-text-fill-color:var(--cs-led)!important;
+  -webkit-background-clip:border-box!important;background-clip:border-box!important;filter:none!important}
+html.mc-console body .podium-note,html.mc-console body .rank-note{display:inline-block!important;width:auto!important;padding:4px 10px!important}
+/* Note /10 des blocs « L'avis MediaCritic » : dégradé en ligne dans la page */
+html.mc-console body [style*="background-clip:text"]{background:var(--cs-ecran)!important;-webkit-background-clip:border-box!important;
+  background-clip:border-box!important;-webkit-text-fill-color:var(--cs-led)!important;color:var(--cs-led)!important;
+  font-family:var(--cs-led-font)!important;font-weight:900!important;padding:6px 10px;border-radius:6px;display:inline-block;
+  text-shadow:0 0 8px rgba(255,90,30,.55);box-shadow:inset 0 2px 6px rgba(0,0,0,.6)}
+html.mc-console body .hstat{background:var(--cs-ecran);border-radius:8px;padding:10px 14px;box-shadow:inset 0 2px 6px rgba(0,0,0,.6)}
+html.mc-console body .hstat .num{box-shadow:none;padding:0;font-size:clamp(26px,3vw,36px)!important;line-height:1}
+html.mc-console body .hstat .lbl{color:#a8a397;font-size:10px;margin-top:6px}
+html.mc-console body .card-mcnote{padding:3px 7px;font-size:13px}
+html.mc-console body .stat-val{display:inline-block;padding:4px 9px}
+html.mc-console body .mcj-note{display:inline-block;padding:3px 8px;font-size:14px}
+
+/* ---------- En-tête et pied de page ---------------------------------- */
+html.mc-console .mch{background:rgba(216,213,206,.94)!important;border-bottom:2px solid var(--cs-trait)!important;backdrop-filter:blur(6px)}
+html.mc-console .mch-links a{font-size:12px!important;font-weight:700!important;color:var(--cs-encre)!important}
+html.mc-console .mch-links a[aria-current="page"]{color:var(--cs-orange-txt)!important;box-shadow:inset 0 -3px 0 var(--cs-orange)}
+html.mc-console .mch-listen,html.mc-console .mc-btn-primary{background:var(--cs-noir)!important;color:#f3f1ec!important;
+  border-radius:6px!important;box-shadow:0 3px 0 var(--cs-orange)!important}
+html.mc-console .mch-logo img{border-radius:50%}
+html.mc-console .mcf{--mc-text:#eceae5;--mc-text-2:#c9c5bc;--mc-text-3:#a8a397;--mc-line:rgba(255,255,255,.12);
+  background:var(--cs-noir)!important;color:#c9c5bc;border-top:4px solid var(--cs-orange)!important}
+html.mc-console .mcf a:hover{color:var(--cs-led)!important}
+
+/* ---------- Panneaux : boîtiers en relief ----------------------------- */
+html.mc-console .hero-left,html.mc-console .hero-right,html.mc-console .mcj,html.mc-console .mcj-cache,
+html.mc-console .mys-appel,html.mc-console .c-card,html.mc-console .card,html.mc-console .mc-block,
+html.mc-console .nav-ep-btn,html.mc-console .ep-tous,html.mc-console .mc-rang{
+  background:var(--cs-panneau)!important;border:0!important;border-radius:14px!important;box-shadow:var(--cs-relief)!important}
+html.mc-console .hero-left{padding:clamp(20px,3vw,32px)}
+html.mc-console .hero-left h1,html.mc-console h1{color:var(--cs-encre)}
+html.mc-console .hero-left h1 span,html.mc-console .hero-left h1 em{color:var(--cs-orange-txt)}
+html.mc-console .hero-eyebrow{background:none!important;border:0!important;padding:0!important;color:var(--cs-orange-txt)!important}
+html.mc-console .mcj,html.mc-console .mys-appel{border-left:6px solid var(--cs-orange)!important}
+html.mc-console .mcj-cache{outline:2px dashed rgba(0,0,0,.25);outline-offset:-8px}
+html.mc-console .mc-block{border-left:6px solid var(--cs-orange)!important}
+html.mc-console .card>h2,html.mc-console .mc-block>h2{color:var(--cs-orange-txt)!important;font-size:12px!important;border-bottom-color:rgba(0,0,0,.14)!important}
+html.mc-console .card p,html.mc-console .mc-block p{color:var(--mc-text-2)}
+html.mc-console .mcj-raisons{background:var(--cs-touche)!important;border:1px solid rgba(0,0,0,.12)!important}
+html.mc-console .trait-list li{background:var(--cs-touche)!important;border:1px solid rgba(0,0,0,.12)!important}
+html.mc-console .highlight-box{background:var(--cs-ecran)!important;border:0!important;border-radius:10px!important}
+html.mc-console .highlight-box p{color:#f3f1ec!important}
+html.mc-console .fiche-cover,html.mc-console .ep-cover-lg,html.mc-console .mcj-cover img{border-radius:10px;box-shadow:0 0 0 2px var(--cs-encre),0 8px 20px rgba(0,0,0,.2)!important}
+
+/* ---------- Cartes de l'annuaire -------------------------------------- */
+html.mc-console .c-card{padding:8px;transition:transform .15s}
+html.mc-console .c-card:hover{transform:translateY(-2px)}
+html.mc-console .c-card.mc{border-left:0!important;box-shadow:var(--cs-relief),inset 0 0 0 2px var(--cs-orange)!important}
+html.mc-console .card-cover{border-radius:8px;box-shadow:inset 0 0 0 2px var(--cs-encre);background:#c9c5bc}
+html.mc-console .card-body{padding:10px 4px 4px}
+html.mc-console .card-title{font-weight:800;color:var(--cs-encre)}
+html.mc-console .card-author{color:var(--mc-text-3);font-size:11px}
+html.mc-console .card-cat{background:none!important;border:1.5px solid var(--cs-trait)!important;color:var(--cs-encre)!important;font-size:10px}
+html.mc-console .card-rating{color:var(--cs-or)}
+html.mc-console .card-analyse{color:var(--cs-orange-txt)!important;font-size:11px}
+html.mc-console .sim-cover{box-shadow:inset 0 0 0 2px var(--cs-encre)}
+html.mc-console .skeleton{background:linear-gradient(90deg,#c9c5bc 25%,#e2dfd8 50%,#c9c5bc 75%);background-size:200% 100%}
+
+/* ---------- Touches : boutons, filtres, liens d'écoute ---------------- */
+html.mc-console .filter-btn,html.mc-console .sort-btn,html.mc-console .mc-langue,html.mc-console .plat-btn,
+html.mc-console .btn,html.mc-console .ep-btn,html.mc-console .pt-btn,html.mc-console .mcj-btn,
+html.mc-console #load-more-btn,html.mc-console .mc-btn-tous,html.mc-console .mc-raccourci,
+html.mc-console .hero-socials a,html.mc-console .mch-lang-btn,html.mc-console .ep-tous-plus{
+  background:var(--cs-touche)!important;color:var(--cs-encre)!important;border:0!important;border-radius:8px!important;
+  box-shadow:var(--cs-touche-ombre)!important;font-weight:700!important}
+html.mc-console .filter-btn,html.mc-console .sort-btn,html.mc-console .mc-langue{font-size:11px!important}
+html.mc-console .filter-btn:active,html.mc-console .sort-btn:active,html.mc-console .plat-btn:active,
+html.mc-console .btn:active,html.mc-console .ep-btn:active,html.mc-console .mcj-btn:active,
+html.mc-console #load-more-btn:active,html.mc-console .mc-btn-tous:active{transform:translateY(2px);box-shadow:0 1px 0 #a9a49a!important}
+html.mc-console .filter-btn.active,html.mc-console .sort-btn.active,html.mc-console .mc-langue.active,
+html.mc-console .filter-btn.indep-btn.active,html.mc-console .filter-btn.desirs-btn.active,
+html.mc-console .filter-btn.type-podcast.active,html.mc-console .filter-btn.type-youtube.active{
+  background:var(--cs-noir)!important;color:var(--cs-led)!important;box-shadow:0 3px 0 #000!important}
+/* Action principale : touche orange, texte sombre (6:1) */
+html.mc-console .mcj-btn-1,html.mc-console .btn-mc,html.mc-console .ep-btn-episode,html.mc-console .mc-liste-pill{
+  background:var(--cs-orange)!important;color:#121212!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 3px 0 #a8330a!important}
+/* Couleur des plateformes : seulement l'icône */
+html.mc-console .plat-btn.spotify svg,html.mc-console .btn-spotify svg{color:#1db954}
+html.mc-console .plat-btn.deezer svg,html.mc-console .btn-deezer svg{color:#a238ff}
+html.mc-console .plat-btn.apple svg,html.mc-console .btn-apple svg{color:#b150e2}
+html.mc-console .plat-btn.youtube svg,html.mc-console .btn-youtube svg{color:#e00000}
+html.mc-console .hero-socials a{border-radius:50%!important;background:var(--cs-noir)!important;color:#eceae5!important}
+
+/* ▶ et + : touches rondes */
+html.mc-console .mc-ec-btn{background:var(--cs-touche)!important;color:var(--cs-encre)!important;border:0!important;box-shadow:var(--cs-touche-ombre)!important}
+html.mc-console .mc-ec-play{background:var(--cs-orange)!important;color:#121212!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 3px 0 #a8330a!important}
+html.mc-console .mc-ec-carte{background:var(--cs-noir)!important;color:#f3f1ec!important;border:0!important;box-shadow:0 2px 0 var(--cs-orange)!important}
+
+/* ---------- Recherche : la fenêtre de saisie -------------------------- */
+html.mc-console #search-input{background:var(--cs-ecran)!important;border:0!important;border-radius:12px!important;
+  color:#f3f1ec!important;font-family:var(--cs-mono)!important;font-weight:600;font-size:16px!important;min-height:58px;
+  box-shadow:inset 0 2px 8px rgba(0,0,0,.7),0 0 0 2px var(--cs-encre),0 4px 0 #a9a49a!important}
+html.mc-console #search-input::placeholder{color:#8b877e!important}
+html.mc-console #search-input:focus{box-shadow:inset 0 2px 8px rgba(0,0,0,.7),0 0 0 2px var(--cs-encre),0 0 0 5px var(--cs-orange)!important}
+html.mc-console .search-icon{color:var(--cs-led)!important}
+
+/* =====================================================================
+   Disposition (assets/console.js) — accueil resserré de la maquette
+   ===================================================================== */
+html.cs-accueil body>.hero{display:none}
+.cs-haut{max-width:1200px;margin:0 auto;padding:16px clamp(16px,4vw,48px) 14px;display:grid;grid-template-columns:1.55fr 1fr;gap:14px;align-items:stretch}
+.cs-haut .hero-left{padding:22px 28px}
+.cs-haut .hero-left h1{margin-bottom:10px!important}
+.cs-haut .hero-left p{margin-bottom:0;font-size:14px}
+.cs-haut .hero-stats{margin-top:14px;gap:8px}
+.cs-cote{display:flex;flex-direction:column;min-width:0}
+.cs-cote .mcj-zone,.cs-cote .mys-appel-zone{max-width:none;margin:0;padding:0}
+.cs-cote .mcj-zone{flex:1;display:flex}
+.cs-cote .mcj-verrou{flex:1;display:flex;flex-direction:column}
+.cs-cote .mcj,.cs-cote .mcj-cache{flex:1;flex-direction:column;align-items:flex-start;padding:20px 22px}
+.cs-cote .mcj-cover{width:72px}
+.cs-cote .mcj-actions{flex-wrap:wrap;gap:8px}
+.cs-cote .mys-appel{margin:10px 0 0;padding:10px 16px}
+.cs-bande-zone{max-width:1200px;margin:0 auto;padding:0 clamp(16px,4vw,48px) 4px}
+html.mc-console .cs-bande{display:flex;flex-direction:row;align-items:center;gap:20px;padding:12px 18px}
+.cs-bande .hero-right-head{flex:none}
+.cs-bande>p{flex:1;min-width:0;margin:0;font-size:13px;line-height:1.4}
+.cs-bande .plat-btns{display:flex;gap:6px;flex:none}
+html.mc-console .cs-bande .plat-btn{font-size:0!important;gap:0;width:42px;height:36px;padding:0;justify-content:center}
+.cs-bande .plat-btn svg{width:18px;height:18px}
+.cs-bande .hero-socials{flex:none;flex-wrap:nowrap;border-top:0;padding:0 0 0 16px;border-left:1.5px solid #c9c5bc;gap:6px}
+.cs-bande .hero-socials .label,.cs-bande .hero-right-more{display:none}
+html.mc-console .cs-bande .hero-socials a{width:32px;height:32px}
+html.cs-accueil .controls{max-width:1200px;padding-top:14px}
+@media (max-width:1000px){.cs-bande{flex-wrap:wrap}.cs-bande>p{flex-basis:100%;order:3}}
+@media (max-width:900px){.cs-haut{grid-template-columns:1fr}}
+/* Accueil (30/11, decisions de l'utilisateur) : le petit bloc L'Oreille fait
+   doublon avec le podcast du jour (qui mene deja au jeu) : retire. */
+html.mc-console .cs-accueil .mys-appel-zone,html.cs-accueil .cs-cote .mys-appel-zone{display:none!important}
+/* Icones decoratives retirees par console.js (section 3) : element vide masque ;
+   pictogramme du bouton « Ecouter » de l'en-tete (le texte suffit). */
+html.mc-console .cs-icone-vide{display:none!important}
+/* « Nous écouter » (en-tête) : l'icône casque REVIENT (30/11 : sans elle le
+   bouton était vide et inutilisable sur téléphone, où seule l'icône s'affiche). */
+html.mc-console .mch-listen{gap:7px}
+html.mc-console .mch-listen svg{display:inline-block!important;width:17px;height:17px;flex:none}
+@media (max-width:640px){html.mc-console .mch-listen svg{display:block!important}}
+
+/* Menu « Partager » : panneau clair, libellés lisibles (ils étaient encre sur
+   fond noir, donc invisibles). Pas de pictogrammes : les libellés suffisent. */
+html.mc-console .mc-part-menu{background:var(--cs-panneau)!important;border:1.5px solid var(--cs-trait)!important;
+  box-shadow:0 3px 0 var(--cs-trait),0 14px 30px rgba(0,0,0,.18)!important;border-radius:10px!important}
+html.mc-console .mc-part-menu a,html.mc-console .mc-part-menu button{color:var(--cs-encre)!important;
+  font:700 12px/1.2 var(--cs-mono)!important;text-transform:uppercase;letter-spacing:.04em}
+html.mc-console .mc-part-menu a:hover,html.mc-console .mc-part-menu button:hover{background:var(--cs-touche)!important;color:var(--cs-orange-txt)!important}
+html.mc-console .mc-part-ic{display:none!important}
+
+/* Podcast du jour révélé (30/11, décision de l'utilisateur) : il reste À
+   DROITE du bloc titre, même hauteur ; « Pourquoi ce choix » est replié et
+   s'ouvre au clic (console.js), pour que le bloc garde une taille compacte. */
+.cs-cote .mcj-raisons .cs-raisons-btn{all:unset;cursor:pointer;display:flex;align-items:center;justify-content:space-between;
+  gap:8px;width:100%;box-sizing:border-box}
+.cs-cote .mcj-raisons .cs-raisons-btn:focus-visible{outline:2px solid var(--cs-orange);outline-offset:3px;border-radius:4px}
+.cs-cote .mcj-raisons .cs-raisons-btn::after{content:"▾";font:700 13px var(--cs-mono)}
+.cs-cote .mcj-raisons.cs-raisons-ouvertes .cs-raisons-btn::after{content:"▴"}
+.cs-cote .mcj-raisons:not(.cs-raisons-ouvertes) .mcj-s{display:none}
+.cs-cote .mcj-raisons:not(.cs-raisons-ouvertes) .mcj-raisons-t{margin-bottom:0!important}
+.cs-haut.cs-raisons-vues>.hero-left{align-self:start}
+
+/* Bouton mode sombre (en-tête). */
+html.mc-console .cs-theme{width:36px;height:36px;display:inline-flex;align-items:center;justify-content:center;flex:none;
+  border:1.5px solid var(--cs-trait);border-radius:8px;background:var(--cs-touche);color:var(--cs-encre);cursor:pointer;
+  box-shadow:0 2px 0 var(--cs-trait)}
+html.mc-console .cs-theme svg{width:17px;height:17px;fill:currentColor}
+html.mc-console .cs-theme:hover{color:var(--cs-orange-txt)}
+html:not(.mc-console) .cs-theme,html:not(.mc-console) .cs-lire-tete{display:none}
+html.mc-console .cs-theme .cs-soleil,html.cs-sombre .cs-theme .cs-lune{display:none}
+html.mc-console.cs-sombre .cs-theme .cs-soleil{display:block}
+
+/* ---------- Mode sombre (« écriture claire sur fond sombre ») ----------
+   Mêmes règles, autre palette : on ne redéfinit que les jetons, plus les
+   quelques couleurs écrites en dur pour du texte foncé sur panneau clair. */
+html.mc-console.cs-sombre{
+  --cs-fond:#151515; --cs-panneau:#202020; --cs-touche:#2b2b2b; --cs-encre:#ece9e2; --cs-noir:#0a0a0a; --cs-trait:#000; --cs-or:#e3a63a;
+  --cs-orange:#ff5a1f; --cs-orange-txt:#ff8a5c; --cs-led:#ff6a2e; --cs-ecran:#0b0b0b;
+  --cs-relief:inset 0 1px 0 rgba(255,255,255,.06),inset 0 -2px 0 rgba(0,0,0,.4),0 2px 0 rgba(0,0,0,.6),0 18px 30px rgba(0,0,0,.35);
+  --cs-touche-ombre:inset 0 1px 0 rgba(255,255,255,.08),0 3px 0 #000,0 4px 8px rgba(0,0,0,.4);
+  --mc-line:rgba(255,255,255,.12); --mc-line-2:rgba(255,255,255,.22);
+  --mc-text:#ece9e2; --mc-text-2:#c9c5bc; --mc-text-3:#a8a397; --mc-on-accent:#121212;
+  --c-bg2:#1b1b1b; --c-bg3:#262626; --c-border:rgba(255,255,255,.12); --c-border2:rgba(255,255,255,.22);
+  --c-text:#ece9e2; --c-muted:#c9c5bc; --c-muted2:#a8a397;
+  color-scheme:dark;
+}
+html.mc-console.cs-sombre body{background-image:radial-gradient(rgba(255,255,255,.05) 1px,transparent 1.2px)!important}
+
+/* Recherche qui monte dans l'en-tête */
+.cs-mini{display:none;flex:1;min-width:0;align-items:center;gap:10px;height:40px;padding:0 14px;border-radius:8px;background:#141414;
+  box-shadow:inset 0 2px 6px rgba(0,0,0,.7),0 0 0 2px #121212;cursor:text}
+.cs-mini span{color:#ff6a2e;font-size:18px;line-height:1}
+.cs-mini input{flex:1;min-width:0;border:0;outline:none;background:none;color:#f3f1ec;font:600 13px var(--cs-mono)!important;-webkit-appearance:none;appearance:none}
+.cs-mini input::placeholder{color:#8b877e}
+html.cs-recherche-haut .cs-mini{display:flex;animation:cs-entre .18s ease-out}
+html.cs-recherche-haut .mch-ic{display:none}
+@media (min-width:1040px){html.cs-recherche-haut .mch-links{display:none}}
+@media (max-width:1039px){html.cs-recherche-haut .mch-maj,html.cs-recherche-haut .mch-logo span{display:none}}
+@media (max-width:560px){html.cs-recherche-haut .mch-lang{display:none}}
+@keyframes cs-entre{from{opacity:0;transform:translateY(-6px)}}
+
+/* « + » sous l'image, en bas à droite de la carte (jamais sur l'image) */
+html.mc-console a.cs-plus-bas{position:relative;padding-bottom:50px!important}
+/* Place des boutons réservée dès l'affichage (consolidation) */
+html.mc-console a.c-card,html.mc-console a.content-card{padding-bottom:50px!important}
+html.mc-console a.cs-plus-bas>.mc-ec-carte{position:absolute;top:auto!important;bottom:6px!important;right:6px!important;width:40px;height:40px}
+/* ▶ à gauche du « + » (lot 2) */
+.cs-lire{border:0;cursor:pointer;display:grid;place-items:center;padding:0;border-radius:10px;
+  background:var(--cs-orange);color:#121212;font:700 15px/1 var(--cs-mono);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 3px 0 #a8330a}
+.cs-lire:active{transform:translateY(2px);box-shadow:0 1px 0 #a8330a}
+.cs-lire:focus-visible{outline:3px solid var(--cs-encre);outline-offset:2px}
+.cs-lire[aria-busy="true"]{opacity:.6;cursor:progress}
+html.mc-console a.cs-plus-bas>.cs-lire{position:absolute;bottom:6px;right:52px;width:40px;height:40px}
+.cs-lire.cs-lire-ligne{flex:none;width:44px;height:44px;margin-left:8px;align-self:center}
+.cs-duo{display:flex;gap:8px;flex:none;align-self:center;margin-left:8px}
+html.mc-console .cs-duo>.cs-lire,html.mc-console .cs-duo>.mc-ec-carte{margin:0!important}
+@media (max-width:560px){
+  .cs-duo{flex-direction:column;gap:8px;margin-left:6px}
+  html.mc-console .cs-duo>.cs-lire,html.mc-console .cs-duo>.mc-ec-carte{width:38px;height:38px}
+}
+.cs-lire.cs-lire-tete{width:auto;height:44px;padding:0 16px;margin:14px 0 0;font-size:13px;text-transform:uppercase;letter-spacing:.04em}
+.cs-en-lecture>.cs-lire,.cs-en-lecture .cs-lire{background:var(--cs-noir);color:var(--cs-led);box-shadow:0 3px 0 #000}
+html.mc-console .c-card.cs-en-lecture,html.mc-console a.cs-en-lecture{box-shadow:0 0 0 2px var(--cs-orange)!important}
+
+/* ---------- Barre de lecture unique (lot 2) ----------------------------- */
+.cs-barre{position:fixed;z-index:65;left:0;right:0;bottom:0;display:flex;align-items:center;gap:14px;padding:10px 20px;
+  background:var(--cs-panneau);color:var(--cs-encre);border-top:2px solid var(--cs-trait);box-shadow:0 -10px 30px rgba(0,0,0,.15);
+  font:500 14px/1.3 var(--mc-font)}
+.cs-barre[hidden]{display:none}
+.cs-barre-img{width:48px;height:48px;object-fit:cover;flex:none;border-radius:6px;box-shadow:0 0 0 2px var(--cs-encre)}
+.cs-barre-img[hidden]{display:none}
+.cs-barre-txt{display:flex;flex-direction:column;min-width:0;width:220px}
+.cs-barre-titre,.cs-barre-sous{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cs-barre-titre{font-weight:800;font-size:15px;letter-spacing:-.01em}
+.cs-barre-sous{font:700 10px var(--cs-mono);text-transform:uppercase;letter-spacing:.06em;color:#5f5b54!important;margin-top:3px;text-decoration:none}
+a.cs-barre-sous[href]:hover{text-decoration:underline}
+.cs-barre-cmd{display:flex;gap:6px;flex:none}
+.cs-barre button,.cs-b-liste{border:0;cursor:pointer;height:38px;min-width:42px;padding:0 10px;border-radius:8px;display:grid;place-items:center;
+  background:var(--cs-touche);color:var(--cs-encre);font:700 11px var(--cs-mono);text-transform:uppercase;text-decoration:none;
+  box-shadow:inset 0 1px 0 #fff,0 3px 0 #a9a49a}
+.cs-barre button:active,.cs-b-liste:active{transform:translateY(2px);box-shadow:0 1px 0 #a9a49a}
+.cs-barre button:focus-visible,.cs-b-liste:focus-visible,.cs-piste:focus-visible{outline:3px solid var(--cs-orange);outline-offset:2px}
+.cs-barre .cs-b-play{width:50px;font-size:15px;background:var(--cs-orange);color:#121212;box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 3px 0 #a8330a}
+.cs-b-liste{display:flex;gap:8px;align-items:center;flex:none}
+.cs-n-liste{background:var(--cs-ecran);color:var(--cs-led);font:900 13px Doto,monospace;padding:3px 6px;border-radius:4px}
+.cs-barre-temps{flex:1;display:flex;align-items:center;gap:10px;min-width:120px;background:var(--cs-ecran);border-radius:8px;padding:8px 12px;
+  box-shadow:inset 0 2px 6px rgba(0,0,0,.6)}
+.cs-t{font:900 16px Doto,monospace;color:var(--cs-led);text-shadow:0 0 8px rgba(255,90,30,.55);min-width:44px}
+.cs-t:last-child{text-align:right}
+.cs-piste{flex:1;min-width:0;height:18px;margin:0;background:transparent;accent-color:var(--cs-led);cursor:pointer}
+.cs-barre-msg{position:absolute;left:20px;bottom:100%;margin-bottom:6px;font:700 11px var(--cs-mono);color:var(--cs-encre);
+  background:var(--cs-touche);padding:3px 8px;border-radius:6px}
+.cs-barre-msg:empty{display:none}
+html.cs-avec-barre body{padding-bottom:84px!important}
+html.cs-avec-barre .mc-liste-pill{display:none!important}
+html.cs-avec-barre .mc-toast{bottom:96px}
+html.cs-avec-barre .mc-apparence-bandeau{bottom:auto;top:70px}
+
+/* Vidéo YouTube flottante au-dessus de la barre : ≥ 200×200, jamais cachée */
+.cs-video{position:fixed;z-index:66;right:16px;bottom:84px;width:400px;background:#000;border:2px solid var(--cs-trait);
+  border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.35);overflow:hidden}
+.cs-video[hidden]{display:none}
+.cs-video-cadre{width:100%;aspect-ratio:16/9;min-height:225px}
+.cs-video-cadre>*{display:block;width:100%;height:100%;border:0}
+.cs-video.cs-reduite{width:204px}
+.cs-video.cs-reduite .cs-video-cadre{aspect-ratio:auto;height:200px;min-height:200px}
+.cs-video-haut{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:3px 4px 3px 10px;background:var(--cs-noir);
+  color:#cfcbc2;font:700 10px var(--cs-mono);text-transform:uppercase;letter-spacing:.06em}
+.cs-video-taille{width:32px;height:28px;border:0;border-radius:6px;cursor:pointer;background:#2a2a2a;color:#f3f1ec;font:700 14px/1 var(--cs-mono)}
+.cs-video-taille:focus-visible{outline:3px solid var(--cs-orange)}
+
+@media (max-width:760px){
+  .cs-barre{flex-wrap:wrap;gap:8px 10px;padding:8px 12px}
+  .cs-barre-txt{flex:1;width:auto}
+  .cs-barre-temps{order:5;flex-basis:100%;padding:6px 10px}
+  .cs-barre .cs-b-moins,.cs-barre .cs-b-plus,.cs-barre .cs-b-prec,.cs-barre .cs-b-vit{display:none}
+  .cs-b-liste-txt{display:none}
+  html.cs-avec-barre body{padding-bottom:124px!important}
+  html.cs-avec-barre .mc-toast{bottom:136px}
+  .cs-video{right:8px;left:8px;bottom:124px;width:auto}
+  .cs-video.cs-reduite{left:auto;width:204px}
+  .cs-barre-msg{left:12px}
+}
+
+/* Mobile : blocs promo après la 1re rangée, thèmes en ligne défilante */
+.cs-dans-grille{grid-column:1/-1;margin:4px 0}
+.cs-bande-zone.cs-dans-grille{padding:0}
+@media (max-width:560px){
+  .cs-haut{padding-top:12px}
+  .cs-haut .hero-left{padding:18px}
+  html.mc-console .mc-langues,html.mc-console .filters{flex-wrap:nowrap!important;overflow-x:auto;scrollbar-width:none;
+    padding:2px 2px 6px;margin-left:-2px;margin-right:-2px}
+  html.mc-console .mc-langues::-webkit-scrollbar,html.mc-console .filters::-webkit-scrollbar{display:none}
+  html.mc-console .mc-langue,html.mc-console .filter-btn{flex:none}
+  .cs-dans-grille .mcj,.cs-dans-grille .mcj-cache{padding:16px}
+}
+@media (prefers-reduced-motion:reduce){html.cs-recherche-haut .cs-mini{animation:none}}
+html.mc-console .results-info strong{color:var(--cs-orange-txt)!important}
+html.mc-console .ep-tous-cherche{background:var(--cs-touche)!important;color:var(--cs-encre)!important;border:1px solid rgba(0,0,0,.2)!important}
+
+/* ---------- Étiquettes -------------------------------------------------- */
+html.mc-console .mc-indep{background:#2fbf71!important;color:#04190d!important;border-color:transparent!important}
+html.mc-console .badge-type,html.mc-console .badge-cat,html.mc-console .ep-new-badge{background:none!important;border:1.5px solid var(--cs-trait)!important;color:var(--cs-encre)!important}
+html.mc-console .badge-mc,html.mc-console .ep-num-badge{background:var(--cs-ecran)!important;color:var(--cs-led)!important;border:0!important}
+html.mc-console .breadcrumb a,html.mc-console .ep-breadcrumb a,html.mc-console .mc-legende a,html.mc-console .hero p a,
+html.mc-console .card p a,html.mc-console .mc-block p a,html.mc-console .mc-dujour-mention a,
+html.mc-console .hero-right-more a{color:var(--cs-orange-txt)!important}
+html.mc-console .stars{color:var(--cs-or)!important}
+/* Textes posés en orange de la charte : orange foncé lisible (≥ 4,5:1) sur les panneaux clairs */
+html.mc-console .mcj-eyebrow,html.mc-console .mcj-titre a:hover,html.mc-console .mcj-s-t,html.mc-console .mcj-l>a:not(.mc-indep):hover,
+html.mc-console .mc-btn-secondary:hover,html.mc-console .mc-rang-n,html.mc-console .mch-lang-menu li[aria-selected="true"],
+html.mc-console .mys-sur,html.mc-console .mys-indice-cle,html.mc-console .mys-coup b,html.mc-console .ecl-emission{color:var(--cs-orange-txt)!important}
+html.mc-console .mc-toast{background:var(--cs-noir)!important;color:#f3f1ec!important}
+
+/* ---------- Bandeau d'aperçu (visible seulement avec l'interrupteur) --- */
+.mc-apparence-bandeau{position:fixed;left:12px;bottom:12px;z-index:70;display:flex;gap:8px;align-items:center;
+  padding:6px 10px;border-radius:8px;background:#121212;color:#f3f1ec;font:700 11px/1.2 "JetBrains Mono",monospace;
+  text-transform:uppercase;letter-spacing:.05em;box-shadow:0 3px 0 #ff4f12}
+.mc-apparence-bandeau a{color:#ff6a2e;text-decoration:underline}
+
+@media (max-width:560px){
+  html.mc-console .hstat{padding:8px 10px}
+  html.mc-console .hstat .num{font-size:24px!important}
+  /* Trois chiffres sur UNE rangée (décision du 28/11, corrigé le 30/11). */
+  html.mc-console .hero-stats{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px!important}
+  html.mc-console .hero-stats .hstat{padding:8px 6px;min-width:0}
+  html.mc-console .hero-stats .hstat .num{font-size:clamp(15px,5.2vw,22px)!important;white-space:nowrap}
+  html.mc-console .hero-stats .hstat .lbl{font-size:9px;overflow-wrap:anywhere}
+  html.mc-console .c-card{padding:6px}
+}
+@media (prefers-reduced-motion:reduce){html.mc-console .c-card:hover{transform:none}}
+/* Sombre : couleurs écrites en dur ailleurs (en-tête, auteur, étoiles Apple). */
+html.mc-console.cs-sombre .mch{background:rgba(21,21,21,.94)!important}
+html.mc-console.cs-sombre .cs-barre-sous{color:var(--mc-text-3)!important}
+html.mc-console.cs-sombre .mch-maj,html.mc-console.cs-sombre .card-author{color:var(--mc-text-3)!important}
+html.mc-console.cs-sombre .card-rating{color:#e3a63a!important}
+html.mc-console.cs-sombre .mys-paliers li.ouvert,html.mc-console.cs-sombre .mys-paliers li.ouvert *{color:#121212!important}
+html.mc-console.cs-sombre .card-mc-badge{color:#121212!important}
+/* Podium du palmarès : ▶ et + dans la carte, centrés sous le verdict (30/11). */
+html.mc-console .cs-duo-podium{display:flex!important;flex-direction:row!important;justify-content:center;gap:8px;margin-top:12px}
+/* ---------- En-tête (30/11) : langue en 2 lettres, menu replié plus tôt ----
+   « Partager » chevauchait le sélecteur de langue entre 1040 et ~1290 px
+   (liens en capitales monospace, plus larges qu'en Inter). La Console replie
+   les liens dans ☰ jusqu'à 1299 px, avec les mêmes règles que mc.css < 1040. */
+html.mc-console .mch-lang-nom{display:inline!important;font:700 12px/1 var(--cs-mono);letter-spacing:.04em}
+html.mc-console .mch-lang-btn{gap:6px}
+@media (min-width:1040px) and (max-width:1299px){
+  html.mc-console .mch-in{gap:8px}
+  html.mc-console .mch-burger{display:grid}
+  html.mc-console .mch-actions{margin-left:auto}
+  html.mc-console .mch-links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;
+    gap:2px;padding:8px 16px 16px;background:var(--mc-bg);border-bottom:1px solid var(--mc-line);z-index:510;
+    box-shadow:0 24px 48px rgba(0,0,0,.25);max-height:calc(100vh - 64px);overflow-y:auto}
+  html.mc-console .mch.open .mch-links{display:flex}
+  html.mc-console .mch-links a{font-size:14px!important;padding:12px;min-height:44px;display:flex;align-items:center}
+  html.mc-console .mch-extra{display:flex;flex-direction:column;gap:2px;border-top:1px solid var(--mc-line);margin-top:6px;padding-top:6px}
+  html.mc-console #mc-partage-slot{margin:6px 0 0}
+  html.mc-console .mch .mc-part{width:100%;display:flex;flex-direction:column}
+  html.mc-console .mch .mc-part-btn{width:100%;justify-content:flex-start;height:44px}
+  html.mc-console .mch .mc-part-menu{position:static;left:auto;right:auto;min-width:0;padding:4px 0 0;border:0!important;background:none!important;box-shadow:none!important}
+}
+/* ---------- Barre de lecture repliée (30/11) : fine bande titre + lecture -- */
+html.mc-console .cs-b-replier{flex:none}
+.cs-barre.cs-barre-mini{padding:6px 14px;gap:10px;flex-wrap:nowrap!important}
+.cs-barre.cs-barre-mini .cs-barre-img,.cs-barre.cs-barre-mini .cs-barre-sous,.cs-barre.cs-barre-mini .cs-barre-temps,
+.cs-barre.cs-barre-mini .cs-b-vit,.cs-barre.cs-barre-mini .cs-b-liste,.cs-barre.cs-barre-mini .cs-b-prec,
+.cs-barre.cs-barre-mini .cs-b-moins,.cs-barre.cs-barre-mini .cs-b-plus,.cs-barre.cs-barre-mini .cs-b-suiv{display:none!important}
+.cs-barre.cs-barre-mini .cs-barre-txt{flex:1;min-width:0}
+.cs-barre.cs-barre-mini .cs-barre-cmd{order:-1}
+html.cs-avec-barre.cs-barre-reduite body{padding-bottom:56px!important}
+html.cs-avec-barre.cs-barre-reduite .mc-toast{bottom:66px}
+html.cs-barre-reduite .cs-video{bottom:56px}
+/* ---------- Fiche fusionnée (fiche + critique, pilote du 30/11/2026) ------ */
+html.mc-console .mc-onglets{top:62px;background:var(--cs-panneau)!important;border:1.5px solid var(--cs-trait)!important;
+  box-shadow:0 3px 0 var(--cs-trait);border-radius:10px!important;padding:6px!important}
+html.mc-console .mc-onglets a{font:700 12px/1 var(--cs-mono)!important;text-transform:uppercase;letter-spacing:.05em;
+  color:var(--cs-encre)!important;padding:10px 14px!important;border-radius:7px!important}
+html.mc-console .mc-onglets a:hover{background:var(--cs-touche)!important}
+html.mc-console .mc-onglets a.actif{background:var(--cs-noir)!important;color:#f3f1ec!important}
+html.mc-console .mc-critique h2 .mc-crit-num{font:700 12px var(--cs-mono);letter-spacing:.04em;color:var(--mc-text-3)}
+html.mc-console .mc-crit-ecoute .ep-btn{background:var(--cs-touche)!important;color:var(--cs-encre)!important;border:1.5px solid var(--cs-trait)!important;
+  box-shadow:0 2px 0 var(--cs-trait);font:700 12px var(--cs-mono)!important;text-transform:uppercase}
+html.mc-console .mc-critique .trait-list li{background:var(--cs-touche)!important;border:1px solid var(--mc-line)!important}
+html.mc-console .mc-critique .highlight-box{background:var(--cs-ecran)!important;border:0!important;border-radius:10px}
+html.mc-console .mc-critique .highlight-box p{color:#f3f1ec!important;font-style:normal}
+html.mc-console .mc-crit-nav .btn{background:var(--cs-touche)!important;color:var(--cs-encre)!important;border:1.5px solid var(--cs-trait)!important}
+html.mc-console details.mc-officielle summary{font:700 12px var(--cs-mono);text-transform:uppercase;letter-spacing:.04em;color:var(--mc-text-2)}
+@media (max-width:760px){html.mc-console .mc-onglets{top:58px}}
+html.mc-console .mc-critique p{margin:0 0 12px!important}html.mc-console .mc-critique .trait-list li p,html.mc-console .mc-critique .highlight-box p{margin:4px 0 0!important}
+html.mc-console .mc-crit-ecoute .mc-ec{flex-wrap:wrap!important;max-width:100%;gap:8px}html.mc-console .mc-crit-ecoute{min-width:0}
+html.mc-console .mc-crit-ecoute .mc-ec{margin:0!important}
+/* Vidéo masquée (01/12) : invisible et en pause ; « Vidéo » dans la barre la rétablit. */
+.cs-video.cs-masquee{visibility:hidden!important;pointer-events:none!important}
+html.mc-console .cs-b-video{flex:none;font:700 11px var(--cs-mono);text-transform:uppercase;padding:0 10px}
+.cs-barre.cs-barre-mini .cs-b-video:not([hidden]){display:inline-flex!important}
+.cs-b-video[hidden]{display:none!important}
+html.mc-console .ep-aussi{font:600 11px/1.5 var(--cs-mono)!important;color:var(--mc-text-3)!important;text-transform:none}html.mc-console .ep-aussi a{color:var(--cs-orange-txt)!important}
+html.mc-console .ep-list li{flex-wrap:wrap!important}html.mc-console .ep-list li .ep-aussi{flex:1 0 100%!important;order:9;margin-top:4px}
+
+/* Téléphone étroit (02/12/2026) : le bouton menu ☰ sortait de l'écran (419 px
+   pour 375). Tout reste visible, la loupe comprise (demande de l'utilisateur :
+   la recherche est TOUJOURS visible sur mobile) : on resserre, on ne masque pas. */
+html.mc-console .mch-lang{min-width:75px}
+@media (max-width:430px){
+  html.mc-console .mch-in{padding:0 12px;gap:6px}
+  html.mc-console .mch-actions{gap:5px}
+  html.mc-console .mch-logo{gap:6px}
+  html.mc-console .mch-logo span{font-size:14px}
+  html.mc-console .mch-maj{font-size:10px}
+  html.mc-console .mch-lang{min-width:0}
+  html.mc-console .mch-lang-btn{padding:0 7px;gap:5px}
+  html.mc-console .mch-lang-btn>span[aria-hidden]{display:none}
+}
+@media (max-width:370px){html.mc-console .mch-lang-nom{display:none!important}}
+@media (max-width:350px){html.mc-console .mch-maj,html.mc-console .mch-logo span{display:none}}
+/* Invitation « app » au-dessus de la barre de lecture (03/12/2026). */
+html.cs-avec-barre .mc-app-invite{bottom:96px}
+html.cs-avec-barre.cs-barre-reduite .mc-app-invite{bottom:66px}
+@media (max-width:760px){html.cs-avec-barre .mc-app-invite{bottom:136px}}
+@media (max-width:760px){html.cs-avec-barre.cs-barre-reduite .mc-app-invite{bottom:66px}}
+html.mc-console .mc-app-invite{background:var(--cs-panneau);border:2px solid var(--cs-encre);box-shadow:var(--cs-relief)}
+html.mc-console .mc-app-oui{background:var(--cs-orange,#ff5a1f);border-color:var(--cs-orange,#ff5a1f);color:#fff}
+/* ---------- App mobile, étape 2 (03/12/2026, skill mediacritic-mobile) ---------- */
+/* Écran de lecture plein format (barre.js). */
+html.cs-ecran-ouvert body{overflow:hidden}
+.cs-ecran{position:fixed;inset:0;z-index:700;display:flex;flex-direction:column;background:var(--cs-panneau);color:var(--cs-encre);
+  font:500 14px/1.35 var(--mc-font);overflow-y:auto;overscroll-behavior:contain;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+.cs-ecran[hidden]{display:none}
+.cs-e-haut{display:flex;align-items:center;gap:10px;padding:10px 16px;flex:none}
+.cs-e-etiq{flex:1;text-align:center;font:700 11px var(--cs-mono);text-transform:uppercase;letter-spacing:.08em;color:var(--mc-text-2)}
+.cs-e-liste{font:700 11px var(--cs-mono);text-transform:uppercase;color:var(--cs-encre)!important;text-decoration:none;padding:10px 12px;
+  border-radius:8px;background:var(--cs-touche)}
+.cs-e-corps{width:100%;max-width:520px;margin:0 auto;padding:4px 20px 24px;display:flex;flex-direction:column;gap:16px;box-sizing:border-box}
+.cs-e-media{display:flex;justify-content:center}
+.cs-e-img{width:min(64vw,300px);aspect-ratio:1;object-fit:cover;border-radius:12px;box-shadow:0 0 0 2px var(--cs-encre),0 12px 30px rgba(0,0,0,.25)}
+.cs-e-img[hidden]{display:none}
+.cs-e-place{display:none;width:100%;min-height:236px}
+.cs-e-avec-video .cs-e-img{display:none}
+.cs-e-avec-video .cs-e-place{display:block}
+.cs-e-titre{margin:0;font:800 20px/1.25 var(--mc-font);letter-spacing:-.01em;color:var(--cs-encre)}
+.cs-e-sous{display:inline-block;margin-top:6px;font:700 11px var(--cs-mono);text-transform:uppercase;letter-spacing:.06em;
+  color:var(--mc-text-2)!important;text-decoration:none}
+a.cs-e-sous[href]:hover{text-decoration:underline}
+.cs-e-crit{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;padding:12px 14px;border-radius:10px;background:var(--cs-ecran);
+  color:#f3f1ec!important;text-decoration:none}
+.cs-e-crit[hidden]{display:none}
+.cs-e-crit-t{font:700 10px var(--cs-mono);text-transform:uppercase;letter-spacing:.08em;color:#cfcbc2}
+.cs-e-note{font:900 18px Doto,monospace;color:var(--cs-led)}
+.cs-e-verdict{flex:1 0 100%;font-size:13px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.cs-e-crit-lien{font:700 11px var(--cs-mono);text-transform:uppercase;color:var(--cs-led)}
+.cs-e-temps{display:flex;align-items:center;gap:10px;background:var(--cs-ecran);border-radius:8px;padding:8px 12px;box-shadow:inset 0 2px 6px rgba(0,0,0,.6)}
+.cs-e-cmd{display:flex;justify-content:center;align-items:center;gap:10px}
+.cs-ecran button{border:0;cursor:pointer;border-radius:10px;background:var(--cs-touche);color:var(--cs-encre);font:700 13px var(--cs-mono);
+  box-shadow:inset 0 1px 0 #fff,0 3px 0 #a9a49a;min-height:44px;min-width:48px;padding:0 12px}
+.cs-ecran button:active{transform:translateY(2px);box-shadow:0 1px 0 #a9a49a}
+.cs-ecran button:focus-visible,.cs-ecran a:focus-visible,.cs-ecran input:focus-visible{outline:3px solid var(--cs-orange);outline-offset:2px}
+.cs-ecran .cs-e-play{width:68px;height:68px;border-radius:50%;font-size:22px;background:var(--cs-orange);color:#121212;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 4px 0 #a8330a}
+.cs-e-opt{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
+.cs-ecran .cs-e-opt button[hidden]{display:none}
+.cs-ecran .cs-e-opt button.cs-actif{background:var(--cs-noir);color:#f3f1ec;box-shadow:none}
+.cs-e-file{border-top:1.5px solid var(--cs-trait);padding-top:12px}
+.cs-e-file-t{margin:0 0 8px;font:700 11px var(--cs-mono);text-transform:uppercase;letter-spacing:.06em;color:var(--mc-text-2)}
+.cs-e-file-l{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.cs-ecran .cs-e-el{width:100%;text-align:left;display:flex;flex-direction:column;align-items:flex-start;gap:3px;padding:10px 12px;
+  font:600 14px/1.3 var(--mc-font);box-shadow:none;border:1px solid var(--mc-line)}
+.cs-e-el-t{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.cs-e-el-s{font:700 10px var(--cs-mono);text-transform:uppercase;color:var(--mc-text-3)}
+.cs-e-vide{font-size:13px;color:var(--mc-text-2)}
+/* Le lecteur YouTube officiel se pose dans l'écran, au-dessus de lui : toujours visible. */
+.cs-video.cs-dans-ecran{z-index:702;right:auto!important;bottom:auto!important}
+.cs-video.cs-dans-ecran .cs-video-cadre{aspect-ratio:16/9;height:auto;min-height:200px}
+.cs-barre-img,.cs-barre-titre{cursor:pointer}
+html.mc-console .cs-b-agrandir{flex:none;font-size:16px}
+.cs-barre.cs-barre-mini .cs-b-agrandir{display:none!important}
+@media (max-width:760px){html:not(.mc-app) .cs-barre .cs-b-agrandir{display:none}}
+
+/* Navigation du bas : app installée seulement (html.mc-app). */
+:root{--mc-nav-h:calc(58px + env(safe-area-inset-bottom))}
+.mc-app-nav{display:none}
+html.mc-app .mc-app-nav{position:fixed;left:0;right:0;bottom:0;z-index:64;display:flex;height:var(--mc-nav-h);
+  padding-bottom:env(safe-area-inset-bottom);box-sizing:border-box;background:var(--cs-panneau);border-top:2px solid var(--cs-trait)}
+.mc-app-nav a{position:relative;flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;
+  text-decoration:none;color:var(--mc-text-2)!important;font:700 10px var(--cs-mono);text-transform:uppercase;letter-spacing:.05em}
+.mc-app-nav a[aria-current="page"]{color:var(--cs-encre)!important}
+.mc-app-nav a[aria-current="page"] svg{color:var(--cs-orange)}
+.mc-app-nav a:focus-visible{outline:3px solid var(--cs-orange);outline-offset:-3px}
+.mc-app-nav svg{width:22px;height:22px}
+.mc-app-nav-n{position:absolute;top:6px;left:calc(50% + 6px);min-width:16px;padding:1px 4px;border-radius:8px;box-sizing:border-box;
+  background:var(--cs-orange);color:#121212;font:800 10px/14px var(--cs-mono);text-align:center}
+.mc-app-nav-n[hidden]{display:none}
+html.mc-app body{padding-bottom:var(--mc-nav-h)!important}
+html.mc-app .cs-barre{bottom:var(--mc-nav-h)}
+html.mc-app .cs-barre .cs-b-liste{display:none}
+html.mc-app.cs-avec-barre body{padding-bottom:calc(var(--mc-nav-h) + 84px)!important}
+html.mc-app .cs-video{bottom:calc(var(--mc-nav-h) + 84px)}
+html.mc-app .mc-toast{bottom:calc(var(--mc-nav-h) + 16px)}
+html.mc-app.cs-avec-barre .mc-toast{bottom:calc(var(--mc-nav-h) + 96px)}
+@media (max-width:760px){
+  html.mc-app.cs-avec-barre body{padding-bottom:calc(var(--mc-nav-h) + 124px)!important}
+  html.mc-app .cs-video{bottom:calc(var(--mc-nav-h) + 124px)}
+  html.mc-app.cs-avec-barre .mc-toast{bottom:calc(var(--mc-nav-h) + 136px)}
+}
+html.mc-app.cs-avec-barre.cs-barre-reduite body{padding-bottom:calc(var(--mc-nav-h) + 56px)!important}
+html.mc-app.cs-barre-reduite .cs-video{bottom:calc(var(--mc-nav-h) + 56px)}
+html.mc-app.cs-avec-barre.cs-barre-reduite .mc-toast{bottom:calc(var(--mc-nav-h) + 66px)}
+
+/* Sans réseau (app mobile, étape 3, 03/12/2026) : bandeau sous l'en-tête. */
+.mc-hl-bandeau{position:fixed;left:12px;right:12px;top:calc(64px + env(safe-area-inset-top));z-index:520;max-width:560px;margin:0 auto;
+  padding:10px 14px;border-radius:10px;background:var(--cs-noir);color:#f3f1ec;font:600 13px/1.4 var(--mc-font);
+  box-shadow:0 8px 24px rgba(0,0,0,.3)}
+/* Vignettes en attente (03/12/2026) : fond neutre, puis léger fondu. */
+html.mc-console img.cs-vign{background-color:var(--cs-touche)}
+html.mc-console img.cs-vu{animation:cs-fondu .3s ease-out}
+@keyframes cs-fondu{from{opacity:.25}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){html.mc-console img.cs-vu{animation:none}}
+/* Gestes au pouce (05/12/2026, app installée) : pastille de retour / suivant
+   et lien « Podcast suivant » en bas de fiche. */
+.mc-geste{position:fixed;top:45%;z-index:690;max-width:70vw;padding:10px 14px;border-radius:999px;pointer-events:none;
+  background:var(--cs-panneau,#f1ede4);color:var(--cs-encre,#141414);border:2px solid var(--cs-encre,#141414);
+  font:700 14px var(--cs-mono);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;opacity:0;transition:opacity .12s}
+.mc-geste-g{left:10px}
+.mc-geste-d{right:10px}
+.mc-geste-pret{background:var(--cs-orange,#ff5a1f);border-color:var(--cs-orange,#ff5a1f);color:#fff}
+.mc-suite-lien{display:flex;flex-direction:column;gap:2px;margin:24px 16px;padding:14px 16px;border-radius:12px;text-decoration:none!important;
+  background:var(--cs-panneau,#f1ede4);color:var(--cs-encre,#141414)!important;border:2px solid var(--cs-encre,#141414)}
+.mc-suite-eyebrow{font:600 12px var(--cs-mono);opacity:.7}
+.mc-suite-titre{font:800 16px var(--cs-mono)}
+@media (prefers-reduced-motion:reduce){.mc-geste{transition:none}}
+/* La page suit le pouce (05/12/2026), puis glisse hors de l'écran ou revient
+   en place ; à l'arrivée, la nouvelle page apparaît en fondu (app installée). */
+html.mc-glisse body>:not(.mc-app-nav):not(.cs-barre):not(.cs-video):not(.mc-geste):not(.cs-ecran):not(.mc-toast):not(script):not(style){transform:translate3d(var(--mc-dx,0px),0,0)}
+html.mc-glisse-fin body>:not(.mc-app-nav):not(.cs-barre):not(.cs-video):not(.mc-geste):not(.cs-ecran):not(.mc-toast):not(script):not(style){transition:transform .18s ease-out}
+@media (display-mode:standalone){
+  @view-transition{navigation:auto}
+  ::view-transition-group(root){animation-duration:.2s}
+}
+@media (prefers-reduced-motion:reduce){html.mc-glisse-fin body>*{transition:none!important}}
+/* En-tête : « ▶ L'émission » et « ▶ Notre critique » côte à côte (05/12/2026). */
+.cs-lire-tetes{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.cs-lire-tetes .cs-lire-tete{margin:0!important}
+.cs-lire-tetes .cs-lire-tete[data-mc-notre]{background:var(--cs-ecran)!important;color:var(--cs-led)!important}
+/* Suivre et Nouveautés (étape 4a, 05/12/2026). */
+.mc-suivre{height:44px;padding:0 16px;border-radius:10px;cursor:pointer;font:700 13px var(--cs-mono);text-transform:uppercase;letter-spacing:.04em;
+  background:var(--cs-touche);color:var(--cs-encre);border:2px solid var(--cs-encre)}
+.mc-suivre[aria-pressed="true"]{background:var(--cs-encre);color:var(--cs-panneau)}
+.mc-suivre:focus-visible,.mc-nv-b:focus-visible,.mc-suivis-btn:focus-visible{outline:3px solid var(--cs-orange);outline-offset:2px}
+.mc-nv{margin:16px auto;max-width:760px;padding:14px 16px;border-radius:14px;background:var(--cs-panneau);color:var(--cs-encre);box-shadow:var(--cs-relief)}
+.mc-suivis .mc-nv{margin:12px 0;box-shadow:none;padding:0;background:none}
+.mc-nv-tete{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.mc-nv-h{font:800 15px var(--cs-mono);text-transform:uppercase;letter-spacing:.04em;margin:0 0 8px}
+.mc-nv-tout{font:700 13px var(--cs-mono);color:var(--cs-orange-txt)!important}
+.mc-nv-liste{list-style:none;margin:0;padding:0}
+.mc-nv-l{display:flex;align-items:center;gap:10px;padding:8px 0;border-top:1px solid rgba(0,0,0,.08)}
+.mc-nv-l:first-child{border-top:0}
+.mc-nv-img{width:48px;height:48px;border-radius:8px;object-fit:cover;flex:none;background:var(--cs-touche)}
+.mc-nv-txt{flex:1;min-width:0}
+.mc-nv-em{font:700 12px var(--cs-mono);color:var(--cs-orange-txt)!important;text-decoration:none}
+.mc-nv-ti{margin:2px 0 0;font-weight:700;font-size:14px;line-height:1.3;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.mc-nv-q{margin:2px 0 0;font:12px var(--cs-mono);opacity:.7}
+.mc-nv-b{flex:none;width:40px;height:40px;border-radius:10px;border:0;cursor:pointer;background:var(--cs-touche);color:var(--cs-encre);font:700 16px var(--cs-mono)}
+.mc-nv-lire{background:var(--cs-orange);color:#fff}
+.mc-nv-vu{opacity:.6}
+.mc-suivis{margin:16px 0}
+.mc-suivis-vide,.mc-suivis-att{opacity:.8;margin:6px 0}
+.mc-suivis-btn{margin-top:8px;padding:8px 12px;border-radius:8px;border:2px solid var(--cs-encre);background:transparent;color:var(--cs-encre);font:700 12px var(--cs-mono);cursor:pointer}
+.mc-suivis-gerer summary{cursor:pointer;font:700 13px var(--cs-mono);margin:8px 0}
+.mc-suivis-liste{list-style:none;margin:0;padding:0}
+.mc-suivis-liste li{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;padding:8px 0;border-top:1px solid rgba(0,0,0,.08)}
+.mc-suivis-nom{flex:1 1 100%;font-weight:700}
+.mc-suivis-auto{font-size:13px}
+.mc-suivis-liste .mc-suivis-btn{margin:0}
+.mc-app-nav-neuf{position:absolute;top:6px;left:calc(50% - 18px);width:9px;height:9px;border-radius:50%;background:var(--cs-orange)}
+@media (max-width:760px){.mc-nv{margin:12px 16px;padding:12px}.mc-nv-h{font-size:13px}}
+@media (max-width:480px){.mc-nv-l{gap:8px}.mc-nv-img{width:44px;height:44px}.mc-nv-b{width:36px;height:36px}.mc-nv .mc-nv-vu{display:none}.mc-suivis .mc-nv-vu{display:inline-block}}
+/* ▶ de notre critique déjà dans l'en-tête (« ▶ Notre critique ») : pas de doublon (05/12/2026). */
+html.mc-console .mc-ec-play.cs-doublon{display:none!important}
+/* La critique comme boussole (étape 4d, 05/12/2026) : assets/boussole.js. */
+.mc-bou-suivre{width:auto!important;padding:0 10px;font-size:12px!important}
+.mc-bou-pq{font-weight:600!important;font-size:13px!important}
+.mc-bou-note{margin:8px 0 0;font:11px var(--cs-mono);opacity:.65}
+.mc-bou-zone .mc-nv{margin:12px 0}
+.mc-red{margin:16px 0;padding:14px 16px;border-radius:14px;background:var(--cs-panneau);color:var(--cs-encre);box-shadow:var(--cs-relief)}
+.mc-red-h{font:800 15px var(--cs-mono);text-transform:uppercase;letter-spacing:.04em;margin:0 0 6px}
+.mc-red-intro{margin:0 0 8px;font-size:13px;opacity:.8}
+.mc-red-l{list-style:none;margin:0;padding:0}
+.mc-red-i{display:flex;align-items:center;gap:10px;padding:10px 0;border-top:1px solid rgba(0,0,0,.08)}
+.mc-red-i:first-child{border-top:0}
+.mc-red-txt{flex:1;min-width:0}
+.mc-red-txt p{margin:0}
+.mc-red-t{font-weight:800;font-size:15px}
+.mc-red-d{font-size:13px;opacity:.8;margin-top:2px!important}
+.mc-red-n{font:12px var(--cs-mono);opacity:.65;margin-top:2px!important}
+.mc-red-b{margin:0!important;flex:none}
+@media (max-width:480px){.mc-bou .mc-nv-vu{display:inline-block}.mc-bou-suivre{padding:0 8px}}
