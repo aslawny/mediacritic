@@ -31,12 +31,20 @@
     {
       "titre": "Le regard de la Méduse",
       "date": "2022-12-23",
+      "noms": [
+        "Marius Sort",
+        "Céline Fonteneau"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/103807.mp3?origin=rss",
       "duree": 322
     },
     {
       "titre": "Le feu de Prométhée",
       "date": "2022-12-16",
+      "noms": [
+        "Ronan Coquelin Lion",
+        "Céline Fonteneau"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/91051.mp3?origin=rss",
       "duree": 396
     },
@@ -49,6 +57,11 @@
     {
       "titre": "La colère d'Athéna",
       "date": "2022-12-02",
+      "noms": [
+        "Céline Fonteneau",
+        "Voix Athéna",
+        "Marine Vellet"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/87274.mp3?origin=rss",
       "duree": 389
     },
@@ -86,5 +99,61 @@
         "texte": "Histoires géniales, j’ai découvert grâce à des amis, il y a de l’humour, et moi qui adore la mythologie grecque j’ai comme même appris de nouvelles choses, je conseille à tous ! Par contre, ce serait trop bien qu’il y ait d’autres épisodes…"
       }
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Le regard de la Méduse",
+      "d": "2022-12-23",
+      "n": [
+        "Marius Sort"
+      ]
+    },
+    {
+      "t": "Le feu de Prométhée",
+      "d": "2022-12-16",
+      "n": [
+        "Ronan Coquelin Lion"
+      ]
+    },
+    {
+      "t": "La colère d'Athéna",
+      "d": "2022-12-02",
+      "n": [
+        "Voix Athéna",
+        "Marine Vellet"
+      ]
+    },
+    {
+      "t": "Les menottes de Sisyphe",
+      "d": "2022-11-18",
+      "n": [
+        "Universal Production Music"
+      ]
+    },
+    {
+      "t": "La peau de boeuf de Didon",
+      "d": "2022-11-11",
+      "n": [
+        "Maeliss Hennetier"
+      ]
+    },
+    {
+      "t": "Le Labyrinthe de Minos",
+      "d": "2022-10-28",
+      "n": [
+        "Labyrinthe de Minos",
+        "Aimé des Dieux"
+      ]
+    },
+    {
+      "t": "Le sanglier d'Atalante",
+      "d": "2022-10-21",
+      "n": [
+        "Louis Bolla",
+        "Emile Benech",
+        "Voix Atalante",
+        "Lorraine Gregori"
+      ]
+    }
+  ]
 }

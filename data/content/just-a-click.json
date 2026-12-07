@@ -29,37 +29,55 @@
   "updatedAt": "2026-12-06",
   "episodes_recents": [
     {
+      "titre": "À dix, en bootstrap, ils ont construit un second SaaS en 4 mois, Steven Oziol",
+      "date": "2026-11-30",
+      "noms": [
+        "Steven Oziol"
+      ],
+      "audio": "https://sphinx.acast.com/p/open/s/67a716499c6f7f7f280da15b/e/6b0d94b940016c65373b2f50/media.mp3",
+      "duree": 4206
+    },
+    {
+      "titre": "30 millions d'euros en bootstrap : comment Pictarine a fait du produit son levier de croissance, Guillaume Mar",
+      "date": "2026-11-23",
+      "noms": [
+        "Guillaume Martin"
+      ],
+      "audio": "https://sphinx.acast.com/p/open/s/67a716499c6f7f7f280da15b/e/6b04a71b1543e1036019f742/media.mp3",
+      "duree": 3777
+    },
+    {
       "titre": "Avec l'IA, tout le monde peut créer un produit. Et après ? Mathieu Nebra",
       "date": "2026-11-16",
+      "noms": [
+        "Mathieu Nebra",
+        "Site du Zéro"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/67a716499c6f7f7f280da15b/e/6afb6b42889bfdd975545e3e/media.mp3",
       "duree": 3478
     },
     {
       "titre": "Quand l'IA écrit le code, que font les développeurs ? Adrien Maret",
       "date": "2026-11-09",
+      "noms": [
+        "Adrien Maret",
+        "Software Factory",
+        "Software Development Lifecycle"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/67a716499c6f7f7f280da15b/e/6af1ff57876cc2ea402bf682/media.mp3",
       "duree": 3186
     },
     {
-      "titre": "Faire adopter l'IA à 700 personnes : ce qui a débloqué les équipes de PayFit, Nicola Carli",
+      "titre": "Faire adopter l'IA à 700 personnes : ce qui a débloqué les équipes de Payfit, Nicola Carli",
       "date": "2026-11-02",
+      "noms": [
+        "Nicola Carli"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/67a716499c6f7f7f280da15b/e/6ae8fd9785d3a447626d0095/media.mp3",
       "duree": 3031
-    },
-    {
-      "titre": "Faire bouger la marge, pas juste livrer des features, Pierre-Olivier Calande",
-      "date": "2026-10-26",
-      "audio": "https://sphinx.acast.com/p/open/s/67a716499c6f7f7f280da15b/e/6adf6709dd08c5f770d818f5/media.mp3",
-      "duree": 3180
-    },
-    {
-      "titre": "1 million d’utilisateurs en solo : les secrets d’un builder indépendant, Quentin Ober",
-      "date": "2026-10-19",
-      "audio": "https://sphinx.acast.com/p/open/s/67a716499c6f7f7f280da15b/e/6ad66be1819a15003c7c1002/media.mp3",
-      "duree": 3254
     }
   ],
-  "derniere_activite": "2026-11-16",
+  "derniere_activite": "2026-11-30",
   "frequence_jours": 7,
   "avis_publics": {
     "source": "apple",
@@ -86,5 +104,424 @@
         "texte": "Dans un format vif et dynamique, Terry permet à des intervenants aux profils variés de partager leur expérience de manière très agréable. La variété des sujets abordés dans les épisodes donne un panorama intéressant, souvent bien au delà du product management.…"
       }
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "À dix, en bootstrap, ils ont construit un second SaaS en 4 mois, Steven Oziol",
+      "d": "2026-11-30",
+      "n": [
+        "Steven Oziol"
+      ]
+    },
+    {
+      "t": "30 millions d'euros en bootstrap : comment Pictarine a fait du produit son levier de croissance, Guillaume Mar",
+      "d": "2026-11-23",
+      "n": [
+        "Guillaume Mar",
+        "Guillaume Martin"
+      ]
+    },
+    {
+      "t": "Avec l'IA, tout le monde peut créer un produit. Et après ? Mathieu Nebra",
+      "d": "2026-11-16",
+      "n": [
+        "Mathieu Nebra",
+        "Site du Zéro"
+      ]
+    },
+    {
+      "t": "Quand l'IA écrit le code, que font les développeurs ? Adrien Maret",
+      "d": "2026-11-09",
+      "n": [
+        "Adrien Maret",
+        "Software Factory",
+        "Software Development Lifecycle"
+      ]
+    },
+    {
+      "t": "Faire adopter l'IA à 700 personnes : ce qui a débloqué les équipes de Payfit, Nicola Carli",
+      "d": "2026-11-02",
+      "n": [
+        "Nicola Carli"
+      ]
+    },
+    {
+      "t": "Faire bouger la marge, pas juste livrer des features, Pierre-Olivier Calande",
+      "d": "2026-10-26",
+      "n": [
+        "Pierre-Olivier Calande",
+        "Opportunity Solution Trees"
+      ]
+    },
+    {
+      "t": "1 million d’utilisateurs en solo : les secrets d’un builder indépendant, Quentin Ober",
+      "d": "2026-10-19",
+      "n": [
+        "Quentin Ober"
+      ]
+    },
+    {
+      "t": "Offrir son produit IA pour mieux le vendre, Selma Chauvin",
+      "d": "2026-10-12",
+      "n": [
+        "Selma Chauvin"
+      ]
+    },
+    {
+      "t": "Comment Youtrust (ex Yousign) a fait de l'IA la norme pour ses équipes produit, Christopher Parola",
+      "d": "2026-09-28",
+      "n": [
+        "Christopher Parola",
+        "Chief Product Officer de Youtrust",
+        "Avant Youtrust",
+        "Impact Day",
+        "Présentation de Christopher Parola"
+      ]
+    },
+    {
+      "t": "Pourquoi les product managers d'OpenAI ont arrêté les maquettes, Katia Gil Guzman",
+      "d": "2026-09-21",
+      "n": [
+        "Katia Gil Guzman",
+        "Developer Experience"
+      ]
+    },
+    {
+      "t": "Construire un produit AI-native : le playbook, les ratés et la réorganisation des équipes, Pauline Marol",
+      "d": "2026-09-14",
+      "n": [
+        "Pauline Marol",
+        "Présentation de Pauline"
+      ]
+    },
+    {
+      "t": "Décider sans avoir le P&L : pourquoi le produit n'appartient pas au CPO, François de Bodinat",
+      "d": "2026-09-07",
+      "n": [
+        "François de Bodinat",
+        "Dassault Systèmes",
+        "Amazon Advertising",
+        "Leading Product",
+        "Hard Trade-Offs"
+      ]
+    },
+    {
+      "t": "Le manager que vous venez de promouvoir n'a jamais appris à manager, Caroline Ramade",
+      "d": "2026-08-31",
+      "n": [
+        "Caroline Ramade",
+        "Mairie de Paris"
+      ]
+    },
+    {
+      "t": "Comment une PM ex-Algolia a construit son propre coach IA, Marie-Laure Thuret",
+      "d": "2026-07-22",
+      "n": [
+        "Marie-Laure Thuret",
+        "Tigo Labs",
+        "Product Leader",
+        "Mom Test",
+        "Opportunity Solution Trees"
+      ]
+    },
+    {
+      "t": "Ce qu'un PM a appris en livrant pour 7 millions d'abonnés, Pierre Verdu",
+      "d": "2026-07-20",
+      "n": [
+        "Pierre Verdu",
+        "Xavier Niel"
+      ]
+    },
+    {
+      "t": "Commerce agentique : combien parier sur un canal qui ne pèse encore rien, Anne-Claire Baschet",
+      "d": "2026-07-14",
+      "n": [
+        "Anne-Claire Baschet",
+        "Chief Data"
+      ]
+    },
+    {
+      "t": "Product marketing early stage : partez du terrain, pas du produit, Elena Souiller-Fedorenkova",
+      "d": "2026-06-29",
+      "n": [
+        "Elena Souiller-Fedorenkova",
+        "Chief Marketing Officer"
+      ]
+    },
+    {
+      "t": "Agents IA : pourquoi 80% de fiabilité ne suffira jamais, Patrick Joubert",
+      "d": "2026-06-25",
+      "n": [
+        "Patrick Joubert"
+      ]
+    },
+    {
+      "t": "État, industrie, finance : ce que les US exécutent pendant que l'Europe annonce, Alain Garnier",
+      "d": "2026-06-22",
+      "n": [
+        "Alain Garnier",
+        "French Tech"
+      ]
+    },
+    {
+      "t": "Une équipe produit qui shippe avec l'IA : ce que ça veut dire vraiment, Florian Bruniaux",
+      "d": "2026-06-15",
+      "n": [
+        "Florian Bruniaux",
+        "Méthode Aristote"
+      ]
+    },
+    {
+      "t": "Personal OS : ce qu'un product manager senior délègue à l'IA et ce qu'il refuse de lâcher, Lucas Cerdan",
+      "d": "2026-06-08",
+      "n": [
+        "Lucas Cerdan",
+        "Principal Product Manager",
+        "Product Conf"
+      ]
+    },
+    {
+      "t": "De 15 à 90 % de fiabilité sur vos agents IA grâce au context engineering, Claire Gouze",
+      "d": "2026-06-01",
+      "n": [
+        "Claire Gouze"
+      ]
+    },
+    {
+      "t": "Tokens, GPU, souveraineté : ce qu'il faut comprendre de l'IA pour bien décider, Jean-Philippe Fourès",
+      "d": "2026-05-25",
+      "n": [
+        "Jean-Philippe Fourès",
+        "Iguane Solutions",
+        "Big Data",
+        "Product Partners"
+      ]
+    },
+    {
+      "t": "Human-in-the-Loop : déployer de l'IA en production sans tout casser, Céline Delaugère",
+      "d": "2026-05-18",
+      "n": [
+        "Céline Delaugère",
+        "Retrouve Céline",
+        "Vision Before Technology"
+      ]
+    },
+    {
+      "t": "LLM as a judge : pourquoi l’évaluation par l’IA ne suffit pas, Laurent Zhang",
+      "d": "2026-05-11",
+      "n": [
+        "Laurent Zhang",
+        "Parcours de Laurent"
+      ]
+    },
+    {
+      "t": "6,5 milliards de téléchargements sans un euro de pub : l'histoire de VLC, Jean-Baptiste Kempf",
+      "d": "2026-05-04",
+      "n": [
+        "Jean-Baptiste Kempf",
+        "Media Player"
+      ]
+    },
+    {
+      "t": "AI Native PM : construire plus vite mais construire mieux, Benoit Terpereau",
+      "d": "2026-04-27",
+      "n": [
+        "Benoit Terpereau",
+        "Product Management",
+        "Benoît Terpereau",
+        "Product Manager",
+        "Little Paris"
+      ]
+    },
+    {
+      "t": "5 devs, 3 produits, 12 mois : le pari AI-native d'une startup en secteur réglementé, Hugo des Longchamps",
+      "d": "2026-04-20",
+      "n": [
+        "Hugo des Longchamps",
+        "Imposer Cursor",
+        "Apprendre Terraform"
+      ]
+    },
+    {
+      "t": "Gens de Confiance : construire un produit autour de la confiance sans la trahir, Olivier Brandicourt",
+      "d": "2026-04-13",
+      "n": [
+        "Gens de Confiance",
+        "Olivier Brandicourt"
+      ]
+    },
+    {
+      "t": "OpenClaw : construisez des agents IA qui tournent 24h/24, Gilles Barbier",
+      "d": "2026-04-06",
+      "n": [
+        "Gilles Barbier",
+        "Mac Mini"
+      ]
+    },
+    {
+      "t": "Comment devenir IA-first sans renier ses fondamentaux product, Simon Robic",
+      "d": "2026-03-30",
+      "n": [
+        "Simon Robic"
+      ]
+    },
+    {
+      "t": "Heetch : la boîte pirate qui défie les géants du VTC, Teddy Pellerin",
+      "d": "2026-03-25",
+      "n": [
+        "Teddy Pellerin",
+        "Présentation de Teddy"
+      ]
+    },
+    {
+      "t": "Spatial computing : 7 millions de lunettes vendues et des ROI x100 dans l'industrie, Soraya Jaber",
+      "d": "2026-03-16",
+      "n": [
+        "Soraya Jaber",
+        "Studio Meije",
+        "Apple Vision Pro",
+        "Meta Ray-Ban"
+      ]
+    },
+    {
+      "t": "Construire un SaaS rentable en solo dans la niche SEO, Amaury Duval",
+      "d": "2026-03-09",
+      "n": [
+        "Amaury Duval",
+        "Russel Brunson",
+        "Dotcom Secrets",
+        "Expert Secrets"
+      ]
+    },
+    {
+      "t": "Time-to-market ou souveraineté ? Comment bien choisir son fournisseur Cloud, Kévin Polizzi",
+      "d": "2026-03-02",
+      "n": [
+        "Kévin Polizzi",
+        "Unitel Group"
+      ]
+    },
+    {
+      "t": "La place du leadership produit à l'ère de l'IA générative, Nathalie Edlinger",
+      "d": "2026-02-23",
+      "n": [
+        "Nathalie Edlinger",
+        "Chief Product Officer",
+        "Présentation de Paladin"
+      ]
+    },
+    {
+      "t": "Réinventer l'industrie grâce à la technologie, Quentin Dubois",
+      "d": "2026-02-16",
+      "n": [
+        "Quentin Dubois",
+        "Blue Ocean",
+        "Présentation de Quentin"
+      ]
+    },
+    {
+      "t": "V1 en une semaine : l’IA vue par le cofondateur de Malt, Hugo Lassiège",
+      "d": "2026-02-09",
+      "n": [
+        "Hugo Lassiège"
+      ]
+    },
+    {
+      "t": "Bâtir un SaaS d'analytics B2B jusqu'à l'acquisition : de June à Amplitude, Enzo Avigo",
+      "d": "2026-02-02",
+      "n": [
+        "Enzo Avigo"
+      ]
+    },
+    {
+      "t": "Le développeur augmenté avec l'IA générative, Cédric Magne",
+      "d": "2026-01-26",
+      "n": [
+        "Cédric Magne"
+      ]
+    },
+    {
+      "t": "Créer des agents IA qui marchent grâce aux évaluations, François de Fitte",
+      "d": "2026-01-19",
+      "n": [
+        "François de Fitte",
+        "Francois de Fitte"
+      ]
+    },
+    {
+      "t": "ChatGPT Apps : comment toucher 800 millions d’utilisateurs, Hugues de Mezerac",
+      "d": "2026-01-12",
+      "n": [
+        "Hugues de Mezerac",
+        "App Store",
+        "Product Lead"
+      ]
+    },
+    {
+      "t": "Design éthique et IA : faut-il choisir son camp ? Amélie Poirier",
+      "d": "2026-01-05",
+      "n": [
+        "Amélie Poirier"
+      ]
+    },
+    {
+      "t": "Faire carrière dans le produit : de first PM à Chief Product Officer, Capucine Borghese",
+      "d": "2025-12-15",
+      "n": [
+        "Chief Product Officer",
+        "Capucine Borghese"
+      ]
+    },
+    {
+      "t": "Diviser par 4 le time-to-market grâce au Plateform Engineering, Hela Ben Farhat",
+      "d": "2025-12-08",
+      "n": [
+        "Plateform Engineering",
+        "Hela Ben Farhat"
+      ]
+    },
+    {
+      "t": "Comment vendre sa startup en Europe (sans lever 100 M€), Daniel Jarjoura",
+      "d": "2025-12-01",
+      "n": [
+        "Daniel Jarjoura"
+      ]
+    },
+    {
+      "t": "IA générative et Product Design : ce qui change vraiment, Gautier Zimmermann",
+      "d": "2025-11-24",
+      "n": [
+        "Product Design",
+        "Gautier Zimmermann",
+        "Product de Heloa",
+        "Design Journeys"
+      ]
+    },
+    {
+      "t": "IA générative : l’Europe peut-elle encore rattraper la Silicon Valley ? Carlos Diaz",
+      "d": "2025-11-19",
+      "n": [
+        "Silicon Valley",
+        "Carlos Diaz"
+      ]
+    },
+    {
+      "t": "L’IA générative va-t-elle tuer le métier de Product Manager ? Hugo Geissmann",
+      "d": "2025-11-12",
+      "n": [
+        "Product Manager",
+        "Hugo Geissmann",
+        "Product Conf",
+        "L'avenir du Product Manager",
+        "Product Builder"
+      ]
+    },
+    {
+      "t": "Comprendre l'infrastructure technique qui permet aux agents IA d'exister, Rémi Louf",
+      "d": "2025-11-03",
+      "n": [
+        "Rémi Louf"
+      ]
+    }
+  ]
 }

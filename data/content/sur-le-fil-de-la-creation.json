@@ -61,25 +61,29 @@
   "derniere_activite": "2024-01-31",
   "frequence_jours": 14,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-04",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mosthelpful",
+    "releve": "2026-12-07",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "antoinehldd",
+        "titre": "Bravo !",
+        "texte": "Un premier épisode passionnant avec Ioana Vautrin sur l’acte créatif dans le cadre des objets industriels, et sur l’équilibre entre contraintes, influences et instincts. Vivement les prochains numéros !"
+      },
+      {
+        "note": 5,
+        "auteur": "Colombe.R",
+        "titre": "Passionnant, à écouter absolument!",
+        "texte": "Passionnant. Le premier podcast que je trouve enfin sur ce sujet là, vraiment hâte d’entendre les prochains épisodes"
+      },
+      {
+        "note": 5,
+        "auteur": "MC-GLLOQ",
+        "titre": "Merci",
+        "texte": "La création et ses meandres…. Merci de vous attaquer à ces sujets toujours compliqués à comprendre!"
+      }
     ]
   }
 }

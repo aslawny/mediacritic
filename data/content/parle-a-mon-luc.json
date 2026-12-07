@@ -57,32 +57,129 @@
     {
       "titre": "Dog Man",
       "date": "2025-08-19",
+      "noms": [
+        "Grand Bleu",
+        "Dog Man"
+      ],
       "audio": "https://www.parleamonluc.fr/wp-content/uploads/2025/08/PAML11-DogMan.mp3"
     },
     {
       "titre": "Malavita / The Family",
       "date": "2023-10-22",
+      "noms": [
+        "Luc Besson",
+        "Robert de Niro",
+        "Michelle Pfeiffer",
+        "Tommy Lee Jones"
+      ],
       "audio": "https://www.parleamonluc.fr/wp-content/uploads/2023/10/10-Parle-a-Mon-Luc-_-Malavita.mp3"
     },
     {
       "titre": "Lucy",
       "date": "2021-06-09",
+      "noms": [
+        "Europa Corp",
+        "Scarlet Johansson"
+      ],
       "audio": "https://www.parleamonluc.fr/wp-content/uploads/2021/06/09-Parle-a-mon-Luc-episode-9-_-Lucy.mp3",
       "duree": 5882
     },
     {
       "titre": "Subway",
       "date": "2020-06-27",
+      "noms": [
+        "Luc Besson"
+      ],
       "audio": "https://www.parleamonluc.fr/wp-content/uploads/2020/12/08-Parle-a-mon-Luc-episode-8-_-Subway.mp3",
       "duree": 6836
     },
     {
       "titre": "Arthur 3 : La Guerre des Deux Mondes",
       "date": "2019-11-29",
+      "noms": [
+        "Retour du Roi"
+      ],
       "audio": "https://www.parleamonluc.fr/wp-content/uploads/2019/11/07-Parle-a-mon-Luc-episode-7-_-Arthur-3_-la-Guerre-des-Deux-Mondes.mp3",
       "duree": 6683
     }
   ],
   "derniere_activite": "2025-08-19",
-  "frequence_jours": 211
+  "frequence_jours": 211,
+  "passages": [
+    {
+      "t": "Dog Man",
+      "d": "2025-08-19",
+      "n": [
+        "Dog Man",
+        "Grand Bleu"
+      ]
+    },
+    {
+      "t": "Malavita / The Family",
+      "d": "2023-10-22",
+      "n": [
+        "Robert de Niro",
+        "Michelle Pfeiffer",
+        "Tommy Lee Jones"
+      ]
+    },
+    {
+      "t": "Lucy",
+      "d": "2021-06-09",
+      "n": [
+        "Europa Corp",
+        "Scarlet Johansson"
+      ]
+    },
+    {
+      "t": "Arthur 3 : La Guerre des Deux Mondes",
+      "d": "2019-11-29",
+      "n": [
+        "Guerre des Deux Mondes",
+        "Retour du Roi"
+      ]
+    },
+    {
+      "t": "Arthur et la Vengeance de Maltazard",
+      "d": "2019-06-14",
+      "n": [
+        "Vengeance de Maltazard",
+        "Shyamalan de Parle",
+        "Benjamin François"
+      ]
+    },
+    {
+      "t": "Arthur et les Minimoys",
+      "d": "2018-05-15",
+      "n": [
+        "After Hate",
+        "Super Ciné Battle",
+        "Benjamin François",
+        "Kwyxz Stéphane Bouley",
+        "Papa Daniel Andreyev"
+      ]
+    },
+    {
+      "t": "Valérian et la Cité des Mille Planètes",
+      "d": "2018-03-07",
+      "n": [
+        "Cité des Mille Planètes",
+        "After Hate",
+        "Super Ciné Battle",
+        "Benjamin François",
+        "Kwyxz Stéphane Bouley"
+      ]
+    },
+    {
+      "t": "Jeanne d’Arc / The Messenger",
+      "d": "2017-12-08",
+      "n": [
+        "Pascal Greggory",
+        "Columbia Pictures",
+        "After Hate",
+        "Super Ciné Battle",
+        "Benjamin François"
+      ]
+    }
+  ]
 }

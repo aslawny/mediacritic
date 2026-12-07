@@ -58,36 +58,486 @@
   },
   "episodes_recents": [
     {
+      "titre": "La nuit, ça se prépare : Premier investissement de l'ultra",
+      "date": "2026-12-01",
+      "noms": [
+        "Race Across America",
+        "Adrien Grouès",
+        "Isabelle Manteau",
+        "Race Across Paris",
+        "Au Brésil",
+        "Edwige Pitel"
+      ],
+      "audio": "https://sphinx.acast.com/p/open/s/675323d32dd88df1328d5b41/e/6b0ddf1a40016c65375f6c3e/media.mp3",
+      "duree": 3312
+    },
+    {
       "titre": "Musclez votre humilité : le cerveau face à l'ultra, avec Karine Dupouy",
       "date": "2026-11-24",
+      "noms": [
+        "Ultra Talk",
+        "Karine Dupouy",
+        "Race Across"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/675323d32dd88df1328d5b41/e/6b04d9cb794e824f6247d036/media.mp3",
       "duree": 3212
     },
     {
       "titre": "Le BENELUX à vélo !",
       "date": "2026-11-19",
+      "noms": [
+        "Ultra Talk",
+        "Arnaud Manzanini",
+        "Race Across Benelux",
+        "Collège Cardinal Mercier",
+        "Lion de Waterloo",
+        "Expérience Go’lum",
+        "Signal de Botrange"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/675323d32dd88df1328d5b41/e/6afd9404d2b094e3a8fa68d1/media.mp3",
       "duree": 2485
     },
     {
       "titre": "Nathalie Bailon : Il faut qu’une femme gagne au scratch pour qu’on parle d’elle !",
       "date": "2026-11-17",
+      "noms": [
+        "Nathalie Baillon",
+        "Race Across France",
+        "Cap Nord",
+        "Silk Road Mountain Race",
+        "Tour Divide"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/675323d32dd88df1328d5b41/e/6afc0ac23e117ebe64bafeaa/media.mp3",
       "duree": 3099
     },
     {
       "titre": "Nathalie Baillon : « Ils voulaient savoir si je n’étais pas une espionne. » EXTRAIT",
       "date": "2026-11-17",
+      "noms": [
+        "Cap Nord",
+        "Nathalie Baillon",
+        "Ultra Talk"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/675323d32dd88df1328d5b41/e/6afc0b4c8b6a3d4d2ed67165/media.mp3",
       "duree": 40
-    },
-    {
-      "titre": "ESPAGNE : Parole de finishers !",
-      "date": "2026-11-11",
-      "audio": "https://sphinx.acast.com/p/open/s/675323d32dd88df1328d5b41/e/6af251064639eb370f96a74e/media.mp3",
-      "duree": 1332
     }
   ],
-  "derniere_activite": "2026-11-24",
-  "frequence_jours": 2
+  "derniere_activite": "2026-12-01",
+  "frequence_jours": 2,
+  "passages": [
+    {
+      "t": "La nuit, ça se prépare : Premier investissement de l'ultra",
+      "d": "2026-12-01",
+      "n": [
+        "Race Across America",
+        "Adrien Grouès",
+        "Isabelle Manteau",
+        "Race Across Paris",
+        "Au Brésil"
+      ]
+    },
+    {
+      "t": "Musclez votre humilité : le cerveau face à l'ultra, avec Karine Dupouy",
+      "d": "2026-11-24",
+      "n": [
+        "Karine Dupouy",
+        "Race Across"
+      ]
+    },
+    {
+      "t": "Le BENELUX à vélo !",
+      "d": "2026-11-19",
+      "n": [
+        "Arnaud Manzanini",
+        "Race Across Benelux",
+        "Collège Cardinal Mercier",
+        "Lion de Waterloo",
+        "Expérience Go’lum"
+      ]
+    },
+    {
+      "t": "Nathalie Bailon : Il faut qu’une femme gagne au scratch pour qu’on parle d’elle !",
+      "d": "2026-11-17",
+      "n": [
+        "Nathalie Bailon",
+        "Nathalie Baillon",
+        "Race Across France",
+        "Cap Nord",
+        "Silk Road Mountain Race"
+      ]
+    },
+    {
+      "t": "Nathalie Baillon : « Ils voulaient savoir si je n’étais pas une espionne. » EXTRAIT",
+      "d": "2026-11-17",
+      "n": [
+        "Nathalie Baillon",
+        "Cap Nord"
+      ]
+    },
+    {
+      "t": "ESPAGNE : Parole de finishers !",
+      "d": "2026-11-11",
+      "n": [
+        "Race Across Spain",
+        "Palacio de Deportes de Santander",
+        "Aventure Hébergé"
+      ]
+    },
+    {
+      "t": "Félix D'URSEL : 22 ans : la voile, l’IA et la victoire",
+      "d": "2026-11-10",
+      "n": [
+        "Race Across Paris",
+        "Race Across Benelux",
+        "Race Across France",
+        "Race Across"
+      ]
+    },
+    {
+      "t": "Les Petios : 500 km entre potes, une aventure pour la vie !",
+      "d": "2026-11-06",
+      "n": [
+        "Santander Ultra Talk"
+      ]
+    },
+    {
+      "t": "Karine Dupouy : « J’arrête » : anatomie d’une décision en ultra-endurance !",
+      "d": "2026-10-27",
+      "n": [
+        "Karine Dupouy",
+        "Arnaud Manzanini"
+      ]
+    },
+    {
+      "t": "QUEBEC : Parole de finishers !",
+      "d": "2026-10-22",
+      "n": [
+        "Race Across Québec",
+        "Après la Race Across France"
+      ]
+    },
+    {
+      "t": "FRANÇOIS Loïc : la course de toutes les galères !",
+      "d": "2026-10-20",
+      "n": [
+        "Race Across Québec"
+      ]
+    },
+    {
+      "t": "Samuel MONGEAU-LACHANCE vainqueur de la Race Across Québec 2500 km !",
+      "d": "2026-10-16",
+      "n": [
+        "Race Across Québec"
+      ]
+    },
+    {
+      "t": "TELLIER Pierre : la révélation de la Race Across Québec 26 !",
+      "d": "2026-10-14",
+      "n": [
+        "Race Across Québec",
+        "Race Across",
+        "Race Across Series",
+        "Race Across France"
+      ]
+    },
+    {
+      "t": "RACE ACROSS SERIES 2027 - les nouveautés !",
+      "d": "2026-10-13",
+      "n": [
+        "Arnaud Manzanini",
+        "Race Across Series"
+      ]
+    },
+    {
+      "t": "Fanny Barbara : un poumon, 2 UTMB et une Diag !",
+      "d": "2026-10-06",
+      "n": [
+        "Fanny Barbara",
+        "Team Adaptive de Boris",
+        "Diagonale des Fous"
+      ]
+    },
+    {
+      "t": "CANICULE 2026 : on vous raconte tout, sans filtre !",
+      "d": "2026-10-02",
+      "n": [
+        "Race Across France",
+        "Arnaud Manzanini"
+      ]
+    },
+    {
+      "t": "FRANCE : Parole de Finisher ! 4/4",
+      "d": "2026-10-01",
+      "n": [
+        "Parole de Finisher",
+        "Race Across France"
+      ]
+    },
+    {
+      "t": "FRANCE : Parole de Finisher ! 3/4",
+      "d": "2026-09-30",
+      "n": [
+        "Parole de Finisher",
+        "Race Across France"
+      ]
+    },
+    {
+      "t": "FRANCE : Parole de Finisher ! 2/4",
+      "d": "2026-09-29",
+      "n": [
+        "Parole de Finisher",
+        "Race Across France"
+      ]
+    },
+    {
+      "t": "FRANCE : Parole de Finisher ! 1/4",
+      "d": "2026-09-28",
+      "n": [
+        "Parole de Finisher",
+        "Race Across France"
+      ]
+    },
+    {
+      "t": "Gabrielle : Physio et débutante assumée. De la clinique Physiovélo au 200 km de nuit.",
+      "d": "2026-09-27",
+      "n": [
+        "Après Guillaume"
+      ]
+    },
+    {
+      "t": "Karine Dupouy : Votre cerveau a toujours un coup d'avance !",
+      "d": "2026-09-22",
+      "n": [
+        "Karine Dupouy",
+        "Arnaud Manzanini",
+        "Race Across"
+      ]
+    },
+    {
+      "t": "Marie-Liesse et Julien : tout quitter et traverser l'Amérique ! @fastwontlast.cc",
+      "d": "2026-09-16",
+      "n": [
+        "Direction Ushuaïa",
+        "Great Divide"
+      ]
+    },
+    {
+      "t": "Physiovélo : quand toute une équipe se met à l’ultra",
+      "d": "2026-09-13",
+      "n": [
+        "Race Across Québec",
+        "Guillaume Coutu",
+        "Carl Fréchette"
+      ]
+    },
+    {
+      "t": "Québec : les secrets de ceux qui sont allés au bout !",
+      "d": "2026-09-12",
+      "n": [
+        "Samuel Mongeau"
+      ]
+    },
+    {
+      "t": "Chantal Vanasse : Ce que j'aime de l'ultra, c'est toute l'autorégulation.",
+      "d": "2026-08-21",
+      "n": [
+        "Chantal Vanasse",
+        "Race Across France"
+      ]
+    },
+    {
+      "t": "Laureline Ruiz-Zeghal : 2 ans de vélo, au départ du 500 km, Et après ?",
+      "d": "2026-08-21",
+      "n": [
+        "Laureline Ruiz-Zeghal"
+      ]
+    },
+    {
+      "t": "Danny Allard : Il n’avait jamais fait 200 km. Il s’attaque à 1000.",
+      "d": "2026-08-20",
+      "n": [
+        "Danny Allard",
+        "Race Across Québec"
+      ]
+    },
+    {
+      "t": "Benoît Simard : du cyclocross au 2 500 km, changer complètement de dimension",
+      "d": "2026-08-19",
+      "n": [
+        "Benoît Simard",
+        "Benoit Simard",
+        "Race Across"
+      ]
+    },
+    {
+      "t": "Carl Fréchette : peut-il réussir la passe de trois ?",
+      "d": "2026-08-18",
+      "n": [
+        "Carl Fréchette",
+        "Karl Frechette",
+        "Race Across Québec"
+      ]
+    },
+    {
+      "t": "Kathia Saillant : Une femme face à son plus grand défi !",
+      "d": "2026-08-17",
+      "n": [
+        "Kathia Saillant",
+        "Race Across Québec"
+      ]
+    },
+    {
+      "t": "Pierre Tellier : 2 500 km pour découvrir le Québec !",
+      "d": "2026-08-16",
+      "n": [
+        "Pierre Tellier",
+        "Race Across Québec"
+      ]
+    },
+    {
+      "t": "Lanthier Noah 19 ans, 2 500 km et un grand-père dans la tête",
+      "d": "2026-08-15",
+      "n": [
+        "Lanthier Noah",
+        "Race Across Quebec"
+      ]
+    },
+    {
+      "t": "Guillaume Coutu : De la maladie à la vision PHYSIOVÉLO !",
+      "d": "2026-08-13",
+      "n": [
+        "Guillaume Coutu",
+        "Derrière Physio Vélos"
+      ]
+    },
+    {
+      "t": "Montréal, la Gaspésie, la RAQ : Sacha, l'athlète hybride !",
+      "d": "2026-07-05",
+      "n": [
+        "Race Across Québec"
+      ]
+    },
+    {
+      "t": "Je suis parti à l'aventure , mécaniquement...!",
+      "d": "2026-07-04",
+      "n": [
+        "Race Across Quebec"
+      ]
+    },
+    {
+      "t": "Stéphane Lombard : du coma à la victoire sur Race Across France !",
+      "d": "2026-07-01",
+      "n": [
+        "Stéphane Lombard",
+        "Race Across France",
+        "Race Cross France",
+        "Rémy Hurdiel"
+      ]
+    },
+    {
+      "t": "3 vétérans partagent leurs secrets ! La « Dream Team » du 2500 km",
+      "d": "2026-06-26",
+      "n": [
+        "Dream Team",
+        "Race Across France",
+        "Race Across Series",
+        "Regre Sommeil"
+      ]
+    },
+    {
+      "t": "Un sanglier, deux maladies, et bientôt 60 ans : le retour d'Isabelle !",
+      "d": "2026-06-26",
+      "n": [
+        "Isabelle Manteau",
+        "Race Across France",
+        "Race Across Paris"
+      ]
+    },
+    {
+      "t": "2500 km sur une seule jambe : : le défi de Stéphane Bayer",
+      "d": "2026-06-25",
+      "n": [
+        "Stéphane Bayer",
+        "Race Across France",
+        "Team Human Ride de Boris",
+        "Jeux Paralympiques de Pékin"
+      ]
+    },
+    {
+      "t": "L'histoire de Min et sa peur de « passer pour un clown » !",
+      "d": "2026-06-25",
+      "n": [
+        "L'histoire de Min",
+        "Race Across Series"
+      ]
+    },
+    {
+      "t": "500 km, un bébé de 18 mois et une canicule : le défi d'Emeline",
+      "d": "2026-06-24",
+      "n": [
+        "Race Across Benelux"
+      ]
+    },
+    {
+      "t": "Les PAPAS roulent. 4 papas, 500 km et une leçon de transmission !",
+      "d": "2026-06-24",
+      "n": [
+        "Race Across Benelux",
+        "David Leferme"
+      ]
+    },
+    {
+      "t": "Ultra Couple en Belgique !",
+      "d": "2026-06-22",
+      "n": [
+        "Ultra Couple",
+        "Palais de Justice",
+        "Expédition Hébergé"
+      ]
+    },
+    {
+      "t": "Nutri Bay l'ultra commence dans l'assiette",
+      "d": "2026-06-22",
+      "n": [
+        "Nutri Bay",
+        "Palais de Justice",
+        "Jean-Charles de Nutribet",
+        "Race Cross Series",
+        "Gold Nutrition"
+      ]
+    },
+    {
+      "t": "Maghalie Rochette : Championne, entrepreneuse, créatrice !",
+      "d": "2026-06-05",
+      "n": [
+        "Maghalie Rochette",
+        "Maghalie Rochette Championne",
+        "Marianne Vos",
+        "Katerina Nash",
+        "Georgia Gould"
+      ]
+    },
+    {
+      "t": "Maghalie Rochette : \"Je suis pas juste une athlète\" EXTRAIT",
+      "d": "2026-06-05",
+      "n": [
+        "Maghalie Rochette",
+        "Luna Pro Team",
+        "Katerina Nash",
+        "Georgia Gould",
+        "Catherine Pendrel"
+      ]
+    },
+    {
+      "t": "La Trouée d’Arenberg plein centre après 800 km !",
+      "d": "2026-05-25",
+      "n": [
+        "Race Across Paris",
+        "Arnaud Manzanini",
+        "Race Across Series",
+        "Quatre Race Across France",
+        "Race Across France"
+      ]
+    }
+  ]
 }

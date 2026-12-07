@@ -54,34 +54,414 @@
     {
       "titre": "Un petit mot...",
       "date": "2024-07-16",
+      "noms": [
+        "Antonin Fajon"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/1931292.mp3?origin=rss",
       "duree": 197
     },
     {
       "titre": "Alors on danse ?",
       "date": "2024-07-09",
+      "noms": [
+        "Julien Tiberghien",
+        "Réalisation Laetitia Harper",
+        "Antonin Fajon"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/1931293.mp3?origin=rss",
       "duree": 1962
     },
     {
       "titre": "Voter - épisode 2",
       "date": "2024-07-02",
+      "noms": [
+        "Anne-Sarah Bouglé Moalic",
+        "Marche des Citoyennes",
+        "Anne Verjus",
+        "Pierre Rosanvallon",
+        "Yves Déloye",
+        "Olivier Ihl",
+        "Presses de Sciences Po",
+        "France Télévisions"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/1931295.mp3?origin=rss",
       "duree": 1723
     },
     {
       "titre": "Voter - épisode 1",
       "date": "2024-07-02",
+      "noms": [
+        "Anne-Sarah Bouglé Moalic",
+        "Marche des Citoyennes",
+        "Anne Verjus",
+        "Pierre Rosanvallon",
+        "Yves Déloye",
+        "Olivier Ihl",
+        "Presses de Sciences Po",
+        "France Télévisions"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/1931296.mp3?origin=rss",
       "duree": 1424
     },
     {
       "titre": "Porter secours",
       "date": "2024-06-14",
+      "noms": [
+        "Benoit Fromentin",
+        "Histoire du Secours",
+        "Faisait Comment Avant",
+        "France Télévisions",
+        "José Raharisson",
+        "Antonin Fajon"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/1931297.mp3?origin=rss",
       "duree": 1938
     }
   ],
   "derniere_activite": "2024-07-16",
-  "frequence_jours": 8
+  "frequence_jours": 8,
+  "passages": [
+    {
+      "t": "Alors on danse ?",
+      "d": "2024-07-09",
+      "n": [
+        "Julien Tiberghien",
+        "Réalisation Laetitia Harper"
+      ]
+    },
+    {
+      "t": "Voter - épisode 2",
+      "d": "2024-07-02",
+      "n": [
+        "Anne-Sarah Bouglé Moalic",
+        "Marche des Citoyennes",
+        "Anne Verjus",
+        "Pierre Rosanvallon",
+        "Yves Déloye"
+      ]
+    },
+    {
+      "t": "Voter - épisode 1",
+      "d": "2024-07-02",
+      "n": [
+        "Anne-Sarah Bouglé Moalic",
+        "Marche des Citoyennes",
+        "Anne Verjus",
+        "Pierre Rosanvallon",
+        "Yves Déloye"
+      ]
+    },
+    {
+      "t": "Porter secours",
+      "d": "2024-06-14",
+      "n": [
+        "Benoit Fromentin",
+        "Histoire du Secours",
+        "Faisait Comment Avant",
+        "José Raharisson"
+      ]
+    },
+    {
+      "t": "Voyager",
+      "d": "2024-06-11",
+      "n": [
+        "Rallier Londres",
+        "Gilles Montègre"
+      ]
+    },
+    {
+      "t": "REDIFFUSION - Les animaux de compagnie",
+      "d": "2024-05-28",
+      "n": [
+        "Eric Baratay",
+        "Laetitia Harper"
+      ]
+    },
+    {
+      "t": "Duel(s)",
+      "d": "2024-05-14",
+      "n": [
+        "Armée des Invalides",
+        "Hélène Boudou-Reuzé",
+        "José Raharison"
+      ]
+    },
+    {
+      "t": "REDIFFUSION - Les Jeux Olympiques antiques",
+      "d": "2024-05-08",
+      "n": [
+        "Jeux Olympiques",
+        "Jean-Manuel Roubineau",
+        "Milon de Crotone",
+        "Faisait Comment",
+        "Arnaud Pacary"
+      ]
+    },
+    {
+      "t": "L'éclairage public",
+      "d": "2024-04-30",
+      "n": [
+        "Adrien-Joseph de Valois"
+      ]
+    },
+    {
+      "t": "Les gardes du corps du Roi",
+      "d": "2024-04-16",
+      "n": [
+        "Ancien Régime",
+        "Julien Wilmart",
+        "Commandant Thomas Fressin"
+      ]
+    },
+    {
+      "t": "La gendarmerie",
+      "d": "2024-03-19",
+      "n": [
+        "Cent Ans",
+        "Ancien Régime",
+        "Benoît Haberbusch",
+        "Patrimoine des Gendarmes",
+        "Geste Édi"
+      ]
+    },
+    {
+      "t": "Notre pain quotidien - épisode 2",
+      "d": "2024-03-05",
+      "n": [
+        "Steven Kaplan",
+        "Laetitia Harper"
+      ]
+    },
+    {
+      "t": "Notre pain quotidien - épisode 1",
+      "d": "2024-02-27",
+      "n": [
+        "Grande Guerre",
+        "Political Economy",
+        "Martinus Nijhoff"
+      ]
+    },
+    {
+      "t": "Le potager",
+      "d": "2024-02-13",
+      "n": [
+        "Philippe Collignon",
+        "Eugen Ulmer",
+        "Charlie Nardozzi",
+        "Arnaud Pacary"
+      ]
+    },
+    {
+      "t": "Les déchets",
+      "d": "2024-01-30",
+      "n": [
+        "Champ Vallon",
+        "Nicolas Lyon-Caen",
+        "Raphaël Morera",
+        "Arnaud Pacary"
+      ]
+    },
+    {
+      "t": "L'accouchement",
+      "d": "2024-01-16",
+      "n": [
+        "Nathalie Sage Pranchère"
+      ]
+    },
+    {
+      "t": "Vivre sous l'Occupation - épisode 2",
+      "d": "2024-01-02",
+      "n": [
+        "Années Sombres",
+        "Fabrice Grenard",
+        "Jean-Pierre Azéma",
+        "Pierrick Grandouiller",
+        "Musique Originale"
+      ]
+    },
+    {
+      "t": "Vivre sous l'Occupation -la France bascule du côté obscur",
+      "d": "2023-12-26",
+      "n": [
+        "Fabrice Grenard",
+        "Jean-Pierre Azéma",
+        "Années Sombres"
+      ]
+    },
+    {
+      "t": "Gabelle, dîme ou péage : les impôts au Moyen-Âge",
+      "d": "2023-12-12",
+      "n": [
+        "Claude Gauvard",
+        "Moyen Âge",
+        "Passionnément Moyen-Âge",
+        "Editions Tallandier",
+        "Pierrick Grandouiller"
+      ]
+    },
+    {
+      "t": "Prendre l'avion",
+      "d": "2023-11-28",
+      "n": [
+        "Autorité de Régulation des Transports",
+        "Espace du Bourget",
+        "Julie Ulloa",
+        "Laurent Rabier"
+      ]
+    },
+    {
+      "t": "La grossesse",
+      "d": "2023-11-14",
+      "n": [
+        "Emmanuelle Berthiaud"
+      ]
+    },
+    {
+      "t": "La petite enfance - deuxième partie",
+      "d": "2023-10-31",
+      "n": [
+        "Marie-France Morel"
+      ]
+    },
+    {
+      "t": "La petite enfance - première partie",
+      "d": "2023-10-24",
+      "n": [
+        "Marie-France Morel"
+      ]
+    },
+    {
+      "t": "La nuit de noces",
+      "d": "2023-10-10",
+      "n": [
+        "Aïcha Limbada",
+        "Léon Blum"
+      ]
+    },
+    {
+      "t": "Les Jeux Olympiques antiques",
+      "d": "2023-09-26",
+      "n": [
+        "Jeux Olympiques",
+        "Paralympiques de Paris",
+        "Pierre de Coubertin",
+        "Jean-Manuel Roubineau",
+        "Milon de Crotone"
+      ]
+    },
+    {
+      "t": "La mode",
+      "d": "2023-09-12",
+      "n": [
+        "Laurent Cotta",
+        "Palais Galliera",
+        "Faisait Comment Avant",
+        "Arnaud Pacary",
+        "Thierry Mongelaz"
+      ]
+    },
+    {
+      "t": "Les forêts au Moyen-Âge, entre légendes et ressources vitales",
+      "d": "2023-06-28",
+      "n": [
+        "Lionel Germain",
+        "Actuel Moyen Âge",
+        "Sylvie Bépoix",
+        "Hervé Richard",
+        "Moyen Âge"
+      ]
+    },
+    {
+      "t": "Les animaux de compagnie",
+      "d": "2023-06-13",
+      "n": [
+        "Eric Baratay",
+        "Laetitia Harper"
+      ]
+    },
+    {
+      "t": "L'eau potable",
+      "d": "2023-05-16",
+      "n": [
+        "Manon des Sources",
+        "Bernard Barraqué",
+        "Laetitia Harper",
+        "Amérique du Nord"
+      ]
+    },
+    {
+      "t": "S'informer",
+      "d": "2023-05-02",
+      "n": [
+        "Hervé Brusini",
+        "Albert Londres",
+        "Laetitia Harper",
+        "Robert Darnton",
+        "Christian Delporte"
+      ]
+    },
+    {
+      "t": "Lutter contre le froid",
+      "d": "2023-04-18",
+      "n": [
+        "Olivier Jandot",
+        "Champ Vallon",
+        "Laetitia Harper"
+      ]
+    },
+    {
+      "t": "Les femmes sous l'Empire romain",
+      "d": "2023-03-21",
+      "n": [
+        "Virginie Girod",
+        "Faisait Comment Avant"
+      ]
+    },
+    {
+      "t": "La météo",
+      "d": "2023-03-07",
+      "n": [
+        "Faisait Comment Avant"
+      ]
+    },
+    {
+      "t": "Les menstruations",
+      "d": "2023-02-21",
+      "n": [
+        "Faisait Comment Avant"
+      ]
+    },
+    {
+      "t": "Le restaurant",
+      "d": "2023-02-07",
+      "n": [
+        "David Michon",
+        "Faisait Comment Avant"
+      ]
+    },
+    {
+      "t": "Prendre soin de soi au Moyen Âge",
+      "d": "2023-01-24",
+      "n": [
+        "Moyen Âge",
+        "Laurence Moulinier-Brogi",
+        "Faisait Comment Avant"
+      ]
+    },
+    {
+      "t": "Quelle heure est-il ?",
+      "d": "2023-01-10",
+      "n": [
+        "Yann Mambrini",
+        "Université Paris-Saclay"
+      ]
+    },
+    {
+      "t": "Bande-annonce",
+      "d": "2022-12-21",
+      "n": [
+        "Sébastien Thomas"
+      ]
+    }
+  ]
 }

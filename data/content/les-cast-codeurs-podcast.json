@@ -30,14 +30,63 @@
     {
       "titre": "LCC 345 - Rust in peace, Java ressuscite",
       "date": "2026-11-17",
+      "noms": [
+        "Structured Concurrency",
+        "News Langages",
+        "Codename One",
+        "Librairies Un"
+      ],
       "audio": "https://traffic.libsyn.com/secure/lescastcodeurs/LesCastCodeurs-Episode-345.mp3?dest-id=24859",
       "duree": 5399
     },
     {
       "titre": "LCC 344 - Feature flags - 2^n raisons de ne pas dormir la nuit",
       "date": "2026-10-20",
+      "noms": [
+        "Côté Java",
+        "News Langages Pour",
+        "Librairies Zazr",
+        "Jakarta Persistence",
+        "Spring Boot"
+      ],
       "audio": "https://traffic.libsyn.com/secure/lescastcodeurs/LesCastCodeurs-Episode-344.mp3?dest-id=24859",
       "duree": 4832
+    },
+    {
+      "titre": "LCC 343 - Trois IA, une seule prise électrique",
+      "date": "2026-09-14",
+      "noms": [
+        "Claude Fable",
+        "Claude Code",
+        "Google Cloud",
+        "News Langages Les Types",
+        "Algébriques de Données",
+        "Types Produits",
+        "Types Sommes",
+        "Sealed Interfaces"
+      ],
+      "audio": "https://traffic.libsyn.com/secure/lescastcodeurs/LesCastCodeurs-Episode-343.mp3?dest-id=24859",
+      "duree": 5782
+    },
+    {
+      "titre": "LCC 342 - Bun en Rust, TypeScript en Go",
+      "date": "2026-07-21",
+      "noms": [
+        "Claude Code",
+        "News Langages Est-ce"
+      ],
+      "audio": "https://traffic.libsyn.com/secure/lescastcodeurs/LesCastCodeurs-Episode-342.mp3?dest-id=24859",
+      "duree": 5579
+    },
+    {
+      "titre": "LCC 341 - Endives ou Chicorée ?",
+      "date": "2026-06-22",
+      "noms": [
+        "Claude Code",
+        "News Langages Les"
+      ],
+      "audio": "https://traffic.libsyn.com/secure/lescastcodeurs/LesCastCodeurs-Episode-341.mp3?dest-id=24859",
+      "duree": 4031
     }
   ],
   "derniere_activite": "2026-11-17",
@@ -66,5 +115,95 @@
         "texte": "Un super podcast très instructif… mais parfois énervant à écouter car il y a trop souvent des bruits de \"frottement\" sur le micro, plus que désagréable.…"
       }
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "LCC 345 - Rust in peace, Java ressuscite",
+      "d": "2026-11-17",
+      "n": [
+        "Structured Concurrency",
+        "News Langages",
+        "Codename One",
+        "Librairies Un"
+      ]
+    },
+    {
+      "t": "LCC 344 - Feature flags - 2^n raisons de ne pas dormir la nuit",
+      "d": "2026-10-20",
+      "n": [
+        "Côté Java",
+        "News Langages Pour",
+        "Librairies Zazr",
+        "Jakarta Persistence",
+        "Spring Boot"
+      ]
+    },
+    {
+      "t": "LCC 343 - Trois IA, une seule prise électrique",
+      "d": "2026-09-14",
+      "n": [
+        "Claude Fable",
+        "Google Cloud",
+        "News Langages Les Types",
+        "Algébriques de Données",
+        "Types Produits"
+      ]
+    },
+    {
+      "t": "LCC 342 - Bun en Rust, TypeScript en Go",
+      "d": "2026-07-21",
+      "n": [
+        "News Langages Est-ce"
+      ]
+    },
+    {
+      "t": "LCC 341 - Endives ou Chicorée ?",
+      "d": "2026-06-22",
+      "n": [
+        "News Langages Les"
+      ]
+    },
+    {
+      "t": "LCC 340 - Episode on l'voit on l'voit pas",
+      "d": "2026-05-12",
+      "n": [
+        "Ami Labs",
+        "World Models",
+        "News Langages Retour",
+        "Native Image"
+      ]
+    },
+    {
+      "t": "LCC 339 - Clotûre de Devoxx France 2026 par les cast codeurs",
+      "d": "2026-04-29",
+      "n": [
+        "Clotûre de Devoxx France",
+        "Devoxx France",
+        "Studio Devoxx",
+        "News Le",
+        "Soutenez Les Cast Codeurs"
+      ]
+    },
+    {
+      "t": "LCC 338 - Le soulèvement des bots de skills",
+      "d": "2026-03-20",
+      "n": [
+        "News Langages Bruno Borges",
+        "Pattern Matching",
+        "Brice Dutheil"
+      ]
+    },
+    {
+      "t": "LCC 337 - Datacenters Carrier Class dans l'espace",
+      "d": "2026-02-16",
+      "n": [
+        "Datacenters Carrier Class",
+        "Data Oriented Programming",
+        "News Langages Comment",
+        "Évolution Java",
+        "Implémenter Path"
+      ]
+    }
+  ],
+  "frequence_jours": 35
 }

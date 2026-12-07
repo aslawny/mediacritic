@@ -56,36 +56,467 @@
   },
   "episodes_recents": [
     {
-      "titre": "Philippe Caverivière - Guillaume Labbé - Camille",
-      "date": "2026-11-23",
-      "audio": "https://api.octopus.saooti.com/podcast/download/2715676.mp3?origin=rss",
-      "duree": 2969
+      "titre": "Rose - Gil Alma - Hélène Gateau LA SUITE",
+      "date": "2026-12-07",
+      "noms": [
+        "Gil Alma",
+        "Hélène Gateau"
+      ],
+      "audio": "https://api.octopus.saooti.com/podcast/download/2805968.mp3?origin=rss",
+      "duree": 3339
+    },
+    {
+      "titre": "Rose - Gil Alma - Hélène Gateau",
+      "date": "2026-12-07",
+      "noms": [
+        "Gil Alma",
+        "Hélène Gateau"
+      ],
+      "audio": "https://api.octopus.saooti.com/podcast/download/2715687.mp3?origin=rss",
+      "duree": 3062
+    },
+    {
+      "titre": "Redouane Bougheraba - Dominique Rocheteau - Linh",
+      "date": "2026-11-30",
+      "noms": [
+        "Redouane Bougheraba",
+        "Dominique Rocheteau"
+      ],
+      "audio": "https://api.octopus.saooti.com/podcast/download/2715685.mp3?origin=rss",
+      "duree": 2945
+    },
+    {
+      "titre": "Redouane Bougheraba - Dominique Rocheteau - Linh - LA SUITE",
+      "date": "2026-11-30",
+      "noms": [
+        "Redouane Bougheraba",
+        "Dominique Rocheteau"
+      ],
+      "audio": "https://api.octopus.saooti.com/podcast/download/2773765.mp3?origin=rss",
+      "duree": 3410
     },
     {
       "titre": "Philippe Caverivière - Guillaume Labbé - Camille LA SUITE",
       "date": "2026-11-23",
+      "noms": [
+        "Philippe Caverivière",
+        "Guillaume Labbé"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/2761343.mp3?origin=rss",
       "duree": 3430
-    },
-    {
-      "titre": "Soprano - Philippe Boxho - Pascale Arbillot",
-      "date": "2026-11-16",
-      "audio": "https://api.octopus.saooti.com/podcast/download/2715674.mp3?origin=rss",
-      "duree": 3183
-    },
-    {
-      "titre": "Soprano - Philippe Boxho - Pascale Arbillot LA SUITE",
-      "date": "2026-11-16",
-      "audio": "https://api.octopus.saooti.com/podcast/download/2761341.mp3?origin=rss",
-      "duree": 3216
-    },
-    {
-      "titre": "Patrick Sabatier - Marguerite - Jessé",
-      "date": "2026-11-09",
-      "audio": "https://api.octopus.saooti.com/podcast/download/2715672.mp3?origin=rss",
-      "duree": 3100
     }
   ],
-  "derniere_activite": "2026-11-23",
-  "frequence_jours": 0
+  "derniere_activite": "2026-12-07",
+  "frequence_jours": 0,
+  "passages": [
+    {
+      "t": "Rose - Gil Alma - Hélène Gateau LA SUITE",
+      "d": "2026-12-07",
+      "n": [
+        "Gil Alma",
+        "Hélène Gateau"
+      ]
+    },
+    {
+      "t": "Rose - Gil Alma - Hélène Gateau",
+      "d": "2026-12-07",
+      "n": [
+        "Gil Alma",
+        "Hélène Gateau"
+      ]
+    },
+    {
+      "t": "Redouane Bougheraba - Dominique Rocheteau - Linh",
+      "d": "2026-11-30",
+      "n": [
+        "Redouane Bougheraba",
+        "Dominique Rocheteau"
+      ]
+    },
+    {
+      "t": "Redouane Bougheraba - Dominique Rocheteau - Linh - LA SUITE",
+      "d": "2026-11-30",
+      "n": [
+        "Redouane Bougheraba",
+        "Dominique Rocheteau"
+      ]
+    },
+    {
+      "t": "Philippe Caverivière - Guillaume Labbé - Camille LA SUITE",
+      "d": "2026-11-23",
+      "n": [
+        "Philippe Caverivière",
+        "Guillaume Labbé"
+      ]
+    },
+    {
+      "t": "Philippe Caverivière - Guillaume Labbé - Camille",
+      "d": "2026-11-23",
+      "n": [
+        "Philippe Caverivière",
+        "Guillaume Labbé"
+      ]
+    },
+    {
+      "t": "Soprano - Philippe Boxho - Pascale Arbillot",
+      "d": "2026-11-16",
+      "n": [
+        "Philippe Boxho",
+        "Pascale Arbillot"
+      ]
+    },
+    {
+      "t": "Soprano - Philippe Boxho - Pascale Arbillot LA SUITE",
+      "d": "2026-11-16",
+      "n": [
+        "Philippe Boxho",
+        "Pascale Arbillot"
+      ]
+    },
+    {
+      "t": "Patrick Sabatier - Marguerite - Jessé",
+      "d": "2026-11-09",
+      "n": [
+        "Patrick Sabatier"
+      ]
+    },
+    {
+      "t": "Patrick Sabatier - Marguerite - Jessé LA SUITE",
+      "d": "2026-11-09",
+      "n": [
+        "Patrick Sabatier"
+      ]
+    },
+    {
+      "t": "Alexandre Arcady - Roman Doduik - Sofia Morgavi LA SUITE",
+      "d": "2026-10-11",
+      "n": [
+        "Alexandre Arcady",
+        "Roman Doduik",
+        "Sofia Morgavi"
+      ]
+    },
+    {
+      "t": "Alexandre Arcady - Roman Doduik - Sofia Morgavi",
+      "d": "2026-10-11",
+      "n": [
+        "Alexandre Arcady",
+        "Roman Doduik",
+        "Sofia Morgavi"
+      ]
+    },
+    {
+      "t": "Christelle Chollet - Kevin Levy - Mercotte",
+      "d": "2026-10-05",
+      "n": [
+        "Christelle Chollet",
+        "Kevin Levy"
+      ]
+    },
+    {
+      "t": "Christelle Chollet - Kevin Levy - Mercotte LA SUITE",
+      "d": "2026-10-05",
+      "n": [
+        "Christelle Chollet",
+        "Kevin Levy"
+      ]
+    },
+    {
+      "t": "Hélène Segara - Tristan Lopin - Eric Serra",
+      "d": "2026-09-28",
+      "n": [
+        "Hélène Segara",
+        "Tristan Lopin",
+        "Eric Serra"
+      ]
+    },
+    {
+      "t": "Hélène Segara - Tristan Lopin - Eric Serra LA SUITE",
+      "d": "2026-09-28",
+      "n": [
+        "Hélène Segara",
+        "Tristan Lopin",
+        "Eric Serra"
+      ]
+    },
+    {
+      "t": "Catherine Ceylac - Nino Arial - Arié Elmaleh LA SUITE",
+      "d": "2026-09-21",
+      "n": [
+        "Catherine Ceylac",
+        "Nino Arial",
+        "Arié Elmaleh"
+      ]
+    },
+    {
+      "t": "Catherine Ceylac - Nino Arial - Arié Elmaleh",
+      "d": "2026-09-21",
+      "n": [
+        "Catherine Ceylac",
+        "Nino Arial",
+        "Arié Elmaleh"
+      ]
+    },
+    {
+      "t": "Samuel Bambi - Mosimann - Agathe Lecaron",
+      "d": "2026-09-14",
+      "n": [
+        "Samuel Bambi",
+        "Agathe Lecaron"
+      ]
+    },
+    {
+      "t": "Sébastien Tellier - Michel Bussi - Marie Gillain",
+      "d": "2026-09-07",
+      "n": [
+        "Sébastien Tellier",
+        "Michel Bussi",
+        "Marie Gillain"
+      ]
+    },
+    {
+      "t": "Joey Starr - Alice Taglioni - Guillaume Gomez",
+      "d": "2026-08-31",
+      "n": [
+        "Joey Starr",
+        "Alice Taglioni",
+        "Guillaume Gomez"
+      ]
+    },
+    {
+      "t": "Anne-Elisabeth Lemoine - Gilbert Montagné - Paul de Saint Sernin",
+      "d": "2026-04-27",
+      "n": [
+        "Anne-Elisabeth Lemoine",
+        "Gilbert Montagné",
+        "Paul de Saint Sernin"
+      ]
+    },
+    {
+      "t": "Elena Nagapetyan - Louis Derungs - Bruno Solo",
+      "d": "2026-03-30",
+      "n": [
+        "Elena Nagapetyan",
+        "Louis Derungs",
+        "Bruno Solo"
+      ]
+    },
+    {
+      "t": "Gérémy Crédeville - Maud Ankaoua - Hélène de Fougerolles",
+      "d": "2026-03-23",
+      "n": [
+        "Gérémy Crédeville",
+        "Maud Ankaoua",
+        "Hélène de Fougerolles"
+      ]
+    },
+    {
+      "t": "Booder - Tina Arena - Laurent Mariotte",
+      "d": "2026-03-09",
+      "n": [
+        "Tina Arena",
+        "Laurent Mariotte"
+      ]
+    },
+    {
+      "t": "Laetitia Milot - Vincent Clerc- Christophe Barratier",
+      "d": "2026-02-02",
+      "n": [
+        "Laetitia Milot",
+        "Vincent Clerc",
+        "Christophe Barratier"
+      ]
+    },
+    {
+      "t": "Alessandra Sublet - Marine Delterme - Nicky Doll",
+      "d": "2026-01-26",
+      "n": [
+        "Alessandra Sublet",
+        "Marine Delterme",
+        "Nicky Doll"
+      ]
+    },
+    {
+      "t": "Catherine Jacob - Frédéric François - Yann Couvreur",
+      "d": "2026-01-05",
+      "n": [
+        "Catherine Jacob",
+        "Frédéric François",
+        "Yann Couvreur"
+      ]
+    },
+    {
+      "t": "Pierre Lapointe - Bernard Werber - Sidonie Bonnec",
+      "d": "2025-12-01",
+      "n": [
+        "Pierre Lapointe",
+        "Bernard Werber",
+        "Sidonie Bonnec"
+      ]
+    },
+    {
+      "t": "Natacha Lindinger - Thomas Angelvy - Loïck Peyron",
+      "d": "2025-11-24",
+      "n": [
+        "Natacha Lindinger",
+        "Thomas Angelvy",
+        "Loïck Peyron"
+      ]
+    },
+    {
+      "t": "Matt Pokora - Hakim Arezki - Marine Leonardi",
+      "d": "2025-11-17",
+      "n": [
+        "Matt Pokora",
+        "Hakim Arezki",
+        "Marine Leonardi"
+      ]
+    },
+    {
+      "t": "Sylvie Testud - Garou - Eric Dupond-Moretti",
+      "d": "2025-11-10",
+      "n": [
+        "Sylvie Testud",
+        "Eric Dupond-Moretti"
+      ]
+    },
+    {
+      "t": "Bénabar - Stéphanie Le Quellec - Olivier Norek",
+      "d": "2025-11-03",
+      "n": [
+        "Stéphanie Le Quellec",
+        "Olivier Norek"
+      ]
+    },
+    {
+      "t": "Amel Bent - Florent Peyre - Kelly Massol",
+      "d": "2025-10-27",
+      "n": [
+        "Amel Bent",
+        "Florent Peyre",
+        "Kelly Massol"
+      ]
+    },
+    {
+      "t": "Linda Hardy - Samuel Ostiguy - Fabrice Deville",
+      "d": "2025-10-20",
+      "n": [
+        "Linda Hardy",
+        "Samuel Ostiguy",
+        "Fabrice Deville"
+      ]
+    },
+    {
+      "t": "André Manoukian - Ary Abittan - Raphaëlle Giordano",
+      "d": "2025-10-13",
+      "n": [
+        "André Manoukian",
+        "Ary Abittan",
+        "Raphaëlle Giordano"
+      ]
+    },
+    {
+      "t": "Henri Sannier - Jérémy Nadeau - Shy'm",
+      "d": "2025-10-06",
+      "n": [
+        "Henri Sannier",
+        "Jérémy Nadeau"
+      ]
+    },
+    {
+      "t": "Julie Zenatti - Raphaël Mezrahi - Ismaël Khelifa",
+      "d": "2025-09-29",
+      "n": [
+        "Julie Zenatti",
+        "Raphaël Mezrahi",
+        "Ismaël Khelifa"
+      ]
+    },
+    {
+      "t": "Claudia Tagbo - Roland Perez - Chico",
+      "d": "2025-09-22",
+      "n": [
+        "Claudia Tagbo",
+        "Roland Perez"
+      ]
+    },
+    {
+      "t": "Julie Ferrier - David Foenkinos - Gérard Holtz",
+      "d": "2025-06-23",
+      "n": [
+        "Julie Ferrier",
+        "David Foenkinos",
+        "Gérard Holtz"
+      ]
+    },
+    {
+      "t": "Laurent Ruquier - Melody Gardot - Caroline Anglade",
+      "d": "2025-06-16",
+      "n": [
+        "Laurent Ruquier",
+        "Melody Gardot",
+        "Caroline Anglade"
+      ]
+    },
+    {
+      "t": "Lorie - Jean-Luc Lemoine - Violette Dorange",
+      "d": "2025-05-19",
+      "n": [
+        "Jean-Luc Lemoine",
+        "Violette Dorange"
+      ]
+    },
+    {
+      "t": "Marc Lavoine - Philippe Besson -Constance",
+      "d": "2025-04-28",
+      "n": [
+        "Marc Lavoine",
+        "Philippe Besson"
+      ]
+    },
+    {
+      "t": "Thierry Marx - Laura Felpin - Jérémy Frérot",
+      "d": "2025-04-21",
+      "n": [
+        "Thierry Marx",
+        "Laura Felpin",
+        "Jérémy Frérot"
+      ]
+    },
+    {
+      "t": "Isabelle Nanty - Jamy Gourmaud - Gregory Cohen",
+      "d": "2025-03-31",
+      "n": [
+        "Isabelle Nanty",
+        "Jamy Gourmaud",
+        "Gregory Cohen"
+      ]
+    },
+    {
+      "t": "Estelle Lefébure - Jean-Marc Généreux - Marie S'infiltre",
+      "d": "2025-03-24",
+      "n": [
+        "Estelle Lefébure",
+        "Jean-Marc Généreux",
+        "Marie S'infiltre"
+      ]
+    },
+    {
+      "t": "Natasha St-Pier - Camelia Jordana - PEF- Un dimanche à la campagne - 17/03/2025",
+      "d": "2025-03-17",
+      "n": [
+        "Natasha St-Pier",
+        "Camelia Jordana"
+      ]
+    },
+    {
+      "t": "Lara Fabian - Manu Payet - Pauline Deroulède - Un dimanche à la campagne - 03/03/2025",
+      "d": "2025-03-03",
+      "n": [
+        "Lara Fabian",
+        "Manu Payet",
+        "Pauline Deroulède"
+      ]
+    }
+  ]
 }

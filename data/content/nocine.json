@@ -55,34 +55,636 @@
     {
       "titre": "Flashback - Titanic",
       "date": "2021-03-24",
+      "noms": [
+        "Thomas Rozec",
+        "David Honnorat",
+        "Anaïs Bordages",
+        "No Ciné",
+        "Binge Audio",
+        "Mathieu Thévenon",
+        "Corentin Kerdraon",
+        "Dimitri Mayeur"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/e05c2d40-41ff-4a71-b411-55922f03e43f.mp3?_=1734468560",
       "duree": 2378
     },
     {
       "titre": "Flashback - Lost",
       "date": "2021-03-17",
+      "noms": [
+        "Thomas Rozec",
+        "David Honnorat",
+        "Anaïs Bordages",
+        "No Ciné",
+        "Binge Audio",
+        "Mathieu Thévenon",
+        "Corentin Kerdraon",
+        "Dimitri Mayeur"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/7e378cda-bf09-4f4c-b59a-0a4b36d8e189.mp3?_=1734468560",
       "duree": 1998
     },
     {
       "titre": "Flashback - How I met your mother",
       "date": "2021-03-10",
+      "noms": [
+        "Thomas Rozec",
+        "David Honnorat",
+        "Aurélia Baranes",
+        "No Ciné",
+        "Binge Audio",
+        "Mathieu Thévenon",
+        "Corentin Kerdraon",
+        "Dimitri Mayeur"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/16dd7c95-94e6-4a0b-9ee2-c86d4ea09c2a.mp3?_=1734468560",
       "duree": 1784
     },
     {
       "titre": "Flashback - Scrubs",
       "date": "2021-03-03",
+      "noms": [
+        "Bill Lawrence",
+        "Thomas Rozec",
+        "David Honnorat",
+        "Aurélia Baranes",
+        "No Ciné",
+        "Binge Audio",
+        "Mathieu Thévenon",
+        "Corentin Kerdraon"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/27c13a59-edb5-45d7-b834-6a845e2c39e2.mp3?_=1734468560",
       "duree": 1599
     },
     {
       "titre": "Xtra - Panic sur Florida Beach",
       "date": "2020-01-27",
+      "noms": [
+        "Florida Beach",
+        "Jurassic Park",
+        "Joe Dante",
+        "Troisième Guerre",
+        "Thomas Rozec",
+        "Rafik Djoumi",
+        "Steven Spielberg",
+        "Jerico Stone"
+      ],
       "audio": "https://audio.audiomeans.fr/file/d1bfceeb-1fdd-4075-99f0-3db6d8c4c057.mp3?u=tOaYOEDSpc&_=1734468560",
       "duree": 1215
     }
   ],
   "derniere_activite": "2021-03-24",
-  "frequence_jours": 7
+  "frequence_jours": 7,
+  "passages": [
+    {
+      "t": "Flashback - Titanic",
+      "d": "2021-03-24",
+      "n": [
+        "Anaïs Bordages",
+        "No Ciné",
+        "Binge Audio",
+        "Mathieu Thévenon",
+        "Corentin Kerdraon"
+      ]
+    },
+    {
+      "t": "Flashback - Lost",
+      "d": "2021-03-17",
+      "n": [
+        "Anaïs Bordages",
+        "No Ciné",
+        "Binge Audio",
+        "Mathieu Thévenon",
+        "Corentin Kerdraon"
+      ]
+    },
+    {
+      "t": "Flashback - How I met your mother",
+      "d": "2021-03-10",
+      "n": [
+        "Aurélia Baranes",
+        "No Ciné",
+        "Binge Audio",
+        "Mathieu Thévenon",
+        "Corentin Kerdraon"
+      ]
+    },
+    {
+      "t": "Flashback - Scrubs",
+      "d": "2021-03-03",
+      "n": [
+        "Bill Lawrence",
+        "Aurélia Baranes",
+        "No Ciné",
+        "Binge Audio",
+        "Mathieu Thévenon"
+      ]
+    },
+    {
+      "t": "Xtra - Panic sur Florida Beach",
+      "d": "2020-01-27",
+      "n": [
+        "Florida Beach",
+        "Jurassic Park",
+        "Joe Dante",
+        "Troisième Guerre",
+        "Rafik Djoumi"
+      ]
+    },
+    {
+      "t": "L’Entretien – Adoration",
+      "d": "2020-01-22",
+      "n": [
+        "Fabrice du Welz",
+        "Perrine Quennesson",
+        "Julien Dupuy",
+        "Stéphane Moïssakis",
+        "Binge Audio"
+      ]
+    },
+    {
+      "t": "Les voyages comme dans Seul sur Mars, c’est pour quand ?",
+      "d": "2020-01-14",
+      "n": [
+        "Binge Audio",
+        "Sorbonne Université",
+        "Perrine Quennesson",
+        "Matt Damon",
+        "Mark Watney"
+      ]
+    },
+    {
+      "t": "Les Enfants du temps, au-delà des nuages",
+      "d": "2020-01-08",
+      "n": [
+        "Makoto Shinkai",
+        "Animé Thomas Rozec",
+        "Daniel Andreyev",
+        "Stéphane Moïssakis",
+        "Julien Dupuy"
+      ]
+    },
+    {
+      "t": "Le pire et le meilleur des années 2010",
+      "d": "2019-12-25",
+      "n": [
+        "Mad Max",
+        "Fury Road",
+        "Damien Chazelle",
+        "Lupita Nyong’o",
+        "Bong Joon-Ho"
+      ]
+    },
+    {
+      "t": "Star Wars épisode IX, nuit sans étoiles",
+      "d": "2019-12-20",
+      "n": [
+        "Star Wars",
+        "Ryan Johnson",
+        "Perrine Quenesson",
+        "Daniel Andreyev",
+        "Rafik Djoumi"
+      ]
+    },
+    {
+      "t": "Une vie cachée, émotions du ciel",
+      "d": "2019-12-11",
+      "n": [
+        "Terrence Malick",
+        "Franz Jägerstätter",
+        "Stéphane Moïssakis",
+        "Bêtes du Sud",
+        "Benh Zeitlin"
+      ]
+    },
+    {
+      "t": "The Irishman, la dernière valse",
+      "d": "2019-12-04",
+      "n": [
+        "Nouvel Hollywood",
+        "Al Pacino",
+        "Frank Sheeran",
+        "Jimmy Hoffa",
+        "Stéphane Moïssakis"
+      ]
+    },
+    {
+      "t": "Knives Out, lames émoussées",
+      "d": "2019-11-27",
+      "n": [
+        "Knives Out",
+        "Benoit Blanc",
+        "Daniel Craig",
+        "Star Wars",
+        "Rian Johnson"
+      ]
+    },
+    {
+      "t": "Les Misérables, la haine en miroir",
+      "d": "2019-11-20",
+      "n": [
+        "Ken Loach",
+        "Ladj Ly",
+        "Stéphane Bonnard",
+        "Perrine Quennesson",
+        "Julie Le Baron"
+      ]
+    },
+    {
+      "t": "Le Mans 66, Fast and Fabulous",
+      "d": "2019-11-13",
+      "n": [
+        "Heures du Mans",
+        "L’ingénieur Carroll Shelby",
+        "Matt Damon",
+        "Ken Miles",
+        "Christian Bale"
+      ]
+    },
+    {
+      "t": "Dolemite is Eddie Murphy’s Name",
+      "d": "2019-11-06",
+      "n": [
+        "Eddie Murphy’s Name",
+        "Rudy Ray Moore",
+        "Eddie Murphy",
+        "Larry Karaszewski",
+        "Scott Alexander"
+      ]
+    },
+    {
+      "t": "Eyes Wide Shut, l’odyssée de l’énigme",
+      "d": "2019-10-30",
+      "n": [
+        "Eyes Wide Shut",
+        "Stanley Kubrick",
+        "Axel Cadieux",
+        "Loft Story",
+        "Rafik Djoumi"
+      ]
+    },
+    {
+      "t": "Terminator, back dans les bacs",
+      "d": "2019-10-23",
+      "n": [
+        "James Cameron",
+        "Dark Fate",
+        "Julien Dupuy",
+        "Julie Le Baron",
+        "Stéphane Moïssakis"
+      ]
+    },
+    {
+      "t": "Xtra - Scarface",
+      "d": "2019-10-16",
+      "n": [
+        "Blow Out",
+        "Howard Hawks",
+        "Oliver Stone",
+        "Tony Montana",
+        "Al Pacino"
+      ]
+    },
+    {
+      "t": "Joker, la valse d’un pantin",
+      "d": "2019-10-09",
+      "n": [
+        "Mostra de Venise",
+        "Todd Philipps",
+        "Joaquin Phoenix",
+        "Robert De Niro",
+        "Julien Dupuy"
+      ]
+    },
+    {
+      "t": "Gemini Man, l’odyssée du cinéma",
+      "d": "2019-10-07",
+      "n": [
+        "Gemini Man",
+        "Will Smith",
+        "Billy Lynn",
+        "Ang Lee",
+        "Thomas Roses"
+      ]
+    },
+    {
+      "t": "Rambo, la castagne, ça lui gagne",
+      "d": "2019-10-02",
+      "n": [
+        "Last Blood",
+        "First Blood",
+        "Stéphane Moïssakis",
+        "Lelo Jimmy Batista",
+        "Julien Dupuy"
+      ]
+    },
+    {
+      "t": "Ad Astra, Papa est en voyage stellaire",
+      "d": "2019-09-20",
+      "n": [
+        "Ad Astra",
+        "Brad Pitt",
+        "Tommy Lee Jones",
+        "James Gray",
+        "Lelo Jimmy Batista"
+      ]
+    },
+    {
+      "t": "NoCiné Club #17 - Tarantino, Glorious Basterd",
+      "d": "2019-09-11",
+      "n": [
+        "Glorious Basterd",
+        "Quentin Tarantino",
+        "Rick Dalton",
+        "Cliff Booth",
+        "Brad Pitt"
+      ]
+    },
+    {
+      "t": "Tarantino et l'année 1969",
+      "d": "2019-08-14",
+      "n": [
+        "Once Upon",
+        "In Hollywood",
+        "Easy Rider",
+        "Mike Nichols",
+        "Dennis Hopper"
+      ]
+    },
+    {
+      "t": "Tarantino et Hollywood",
+      "d": "2019-08-07",
+      "n": [
+        "Once Upon",
+        "In Hollywood",
+        "Réservoir Dogs",
+        "Kill Bill",
+        "Pulp Fiction"
+      ]
+    },
+    {
+      "t": "Spécial Anaconda",
+      "d": "2019-07-10",
+      "n": [
+        "Ice Cube",
+        "Owen Wilson",
+        "Luis Llosa",
+        "Rafik Djoumi",
+        "Perrine Quennesson"
+      ]
+    },
+    {
+      "t": "Xtra - Pour les soldats tombés",
+      "d": "2019-07-09",
+      "n": [
+        "Grande Guerre",
+        "Peter Jackson",
+        "Julien Dupuy",
+        "Forgotten Silver",
+        "Costa Botes"
+      ]
+    },
+    {
+      "t": "Far from Spiderman",
+      "d": "2019-07-05",
+      "n": [
+        "Peter Parker",
+        "Mary Jane",
+        "Nick Fury",
+        "Tony Stark",
+        "Iron Man"
+      ]
+    },
+    {
+      "t": "Xtra - Mario Bava",
+      "d": "2019-07-03",
+      "n": [
+        "Mario Bava",
+        "Dario Argento",
+        "Julien Dupuy",
+        "Planète des Vampires",
+        "Richard Fleischer"
+      ]
+    },
+    {
+      "t": "Yesterday, Ob-La-Di, Ô-Dégats",
+      "d": "2019-07-03",
+      "n": [
+        "Himesh Patel",
+        "Lily James",
+        "Danny Boyle",
+        "Julie Le Baron",
+        "Perrine Quennesson"
+      ]
+    },
+    {
+      "t": "Xtra - Shaft",
+      "d": "2019-07-02",
+      "n": [
+        "Shaft Junior",
+        "John Shaft",
+        "Tim Story",
+        "Stéphane Moïssakis",
+        "John Singleton"
+      ]
+    },
+    {
+      "t": "Woody résiste pour que Toy Story existe",
+      "d": "2019-06-26",
+      "n": [
+        "Toy Story",
+        "Revoilà Woody",
+        "Stéphane Moïssakis",
+        "Perrine Quennesson",
+        "Duke Caboom"
+      ]
+    },
+    {
+      "t": "Xtra - Brisby et le secret de NIMH",
+      "d": "2019-06-25",
+      "n": [
+        "Madame Brisby",
+        "Don Bluth",
+        "Rafik Djoumi",
+        "Clyde Geronimi",
+        "Wolfgang Reitherman"
+      ]
+    },
+    {
+      "t": "Le Daim, matière noble",
+      "d": "2019-06-19",
+      "n": [
+        "Quentin Dupieux",
+        "Jean Dujardin",
+        "Adèle Haenel",
+        "Daniel Andreyev",
+        "Laurent Tirard"
+      ]
+    },
+    {
+      "t": "Xtra - Heathers",
+      "d": "2019-06-12",
+      "n": [
+        "Daniel Waters",
+        "Stanley Kubrick",
+        "Michael Lehmann",
+        "Karim Debbache",
+        "Stéphane Moïssakis"
+      ]
+    },
+    {
+      "t": "Chernobyl, au cœur du réacteur",
+      "d": "2019-06-12",
+      "n": [
+        "Svetlana Aleksievitch",
+        "Craig Mazin",
+        "Daniel Andreyev",
+        "Julie Le Baron",
+        "Shin Godzilla"
+      ]
+    },
+    {
+      "t": "Piranhas, il était une fois à Napoli",
+      "d": "2019-06-07",
+      "n": [
+        "Claudio Giovannessi",
+        "Julien Dupuy",
+        "Perrine Quennesson",
+        "Matteo Garrone",
+        "Marco Bellocio"
+      ]
+    },
+    {
+      "t": "X-Men : Dark Phoenix, ultime bérézina",
+      "d": "2019-06-05",
+      "n": [
+        "Dark Phoenix",
+        "Jean Gray",
+        "Sophie Turner",
+        "Sansa Stark",
+        "Hugh Jackman"
+      ]
+    },
+    {
+      "t": "Godzilla pourrait-il exister dans la vraie vie ?",
+      "d": "2019-05-29",
+      "n": [
+        "Michael Dougherty",
+        "Perrine Quennesson",
+        "Jean-Sébastien Steyer",
+        "Roi des Monstres",
+        "Gareth Edwards"
+      ]
+    },
+    {
+      "t": "Elton John still standing",
+      "d": "2019-05-29",
+      "n": [
+        "Elton John",
+        "Sir Elton John",
+        "Taron Egerton",
+        "Lee Hall",
+        "Billy Elliot"
+      ]
+    },
+    {
+      "t": "Cannes - This is the end, le palmarès",
+      "d": "2019-05-26",
+      "n": [
+        "Alejandro Gonzalez",
+        "Bong Joon-Ho",
+        "Antonio Banderas",
+        "Céline Sciamma",
+        "Mati Diop"
+      ]
+    },
+    {
+      "t": "Cannes - Marché du film, l'argent ne dort jamais",
+      "d": "2019-05-24",
+      "n": [
+        "Arnaud Bordas",
+        "Perrine Quennesson",
+        "Jérôme Paillard",
+        "Binge Audio",
+        "Solène Moulin"
+      ]
+    },
+    {
+      "t": "Cannes - Notre palmarès, My Love",
+      "d": "2019-05-24",
+      "n": [
+        "Rita Ora",
+        "Festival de Cannes",
+        "Anaïs Bordages",
+        "Hugo Alexandre",
+        "Arnaud Bordas"
+      ]
+    },
+    {
+      "t": "Cannes - Tarantino et Bong Joon-Ho, esthétiques de la violence",
+      "d": "2019-05-23",
+      "n": [
+        "Bong Joon-Ho",
+        "Brad Pitt",
+        "Anaïs Bordages",
+        "Arnaud Bordas",
+        "Perrine Quennesson"
+      ]
+    },
+    {
+      "t": "Cannes - Portrait de la Croisette en feu",
+      "d": "2019-05-21",
+      "n": [
+        "Céline Sciamma",
+        "Corneliu Porumboiu",
+        "Diao Yi’nan",
+        "August Diehl",
+        "Terrence Malick"
+      ]
+    },
+    {
+      "t": "Cannes - Douleur de Loach, gloire d'Almodóvar",
+      "d": "2019-05-20",
+      "n": [
+        "Douleur de Loach",
+        "Ken Loach",
+        "Alain Cavalier",
+        "Patricio Guzman",
+        "Michael Angelo Covino"
+      ]
+    },
+    {
+      "t": "Cannes - Les Misérables, la Haine 2019 ?",
+      "d": "2019-05-17",
+      "n": [
+        "Ladj Ly",
+        "Jim Jarmusch",
+        "Kleber Mendonça Filho",
+        "Juliano Dornelles",
+        "Anais Bordages"
+      ]
+    },
+    {
+      "t": "Xtra - Agora",
+      "d": "2019-05-16",
+      "n": [
+        "Rafik Djoumi",
+        "Carl Sagan",
+        "Hermès Trismégiste",
+        "Binge Audio",
+        "Despentes de Binge Audio"
+      ]
+    },
+    {
+      "t": "Cannes - Once upon a time... in Cannes 2019",
+      "d": "2019-05-15",
+      "n": [
+        "Ladj Ly",
+        "Bruno Dumont",
+        "Terrence Malick",
+        "Lucile Bellan",
+        "Perrine Quennesson"
+      ]
+    }
+  ]
 }

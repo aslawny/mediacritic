@@ -30,37 +30,74 @@
   "updatedAt": "2026-12-06",
   "episodes_recents": [
     {
+      "titre": "L'invité de la semaine : David Spector \"200 milliards d'économies et 10 % de salaire en plus\"",
+      "date": "2026-12-02",
+      "noms": [
+        "David Spector"
+      ],
+      "audio": "https://api.octopus.saooti.com/podcast/download/3175648.mp3?origin=rss",
+      "duree": 926
+    },
+    {
+      "titre": "Où est la droite ?",
+      "date": "2026-11-30",
+      "noms": [
+        "Eric Zemmour",
+        "David Lisnard",
+        "Jacques Chirac",
+        "Dominique de Villepin",
+        "Laurent Joly",
+        "Jean-Luc Barré",
+        "Pauline de Saint-Remy",
+        "Raphaël Doan"
+      ],
+      "audio": "https://api.octopus.saooti.com/podcast/download/3160690.mp3?origin=rss",
+      "duree": 3720
+    },
+    {
+      "titre": "L'invité de la semaine : Jean-François Colosimo « La Chine n'a pas d'avenir hégémonique »",
+      "date": "2026-11-25",
+      "noms": [
+        "Xi Jinping",
+        "Donald Trump",
+        "Vladimir Poutine",
+        "Jean-François Colosimo",
+        "Alexandre Douguine",
+        "Albin Michel",
+        "Alain Peyrefitte"
+      ],
+      "audio": "https://api.octopus.saooti.com/podcast/download/3099457.mp3?origin=rss",
+      "duree": 1051
+    },
+    {
+      "titre": "Mélenchon peut-il faire gagner la gauche ?",
+      "date": "2026-11-23",
+      "noms": [
+        "Jean-Luc Mélenchon",
+        "Marine Tondelier",
+        "Gérald Darmanin",
+        "Marine Le Pen",
+        "Institut La Boétie",
+        "Université de Lille"
+      ],
+      "audio": "https://api.octopus.saooti.com/podcast/download/3080956.mp3?origin=rss",
+      "duree": 3779
+    },
+    {
       "titre": "L'invitée de la semaine : Maylis Adhémar \"comment j'ai cessé d'être une petite fasciste\"",
       "date": "2026-11-19",
+      "noms": [
+        "Philippe de Villiers",
+        "Maylis Adhémar",
+        "Thomas Snégaroff",
+        "Blanche Léridon",
+        "Raphaël Llorca"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/3044898.mp3?origin=rss",
       "duree": 1016
-    },
-    {
-      "titre": "Lisnard, Lagarde, Riner... : que disent ces surgissements ?",
-      "date": "2026-11-16",
-      "audio": "https://api.octopus.saooti.com/podcast/download/3011583.mp3?origin=rss",
-      "duree": 3732
-    },
-    {
-      "titre": "La démocratie américaine fait-elle à nouveau rêver ?",
-      "date": "2026-11-09",
-      "audio": "https://api.octopus.saooti.com/podcast/download/2955832.mp3?origin=rss",
-      "duree": 3751
-    },
-    {
-      "titre": "Sommes-nous encore capable de nous unir (à part pour le foot) ?",
-      "date": "2026-11-02",
-      "audio": "https://api.octopus.saooti.com/podcast/download/2912337.mp3?origin=rss",
-      "duree": 3719
-    },
-    {
-      "titre": "Les invités de la semaine : Arthur Dénouveaux et Amina Damerdji",
-      "date": "2026-10-28",
-      "audio": "https://api.octopus.saooti.com/podcast/download/2868498.mp3?origin=rss",
-      "duree": 1194
     }
   ],
-  "derniere_activite": "2026-11-19",
+  "derniere_activite": "2026-12-02",
   "frequence_jours": 3,
   "avis_publics": {
     "source": "apple",
@@ -87,5 +124,480 @@
         "texte": "Du niveau. De l’écoute. De la fluidité et de la compétence. Pas de clash. Et ça, ça fait du bien."
       }
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "L'invité de la semaine : David Spector \"200 milliards d'économies et 10 % de salaire en plus\"",
+      "d": "2026-12-02",
+      "n": [
+        "David Spector"
+      ]
+    },
+    {
+      "t": "Où est la droite ?",
+      "d": "2026-11-30",
+      "n": [
+        "Eric Zemmour",
+        "David Lisnard",
+        "Jacques Chirac",
+        "Dominique de Villepin",
+        "Laurent Joly"
+      ]
+    },
+    {
+      "t": "L'invité de la semaine : Jean-François Colosimo « La Chine n'a pas d'avenir hégémonique »",
+      "d": "2026-11-25",
+      "n": [
+        "Jean-François Colosimo",
+        "Xi Jinping",
+        "Donald Trump",
+        "Vladimir Poutine",
+        "Alexandre Douguine"
+      ]
+    },
+    {
+      "t": "Mélenchon peut-il faire gagner la gauche ?",
+      "d": "2026-11-23",
+      "n": [
+        "Jean-Luc Mélenchon",
+        "Marine Tondelier",
+        "Gérald Darmanin",
+        "Marine Le Pen",
+        "Institut La Boétie"
+      ]
+    },
+    {
+      "t": "L'invitée de la semaine : Maylis Adhémar \"comment j'ai cessé d'être une petite fasciste\"",
+      "d": "2026-11-19",
+      "n": [
+        "Maylis Adhémar",
+        "Philippe de Villiers",
+        "Thomas Snégaroff",
+        "Blanche Léridon",
+        "Raphaël Llorca"
+      ]
+    },
+    {
+      "t": "Lisnard, Lagarde, Riner... : que disent ces surgissements ?",
+      "d": "2026-11-16",
+      "n": [
+        "Teddy Riner",
+        "David Lisnard",
+        "Christine Lagarde",
+        "Emmanuel Macron",
+        "Institut Montaigne"
+      ]
+    },
+    {
+      "t": "La démocratie américaine fait-elle à nouveau rêver ?",
+      "d": "2026-11-09",
+      "n": [
+        "Timothy Garton Ash",
+        "Donald Trump",
+        "New York University",
+        "Fondation Jean Jaurès"
+      ]
+    },
+    {
+      "t": "Sommes-nous encore capable de nous unir (à part pour le foot) ?",
+      "d": "2026-11-02",
+      "n": [
+        "Depuis Caïn",
+        "Albin Michel"
+      ]
+    },
+    {
+      "t": "Les invités de la semaine : Arthur Dénouveaux et Amina Damerdji",
+      "d": "2026-10-28",
+      "n": [
+        "Arthur Dénouveaux",
+        "Amina Damerdji",
+        "Arthur Desnouveaux",
+        "Rio Bravo",
+        "Renaud Camus"
+      ]
+    },
+    {
+      "t": "Le pouvoir a-t-il repris le contrôle ?",
+      "d": "2026-10-26",
+      "n": [
+        "Emmanuel Macron",
+        "Allary Editions"
+      ]
+    },
+    {
+      "t": "L'invité de la semaine : Marc Crépon « La violence est une boîte de Pandore »",
+      "d": "2026-10-21",
+      "n": [
+        "Marc Crépon",
+        "Odile Jacob"
+      ]
+    },
+    {
+      "t": "17 octobre : qui sont les émeutiers ?",
+      "d": "2026-10-19",
+      "n": [
+        "Celle de Limoges",
+        "Ville de Marseille",
+        "Université Rennes",
+        "Julien Jeanneney"
+      ]
+    },
+    {
+      "t": "L'invité de la semaine : Tristan Garcia",
+      "d": "2026-10-15",
+      "n": [
+        "Tristan Garcia",
+        "Éditions Climats"
+      ]
+    },
+    {
+      "t": "Tristan Garcia, lycées, gestion gouvernementale et Gen Z",
+      "d": "2026-10-12",
+      "n": [
+        "Tristan Garcia"
+      ]
+    },
+    {
+      "t": "L'invité de la semaine : Pierre Rosanvallon et la tyrannie du présent",
+      "d": "2026-10-07",
+      "n": [
+        "Pierre Rosanvallon",
+        "Collège de France"
+      ]
+    },
+    {
+      "t": "Colère de la jeunesse : une violence incontrôlable ?",
+      "d": "2026-10-05",
+      "n": [
+        "Régis Debray",
+        "Odile Jacob"
+      ]
+    },
+    {
+      "t": "Roman à l’IA : le début de notre fin ?",
+      "d": "2026-09-27",
+      "n": [
+        "Thélyson Orélien",
+        "Silicon Valley",
+        "Collège de France",
+        "Institut du Cerveau",
+        "Sorbonne Université"
+      ]
+    },
+    {
+      "t": "L'invité du 20 septembre : Anton Jager, auteur de Hyperpolitique",
+      "d": "2026-09-22",
+      "n": [
+        "Anton Jager",
+        "Anton Jäger",
+        "Éditions La Découverte",
+        "Michel Houellebecq"
+      ]
+    },
+    {
+      "t": "La France a-t-elle encore son destin entre les mains ?",
+      "d": "2026-09-21",
+      "n": [
+        "Emmanuel Macron",
+        "Toulouse School",
+        "Jean Tirole",
+        "Albin Michel",
+        "David Baverez"
+      ]
+    },
+    {
+      "t": "Présidentielle : quel héritage du macronisme ?",
+      "d": "2026-09-14",
+      "n": [
+        "Thomas Snégaroff",
+        "Jean-Luc Mélenchon",
+        "Marine Le Pen",
+        "Emmanuel Macron",
+        "Université de Lille"
+      ]
+    },
+    {
+      "t": "Marc BLOCH, un historien au Panthéon",
+      "d": "2026-06-21",
+      "n": [
+        "Marc Bloch",
+        "Sorbonne Paris-Nord"
+      ]
+    },
+    {
+      "t": "Démocratie : l'âge de la colère ?",
+      "d": "2026-06-15",
+      "n": [
+        "Albin Michel",
+        "Sciences Po",
+        "Études Cognitives",
+        "École Normale Supérieure"
+      ]
+    },
+    {
+      "t": "Lyhanna : l'injustice de trop ?",
+      "d": "2026-06-08",
+      "n": [
+        "Thomas Snégaroff",
+        "République Emmanuel Macron",
+        "L’assassinat de Lyhanna"
+      ]
+    },
+    {
+      "t": "Le muscle : pourquoi cette obsession ?",
+      "d": "2026-06-01",
+      "n": [
+        "Emmanuel Macron",
+        "Unesco Handicap Education Numérique",
+        "Robert Laffont"
+      ]
+    },
+    {
+      "t": "Iran-Usa : la paix, enfin ?",
+      "d": "2026-05-25",
+      "n": [
+        "Donald Trump",
+        "Trois Rivières"
+      ]
+    },
+    {
+      "t": "Présidentielle : la tentation radicale ?",
+      "d": "2026-05-17",
+      "n": [
+        "Jean-Luc Mélenchon",
+        "Fondation Jean Jaurès",
+        "Faculté des Lettres de Sorbonne Université",
+        "Institut Coppet",
+        "Sciences Po"
+      ]
+    },
+    {
+      "t": "Hantavirus : la revanche du vivant ?",
+      "d": "2026-05-10",
+      "n": [
+        "Université Aix-Marseille",
+        "École Normale Supérieure"
+      ]
+    },
+    {
+      "t": "Accélération de l'Histoire : avons-nous perdu le contrôle ?",
+      "d": "2026-04-27",
+      "n": [
+        "Collège de Défense"
+      ]
+    },
+    {
+      "t": "France : la guerre culturelle est déclarée ?",
+      "d": "2026-04-20",
+      "n": [
+        "Olivier Nora",
+        "Vincent Bolloré"
+      ]
+    },
+    {
+      "t": "“Choc des civilisations” : le dangereux retour ?",
+      "d": "2026-04-13",
+      "n": [
+        "Benjamin Nethanyahu",
+        "Xi Jinping",
+        "Narendra Modi",
+        "Vladimir Poutine",
+        "Samuel Huntington"
+      ]
+    },
+    {
+      "t": "Moyen-Orient : le piège de la vengeance ?",
+      "d": "2026-04-06",
+      "n": [
+        "Seconde Guerre"
+      ]
+    },
+    {
+      "t": "Pétrole : l’inévitable choc ?",
+      "d": "2026-03-29",
+      "n": [
+        "Shift Project",
+        "Iraq Petroleum Company",
+        "Peter Lang"
+      ]
+    },
+    {
+      "t": "Lionel Jospin, son entretien dans C Politique",
+      "d": "2026-03-23",
+      "n": [
+        "Lionel Jospin"
+      ]
+    },
+    {
+      "t": "Iran : la première guerre de l’ère de l'I.A. ?",
+      "d": "2026-03-09",
+      "n": [
+        "Thomas Snégaroff",
+        "Lys Bleu"
+      ]
+    },
+    {
+      "t": "Iran : fin d'un régime ou début d'un chaos ?",
+      "d": "2026-03-01",
+      "n": [
+        "L’ayatollah Khamenei",
+        "Donald Trump",
+        "Iran des Mollahs",
+        "Tel Aviv",
+        "Sciences Po"
+      ]
+    },
+    {
+      "t": "Inondation : La France est-elle en danger ?",
+      "d": "2026-02-23",
+      "n": [
+        "Mac Mahon",
+        "Centrale Supélec"
+      ]
+    },
+    {
+      "t": "Mort de Quentin : après le choc, l’engrenage ?",
+      "d": "2026-02-16",
+      "n": [
+        "Mort de Quentin",
+        "Rima Hassan",
+        "Calmann Levy",
+        "Université Paris",
+        "Fondation Jean Jaurès"
+      ]
+    },
+    {
+      "t": "Epstein : L’affaire qui fait trembler les élites ?",
+      "d": "2026-02-08",
+      "n": [
+        "Jeffrey Epstein",
+        "Albin Michel",
+        "Apocalypse Nerds"
+      ]
+    },
+    {
+      "t": "L’avenir de l’Europe est-il en Asie ?",
+      "d": "2026-02-02",
+      "n": [
+        "Donald Trump",
+        "Keir Starmer",
+        "Chine de Xi Jinping",
+        "Inde de Narendra Modi",
+        "Sciences Po"
+      ]
+    },
+    {
+      "t": "Minneapolis : la mort du rêve américain ?",
+      "d": "2026-01-25",
+      "n": [
+        "Amérique de Trump",
+        "Global Studies Institute",
+        "Université de Genève",
+        "Armand Colin",
+        "Philosophie Magazine"
+      ]
+    },
+    {
+      "t": "USA - Europe : La grande rupture ?",
+      "d": "2026-01-20",
+      "n": [
+        "Donald Trump"
+      ]
+    },
+    {
+      "t": "Venezuela, Groenland… Bienvenue dans un nouveau monde ?",
+      "d": "2026-01-15",
+      "n": [
+        "Donald Trump",
+        "Président du Groupe",
+        "Grand Continent"
+      ]
+    },
+    {
+      "t": "L’union des droites, la fin d’un tabou ?",
+      "d": "2025-12-15",
+      "n": [
+        "Nicolas Sarkozy",
+        "Jordan Bardella",
+        "Jean Castex",
+        "Robert Laffont"
+      ]
+    },
+    {
+      "t": "Vérité : Vivons-nous un moment “orwellien” ?",
+      "d": "2025-12-08",
+      "n": [
+        "Bruno Retailleau",
+        "Jordan Bardella",
+        "George Orwell",
+        "Sciences Po",
+        "Sorbonne Université"
+      ]
+    },
+    {
+      "t": "Complot, haine, radicalité : Trump a-t-il perdu la main ?",
+      "d": "2025-11-26",
+      "n": [
+        "Donald Trump",
+        "Alors Donald Trump",
+        "Sciences Po Paris",
+        "Historien des Etats-Unis",
+        "Science Po"
+      ]
+    },
+    {
+      "t": "Complot, haine, radicalité : Trump a-t-il perdu la main ?",
+      "d": "2025-11-24",
+      "n": [
+        "Donald Trump",
+        "Alors Donald Trump",
+        "Sciences Po Paris",
+        "Historien des Etats-Unis",
+        "Science Po"
+      ]
+    },
+    {
+      "t": "Heritage : pourquoi tant de passion ?",
+      "d": "2025-10-27",
+      "n": [
+        "Yaël Braun-Pivet",
+        "Albin Michel",
+        "Rouen Normandie",
+        "Economie Rouen Normandie",
+        "Nouveaux Héritiers"
+      ]
+    },
+    {
+      "t": "Gaza, Ukraine : Peut-on déclarer la paix comme on déclare la guerre ?",
+      "d": "2025-10-20",
+      "n": [
+        "Donald Trump",
+        "Directeur du Centre",
+        "Passés Composés"
+      ]
+    },
+    {
+      "t": "7 Octobre : 2 ans après, la paix possible ?",
+      "d": "2025-10-06",
+      "n": [
+        "Egypte Israël",
+        "Donald Trump",
+        "Nouveau Gaza",
+        "École des Hautes Etudes",
+        "Grand Continent"
+      ]
+    },
+    {
+      "t": "Iran - Israël : l'ultime confrontation ?",
+      "d": "2025-06-16",
+      "n": [
+        "Atlantic Middle East Forum",
+        "École des Hautes Etudes",
+        "Réserviste de Tsahal",
+        "Sciences Po",
+        "Pierre Haski"
+      ]
+    }
+  ]
 }

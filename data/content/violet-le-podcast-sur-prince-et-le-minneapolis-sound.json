@@ -57,34 +57,484 @@
     {
       "titre": "The Family : une famille Deluxe",
       "date": "2026-09-30",
+      "noms": [
+        "Paisley Park",
+        "Nothing Compares",
+        "St Paul Peterson",
+        "Eric Leeds",
+        "Jellybean Johnson",
+        "Jerome Benton",
+        "Susannah Melvoin"
+      ],
       "audio": "https://audio.ausha.co/bWE1mcVM8jEY.mp3?t=1790773635",
       "duree": 10695
     },
     {
       "titre": "THE TIME - Ice Cream Castle / DEZ DICKERSON - Modernaire : Il était une fois au First Avenue",
       "date": "2026-08-04",
+      "noms": [
+        "Purple Rain",
+        "Morris Day",
+        "First Avenue",
+        "Dez Dickerson",
+        "Frédéric Dumeny",
+        "Ice Cream Castle",
+        "Jungle Love",
+        "Jimmy Jam"
+      ],
       "audio": "https://audio.ausha.co/omj9KuDR0nWM.mp3?t=1785765234",
       "duree": 13610
     },
     {
       "titre": "VANITY 6 & APOLLONIA 6 : Prince et ses drôles de dames",
       "date": "2026-06-29",
+      "noms": [
+        "Purple Rain",
+        "Apollonia Kotero"
+      ],
       "audio": "https://audio.ausha.co/y8mVLtpdMrwP.mp3?t=1782727821",
       "duree": 12660
     },
     {
       "titre": "THE TIME : The Time / What Time Is It - Le gang du C.O.O.L",
       "date": "2026-05-19",
+      "noms": [
+        "Minneapolis Sound",
+        "Dirty Mind",
+        "Morris Day",
+        "Time Is It",
+        "Dirty Mind Tour"
+      ],
       "audio": "https://audio.ausha.co/bzdLRhRrp2gv.mp3?t=1779188256",
       "duree": 13785
     },
     {
       "titre": "Piano & A Microphone : l'ultime tournée",
       "date": "2026-04-13",
+      "noms": [
+        "Paisley Park"
+      ],
       "audio": "https://audio.ausha.co/oakGYi0q7jPm.mp3?t=1775221217",
       "duree": 15071
     }
   ],
   "derniere_activite": "2026-09-30",
-  "frequence_jours": 55
+  "frequence_jours": 55,
+  "passages": [
+    {
+      "t": "The Family : une famille Deluxe",
+      "d": "2026-09-30",
+      "n": [
+        "Paisley Park",
+        "Nothing Compares",
+        "St Paul Peterson",
+        "Eric Leeds",
+        "Jellybean Johnson"
+      ]
+    },
+    {
+      "t": "THE TIME - Ice Cream Castle / DEZ DICKERSON - Modernaire : Il était une fois au First Avenue",
+      "d": "2026-08-04",
+      "n": [
+        "Ice Cream Castle",
+        "First Avenue",
+        "Purple Rain",
+        "Morris Day",
+        "Dez Dickerson"
+      ]
+    },
+    {
+      "t": "VANITY 6 & APOLLONIA 6 : Prince et ses drôles de dames",
+      "d": "2026-06-29",
+      "n": [
+        "Purple Rain",
+        "Apollonia Kotero"
+      ]
+    },
+    {
+      "t": "THE TIME : The Time / What Time Is It - Le gang du C.O.O.L",
+      "d": "2026-05-19",
+      "n": [
+        "Time Is It",
+        "Minneapolis Sound",
+        "Dirty Mind",
+        "Morris Day",
+        "Dirty Mind Tour"
+      ]
+    },
+    {
+      "t": "Piano & A Microphone : l'ultime tournée",
+      "d": "2026-04-13",
+      "n": [
+        "Paisley Park"
+      ]
+    },
+    {
+      "t": "Bonus #10 : La Celebration 2025, debriefing et perspectives",
+      "d": "2025-06-18",
+      "n": [
+        "Pierre Jacquet",
+        "Paisley Park"
+      ]
+    },
+    {
+      "t": "Bonus #9 : Ersin Leibowitch - Auteur de \"Prince Xperience. Dans la tête du génie\"",
+      "d": "2025-05-26",
+      "n": [
+        "Ersin Leibowitch",
+        "Prince Xperience"
+      ]
+    },
+    {
+      "t": "HITnRUN Phase Two : That's it !",
+      "d": "2025-02-27",
+      "n": [
+        "Phase Two",
+        "Paisley Park"
+      ]
+    },
+    {
+      "t": "HITnRUN Phase One : Minneapolis Reloaded",
+      "d": "2024-10-29",
+      "n": [
+        "Phase One",
+        "Minneapolis Reloaded",
+        "C’est Joshua Welton",
+        "Art Official Age"
+      ]
+    },
+    {
+      "t": "Art Official Age : Le Testament de Prince ?",
+      "d": "2024-09-03",
+      "n": [
+        "Art Official Age",
+        "Testament de Prince",
+        "Eye Girl"
+      ]
+    },
+    {
+      "t": "PlectrumElectrum : Girl Power",
+      "d": "2024-07-15",
+      "n": [
+        "Girl Power",
+        "Dakota Jazz Club",
+        "Ida Nielsen",
+        "Hannah Ford",
+        "Donna Grantis"
+      ]
+    },
+    {
+      "t": "La période 2011 - 2014 : Du Dakota à Montreux",
+      "d": "2024-05-20",
+      "n": [
+        "Apres The Revolution",
+        "Eye Girl",
+        "Montreux Jazz Festival"
+      ]
+    },
+    {
+      "t": "Bonus #8 : Alfred Bernardin - du Grand Palais au New Morning",
+      "d": "2024-03-19",
+      "n": [
+        "Alfred Bernardin",
+        "Grand Palais",
+        "New Morning",
+        "Main Square Festival"
+      ]
+    },
+    {
+      "t": "20TEN : Un Courrier International",
+      "d": "2024-02-08",
+      "n": [
+        "Courrier International",
+        "Main Square Festival",
+        "New Morning"
+      ]
+    },
+    {
+      "t": "Lotusflow3r : Part 2, MPLSound et Elixer",
+      "d": "2023-12-25",
+      "n": [
+        "Jesse Johnson",
+        "Jimmy Jam",
+        "Terry Lewis",
+        "Grand Palais",
+        "Alfred Bernardin"
+      ]
+    },
+    {
+      "t": "Diamonds & Pearls Super Deluxe : Coffret à bijoux",
+      "d": "2023-10-26",
+      "n": [
+        "Pearls Super Deluxe",
+        "Purple Rain",
+        "Sign O' The Times",
+        "Vault Princier"
+      ]
+    },
+    {
+      "t": "Bonus #7 : Fabrice et Joseph Chantôme évoquent Lotusflow3r",
+      "d": "2023-10-14",
+      "n": [
+        "Joseph Chantôme",
+        "Fabrice Chantôme",
+        "Nicolas Gabet",
+        "Chantôme Family"
+      ]
+    },
+    {
+      "t": "Lotusflow3r : Part 1, Prince méduse Montreux",
+      "d": "2023-07-21",
+      "n": [
+        "Paisley Park",
+        "Elixir de Bria Valente"
+      ]
+    },
+    {
+      "t": "Planet Earth : Ici Londres !",
+      "d": "2023-06-14",
+      "n": [
+        "Planet Earth",
+        "Ici Londres",
+        "Arena de Londres"
+      ]
+    },
+    {
+      "t": "3121 : Viva Las Vegas !",
+      "d": "2023-05-04",
+      "n": [
+        "Viva Las Vegas",
+        "Twin Cities",
+        "Antelo Road"
+      ]
+    },
+    {
+      "t": "Bonus #6 : Musicologie appliquée",
+      "d": "2023-03-28",
+      "n": [
+        "Webster Hall de New York",
+        "Nicolas Gabet",
+        "Violet Aidez"
+      ]
+    },
+    {
+      "t": "The Chocolate Invasion / The Slaughterhouse : The Internet Experience",
+      "d": "2022-12-25",
+      "n": [
+        "Chocolate Invasion",
+        "Internet Experience"
+      ]
+    },
+    {
+      "t": "N.E.W.S. / Xpectation / C-NOTE : Instrus Mentaux",
+      "d": "2022-11-22",
+      "n": [
+        "Instrus Mentaux",
+        "L' Artiste",
+        "Eric Leeds"
+      ]
+    },
+    {
+      "t": "One Nite Alone : Jusqu'au bout de la Nuit",
+      "d": "2022-10-18",
+      "n": [
+        "One Nite Alone",
+        "Rainbow Children",
+        "Music Club"
+      ]
+    },
+    {
+      "t": "The Rainbow Children : L'épisode en public",
+      "d": "2022-08-27",
+      "n": [
+        "Rainbow Children",
+        "Violet Aidez"
+      ]
+    },
+    {
+      "t": "Bonus #5 : Visite de Paisley Park et de The immersive Experience à Chicago",
+      "d": "2022-08-06",
+      "n": [
+        "Visite de Paisley Park",
+        "Paisley Park",
+        "Ultimate Tour",
+        "Immersive Experience",
+        "Violet Aidez"
+      ]
+    },
+    {
+      "t": "Rave Un2 The Joy Fantastic : Le Bug de l'An 2000",
+      "d": "2022-06-19",
+      "n": [
+        "Joy Fantastic",
+        "Clive Davis",
+        "Any di Franco",
+        "Gwen Stefani",
+        "Sheryl Crow"
+      ]
+    },
+    {
+      "t": "The Vault : Un disque qui a du coffre",
+      "d": "2022-05-03",
+      "n": [
+        "Old Friends",
+        "Paisley Park",
+        "Violet Aidez"
+      ]
+    },
+    {
+      "t": "New Power Soul : NPG Acte III",
+      "d": "2022-04-13",
+      "n": [
+        "New Power Soul",
+        "Crystal Ball",
+        "New Power Generation",
+        "Larry Graham",
+        "Chaka Khan Contact"
+      ]
+    },
+    {
+      "t": "The Truth / Kamasutra : les trésors cachés",
+      "d": "2022-03-21",
+      "n": [
+        "Lorsque Prince",
+        "Crystal Ball",
+        "Violet Aidez"
+      ]
+    },
+    {
+      "t": "Crystal Ball 1998 : Bootleg officiel",
+      "d": "2022-03-07",
+      "n": [
+        "Crystal Ball",
+        "Paisley Park",
+        "Violet Aidez"
+      ]
+    },
+    {
+      "t": "Emancipation : Part 3, le futur",
+      "d": "2021-12-31",
+      "n": [
+        "Emancipation Contact",
+        "Violet Aidez"
+      ]
+    },
+    {
+      "t": "Emancipation : Part 2, le présent",
+      "d": "2021-12-25",
+      "n": [
+        "Mayté Mayté",
+        "New Jack Swing",
+        "Teddy Riley"
+      ]
+    },
+    {
+      "t": "Emancipation : Part 1, le passé",
+      "d": "2021-12-13",
+      "n": [
+        "Mayte Garcia",
+        "Violet Aidez"
+      ]
+    },
+    {
+      "t": "Chaos And Disorder : L'album clivant",
+      "d": "2021-11-27",
+      "n": [
+        "Chaos And Disorder",
+        "Violet Aidez"
+      ]
+    },
+    {
+      "t": "The Gold Experience : Welcome 2 The Dawn",
+      "d": "2021-11-09",
+      "n": [
+        "Gold Experience",
+        "See The Dawn",
+        "Violet Aidez"
+      ]
+    },
+    {
+      "t": "Bonus #4 : Exodus",
+      "d": "2021-09-28",
+      "n": [
+        "New Power Generation"
+      ]
+    },
+    {
+      "t": "Exodus : Derrière le masque",
+      "d": "2021-08-26",
+      "n": [
+        "New Power Generation",
+        "Tora Tora"
+      ]
+    },
+    {
+      "t": "Welcome 2 America : Le Monde selon Prince",
+      "d": "2021-07-29",
+      "n": [
+        "Mathieu Bitton",
+        "Morris Hayes"
+      ]
+    },
+    {
+      "t": "Come : Le testament de Prince",
+      "d": "2021-07-15",
+      "n": [
+        "Love Symbol"
+      ]
+    },
+    {
+      "t": "Bonus #3 : L'année 1993",
+      "d": "2021-06-19",
+      "n": [
+        "New Power Generation"
+      ]
+    },
+    {
+      "t": "L'année 1993 : Le sacrifice de Prince",
+      "d": "2021-05-26",
+      "n": [
+        "Love Symbol"
+      ]
+    },
+    {
+      "t": "Bonus #2 : LoveSymbol",
+      "d": "2021-05-09",
+      "n": [
+        "Nicolas Gabet"
+      ]
+    },
+    {
+      "t": "Love Symbol : L'album de la transmutation",
+      "d": "2021-04-22",
+      "n": [
+        "Love Symbol"
+      ]
+    },
+    {
+      "t": "Diamonds And Pearls : Un travail d'orfèvre",
+      "d": "2021-03-22",
+      "n": [
+        "Diamonds And Pearls"
+      ]
+    },
+    {
+      "t": "Graffiti Bridge : L'album maudit",
+      "d": "2021-03-01",
+      "n": [
+        "Graffiti Bridge",
+        "Purple Rain",
+        "Bande Originale"
+      ]
+    },
+    {
+      "t": "Batman : Comics Trip",
+      "d": "2021-02-09",
+      "n": [
+        "Comics Trip",
+        "Tim Burton",
+        "Jack Nicholson"
+      ]
+    }
+  ]
 }

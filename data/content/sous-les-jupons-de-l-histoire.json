@@ -53,34 +53,428 @@
     {
       "titre": "[EXTRAIT] La Duchesse de Berry, son enfance en Sicile",
       "date": "2024-07-25",
+      "noms": [
+        "Marie-Caroline de Bourbon-Siciles",
+        "Duchesse de Berry"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/2c8d1d27-d80b-4c52-9d9a-429c30ce909b.mp3?_=1720699818",
       "duree": 420
     },
     {
       "titre": "Marie-Caroline de Bourbon-Siciles, la Duchesse de Berry",
       "date": "2024-07-23",
+      "noms": [
+        "Marie-Caroline de Bourbon-Siciles",
+        "Duchesse de Berry"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/c6251f1b-94de-4655-bc9b-fc5456d49156.mp3?_=1720687838",
       "duree": 3139
     },
     {
       "titre": "[EXTRAIT] Madame Royale, son enfance à Versailles",
       "date": "2024-07-18",
+      "noms": [
+        "Marie-Thérèse Charlotte de France",
+        "Madame Royale"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/c9e6e351-6957-4bf0-a477-7b8a5e52ded8.mp3?_=1720688250",
       "duree": 365
     },
     {
       "titre": "Madame Royale, l'une des dernières reines de France",
       "date": "2024-07-16",
+      "noms": [
+        "Marie-Thérèse Charlotte de France",
+        "Madame Royale"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/9c8dc38a-dc5c-4c06-8cd0-9ddda161a8e8.mp3?_=1720687482",
       "duree": 3187
     },
     {
       "titre": "[EXTRAIT] La Paiva, son enfance dans un ghetto russe",
       "date": "2023-07-20",
+      "noms": [
+        "Esther Pauline Blanche Lanchmann"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/e0514395-68d6-4bf8-83e9-d261d3075a01.mp3?_=1689152782",
       "duree": 297
     }
   ],
   "derniere_activite": "2024-07-25",
-  "frequence_jours": 2
+  "frequence_jours": 2,
+  "passages": [
+    {
+      "t": "[EXTRAIT] La Duchesse de Berry, son enfance en Sicile",
+      "d": "2024-07-25",
+      "n": [
+        "Duchesse de Berry",
+        "Marie-Caroline de Bourbon-Siciles"
+      ]
+    },
+    {
+      "t": "Marie-Caroline de Bourbon-Siciles, la Duchesse de Berry",
+      "d": "2024-07-23",
+      "n": [
+        "Marie-Caroline de Bourbon-Siciles",
+        "Duchesse de Berry"
+      ]
+    },
+    {
+      "t": "[EXTRAIT] Madame Royale, son enfance à Versailles",
+      "d": "2024-07-18",
+      "n": [
+        "Madame Royale",
+        "Marie-Thérèse Charlotte de France"
+      ]
+    },
+    {
+      "t": "Madame Royale, l'une des dernières reines de France",
+      "d": "2024-07-16",
+      "n": [
+        "Madame Royale",
+        "Marie-Thérèse Charlotte de France"
+      ]
+    },
+    {
+      "t": "[EXTRAIT] La Paiva, son enfance dans un ghetto russe",
+      "d": "2023-07-20",
+      "n": [
+        "Esther Pauline Blanche Lanchmann"
+      ]
+    },
+    {
+      "t": "La Paiva, la comtesse courtisane",
+      "d": "2023-07-18",
+      "n": [
+        "Esther Pauline Blanche Lanchmann"
+      ]
+    },
+    {
+      "t": "[EXTRAIT] Wallis Simpson, son enfance aux Etats-Unis",
+      "d": "2023-07-06",
+      "n": [
+        "Wallis Simpson",
+        "Bessie Simpson Wallis Warfield"
+      ]
+    },
+    {
+      "t": "Wallis Simpson, duchesse de Windsor",
+      "d": "2023-07-04",
+      "n": [
+        "Wallis Simpson"
+      ]
+    },
+    {
+      "t": "[EXTRAIT] Qui était la petite Frida Kahlo ?",
+      "d": "2023-06-29",
+      "n": [
+        "Frida Kahlo"
+      ]
+    },
+    {
+      "t": "Frida Kahlo, l'artiste iconique",
+      "d": "2023-06-27",
+      "n": [
+        "Frida Kahlo"
+      ]
+    },
+    {
+      "t": "[EXTRAIT] Mata Hari et son enfance de princesse",
+      "d": "2023-06-15",
+      "n": [
+        "Mata Hari",
+        "Margaretha Geertruida Zelle"
+      ]
+    },
+    {
+      "t": "Mata Hari, danseuse et espionne",
+      "d": "2023-06-13",
+      "n": [
+        "Mata Hari"
+      ]
+    },
+    {
+      "t": "Christine de Suède, la reine qui se faisait appeler roi",
+      "d": "2023-06-06",
+      "n": [
+        "Christine de Suède"
+      ]
+    },
+    {
+      "t": "Rediffusion - Sarah Bernhardt, monstre sacré du théâtre",
+      "d": "2022-12-20",
+      "n": [
+        "Sarah Bernhardt",
+        "Victor Hugo",
+        "Comédie Française",
+        "Christine Bravo"
+      ]
+    },
+    {
+      "t": "La Comtesse de Châteaubriant, favorite de François 1er",
+      "d": "2022-09-12",
+      "n": [
+        "Comtesse de Châteaubriant",
+        "Françoise de Foix",
+        "Conte de Chateaubriant"
+      ]
+    },
+    {
+      "t": "La Goulue, figure mythique du Moulin Rouge",
+      "d": "2022-09-05",
+      "n": [
+        "Moulin Rouge",
+        "Louise Weber",
+        "Au Moulin Rouge",
+        "French Cancan",
+        "Belle Epoque"
+      ]
+    },
+    {
+      "t": "Gabrielle d'Estrées, le véritable amour d'Henri IV",
+      "d": "2022-08-22",
+      "n": [
+        "Lorsque Gabrielle",
+        "Roger de Bellegarde"
+      ]
+    },
+    {
+      "t": "Madame de Sévigné, grande écrivaine épistolaire",
+      "d": "2022-08-15",
+      "n": [
+        "Madame de Sévigné",
+        "Marquise de Sévigné",
+        "Roi Soleil"
+      ]
+    },
+    {
+      "t": "La Belle Otero, danseuse emblématique de la Belle Epoque",
+      "d": "2022-08-09",
+      "n": [
+        "Belle Otero",
+        "Belle Epoque",
+        "Carolina Otero"
+      ]
+    },
+    {
+      "t": "Pauline Bonaparte, la soeur fougueuse de Napoléon Ier",
+      "d": "2022-08-01",
+      "n": [
+        "Pauline Bonaparte",
+        "Napoléon Ier"
+      ]
+    },
+    {
+      "t": "George Sand, romancière émancipée",
+      "d": "2022-07-25",
+      "n": [
+        "George Sand",
+        "Amantine Aurore Dupin"
+      ]
+    },
+    {
+      "t": "La Grande Mademoiselle, la cousine rebelle de Louis XIV",
+      "d": "2022-07-18",
+      "n": [
+        "Grande Mademoiselle",
+        "Cardinal Mazarin"
+      ]
+    },
+    {
+      "t": "Juliette Drouet, amante secrète de Victor Hugo",
+      "d": "2022-07-04",
+      "n": [
+        "Juliette Drouet",
+        "Victor Hugo"
+      ]
+    },
+    {
+      "t": "Blanche de Castille, reine de caractère",
+      "d": "2022-06-26",
+      "n": [
+        "Blanche de Castille",
+        "Roi Louis"
+      ]
+    },
+    {
+      "t": "La Duchesse de Fontanges, la favorite au destin tragique",
+      "d": "2022-06-20",
+      "n": [
+        "Duchesse de Fontanges",
+        "Marie-Angélique de Scorailles"
+      ]
+    },
+    {
+      "t": "Marie Mancini, amour de jeunesse du Roi Soleil",
+      "d": "2022-06-13",
+      "n": [
+        "Marie Mancini",
+        "Roi Soleil",
+        "Cardinal Mazarin"
+      ]
+    },
+    {
+      "t": "Découvrez le nouveau podcast Tout sur tout HISTOIRE : l'histoire comme vous ne l'avez jamais entendue !",
+      "d": "2022-05-11",
+      "n": [
+        "Découvrez Tout",
+        "Sherlock Holmes"
+      ]
+    },
+    {
+      "t": "Agnès Sorel, dame de Beauté",
+      "d": "2021-10-18",
+      "n": [
+        "Agnès Sorel"
+      ]
+    },
+    {
+      "t": "Ninon de Lenclos, libertine surdouée",
+      "d": "2021-10-09",
+      "n": [
+        "Ninon de Lenclos"
+      ]
+    },
+    {
+      "t": "Louise de Savoie, mère de François 1er",
+      "d": "2021-09-17",
+      "n": [
+        "Louise de Savoie"
+      ]
+    },
+    {
+      "t": "Madame du Barry, de prostituée à favorite royale",
+      "d": "2021-09-09",
+      "n": [
+        "Madame du Barry",
+        "Jeanne Bécu"
+      ]
+    },
+    {
+      "t": "Eugénie de Montijo, impératrice progressiste",
+      "d": "2021-09-02",
+      "n": [
+        "Eugénie de Montijo",
+        "Louis-Napoléon Bonaparte"
+      ]
+    },
+    {
+      "t": "Anne de Bretagne, la bretonne superstar",
+      "d": "2021-08-19",
+      "n": [
+        "Anne de Bretagne"
+      ]
+    },
+    {
+      "t": "Catherine de Médicis, entre humanisme et légende noire 👸🏻",
+      "d": "2021-08-12",
+      "n": [
+        "Catherine de Médicis"
+      ]
+    },
+    {
+      "t": "Madame de Montespan, sublime et cruelle",
+      "d": "2021-08-05",
+      "n": [
+        "Madame de Montespan",
+        "Athénaïs de Montespan"
+      ]
+    },
+    {
+      "t": "La duchesse d’Alençon, sœur préférée de Sissi l'impératrice",
+      "d": "2021-07-29",
+      "n": [
+        "Sophie Charlotte",
+        "Lady Diana"
+      ]
+    },
+    {
+      "t": "Virginia de Castiglione, comtesse et influenceuse",
+      "d": "2021-07-22",
+      "n": [
+        "Virginia de Castiglione",
+        "Francesco Verasis de Castiglione",
+        "Comtesse de Castiglione"
+      ]
+    },
+    {
+      "t": "Marie de Médicis, régente intrigante",
+      "d": "2021-07-20",
+      "n": [
+        "Marie de Médicis",
+        "Palais Pitti"
+      ]
+    },
+    {
+      "t": "La Princesse Palatine, commère du Grand Siècle",
+      "d": "2021-07-09",
+      "n": [
+        "Princesse Palatine",
+        "Grand Siècle",
+        "Élisabeth-Charlotte du Palatinat"
+      ]
+    },
+    {
+      "t": "Marie Leszczynska, reine discrète",
+      "d": "2021-07-02",
+      "n": [
+        "Marie Leszczynska",
+        "Originaire de Pologne",
+        "Histoire de France",
+        "France Louis"
+      ]
+    },
+    {
+      "t": "Marie Marvingt, prodige oubliée",
+      "d": "2021-06-17",
+      "n": [
+        "Marie Marvingt",
+        "Marie Marva",
+        "Guerre Mondiale",
+        "Croix Rouge",
+        "Croix de Guerre"
+      ]
+    },
+    {
+      "t": "La reine Victoria",
+      "d": "2021-06-14",
+      "n": [
+        "Histoire du Royaume-Uni"
+      ]
+    },
+    {
+      "t": "Anne d'Autriche : qui était la mère du Roi Soleil?",
+      "d": "2021-06-09",
+      "n": [
+        "Roi Soleil",
+        "Entre la France",
+        "Histoire de France"
+      ]
+    },
+    {
+      "t": "Hortense de Beauharnais, mère et fille d'empereurs",
+      "d": "2021-05-27",
+      "n": [
+        "Hortense de Beauharnais",
+        "Joséphine de Beauharnais",
+        "Christine Bravo"
+      ]
+    },
+    {
+      "t": "La vénéneuse Marquise de Brinvilliers",
+      "d": "2021-05-20",
+      "n": [
+        "Marquise de Brinvilliers",
+        "Affaire des Poisons",
+        "Christine Bravo"
+      ]
+    },
+    {
+      "t": "Joséphine de Beauharnais, intrigante impératrice",
+      "d": "2021-05-13",
+      "n": [
+        "Joséphine de Beauharnais"
+      ]
+    }
+  ]
 }

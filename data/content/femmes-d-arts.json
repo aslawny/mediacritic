@@ -29,37 +29,74 @@
   "updatedAt": "2026-12-06",
   "episodes_recents": [
     {
+      "titre": "Épisode #79 - Avec Sarah Belmont, journaliste spécialisée art et voyage et autrice",
+      "date": "2026-12-04",
+      "noms": [
+        "Sarah Belmont",
+        "Connaissance des Arts",
+        "Art Newspaper"
+      ],
+      "audio": "https://sphinx.acast.com/p/open/s/65d898547e8f7600174bdf97/e/6b11e220c67dfb83803112e3/media.mp3",
+      "duree": 4590
+    },
+    {
+      "titre": "Épisode #78 - Avec Virginie Friedmann et Delphine Versace, architectes d'intérieur",
+      "date": "2026-11-27",
+      "noms": [
+        "Breakfast Club Femmes",
+        "Grand Mazarin",
+        "Virginie Friedmann",
+        "Delphine Versace",
+        "Mory Sacko",
+        "Hôtel Fouquet's",
+        "Beaux-Arts de Marseille",
+        "Valentine Schlegel"
+      ],
+      "audio": "https://sphinx.acast.com/p/open/s/65d898547e8f7600174bdf97/e/6b08cc5f184190a8183b99ac/media.mp3",
+      "duree": 1647
+    },
+    {
       "titre": "Épisode #77 - Avec Florence Bourgeois, directrice de Paris Photo, et Anna Planas, directrice artistique",
       "date": "2026-11-13",
+      "noms": [
+        "Florence Bourgeois",
+        "Paris Photo",
+        "Anna Planas",
+        "Grand Palais",
+        "Aldeide Delgado"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/65d898547e8f7600174bdf97/e/6af63bb17d5cb93e7d8e4eba/media.mp3",
       "duree": 2984
     },
     {
       "titre": "Épisode #76 - Avec Sophie Delafontaine, directrice artistique de Longchamp",
       "date": "2026-11-06",
+      "noms": [
+        "Sophie Delafontaine",
+        "Tracey Emin",
+        "Geneviève Claisse",
+        "Longchamp Art Festival",
+        "Olivier Bassuet"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/65d898547e8f7600174bdf97/e/6aeced0574a96cc5a4d82fd7/media.mp3",
       "duree": 2070
     },
     {
       "titre": "Épisode #75 - Avec Delphine de Canecaude, présidente de Museum Studio",
       "date": "2026-10-30",
+      "noms": [
+        "Delphine de Canecaude",
+        "Museum Studio",
+        "Diplômée des Beaux-Arts de Paris",
+        "Étoile Rouge",
+        "Grand Palais Immersif",
+        "Chaplin's World"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/65d898547e8f7600174bdf97/e/6ae351f8d925811fc2c61b65/media.mp3",
       "duree": 3136
-    },
-    {
-      "titre": "Épisode #74 - Avec Adriane Grünberg, commissaire-priseur et consultante digitale pour Drouot",
-      "date": "2026-10-23",
-      "audio": "https://sphinx.acast.com/p/open/s/65d898547e8f7600174bdf97/e/6abebdb390f8a952d49ac32b/media.mp3",
-      "duree": 4171
-    },
-    {
-      "titre": "Épisode #73 - Avec Vanessa Clairet Stern, directrice du développement et de la communication de Perrotin",
-      "date": "2026-10-16",
-      "audio": "https://sphinx.acast.com/p/open/s/65d898547e8f7600174bdf97/e/6abeb78ed2d2814e2c3f6a9d/media.mp3",
-      "duree": 3793
     }
   ],
-  "derniere_activite": "2026-11-13",
+  "derniere_activite": "2026-12-04",
   "frequence_jours": 7,
   "avis_publics": {
     "source": "apple",
@@ -86,5 +123,441 @@
         "texte": "Des parcours inspirants, des témoignages authentiques et percutants. Le tout mis en valeur par une journaliste qui s’intéresse profondément à ses invitées et qui les guide à la perfection dans leur récit.…"
       }
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Épisode #79 - Avec Sarah Belmont, journaliste spécialisée art et voyage et autrice",
+      "d": "2026-12-04",
+      "n": [
+        "Sarah Belmont",
+        "Connaissance des Arts",
+        "Art Newspaper"
+      ]
+    },
+    {
+      "t": "Épisode #78 - Avec Virginie Friedmann et Delphine Versace, architectes d'intérieur",
+      "d": "2026-11-27",
+      "n": [
+        "Virginie Friedmann",
+        "Delphine Versace",
+        "Breakfast Club Femmes",
+        "Grand Mazarin",
+        "Mory Sacko"
+      ]
+    },
+    {
+      "t": "Épisode #77 - Avec Florence Bourgeois, directrice de Paris Photo, et Anna Planas, directrice artistique",
+      "d": "2026-11-13",
+      "n": [
+        "Florence Bourgeois",
+        "Paris Photo",
+        "Anna Planas",
+        "Grand Palais",
+        "Aldeide Delgado"
+      ]
+    },
+    {
+      "t": "Épisode #76 - Avec Sophie Delafontaine, directrice artistique de Longchamp",
+      "d": "2026-11-06",
+      "n": [
+        "Sophie Delafontaine",
+        "Tracey Emin",
+        "Geneviève Claisse",
+        "Longchamp Art Festival",
+        "Olivier Bassuet"
+      ]
+    },
+    {
+      "t": "Épisode #75 - Avec Delphine de Canecaude, présidente de Museum Studio",
+      "d": "2026-10-30",
+      "n": [
+        "Delphine de Canecaude",
+        "Museum Studio",
+        "Diplômée des Beaux-Arts de Paris",
+        "Étoile Rouge",
+        "Grand Palais Immersif"
+      ]
+    },
+    {
+      "t": "Épisode #74 - Avec Adriane Grünberg, commissaire-priseur et consultante digitale pour Drouot",
+      "d": "2026-10-23",
+      "n": [
+        "Adriane Grünberg",
+        "École du Louvre"
+      ]
+    },
+    {
+      "t": "Épisode #73 - Avec Vanessa Clairet Stern, directrice du développement et de la communication de Perrotin",
+      "d": "2026-10-16",
+      "n": [
+        "Vanessa Clairet Stern",
+        "Vanessa Clairet",
+        "Michel Rein"
+      ]
+    },
+    {
+      "t": "Épisode #72 - Avec Pauline Loeb, d'une enfance baignée d'art aux foires du monde entier",
+      "d": "2026-10-09",
+      "n": [
+        "Pauline Loeb",
+        "Galerie Kugel",
+        "Pauline Loeb Curates",
+        "Koren Gallery"
+      ]
+    },
+    {
+      "t": "Épisode #71 - Avec Anne-Claudie Coric, directrice générale de Templon",
+      "d": "2026-10-02",
+      "n": [
+        "Anne-Claudie Coric",
+        "Daniel Templon"
+      ]
+    },
+    {
+      "t": "Épisode #70 - 30 minutes d'art : Martine Barrat à Arles, Rose de Markus Schleinzer et les carrières de marbre ",
+      "d": "2026-09-25",
+      "n": [
+        "Martine Barrat",
+        "Rose de Markus Schleinzer",
+        "Markus Schleinzer"
+      ]
+    },
+    {
+      "t": "Épisode #69 - Avec Salomé Monpetit, derrière le compte Match with Art",
+      "d": "2026-09-13",
+      "n": [
+        "Salomé Monpetit",
+        "Almine Rech"
+      ]
+    },
+    {
+      "t": "Épisode #68 - Avec Sibylle de Tavernost, designer et éditrice de tapis contemporains",
+      "d": "2026-05-26",
+      "n": [
+        "Sibylle de Tavernost",
+        "Breakfast Club",
+        "Grand Mazarin",
+        "Nina Ricci",
+        "Inde du Nord"
+      ]
+    },
+    {
+      "t": "Épisode #67 - Avec Lison de Caunes, artiste et artisane d'art, virtuose de la marqueterie de paille",
+      "d": "2026-03-23",
+      "n": [
+        "Lison de Caunes",
+        "Breakfast Club",
+        "Grand Mazarin",
+        "André Groult",
+        "Benoîte Groult"
+      ]
+    },
+    {
+      "t": "Épisode #66 - Avec Chloë Collin, commissaire-priseur, fondatrice de Saint Auction",
+      "d": "2026-03-12",
+      "n": [
+        "Chloë Collin",
+        "Saint Auction",
+        "Breakfast Club",
+        "Grand Mazarin",
+        "Originaire de Rennes"
+      ]
+    },
+    {
+      "t": "Épisode #64 - Avec Willemien Bardawil, illustratrice et designer",
+      "d": "2025-03-21",
+      "n": [
+        "Willemien Bardawil",
+        "Original Duckhead",
+        "Liberty London",
+        "Bon Marché",
+        "Soi Paris"
+      ]
+    },
+    {
+      "t": "Épisode #63 - Avec Tatiana de Nicolay, illustratrice et designer",
+      "d": "2025-02-19",
+      "n": [
+        "Tatiana de Nicolay",
+        "Jaipur Rugs",
+        "Invisible Collection",
+        "Olympia Le Tan"
+      ]
+    },
+    {
+      "t": "Épisode #62 - Avec Tess Dumon, artiste plasticienne, sur les liens entre maternité et création",
+      "d": "2024-10-15",
+      "n": [
+        "Tess Dumon",
+        "Alice Krief",
+        "Belles Fréquences"
+      ]
+    },
+    {
+      "t": "Épisode #61 - Avec Tiffany Bouelle, artiste pluridisciplinaire, sur les liens entre maternité et création",
+      "d": "2024-10-08",
+      "n": [
+        "Tiffany Bouelle",
+        "Alice Krief",
+        "Belles Fréquences"
+      ]
+    },
+    {
+      "t": "Épisode #60 - Avec Héléna Soubeyrand, illustratrice, sur les liens entre maternité et création",
+      "d": "2024-10-01",
+      "n": [
+        "Héléna Soubeyrand",
+        "Alice Krief",
+        "Belles Fréquences"
+      ]
+    },
+    {
+      "t": "Épisode #59 - Avec Cécile Davidovici, artiste et brodeuse",
+      "d": "2024-02-25",
+      "n": [
+        "Cécile Davidovici",
+        "Cécile Davidoci"
+      ]
+    },
+    {
+      "t": "Épisode #58 - Sur l'art et la mode, avec Tiffany Bouelle et Jessica Troisfontaine",
+      "d": "2022-04-21",
+      "n": [
+        "Tiffany Bouelle",
+        "Jessica Troisfontaine"
+      ]
+    },
+    {
+      "t": "Épisode #57 - Avec Emmanuelle Roule, designer, céramiste et enseignante",
+      "d": "2022-04-07",
+      "n": [
+        "Emmanuelle Roule",
+        "Margaux Derhy"
+      ]
+    },
+    {
+      "t": "Épisode #56 - Avec Cécilia Granara, artiste peintre",
+      "d": "2022-03-23",
+      "n": [
+        "Cécilia Granara",
+        "Magazine Femmes",
+        "Madeleine Roger Lacan",
+        "Nathanaëlle Herbelin",
+        "Jean Claracq"
+      ]
+    },
+    {
+      "t": "Épisode #55 - Avec Graciela Iturbide, photographe",
+      "d": "2022-03-03",
+      "n": [
+        "Graciela Iturbide",
+        "Fondation Cartier"
+      ]
+    },
+    {
+      "t": "Épisode #54 - Avec Béatrice Bissara, artiste pluridisciplinaire",
+      "d": "2022-02-17",
+      "n": [
+        "Béatrice Bissara",
+        "Studio Artera",
+        "Club Femmes"
+      ]
+    },
+    {
+      "t": "Épisode #53 - Avec Charlotte Ketabi-Lebard, galeriste, fondatrice de Ketabi Projects",
+      "d": "2022-02-03",
+      "n": [
+        "Charlotte Ketabi-Lebard",
+        "Ketabi Projects",
+        "Magazine Femmes",
+        "Charlotte Ketabi"
+      ]
+    },
+    {
+      "t": "Épisode #52 - Jacqueline Marval, par Camille Lari Roux dit Buisson",
+      "d": "2022-01-20",
+      "n": [
+        "Jacqueline Marval",
+        "Camille Lari Roux",
+        "Comité Jacqueline Marval",
+        "Club Femmes",
+        "Proche des Fauves"
+      ]
+    },
+    {
+      "t": "Épisode #51 - Vivian Maier, par Anne Morin",
+      "d": "2021-12-16",
+      "n": [
+        "Vivian Maier",
+        "Anne Morin"
+      ]
+    },
+    {
+      "t": "Épisode #50 - Avec Sandra Hegedüs, collectionneuse, mécène et fondatrice du SAM Art Projects",
+      "d": "2021-12-02",
+      "n": [
+        "Sandra Hegedüs",
+        "Art Projects",
+        "Observatoire de Paris"
+      ]
+    },
+    {
+      "t": "Épisode #49 - Avec Joana Vasconcelos, artiste multimédia et sculptrice",
+      "d": "2021-11-11",
+      "n": [
+        "Joana Vasconcelos",
+        "Château de Versailles"
+      ]
+    },
+    {
+      "t": "Épisode #48 - Avec Monique Frydman, peintre, pionnière de l'abstraction et militante féministe",
+      "d": "2021-10-21",
+      "n": [
+        "Monique Frydman",
+        "Club Femmes",
+        "Beaux-arts de Toulouse",
+        "Perfect Body"
+      ]
+    },
+    {
+      "t": "Épisode #47 - Avec la photographe Marie Docher, sur la place des femmes dans la photographie",
+      "d": "2021-09-29",
+      "n": [
+        "Marie Docher"
+      ]
+    },
+    {
+      "t": "Épisode #46 - Anni et Josef Albers, par Julia Garimorth",
+      "d": "2021-09-15",
+      "n": [
+        "Josef Albers",
+        "Julia Garimorth",
+        "Moderne de Paris"
+      ]
+    },
+    {
+      "t": "Épisode #44 - Odile Burluraux, co-commissaire de l'exposition \"The Power of My Hands\" au MAM Paris",
+      "d": "2021-05-19",
+      "n": [
+        "Odile Burluraux",
+        "Moderne de Paris",
+        "Keith Haring",
+        "Hans Hartung",
+        "Billie Zangewa"
+      ]
+    },
+    {
+      "t": "Épisode #43 - L'histoire de Georgia O'Keeffe",
+      "d": "2021-05-13",
+      "n": [
+        "L'histoire de Georgia"
+      ]
+    },
+    {
+      "t": "Épisode #42 - Sculpter les rêves, avec Marion Roche, artiste autodidacte et chercheuse",
+      "d": "2021-04-14",
+      "n": [
+        "Marion Roche"
+      ]
+    },
+    {
+      "t": "Épisode #41 - Agnès Thurnauer, artiste plasticienne",
+      "d": "2021-03-31",
+      "n": [
+        "Agnès Thurnauer",
+        "Louis Bourgeois",
+        "Francine Picabia"
+      ]
+    },
+    {
+      "t": "Épisode #40 - Nathalie Guiot, collectionneuse engagée, auteure et fondatrice de la Fondation Thalie",
+      "d": "2021-03-17",
+      "n": [
+        "Nathalie Guiot",
+        "Fondation Thalie",
+        "Tatiana Trouvé",
+        "Caroline Achaintre",
+        "Camille Henrot"
+      ]
+    },
+    {
+      "t": "Épisode #39 - Cécile Fakhoury, galeriste à Abidjan et Dakar",
+      "d": "2021-03-03",
+      "n": [
+        "Cécile Fakhoury"
+      ]
+    },
+    {
+      "t": "Épisode #38 - Sandra Barré, critique, commissaire et spécialiste de l’histoire de l’art olfactif",
+      "d": "2021-02-18",
+      "n": [
+        "Sandra Barré",
+        "Pauline Pavec"
+      ]
+    },
+    {
+      "t": "Épisode #37 - Prune Nourry, artiste plasticienne, sculptrice",
+      "d": "2021-02-04",
+      "n": [
+        "Prune Nourry",
+        "Bon Marché",
+        "Amazone Érogène"
+      ]
+    },
+    {
+      "t": "Épisode #36 - Les couleurs du Liban de Christine Safa, artiste peintre",
+      "d": "2021-01-27",
+      "n": [
+        "Liban de Christine Safa",
+        "Christine Safa",
+        "Etel Adnan"
+      ]
+    },
+    {
+      "t": "Épisode #34 - Camille de Foresta, commissaire-priseur chez Christie's",
+      "d": "2021-01-13",
+      "n": [
+        "Camille de Foresta",
+        "Zizi Jeanmaire",
+        "Yves Saint Laurent"
+      ]
+    },
+    {
+      "t": "Épisode #33 - Avec Marie-Laure Bernadac, co-commissaire de la rétrospective Cindy Sherman à la FLV",
+      "d": "2020-12-23",
+      "n": [
+        "Marie-Laure Bernadac",
+        "Cindy Sherman",
+        "Fondation Louis Vuitton"
+      ]
+    },
+    {
+      "t": "Épisode #32 - Olivia de Fayet et Fanny Saulay, fondatrices de la galerie Wilo & Grove",
+      "d": "2020-12-16",
+      "n": [
+        "Olivia de Fayet",
+        "Fanny Saulay"
+      ]
+    },
+    {
+      "t": "Épisode #31 - Cécile Godefroy, historienne de l'art, sur Sonia Delaunay",
+      "d": "2020-12-09",
+      "n": [
+        "Cécile Godefroy",
+        "Sonia Delaunay",
+        "Ville de Paris",
+        "Robert Delaunay"
+      ]
+    },
+    {
+      "t": "Épisode #30 - Elsa & Johanna, photographes et réalisatrices",
+      "d": "2020-11-26",
+      "n": [
+        "Elsa Parra",
+        "Johanna Benaïnous",
+        "Art Paris",
+        "Cindy Sherman"
+      ]
+    }
+  ]
 }

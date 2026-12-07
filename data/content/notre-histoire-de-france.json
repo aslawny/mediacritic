@@ -55,34 +55,273 @@
     {
       "titre": "Napoléon Ier, la chute de l'Empereur (2/2)",
       "date": "2025-12-23",
+      "noms": [
+        "Thierry Lentz",
+        "Fondation Napoléon",
+        "Charles-Eloi Vial",
+        "Laëtitia de Witt",
+        "Jérôme Korkikian"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/2213244.mp3?origin=rss",
       "duree": 1394
     },
     {
       "titre": "Napoléon Ier, la chute de l'Empereur (1/2)",
       "date": "2025-12-23",
+      "noms": [
+        "Napoléon Ier",
+        "Thierry Lentz",
+        "Fondation Napoléon",
+        "Charles-Eloi Vial",
+        "Laëtitia de Witt",
+        "Jérôme Korkikian"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/2213228.mp3?origin=rss",
       "duree": 1386
     },
     {
       "titre": "Bonaparte et Joséphine, un couple impérial (2/2)",
       "date": "2025-12-17",
+      "noms": [
+        "Joséphine de Beauharnais",
+        "Thierry Lentz",
+        "Fondation Napoléon",
+        "Marie-Hélène Baylac",
+        "Pierre Branda",
+        "Yannick Adam de Villiers"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/2213219.mp3?origin=rss",
       "duree": 1412
     },
     {
       "titre": "Bonaparte et Joséphine, un couple impérial (1/2)",
       "date": "2025-12-17",
+      "noms": [
+        "Napoléon Bonaparte",
+        "Thierry Lentz",
+        "Fondation Napoléon",
+        "Marie-Hélène Baylac",
+        "Pierre Branda",
+        "Yannick Adam de Villiers"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/2213212.mp3?origin=rss",
       "duree": 1164
     },
     {
       "titre": "Louis XVI et Marie-Antoinette face à la Révolution (2/2)",
       "date": "2025-12-10",
+      "noms": [
+        "Maximilien Robespierre",
+        "Charles-Eloi Vial",
+        "Hervé Leuwers",
+        "Université de Lille",
+        "Cécile Berly",
+        "Ségolène Chaplin"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/2206281.mp3?origin=rss",
       "duree": 1763
     }
   ],
   "derniere_activite": "2025-12-23",
-  "frequence_jours": 1
+  "frequence_jours": 1,
+  "passages": [
+    {
+      "t": "Napoléon Ier, la chute de l'Empereur (2/2)",
+      "d": "2025-12-23",
+      "n": [
+        "Napoléon Ier",
+        "Thierry Lentz",
+        "Fondation Napoléon",
+        "Charles-Eloi Vial",
+        "Laëtitia de Witt"
+      ]
+    },
+    {
+      "t": "Napoléon Ier, la chute de l'Empereur (1/2)",
+      "d": "2025-12-23",
+      "n": [
+        "Napoléon Ier",
+        "Thierry Lentz",
+        "Fondation Napoléon",
+        "Charles-Eloi Vial",
+        "Laëtitia de Witt"
+      ]
+    },
+    {
+      "t": "Bonaparte et Joséphine, un couple impérial (2/2)",
+      "d": "2025-12-17",
+      "n": [
+        "Joséphine de Beauharnais",
+        "Thierry Lentz",
+        "Fondation Napoléon",
+        "Marie-Hélène Baylac",
+        "Pierre Branda"
+      ]
+    },
+    {
+      "t": "Bonaparte et Joséphine, un couple impérial (1/2)",
+      "d": "2025-12-17",
+      "n": [
+        "Napoléon Bonaparte",
+        "Thierry Lentz",
+        "Fondation Napoléon",
+        "Marie-Hélène Baylac",
+        "Pierre Branda"
+      ]
+    },
+    {
+      "t": "Louis XVI et Marie-Antoinette face à la Révolution (2/2)",
+      "d": "2025-12-10",
+      "n": [
+        "Maximilien Robespierre",
+        "Charles-Eloi Vial",
+        "Hervé Leuwers",
+        "Université de Lille",
+        "Cécile Berly"
+      ]
+    },
+    {
+      "t": "Louis XVI et Marie-Antoinette face à la Révolution ( 1/2)",
+      "d": "2025-12-10",
+      "n": [
+        "Autrichienne Marie-Antoinette",
+        "Charles-Eloi Vial",
+        "Hervé Leuwers",
+        "Université de Lille",
+        "Cécile Berly"
+      ]
+    },
+    {
+      "t": "Louis XV à l'ombre des Lumières (2/2)",
+      "d": "2025-12-08",
+      "n": [
+        "Pierre-Yves Beaurepaire",
+        "Université Côte",
+        "Cécile Berly",
+        "Hélène Delalex",
+        "Château de Versailles"
+      ]
+    },
+    {
+      "t": "Louis XV à l'ombre des Lumières (1/2)",
+      "d": "2025-12-03",
+      "n": [
+        "Madame de Pompadour",
+        "Pierre-Yves Beaurepaire",
+        "Université Côte",
+        "Cécile Berly",
+        "Hélène Delalex"
+      ]
+    },
+    {
+      "t": "Louis XIV, le monarque absolu (2/2)",
+      "d": "2025-11-26",
+      "n": [
+        "Joël Cornette",
+        "Sophie Vergnes",
+        "Stéphane Guerre",
+        "Pauline Liétar"
+      ]
+    },
+    {
+      "t": "Louis XIV, le monarque absolu (1/2)",
+      "d": "2025-11-26",
+      "n": [
+        "Joël Cornette",
+        "Sophie Vergnes",
+        "Stéphane Guerre",
+        "Pauline Liétar"
+      ]
+    },
+    {
+      "t": "Louis XIII, le dilemme d'un roi (2/2)",
+      "d": "2025-11-21",
+      "n": [
+        "Tatiana Debbagi Baranova",
+        "Fanny Cosandey",
+        "Stéphane Van Damme",
+        "Histoire des Sciences",
+        "François Tribolet"
+      ]
+    },
+    {
+      "t": "Louis XIII, le dilemme d'un roi (1/2)",
+      "d": "2025-11-21",
+      "n": [
+        "Marie de Médicis",
+        "Tatiana Debbagi Baranova",
+        "Fanny Cosandey",
+        "Stéphane Van Damme",
+        "Histoire des Sciences"
+      ]
+    },
+    {
+      "t": "Le retour de Notre Histoire de France (Saison 2)",
+      "d": "2025-11-13",
+      "n": [
+        "Histoire de France",
+        "Sonia Rolland"
+      ]
+    },
+    {
+      "t": "Les noces rouges d’Henri IV et de la Reine Margot (2/2)",
+      "d": "2024-11-13",
+      "n": [
+        "Reine Margot",
+        "Catherine de Médicis",
+        "Henri de Navarre"
+      ]
+    },
+    {
+      "t": "Les noces rouges d’Henri IV et de la Reine Margot (1/2)",
+      "d": "2024-11-13",
+      "n": [
+        "Reine Margot",
+        "Catherine de Médicis",
+        "Henri de Navarre"
+      ]
+    },
+    {
+      "t": "Jeanne d’Arc face aux Anglais (1/2)",
+      "d": "2024-11-06",
+      "n": [
+        "Cent Ans"
+      ]
+    },
+    {
+      "t": "L’empire de Charlemagne (2/2)",
+      "d": "2024-10-23",
+      "n": [
+        "L’empire de Charlemagne"
+      ]
+    },
+    {
+      "t": "L’empire de Charlemagne (1/2)",
+      "d": "2024-10-23",
+      "n": [
+        "L’empire de Charlemagne"
+      ]
+    },
+    {
+      "t": "Vercingétorix contre César (2/2)",
+      "d": "2024-10-09",
+      "n": [
+        "Romains de Gaule"
+      ]
+    },
+    {
+      "t": "Vercingétorix contre César (1/2)",
+      "d": "2024-10-09",
+      "n": [
+        "Jules César"
+      ]
+    },
+    {
+      "t": "Bande-annonce",
+      "d": "2024-09-27",
+      "n": [
+        "Histoire de France"
+      ]
+    }
+  ]
 }

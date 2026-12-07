@@ -32,24 +32,39 @@
     {
       "titre": "CLICHÉ \"S\" Épisode 4 - Akim Omiri, avec Rima Hassan, Médine & Ary Ohayon",
       "date": "2026-10-27",
+      "noms": [
+        "Akim Omiri",
+        "Rima Hassan",
+        "Ary Ohayon",
+        "Salle Pleyel"
+      ],
       "audio": "https://content.rss.com/episodes/396346/3271184/cliche-s-akim-omiri/2026_10_27_16_22_56_82728031-9125-4159-ae69-317bee4999ba.mp3",
       "duree": 7640
     },
     {
       "titre": "CLICHÉ \"S\" Épisode 3 - Akim Omiri, Ilona, Pierre Metzger & Tatiana",
       "date": "2026-08-26",
+      "noms": [
+        "Akim Omiri"
+      ],
       "audio": "https://content.rss.com/episodes/396346/3083012/cliche-s-akim-omiri/2026_08_20_06_21_18_c7b4bf22-56c3-4413-ab80-7c4faf148bd0.mp3",
       "duree": 6918
     },
     {
       "titre": "CLICHÉ \"S\" Épisode 2 - Akim Omiri, Marie Desroles, Richard Sabak & Gaetan Husson",
       "date": "2026-08-12",
+      "noms": [
+        "Akim Omiri"
+      ],
       "audio": "https://content.rss.com/episodes/396346/3036964/cliche-s-akim-omiri/2026_07_31_07_23_46_a43ad9de-c663-45fe-876b-794b6fba1833.mp3",
       "duree": 7311
     },
     {
       "titre": "CLICHÉ \"S\" Épisode 1 - Akim Omiri, Lala Sagna, Urbain et Morgane Meli",
       "date": "2026-07-29",
+      "noms": [
+        "Akim Omiri"
+      ],
       "audio": "https://content.rss.com/episodes/396346/3031852/cliche-s-akim-omiri/2026_07_29_14_26_12_35b24816-6135-41bb-b06f-0a3545a1e0ad.mp3",
       "duree": 7661
     }
@@ -81,5 +96,44 @@
         "texte": "Merci ça a fait patienter la longue attente du come back de la Riposte !!!! C’est vraiment cool de tous mieux vous connaître tout en abordant des sujets importants Merci on vous aime vraiment merci beaucoup PS : Urbain s’en ai pris plein la tête mais il a fait son mea culpa à la…"
       }
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "CLICHÉ \"S\" Épisode 4 - Akim Omiri, avec Rima Hassan, Médine & Ary Ohayon",
+      "d": "2026-10-27",
+      "n": [
+        "Akim Omiri",
+        "Rima Hassan",
+        "Ary Ohayon",
+        "Salle Pleyel"
+      ]
+    },
+    {
+      "t": "CLICHÉ \"S\" Épisode 3 - Akim Omiri, Ilona, Pierre Metzger & Tatiana",
+      "d": "2026-08-26",
+      "n": [
+        "Akim Omiri",
+        "Pierre Metzger"
+      ]
+    },
+    {
+      "t": "CLICHÉ \"S\" Épisode 2 - Akim Omiri, Marie Desroles, Richard Sabak & Gaetan Husson",
+      "d": "2026-08-12",
+      "n": [
+        "Akim Omiri",
+        "Marie Desroles",
+        "Richard Sabak",
+        "Gaetan Husson"
+      ]
+    },
+    {
+      "t": "CLICHÉ \"S\" Épisode 1 - Akim Omiri, Lala Sagna, Urbain et Morgane Meli",
+      "d": "2026-07-29",
+      "n": [
+        "Akim Omiri",
+        "Lala Sagna",
+        "Morgane Meli"
+      ]
+    }
+  ]
 }

@@ -28,34 +28,89 @@
   "updatedAt": "2026-07-22",
   "episodes_recents": [
     {
-      "titre": "GPU - Comment le hardware génère des tokens ? (nvidia ecosystem)",
-      "date": "2026-11-22",
-      "video": "C6MxgWrL7D8"
+      "titre": "IA - les limites de l'output token par seconde",
+      "date": "2026-12-05",
+      "noms": [
+        "Progressons Ensemble"
+      ],
+      "video": "6M6Ndb7Ji1c"
     },
     {
-      "titre": "Harness - Qu'est-ce que c'est ?? simples démos",
-      "date": "2026-11-16",
-      "video": "JigV57W0vb4"
+      "titre": "Kubernetes 045 - Initialisation du cluster & premier master | kubeadm",
+      "date": "2026-12-04",
+      "noms": [
+        "Progressons Ensemble"
+      ],
+      "video": "em2ajkHft_4"
     },
     {
-      "titre": "Qu'est-ce qu'un service Up ?? #sysadmin",
-      "date": "2026-11-13",
-      "video": "7jxCVltLeMM"
+      "titre": "IA - Infrastructure : Composants & Challenges",
+      "date": "2026-11-30",
+      "noms": [
+        "Progressons Ensemble"
+      ],
+      "video": "IfdvVACXU4Q"
     },
     {
-      "titre": "Attention aux silos y compris en SCRUM #software",
-      "date": "2026-11-13",
-      "video": "uvGDKEKQ27U"
+      "titre": "IA - Le Poids d'un Token",
+      "date": "2026-11-29",
+      "noms": [
+        "Progressons Ensemble"
+      ],
+      "video": "3XeaRRtdDYQ"
     },
     {
-      "titre": "Contexte & Harness Engineering",
-      "date": "2026-11-11",
-      "video": "le2QWGzmPXc"
+      "titre": "IA - Manager d'Agents",
+      "date": "2026-11-29",
+      "noms": [
+        "Progressons Ensemble"
+      ],
+      "video": "fafg-IeGsKQ"
     }
   ],
-  "derniere_activite": "2026-11-22",
+  "derniere_activite": "2026-12-05",
   "frequence_jours": 1,
   "videos": [
+    {
+      "titre": "IA - les limites de l'output token par seconde",
+      "date": "2026-12-05",
+      "video": "6M6Ndb7Ji1c"
+    },
+    {
+      "titre": "Kubernetes 045 - Initialisation du cluster & premier master | kubeadm",
+      "date": "2026-12-04",
+      "video": "em2ajkHft_4"
+    },
+    {
+      "titre": "IA - Infrastructure : Composants & Challenges",
+      "date": "2026-11-30",
+      "video": "IfdvVACXU4Q"
+    },
+    {
+      "titre": "IA - Le Poids d'un Token",
+      "date": "2026-11-29",
+      "video": "3XeaRRtdDYQ"
+    },
+    {
+      "titre": "IA - Manager d'Agents",
+      "date": "2026-11-29",
+      "video": "fafg-IeGsKQ"
+    },
+    {
+      "titre": "Q&A - novembre 2026",
+      "date": "2026-11-28",
+      "video": "tjF5tjCspAo"
+    },
+    {
+      "titre": "IA - Comment des poids arrivent sur un GPU ?",
+      "date": "2026-11-28",
+      "video": "rE9g5P1-krk"
+    },
+    {
+      "titre": "IA - Prefill vs Decode",
+      "date": "2026-11-27",
+      "video": "-MLjW2EAILg"
+    },
     {
       "titre": "GPU - Comment le hardware génère des tokens ? (nvidia ecosystem)",
       "date": "2026-11-22",
@@ -90,46 +145,7 @@
       "titre": "Traefik en tant que Gateway API",
       "date": "2026-11-07",
       "video": "6h4GvKYJUVQ"
-    },
-    {
-      "titre": "Wazuh - réaction à une attaque SSH #cybersécurité #opensource",
-      "date": "2026-11-07",
-      "video": "Fz0MkaSavig"
-    },
-    {
-      "titre": "NATS - 03. Nats vs la concurrence (kafka, rabbitmq...)",
-      "date": "2026-11-05",
-      "video": "OWB5qh_jLRQ"
-    },
-    {
-      "titre": "Kubernetes 043 - Installation - Kubeadm : introduction",
-      "date": "2026-11-03",
-      "video": "lbzO26-D-P0"
-    },
-    {
-      "titre": "Kubernetes 042 - DaemonSets : c'est quoi ? démo (node exporter)",
-      "date": "2026-11-01",
-      "video": "BdXhAvXDqWY"
-    },
-    {
-      "titre": "Traefik - la Gateway API",
-      "date": "2026-10-31",
-      "video": "pQEi75ZNk_s"
-    },
-    {
-      "titre": "La Production rien que la Production ;) #formation",
-      "date": "2026-10-30",
-      "video": "LxbOACsLvlU"
-    },
-    {
-      "titre": "La Dette technique et le Run #linux #computer",
-      "date": "2026-10-30",
-      "video": "ttKgve8ZMzw"
-    },
-    {
-      "titre": "Routine IA - Centraliser la connaissance #ia",
-      "date": "2026-10-28",
-      "video": "pRPCjz8lKg0"
     }
-  ]
+  ],
+  "passages": []
 }

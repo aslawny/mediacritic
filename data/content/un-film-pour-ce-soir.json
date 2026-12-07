@@ -56,34 +56,418 @@
     {
       "titre": "Mr. Nobody",
       "date": "2021-01-22",
+      "noms": [
+        "Jaco Van Dormael"
+      ],
       "audio": "https://sphinx.acast.com/un-film-pour-ce-soir/mr.nobody/media.mp3",
       "duree": 364
     },
     {
       "titre": "Malveillance",
       "date": "2021-01-21",
+      "noms": [
+        "Jaume Balaguero"
+      ],
       "audio": "https://sphinx.acast.com/un-film-pour-ce-soir/malveillance/media.mp3",
       "duree": 376
     },
     {
       "titre": "Vaiana",
       "date": "2021-01-20",
+      "noms": [
+        "Ron Clements",
+        "John Musker"
+      ],
       "audio": "https://sphinx.acast.com/un-film-pour-ce-soir/vaiana/media.mp3",
       "duree": 367
     },
     {
       "titre": "Killing Bono",
       "date": "2021-01-19",
+      "noms": [
+        "Nick Hamm"
+      ],
       "audio": "https://sphinx.acast.com/un-film-pour-ce-soir/killingbono/media.mp3",
       "duree": 297
     },
     {
       "titre": "Panikeum sur l'an 2000",
       "date": "2021-01-15",
+      "noms": [
+        "Matthieu Bayle"
+      ],
       "audio": "https://sphinx.acast.com/un-film-pour-ce-soir/panikeumsurlan2000/media.mp3",
       "duree": 360
     }
   ],
   "derniere_activite": "2021-01-22",
-  "frequence_jours": 0
+  "frequence_jours": 0,
+  "passages": [
+    {
+      "t": "Mr. Nobody",
+      "d": "2021-01-22",
+      "n": [
+        "Jaco Van Dormael"
+      ]
+    },
+    {
+      "t": "Malveillance",
+      "d": "2021-01-21",
+      "n": [
+        "Jaume Balaguero"
+      ]
+    },
+    {
+      "t": "Vaiana",
+      "d": "2021-01-20",
+      "n": [
+        "Ron Clements",
+        "John Musker"
+      ]
+    },
+    {
+      "t": "Killing Bono",
+      "d": "2021-01-19",
+      "n": [
+        "Killing Bono",
+        "Nick Hamm"
+      ]
+    },
+    {
+      "t": "Panikeum sur l'an 2000",
+      "d": "2021-01-15",
+      "n": [
+        "Matthieu Bayle"
+      ]
+    },
+    {
+      "t": "The Cloverfield Paradox",
+      "d": "2021-01-06",
+      "n": [
+        "Cloverfield Paradox",
+        "Julius Onah"
+      ]
+    },
+    {
+      "t": "The Prom",
+      "d": "2021-01-06",
+      "n": [
+        "Ryan Murphy"
+      ]
+    },
+    {
+      "t": "Fantasme",
+      "d": "2021-01-05",
+      "n": [
+        "Éléonore Costes"
+      ]
+    },
+    {
+      "t": "Cabal",
+      "d": "2021-01-01",
+      "n": [
+        "Clive Barker"
+      ]
+    },
+    {
+      "t": "Tout Ressemblance...",
+      "d": "2020-12-31",
+      "n": [
+        "Michel Denisot"
+      ]
+    },
+    {
+      "t": "Hardcore Henry",
+      "d": "2020-12-31",
+      "n": [
+        "Hardcore Henry",
+        "Ilya Naishuller"
+      ]
+    },
+    {
+      "t": "Spy Kids 2",
+      "d": "2020-12-30",
+      "n": [
+        "Spy Kids",
+        "Robert Rodriguez"
+      ]
+    },
+    {
+      "t": "Mort à 2020",
+      "d": "2020-12-29",
+      "n": [
+        "Charlie Brooker"
+      ]
+    },
+    {
+      "t": "Soul",
+      "d": "2020-12-25",
+      "n": [
+        "Pete Docter"
+      ]
+    },
+    {
+      "t": "Santa & Cie",
+      "d": "2020-12-24",
+      "n": [
+        "Alain Chabat"
+      ]
+    },
+    {
+      "t": "Batman : Le Défi",
+      "d": "2020-12-23",
+      "n": [
+        "Tim Burton"
+      ]
+    },
+    {
+      "t": "Le Drôle de Noël de Scrooge",
+      "d": "2020-12-22",
+      "n": [
+        "Drôle de Noël de Scrooge",
+        "Robert Zemeckis"
+      ]
+    },
+    {
+      "t": "Elfe",
+      "d": "2020-12-21",
+      "n": [
+        "Jon Favreau"
+      ]
+    },
+    {
+      "t": "Compliance",
+      "d": "2020-12-18",
+      "n": [
+        "Craig Zobel"
+      ]
+    },
+    {
+      "t": "Juste la fin du monde",
+      "d": "2020-12-18",
+      "n": [
+        "Xavier Dolan"
+      ]
+    },
+    {
+      "t": "Silent Hill",
+      "d": "2020-12-17",
+      "n": [
+        "Silent Hill",
+        "Christophe Gans"
+      ]
+    },
+    {
+      "t": "Les Enfants du Temps",
+      "d": "2020-12-16",
+      "n": [
+        "Enfants du Temps",
+        "Makoto Shinkai"
+      ]
+    },
+    {
+      "t": "À bord du Darjeeling Limited",
+      "d": "2020-12-15",
+      "n": [
+        "Darjeeling Limited",
+        "Wes Anderson"
+      ]
+    },
+    {
+      "t": "The Lords of Salem",
+      "d": "2020-12-11",
+      "n": [
+        "Rob Zombie"
+      ]
+    },
+    {
+      "t": "Mektoub My Love : Canto Uno",
+      "d": "2020-12-10",
+      "n": [
+        "Mektoub My Love",
+        "Canto Uno",
+        "Abdelatif Kechiche"
+      ]
+    },
+    {
+      "t": "His House",
+      "d": "2020-12-10",
+      "n": [
+        "His House",
+        "Remi Weekes"
+      ]
+    },
+    {
+      "t": "Le Grand Bain",
+      "d": "2020-12-08",
+      "n": [
+        "Grand Bain",
+        "Gilles Lellouche"
+      ]
+    },
+    {
+      "t": "Joint Security Area",
+      "d": "2020-12-04",
+      "n": [
+        "Joint Security Area",
+        "Park Chan-Wook"
+      ]
+    },
+    {
+      "t": "Petite Fille",
+      "d": "2020-12-03",
+      "n": [
+        "Petite Fille",
+        "Sebastien Lifshitz"
+      ]
+    },
+    {
+      "t": "La Plage",
+      "d": "2020-12-03",
+      "n": [
+        "Danny Boyle"
+      ]
+    },
+    {
+      "t": "L'Étrange Noël de Mr Jack",
+      "d": "2020-12-01",
+      "n": [
+        "Étrange Noël de Mr Jack",
+        "Henry Selick"
+      ]
+    },
+    {
+      "t": "Trilogie Cornetto",
+      "d": "2020-11-30",
+      "n": [
+        "Trilogie Cornetto",
+        "Edgar Wright"
+      ]
+    },
+    {
+      "t": "Play",
+      "d": "2020-11-26",
+      "n": [
+        "Anthony Marciano"
+      ]
+    },
+    {
+      "t": "Speed Racer",
+      "d": "2020-11-25",
+      "n": [
+        "Speed Racer"
+      ]
+    },
+    {
+      "t": "Le Grinch",
+      "d": "2020-11-24",
+      "n": [
+        "Ron Howard"
+      ]
+    },
+    {
+      "t": "The Interview",
+      "d": "2020-11-23",
+      "n": [
+        "Evan Goldberg",
+        "Seth Rogen"
+      ]
+    },
+    {
+      "t": "The Man From Earth",
+      "d": "2020-11-20",
+      "n": [
+        "Man From Earth",
+        "Richard Schenkman"
+      ]
+    },
+    {
+      "t": "Les Étoiles Vagabondes",
+      "d": "2020-11-20",
+      "n": [
+        "Étoiles Vagabondes"
+      ]
+    },
+    {
+      "t": "The Walk",
+      "d": "2020-11-18",
+      "n": [
+        "Robert Zemeckis"
+      ]
+    },
+    {
+      "t": "Toy Story 2",
+      "d": "2020-11-17",
+      "n": [
+        "Toy Story",
+        "John Lasseter"
+      ]
+    },
+    {
+      "t": "Felicità",
+      "d": "2020-11-16",
+      "n": [
+        "Bruno Merle"
+      ]
+    },
+    {
+      "t": "Magnolia",
+      "d": "2020-11-13",
+      "n": [
+        "Paul Thomas Anderson"
+      ]
+    },
+    {
+      "t": "Jumbo",
+      "d": "2020-11-12",
+      "n": [
+        "Zoé Wittock"
+      ]
+    },
+    {
+      "t": "Basic Instinct",
+      "d": "2020-11-12",
+      "n": [
+        "Basic Instinct",
+        "Paul Verhoeven"
+      ]
+    },
+    {
+      "t": "La Véritable Histoire du Petit Chaperon Rouge",
+      "d": "2020-11-11",
+      "n": [
+        "Véritable Histoire du Petit",
+        "Chaperon Rouge",
+        "Cory Edwards"
+      ]
+    },
+    {
+      "t": "Steak",
+      "d": "2020-11-10",
+      "n": [
+        "Quentin Dupieux"
+      ]
+    },
+    {
+      "t": "Alléluia",
+      "d": "2020-11-06",
+      "n": [
+        "Fabrice du Welz"
+      ]
+    },
+    {
+      "t": "99 Francs",
+      "d": "2020-11-05",
+      "n": [
+        "Jan Kounen"
+      ]
+    },
+    {
+      "t": "C'était un rendez-vous",
+      "d": "2020-11-04",
+      "n": [
+        "Claude Lelouch"
+      ]
+    }
+  ]
 }

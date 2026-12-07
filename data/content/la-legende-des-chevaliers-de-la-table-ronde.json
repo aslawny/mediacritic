@@ -61,25 +61,29 @@
   "derniere_activite": "2026-05-15",
   "frequence_jours": 7,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-05",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mostrecent",
+    "releve": "2026-12-07",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "Slytherin mythologic bee",
+        "titre": "Waw",
+        "texte": "J’ai un mot à dire Waw juste Waw c’est IN-CROY-ABLE !!!!!! Voilà ,c’est tout ,merci pour ce podcast de qualité j’espère que vous verrez mon message. Bonne continuation ! LA FAN de mythologie grecque ❤️"
+      },
+      {
+        "note": 5,
+        "auteur": "Aude26400",
+        "titre": "Souvenir",
+        "texte": "Merci pour cette rediffusion J’avais 10 ans lorsque, je l’ai écouté pour la première fois et jamais oublié. Merci encore."
+      },
+      {
+        "note": 4,
+        "auteur": "Sido775",
+        "titre": "Super contenu mais incomplet",
+        "texte": "C’est toujours un plaisir de découvrir ou de faire découvrir vos contenus de qualité. Mais quel dommage que tous les épisodes ne soient pas disponibles."
+      }
     ]
   }
 }

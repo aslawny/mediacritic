@@ -30,24 +30,64 @@
     {
       "titre": "Épisode 4 - Amère Omerta",
       "date": "2026-05-18",
+      "noms": [
+        "Médecin Malgré Moi Une",
+        "Yassine Belhadj",
+        "Samuel Just Conception Graphique",
+        "Lucie Raijasse Remerciements",
+        "Jean-Michel Flavigny",
+        "Théo Benoit de Coignac",
+        "Alix Morel",
+        "Nina Zeller"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/69e746de6e5b90839a1174ce/e/6a044dfa3eb6452356f49db2/media.mp3",
       "duree": 2346
     },
     {
       "titre": "Épisode 3 - D'abord ne pas nuire",
       "date": "2026-05-11",
+      "noms": [
+        "Médecin Malgré Moi Une",
+        "Yassine Belhadj",
+        "Laure Schmitz",
+        "Jérôme Lanvin",
+        "Victor Basset",
+        "Alix Morel",
+        "Nina Zeller",
+        "Théotime Gault"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/69e746de6e5b90839a1174ce/e/6a0198b553be193dbd29b678/media.mp3",
       "duree": 2370
     },
     {
       "titre": "Épisode 2 - Pronostic surengagé",
       "date": "2026-05-04",
+      "noms": [
+        "Médecin Malgré",
+        "Yassine Belhadj",
+        "Nina Zeller",
+        "Joan Dupont",
+        "Oumama Badarani",
+        "Victor Basset",
+        "Valérie Buffon",
+        "Léo Cornec"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/69e746de6e5b90839a1174ce/e/69f4bf849dcd58edd9eb20d6/media.mp3",
       "duree": 2235
     },
     {
       "titre": "Épisode 1 - Constat de décès d'une ambition",
       "date": "2026-04-27",
+      "noms": [
+        "Médecin Malgré",
+        "Yassine Belhadj",
+        "Samuel Just",
+        "Conception Graphique",
+        "Lucie Raijasse",
+        "Théotime Gault",
+        "Karim Belhadj",
+        "Hanane Belhadj"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/69e746de6e5b90839a1174ce/e/69ef82407cc011b3f647e76b/media.mp3",
       "duree": 2007
     }
@@ -79,5 +119,63 @@
         "texte": "Yassine et son équipe nous embarquent, dès le début de cette incroyable fiction, dans un voyage insoupçonné : celui d’un médecin qui, à peine « validé » par le système, se questionne sur ses motivations profondes.…"
       }
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Épisode 4 - Amère Omerta",
+      "d": "2026-05-18",
+      "n": [
+        "Amère Omerta",
+        "Médecin Malgré Moi Une",
+        "Yassine Belhadj",
+        "Samuel Just Conception Graphique",
+        "Lucie Raijasse Remerciements",
+        "Jean-Michel Flavigny",
+        "Théo Benoit de Coignac",
+        "Alix Morel"
+      ]
+    },
+    {
+      "t": "Épisode 3 - D'abord ne pas nuire",
+      "d": "2026-05-11",
+      "n": [
+        "Médecin Malgré Moi Une",
+        "Yassine Belhadj",
+        "Laure Schmitz",
+        "Jérôme Lanvin",
+        "Victor Basset",
+        "Alix Morel",
+        "Nina Zeller",
+        "Théotime Gault"
+      ]
+    },
+    {
+      "t": "Épisode 2 - Pronostic surengagé",
+      "d": "2026-05-04",
+      "n": [
+        "Médecin Malgré",
+        "Yassine Belhadj",
+        "Nina Zeller",
+        "Joan Dupont",
+        "Oumama Badarani",
+        "Victor Basset",
+        "Valérie Buffon",
+        "Léo Cornec"
+      ]
+    },
+    {
+      "t": "Épisode 1 - Constat de décès d'une ambition",
+      "d": "2026-04-27",
+      "n": [
+        "Médecin Malgré",
+        "Yassine Belhadj",
+        "Samuel Just",
+        "Conception Graphique",
+        "Lucie Raijasse",
+        "Théotime Gault",
+        "Karim Belhadj",
+        "Hanane Belhadj"
+      ]
+    }
+  ]
 }

@@ -26,25 +26,29 @@
   "addedAt": "2026-05-16",
   "updatedAt": "2026-12-06",
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-04",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mosthelpful",
+    "releve": "2026-12-07",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "bruno gilbert",
+        "titre": "Un régal pour la cochlée",
+        "texte": "Bonjour madame AURÉLIE MOREAU et merci pour votre charme vocal et vos présentations toujours très compréhensibles pour le mélomane qui a toujours besoin d’une bonne radio avec d’excellentes émissions comme la votre ! Bruno Gilbert G."
+      },
+      {
+        "note": 5,
+        "auteur": "Misterblandino",
+        "titre": "Très instructif",
+        "texte": "Un podcast pédagogique qui donne un très bon aperçu des chanteurs, chefs ou musiciens présentés. Merci pour votre sélection qui me permet d’enrichir ma culture musicale."
+      },
+      {
+        "note": 5,
+        "auteur": "docteur malade",
+        "titre": "Passionnant",
+        "texte": "Découverte de compositeurs , d’interprètes , de musiciens moins connus ! Bravo"
+      }
     ]
   }
 }

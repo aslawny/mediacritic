@@ -28,34 +28,78 @@
   "updatedAt": "2026-08-06",
   "episodes_recents": [
     {
+      "titre": "Tout le monde peut copier mon app avec l'IA. (Mon plan pour survivre.)",
+      "date": "2026-12-03",
+      "noms": [
+        "Partners Manager",
+        "Loic Coutal Chapitrage",
+        "Leo Acqueberge"
+      ],
+      "video": "mHDL77v3phI"
+    },
+    {
+      "titre": "Claude a domotisé tout mon appart pour 34€.",
+      "date": "2026-11-26",
+      "noms": [
+        "Partners Manager",
+        "Loic Coutal Chapitrage",
+        "Début du Home Tour",
+        "Home Assistant",
+        "Leo Acqueberge"
+      ],
+      "video": "Dr7dO_UX-yY"
+    },
+    {
+      "titre": "Je n'ai plus de plan B à cause de l'IA.",
+      "date": "2026-11-23",
+      "noms": [
+        "Partners Manager",
+        "Loic Coutal Chapitrage",
+        "Leo Acqueberge"
+      ],
+      "video": "ftexqszrMRY"
+    },
+    {
       "titre": "Claude Code a redesigné toutes mes apps, voici comment le contrôler.",
       "date": "2026-11-02",
+      "noms": [
+        "Partners Manager",
+        "Loic Coutal Chapitrage",
+        "Claude Design",
+        "Claude Code",
+        "Leo Acqueberge"
+      ],
       "video": "dnWqOu85fn4"
     },
     {
       "titre": "Mon app rapportait 1000€/mois, mais j'en avais honte.",
       "date": "2026-10-29",
+      "noms": [
+        "Partners Manager",
+        "Loic Coutal Chapitrage",
+        "Leo Acqueberge"
+      ],
       "video": "bqMBqcwR8vg"
-    },
-    {
-      "titre": "Je suis fatigué de l'IA, mais c'est quand même incroyable de pouvoir réaliser l'app de ses rêves !",
-      "date": "2026-10-01",
-      "video": "QkX4OV2SXh8"
-    },
-    {
-      "titre": "Trouver un emploi de développeur en 2026. (Une recruteuse nous explique..)",
-      "date": "2026-09-21",
-      "video": "9pPfsFDN6l0"
-    },
-    {
-      "titre": "J'ai pris deux mois pour vous apprendre à construire ses projets avec l'IA.",
-      "date": "2026-09-20",
-      "video": "11bzQAy8FRo"
     }
   ],
-  "derniere_activite": "2026-11-02",
-  "frequence_jours": 4,
+  "derniere_activite": "2026-12-03",
+  "frequence_jours": 7,
   "videos": [
+    {
+      "titre": "Tout le monde peut copier mon app avec l'IA. (Mon plan pour survivre.)",
+      "date": "2026-12-03",
+      "video": "mHDL77v3phI"
+    },
+    {
+      "titre": "Claude a domotisé tout mon appart pour 34€.",
+      "date": "2026-11-26",
+      "video": "Dr7dO_UX-yY"
+    },
+    {
+      "titre": "Je n'ai plus de plan B à cause de l'IA.",
+      "date": "2026-11-23",
+      "video": "ftexqszrMRY"
+    },
     {
       "titre": "Claude Code a redesigné toutes mes apps, voici comment le contrôler.",
       "date": "2026-11-02",
@@ -115,21 +159,92 @@
       "titre": "3 ans à construire mon SaaS MeetSponsors : BILAN",
       "date": "2026-06-18",
       "video": "Eu8Jn-JFZ0g"
+    }
+  ],
+  "passages": [
+    {
+      "t": "Claude a domotisé tout mon appart pour 34€.",
+      "d": "2026-11-26",
+      "n": [
+        "Début du Home Tour",
+        "Home Assistant"
+      ]
     },
     {
-      "titre": "Ce que PERSONNE ne dit quand vous vous lancez dans le développement d'une app.",
-      "date": "2026-06-15",
-      "video": "QPtErR49f4Q"
+      "t": "Claude Code a redesigné toutes mes apps, voici comment le contrôler.",
+      "d": "2026-11-02",
+      "n": [
+        "Claude Design",
+        "Claude Code"
+      ]
     },
     {
-      "titre": "Comment j’ai trouvé mes premiers clients.",
-      "date": "2026-06-14",
-      "video": "TnMV4SXpNGQ"
+      "t": "Je suis fatigué de l'IA, mais c'est quand même incroyable de pouvoir réaliser l'app de ses rêves !",
+      "d": "2026-10-01",
+      "n": [
+        "Final Cut"
+      ]
     },
     {
-      "titre": "Le cold email est MORT en 2026 ?",
-      "date": "2026-06-07",
-      "video": "sZT1WsBHAAU"
+      "t": "Trouver un emploi de développeur en 2026. (Une recruteuse nous explique..)",
+      "d": "2026-09-21",
+      "n": [
+        "Retrouvez Shirley"
+      ]
+    },
+    {
+      "t": "Il y a une anomalie sur le marché des devs en ce moment. (Seniors, Juniors...)",
+      "d": "2026-07-30",
+      "n": [
+        "Essayez le Connector de Hostinger",
+        "Suivez Shirley",
+        "Shirleyyych Mon"
+      ]
+    },
+    {
+      "t": "La haine des Vibe Coders (Le Drama du YouTuber qui m'a Hack)",
+      "d": "2026-07-24",
+      "n": [
+        "Vibe Coder",
+        "Loic Coutal Miniamaker",
+        "Robin Servoisier"
+      ]
+    },
+    {
+      "t": "J'ai regardé une entrepreneuse démonter mon produit pendant 30 minutes.",
+      "d": "2026-07-21",
+      "n": [
+        "Meet Sponsors",
+        "L'exercice du Roast",
+        "Roast Endscreen"
+      ]
+    },
+    {
+      "t": "Ces 5 technologies aident vraiment ma mère atteinte d'Alzheimer (reproduisez les facilement).",
+      "d": "2026-06-29",
+      "n": [
+        "Télé Xiaomi",
+        "Webcam Logitech",
+        "Clé Zigbee",
+        "Dongle Plus",
+        "Aqara Détecteur de Présence"
+      ]
+    },
+    {
+      "t": "Ma mère m'oublie à cause d'Alzheimer (ce que je fais avec les IA pour l'aider)",
+      "d": "2026-06-25",
+      "n": [
+        "Introduction Endscreen"
+      ]
+    },
+    {
+      "t": "J'ai demandé au Lead Dev de Google quel était le FUTUR du développeur.",
+      "d": "2026-06-22",
+      "n": [
+        "Varun Mohan",
+        "Lead Dev de Google",
+        "Outro Endscreen"
+      ]
     }
   ]
 }
