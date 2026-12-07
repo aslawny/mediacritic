@@ -120,7 +120,11 @@ def construire(donnees):
 _PRENOMS = set()
 _PAS_PRENOM = {"one", "game", "let's", "paris", "france", "claude", "louie", "saint", "sainte",
                "san", "santa", "mont", "lac", "cap", "port", "fort", "grand", "grande", "petit",
-               "petite", "new", "big", "super", "radio", "studio", "label", "notre", "dame", "sciences"}
+               "petite", "new", "big", "super", "radio", "studio", "label", "notre", "dame", "sciences",
+               # 07/12/2026 : marques et institutions vues dans le bloc
+               "apple", "club", "digital", "europe", "fondation", "institut", "learning", "marvel",
+               "miss", "ouest", "sud", "travel"}
+_PAS_PERSONNE = {"madeleine de proust"}   # expression, pas une personne
 MAX_PERSONNES = 6
 
 
@@ -138,8 +142,11 @@ def _apprendre_prenoms(donnees):
 
 def est_personne(nom):
     mots = nom.split()
-    return (2 <= len(mots) <= 3 and mots[0].lower() in _PRENOMS
+    return (2 <= len(mots) <= 3 and mots[0].lower() in _PRENOMS and nom.lower() not in _PAS_PERSONNE
             and _ratio(mots[-1]) <= 0.2 and valable(nom))
+
+
+_PAS_INTERVIEW = re.compile(r"\b(le[çc]ons?|r[ée]sum[ée]s?|livres?|book|citations?|d'apr[èe]s|selon|biographie|hommage)\b", re.I)
 
 
 def _invite(nom, titre):
@@ -147,6 +154,11 @@ def _invite(nom, titre):
     t = titre or ""
     # « X : … » peut etre une actualite SUR la personne (« Clara Luciani : la
     # reedition de son album ») : non retenu. Dans le doute, « on en parle ».
+    # « 5 lecons … avec Peter Thiel » : resume de son livre, pas une interview
+    # (07/12/2026). Un titre qui annonce un resume, des lecons, un livre ou
+    # des citations ne prouve pas un passage au micro.
+    if _PAS_INTERVIEW.search(t):
+        return False
     return bool(re.search(r"\b(avec|feat\.?|ft\.?|re[çc]oit|invit[ée]e?s?\s*:|en compagnie de)\s+(?:[\w’'-]+\s+){0,2}?" + n, t, re.I))
 
 
@@ -159,10 +171,15 @@ def personnes(slug, donnees_fiche):
     soi = cle((donnees_fiche.get("description") or "") + " " + (donnees_fiche.get("author") or ""))
     propre = cle(donnees_fiche.get("title") or "")
     auteur = cle(donnees_fiche.get("author") or "")
+    # Prenom seul dans l'auteur ou la description (« le podcast de Patrick » :
+    # Patrick Beja sur AppLoad, 07/12/2026) : sans doute l'animateur. Mieux
+    # vaut oublier un invite qu'en inventer un.
+    mots_soi = set(re.findall(r"[a-zà-ÿ]+", ((donnees_fiche.get("description") or "") + " "
+                                             + (donnees_fiche.get("author") or "")).lower()))
     ici = {}
     for e in _episodes(donnees_fiche):
         for n in noms_episode(e):
-            if est_personne(n) and cle(n) not in soi:
+            if est_personne(n) and cle(n) not in soi and n.split()[0].lower() not in mots_soi:
                 ici.setdefault(cle(n), n)
 
     def meme_emission(s):
