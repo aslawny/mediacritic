@@ -187,7 +187,7 @@
     '.cs-barre,.cs-video,.cs-lire,.ecl-btn,.mc-ec-carte,' +              // commandes
     '.card-title,.c-title,.sim-title,.rank-title,.podium-title,.cl-titre,.top-titre,' +
     '.ep-titre,.mcj-titre,.mcj-l-quoi,.mcj-pourquoi,.av-titre,.av-texte,.ep-list,' +
-    '.ep-tous-corps,.ecl-el-jouer,.fiche-header h1,.ep-header h1';      // contenu
+    '.ep-tous-corps,.ecl-el-jouer,.fiche-header h1,.ep-header h1,.rq';      // contenu
   function epurerNoeud(n) {
     var p = n.parentElement, v = n.nodeValue;
     if (!p || !v || !/[^\s\w]/.test(v) || p.closest(INTACT)) return;
@@ -315,4 +315,7 @@
   // App mobile, étape 2 : navigation du bas, « Continuer l'écoute » (03/12/2026).
   var sa = d.createElement('script'); sa.src = '/assets/app.js';
   d.head.appendChild(sa);
+  // App mobile, étape 2a : vue recherche du téléphone (07/12/2026).
+  var sr = d.createElement('script'); sr.src = '/assets/recherche.js';
+  d.head.appendChild(sr);
 })();

@@ -669,3 +669,52 @@ html.mc-console .mc-ec-play.cs-doublon{display:none!important}
 .mc-red-n{font:12px var(--cs-mono);opacity:.65;margin-top:2px!important}
 .mc-red-b{margin:0!important;flex:none}
 @media (max-width:480px){.mc-bou .mc-nv-vu{display:inline-block}.mc-bou-suivre{padding:0 8px}}
+
+/* ---------- App mobile, étape 2a : vue recherche (assets/recherche.js, 07/12/2026) ----------
+ * Téléphone et app installée : plein écran, seulement des émissions. */
+.rq{position:fixed;inset:0;z-index:600;display:flex;flex-direction:column;background:var(--cs-panneau);color:var(--cs-encre);
+  font:500 14px/1.3 var(--mc-font);padding-top:env(safe-area-inset-top)}
+.rq[hidden]{display:none}
+html.rq-ouvert body{overflow:hidden}
+html.rq-ouvert .cs-barre,html.rq-ouvert .cs-video,html.rq-ouvert .mc-app-nav,html.rq-ouvert .mc-toast{z-index:610}
+html.rq-clavier .cs-barre,html.rq-clavier .mc-app-nav,html.rq-clavier .cs-video{display:none!important}
+html.rq-ouvert .mc-liste-pill,html.rq-ouvert .mc-app-invite{display:none!important}
+.rq-haut{display:flex;align-items:center;gap:8px;padding:8px 10px;border-bottom:1px solid var(--mc-line);flex:none}
+.rq-retour{flex:none;width:44px;height:44px;display:grid;place-items:center;border:0;background:none;color:inherit;border-radius:10px;cursor:pointer}
+.rq-retour svg{width:22px;height:22px}
+.rq-champ{flex:1;min-width:0;display:flex;align-items:center;gap:6px;height:44px;padding:0 6px 0 12px;border-radius:12px;
+  background:var(--cs-touche);border:2px solid var(--cs-trait)}
+.rq-champ>svg{flex:none;width:18px;height:18px;opacity:.7}
+.rq-champ input{flex:1;min-width:0;border:0;background:none;color:inherit;font:500 16px var(--mc-font);outline:0;padding:0}
+.rq-champ input::-webkit-search-cancel-button{display:none}
+.rq-vider{flex:none;width:32px;height:32px;border:0;background:none;color:var(--mc-text-2);font-size:15px;cursor:pointer;visibility:hidden}
+.rq-saisie .rq-vider{visibility:visible}
+.rq-puces{display:flex;gap:6px;padding:8px 12px;overflow-x:auto;flex:none;scrollbar-width:none}
+.rq-puces::-webkit-scrollbar{display:none}
+.rq-puce{flex:none;height:32px;padding:0 12px;border-radius:999px;border:1px solid var(--mc-line-2);background:none;color:var(--mc-text-2);
+  font:600 12px var(--cs-mono);white-space:nowrap;cursor:pointer}
+.rq-puce[aria-pressed="true"]{background:var(--cs-encre);color:var(--cs-panneau);border-color:var(--cs-encre)}
+.rq-corps{flex:1;overflow-y:auto;overscroll-behavior:contain;padding-bottom:calc(96px + env(safe-area-inset-bottom))}
+html.mc-app .rq-corps{padding-bottom:calc(96px + var(--mc-nav-h,0px) + env(safe-area-inset-bottom))}
+.rq-lbl{margin:0;padding:12px 14px 4px;font:700 11px var(--cs-mono);text-transform:uppercase;letter-spacing:.06em;color:var(--mc-text-2)}
+.rq-lbl-ligne{display:flex;align-items:center;justify-content:space-between;padding-right:6px}
+.rq-effacer{border:0;background:none;color:var(--mc-text-2);font:600 12px var(--mc-font);text-decoration:underline;padding:10px 8px;cursor:pointer}
+.rq-recentes{list-style:none;margin:0;padding:0 8px}
+.rq-recente{width:100%;text-align:left;border:0;background:none;color:inherit;font:500 15px var(--mc-font);padding:9px 6px;cursor:pointer}
+.rq-recente::before{content:"↺  ";color:var(--mc-text-2)}
+.rq-info{margin:0;padding:24px 16px;color:var(--mc-text-2)}
+.rq-liste{list-style:none;margin:0;padding:0}
+.rq-li{display:flex;align-items:center;gap:8px;min-height:60px;padding:6px 10px 6px 12px;border-bottom:1px solid var(--mc-line)}
+.rq-l{flex:1;min-width:0;display:flex;align-items:center;gap:10px;color:inherit;text-decoration:none}
+.rq-img{flex:none;width:44px;height:44px;border-radius:8px;object-fit:cover;background:var(--cs-touche)}
+.rq-tx{min-width:0;display:flex;flex-direction:column;gap:2px}
+.rq-t1{font-weight:700;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rq-t2{font-size:12px;color:var(--mc-text-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rq-mc{font:700 11px var(--cs-mono);color:var(--cs-orange-txt)}
+html.mc-console .rq .mc-ec-carte.rq-plus{position:static;order:1;flex:none;width:40px;height:40px;margin:0;font-size:20px;border-radius:10px;
+  background:var(--cs-touche);color:var(--cs-encre);border:1.5px solid var(--cs-trait);box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none}
+html.mc-console .rq .cs-lire{order:2;flex:none;width:40px;height:40px;margin:0}
+.rq-plus-res{display:block;margin:14px auto;height:44px;padding:0 18px;border-radius:12px;border:2px solid var(--cs-trait);
+  background:var(--cs-touche);color:var(--cs-encre);font:700 13px var(--cs-mono);cursor:pointer}
+@media (min-width:761px){html:not(.mc-app) .rq{display:none}}
+html.mc-console .rq .mc-ec-carte.rq-plus.rq-deja{color:var(--cs-orange-txt);border-color:var(--cs-orange-txt)}

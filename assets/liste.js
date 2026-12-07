@@ -192,7 +192,7 @@
   }
   var RE_FICHE = /(?:^|\/)fiches\/([a-z0-9][a-z0-9-]*)\.html(?:[?#].*)?$/;
   var RE_EP = /(?:^|\/)episodes\/([a-z0-9][a-z0-9-]*\.html)(?:[?#].*)?$/;
-  var EXCLU = 'header,footer,nav,.mch,.mcf,.mcj,.ecl,#mys,.mc-ec,.ep-list,.ep-tous,.ep-nav,.bd-apercu';
+  var EXCLU = 'header,footer,nav,.mch,.mcf,.mcj,.ecl,#mys,.mc-ec,.ep-list,.ep-tous,.ep-nav,.bd-apercu,.rq';
   var cacheMC = null;
   function jsonDe(url) {
     return fetch(url, { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); });

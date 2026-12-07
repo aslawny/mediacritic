@@ -1,0 +1,301 @@
+/* App mobile, étape 2a (07/12/2026, skill mediacritic-mobile) : vue recherche.
+ * Téléphone (≤ 760 px) et app installée seulement ; l'ordinateur ne change pas.
+ * Chargé par console.js. Toucher la loupe, le champ de recherche de l'accueil
+ * ou arriver avec ?q= ouvre une vue plein écran qui ne montre QUE des
+ * émissions : une ligne compacte par émission, « + » (Ma liste) et ▶ (lit
+ * l'émission, jamais notre épisode par défaut). Toucher la ligne ouvre la fiche.
+ *  - Le « + » est un .mc-ec-carte (géré par liste.js) ; le ▶ est posé par
+ *    console.js à côté de lui (mêmes règles : barre prête, émissions muettes
+ *    de data/non-lisible.json sans ▶) et lu par barre.js.
+ *  - Même recherche que l'accueil : Fuse.js, mêmes poids, catalogue complet
+ *    chargé à l'ouverture de la vue seulement.
+ *  - 30 résultats, puis « Plus de résultats » : jamais de chargement au
+ *    défilement (décision du 28/11).
+ *  - Retour du téléphone ou ← : la vue se ferme, la page reste telle quelle.
+ *  - Recherches récentes : localStorage « mc-recherches-v1 » (5 au plus). */
+(function () {
+  'use strict';
+  if (window.MCRecherche) return;
+  window.MCRecherche = true;
+  var d = document, h = d.documentElement, CLE = 'mc-recherches-v1', PAS = 30;
+  var mobile = window.matchMedia ? matchMedia('(max-width: 760px)') : { matches: false };
+  function actif() { return mobile.matches || h.classList.contains('mc-app'); }
+  function ga(n, p) { try { if (window.gtag) window.gtag('event', n, p || {}); } catch (e) {} }
+  var EN = h.classList.contains('mc-i18n');
+  function T(fr, en) { return EN ? en : fr; }
+  function el(t, c, x) { var n = d.createElement(t); if (c) n.className = c; if (x != null) n.textContent = x; return n; }
+
+  /* ---------- données ---------- */
+  var catalogue = null, fuse = null, chargement = null;
+  function script(src) {
+    return new Promise(function (ok, ko) {
+      if (window.Fuse) return ok();
+      var s = d.createElement('script'); s.src = src; s.onload = ok; s.onerror = ko; d.head.appendChild(s);
+    });
+  }
+  function charger() {
+    if (chargement) return chargement;
+    chargement = Promise.all([
+      fetch('/data/catalog.json').then(function (r) { if (!r.ok) throw 0; return r.json(); }),
+      script('/assets/vendor/fuse-7.2.0.min.js')
+    ]).then(function (x) {
+      catalogue = Array.isArray(x[0]) ? x[0] : [];
+      fuse = new Fuse(catalogue, { keys: [{ name: 'title', weight: .5 }, { name: 'author', weight: .2 },
+        { name: 'categories', weight: .2 }, { name: 'description', weight: .1 }],
+        threshold: .35, includeScore: true, minMatchCharLength: 2 });
+    }).catch(function () { chargement = null; throw 0; });
+    return chargement;
+  }
+  // Les plus populaires : podcasts par nombre d'avis Apple, chaînes par
+  // abonnés, classés chacun dans leur type puis alternés (mêmes raisons que
+  // la popularité de l'accueil : les deux signaux ne se comparent pas).
+  function populaires() {
+    var p = catalogue.filter(function (i) { return i.type !== 'youtube' && i.ratingCount; })
+      .sort(function (a, b) { return b.ratingCount - a.ratingCount; }).slice(0, 4);
+    var y = catalogue.filter(function (i) { return i.type === 'youtube' && i.subscribers; })
+      .sort(function (a, b) { return b.subscribers - a.subscribers; }).slice(0, 3);
+    var r = [];
+    for (var k = 0; k < 4; k++) { if (p[k]) r.push(p[k]); if (y[k]) r.push(y[k]); }
+    return r;
+  }
+
+  /* ---------- recherches récentes ---------- */
+  function recentes() {
+    try { var l = JSON.parse(localStorage.getItem(CLE) || '[]'); return Array.isArray(l) ? l.filter(function (x) { return typeof x === 'string'; }).slice(0, 5) : []; }
+    catch (e) { return []; }
+  }
+  function memoriser(q) {
+    q = (q || '').trim(); if (q.length < 2) return;
+    var l = recentes().filter(function (x) { return x.toLowerCase() !== q.toLowerCase(); });
+    l.unshift(q.slice(0, 60));
+    try { localStorage.setItem(CLE, JSON.stringify(l.slice(0, 5))); } catch (e) {}
+  }
+
+  /* ---------- affichage ---------- */
+  var FILTRES = [
+    ['tous', T('Tous', 'All'), function () { return true; }],
+    ['pod', T('Podcasts', 'Podcasts'), function (i) { return i.type !== 'youtube'; }],
+    ['yt', 'YouTube', function (i) { return i.type === 'youtube'; }],
+    ['mc', T('Notés MC', 'Rated by MC'), function (i) { return i.mcNote != null; }],
+    ['indep', T('Indés', 'Indie'), function (i) { return !!i.independant; }]
+  ];
+  var vue, champ, puces, corps, filtre = 'tous', resultats = [], montres = 0, ouvert = false, pousse = false, minuterie;
+
+  function nombre(n) { return String(n).replace('.', ','); }
+  function abonnes(n) {
+    if (n >= 1e6) return nombre(Math.round(n / 1e5) / 10) + ' M ' + T('abonnés', 'subscribers');
+    if (n >= 1e3) return nombre(Math.round(n / 100) / 10) + ' k ' + T('abonnés', 'subscribers');
+    return n + ' ' + T('abonnés', 'subscribers');
+  }
+  // Vignette réduite (~100 px) : mêmes hôtes que mcVignette() de l'accueil.
+  function petite(u) {
+    u = String(u || '');
+    if (/^https:\/\/is\d-ssl\.mzstatic\.com\//.test(u)) return u.replace(/\/(\d{2,4})x\1(bb|bf|sr|cc)?\.(jpg|jpeg|png|webp)$/, '/100x100$2.webp');
+    if (/^https:\/\/yt3\.(googleusercontent|ggpht)\.com\//.test(u)) return u.replace(/=s\d{2,4}(-.*?)?$/, '=s88$1');
+    return u;
+  }
+  function ligne(i) {
+    var li = el('li', 'rq-li');
+    var a = el('a', 'rq-l'); a.href = '/fiches/' + i.slug + '.html';
+    var im = el('img', 'rq-img'); im.alt = ''; im.width = 44; im.height = 44; im.loading = 'lazy'; im.decoding = 'async';
+    var src = petite(i.image);
+    if (src) {
+      im.src = src;
+      if (src !== i.image) { im.setAttribute('data-o', i.image); im.onerror = function () { this.onerror = null; this.src = this.getAttribute('data-o'); }; }
+      if (/\/\/yt3\./.test(src)) im.referrerPolicy = 'no-referrer';
+    }
+    var tx = el('span', 'rq-tx');
+    tx.appendChild(el('span', 'rq-t1', i.title || i.slug));
+    var t2 = el('span', 'rq-t2');
+    t2.appendChild(d.createTextNode(i.type === 'youtube' ? 'YouTube' : 'Podcast'));
+    if (i.author && i.author !== i.title) t2.appendChild(d.createTextNode(' · ' + i.author));
+    var note = null;
+    if (i.mcNote != null) { note = el('span', 'rq-mc', 'MC ' + nombre(i.mcNote)); }
+    else if (i.type === 'youtube' && i.subscribers) note = d.createTextNode(' · ' + abonnes(i.subscribers));
+    else if (i.rating) note = d.createTextNode(' · ★ ' + nombre(i.rating));
+    if (note) { if (note.nodeType === 1) t2.appendChild(d.createTextNode(' · ')); t2.appendChild(note); }
+    tx.appendChild(t2);
+    a.appendChild(im); a.appendChild(tx); li.appendChild(a);
+    // « + » de liste.js ; console.js lui adjoint le ▶ (ou pas, émission muette).
+    var b = el('button', 'mc-ec-carte rq-plus', '+'); b.type = 'button';
+    b.setAttribute('data-mc-fiche', i.slug);
+    b.setAttribute('aria-label', 'Ajouter le dernier épisode de ' + (i.title || i.slug) + ' à ma liste d\'écoute');
+    b.title = T('Ajouter à Ma liste', 'Add to my list');
+    li.appendChild(b);
+    return li;
+  }
+  // ✓ durable : émissions déjà dans la liste active (« mc-liste-v1 », lu seulement).
+  function dansListe() {
+    var l = null, r = {};
+    try { l = JSON.parse(localStorage.getItem('mc-liste-v1') || 'null'); } catch (e) {}
+    if (!l) return r;
+    var items = Array.isArray(l.listes) ? ((l.listes.filter(function (x) { return x.id === l.active; })[0] || l.listes[0] || {}).items || []) : (l.items || []);
+    items.forEach(function (it) { var m = /\/fiches\/([a-z0-9-]+)\.html/.exec((it && it.lien) || ''); if (m) r[m[1]] = 1; });
+    return r;
+  }
+  function coches() {
+    if (!corps) return;
+    var l = dansListe();
+    corps.querySelectorAll('.rq-plus').forEach(function (b) {
+      if (b.getAttribute('aria-busy') === 'true') return;
+      var oui = !!l[b.getAttribute('data-mc-fiche')];
+      b.textContent = oui ? '✓' : '+'; b.classList.toggle('rq-deja', oui);
+    });
+  }
+  function section(titre) { var p = el('p', 'rq-lbl', titre); corps.appendChild(p); }
+  function accueilVue() {
+    corps.textContent = '';
+    var r = recentes();
+    if (r.length) {
+      var tete = el('div', 'rq-lbl-ligne'); tete.appendChild(el('p', 'rq-lbl', T('Recherches récentes', 'Recent searches')));
+      var eff = el('button', 'rq-effacer', T('Effacer', 'Clear')); eff.type = 'button';
+      eff.addEventListener('click', function () { try { localStorage.removeItem(CLE); } catch (e) {} accueilVue(); champ.focus(); });
+      tete.appendChild(eff); corps.appendChild(tete);
+      var ul = el('ul', 'rq-recentes');
+      r.forEach(function (q) {
+        var li = el('li'), bt = el('button', 'rq-recente', q); bt.type = 'button';
+        bt.addEventListener('click', function () { champ.value = q; chercher(); });
+        li.appendChild(bt); ul.appendChild(li);
+      });
+      corps.appendChild(ul);
+    }
+    if (!catalogue) { corps.appendChild(el('p', 'rq-info', T('Chargement de l\'annuaire…', 'Loading the directory…'))); return; }
+    section(T('Les plus populaires', 'Most popular'));
+    var ul2 = el('ul', 'rq-liste'); populaires().forEach(function (i) { ul2.appendChild(ligne(i)); }); corps.appendChild(ul2);
+    coches();
+  }
+  function majPuces() {
+    puces.querySelectorAll('button').forEach(function (b) {
+      var k = b.getAttribute('data-f'), on = k === filtre;
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      var f = FILTRES.filter(function (x) { return x[0] === k; })[0];
+      b.textContent = f[1] + (on && champ.value.trim().length >= 2 && catalogue ? ' · ' + resultats.length : '');
+    });
+  }
+  function afficher() {
+    corps.textContent = '';
+    if (!resultats.length) {
+      corps.appendChild(el('p', 'rq-info', T('Aucune émission trouvée. Essaie un autre mot ou un autre filtre.', 'No show found. Try another word or filter.')));
+      return;
+    }
+    var ul = el('ul', 'rq-liste'); corps.appendChild(ul);
+    montres = 0; plus(ul);
+  }
+  function plus(ul) {
+    var fin = Math.min(resultats.length, montres + PAS);
+    for (var k = montres; k < fin; k++) ul.appendChild(ligne(resultats[k]));
+    montres = fin;
+    var ancien = corps.querySelector('.rq-plus-res'); if (ancien) ancien.remove();
+    if (montres < resultats.length) {
+      var b = el('button', 'rq-plus-res', T('Plus de résultats', 'More results') + ' (' + (resultats.length - montres) + ')'); b.type = 'button';
+      b.addEventListener('click', function () { plus(ul); coches(); });
+      corps.appendChild(b);
+    }
+  }
+  function chercher() {
+    var q = champ.value.trim();
+    vue.classList.toggle('rq-saisie', !!champ.value);
+    if (q.length < 2) { resultats = []; majPuces(); accueilVue(); return; }
+    if (!fuse) { corps.textContent = ''; corps.appendChild(el('p', 'rq-info', T('Chargement de l\'annuaire…', 'Loading the directory…'))); return; }
+    var f = FILTRES.filter(function (x) { return x[0] === filtre; })[0][2];
+    resultats = fuse.search(q).map(function (r) { return r.item; }).filter(f);
+    majPuces(); afficher(); coches();
+  }
+
+  function construire() {
+    vue = el('div', 'rq'); vue.hidden = true;
+    vue.setAttribute('role', 'dialog'); vue.setAttribute('aria-modal', 'true');
+    vue.setAttribute('aria-label', T('Rechercher une émission', 'Search for a show'));
+    var haut = el('div', 'rq-haut');
+    var ret = el('button', 'rq-retour'); ret.type = 'button'; ret.setAttribute('aria-label', T('Fermer la recherche', 'Close search'));
+    ret.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+    ret.addEventListener('click', fermer);
+    var zone = el('label', 'rq-champ');
+    zone.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
+    champ = el('input'); champ.type = 'search'; champ.enterKeyHint = 'search'; champ.autocomplete = 'off';
+    champ.placeholder = T('Podcast, chaîne, animateur…', 'Podcast, channel, host…');
+    champ.setAttribute('aria-label', T('Rechercher dans l\'annuaire', 'Search the directory'));
+    zone.appendChild(champ);
+    var vider = el('button', 'rq-vider'); vider.type = 'button'; vider.setAttribute('aria-label', T('Effacer la recherche', 'Clear search')); vider.textContent = '✕';
+    vider.addEventListener('click', function () { champ.value = ''; chercher(); champ.focus(); });
+    zone.appendChild(vider);
+    haut.appendChild(ret); haut.appendChild(zone);
+    puces = el('div', 'rq-puces'); puces.setAttribute('role', 'group'); puces.setAttribute('aria-label', T('Filtrer', 'Filter'));
+    FILTRES.forEach(function (f) {
+      var b = el('button', 'rq-puce', f[1]); b.type = 'button'; b.setAttribute('data-f', f[0]);
+      b.addEventListener('click', function () { filtre = f[0]; chercher(); });
+      puces.appendChild(b);
+    });
+    corps = el('div', 'rq-corps'); corps.setAttribute('aria-live', 'polite');
+    vue.appendChild(haut); vue.appendChild(puces); vue.appendChild(corps);
+    d.body.appendChild(vue);
+    champ.addEventListener('input', function () { clearTimeout(minuterie); minuterie = setTimeout(chercher, 120); });
+    champ.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter') { e.preventDefault(); memoriser(champ.value); champ.blur(); }
+      else if (e.key === 'Escape') fermer();
+    });
+    // Mesure + recherche gardée en mémoire dès qu'on agit sur un résultat.
+    // Sur window, en capture : liste.js et barre.js arrêtent le clic sur document.
+    window.addEventListener('click', function (e) {
+      if (!ouvert || !e.target.closest || !vue.contains(e.target)) return;
+      var q = champ.value.trim();
+      if (e.target.closest('.cs-lire')) { memoriser(q); ga('recherche_ecoute', { requete: q.slice(0, 60) }); }
+      else if (e.target.closest('.mc-ec-carte')) { memoriser(q); ga('recherche_ajout', { requete: q.slice(0, 60) }); setTimeout(coches, 2700); }
+      else if (e.target.closest('a.rq-l')) memoriser(q);
+    }, true);
+  }
+
+  // Clavier ouvert : la barre de lecture et la navigation du bas se cachent.
+  function clavier() {
+    var vv = window.visualViewport;
+    h.classList.toggle('rq-clavier', !!(ouvert && vv && window.innerHeight - vv.height > 150));
+  }
+  if (window.visualViewport) visualViewport.addEventListener('resize', clavier);
+
+  function ouvrir(q, depuis) {
+    if (!vue) construire();
+    if (!ouvert) {
+      ouvert = true; vue.hidden = false; h.classList.add('rq-ouvert');
+      try { history.pushState({ rq: 1 }, ''); pousse = true; } catch (e) { pousse = false; }
+      ga('recherche_mobile', { depuis: depuis || 'loupe' });
+    }
+    if (q != null) champ.value = q;
+    champ.focus({ preventScroll: true });
+    chercher();
+    charger().then(function () { if (ouvert) chercher(); },
+      function () { if (ouvert) { corps.textContent = ''; corps.appendChild(el('p', 'rq-info', T('Impossible de charger l\'annuaire. Vérifie ta connexion et réessaie.', 'Could not load the directory. Check your connection and try again.'))); } });
+  }
+  function cacher() {
+    if (!ouvert) return;
+    ouvert = false; vue.hidden = true; h.classList.remove('rq-ouvert', 'rq-clavier');
+    if (champ) champ.blur();
+  }
+  function fermer() { if (pousse) { pousse = false; history.back(); } else cacher(); }
+  window.addEventListener('popstate', function () { if (ouvert) { pousse = false; cacher(); } });
+
+  /* ---------- déclencheurs ---------- */
+  // Loupe de l'en-tête (toutes les pages) : avant console.js, qui ferait défiler.
+  window.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('.mch-actions a.mch-ic');
+    if (!a || !actif() || e.ctrlKey || e.metaKey || e.shiftKey) return;
+    e.preventDefault(); e.stopPropagation();
+    ouvrir(null, 'loupe');
+  }, true);
+  // Champ de recherche de la page (accueil, annuaire) et mini-champ de l'en-tête.
+  d.addEventListener('focusin', function (e) {
+    var t = e.target;
+    if (!actif() || ouvert || !t || !t.matches || !t.matches('#search-input, .cs-mini input')) return;
+    var v = t.value; t.blur();
+    ouvrir(v || null, 'champ');
+  });
+  // Lien partagé : /?q=… ouvre la vue préremplie (téléphone seulement).
+  function auDemarrage() {
+    var m = /[?&]q=([^&#]*)/.exec(location.search);
+    if (!m || !actif() || !d.getElementById('search-input')) return;
+    var q = ''; try { q = decodeURIComponent(m[1].replace(/\+/g, ' ')); } catch (e) { q = m[1]; }
+    if (q.trim()) ouvrir(q, 'lien');
+  }
+  if (d.readyState === 'loading') d.addEventListener('DOMContentLoaded', auDemarrage); else auDemarrage();
+  // Passage à l'ordinateur (fenêtre élargie) : la vue se ferme.
+  if (mobile.addEventListener) mobile.addEventListener('change', function () { if (!actif()) fermer(); });
+})();
