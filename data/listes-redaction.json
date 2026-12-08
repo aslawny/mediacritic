@@ -1,4 +1,27 @@
 {
   "lisez_moi": "Listes de la rédaction (étape 4d). Contenu éditorial choisi par l'équipe MediaCritic, jamais généré. Chaque liste : id, titre, description (facultative), emissions = slugs des fiches (fiches/<slug>.html), 30 au plus.",
-  "listes": []
+  "listes": [
+    {
+      "id": "trajet-20-min",
+      "titre": "Pour un trajet de 20 min",
+      "description": "Des épisodes qui tiennent entre deux stations. Choisis par la rédaction.",
+      "emissions": [
+        "entrez-dans-lhistoire",
+        "cest-plus-complique-que-ca",
+        "le-grand-recit",
+        "la-story-des-echos",
+        "crimes-oublies",
+        "braincast",
+        "l-entretien-geopolitique",
+        "safepace",
+        "change-ma-vie-outils-pour-l-esprit",
+        "t-as-qui-en-histoire",
+        "code-source",
+        "fifty-states-un-podcast-quotidien",
+        "philosophy-is-sexy",
+        "crime-story",
+        "le-fil-mental-fabien-olicard"
+      ]
+    }
+  ]
 }
