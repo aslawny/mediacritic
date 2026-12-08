@@ -55,36 +55,569 @@
   },
   "episodes_recents": [
     {
+      "titre": "DÉBRIEF - Le plan de la France pour son iA de défense en 5 minutes | Bertrand Rondepierre",
+      "date": "2026-12-03",
+      "noms": [
+        "Bertrand Rondepierre",
+        "Trench Tech",
+        "Esprits Critiques",
+        "Tech Éthique",
+        "Cyrille Chaudoit",
+        "Mick Levy Chroniqueurs",
+        "Laurent Guérin",
+        "Emmanuel Goffi"
+      ],
+      "audio": "https://audio.ausha.co/owepafGAQre5.mp3?t=1796161211",
+      "duree": 278
+    },
+    {
+      "titre": "Éloge de l'ignorance | Philo Tech - Emmanuel Goffi",
+      "date": "2026-12-01",
+      "noms": [
+        "Philo Tech",
+        "Trench Tech",
+        "Emmanuel Goffi",
+        "Esprits Critiques",
+        "Tech Ethique"
+      ],
+      "audio": "https://audio.ausha.co/b3M9Ziv1z207.mp3?t=1794859179",
+      "duree": 212
+    },
+    {
+      "titre": "ROBOTS TUEURS : la France prépare son unité de combat autonome | Bertrand Rondepierre",
+      "date": "2026-11-26",
+      "noms": [
+        "Bertrand Rondepierre",
+        "Cyrille Chaudoit",
+        "Mick Levy"
+      ],
+      "audio": "https://audio.ausha.co/yekeXcvnk2Ye.mp3?t=1795652958",
+      "duree": 4034
+    },
+    {
+      "titre": "Tyfenn Coubrun Lucas, 42% de femmes dans ses équipes data | Elles font la tech - Sandrine Charpentier",
+      "date": "2026-11-24",
+      "noms": [
+        "Portrait de Tyfenn Coubrun Lucas",
+        "Chief Data Officer",
+        "Sandrine Charpentier",
+        "Esprits Critiques",
+        "Tech Ethique"
+      ],
+      "audio": "https://audio.ausha.co/omZ9Ni9E3XlZ.mp3?t=1794860120",
+      "duree": 351
+    },
+    {
       "titre": "Pourquoi les vrais gains de l’iA n’arriveront pas avant 2035 | Patch Tech - Fabienne Billat",
       "date": "2026-11-17",
+      "noms": [
+        "Patch Tech",
+        "Trench Tech",
+        "Fabienne Billat",
+        "Esprits Critiques",
+        "Tech Ethique"
+      ],
       "audio": "https://audio.ausha.co/Bx0ZwTd8K8v2.mp3?t=1794858216",
       "duree": 240
-    },
-    {
-      "titre": "Deepfakes, faux médias : la désinformation change d'échelle avant 2027 | Débat live All Star",
-      "date": "2026-11-12",
-      "audio": "https://audio.ausha.co/BN0XJTYYzqwy.mp3?t=1794430065",
-      "duree": 5152
-    },
-    {
-      "titre": "Mon truc en tech - De l'autre côté de l'écran - Naomi Roth",
-      "date": "2026-11-10",
-      "audio": "https://audio.ausha.co/BN0XJTJ3xMgO.mp3?t=1794263145",
-      "duree": 195
-    },
-    {
-      "titre": "DÉBRIEF - Crise climatique : est-ce vraiment le moment de multiplier les data centers ? | Michaël Reffay",
-      "date": "2026-11-05",
-      "audio": "https://audio.ausha.co/ygV59I5KWK6D.mp3?t=1793175260",
-      "duree": 257
-    },
-    {
-      "titre": "A qui la faute quand l'iA dérape ? | La tech entre les lignes - Louis de Diesbach",
-      "date": "2026-11-03",
-      "audio": "https://audio.ausha.co/y062DTEEkrjW.mp3?t=1792431558",
-      "duree": 152
     }
   ],
-  "derniere_activite": "2026-11-17",
-  "frequence_jours": 4
+  "derniere_activite": "2026-12-03",
+  "frequence_jours": 4,
+  "passages": [
+    {
+      "t": "DÉBRIEF - Le plan de la France pour son iA de défense en 5 minutes | Bertrand Rondepierre",
+      "d": "2026-12-03",
+      "n": [
+        "Bertrand Rondepierre",
+        "Tech Éthique",
+        "Cyrille Chaudoit",
+        "Mick Levy Chroniqueurs",
+        "Laurent Guérin"
+      ]
+    },
+    {
+      "t": "Éloge de l'ignorance | Philo Tech - Emmanuel Goffi",
+      "d": "2026-12-01",
+      "n": [
+        "Philo Tech",
+        "Emmanuel Goffi",
+        "Tech Ethique"
+      ]
+    },
+    {
+      "t": "ROBOTS TUEURS : la France prépare son unité de combat autonome | Bertrand Rondepierre",
+      "d": "2026-11-26",
+      "n": [
+        "Bertrand Rondepierre",
+        "Cyrille Chaudoit",
+        "Mick Levy"
+      ]
+    },
+    {
+      "t": "Tyfenn Coubrun Lucas, 42% de femmes dans ses équipes data | Elles font la tech - Sandrine Charpentier",
+      "d": "2026-11-24",
+      "n": [
+        "Tyfenn Coubrun Lucas",
+        "Sandrine Charpentier",
+        "Portrait de Tyfenn Coubrun Lucas",
+        "Chief Data Officer",
+        "Tech Ethique"
+      ]
+    },
+    {
+      "t": "Pourquoi les vrais gains de l’iA n’arriveront pas avant 2035 | Patch Tech - Fabienne Billat",
+      "d": "2026-11-17",
+      "n": [
+        "Patch Tech",
+        "Fabienne Billat",
+        "Tech Ethique"
+      ]
+    },
+    {
+      "t": "Deepfakes, faux médias : la désinformation change d'échelle avant 2027 | Débat live All Star",
+      "d": "2026-11-12",
+      "n": [
+        "All Star",
+        "Chine Labbé",
+        "Editions Eyrolles",
+        "Sylvain Montmory",
+        "Cap Digital"
+      ]
+    },
+    {
+      "t": "Mon truc en tech - De l'autre côté de l'écran - Naomi Roth",
+      "d": "2026-11-10",
+      "n": [
+        "Naomi Roth",
+        "Cyrille Chaudoit",
+        "Philo Tech",
+        "Emmanuel Goffi",
+        "Mémoire Vive"
+      ]
+    },
+    {
+      "t": "DÉBRIEF - Crise climatique : est-ce vraiment le moment de multiplier les data centers ? | Michaël Reffay",
+      "d": "2026-11-05",
+      "n": [
+        "Michaël Reffay",
+        "Mick Levy",
+        "Tech Éthique",
+        "Cyrille Chaudoit",
+        "Mick Levy Chroniqueurs"
+      ]
+    },
+    {
+      "t": "A qui la faute quand l'iA dérape ? | La tech entre les lignes - Louis de Diesbach",
+      "d": "2026-11-03",
+      "n": [
+        "Louis de Diesbach",
+        "Business Ethics",
+        "Tech Ethique"
+      ]
+    },
+    {
+      "t": "Eau, électricité, emplois : le VRAI bilan des data centers en France | Michaël Reffay",
+      "d": "2026-10-29",
+      "n": [
+        "Michaël Reffay",
+        "France Datacenter",
+        "Jean-Noël Barrot",
+        "Cyrille Chaudoit",
+        "Mick Levy"
+      ]
+    },
+    {
+      "t": "Le successeur du smartphone | Un moment d'égarement - Laurent Guérin",
+      "d": "2026-10-27",
+      "n": [
+        "Laurent Guérin",
+        "Google Glass",
+        "Meta Ray-Ban",
+        "Tech Ethique"
+      ]
+    },
+    {
+      "t": "DÉBRIEF - Manipulation de masse : à la portée de n'importe qui ? | Romane Maltnoy",
+      "d": "2026-10-22",
+      "n": [
+        "Romane Maltnoy",
+        "Mark Twain",
+        "Tech Éthique",
+        "Cyrille Chaudoit",
+        "Mick Levy Chroniqueurs"
+      ]
+    },
+    {
+      "t": "La disparition des lucioles | Mémoire Vive - Laura Sibony",
+      "d": "2026-10-20",
+      "n": [
+        "Mémoire Vive",
+        "Laura Sibony",
+        "Tech Ethique"
+      ]
+    },
+    {
+      "t": "Exclu : elle piège ChatGPT avec l’aquaponey, plongée dans l’usine à désinformation | Romane Maltnoy",
+      "d": "2026-10-15",
+      "n": [
+        "Romane Maltnoy",
+        "Sylvain Montmory",
+        "Cyrille Chaudoit",
+        "Mick Levy"
+      ]
+    },
+    {
+      "t": "Wikipedia, l’innovation la plus radicale du web a 25 ans | La tech en communs - Jeanne Brétécher",
+      "d": "2026-10-13",
+      "n": [
+        "Jeanne Brétécher",
+        "Tech Ethique"
+      ]
+    },
+    {
+      "t": "DÉBRIEF - Critiquer les doomers, c'est être le climatosceptique de l'iA | Irénée Régnauld",
+      "d": "2026-10-08",
+      "n": [
+        "Irénée Régnauld",
+        "Cyrille Chaudoit",
+        "Mick Levy",
+        "Tech Éthique"
+      ]
+    },
+    {
+      "t": "Constance Nebbula, la data comme bien commun | Elles font la tech - Sandrine Charpentier",
+      "d": "2026-10-06",
+      "n": [
+        "Constance Nebbula",
+        "Sandrine Charpentier",
+        "Découvrez Constance Nebbula",
+        "Open Data France",
+        "Tech Ethique"
+      ]
+    },
+    {
+      "t": "En France, 25 ans d'appareil autoritaire construit en silence | Irénée Régnauld",
+      "d": "2026-10-01",
+      "n": [
+        "En France",
+        "Irénée Régnauld",
+        "Mouton Numérique",
+        "Cyrille Chaudoit",
+        "Mick Levy"
+      ]
+    },
+    {
+      "t": "Amoureux d'une iA ? Quand les machines prennent les humains par les sentiments | De l'autre côté de l'écran - ",
+      "d": "2026-09-29",
+      "n": [
+        "Naomi Roth",
+        "Cyrille Chaudoit",
+        "Philo Tech",
+        "Emmanuel Goffi",
+        "Mémoire Vive"
+      ]
+    },
+    {
+      "t": "iA et discrimination de genre : l’algorithme objectif, grand mythe de l’entreprise | La Tech entre les Lignes ",
+      "d": "2026-09-22",
+      "n": [
+        "Business Ethics",
+        "Louis de Diesbach",
+        "Tech Ethique"
+      ]
+    },
+    {
+      "t": "L'iA décide mieux que toi, mais tu continues à la contredire | Olivier Sibony",
+      "d": "2026-09-17",
+      "n": [
+        "Olivier Sibony",
+        "Associate Fellow",
+        "Saïd Business School",
+        "Daniel Kahneman",
+        "Éric Hazan"
+      ]
+    },
+    {
+      "t": "Un moment d'égarement - Le fail des NFT",
+      "d": "2026-09-15",
+      "n": [
+        "Laurent Guérin",
+        "Tech Ethique"
+      ]
+    },
+    {
+      "t": "Les plaisirs que l’on se donne | Mémoire Vive - Laura Sibony",
+      "d": "2026-09-08",
+      "n": [
+        "Mémoire Vive",
+        "Laura Sibony",
+        "Tech Ethique"
+      ]
+    },
+    {
+      "t": "Pourquoi tu fais plus confiance à une iA qu'à un humain | Albert Moukheiber",
+      "d": "2026-09-03",
+      "n": [
+        "Albert Moukheiber"
+      ]
+    },
+    {
+      "t": "Magnifica Humanitas : l'encyclique du Pape sur l'IA va-t-elle changer quelque chose ? | Philo Tech - Emmanuel ",
+      "d": "2026-09-01",
+      "n": [
+        "Magnifica Humanitas",
+        "Philo Tech",
+        "Emmanuel Goffi",
+        "Tech Ethique"
+      ]
+    },
+    {
+      "t": "Souveraineté iA : la France agit-elle par conviction ou par peur de Trump ? | Anne Le Hénanff [REDIF]",
+      "d": "2026-08-27",
+      "n": [
+        "Anne Le Hénanff",
+        "Donald Trump",
+        "Intelligence Artificielle",
+        "Cyrille Chaudoit",
+        "Mick Levy Retrouvez Anne"
+      ]
+    },
+    {
+      "t": "Un piano joué par l'intelligence artificielle peut-il vraiment créer ? | Édouard Ferlet [REDIF]",
+      "d": "2026-08-20",
+      "n": [
+        "Édouard Ferlet",
+        "Berklee College",
+        "Jazz Composition",
+        "Prix Berklee Jazz Performance",
+        "Tech Éthique"
+      ]
+    },
+    {
+      "t": "Technofascisme : la France n'est qu'à un gouvernement du basculement ? | Nastasia Hadjadji et Olivier Tesquet ",
+      "d": "2026-08-13",
+      "n": [
+        "Nastasia Hadjadji",
+        "Olivier Tesquet",
+        "Apocalypse Nerds",
+        "Silicon Valley",
+        "Éditions Divergences"
+      ]
+    },
+    {
+      "t": "Justice et iA : qui juge vraiment, la machine ou l'humain ? | Haffide Boulakras [REDIF]",
+      "d": "2026-08-06",
+      "n": [
+        "Haffide Boulakras",
+        "Garde des Sceaux",
+        "Chronique Philo",
+        "Podcasts du Village",
+        "Tech Éthique"
+      ]
+    },
+    {
+      "t": "iA et créativité : tous complices de la standardisation culturelle ? | Marion Carré [REDIF]",
+      "d": "2026-07-30",
+      "n": [
+        "Marion Carré",
+        "Ask Mona",
+        "Centre Pompidou",
+        "Colisée de Rome",
+        "Sciences Po"
+      ]
+    },
+    {
+      "t": "Futur du travail : demain, tous esclaves de l'iA ? Apolline Guillot [REDIF]",
+      "d": "2026-07-23",
+      "n": [
+        "Apolline Guillot",
+        "Chronique Elles",
+        "Tech Éthique"
+      ]
+    },
+    {
+      "t": "Neurosciences et iA : la vraie menace pour nos émotions | Nadia Guerouaou",
+      "d": "2026-07-09",
+      "n": [
+        "Nadia Guerouaou",
+        "Waseda de Tokyo",
+        "Filtres Insta"
+      ]
+    },
+    {
+      "t": "Qui choisit vraiment pour vous ? | La Tech entre les Lignes - Louis de Diesbach",
+      "d": "2026-07-07",
+      "n": [
+        "Louis de Diesbach",
+        "Luke Rhinehart",
+        "Tech Ethique"
+      ]
+    },
+    {
+      "t": "Que se passe-t-il quand 59% des 18-24 ans préfèrent parler à une IA qu'à un humain ? [EXTRAIT]",
+      "d": "2026-07-03",
+      "n": [
+        "Marion Genaivre",
+        "Cyrille Chaudoit"
+      ]
+    },
+    {
+      "t": "Robots, iA, cancer : arrêtez de parier sur des promesses | De l'autre côté de l'écran - Naomi Roth",
+      "d": "2026-06-30",
+      "n": [
+        "Naomi Roth",
+        "Cyrille Chaudoit",
+        "Philo Tech",
+        "Emmanuel Goffi",
+        "Mémoire Vive"
+      ]
+    },
+    {
+      "t": "Plus l’iA nous parle, moins on sait dialoguer | Marion Genaivre",
+      "d": "2026-06-25",
+      "n": [
+        "Marion Genaivre",
+        "Sherry Turkle",
+        "Naomi Roth",
+        "Mick Aller",
+        "Marion Genaivr"
+      ]
+    },
+    {
+      "t": "iA dans l'entreprise : adoption massive, impact marginal ? | Patch Tech - Fabienne Billat",
+      "d": "2026-06-23",
+      "n": [
+        "Patch Tech",
+        "Fabienne Billat",
+        "Profitable Yet",
+        "Tech Ethique"
+      ]
+    },
+    {
+      "t": "« Ne faites plus médecine avec l'iA ! » Le généticien François Taddei répond au transhumaniste Laurent Alexand",
+      "d": "2026-06-18",
+      "n": [
+        "François Taddei",
+        "Laurent Alexand",
+        "Laurent Alexandre",
+        "Learning Planet Institute",
+        "Chercheur Inserm"
+      ]
+    },
+    {
+      "t": "Un moment d'égarement - Le fail de Kodak",
+      "d": "2026-06-16",
+      "n": [
+        "L'histoire de Kodak",
+        "Laurent Guérin",
+        "Tech Ethique"
+      ]
+    },
+    {
+      "t": "IA et éducation : faut-il encore apprendre quand les machines savent tout ? | François Taddei",
+      "d": "2026-06-11",
+      "n": [
+        "François Taddei",
+        "Learning Planet Institute",
+        "Chercheur Inserm",
+        "Chronique Elles",
+        "Caroline Chopinaud"
+      ]
+    },
+    {
+      "t": "Une violence structurelle | On Refait La Tech - Gérald Holubowicz",
+      "d": "2026-06-09",
+      "n": [
+        "Refait La Tech",
+        "Gérald Holubowicz",
+        "Tech Ethique"
+      ]
+    },
+    {
+      "t": "Souveraineté numérique : la France a-t-elle vraiment un plan face aux GAFAM ? Emma Ghariani [EXTRAIT]",
+      "d": "2026-06-07",
+      "n": [
+        "Emma Ghariani",
+        "Silicon Valley",
+        "Direction Interministérielle du Numérique"
+      ]
+    },
+    {
+      "t": "Quel techno-croyant êtes-vous ? | De l'autre côté de l'écran - Naomi Roth",
+      "d": "2026-06-02",
+      "n": [
+        "Naomi Roth",
+        "Cyrille Chaudoit",
+        "Philo Tech",
+        "Emmanuel Goffi",
+        "Mémoire Vive"
+      ]
+    },
+    {
+      "t": "La France peut-elle vraiment se passer de Microsoft et Google ? | Emma Ghariani",
+      "d": "2026-05-28",
+      "n": [
+        "Emma Ghariani",
+        "Big Tech",
+        "Cyrille Chaudoit",
+        "Mick Levy"
+      ]
+    },
+    {
+      "t": "Votre ganeshomètre est dans le rouge ? | Mémoire Vive - Laura Sibony",
+      "d": "2026-05-26",
+      "n": [
+        "Mémoire Vive",
+        "Laura Sibony",
+        "Tech Ethique"
+      ]
+    },
+    {
+      "t": "Caroline Chopinaud, vigie éthique de l'iA | Elles Font La Tech - Sandrine Charpentier",
+      "d": "2026-05-19",
+      "n": [
+        "Caroline Chopinaud",
+        "Font La Tech",
+        "Sandrine Charpentier",
+        "Découvrez Caroline Chopinaud",
+        "Hub France"
+      ]
+    },
+    {
+      "t": "Emmaüs face à Amazon, Vinted et Shein : le combat inattendu | Maud Sarda",
+      "d": "2026-05-14",
+      "n": [
+        "Maud Sarda",
+        "Label Emmaüs",
+        "Cyrille Chaudoit",
+        "Mick Levy"
+      ]
+    },
+    {
+      "t": "Death Note ou l’arbitraire divinisé | Philo Tech - Emmanuel Goffi",
+      "d": "2026-05-12",
+      "n": [
+        "Death Note",
+        "Philo Tech",
+        "Emmanuel Goffi",
+        "Tech Ethique"
+      ]
+    },
+    {
+      "t": "L’iA va-t-elle vraiment changer le monde ? | La Tech entre les Lignes - Louis de Diesbach",
+      "d": "2026-05-05",
+      "n": [
+        "Louis de Diesbach",
+        "Tech Ethique"
+      ]
+    },
+    {
+      "t": "La tech est-elle une UTOPIE ou une DYSTOPIE ? Anna Choury [EXTRAIT]",
+      "d": "2026-05-02",
+      "n": [
+        "Anna Choury",
+        "Cyrille Chaudoit"
+      ]
+    }
+  ]
 }

@@ -56,36 +56,427 @@
   },
   "episodes_recents": [
     {
+      "titre": "Retours de prison - Ritchy Thibault",
+      "date": "2026-12-01",
+      "noms": [
+        "Ritchy Thibault"
+      ],
+      "audio": "https://www.buzzsprout.com/1865505/episodes/20206153-retours-de-prison-ritchy-thibault.mp3",
+      "duree": 2430
+    },
+    {
+      "titre": "Désarchiver le passé, réactiver le cinéma - Opération Tramway, un film de Mehdi Benallal",
+      "date": "2026-11-30",
+      "noms": [
+        "Opération Tramway",
+        "Saad Chakali",
+        "Mehdi Benallal"
+      ],
+      "audio": "https://www.buzzsprout.com/1865505/episodes/20195461-desarchiver-le-passe-reactiver-le-cinema-operation-tramway-un-film-de-mehdi-benallal.mp3",
+      "duree": 3497
+    },
+    {
+      "titre": "Arts et politiques de la désertion, de la Première Guerre mondiale à nos jours - Luca Salza",
+      "date": "2026-11-27",
+      "noms": [
+        "André Breton",
+        "Franz Kafka",
+        "Rosa Luxemburg"
+      ],
+      "audio": "https://www.buzzsprout.com/1865505/episodes/20185363-arts-et-politiques-de-la-desertion-de-la-premiere-guerre-mondiale-a-nos-jours-luca-salza.mp3",
+      "duree": 3813
+    },
+    {
       "titre": "« L’émeute court plus vite que l’aliénation » - Tristan Garcia et Patrice Maniglier",
       "date": "2026-11-10",
+      "noms": [
+        "Tristan Garcia",
+        "Patrice Maniglier",
+        "Étienne Balibar",
+        "Marc Crépon",
+        "Mairie de Limoges"
+      ],
       "audio": "https://www.buzzsprout.com/1865505/episodes/20101809-l-emeute-court-plus-vite-que-l-alienation-tristan-garcia-et-patrice-maniglier.mp3",
       "duree": 4993
     },
     {
       "titre": "La menace de l’auto-justice - Vanessa Codaccioni, Laurent Gayer et Gilles Favarel-Garrigues",
       "date": "2026-11-10",
+      "noms": [
+        "Gérald Darmanin"
+      ],
       "audio": "https://www.buzzsprout.com/1865505/episodes/20101805-la-menace-de-l-auto-justice-vanessa-codaccioni-laurent-gayer-et-gilles-favarel-garrigues.mp3",
       "duree": 3474
-    },
-    {
-      "titre": "Dress code Halloween - Pacôme Thiellement et Norman Ajari",
-      "date": "2026-10-29",
-      "audio": "https://www.buzzsprout.com/1865505/episodes/20039515-dress-code-halloween-pacome-thiellement-et-norman-ajari.mp3",
-      "duree": 3238
-    },
-    {
-      "titre": "Le temps des promesses - Christian Ingrao",
-      "date": "2026-10-25",
-      "audio": "https://www.buzzsprout.com/1865505/episodes/20015679-le-temps-des-promesses-christian-ingrao.mp3",
-      "duree": 4678
-    },
-    {
-      "titre": "Premières leçons du 17 octobre avec Eugénie Mérieau et Samuel Hayat",
-      "date": "2026-10-22",
-      "audio": "https://www.buzzsprout.com/1865505/episodes/20002227-premieres-lecons-du-17-octobre-avec-eugenie-merieau-et-samuel-hayat.mp3",
-      "duree": 4112
     }
   ],
-  "derniere_activite": "2026-11-10",
-  "frequence_jours": 7
+  "derniere_activite": "2026-12-01",
+  "frequence_jours": 7,
+  "passages": [
+    {
+      "t": "Retours de prison - Ritchy Thibault",
+      "d": "2026-12-01",
+      "n": [
+        "Ritchy Thibault"
+      ]
+    },
+    {
+      "t": "Désarchiver le passé, réactiver le cinéma - Opération Tramway, un film de Mehdi Benallal",
+      "d": "2026-11-30",
+      "n": [
+        "Opération Tramway",
+        "Mehdi Benallal",
+        "Saad Chakali"
+      ]
+    },
+    {
+      "t": "Arts et politiques de la désertion, de la Première Guerre mondiale à nos jours - Luca Salza",
+      "d": "2026-11-27",
+      "n": [
+        "Première Guerre",
+        "Luca Salza",
+        "André Breton",
+        "Franz Kafka",
+        "Rosa Luxemburg"
+      ]
+    },
+    {
+      "t": "« L’émeute court plus vite que l’aliénation » - Tristan Garcia et Patrice Maniglier",
+      "d": "2026-11-10",
+      "n": [
+        "Tristan Garcia",
+        "Patrice Maniglier",
+        "Étienne Balibar",
+        "Marc Crépon",
+        "Mairie de Limoges"
+      ]
+    },
+    {
+      "t": "La menace de l’auto-justice - Vanessa Codaccioni, Laurent Gayer et Gilles Favarel-Garrigues",
+      "d": "2026-11-10",
+      "n": [
+        "Vanessa Codaccioni",
+        "Laurent Gayer",
+        "Gilles Favarel-Garrigues",
+        "Gérald Darmanin"
+      ]
+    },
+    {
+      "t": "Dress code Halloween - Pacôme Thiellement et Norman Ajari",
+      "d": "2026-10-29",
+      "n": [
+        "Pacôme Thiellement",
+        "Norman Ajari"
+      ]
+    },
+    {
+      "t": "Le temps des promesses - Christian Ingrao",
+      "d": "2026-10-25",
+      "n": [
+        "Christian Ingrao"
+      ]
+    },
+    {
+      "t": "Premières leçons du 17 octobre avec Eugénie Mérieau et Samuel Hayat",
+      "d": "2026-10-22",
+      "n": [
+        "Eugénie Mérieau",
+        "Samuel Hayat"
+      ]
+    },
+    {
+      "t": "Cancer et pesticides: politiser la colère - Fleur Breteau et Sophie Chapelle",
+      "d": "2026-09-28",
+      "n": [
+        "Fleur Breteau",
+        "Sophie Chapelle"
+      ]
+    },
+    {
+      "t": "Le sacrifice du ciel. Une autre histoire de la raison - Mohamed Amer Meziane",
+      "d": "2026-09-21",
+      "n": [
+        "Mohamed Amer Meziane"
+      ]
+    },
+    {
+      "t": "« Sur la question animale, la gauche est de droite » - Victor Duran-Le Peuch",
+      "d": "2026-06-30",
+      "n": [
+        "Victor Duran-Le Peuch"
+      ]
+    },
+    {
+      "t": "Légions d'honneurs et de malédictions - Lucile Novat",
+      "d": "2026-06-09",
+      "n": [
+        "Lucile Novat"
+      ]
+    },
+    {
+      "t": "De la guerre en amérique - Catherine Hass",
+      "d": "2026-06-01",
+      "n": [
+        "Catherine Hass",
+        "Vom Kriege",
+        "Carl von Clausewitz"
+      ]
+    },
+    {
+      "t": "Peut-on se sauver de la psychiatrie ? - Jonathan Boismard",
+      "d": "2026-05-25",
+      "n": [
+        "Jonathan Boismard",
+        "En France"
+      ]
+    },
+    {
+      "t": "Tai-chi, macronie et récolution - Maria Kakogianni",
+      "d": "2026-05-19",
+      "n": [
+        "Maria Kakogianni",
+        "Catherine Malabou",
+        "Margaret Thatcher",
+        "Emmanuel Kant",
+        "Auguste Blanqui"
+      ]
+    },
+    {
+      "t": "À la recherche du prolétariat perdu - Taf de Paul Martel aux éditions lundimatin",
+      "d": "2026-05-13",
+      "n": [
+        "Taf de Paul Martel",
+        "Paul Martel",
+        "Joseph Ponthus",
+        "L’établi de Linhart"
+      ]
+    },
+    {
+      "t": "« Si l’école est gratuite, c’est vous qui êtes le produit ! » - Vincent Legeay",
+      "d": "2026-05-12",
+      "n": [
+        "Vincent Legeay"
+      ]
+    },
+    {
+      "t": "Contrer le rire fasciste - Denis Saint-Amand",
+      "d": "2026-05-04",
+      "n": [
+        "Denis Saint-Amand"
+      ]
+    },
+    {
+      "t": "L'Êtrangère - Eugénie Mérieau en concert au bureau",
+      "d": "2026-04-14",
+      "n": [
+        "Eugénie Mérieau",
+        "Cavalier Bleu"
+      ]
+    },
+    {
+      "t": "Explorer et inventer les mondes postcapitalistes - Jérôme Baschet & Laurent Jeanpierre",
+      "d": "2026-04-08",
+      "n": [
+        "Jérôme Baschet",
+        "Laurent Jeanpierre"
+      ]
+    },
+    {
+      "t": "Tempus - Laura Perrudin",
+      "d": "2026-03-30",
+      "n": [
+        "Laura Perrudin"
+      ]
+    },
+    {
+      "t": "Voleurs de poules de tous les pays, unissez-vous! - Ritchy Thibault",
+      "d": "2026-03-24",
+      "n": [
+        "Ritchy Thibault"
+      ]
+    },
+    {
+      "t": "Féminisme, État punitif et figure de la victime - Elsa Deck Marsault",
+      "d": "2026-03-17",
+      "n": [
+        "Elsa Deck Marsault"
+      ]
+    },
+    {
+      "t": "Cybernétique et techniques de gouvernement - Ivan Bouchardeau",
+      "d": "2026-03-10",
+      "n": [
+        "Ivan Bouchardeau",
+        "Université de Toulouse",
+        "Champ Vallon"
+      ]
+    },
+    {
+      "t": "Manuel de management décomplexé ou l’art capitaliste de discipliner le travail - Anthony Galluzzo",
+      "d": "2026-02-23",
+      "n": [
+        "Anthony Galluzzo"
+      ]
+    },
+    {
+      "t": "Comment nommer les nouvelles formes de pouvoir - Ian Alan Paul et la société réticulaire",
+      "d": "2026-02-12",
+      "n": [
+        "Ian Alan Paul"
+      ]
+    },
+    {
+      "t": "Faire naître, ce que le capitalisme fait à la maternité - Clélia Gasquet-Blanchard",
+      "d": "2026-02-02",
+      "n": [
+        "Clélia Gasquet-Blanchard"
+      ]
+    },
+    {
+      "t": "La répression de l’antifascisme à l’échelle européenne - Avec Rexhino « Gino » Abazaj visé par un second manda",
+      "d": "2026-01-26",
+      "n": [
+        "Victor Orban"
+      ]
+    },
+    {
+      "t": "Trump ou les habits neufs de l’impérialisme - Michel Feher",
+      "d": "2026-01-19",
+      "n": [
+        "Michel Feher",
+        "Donald Trump"
+      ]
+    },
+    {
+      "t": "Comprendre le soulèvement en Iran - Chowra Makaremi | Collectif Roja | Parham Shahrjerdi",
+      "d": "2026-01-14",
+      "n": [
+        "Chowra Makaremi",
+        "Collectif Roja",
+        "Parham Shahrjerdi",
+        "République Islamique"
+      ]
+    },
+    {
+      "t": "Trump après Maduro (de l'hégémonie à la domination) - Benjamin Bürbaumer",
+      "d": "2026-01-12",
+      "n": [
+        "Benjamin Bürbaumer",
+        "Donald Trump"
+      ]
+    },
+    {
+      "t": "Manger la Hess, une poétique culinaire - Yoann Thommerel",
+      "d": "2025-12-15",
+      "n": [
+        "Manger la Hess",
+        "Yoann Thommerel"
+      ]
+    },
+    {
+      "t": "Du nazisme quantique - Christian Ingrao",
+      "d": "2025-12-14",
+      "n": [
+        "Christian Ingrao",
+        "Après Johann Chapoutot"
+      ]
+    },
+    {
+      "t": "Terres enchaînées, Israël-Palestine aujourd'hui - Catherine Hass",
+      "d": "2025-12-02",
+      "n": [
+        "Catherine Hass"
+      ]
+    },
+    {
+      "t": "Penser en résistance en Chine aujourd'hui avec Claire Froissart et Eva Pils",
+      "d": "2025-11-25",
+      "n": [
+        "Claire Froissart",
+        "Eva Pils",
+        "Romain Graziani",
+        "Chloé Froissart"
+      ]
+    },
+    {
+      "t": "Vivre sans police , du long été au crépuscule d’Exarchia - Victor Collet",
+      "d": "2025-11-18",
+      "n": [
+        "Victor Collet",
+        "Alexandros Grigoropoulos"
+      ]
+    },
+    {
+      "t": "La fabrique de l'enfance (anthropologie de la comédie adulte) - Sébastien Charbonnier",
+      "d": "2025-11-11",
+      "n": [
+        "Sébastien Charbonnier",
+        "Sébastien Charbonnie"
+      ]
+    },
+    {
+      "t": "Ectoplasmes et flashs fascistes - Nathalie Quintane",
+      "d": "2025-11-07",
+      "n": [
+        "Nathalie Quintane"
+      ]
+    },
+    {
+      "t": "Ping-pong et révolutions - Dix sports pour trouver l'ouverture avec le philosophe Fred Bozzi",
+      "d": "2025-10-27",
+      "n": [
+        "Fred Bozzi"
+      ]
+    },
+    {
+      "t": "Casus Belli, la guerre avant l’État - Christophe Darmangeat",
+      "d": "2025-10-27",
+      "n": [
+        "Casus Belli",
+        "Christophe Darmangeat"
+      ]
+    },
+    {
+      "t": "Remplacer nos députés par des rivières ou des autobus - Philippe Descola",
+      "d": "2025-10-13",
+      "n": [
+        "Philippe Descola"
+      ]
+    },
+    {
+      "t": "« C’est leur monde qui est fou, pas nous » Un lundisoir sur la Mad Pride et l’antipsychiatrie radicale",
+      "d": "2025-10-08",
+      "n": [
+        "Mad Pride",
+        "Emmanuel Macron"
+      ]
+    },
+    {
+      "t": "Comment devenir fasciste - La stratégie de conversion de Mark Fortier",
+      "d": "2025-10-04",
+      "n": [
+        "Mark Fortier"
+      ]
+    },
+    {
+      "t": "Pouvoir et puissance (ou pourquoi refuser de parvenir) - Sébastien Charbonnier",
+      "d": "2025-09-22",
+      "n": [
+        "Sébastien Charbonnier"
+      ]
+    },
+    {
+      "t": "10 septembre : un debrief - Avec Cultures en lutte et Ritchy Thibault [lundisoir]",
+      "d": "2025-09-15",
+      "n": [
+        "Ritchy Thibault"
+      ]
+    },
+    {
+      "t": "Intelligence articifielle et techno-fascisme - Frédéric Neyrat",
+      "d": "2025-09-02",
+      "n": [
+        "Frédéric Neyrat"
+      ]
+    }
+  ]
 }

@@ -29,12 +29,24 @@
     {
       "titre": "Episode 23 - Je podcaste, tu podcastes, il/elle podcaste, nous podcastons",
       "date": "2021-12-30",
+      "noms": [
+        "Anaïs Meunier",
+        "Alexandre Jubelin",
+        "Mathias Enard",
+        "Vincent Lazerges"
+      ],
       "audio": "https://feeds.soundcloud.com/stream/1187238043-damocles-podcast-episode-23-je-podcaste-tu-podcastes-ilelle-podcaste-nous-podcastons.mp3",
       "duree": 5227
     },
     {
       "titre": "Episode 22 : Shall we play a game ? How about global thermonuclear war ?",
       "date": "2021-11-15",
+      "noms": [
+        "August Cole",
+        "Turning Points",
+        "Exposition Midam",
+        "Indochine du Général Ely Chronique"
+      ],
       "audio": "https://feeds.soundcloud.com/stream/1160596981-damocles-podcast-episode-22-shall-we-play-a-game-how-about-global-thermonuclear-war.mp3",
       "duree": 4285
     }
@@ -65,5 +77,27 @@
         "texte": "Un podcast toujours très intéressant, documenté, et qui fournit de bonnes pistes de réflexions sur des thèmes toujours variés pour qui s’intéresse aux questions de défense. A recommander chaudement !"
       }
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Episode 23 - Je podcaste, tu podcastes, il/elle podcaste, nous podcastons",
+      "d": "2021-12-30",
+      "n": [
+        "Anaïs Meunier",
+        "Alexandre Jubelin",
+        "Mathias Enard",
+        "Vincent Lazerges"
+      ]
+    },
+    {
+      "t": "Episode 22 : Shall we play a game ? How about global thermonuclear war ?",
+      "d": "2021-11-15",
+      "n": [
+        "August Cole",
+        "Turning Points",
+        "Exposition Midam",
+        "Indochine du Général Ely Chronique"
+      ]
+    }
+  ]
 }

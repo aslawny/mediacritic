@@ -32,30 +32,57 @@
     {
       "titre": "La Cordée #8 | Tessa Worley - Légende du ski français et amoureuse des grands espaces",
       "date": "2023-11-21",
+      "noms": [
+        "Tessa Worley",
+        "Savoie Mont Blanc"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/63e6074fbc21110011a13531/e/6530245893a2360012dfd3d5/media.mp3",
       "duree": 3271
     },
     {
       "titre": "La Cordée #7 | André Manoukian - Musicien attachant et un peu perché, inspiré par la montagne",
       "date": "2023-10-12",
+      "noms": [
+        "André Manoukian",
+        "Maison des Artistes",
+        "Cosmo Jazz",
+        "Savoie Mont Blanc"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/63e6074fbc21110011a13531/e/6514ada5d25762001153a894/media.mp3",
       "duree": 2608
     },
     {
       "titre": "La Cordée #6 | Christine Janin - Grande dame de l'alpinisme et femme de coeur",
       "date": "2023-09-07",
+      "noms": [
+        "Christine Janin",
+        "Savoie Mont Blanc"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/63e6074fbc21110011a13531/e/64e7d0b04a6f410011fcf4b8/media.mp3",
       "duree": 3325
     },
     {
       "titre": "La Cordée #5 | François D'Haene - Champion d'ultra-trail et amoureux de la montagne",
       "date": "2023-07-19",
+      "noms": [
+        "Diagonale des Fous",
+        "Ultra Spirit",
+        "Savoie Mont Blanc",
+        "Gédéon Pochat Hébergé"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/63e6074fbc21110011a13531/e/64a42058c0a3a500112e6e48/media.mp3",
       "duree": 3485
     },
     {
       "titre": "La Cordée #4 | Charles Dubouloz - Alpiniste surdoué et aventurier des temps modernes",
       "date": "2023-06-05",
+      "noms": [
+        "Charles Dubouloz",
+        "Grandes Jorasses",
+        "Savoie Mont Blanc",
+        "Jean Sulpice",
+        "Benjamin Vedrines Hébergé"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/63e6074fbc21110011a13531/e/645ec3e962ead3001125dada/media.mp3",
       "duree": 3515
     }
@@ -87,5 +114,76 @@
         "texte": "Podcast passionnant entre deux amoureux de la région Savoyarde. Un échange riche et inspirant, qui nous emmène en voyage au bord du Lac d’Annecy et de ses alentours"
       }
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "La Cordée #8 | Tessa Worley - Légende du ski français et amoureuse des grands espaces",
+      "d": "2023-11-21",
+      "n": [
+        "Tessa Worley"
+      ]
+    },
+    {
+      "t": "La Cordée #7 | André Manoukian - Musicien attachant et un peu perché, inspiré par la montagne",
+      "d": "2023-10-12",
+      "n": [
+        "André Manoukian",
+        "Maison des Artistes",
+        "Cosmo Jazz"
+      ]
+    },
+    {
+      "t": "La Cordée #6 | Christine Janin - Grande dame de l'alpinisme et femme de coeur",
+      "d": "2023-09-07",
+      "n": [
+        "Christine Janin"
+      ]
+    },
+    {
+      "t": "La Cordée #5 | François D'Haene - Champion d'ultra-trail et amoureux de la montagne",
+      "d": "2023-07-19",
+      "n": [
+        "Diagonale des Fous",
+        "Ultra Spirit",
+        "Gédéon Pochat Hébergé"
+      ]
+    },
+    {
+      "t": "La Cordée #4 | Charles Dubouloz - Alpiniste surdoué et aventurier des temps modernes",
+      "d": "2023-06-05",
+      "n": [
+        "Charles Dubouloz",
+        "Grandes Jorasses",
+        "Benjamin Vedrines Hébergé"
+      ]
+    },
+    {
+      "t": "La Cordée #3 | Mercotte - Gourmande, hyperactive et influenceuse malgré elle",
+      "d": "2023-05-02",
+      "n": [
+        "Cyril Lignac",
+        "Meilleur Pâtissier",
+        "Savoie Gourmande",
+        "Pierre Hermé"
+      ]
+    },
+    {
+      "t": "La Cordée #2 | Marie & Yvon Bochet - Championne paralympique hors-norme et producteur de Beaufort",
+      "d": "2023-04-04",
+      "n": [
+        "Yvon Bochet",
+        "Perrine Pelen"
+      ]
+    },
+    {
+      "t": "La Cordée #1 | Jean Sulpice - Chef étoilé, sportif insatiable et passionné d'outdoor",
+      "d": "2023-03-06",
+      "n": [
+        "Auberge du Père Bise",
+        "Marc Veyrat",
+        "Val Thorens",
+        "Martin Fourcade"
+      ]
+    }
+  ]
 }

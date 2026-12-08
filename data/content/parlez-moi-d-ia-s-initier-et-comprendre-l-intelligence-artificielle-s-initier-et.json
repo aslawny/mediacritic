@@ -30,38 +30,61 @@
   "updatedAt": "2026-12-06",
   "episodes_recents": [
     {
+      "titre": "#112 – Mieux valoriser les données de santé avec le clustering guidé avec Violaine Courrier (INRIA / Withings)",
+      "date": "2026-11-28",
+      "noms": [
+        "Violaine Courrier",
+        "Serge Abiteboul",
+        "Data Publica"
+      ],
+      "audio": "https://cause-commune.fm/pia/112-PIA-Parlez-moi%20d%20IA-Serge%20Abiteboul-Violaine%20Courrier.mp3",
+      "duree": 1790
+    },
+    {
       "titre": "#111 – Baromètre data publica 2026 : Collectivités locales, data et IA avec Simon Chignard",
       "date": "2026-11-14",
+      "noms": [
+        "Baromètre Data Publica",
+        "Simon Chignard",
+        "Data Publica"
+      ],
       "audio": "https://cause-commune.fm/pia/111-PIA-Parlez-moi%20d%20IA-Jean-Philippe%20Cl%C3%A9ment-Simon%20Chignard.mp3",
       "duree": 1790
     },
     {
       "titre": "#110 – Prospective sur l’impact de l’IA sur les agents d’une Région avec Nael Chouaa et Maxime Champemont",
       "date": "2026-11-07",
+      "noms": [
+        "Nael Chouaa",
+        "Maxime Champemont",
+        "Région Bourgogne Franche Comté"
+      ],
       "audio": "https://cause-commune.fm/pia/110-PIA-Parlez-moi%20d%20IA-Jean-Philippe%20Clement-Nael%20Chouaa%20et%20Maxime%20Champemont.mp3",
       "duree": 1790
     },
     {
       "titre": "#109 – IA agentique, enjeux, conséquences et mise en oeuvre du déploiement avec Anne-Cécile Lebrun et Eric Bur",
       "date": "2026-10-18",
+      "noms": [
+        "Anne-Cécile Lebrun",
+        "Eric Burel",
+        "Serge Abiteboul"
+      ],
       "audio": "https://cause-commune.fm/pia/109-PIA-Parlez-moi%20d%20IA-Jean-Philippe%20Cl%C3%A9ment-Anne-C%C3%A9cile%20Lebrun.mp3",
       "duree": 1740
     },
     {
       "titre": "#108 – GuerilliA, mener la bataille culturelle de l’IA avec Christophe Payet",
       "date": "2026-10-10",
+      "noms": [
+        "Christophe Payet"
+      ],
       "audio": "https://cause-commune.fm/pia/108-PIA-Parlez-moi%20d%20IA-Jean-Philippe%20Cl%C3%A9ment-Christophe%20Payet.mp3",
-      "duree": 1790
-    },
-    {
-      "titre": "#107 – L’évolution des data centers dédiés à l’IA en France avec Augustin Remay",
-      "date": "2026-10-03",
-      "audio": "https://cause-commune.fm/pia/107-PIA-Parlez-moi%20d%20IA-Jean-Philippe%20Cl%C3%A9ment-Augustin%20Remay.mp3",
       "duree": 1790
     }
   ],
-  "derniere_activite": "2026-11-14",
-  "frequence_jours": 7,
+  "derniere_activite": "2026-11-28",
+  "frequence_jours": 8,
   "avis_publics": {
     "source": "apple",
     "boutique": "fr",
@@ -87,5 +110,444 @@
         "texte": "Merci à l’équipe du podcast de proposer un format singulier dans le paysage, de qualité et sans prétention pour embarquer Monsieur et Madame tout le monde à s’approprier le sujet :). Vivement la suite !"
       }
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "#112 – Mieux valoriser les données de santé avec le clustering guidé avec Violaine Courrier (INRIA / Withings)",
+      "d": "2026-11-28",
+      "n": [
+        "Violaine Courrier",
+        "Serge Abiteboul",
+        "Data Publica"
+      ]
+    },
+    {
+      "t": "#111 – Baromètre data publica 2026 : Collectivités locales, data et IA avec Simon Chignard",
+      "d": "2026-11-14",
+      "n": [
+        "Simon Chignard",
+        "Baromètre Data Publica",
+        "Data Publica"
+      ]
+    },
+    {
+      "t": "#110 – Prospective sur l’impact de l’IA sur les agents d’une Région avec Nael Chouaa et Maxime Champemont",
+      "d": "2026-11-07",
+      "n": [
+        "Nael Chouaa",
+        "Maxime Champemont",
+        "Région Bourgogne Franche Comté"
+      ]
+    },
+    {
+      "t": "#109 – IA agentique, enjeux, conséquences et mise en oeuvre du déploiement avec Anne-Cécile Lebrun et Eric Bur",
+      "d": "2026-10-18",
+      "n": [
+        "Anne-Cécile Lebrun",
+        "Eric Bur",
+        "Eric Burel",
+        "Serge Abiteboul"
+      ]
+    },
+    {
+      "t": "#108 – GuerilliA, mener la bataille culturelle de l’IA avec Christophe Payet",
+      "d": "2026-10-10",
+      "n": [
+        "Christophe Payet"
+      ]
+    },
+    {
+      "t": "#107 – L’évolution des data centers dédiés à l’IA en France avec Augustin Remay",
+      "d": "2026-10-03",
+      "n": [
+        "Augustin Remay"
+      ]
+    },
+    {
+      "t": "#106 – GovLLM, outil open source pour orienter et contrôler les IA avec Jehanne Dussert",
+      "d": "2026-09-19",
+      "n": [
+        "Jehanne Dussert",
+        "Alexia Toulmet",
+        "Open Source"
+      ]
+    },
+    {
+      "t": "#105 – Réaliser des projets IA frugaux avec Amiel Sitruk",
+      "d": "2026-09-12",
+      "n": [
+        "Amiel Sitruk",
+        "Terra Cognita",
+        "Juliette Fropier",
+        "Open Source"
+      ]
+    },
+    {
+      "t": "#104 – CaféIA et l’empreinte énergétique de l’IA générative avec Augustin Remay",
+      "d": "2026-09-05",
+      "n": [
+        "Augustin Remay"
+      ]
+    },
+    {
+      "t": "#103 – Développer avec l’IA, ça change quoi? avec Alexia Toulmet",
+      "d": "2026-06-27",
+      "n": [
+        "Alexia Toulmet"
+      ]
+    },
+    {
+      "t": "#102 – Être journaliste et enseigner le journalisme à l’ère de l’IA avec Clément Rouget",
+      "d": "2026-06-14",
+      "n": [
+        "Clément Rouget",
+        "Parcours de Clément Rouget"
+      ]
+    },
+    {
+      "t": "#101 – iA MANIA, le manuel de la transformation en entreprise avec Mick Lévy",
+      "d": "2026-06-05",
+      "n": [
+        "Mick Lévy",
+        "Orange Business",
+        "Trench Tech",
+        "Parcours de Mick Levy"
+      ]
+    },
+    {
+      "t": "#100 – Améliorer le diagnostic du cancer de la prostate avec l’IA – Dr Louis Lenfant",
+      "d": "2026-05-30",
+      "n": [
+        "Dr Louis Lenfant",
+        "Aujourd’hui Serge Abiteboul",
+        "Dr Lenfant"
+      ]
+    },
+    {
+      "t": "#99 – HELO, BD d’anticipation IA créée avec l’IA avec Flavien Chervet et Nathalie Dupuy",
+      "d": "2026-05-23",
+      "n": [
+        "Flavien Chervet",
+        "Nathalie Dupuy",
+        "Nullius In Verba"
+      ]
+    },
+    {
+      "t": "#98 – RAGaRenn et Ilaas, mutualiser une IAgen de confiance, robuste, éthique et sobre avec Olivier Wong",
+      "d": "2026-04-18",
+      "n": [
+        "Olivier Wong",
+        "Open Source",
+        "Université de Rennes",
+        "Retrieval Augmented Generation"
+      ]
+    },
+    {
+      "t": "#97 – Le droit des communs numériques peut-il aider l'IA d'intérêt général avec Vincent Bachelet",
+      "d": "2026-04-11",
+      "n": [
+        "Vincent Bachelet",
+        "Serge Abiteboul"
+      ]
+    },
+    {
+      "t": "#96 – Mutualiser des services d'IA entre collectivités territoriales avec Nicolas Berthaut (ARNIA)",
+      "d": "2026-04-04",
+      "n": [
+        "Nicolas Berthaut",
+        "Agence Régionale du Numérique",
+        "Région Bourgogne Franche Comté"
+      ]
+    },
+    {
+      "t": "#95 – La démarche IA du département du Nord avec Héloïse Boquillon",
+      "d": "2026-03-28",
+      "n": [
+        "Héloïse Boquillon",
+        "Stratégie Intelligence Artificielle",
+        "Microsoft Copilot",
+        "Usage de Microsoft Copilot",
+        "Computer Vision"
+      ]
+    },
+    {
+      "t": "#94 – Quel service public à l’ère de l’IA avec Léa Goupil (Métapolis)",
+      "d": "2026-03-21",
+      "n": [
+        "Léa Goupil"
+      ]
+    },
+    {
+      "t": "#93 – Comment l'IA aide Anticor à lutter contre la corruption avec Elise Van Beneden et Julien Perez",
+      "d": "2026-03-14",
+      "n": [
+        "Elise Van Beneden",
+        "Julien Perez",
+        "Jean-Philippe Clément"
+      ]
+    },
+    {
+      "t": "#92 – Calcul quantique et IA avec Jonas Landman (INRIA ENS)",
+      "d": "2026-02-21",
+      "n": [
+        "Jonas Landman",
+        "Serge Abiteboul"
+      ]
+    },
+    {
+      "t": "#91 – Les nouvelles règles du jeu data et IA en Europe avec Simon Chignard",
+      "d": "2026-02-14",
+      "n": [
+        "Simon Chignard",
+        "Data Governance Act",
+        "Data Act",
+        "Cause Commune"
+      ]
+    },
+    {
+      "t": "#90 – Une IA d’intérêt général sans GAFAM est-elle possible ? (Conférence Commons AI)",
+      "d": "2026-02-08",
+      "n": [
+        "Conférence Commons",
+        "Medhi Medjaoui",
+        "Benjamin Jean",
+        "Célya Gruson Daniel",
+        "Social Good"
+      ]
+    },
+    {
+      "t": "#89 – L'IA pour comprendre l'apprentissage humain avec Chloé Mercier (INRIA)",
+      "d": "2026-01-17",
+      "n": [
+        "Chloé Mercier",
+        "Serge Abiteboul",
+        "Bordeaux Neurocampus",
+        "Innovation Numérique",
+        "Université Côte"
+      ]
+    },
+    {
+      "t": "#88 – Livre blanc AFNOR, l’IA au service des territoires avec Halimah Pujol",
+      "d": "2026-01-10",
+      "n": [
+        "Halimah Pujol"
+      ]
+    },
+    {
+      "t": "#87 – Baromètre data et IA 2025 des collectivités locales et des français avec Simon Chignard (Data Publica)",
+      "d": "2025-12-20",
+      "n": [
+        "Simon Chignard",
+        "Data Publica",
+        "Open Data",
+        "L'ambivalence des Français"
+      ]
+    },
+    {
+      "t": "#86 – IA collaborative et application médicale avec Mathieu Even (INRIA INSERM)",
+      "d": "2025-12-13",
+      "n": [
+        "Mathieu Even",
+        "Serge Abiteboul",
+        "Apprentissage Fédéré",
+        "Federated Learning"
+      ]
+    },
+    {
+      "t": "#85 – Open Food Facts, les outils IA pour construire un commun avec Raphaël Bournhonesque",
+      "d": "2025-12-06",
+      "n": [
+        "Open Food Facts",
+        "Raphaël Bournhonesque",
+        "Open Data",
+        "Re-découvrez Open Food Facts",
+        "Licences Open Data"
+      ]
+    },
+    {
+      "t": "#84 – La démarche IA de la Région Ile-de-France avec Antoine Carette",
+      "d": "2025-11-29",
+      "n": [
+        "Région Ile-de-France",
+        "Antoine Carette"
+      ]
+    },
+    {
+      "t": "#83 – IA, création audio générée en temps réel concert avec Ninon Devis Salvy (IRCAM)",
+      "d": "2025-11-28",
+      "n": [
+        "Ninon Devis Salvy",
+        "Serge Abiteboul",
+        "Ninon Devis"
+      ]
+    },
+    {
+      "t": "#82 – L’IA, vecteur d’un néo-animisme technologique avec Fabienne Martin-Juchat",
+      "d": "2025-11-15",
+      "n": [
+        "Fabienne Martin-Juchat",
+        "Université Grenoble Alpes",
+        "Intelligence Artificielle"
+      ]
+    },
+    {
+      "t": "#81 – IA et histoire des arts avec Ada Ackerman",
+      "d": "2025-11-08",
+      "n": [
+        "Ada Ackerman",
+        "Jeu de Paume",
+        "Mechanical Turk"
+      ]
+    },
+    {
+      "t": "#80 – IA, prise de décision autonome, expression de sentiments et spiritualité avec Serge Abiteboul",
+      "d": "2025-10-18",
+      "n": [
+        "Serge Abiteboul",
+        "Olivier Grieco",
+        "Lisa Bretzner"
+      ]
+    },
+    {
+      "t": "#79 – La démarche IA du Loiret : grand éventail d'outils testés avec Sandrine GERARD",
+      "d": "2025-10-11",
+      "n": [
+        "Sandrine Gérard"
+      ]
+    },
+    {
+      "t": "#78 – L'IA, défi pour la créativité humaine avec Serge Abiteboul",
+      "d": "2025-10-04",
+      "n": [
+        "Serge Abiteboul",
+        "Lisa Bretzner"
+      ]
+    },
+    {
+      "t": "#77 – Quelle démarche IA pour l'agglomération du SICOVAL avec Anne-Claire Dubreuil",
+      "d": "2025-09-27",
+      "n": [
+        "Anne-Claire Dubreuil"
+      ]
+    },
+    {
+      "t": "#76 – Nouvelle introduction à l'IA et état de l'art avec Serge Abiteboul",
+      "d": "2025-09-20",
+      "n": [
+        "Serge Abiteboul",
+        "Temps des Algorithmes",
+        "Deep Geometry",
+        "Retrieval Augmen"
+      ]
+    },
+    {
+      "t": "#75 – Démarche IA du département du Calvados : méthode et pragmatisme avec Amélie Brun",
+      "d": "2025-09-13",
+      "n": [
+        "Amélie Brun",
+        "L’expérimentation du Calvados"
+      ]
+    },
+    {
+      "t": "#74 – Quelle démarche IA pour l'agglomération d'Annemasse avec Jean-Marc Borredon",
+      "d": "2025-09-06",
+      "n": [
+        "Jean-Marc Borredon",
+        "Open Source"
+      ]
+    },
+    {
+      "t": "#73 C'est quoi MCP et comment l'implémenter avec David Thoumas (Opendatasoft)",
+      "d": "2025-07-12",
+      "n": [
+        "David Thoumas",
+        "Model Context Protocol",
+        "Présentation du Model Context Protocol"
+      ]
+    },
+    {
+      "t": "#72 – Déambulation et rencontres au salon Innopolis avec les acteurs de la gestion urbaine",
+      "d": "2025-06-28",
+      "n": [
+        "Big Data",
+        "Salon des Solutions",
+        "Quentin Barrenne de Wintics",
+        "Urban Innovation",
+        "Métropole du Grand Paris"
+      ]
+    },
+    {
+      "t": "#71 L’IA, source d’inspiration de la littérature et du théâtre avec Lisa Bretzner",
+      "d": "2025-06-14",
+      "n": [
+        "Lisa Bretzner"
+      ]
+    },
+    {
+      "t": "#70 L’IA au service de l’Économie Sociale et Solidaire (ESS) avec Jeanne Brétécher (SOGA)",
+      "d": "2025-06-07",
+      "n": [
+        "Économie Sociale",
+        "Jeanne Brétécher",
+        "Social Good Accelerator"
+      ]
+    },
+    {
+      "t": "#69 Petite histoire de la création graphique par IA générative avec Caroline Thireau",
+      "d": "2025-05-24",
+      "n": [
+        "Caroline Thireau",
+        "Gilles Guerraz"
+      ]
+    },
+    {
+      "t": "#68 Comment l'IA générative peut aider la médecine avec Hanna Mergui",
+      "d": "2025-05-17",
+      "n": [
+        "Hanna Mergui",
+        "Alexia Toulmet"
+      ]
+    },
+    {
+      "t": "#67 Utiliser l'IA dans le monde associatif avec Yann Ferguson (LaborIA)",
+      "d": "2025-05-10",
+      "n": [
+        "Yann Ferguson"
+      ]
+    },
+    {
+      "t": "#66 – Créer un ChatBot LLM Open Source avec Irène Girard (Pléias)",
+      "d": "2025-05-03",
+      "n": [
+        "Open Source",
+        "Irène Girard",
+        "Open Sources",
+        "Common Corpus"
+      ]
+    },
+    {
+      "t": "#65 – Les algorithmes contre la société avec Hubert Guillaud",
+      "d": "2025-04-05",
+      "n": [
+        "Hubert Guillaud"
+      ]
+    },
+    {
+      "t": "#64 – No-Code avec N8N et IA pour des projets à impact avec Claire Champourlier",
+      "d": "2025-03-29",
+      "n": [
+        "Claire Champourlier",
+        "Société Générale",
+        "Apple Podca"
+      ]
+    },
+    {
+      "t": "#63 – Introduction au No-Code boosté à l’IA avec Mory-Fodé CISSE",
+      "d": "2025-03-22",
+      "n": [
+        "No Code",
+        "Intelligence Artificielle"
+      ]
+    }
+  ]
 }

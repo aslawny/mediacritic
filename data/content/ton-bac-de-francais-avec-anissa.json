@@ -30,30 +30,64 @@
     {
       "titre": "Alfred de Musset - On ne badine pas avec l'amour",
       "date": "2024-09-30",
+      "noms": [
+        "Alfred de Musset",
+        "George Sand",
+        "Victor Naulleau",
+        "Lisa Soster Révise",
+        "Cyrus North"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/2f9c1a12-0f54-4ec6-a4ca-7751c6574c0b.mp3?_=1726046586&ps=d639fb2e-2fd0-4a29-a642-63345edc41a2",
       "duree": 903
     },
     {
       "titre": "Nathalie Sarraute - Pour un oui ou pour un non",
       "date": "2024-09-30",
+      "noms": [
+        "Nathalie Sarraute",
+        "Victor Naulleau",
+        "Lisa Soster Révise",
+        "Cyrus North"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/45de6c6b-e7f7-46ce-967a-f7ff36799d1d.mp3?_=1726045564&ps=d639fb2e-2fd0-4a29-a642-63345edc41a2",
       "duree": 984
     },
     {
       "titre": "Pierre Corneille - Le menteur",
       "date": "2024-09-30",
+      "noms": [
+        "Pierre Corneille",
+        "L’auteur du Cid",
+        "Cyrus North",
+        "Victor Naulleau",
+        "Lisa Soster Révise"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/2822354f-b673-46cf-8ef7-dba3a8eabdf6.mp3?_=1726044185&ps=d639fb2e-2fd0-4a29-a642-63345edc41a2",
       "duree": 1046
     },
     {
       "titre": "Edmond Rostand - Cyrano de Bergerac",
       "date": "2024-06-07",
+      "noms": [
+        "Cyrano de Bergerac",
+        "Edmond Rostand",
+        "Victor Naulleau",
+        "Lisa Soster Révise",
+        "Cyrus North"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/a29d06fc-1377-4a9b-ae56-51322b879926.mp3?_=1717761126&ps=d639fb2e-2fd0-4a29-a642-63345edc41a2",
       "duree": 1060
     },
     {
       "titre": "Emile Zola - Thérèse Raquin",
       "date": "2024-06-07",
+      "noms": [
+        "Thérèse Raquin",
+        "Emile Zola",
+        "Victor Naulleau",
+        "Lisa Soster Révise",
+        "Cyrus North"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/b503a22f-b344-4ba3-8cbd-87fde16f81a7.mp3?_=1717760707&ps=d639fb2e-2fd0-4a29-a642-63345edc41a2",
       "duree": 1022
     }
@@ -85,5 +119,102 @@
         "texte": "Intéressant mais de doit être complété par un cours ou un autre support d’apprentissage. Il faudrait aborder les thèmes clés de dissert plus en profondeur"
       }
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Alfred de Musset - On ne badine pas avec l'amour",
+      "d": "2024-09-30",
+      "n": [
+        "Alfred de Musset",
+        "George Sand"
+      ]
+    },
+    {
+      "t": "Nathalie Sarraute - Pour un oui ou pour un non",
+      "d": "2024-09-30",
+      "n": [
+        "Nathalie Sarraute"
+      ]
+    },
+    {
+      "t": "Pierre Corneille - Le menteur",
+      "d": "2024-09-30",
+      "n": [
+        "Pierre Corneille",
+        "L’auteur du Cid"
+      ]
+    },
+    {
+      "t": "Edmond Rostand - Cyrano de Bergerac",
+      "d": "2024-06-07",
+      "n": [
+        "Edmond Rostand",
+        "Cyrano de Bergerac"
+      ]
+    },
+    {
+      "t": "Emile Zola - Thérèse Raquin",
+      "d": "2024-06-07",
+      "n": [
+        "Emile Zola",
+        "Thérèse Raquin"
+      ]
+    },
+    {
+      "t": "Hélène Dorion - Mes forêts",
+      "d": "2024-06-07",
+      "n": [
+        "Hélène Dorion"
+      ]
+    },
+    {
+      "t": "François Rabelais - Gargantua",
+      "d": "2024-05-31",
+      "n": [
+        "François Rabelais"
+      ]
+    },
+    {
+      "t": "Honoré de Balzac - La peau de chagrin",
+      "d": "2024-05-31",
+      "n": [
+        "Honoré de Balzac",
+        "Raphaël de Valentin"
+      ]
+    },
+    {
+      "t": "L'abbé Prevost - Manon Lescaut",
+      "d": "2024-05-24",
+      "n": [
+        "L'abbé Prevost",
+        "Manon Lescaut"
+      ]
+    },
+    {
+      "t": "Olympe de Gouges - La Déclaration des droits de la femme et de la citoyenne",
+      "d": "2024-05-24",
+      "n": [
+        "Olympe de Gouges",
+        "Déclaration des Droits"
+      ]
+    },
+    {
+      "t": "Arthur Rimbaud - Cahiers de Douai",
+      "d": "2024-05-24",
+      "n": [
+        "Arthur Rimbaud",
+        "Cahiers de Douai"
+      ]
+    },
+    {
+      "t": "[NOUVEAUTE] : Découvrez \"Ton bac de français avec Anissa\"",
+      "d": "2024-05-22",
+      "n": [
+        "Anissa Haddadi",
+        "Olympe de Gouges",
+        "Manon Lescaut",
+        "Cyrano de Bergerac"
+      ]
+    }
+  ]
 }

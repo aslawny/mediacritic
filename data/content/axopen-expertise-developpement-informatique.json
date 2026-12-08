@@ -31,18 +31,30 @@
     {
       "titre": "Platform Engineering : comment (vraiment) le mettre en place dans son SI ?",
       "date": "2026-11-19",
+      "noms": [
+        "Platform Engineering",
+        "Fabrice Ubertosi",
+        "Vincent Michelin",
+        "L’exemple de Backstage"
+      ],
       "audio": "https://audio.ausha.co/BQ0lRTXmEQP1.mp3?t=1794903711",
       "duree": 3079
     },
     {
       "titre": "Mise en production : comment bien déployer son application en 2026 ?",
       "date": "2026-10-06",
+      "noms": [
+        "Azure App Service"
+      ],
       "audio": "https://audio.ausha.co/BNgPJUaVrzqO.mp3?t=1790685790",
       "duree": 2827
     },
     {
       "titre": "Externalisation IT : comment garder le contrôle de son SI ?",
       "date": "2026-09-17",
+      "noms": [
+        "Hélène Rouch"
+      ],
       "audio": "https://audio.ausha.co/yJQ0atwXRr5z.mp3?t=1789548217",
       "duree": 2351
     },
@@ -60,7 +72,7 @@
     }
   ],
   "derniere_activite": "2026-11-19",
-  "frequence_jours": 19,
+  "frequence_jours": 15,
   "avis_publics": {
     "source": "apple",
     "boutique": "fr",
@@ -86,5 +98,292 @@
         "texte": "Un podcast super ! De vrais retours d’expériences d’experts et de développeurs , des explications simples et pointues à la fois, des avis francs... bref, je m’abonne :) Continuez c’est vraiment chouette !"
       }
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Platform Engineering : comment (vraiment) le mettre en place dans son SI ?",
+      "d": "2026-11-19",
+      "n": [
+        "Platform Engineering",
+        "Fabrice Ubertosi",
+        "Vincent Michelin",
+        "L’exemple de Backstage"
+      ]
+    },
+    {
+      "t": "Mise en production : comment bien déployer son application en 2026 ?",
+      "d": "2026-10-06",
+      "n": [
+        "Azure App Service"
+      ]
+    },
+    {
+      "t": "Externalisation IT : comment garder le contrôle de son SI ?",
+      "d": "2026-09-17",
+      "n": [
+        "Hélène Rouch"
+      ]
+    },
+    {
+      "t": "Indépendance numérique : comment réduire sa dépendance aux GAFAM ? Avec Pierre-Yves Gosset, co-directeur de Fr",
+      "d": "2026-07-02",
+      "n": [
+        "Pierre-Yves Gosset",
+        "Présentation de Pierre-Yves"
+      ]
+    },
+    {
+      "t": "IA : quel futur pour le métier de développeur ?",
+      "d": "2026-06-16",
+      "n": [
+        "Claude Code"
+      ]
+    },
+    {
+      "t": "Transformation du SI : les défis du DSI face aux ETI en hypercroissance",
+      "d": "2026-06-04",
+      "n": [
+        "Denis Lapierre"
+      ]
+    },
+    {
+      "t": "Comment migrer ses applications de VMs vers Kubernetes ? Bonnes pratiques et outils indispensables !",
+      "d": "2026-05-19",
+      "n": [
+        "Avant Kubernetes"
+      ]
+    },
+    {
+      "t": "Cybersécurité : Comment l'IA booste le Phishing, les Deepfakes et la défense ? Avec Achraf Hamid de Mailinblac",
+      "d": "2026-04-29",
+      "n": [
+        "Achraf Hamid de Mailinblac",
+        "Achraf Hamid",
+        "Data Scientist",
+        "L’actualité de Mailinblack"
+      ]
+    },
+    {
+      "t": "Cybersécurité : comment se préparer à un audit de conformité du SI ? Avec Patrick Peillon, DSI de la CERA",
+      "d": "2026-03-31",
+      "n": [
+        "Patrick Peillon",
+        "Épargne Rhône Alpes"
+      ]
+    },
+    {
+      "t": "Univers .Net : que vaut l'écosystème Microsoft en 2026 ?",
+      "d": "2026-03-16",
+      "n": [
+        "Spring Boot"
+      ]
+    },
+    {
+      "t": "Innovation dans son SI : comment contenir sa dette technique ? Avec Thomas Chejfec, Directeur de la Transforma",
+      "d": "2026-03-03",
+      "n": [
+        "Thomas Chejfec"
+      ]
+    },
+    {
+      "t": "TMA : nos conseils pour réussir la maintenance de votre application",
+      "d": "2026-02-18",
+      "n": [
+        "Tierce Maintenance Applicative"
+      ]
+    },
+    {
+      "t": "IA privée : comment reprendre le contrôle de ses données ? Avec Sanida Tang, Solution Engineer Manager chez Cl",
+      "d": "2026-01-27",
+      "n": [
+        "Sanida Tang",
+        "Solution Engineer Manager",
+        "Open Source"
+      ]
+    },
+    {
+      "t": "Kubernetes : la solution face aux promesses non tenues du cloud ?",
+      "d": "2026-01-15",
+      "n": [
+        "Kubernetes Les"
+      ]
+    },
+    {
+      "t": "Tendances IT 2026 : les grandes innovations techs decryptées par des développeurs !",
+      "d": "2025-12-16",
+      "n": [
+        "Avent Tech",
+        "Cybersécurité Souveraineté",
+        "Bastien Vigneron",
+        "Cloud Expert"
+      ]
+    },
+    {
+      "t": "Le regard d’un DG sur la tech : entre stratégie et réalité, avec Michaël Blazy, DG de Lindab France",
+      "d": "2025-11-06",
+      "n": [
+        "Michaël Blazy",
+        "Lindab France",
+        "Directeur Général",
+        "Émilie Caplat"
+      ]
+    },
+    {
+      "t": "Frameworks JavaScript : enfin le temps de la maturité du frontend ?",
+      "d": "2025-10-08",
+      "n": [
+        "Design System"
+      ]
+    },
+    {
+      "t": "SaaS VS développement sur-mesure VS No-Code : quelle stratégie pour son SI ? Avec Kévin Compazieu, Manager che",
+      "d": "2025-09-11",
+      "n": [
+        "Kévin Compazieu"
+      ]
+    },
+    {
+      "t": "La gestion des partenaires IT : conseils et retour d'expérience, avec François Masson, DSI de Néovia Retraite",
+      "d": "2025-08-28",
+      "n": [
+        "François Masson",
+        "Néovia Retraite",
+        "Directeur des Systèmes"
+      ]
+    },
+    {
+      "t": "Rust : un langage de développement fiable pour vos projets ? Avec Bastien Vigneron !",
+      "d": "2025-07-10",
+      "n": [
+        "Bastien Vigneron"
+      ]
+    },
+    {
+      "t": "Comment l'observabilité transforme la supervision des SI mordernes ? Avec Stéphane Estevez, EMEA Observability",
+      "d": "2025-07-07",
+      "n": [
+        "Stéphane Estevez"
+      ]
+    },
+    {
+      "t": "IA et développement : quels outils pour faire la différence ? Avec Sébastien Stormacq du podcast AWS !",
+      "d": "2025-06-19",
+      "n": [
+        "Sébastien Stormacq",
+        "L’instant Doudou de Sébastien"
+      ]
+    },
+    {
+      "t": "Comment organiser sa DSI pour répondre aux enjeux de la transformation digitale ? Avec Émilie Caplat, DSI de l",
+      "d": "2025-06-05",
+      "n": [
+        "Émilie Caplat"
+      ]
+    },
+    {
+      "t": "IA et Open-source : le duo gagnant pour les entreprises ? Avec David Szegedi, Field CTO France chez Red Hat",
+      "d": "2025-05-05",
+      "n": [
+        "David Szegedi",
+        "Red Hat",
+        "Présentation de Red"
+      ]
+    },
+    {
+      "t": "Souveraineté numérique : quel avenir pour le cloud français ? Avec Bastien Vigneron, Chief Software Executive ",
+      "d": "2025-04-03",
+      "n": [
+        "Bastien Vigneron",
+        "Chief Software Executive",
+        "Cloud Expert"
+      ]
+    },
+    {
+      "t": "Flutter : comment optimiser son application pour un numérique plus responsable ? Avec Adrien Body, Staff Engin",
+      "d": "2025-03-06",
+      "n": [
+        "Adrien Body",
+        "Staff Engin",
+        "Staff Engineer"
+      ]
+    },
+    {
+      "t": "Svelte : la promesse d’une révolution JavaScript ? Notre avis",
+      "d": "2025-02-13",
+      "n": [
+        "L’approche Svelte"
+      ]
+    },
+    {
+      "t": "Industrie 4.0 : Comment développer des solutions sur mesure ? Avec Thierry Caye, CTO chez Lectra",
+      "d": "2025-01-28",
+      "n": [
+        "Thierry Caye",
+        "Edge Computing"
+      ]
+    },
+    {
+      "t": "Les données dans Kubernetes : comment bien les gérer et les protéger ? Avec Christophe Fontaine de Veeam",
+      "d": "2025-01-21",
+      "n": [
+        "Christophe Fontaine de Veeam",
+        "Christophe Fontaine",
+        "Senior Regional Technical Sales"
+      ]
+    },
+    {
+      "t": "Spécial Noël 2024 : Rétrospective tech de l'année et idées cadeaux !",
+      "d": "2024-12-18",
+      "n": [
+        "Retrouvez Camille"
+      ]
+    },
+    {
+      "t": "Qualité de code chez un éditeur de logiciel en 2025 : comment allier performance et rentabilité ? Avec Victor ",
+      "d": "2024-12-16",
+      "n": [
+        "Victor Dupuy",
+        "Engineering Manager",
+        "Présentation de Victor",
+        "L’utilité des Code"
+      ]
+    },
+    {
+      "t": "L’Open Source au service du numérique durable : quelle place pour le green IT en 2024 ? Avec David Szegedi, Fi",
+      "d": "2024-11-19",
+      "n": [
+        "Open Source",
+        "David Szegedi",
+        "Red Hat",
+        "Spring Boot"
+      ]
+    },
+    {
+      "t": "La souveraineté dans le cloud : peut-on vraiment être indépendant ? Avec Clément David, CEO de Theodo Cloud",
+      "d": "2024-09-30",
+      "n": [
+        "Clément David",
+        "Theodo Cloud"
+      ]
+    },
+    {
+      "t": "OWASP Top 10 : comment (vraiment) sécuriser son API ?",
+      "d": "2024-09-10",
+      "n": [
+        "Broken Object Level Authorization",
+        "Broken Authentication",
+        "Broken Object Property",
+        "Unrestricted Resource Consumption",
+        "Broken Function Level"
+      ]
+    },
+    {
+      "t": "Spécial été 2024 : retour sur la conférence WeAreDevs et les tendances Tech",
+      "d": "2024-08-09",
+      "n": [
+        "Big Data",
+        "Technologies Front"
+      ]
+    }
+  ]
 }

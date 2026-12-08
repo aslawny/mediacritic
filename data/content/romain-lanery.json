@@ -53,36 +53,472 @@
   },
   "episodes_recents": [
     {
-      "titre": "Kim Kardashian : Comment cette inconnue est devenue milliardaire ?",
-      "date": "2026-11-22",
-      "audio": "https://sphinx.acast.com/p/open/s/65e1a01ed3026b00179a9e6d/e/6b02083d58aa19322d4493f8/media.mp3",
-      "duree": 1506
+      "titre": "iPhone Duo : Pourquoi j'ai abandonné ?",
+      "date": "2026-12-07",
+      "noms": [
+        "Kim Kardashian",
+        "Khaby Lame"
+      ],
+      "audio": "https://sphinx.acast.com/p/open/s/65e1a01ed3026b00179a9e6d/e/6b15c93e1cfde73951e636a5/media.mp3",
+      "duree": 1271
     },
     {
-      "titre": "Faut-il encore miser sur Nvidia ? Les pires dilemmes",
-      "date": "2026-11-19",
-      "audio": "https://sphinx.acast.com/p/open/s/65e1a01ed3026b00179a9e6d/e/6af581e435ceb4a29b327131/media.mp3",
-      "duree": 566
+      "titre": "Le CEO d’Nvidia est-il allé trop loin ?",
+      "date": "2026-12-03",
+      "noms": [
+        "Jensen Huang",
+        "Alice Huang",
+        "Air Force One",
+        "Elon Musk"
+      ],
+      "audio": "https://sphinx.acast.com/p/open/s/65e1a01ed3026b00179a9e6d/e/6b0d704e6727fa95f32a4184/media.mp3",
+      "duree": 1073
     },
     {
-      "titre": "Le piège des YouTubeurs qui gonflent leurs vues",
-      "date": "2026-11-17",
-      "audio": "https://sphinx.acast.com/p/open/s/65e1a01ed3026b00179a9e6d/e/6af580f035ceb4a29b327130/media.mp3",
-      "duree": 694
+      "titre": "5 heures de travail en 35 minutes : l'IA dans ma boîte",
+      "date": "2026-12-01",
+      "noms": [
+        "Google Drive",
+        "Premiere Pro",
+        "Yves Saint Laurent"
+      ],
+      "audio": "https://sphinx.acast.com/p/open/s/65e1a01ed3026b00179a9e6d/e/6b0d6fb56727fa95f32a4183/media.mp3",
+      "duree": 499
     },
     {
-      "titre": "L'iPhone sans encoche arrive plus vite que prévu",
-      "date": "2026-11-15",
-      "audio": "https://sphinx.acast.com/p/open/s/65e1a01ed3026b00179a9e6d/e/6af5801735ceb4a29b32712f/media.mp3",
-      "duree": 480
+      "titre": "La seule compétence pour passer de 10 000€ à 100 millions",
+      "date": "2026-11-29",
+      "noms": [
+        "Trade Republic",
+        "Matthias Baccino"
+      ],
+      "audio": "https://sphinx.acast.com/p/open/s/65e1a01ed3026b00179a9e6d/e/6afd9d2e54670a16b96afa54/media.mp3",
+      "duree": 563
     },
     {
-      "titre": "La pire phrase à dire à un enfant sur l'argent",
-      "date": "2026-11-12",
-      "audio": "https://sphinx.acast.com/p/open/s/65e1a01ed3026b00179a9e6d/e/6aeb4703d4868a7028749517/media.mp3",
-      "duree": 558
+      "titre": "Pourquoi j'ai résilié Claude pour cette IA",
+      "date": "2026-11-26",
+      "noms": [
+        "Google Sheets",
+        "Mac Studio"
+      ],
+      "audio": "https://sphinx.acast.com/p/open/s/65e1a01ed3026b00179a9e6d/e/6afd9cb154670a16b96afa53/media.mp3",
+      "duree": 637
     }
   ],
-  "derniere_activite": "2026-11-22",
-  "frequence_jours": 2
+  "derniere_activite": "2026-12-07",
+  "frequence_jours": 2,
+  "passages": [
+    {
+      "t": "iPhone Duo : Pourquoi j'ai abandonné ?",
+      "d": "2026-12-07",
+      "n": [
+        "Kim Kardashian",
+        "Khaby Lame"
+      ]
+    },
+    {
+      "t": "Le CEO d’Nvidia est-il allé trop loin ?",
+      "d": "2026-12-03",
+      "n": [
+        "Jensen Huang",
+        "Alice Huang",
+        "Air Force One",
+        "Elon Musk"
+      ]
+    },
+    {
+      "t": "5 heures de travail en 35 minutes : l'IA dans ma boîte",
+      "d": "2026-12-01",
+      "n": [
+        "Google Drive",
+        "Premiere Pro",
+        "Yves Saint Laurent"
+      ]
+    },
+    {
+      "t": "La seule compétence pour passer de 10 000€ à 100 millions",
+      "d": "2026-11-29",
+      "n": [
+        "Trade Republic",
+        "Matthias Baccino"
+      ]
+    },
+    {
+      "t": "Pourquoi j'ai résilié Claude pour cette IA",
+      "d": "2026-11-26",
+      "n": [
+        "Google Sheets",
+        "Mac Studio"
+      ]
+    },
+    {
+      "t": "La nouveauté iPhone la plus bluffante !",
+      "d": "2026-11-24",
+      "n": [
+        "Vision Pro"
+      ]
+    },
+    {
+      "t": "Kim Kardashian : Comment cette inconnue est devenue milliardaire ?",
+      "d": "2026-11-22",
+      "n": [
+        "Kim Kardashian",
+        "Kris Jenner",
+        "Romain Lanéry Hébergé"
+      ]
+    },
+    {
+      "t": "Faut-il encore miser sur Nvidia ? Les pires dilemmes",
+      "d": "2026-11-19",
+      "n": [
+        "Trade Republic",
+        "Matthias Baccino"
+      ]
+    },
+    {
+      "t": "L'iPhone sans encoche arrive plus vite que prévu",
+      "d": "2026-11-15",
+      "n": [
+        "Dynamic Island"
+      ]
+    },
+    {
+      "t": "La pire phrase à dire à un enfant sur l'argent",
+      "d": "2026-11-12",
+      "n": [
+        "Trade Republic",
+        "Matthias Baccino"
+      ]
+    },
+    {
+      "t": "Sans eux, la France peut plonger dans le noir",
+      "d": "2026-11-08",
+      "n": [
+        "Emilie Piette",
+        "Emmanuel Macron"
+      ]
+    },
+    {
+      "t": "La vérité sur ce qui se passe vraiment au gouvernement",
+      "d": "2026-11-05",
+      "n": [
+        "Matthias Baccino",
+        "Trade Republic",
+        "Philippe Juvin"
+      ]
+    },
+    {
+      "t": "Tesla Roadster : la voiture volante ne sert à rien (et c'est génial)",
+      "d": "2026-11-03",
+      "n": [
+        "Tesla Roadster"
+      ]
+    },
+    {
+      "t": "Le conseil pas politiquement correct sur le couple",
+      "d": "2026-11-01",
+      "n": [
+        "Trade Republic",
+        "Titiou Lecoq",
+        "Matthias Baccino"
+      ]
+    },
+    {
+      "t": "Pourquoi votre iPhone ne fera jamais de bonnes photos",
+      "d": "2026-10-29",
+      "n": [
+        "Céline Dion"
+      ]
+    },
+    {
+      "t": "Voici le meilleur conseil pour devenir riche !",
+      "d": "2026-10-27",
+      "n": [
+        "Trade Republic",
+        "Matthias Baccino"
+      ]
+    },
+    {
+      "t": "Whoop : Pourquoi les riches achètent ce bracelet ?",
+      "d": "2026-10-25",
+      "n": [
+        "Cristiano Ronaldo",
+        "Prince Williams",
+        "Charles Leclerc",
+        "Apple Watch",
+        "Trade Republic"
+      ]
+    },
+    {
+      "t": "Le meilleur téléphone du monde pour l'IA (mais sans IA)",
+      "d": "2026-10-22",
+      "n": [
+        "Neural Engine",
+        "Pro Max"
+      ]
+    },
+    {
+      "t": "Pourquoi les jeunes Français s'appauvrissent ?",
+      "d": "2026-10-20",
+      "n": [
+        "Trade Republic",
+        "Banque de France"
+      ]
+    },
+    {
+      "t": "Le vrai prix d'un iPhone !",
+      "d": "2026-10-18",
+      "n": [
+        "Pro Max"
+      ]
+    },
+    {
+      "t": "À partir de combien est-on riche en France ?",
+      "d": "2026-10-15",
+      "n": [
+        "Trade Republic",
+        "Matthias Baccino"
+      ]
+    },
+    {
+      "t": "Ce n'est pas Hagrid, et ça me gêne (le renouveau d'Harry Potter)",
+      "d": "2026-10-13",
+      "n": [
+        "Harry Potter",
+        "Philosopher's Stone",
+        "Neil Blair",
+        "Ruth Kenley-Letts",
+        "Arabella Stanton"
+      ]
+    },
+    {
+      "t": "Les États-Unis ont des armes en orbite",
+      "d": "2026-10-11",
+      "n": [
+        "Space Forces Association",
+        "National Harbor",
+        "Air Force Troy Meink"
+      ]
+    },
+    {
+      "t": "Beretta : le secret d'un documentaire mortel !",
+      "d": "2026-10-08",
+      "n": [
+        "Franco Gussalli Beretta",
+        "Gardone Val Trompia"
+      ]
+    },
+    {
+      "t": "Pourquoi ceux qui construisent l'IA demandent qu'on la stop (mais Trump refuse)",
+      "d": "2026-10-06",
+      "n": [
+        "Dario Amodei",
+        "We Must Pace",
+        "Sam Altman",
+        "Elon Musk",
+        "Donald Trump"
+      ]
+    },
+    {
+      "t": "Pourquoi je crois en SpaceX pour 2060",
+      "d": "2026-10-04",
+      "n": [
+        "Saudi Aramco"
+      ]
+    },
+    {
+      "t": "iPhone DUO (pliable) mon avis à chaud",
+      "d": "2026-10-01",
+      "n": [
+        "John Ternus",
+        "Tim Cook",
+        "Pro Max",
+        "Apple Watch Series",
+        "Apple Watch Ultra"
+      ]
+    },
+    {
+      "t": "La guerre dans l'espace a déjà commencé",
+      "d": "2026-09-29",
+      "n": [
+        "Mitchell Institute",
+        "Aerospace Studies",
+        "Air Force",
+        "Space Force",
+        "Cap Canaveral"
+      ]
+    },
+    {
+      "t": "Pourquoi j'ai abandonné les lunettes Meta",
+      "d": "2026-09-27",
+      "n": [
+        "Ray-Ban Meta",
+        "Oakley Meta"
+      ]
+    },
+    {
+      "t": "Qu’est devenu Khaby Lame ? Le TikTokeur milliardaire",
+      "d": "2026-09-20",
+      "n": [
+        "Khaby Lame",
+        "Romain Lanéry"
+      ]
+    },
+    {
+      "t": "Beretta : comment cette famille arme le monde depuis 500 ans ?",
+      "d": "2026-09-13",
+      "n": [
+        "Franco Gussalli Beretta",
+        "Sylvester Stallone",
+        "Trade Republic",
+        "Romain Lanéry",
+        "Vice-Présidents Apple"
+      ]
+    },
+    {
+      "t": "Personne n'arrive à concurrencer Amazon et c'est un problème",
+      "d": "2026-09-10",
+      "n": [
+        "Steve Jarrett",
+        "Silicon Valley",
+        "Usman Javaid",
+        "Université de Bordeaux",
+        "Amazon Web Services"
+      ]
+    },
+    {
+      "t": "Il n'y aura pas de chômage de masse (il y aura pire)",
+      "d": "2026-09-03",
+      "n": [
+        "Jeff Bezos",
+        "Dave Limp",
+        "Blue Origin",
+        "Mike Massimino",
+        "Google Vik Bajaj"
+      ]
+    },
+    {
+      "t": "Le scandale qui devrait faire tomber Polymarket",
+      "d": "2026-09-01",
+      "n": [
+        "Mark Zuckerberg",
+        "New York Times",
+        "Tarek Mansour",
+        "Matthew Modabber"
+      ]
+    },
+    {
+      "t": "Pourquoi ton prochain Mac coûtera beaucoup plus cher",
+      "d": "2026-08-30",
+      "n": [
+        "Neural Engine",
+        "Mac Studio",
+        "Vision Pro"
+      ]
+    },
+    {
+      "t": "GoPro était mort. Regardez ce qu'ils viennent de sortir.",
+      "d": "2026-08-27",
+      "n": [
+        "Open Gate",
+        "Nick Woodman",
+        "Rolls Royce"
+      ]
+    },
+    {
+      "t": "Tout le monde attend l'iPhone pliant (moi non)",
+      "d": "2026-08-25",
+      "n": [
+        "Ming-Chi Kuo",
+        "Pro Max",
+        "Sonny Dickson"
+      ]
+    },
+    {
+      "t": "Payer pour lire Trump 3 secondes avant les autres",
+      "d": "2026-08-23",
+      "n": [
+        "Trump Media",
+        "Technology Group",
+        "Truth Social",
+        "Quiver Quantitative",
+        "Nancy Pelosi"
+      ]
+    },
+    {
+      "t": "Non, l'IA ne va pas tuer les artistes (voici pourquoi)",
+      "d": "2026-08-20",
+      "n": [
+        "Universal Music Group",
+        "Romain Lanéry"
+      ]
+    },
+    {
+      "t": "Ce que Taylor Swift a fait contre l'IA est génial (et flippant) !",
+      "d": "2026-08-18",
+      "n": [
+        "Taylor Swift",
+        "Romain Lanéry"
+      ]
+    },
+    {
+      "t": "Tim Cook était-il à la hauteur de Steve Jobs ?",
+      "d": "2026-08-09",
+      "n": [
+        "Tim Cook",
+        "Steve Jobs",
+        "John Ternus",
+        "Romain Lanéry"
+      ]
+    },
+    {
+      "t": "Uber se lance dans les hôtels… et c'est un plan génial",
+      "d": "2026-08-06",
+      "n": [
+        "Uber Bank",
+        "Romain Lanéry"
+      ]
+    },
+    {
+      "t": "Taxer les riches ne sauvera PAS la France (voici pourquoi)",
+      "d": "2026-08-04",
+      "n": [
+        "Trade Republic",
+        "Matthias Baccino",
+        "Trade Republic France",
+        "Romain Lanéry"
+      ]
+    },
+    {
+      "t": "Il a dessiné les 63 dernières Ferrari...",
+      "d": "2026-08-02",
+      "n": [
+        "Flavio Manzoni",
+        "Ferrari Purosangue",
+        "Ferrari Monza",
+        "Richard Mille",
+        "Directeur du Design"
+      ]
+    },
+    {
+      "t": "L’avion du futur existe déjà ? avec le patron de la tech Airbus",
+      "d": "2026-07-30",
+      "n": [
+        "Karim Mokaddem",
+        "Romain Lanéry"
+      ]
+    },
+    {
+      "t": "Ferrari Luce : J'ai testé la 1ère Ferrari 100% électrique",
+      "d": "2026-07-29",
+      "n": [
+        "Ferrari Luce",
+        "Porsche Taycan Turbo",
+        "Luca de Meo",
+        "Cybertruck Tesla",
+        "Romain Lanéry"
+      ]
+    }
+  ]
 }

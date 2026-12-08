@@ -28,34 +28,79 @@
   "updatedAt": "2026-08-03",
   "episodes_recents": [
     {
-      "titre": "Faut-il vraiment acheter l'action Anthropic à son entrée en Bourse ?",
-      "date": "2026-11-19",
-      "video": "IXP25fmAmvE"
+      "titre": "ChatGPT Dots débarque en Europe et casse le prix du travail",
+      "date": "2026-12-07",
+      "video": "RQd5rC0m-6I"
     },
     {
-      "titre": "Le vrai problème de Nvidia n'est pas le scandale",
-      "date": "2026-11-16",
-      "video": "cgNrM5Zje9c"
+      "titre": "La vraie raison derrière l'alerte NSA (et la chute de Bitcoin)",
+      "date": "2026-12-04",
+      "video": "k4r3DBHXvjE"
     },
     {
-      "titre": "La vraie raison pour laquelle Anthropic entre en Bourse aussi vite",
-      "date": "2026-11-12",
-      "video": "3GCBfVt69bc"
+      "titre": "Claude en local chez vous : la stratégie IA du N°1 mondial (et comment jouer la main en 2027)",
+      "date": "2026-12-02",
+      "noms": [
+        "Annapurna Labs",
+        "Google Cloud",
+        "Mistral Large",
+        "Cercle Stratège"
+      ],
+      "video": "OwfAqKU5p7E"
     },
     {
-      "titre": "Claude Fable 5.2: Le hardware n’est plus si hard",
-      "date": "2026-11-10",
-      "video": "7Tv_JwZMEog"
+      "titre": "Pourquoi Musk attaque LeCun maintenant (et ce que vaut vraiment JEPA)",
+      "date": "2026-11-30",
+      "noms": [
+        "Elon Musk",
+        "World Models"
+      ],
+      "video": "W5UaPsklYrM"
     },
     {
-      "titre": "Tout le monde veut l'IA mais personne ne veut de data centers",
-      "date": "2026-11-09",
-      "video": "neQh9CBV7y4"
+      "titre": "Comment choisir (et combiner) vos IA pour 2027",
+      "date": "2026-11-26",
+      "noms": [
+        "Claude Fable",
+        "Artificial Analysis",
+        "Claude Opus"
+      ],
+      "video": "q7zTsygA3AU"
     }
   ],
-  "derniere_activite": "2026-11-19",
-  "frequence_jours": 2,
+  "derniere_activite": "2026-12-07",
+  "frequence_jours": 3,
   "videos": [
+    {
+      "titre": "ChatGPT Dots débarque en Europe et casse le prix du travail",
+      "date": "2026-12-07",
+      "video": "RQd5rC0m-6I"
+    },
+    {
+      "titre": "La vraie raison derrière l'alerte NSA (et la chute de Bitcoin)",
+      "date": "2026-12-04",
+      "video": "k4r3DBHXvjE"
+    },
+    {
+      "titre": "Claude en local chez vous : la stratégie IA du N°1 mondial (et comment jouer la main en 2027)",
+      "date": "2026-12-02",
+      "video": "OwfAqKU5p7E"
+    },
+    {
+      "titre": "Pourquoi Musk attaque LeCun maintenant (et ce que vaut vraiment JEPA)",
+      "date": "2026-11-30",
+      "video": "W5UaPsklYrM"
+    },
+    {
+      "titre": "Comment choisir (et combiner) vos IA pour 2027",
+      "date": "2026-11-26",
+      "video": "q7zTsygA3AU"
+    },
+    {
+      "titre": "Adieu Google : la nouvelle stratégie IA derrière Gemini 4",
+      "date": "2026-11-23",
+      "video": "zX5e58JhlN8"
+    },
     {
       "titre": "Faut-il vraiment acheter l'action Anthropic à son entrée en Bourse ?",
       "date": "2026-11-19",
@@ -100,11 +145,73 @@
       "titre": "Microsoft : pourquoi 27 % des salariés reçoivent une offre de départ",
       "date": "2026-10-28",
       "video": "AesHUcW-B3s"
+    }
+  ],
+  "passages": [
+    {
+      "t": "Claude en local chez vous : la stratégie IA du N°1 mondial (et comment jouer la main en 2027)",
+      "d": "2026-12-02",
+      "n": [
+        "Annapurna Labs",
+        "Google Cloud",
+        "Mistral Large",
+        "Cercle Stratège"
+      ]
     },
     {
-      "titre": "Nouveaux MacBook & IA : Le vrai calcul avant d'acheter Apple cette année",
-      "date": "2026-10-26",
-      "video": "IHs3jiBz6yU"
+      "t": "Pourquoi Musk attaque LeCun maintenant (et ce que vaut vraiment JEPA)",
+      "d": "2026-11-30",
+      "n": [
+        "Elon Musk",
+        "World Models"
+      ]
+    },
+    {
+      "t": "Comment choisir (et combiner) vos IA pour 2027",
+      "d": "2026-11-26",
+      "n": [
+        "Claude Fable",
+        "Artificial Analysis",
+        "Claude Opus"
+      ]
+    },
+    {
+      "t": "Adieu Google : la nouvelle stratégie IA derrière Gemini 4",
+      "d": "2026-11-23",
+      "n": [
+        "Recherche Google",
+        "Google Cloud",
+        "Spirit Airlines"
+      ]
+    },
+    {
+      "t": "Le vrai problème de Nvidia n'est pas le scandale",
+      "d": "2026-11-16",
+      "n": [
+        "Jensen Huang",
+        "Sam Altman"
+      ]
+    },
+    {
+      "t": "Claude Fable 5.2: Le hardware n’est plus si hard",
+      "d": "2026-11-10",
+      "n": [
+        "Claude Fable"
+      ]
+    },
+    {
+      "t": "Pourquoi la fin du jour-homme va tuer les petits acteurs (du freelance à la boîte de 10 personnes)",
+      "d": "2026-11-05",
+      "n": [
+        "Cercle Bâtisseur"
+      ]
+    },
+    {
+      "t": "Kimi K3.1 Pro : L’IA chinoise vient de franchir un seuil critique",
+      "d": "2026-10-29",
+      "n": [
+        "C’est Kimi"
+      ]
     }
   ]
 }

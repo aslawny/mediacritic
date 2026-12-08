@@ -56,34 +56,590 @@
     {
       "titre": "2001 - André Comte-Sponville et l'euthanasie",
       "date": "2024-10-21",
+      "noms": [
+        "André Comte-Sponville",
+        "Laurence Bloch",
+        "Anne Brulant",
+        "Lætitia Fourmond",
+        "Ian Debeerst",
+        "Quentin Geffroy",
+        "Vincent Dupuis",
+        "Guillaume Solignat"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/2080704.mp3?origin=rss&slug=itunes.apple.com",
       "duree": 986
     },
     {
       "titre": "2008 - Élisabeth de Fontenay et la dignité des bêtes",
       "date": "2024-09-30",
+      "noms": [
+        "Élisabeth de Fontenay",
+        "Alain Veinstein",
+        "Anne Brulant",
+        "Lætitia Fourmond",
+        "Ian Debeerst",
+        "Quentin Geffroy",
+        "Guillaume Solignat",
+        "Laurent Thomas"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/2080707.mp3?origin=rss&slug=itunes.apple.com",
       "duree": 766
     },
     {
       "titre": "2012 - Gabriel Cohn-Bendit et le recrutement des professeurs [Rediff]",
       "date": "2024-09-16",
+      "noms": [
+        "Gabriel Cohn-Bendit",
+        "Frère de Daniel Cohn-Bendit",
+        "Laure Adler"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/2080709.mp3?origin=rss&slug=itunes.apple.com",
       "duree": 302
     },
     {
       "titre": "1969 - Evelyne Sullerot et le droit des femmes à faire du sport",
       "date": "2024-07-01",
+      "noms": [
+        "Evelyne Sullerot",
+        "Hélène Deudon",
+        "Elsa Coupard",
+        "Lætitia Fourmond",
+        "Ian Debeerst",
+        "Quentin Geffroy",
+        "Vincent Dupuis",
+        "Guillaume Solignat"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/2080711.mp3?origin=rss&slug=itunes.apple.com",
       "duree": 430
     },
     {
       "titre": "1978 - Jean Fourastié et l'évolution du travail de l'homme",
       "date": "2024-06-17",
+      "noms": [
+        "Jean Fourastié",
+        "Trente Glorieuses",
+        "Hélène Deudon",
+        "Ian Debeerst",
+        "Quentin Geffroy",
+        "Guillaume Solignat",
+        "Vincent Dupuis",
+        "Laurent Thomas"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/2080713.mp3?origin=rss&slug=itunes.apple.com",
       "duree": 443
     }
   ],
   "derniere_activite": "2024-10-21",
-  "frequence_jours": 14
+  "frequence_jours": 14,
+  "passages": [
+    {
+      "t": "2001 - André Comte-Sponville et l'euthanasie",
+      "d": "2024-10-21",
+      "n": [
+        "André Comte-Sponville",
+        "Laurence Bloch",
+        "Anne Brulant",
+        "Lætitia Fourmond",
+        "Vincent Dupuis"
+      ]
+    },
+    {
+      "t": "2008 - Élisabeth de Fontenay et la dignité des bêtes",
+      "d": "2024-09-30",
+      "n": [
+        "Élisabeth de Fontenay",
+        "Alain Veinstein",
+        "Anne Brulant",
+        "Lætitia Fourmond",
+        "Laurent Thomas"
+      ]
+    },
+    {
+      "t": "2012 - Gabriel Cohn-Bendit et le recrutement des professeurs [Rediff]",
+      "d": "2024-09-16",
+      "n": [
+        "Gabriel Cohn-Bendit",
+        "Frère de Daniel Cohn-Bendit",
+        "Laure Adler"
+      ]
+    },
+    {
+      "t": "1969 - Evelyne Sullerot et le droit des femmes à faire du sport",
+      "d": "2024-07-01",
+      "n": [
+        "Evelyne Sullerot",
+        "Elsa Coupard",
+        "Lætitia Fourmond",
+        "Vincent Dupuis"
+      ]
+    },
+    {
+      "t": "1978 - Jean Fourastié et l'évolution du travail de l'homme",
+      "d": "2024-06-17",
+      "n": [
+        "Jean Fourastié",
+        "Trente Glorieuses",
+        "Vincent Dupuis",
+        "Laurent Thomas"
+      ]
+    },
+    {
+      "t": "1988 - Jacques Delors, l'Europe et l'éducation",
+      "d": "2024-06-03",
+      "n": [
+        "Jacques Delors",
+        "Ministre des Finances",
+        "François Mitterrand",
+        "Jacques Chancel"
+      ]
+    },
+    {
+      "t": "1979 - Marguerite Yourcenar, le féminin, le masculin et le non-genré",
+      "d": "2024-05-20",
+      "n": [
+        "Marguerite Yourcenar",
+        "Nouvelles Orientales",
+        "Jacques Chancel",
+        "Vincent Dupuis"
+      ]
+    },
+    {
+      "t": "1980 - Alfred Sauvy et les dangers du vieillissement de la population",
+      "d": "2024-05-06",
+      "n": [
+        "Alfred Sauvy",
+        "Etudes Politique de Paris",
+        "Collège de France",
+        "Emmanuel Macron"
+      ]
+    },
+    {
+      "t": "1970 - Louis de Funès et son jardin écologique",
+      "d": "2024-04-22",
+      "n": [
+        "Louis de Funès",
+        "Grande Vadrouille",
+        "Rabbi Jacob",
+        "Gendarmes de Saint-Tropez",
+        "Roger Lamy"
+      ]
+    },
+    {
+      "t": "1981 - Edgar Morin et le trop-plein d'informations",
+      "d": "2024-04-08",
+      "n": [
+        "Edgar Morin",
+        "Bernard Pivot",
+        "Vincent Dupuis",
+        "Laurent Thomas"
+      ]
+    },
+    {
+      "t": "1998 - Axel Kahn et les approches éthiques du clonage",
+      "d": "2024-03-25",
+      "n": [
+        "Axel Kahn",
+        "Mr Jefferson",
+        "Stéphane Paoli",
+        "Vincent Dupuis"
+      ]
+    },
+    {
+      "t": "1966 - Pierrette Sartin et le surmenage professionnel",
+      "d": "2024-03-11",
+      "n": [
+        "Pierrette Sartin",
+        "Vincent Dupuis",
+        "Laurent Thomas",
+        "Florence Dartois"
+      ]
+    },
+    {
+      "t": "SPÉCIALE 8 MARS - 1975 : Simone de Beauvoir et la pression masculine",
+      "d": "2024-03-08",
+      "n": [
+        "Simone de Beauvoir",
+        "Deuxième Sexe",
+        "Jeune Fille Rangée",
+        "Jean-Paul Sartre",
+        "Jean-Louis Servan-Schreiber"
+      ]
+    },
+    {
+      "t": "SPÉCIALE 8 MARS - 1978 : Agnès Varda et le cinéma féminin",
+      "d": "2024-03-08",
+      "n": [
+        "Agnès Varda",
+        "Nouvelle Vague",
+        "Richard Rein",
+        "Haude Vassent"
+      ]
+    },
+    {
+      "t": "SPÉCIALE 8 MARS - 2015 : Michelle Perrot et le sort commun des femmes",
+      "d": "2024-03-08",
+      "n": [
+        "Michelle Perrot",
+        "Laure Adler",
+        "Vincent Dupuis",
+        "Laurent Thomas"
+      ]
+    },
+    {
+      "t": "SPÉCIALE 8 MARS - 1970 : Françoise Giroud et la condition féminine",
+      "d": "2024-03-08",
+      "n": [
+        "Françoise Giroud",
+        "Action Contre la Faim",
+        "Jean Foyer",
+        "Alain Duhamel",
+        "Haude Vassent"
+      ]
+    },
+    {
+      "t": "SPÉCIALE 8 MARS - 1974 : Gisèle Halimi et la liberté des femmes",
+      "d": "2024-03-08",
+      "n": [
+        "Gisèle Halimi",
+        "Simone de Beauvoir",
+        "Djamila Boupacha",
+        "Françoise Favier",
+        "Haude Vassent"
+      ]
+    },
+    {
+      "t": "1967 - Henri Mendras et la tragédie du monde paysan",
+      "d": "2024-02-26",
+      "n": [
+        "Henri Mendras",
+        "Jacques Garat",
+        "Vincent Dupuis",
+        "Laurent Thomas"
+      ]
+    },
+    {
+      "t": "2003 - Emmanuel Leroy Ladurie, le climat et les mouvements sociaux",
+      "d": "2024-02-12",
+      "n": [
+        "Emmanuel Leroy Ladurie",
+        "Emmanuel Le Roy Ladurie",
+        "Nouvelle Histoire",
+        "Jean Noël Jeanneney",
+        "Emmanuelle Le Roy Ladurie"
+      ]
+    },
+    {
+      "t": "2003 - Hubert Reeves et la biodiversité",
+      "d": "2024-01-29",
+      "n": [
+        "Hubert Reeves",
+        "Mal de Terre",
+        "Vincent Dupuis",
+        "Florence Dartois"
+      ]
+    },
+    {
+      "t": "1985 - Marguerite Duras et la surinformation",
+      "d": "2024-01-15",
+      "n": [
+        "Marguerite Duras",
+        "Vincent Dupuis",
+        "Florence Dartois",
+        "Universal Production Music France"
+      ]
+    },
+    {
+      "t": "1973 - André Franquin et l'esprit d'enfance",
+      "d": "2024-01-03",
+      "n": [
+        "André Franquin",
+        "Comte de Champignac",
+        "Gaston Lagaffe",
+        "Nord Picardie",
+        "Belle Ouvrage"
+      ]
+    },
+    {
+      "t": "1973 - Jacques Piccard et la crise énergétique",
+      "d": "2023-12-11",
+      "n": [
+        "Jacques Piccard",
+        "Auguste Piccard",
+        "Joan Baez",
+        "Vincent Dupuis"
+      ]
+    },
+    {
+      "t": "2015 - Michelle Perrot et le sort commun des femmes",
+      "d": "2023-11-28",
+      "n": [
+        "Michelle Perrot",
+        "Laure Adler",
+        "Vincent Dupuis",
+        "Laurent Thomas"
+      ]
+    },
+    {
+      "t": "1955 - L'Abbé Pierre et son appel à la solidarité",
+      "d": "2023-11-20",
+      "n": [
+        "Abbé Pierre",
+        "Pendant la Seconde Guerre",
+        "Vincent Dupuis",
+        "Florence Dartois"
+      ]
+    },
+    {
+      "t": "1978 - René Barjavel et les dangers du nucléaire",
+      "d": "2023-10-30",
+      "n": [
+        "René Barjavel",
+        "Vincent Dupuis",
+        "Florence Dartois",
+        "Universal Production Music France"
+      ]
+    },
+    {
+      "t": "1986 - Michel Serres et le rugby comme religion",
+      "d": "2023-10-23",
+      "n": [
+        "Michel Serres",
+        "Amélie Briand-Lejeune",
+        "Vincent Dupuis",
+        "Laurent Thomas"
+      ]
+    },
+    {
+      "t": "1975 - Benoîte Groult et la violence dans le couple",
+      "d": "2023-10-09",
+      "n": [
+        "Benoîte Groult",
+        "Benoite Groult",
+        "Erin Pizzey",
+        "Vincent Dupuis"
+      ]
+    },
+    {
+      "t": "1990 - Roland Castro et les prémisses du Grand Paris",
+      "d": "2023-10-02",
+      "n": [
+        "Roland Castro",
+        "Grand Paris"
+      ]
+    },
+    {
+      "t": "2012 - Gabriel Cohn-Bendit et le recrutement des professeurs",
+      "d": "2023-09-25",
+      "n": [
+        "Gabriel Cohn-Bendit",
+        "Frère de Daniel Cohn-Bendit",
+        "Laure Adler"
+      ]
+    },
+    {
+      "t": "1970 - Robert Badinter et le courage de l'avocat",
+      "d": "2023-09-18",
+      "n": [
+        "Robert Badinter",
+        "Assemblée Nationale",
+        "Conseil Constitutionnel"
+      ]
+    },
+    {
+      "t": "1987 - Delphine Seyrig et le long chemin vers l'émancipation des femmes",
+      "d": "2023-09-11",
+      "n": [
+        "Delphine Seyrig",
+        "Alain Resnais",
+        "François Truffaut",
+        "Chantale Akerman",
+        "Thierry Pons"
+      ]
+    },
+    {
+      "t": "1976 - Théodore Monod et l'idéal de l'homme complet",
+      "d": "2023-09-04",
+      "n": [
+        "Théodore Monod",
+        "Académie des Sciences",
+        "Michel Gonzales",
+        "Vincent Dupuis"
+      ]
+    },
+    {
+      "t": "REDIFF - 1997 - Pierre Rabhi et les dérives du progrès",
+      "d": "2023-08-28",
+      "n": [
+        "Pierre Rabhi",
+        "For Intérieur",
+        "Olivier Germain-Thomas",
+        "Convention des Nations Unies",
+        "Haude Vassent"
+      ]
+    },
+    {
+      "t": "REDIFF - 1970 - Francoise Giroud et la condition féminine",
+      "d": "2023-08-21",
+      "n": [
+        "Francoise Giroud",
+        "Françoise Giroud",
+        "Action Contre la Faim",
+        "Jean Foyer",
+        "Alain Duhamel"
+      ]
+    },
+    {
+      "t": "REDIFF - 1972 - Françoise Sagan et l'éloge du loisir",
+      "d": "2023-08-14",
+      "n": [
+        "Françoise Sagan",
+        "André Halimi",
+        "Haude Vassent"
+      ]
+    },
+    {
+      "t": "REDIFF - 1974 - Gisèle Halimi et la liberté des femmes",
+      "d": "2023-08-07",
+      "n": [
+        "Gisèle Halimi",
+        "Simone de Beauvoir",
+        "Djamila Boupacha",
+        "Françoise Favier",
+        "Haude Vassent"
+      ]
+    },
+    {
+      "t": "REDIFF - 1969 - Romain Gary : se concentrer pour être heureux",
+      "d": "2023-07-31",
+      "n": [
+        "Romain Gary",
+        "Emile Ajar",
+        "André Bourin",
+        "Haude Vassent"
+      ]
+    },
+    {
+      "t": "REDIFF - 1982 - Marguerite Yourcenar et la violence faite aux animaux",
+      "d": "2023-07-24",
+      "n": [
+        "Marguerite Yourcenar",
+        "Académie Française",
+        "Nouvelles Orientales",
+        "Allain Bougrain-Dubourg",
+        "Haude Vassent"
+      ]
+    },
+    {
+      "t": "REDIFF - 1978 - Joël de Rosnay et l'isolement des urbains",
+      "d": "2023-07-17",
+      "n": [
+        "Joël de Rosnay",
+        "Jacques Chancel",
+        "Haude Vassent"
+      ]
+    },
+    {
+      "t": "1965 - Agnes Varda, les vacances et la plage",
+      "d": "2023-07-03",
+      "n": [
+        "Agnes Varda",
+        "Agnès Varda",
+        "Nouvelle Vague",
+        "Archives du Crime",
+        "Marie Besnard"
+      ]
+    },
+    {
+      "t": "1996 - Simone Veil et la place des femmes en politique",
+      "d": "2023-06-26",
+      "n": [
+        "Simone Veil",
+        "Seconde Guerre",
+        "Carmen Bader"
+      ]
+    },
+    {
+      "t": "1996 - Jacques Derrida et l'émancipation des hommes et des femmes",
+      "d": "2023-06-19",
+      "n": [
+        "Jacques Derrida",
+        "En France",
+        "Nelson Mandela",
+        "Laure Adler",
+        "Pierre Desfons"
+      ]
+    },
+    {
+      "t": "1974 - René Dumont et l'utopie d'un socialisme de survie",
+      "d": "2023-06-12",
+      "n": [
+        "René Dumont",
+        "Mira Robin",
+        "Michel Barthélémy"
+      ]
+    },
+    {
+      "t": "1976 - Léopold Sedar Senghor et la force du métissage",
+      "d": "2023-06-05",
+      "n": [
+        "Léopold Sedar Senghor",
+        "Léopold Sédar Senghor",
+        "République du Sénégal",
+        "Aimé Césaire",
+        "Jean Gorini"
+      ]
+    },
+    {
+      "t": "1970 - Haroun Tazieff et la fragilité de l'humanité",
+      "d": "2023-05-29",
+      "n": [
+        "Haroun Tazieff",
+        "Gisèle Parry",
+        "Haude Vassent",
+        "Vincent Dupuis"
+      ]
+    },
+    {
+      "t": "1974 - Raymond Aron et le concept de crise",
+      "d": "2023-05-22",
+      "n": [
+        "Raymond Aron",
+        "Bernard Bonilauri",
+        "Michèle Arnaud",
+        "Haude Vassent"
+      ]
+    },
+    {
+      "t": "1978 - Agnès Varda et le cinéma féminin",
+      "d": "2023-05-15",
+      "n": [
+        "Agnès Varda",
+        "Nouvelle Vague",
+        "Richard Rein",
+        "Haude Vassent"
+      ]
+    },
+    {
+      "t": "1993 - François Cavanna, l'écologie et le progrès",
+      "d": "2023-05-08",
+      "n": [
+        "François Cavanna",
+        "Hara Kiri",
+        "Charlie Hebdo",
+        "Ludovic Sellier",
+        "Philippe Val"
+      ]
+    },
+    {
+      "t": "1977 - Angela Davis et les racines du racisme aux États-Unis",
+      "d": "2023-05-01",
+      "n": [
+        "Angela Davis",
+        "Fête du Travail",
+        "Black Panther Party",
+        "Jacques Chancel",
+        "Haude Vassent"
+      ]
+    }
+  ]
 }

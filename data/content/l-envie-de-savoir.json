@@ -29,30 +29,53 @@
     {
       "titre": "Vivant Denon, le premier directeur du Louvre",
       "date": "2026-11-18",
+      "noms": [
+        "Victoire de Samothrace",
+        "Dominique-Vivant Denon",
+        "Emmanuel de Waresquiel"
+      ],
       "audio": "https://api.podcasts.institutdefrance.fr/sites/default/files/audios/SV100.mp3",
       "duree": 1506
     },
     {
       "titre": "D’où viennent les fleurs ? Histoire de leur apparition, tardive et encore en partie mystérieuse",
       "date": "2026-11-09",
+      "noms": [
+        "François Parcy"
+      ],
       "audio": "https://api.podcasts.institutdefrance.fr/sites/default/files/audios/SV99bis.mp3",
       "duree": 1383
     },
     {
       "titre": "Monet à la gare Saint-Lazare : un peintre face à l’architecture de fer",
       "date": "2026-11-04",
+      "noms": [
+        "Claude Monet",
+        "Pierre-Antoine Gatier",
+        "Marmottan Monet",
+        "Monet de Giverny"
+      ],
       "audio": "https://api.podcasts.institutdefrance.fr/sites/default/files/audios/SV98.mp3",
       "duree": 1373
     },
     {
       "titre": "Comment redonner du souffle à l’école ? Le cap tracé par l’Académie des sciences",
       "date": "2026-10-29",
+      "noms": [
+        "Laure Saint-Raymond",
+        "Collège de France"
+      ],
       "audio": "https://api.podcasts.institutdefrance.fr/sites/default/files/audios/SV97.mp3",
       "duree": 1391
     },
     {
       "titre": "L’histoire du Palais Bourbon : de la demeure d’une fille de Louis XIV à l’Assemblée nationale",
       "date": "2026-10-15",
+      "noms": [
+        "Palais Bourbon",
+        "Emmanuel Maury",
+        "Roman du Palais"
+      ],
       "audio": "https://api.podcasts.institutdefrance.fr/sites/default/files/audios/SV95.mp3",
       "duree": 1639
     }
@@ -84,5 +107,425 @@
         "texte": "Cette chaîne est excellente. Mais, il faut faire quelque chose pour les séances publiques en particulier pour les questions. L’enregistrement est souvent inaudible."
       }
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Vivant Denon, le premier directeur du Louvre",
+      "d": "2026-11-18",
+      "n": [
+        "Vivant Denon",
+        "Victoire de Samothrace",
+        "Dominique-Vivant Denon",
+        "Emmanuel de Waresquiel"
+      ]
+    },
+    {
+      "t": "D’où viennent les fleurs ? Histoire de leur apparition, tardive et encore en partie mystérieuse",
+      "d": "2026-11-09",
+      "n": [
+        "François Parcy"
+      ]
+    },
+    {
+      "t": "Monet à la gare Saint-Lazare : un peintre face à l’architecture de fer",
+      "d": "2026-11-04",
+      "n": [
+        "Claude Monet",
+        "Pierre-Antoine Gatier",
+        "Marmottan Monet",
+        "Monet de Giverny"
+      ]
+    },
+    {
+      "t": "Comment redonner du souffle à l’école ? Le cap tracé par l’Académie des sciences",
+      "d": "2026-10-29",
+      "n": [
+        "Laure Saint-Raymond",
+        "Collège de France"
+      ]
+    },
+    {
+      "t": "L’histoire du Palais Bourbon : de la demeure d’une fille de Louis XIV à l’Assemblée nationale",
+      "d": "2026-10-15",
+      "n": [
+        "L’histoire du Palais Bourbon",
+        "Palais Bourbon",
+        "Emmanuel Maury",
+        "Roman du Palais"
+      ]
+    },
+    {
+      "t": "La muséographie aujourd’hui : de l’accrochage des œuvres à l’accueil du public",
+      "d": "2026-10-07",
+      "n": [
+        "L’envie de Savoir",
+        "Florence Viguier-Dutheil",
+        "Ingres Bourdelle"
+      ]
+    },
+    {
+      "t": "Où sont écrites nos libertés fondamentales ?",
+      "d": "2026-09-30",
+      "n": [
+        "Bernard Stirn"
+      ]
+    },
+    {
+      "t": "Le Jura, terre d'inspiration des découvertes de Louis Pasteur",
+      "d": "2026-09-23",
+      "n": [
+        "Louis Pasteur",
+        "George Sand",
+        "Pascale Cossart"
+      ]
+    },
+    {
+      "t": "Les Siegfried, histoire d'un couple de collectionneurs",
+      "d": "2026-09-14",
+      "n": [
+        "L'histoire de Jacques",
+        "Thérèse Siegfried",
+        "Moyen Âge",
+        "André Vauchez",
+        "Anne-Claire de Poulpiquet"
+      ]
+    },
+    {
+      "t": "François-Joseph Talma, l'acteur préféré de Napoléon",
+      "d": "2026-09-08",
+      "n": [
+        "François-Joseph Talma",
+        "Napoléon Bonaparte",
+        "François-Jospeh Talma",
+        "Vivien Richard"
+      ]
+    },
+    {
+      "t": "Cellules dendritiques : à quoi servent ces « sentinelles » du corps humain ?",
+      "d": "2026-07-15",
+      "n": [
+        "Ana-Maria Lennon-Duménil",
+        "Institut Curie"
+      ]
+    },
+    {
+      "t": "Les Amours tragiques de Pyrame et Thisbé : pourquoi ce mythe antique est devenu un modèle du théâtre baroque",
+      "d": "2026-07-09",
+      "n": [
+        "Théophile de Viau",
+        "Charles Di Meglio"
+      ]
+    },
+    {
+      "t": "Dans les coulisses de la dixième édition du Dictionnaire de l'Académie française",
+      "d": "2026-07-02",
+      "n": [
+        "Amin Maalouf",
+        "Michel Zink"
+      ]
+    },
+    {
+      "t": "L’IA en EHPAD : sortir du mythe de la performance",
+      "d": "2026-06-26",
+      "n": [
+        "Judith Deschamps",
+        "Prix Michel Serres",
+        "Furtado Heine"
+      ]
+    },
+    {
+      "t": "Comment conserver une nature qui change ?",
+      "d": "2026-06-25",
+      "n": [
+        "Marine Fauché",
+        "Prix Michel Serres"
+      ]
+    },
+    {
+      "t": "Matière noire : ce que la philosophie apporte à la physique",
+      "d": "2026-06-24",
+      "n": [
+        "Simon Beyne",
+        "Prix Michel Serres"
+      ]
+    },
+    {
+      "t": "Géorgie : les bergers tush, habitants d'un territoire tripartite",
+      "d": "2026-06-24",
+      "n": [
+        "Gwendoline Lemaître",
+        "Prix Michel Serres",
+        "Grand Caucase"
+      ]
+    },
+    {
+      "t": "Et si la médecine médiévale arabe apportait des réponses à l'antibiorésistance ?",
+      "d": "2026-06-24",
+      "n": [
+        "Capucine Braillon",
+        "Michel Serres",
+        "Moyen Âge"
+      ]
+    },
+    {
+      "t": "Qui était Paula Padani ? Danseuse oubliée, une vie entre nazisme et exil",
+      "d": "2026-06-18",
+      "n": [
+        "Paula Padani",
+        "Laure Guilbert"
+      ]
+    },
+    {
+      "t": "George Sand, de l'émancipation des femmes au socialisme",
+      "d": "2026-06-03",
+      "n": [
+        "George Sand",
+        "Marie-Hélène Baylac"
+      ]
+    },
+    {
+      "t": "Jacques Monod, le Prix Nobel qui a marqué la biologie moderne",
+      "d": "2026-05-28",
+      "n": [
+        "Jacques Monod",
+        "Prix Nobel",
+        "France Mémoire"
+      ]
+    },
+    {
+      "t": "Nicolas Poussin, le plus grand peintre français de tous les temps ?",
+      "d": "2026-05-06",
+      "n": [
+        "Nicolas Poussin",
+        "Pierre Rosenberg",
+        "Christel Dupuy"
+      ]
+    },
+    {
+      "t": "La révolution du machine learning expliquée par Gérard Biau, statisticien",
+      "d": "2026-04-29",
+      "n": [
+        "Gérard Biau",
+        "Sorbonne Université"
+      ]
+    },
+    {
+      "t": "Alexandre Farnèse : un prince italien qui a tout sacrifié pour la couronne espagnole ?",
+      "d": "2026-04-23",
+      "n": [
+        "Alexandre Farnèse",
+        "Charles Quint",
+        "Olivier Poncet"
+      ]
+    },
+    {
+      "t": "Faire du sport pour réconcilier le corps et l’âme",
+      "d": "2026-04-09",
+      "n": [
+        "Jean-Luc Marion"
+      ]
+    },
+    {
+      "t": "René Cassin : ce que lui doit la Déclaration universelle des droits de l'homme de 1948",
+      "d": "2026-03-26",
+      "n": [
+        "René Cassin",
+        "Organisation des Nations",
+        "Seconde Guerre",
+        "France Mémoire",
+        "Emmanuel Decaux"
+      ]
+    },
+    {
+      "t": "Elle n’a jamais voulu faire œuvre : comment Madame de Sévigné est entrée dans la littérature",
+      "d": "2026-03-20",
+      "n": [
+        "Madame de Sévigné",
+        "Marie de Rabutin-Chantal"
+      ]
+    },
+    {
+      "t": "Astérix sous le regard d’un latiniste",
+      "d": "2026-03-11",
+      "n": [
+        "René Goscinny",
+        "Albert Uderzo",
+        "Jules César",
+        "Marc Baratin"
+      ]
+    },
+    {
+      "t": "Sommes-nous en train de perdre la raison ? La physicienne Catherine Bréchignac répond",
+      "d": "2026-03-04",
+      "n": [
+        "Catherine Bréchignac",
+        "Odyssée de Luca"
+      ]
+    },
+    {
+      "t": "Alerte sur le patrimoine !",
+      "d": "2026-02-24",
+      "n": [
+        "Notre-Dame de Paris",
+        "Arc de Triomphe",
+        "Maryvonne de Saint Pulgent",
+        "Gallimard Alerte"
+      ]
+    },
+    {
+      "t": "La guerre de Crimée : un laboratoire oublié de la diplomatie multilatérale",
+      "d": "2026-02-19",
+      "n": [
+        "L’historien Yves Bruley",
+        "Yves Bruley"
+      ]
+    },
+    {
+      "t": "Quand le réchauffement climatique transforme les nuages",
+      "d": "2026-02-12",
+      "n": [
+        "Sandrine Bony"
+      ]
+    },
+    {
+      "t": "Paul Bocuse : comment un Lyonnais a révolutionné la gastronomie française",
+      "d": "2026-02-05",
+      "n": [
+        "Paul Bocuse",
+        "Jean-Robert Pitte"
+      ]
+    },
+    {
+      "t": "Comment est née la vie monastique chrétienne ?",
+      "d": "2026-01-29",
+      "n": [
+        "André-Jean Festugière"
+      ]
+    },
+    {
+      "t": "Homo sapiens : comment notre espèce a supplanté Néandertal",
+      "d": "2026-01-23",
+      "n": [
+        "Jean-Jacques Hublin",
+        "Collège de France"
+      ]
+    },
+    {
+      "t": "France Mémoire : comment s’élabore le calendrier des commémorations nationales",
+      "d": "2026-01-16",
+      "n": [
+        "France Mémoire",
+        "Claude Monet",
+        "George Sand",
+        "Jean Gabin",
+        "Anna de Noailles"
+      ]
+    },
+    {
+      "t": "En 2026, cultivez votre Otium !",
+      "d": "2025-12-19",
+      "n": [
+        "Jean-Miguel Pire"
+      ]
+    },
+    {
+      "t": "Steak frites, cassoulet, couscous royal : comment sont nés nos plats préférés ?",
+      "d": "2025-12-11",
+      "n": [
+        "Jean-Robert Pitte"
+      ]
+    },
+    {
+      "t": "Les Mayas, bâtisseurs d’un vaste réseau de cités insoupçonné",
+      "d": "2025-12-04",
+      "n": [
+        "Dominique Michelet"
+      ]
+    },
+    {
+      "t": "Écrire une vie : les défis de la biographie historique",
+      "d": "2025-11-21",
+      "n": [
+        "Jeanne du Barry",
+        "Emmanuel de Waresquiel"
+      ]
+    },
+    {
+      "t": "La Comtesse de Caen, une mécène oubliée du XIXᵉ siècle",
+      "d": "2025-11-14",
+      "n": [
+        "Comtesse de Caen",
+        "Académie des Beaux-Arts"
+      ]
+    },
+    {
+      "t": "13 novembre 2015 : que retient la mémoire collective dix ans après ?",
+      "d": "2025-11-06",
+      "n": [
+        "Denis Peschanski"
+      ]
+    },
+    {
+      "t": "Dans les coulisses de la rentrée littéraire, ce rituel si français",
+      "d": "2025-10-31",
+      "n": [
+        "Danièle Sallenave",
+        "Grand Prix"
+      ]
+    },
+    {
+      "t": "Chantilly, monument préféré des Français 2025 : un château au cœur de l’histoire de France",
+      "d": "2025-10-17",
+      "n": [
+        "Emmanuel Maury"
+      ]
+    },
+    {
+      "t": "Et si les plantes envahissantes sauvaient la planète ?",
+      "d": "2025-10-10",
+      "n": [
+        "Claude Grison"
+      ]
+    },
+    {
+      "t": "Hergé, père de Tintin : l’histoire du dessinateur qui a changé la bande dessinée en 1929",
+      "d": "2025-10-03",
+      "n": [
+        "Georges Remi",
+        "Thierry Groensteen"
+      ]
+    },
+    {
+      "t": "Antibiorésistance : une solution existe !",
+      "d": "2025-09-25",
+      "n": [
+        "Pascale Cossart",
+        "Institut Pasteur"
+      ]
+    },
+    {
+      "t": "La place des femmes dans la foi médiévale : entre dévotion et exclusion",
+      "d": "2025-09-19",
+      "n": [
+        "Au Moyen Âge",
+        "André Vauchez"
+      ]
+    },
+    {
+      "t": "Le discours épidictique : savoir distinguer l'éloge de la flatterie",
+      "d": "2025-09-12",
+      "n": [
+        "Grec Aelius Aristide",
+        "Laurent Pernot",
+        "Belles Lettres"
+      ]
+    },
+    {
+      "t": "Qu’est-ce que la figuration libre en peinture ? Hervé Di Rosa répond",
+      "d": "2025-07-10",
+      "n": [
+        "Hervé Di Rosa"
+      ]
+    }
+  ]
 }

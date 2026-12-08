@@ -69,12 +69,21 @@
     {
       "titre": "Venise, la ville mystérieuse",
       "date": "2018-12-17",
+      "noms": [
+        "Palazzo Dario",
+        "Casino Venier"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/5bad48131812c8301f4595d8/e/5c13c9090345af7b5622639c/media.mp3",
       "duree": 497
     },
     {
       "titre": "Florence, la dolce vita",
       "date": "2018-12-10",
+      "noms": [
+        "Visite du Ponte Vechhio",
+        "Palazzo Vecchio",
+        "Mama Florence Hébergé"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/5bad48131812c8301f4595d8/e/5c0a97495eb173b32a8957aa/media.mp3",
       "duree": 499
     },
@@ -86,5 +95,87 @@
     }
   ],
   "derniere_activite": "2019-01-07",
-  "frequence_jours": 6
+  "frequence_jours": 6,
+  "passages": [
+    {
+      "t": "Venise, la ville mystérieuse",
+      "d": "2018-12-17",
+      "n": [
+        "Palazzo Dario",
+        "Casino Venier"
+      ]
+    },
+    {
+      "t": "Florence, la dolce vita",
+      "d": "2018-12-10",
+      "n": [
+        "Visite du Ponte Vechhio",
+        "Palazzo Vecchio",
+        "Mama Florence Hébergé"
+      ]
+    },
+    {
+      "t": "Direction Paris",
+      "d": "2018-12-03",
+      "n": [
+        "Direction Paris"
+      ]
+    },
+    {
+      "t": "Direction New York (partie 2)",
+      "d": "2018-11-26",
+      "n": [
+        "Direction New York"
+      ]
+    },
+    {
+      "t": "Direction New York",
+      "d": "2018-11-19",
+      "n": [
+        "Direction New York"
+      ]
+    },
+    {
+      "t": "Direction Donville",
+      "d": "2018-11-12",
+      "n": [
+        "Direction Donville"
+      ]
+    },
+    {
+      "t": "Direction Barcelone",
+      "d": "2018-11-05",
+      "n": [
+        "Direction Barcelone"
+      ]
+    },
+    {
+      "t": "Direction la Malaisie",
+      "d": "2018-10-29",
+      "n": [
+        "Direction la Malaisie"
+      ]
+    },
+    {
+      "t": "Direction Biarritz",
+      "d": "2018-10-15",
+      "n": [
+        "Direction Biarritz"
+      ]
+    },
+    {
+      "t": "Direction Portimão",
+      "d": "2018-10-08",
+      "n": [
+        "Anna Leigh Fisher"
+      ]
+    },
+    {
+      "t": "Direction Berlin",
+      "d": "2018-09-27",
+      "n": [
+        "Direction Berlin"
+      ]
+    }
+  ]
 }

@@ -28,6 +28,11 @@
   "updatedAt": "2026-07-22",
   "episodes_recents": [
     {
+      "titre": "Arrêtez de payer pour effacer vos données",
+      "date": "2026-12-03",
+      "video": "DyMkGy4ohfk"
+    },
+    {
       "titre": "Comment un hacker a retrouvé mon adresse ?",
       "date": "2026-11-15",
       "video": "u7so6qZXSyE"
@@ -35,27 +40,38 @@
     {
       "titre": "À quoi ressemble une finale mondiale de hacking ?",
       "date": "2026-11-01",
+      "noms": [
+        "Direction la Chine"
+      ],
       "video": "saSCnm0ZYGU"
     },
     {
       "titre": "J’ai installé un bloqueur de pubs pour toute la maison",
       "date": "2026-10-18",
+      "noms": [
+        "Raspberry Pi",
+        "Préparer le Raspberry Pi Avec",
+        "Raspberry Pi Imager"
+      ],
       "video": "SW60E18m6EM"
     },
     {
       "titre": "J'ai empoisonné mes propres données (et c'est légal)",
       "date": "2026-10-01",
+      "noms": [
+        "Been Pwned"
+      ],
       "video": "f4ZCWzBJhkU"
-    },
-    {
-      "titre": "On vous ment sur les métiers de la cybersécurité",
-      "date": "2026-09-03",
-      "video": "m6Mc7p_X7qo"
     }
   ],
-  "derniere_activite": "2026-11-15",
+  "derniere_activite": "2026-12-03",
   "frequence_jours": 18,
   "videos": [
+    {
+      "titre": "Arrêtez de payer pour effacer vos données",
+      "date": "2026-12-03",
+      "video": "DyMkGy4ohfk"
+    },
     {
       "titre": "Comment un hacker a retrouvé mon adresse ?",
       "date": "2026-11-15",
@@ -105,11 +121,62 @@
       "titre": "La faille débile qui a fait fuiter 1 Français sur 4",
       "date": "2026-06-11",
       "video": "rmjXDhc8Nas"
+    }
+  ],
+  "passages": [
+    {
+      "t": "À quoi ressemble une finale mondiale de hacking ?",
+      "d": "2026-11-01",
+      "n": [
+        "Direction la Chine"
+      ]
     },
     {
-      "titre": "Le setup d'un hacker éthique",
-      "date": "2026-05-17",
-      "video": "emm_EnzENKk"
+      "t": "J’ai installé un bloqueur de pubs pour toute la maison",
+      "d": "2026-10-18",
+      "n": [
+        "Raspberry Pi",
+        "Préparer le Raspberry Pi Avec",
+        "Raspberry Pi Imager"
+      ]
+    },
+    {
+      "t": "J'ai empoisonné mes propres données (et c'est légal)",
+      "d": "2026-10-01",
+      "n": [
+        "Been Pwned"
+      ]
+    },
+    {
+      "t": "On vous ment sur les métiers de la cybersécurité",
+      "d": "2026-09-03",
+      "n": [
+        "Scrimba Pro",
+        "Learn Python",
+        "Learn Cybersecurity"
+      ]
+    },
+    {
+      "t": "La réalité du marché des fuites de données",
+      "d": "2026-08-16",
+      "n": [
+        "France Travail"
+      ]
+    },
+    {
+      "t": "Faut-il commencer le bug bounty en 2026 ? (IA, argent, solitude)",
+      "d": "2026-07-16",
+      "n": [
+        "Internet Bug Bounty"
+      ]
+    },
+    {
+      "t": "La faille débile qui a fait fuiter 1 Français sur 4",
+      "d": "2026-06-11",
+      "n": [
+        "Insecure Direct Object Reference",
+        "France Travail"
+      ]
     }
   ]
 }

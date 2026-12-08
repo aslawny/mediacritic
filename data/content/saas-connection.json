@@ -55,36 +55,456 @@
   },
   "episodes_recents": [
     {
+      "titre": "#209 Olivier Pailhès, CEO et cofondateur d'Aircall. Revenir aux commandes et viser 10 % de croissance par sema",
+      "date": "2026-12-04",
+      "noms": [
+        "Olivier Pailhès",
+        "Goldman Sachs",
+        "Nicolas Dessaigne"
+      ],
+      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/08d46637-25b6-47d6-a996-cf5c8d316f38.mp3?_=1796375734",
+      "duree": 3076
+    },
+    {
+      "titre": "#208 Camille Epitalon, CTO et cofondateur de Verso. Déléguer sa code base aux agents de coding.",
+      "date": "2026-11-27",
+      "noms": [
+        "Camille Epitalon"
+      ],
+      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/9b501372-e92e-4a0b-9b15-607dcea6e849.mp3?_=1795762676",
+      "duree": 3619
+    },
+    {
       "titre": "#207 Adrien Griveau, Founding Designer chez Linear. Comment Linear réinvente le product management à l'ère des",
       "date": "2026-11-13",
+      "noms": [
+        "Adrien Griveau",
+        "Founding Designer"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/596c77b1-128f-40ad-b5dd-6799b3270e1c.mp3?_=1794553470",
       "duree": 3715
     },
     {
       "titre": "#206 Mathieu Ceccarelli, fondateur de North&. Le paid acquisition est-il toujours un levier de croissance pour",
       "date": "2026-11-06",
+      "noms": [
+        "Mathieu Ceccarelli",
+        "Google Ads",
+        "Performance Max"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/2903419c-ec0c-4a57-9ec1-fd02cffcf210.mp3?_=1793951636",
       "duree": 3664
     },
     {
       "titre": "#205 Pascal Levy-Garboua, cofondateur de NoosaLabs. SaaSpocalypse : le SaaS est-il encore un bon business ?",
       "date": "2026-10-30",
+      "noms": [
+        "Pascal Levy-Garboua",
+        "Private Equity"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/941b6938-70a4-4e37-8006-76127f92a3b0.mp3?_=1793341680",
       "duree": 3037
-    },
-    {
-      "titre": "#204 - VO 🇬🇧 - Alex Theuma, founder of Shift AI. From SaaStock to Shift AI: building a new conference for the ",
-      "date": "2026-09-21",
-      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/c4dfcc75-ba55-4adb-8835-a1aadac31671.mp3?_=1789997234",
-      "duree": 2127
-    },
-    {
-      "titre": "#203 Simon Robic, CEO et cofondateur de Screeb. Passer d’un outil de feedback à une plateforme complète d’expé",
-      "date": "2026-09-18",
-      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/cf294330-d108-44cf-9937-77cba0cd6dc6.mp3?_=1789709154",
-      "duree": 4141
     }
   ],
-  "derniere_activite": "2026-11-13",
-  "frequence_jours": 6
+  "derniere_activite": "2026-12-04",
+  "frequence_jours": 7,
+  "passages": [
+    {
+      "t": "#209 Olivier Pailhès, CEO et cofondateur d'Aircall. Revenir aux commandes et viser 10 % de croissance par sema",
+      "d": "2026-12-04",
+      "n": [
+        "Olivier Pailhès",
+        "Goldman Sachs",
+        "Nicolas Dessaigne"
+      ]
+    },
+    {
+      "t": "#208 Camille Epitalon, CTO et cofondateur de Verso. Déléguer sa code base aux agents de coding.",
+      "d": "2026-11-27",
+      "n": [
+        "Camille Epitalon"
+      ]
+    },
+    {
+      "t": "#207 Adrien Griveau, Founding Designer chez Linear. Comment Linear réinvente le product management à l'ère des",
+      "d": "2026-11-13",
+      "n": [
+        "Adrien Griveau",
+        "Founding Designer"
+      ]
+    },
+    {
+      "t": "#206 Mathieu Ceccarelli, fondateur de North&. Le paid acquisition est-il toujours un levier de croissance pour",
+      "d": "2026-11-06",
+      "n": [
+        "Mathieu Ceccarelli",
+        "Google Ads",
+        "Performance Max"
+      ]
+    },
+    {
+      "t": "#205 Pascal Levy-Garboua, cofondateur de NoosaLabs. SaaSpocalypse : le SaaS est-il encore un bon business ?",
+      "d": "2026-10-30",
+      "n": [
+        "Pascal Levy-Garboua",
+        "Private Equity"
+      ]
+    },
+    {
+      "t": "#204 - VO 🇬🇧 - Alex Theuma, founder of Shift AI. From SaaStock to Shift AI: building a new conference for the ",
+      "d": "2026-09-21",
+      "n": [
+        "Alex Theuma",
+        "Shift Experiences"
+      ]
+    },
+    {
+      "t": "#203 Simon Robic, CEO et cofondateur de Screeb. Passer d’un outil de feedback à une plateforme complète d’expé",
+      "d": "2026-09-18",
+      "n": [
+        "Simon Robic"
+      ]
+    },
+    {
+      "t": "#202 Claire Gouze, CEO et cofondatrice de Nao Labs. Construire des agents IA fiables pour démocratiser l’accès",
+      "d": "2026-09-11",
+      "n": [
+        "Claire Gouze",
+        "Nao Labs",
+        "Data Scientist"
+      ]
+    },
+    {
+      "t": "#201 Jules Veyrat, cofondateur et CEO de Stoïk. Réinventer l’assurance cyber en combinant assurance et technol",
+      "d": "2026-08-31",
+      "n": [
+        "Jules Veyrat",
+        "Andreessen Horowitz"
+      ]
+    },
+    {
+      "t": "#200 Pierre-Louis Biojout, fondateur de NanoCorp. Créer des entreprises autonomes pilotées par l’IA.",
+      "d": "2026-08-24",
+      "n": [
+        "Pierre-Louis Biojout"
+      ]
+    },
+    {
+      "t": "#199 Pierre Guilbaud, fondateur d’Alchie. Il lance un SaaS sans savoir coder.",
+      "d": "2026-08-14",
+      "n": [
+        "Pierre Guilbaud"
+      ]
+    },
+    {
+      "t": "#198 Ilan Zerbib, fondateur de Sapiom. Construire l’infrastructure des agents IA.",
+      "d": "2026-08-07",
+      "n": [
+        "Ilan Zerbib",
+        "Shop Pay"
+      ]
+    },
+    {
+      "t": "#197 Thibault Louis-Lucas, serial maker. Construire un studio de SaaS solo à l’ère de l’IA.",
+      "d": "2026-07-31",
+      "n": [
+        "Thibault Louis-Lucas",
+        "Tibo Maker",
+        "Tweet Hunter"
+      ]
+    },
+    {
+      "t": "#196 Pierre-Eliott Lallemant, CEO de Gojiberry. Passer de 1 à 3 millions d’ARR en 3 mois grâce à un go-to-mark",
+      "d": "2026-07-24",
+      "n": [
+        "Pierre-Eliott Lallemant"
+      ]
+    },
+    {
+      "t": "#195 Maxime Champoux, CEO et cofondateur de Well. Comment construire un SaaS à l’ère des agents IA.",
+      "d": "2026-07-17",
+      "n": [
+        "Maxime Champoux"
+      ]
+    },
+    {
+      "t": "#194 Dan Elkaïm, CEO et cofondateur de Topo. Repenser la prospection B2B avec des agents IA.",
+      "d": "2026-07-10",
+      "n": [
+        "Dan Elkaïm"
+      ]
+    },
+    {
+      "t": "#193 Alex Taillandier, CEO de Pyto. Automatiser la qualification commerciale inbound avec la Voice AI.",
+      "d": "2026-07-03",
+      "n": [
+        "Alex Taillandier"
+      ]
+    },
+    {
+      "t": "#192 Séraphie de Tracy, Loyalty & Mobile activation chez Brevo I Cofondatrice de Cohort. Réinventer la fidélis",
+      "d": "2026-06-05",
+      "n": [
+        "Séraphie de Tracy",
+        "Cofondatrice de Cohort",
+        "One Monaco"
+      ]
+    },
+    {
+      "t": "#191 François de Fitte, fondateur de Pancake. Pivoter en quelques semaines pour créer un AI co-founder.",
+      "d": "2026-05-07",
+      "n": [
+        "François de Fitte"
+      ]
+    },
+    {
+      "t": "#190 François de Fitte, CEO de Basalt. Construire une startup AI-native à San Francisco et survivre à la vites",
+      "d": "2026-03-27",
+      "n": [
+        "François de Fitte"
+      ]
+    },
+    {
+      "t": "#189 Jean de Rauglaudre, CEO de Collective. Trouver son Product Market Fit grâce à l’IA et scaler très vite.",
+      "d": "2026-03-20",
+      "n": [
+        "Jean de Rauglaudre",
+        "Product Market Fit"
+      ]
+    },
+    {
+      "t": "#188 Gilles Barbier, fondateur de TinyStaff. OpenClaw, agents IA et futur du SaaS.",
+      "d": "2026-02-21",
+      "n": [
+        "Gilles Barbier",
+        "Claude Code"
+      ]
+    },
+    {
+      "t": "#187 Maxime Garrigues, fondateur et CEO de GetInside. Générer du revenu additionnel grâce au retail media.",
+      "d": "2026-02-13",
+      "n": [
+        "Maxime Garrigues"
+      ]
+    },
+    {
+      "t": "#186 Baptiste Jamin, CEO et cofondateur de Crisp. Lancer un agent IA autonome pour transformer le support clie",
+      "d": "2026-02-07",
+      "n": [
+        "Baptiste Jamin"
+      ]
+    },
+    {
+      "t": "#185 Caroline Poinsignon, cofondatrice et CEO de Kheops. Construire un SaaS & Marketplace pour transformer la ",
+      "d": "2026-01-30",
+      "n": [
+        "Caroline Poinsignon"
+      ]
+    },
+    {
+      "t": "#184 Quentin Decré, CEO de Jarvi. Construire un ATS nouvelle génération en partant du terrain.",
+      "d": "2026-01-23",
+      "n": [
+        "Quentin Decré",
+        "Applicant Tracking System"
+      ]
+    },
+    {
+      "t": "#183 Jonathan Chemouny, GTM Europe chez Eleven Labs. Construire un Go-To-Market à l’ère de l’IA vocale.",
+      "d": "2025-12-20",
+      "n": [
+        "Jonathan Chemouny",
+        "Eleven Labs",
+        "Forward Deployed Engineers"
+      ]
+    },
+    {
+      "t": "#182 Ali El Hariri, cofondateur de Bulldozair. De la digitalisation des chantiers à la revente à MezzoTeam.",
+      "d": "2025-12-12",
+      "n": [
+        "Ali El Hariri",
+        "L’origine de Bulldozair",
+        "Bouygues Construction",
+        "Apéros Chantiers",
+        "Construction Tech"
+      ]
+    },
+    {
+      "t": "#181 Erwan Baynaud, CEO et cofondateur d’Alobees. Digitaliser la gestion des équipes terrain dans le BTP – et ",
+      "d": "2025-11-21",
+      "n": [
+        "Erwan Baynaud"
+      ]
+    },
+    {
+      "t": "#180 Reda Ouafi, cofondateur et CTO de Juno. Passer d’un “nice to have” à un produit ROI-first dans l’industri",
+      "d": "2025-11-14",
+      "n": [
+        "Reda Ouafi"
+      ]
+    },
+    {
+      "t": "#179 Nicolas Dessaigne, General Partner chez Y Combinator. Comprendre les transformations de l’écosystème star",
+      "d": "2025-10-17",
+      "n": [
+        "Nicolas Dessaigne",
+        "General Partner",
+        "Demo Day",
+        "Brian Chesky"
+      ]
+    },
+    {
+      "t": "#178 Edouard Reinach, CEO et cofondateur de Trampoline. Réinventer la réponse aux appels d’offres grâce à l’IA",
+      "d": "2025-10-03",
+      "n": [
+        "Edouard Reinach"
+      ]
+    },
+    {
+      "t": "#177 Lenny Carquin, CEO et cofondateur de Shifter. Construire un SaaS pour digitaliser les boutiques de mobili",
+      "d": "2025-09-26",
+      "n": [
+        "Lenny Carquin"
+      ]
+    },
+    {
+      "t": "#176 Philippe Romano, CEO de KBRW. Devenir un acteur clé de la supply chain en restant bootstrap.",
+      "d": "2025-09-22",
+      "n": [
+        "Philippe Romano",
+        "Shopping Adventure",
+        "Scaled Agile"
+      ]
+    },
+    {
+      "t": "#175 Arthur Querou, CEO de Vibe. Construire le Facebook Ads de la TV en streaming.",
+      "d": "2025-09-15",
+      "n": [
+        "Arthur Querou",
+        "Construire le Facebook Ads",
+        "Facebook Ads",
+        "Vibe Studio",
+        "Hacker News"
+      ]
+    },
+    {
+      "t": "#174 -VF - Alex Theuma, CEO de SaaStock. Where AI meets ARR.",
+      "d": "2025-09-05",
+      "n": [
+        "Alex Theuma"
+      ]
+    },
+    {
+      "t": "#174 - VO- Alex Theuma, CEO of SaaStock. Where AI meets ARR.",
+      "d": "2025-09-05",
+      "n": [
+        "Alex Theuma"
+      ]
+    },
+    {
+      "t": "#173 Tom Benattar, CEO de MailTracker, Podawa et PimpMySaaS. De la croissance de plusieurs SaaS à l’émergence ",
+      "d": "2025-08-29",
+      "n": [
+        "Tom Benattar",
+        "Generative Engine Optimization",
+        "Apple Po"
+      ]
+    },
+    {
+      "t": "#172 Rémi Aubert, co-CEO et cofondateur de AB Tasty. Construire une suite produit et naviguer dans un marché e",
+      "d": "2025-08-24",
+      "n": [
+        "Rémi Aubert",
+        "Alix de Sagazan"
+      ]
+    },
+    {
+      "t": "#171 Alexandre Barroux, CEO et cofondateur de Bonx. Réinventer l’ERP industriel pour les PME.",
+      "d": "2025-07-11",
+      "n": [
+        "Alexandre Barroux"
+      ]
+    },
+    {
+      "t": "#170 Romain Torres, CEO et cofondateur d’Arcads. Réinventer la création publicitaire grâce à l’IA.",
+      "d": "2025-06-20",
+      "n": [
+        "Romain Torres",
+        "Dylan Fournier"
+      ]
+    },
+    {
+      "t": "#169 Guilhem Bertholet, CEO et cofondateur d'Invox. Structurer une stratégie de demand generation en B2B.",
+      "d": "2025-06-13",
+      "n": [
+        "Guilhem Bertholet",
+        "Demand Generation"
+      ]
+    },
+    {
+      "t": "#168 Matthias Berahya-Lazarus, CEO et cofondateur de Cognyx. Réinventer l’ingénierie industrielle avec un SaaS",
+      "d": "2025-06-08",
+      "n": [
+        "Matthias Berahya-Lazarus"
+      ]
+    },
+    {
+      "t": "#167 Dan Amara, CEO de Sportigo. Digitaliser les clubs de sport avec un ERP tout-en-un.",
+      "d": "2025-05-30",
+      "n": [
+        "Dan Amara"
+      ]
+    },
+    {
+      "t": "#166 Phil Lehoux, CEO et cofondateur de Missive. Créer un SaaS horizontal, bootstrapé et pérenne.",
+      "d": "2025-05-23",
+      "n": [
+        "Phil Lehoux",
+        "Conference Badge"
+      ]
+    },
+    {
+      "t": "#165 Antoine Minoux, CEO et cofondateur de Fernand. Construire un outil de support SaaS minimaliste et orienté",
+      "d": "2025-05-16",
+      "n": [
+        "Antoine Minoux",
+        "Transfer Slot"
+      ]
+    },
+    {
+      "t": "#164 Louis Lecat, CEO et co-fondateur d’Upstream. Repenser l’email pour les équipes.",
+      "d": "2025-05-09",
+      "n": [
+        "Louis Lecat",
+        "Jonathan Tiret"
+      ]
+    },
+    {
+      "t": "#163 Pierre Valade, CEO de WorkflowAI. Construire la plateforme pour créer, observer et améliorer ses agents I",
+      "d": "2025-05-02",
+      "n": [
+        "Pierre Valade",
+        "Large Language Models"
+      ]
+    },
+    {
+      "t": "#162 Christophe Pasquier, CEO de Slite et Super. Construire une suite SaaS multi-produits à l’ère de l’IA.",
+      "d": "2025-04-25",
+      "n": [
+        "Christophe Pasquier",
+        "Retrieval-Augmented Generation"
+      ]
+    },
+    {
+      "t": "#161 Brivael Le Pogam, cofondateur et CTO d’Argil. De la R&D deeptech à la création d’un produit AI grand publ",
+      "d": "2025-04-19",
+      "n": [
+        "Brivael Le Pogam",
+        "Silicon Valley",
+        "Laodice Ménard",
+        "Marc Andreessen",
+        "Model-Context Protocol"
+      ]
+    }
+  ]
 }

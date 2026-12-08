@@ -26,7 +26,19 @@
   "updatedAt": "2026-12-06",
   "episodes_recents": [
     {
-      "titre": "Teddy Riner - La Semaine de Naïm",
+      "titre": "Mathilde Panot sous le sapin, Teddy dans le four à pain, Couscous Républicain - La Semaine de Naïm #78",
+      "date": "2026-12-06",
+      "audio": "https://sphinx.acast.com/p/open/s/64f9c8829986fb0010e10c53/e/6b159bba2ca6f898566cef33/media.mp3",
+      "duree": 458
+    },
+    {
+      "titre": "Complotiste - La Semaine de Naïm #77",
+      "date": "2026-11-29",
+      "audio": "https://sphinx.acast.com/p/open/s/64f9c8829986fb0010e10c53/e/6b0c5b04adf59e39f7649c37/media.mp3",
+      "duree": 319
+    },
+    {
+      "titre": "Teddy Riner - La Semaine de Naïm #76",
       "date": "2026-11-15",
       "audio": "https://sphinx.acast.com/p/open/s/64f9c8829986fb0010e10c53/e/6af9da5708be5707d1a9d232/media.mp3",
       "duree": 316
@@ -34,6 +46,14 @@
     {
       "titre": "Macronistes aux bistrots, PS en PLS, Essence dans une flûte à champagne - On va pas s’énerver",
       "date": "2026-10-04",
+      "noms": [
+        "Jérémy Malaveau",
+        "Gabriel Frances Captation",
+        "Nathan Trompas",
+        "Jab Prod Graphisme",
+        "Sophiane Design Enregistré",
+        "Scène Parisienne"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/64f9c8829986fb0010e10c53/e/6ac14c648da1db2e6f27fd4b/media.mp3",
       "duree": 2006
     },
@@ -42,21 +62,9 @@
       "date": "2026-06-28",
       "audio": "https://sphinx.acast.com/p/open/s/64f9c8829986fb0010e10c53/e/6a4157a49fa27d16ae8c0691/media.mp3",
       "duree": 65
-    },
-    {
-      "titre": "Faut-il se faire justice soi-même ? - La semaine de Naïm #75",
-      "date": "2026-06-14",
-      "audio": "https://sphinx.acast.com/p/open/s/64f9c8829986fb0010e10c53/e/6a2ed2b00592e8254548d36e/media.mp3",
-      "duree": 345
-    },
-    {
-      "titre": "\"T'es candidat pour 2027 ?\" - Questions pour tonton #3",
-      "date": "2026-05-31",
-      "audio": "https://sphinx.acast.com/p/open/s/64f9c8829986fb0010e10c53/e/6a19b22c49418f56c427b551/media.mp3",
-      "duree": 380
     }
   ],
-  "derniere_activite": "2026-11-15",
+  "derniere_activite": "2026-12-06",
   "frequence_jours": 13,
   "avis_publics": {
     "epuise": true,
@@ -79,5 +87,62 @@
       "apple:mc/mosthelpful",
       "apple:mc/mostrecent"
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Mathilde Panot sous le sapin, Teddy dans le four à pain, Couscous Républicain - La Semaine de Naïm #78",
+      "d": "2026-12-06",
+      "n": [
+        "Mathilde Panot",
+        "Couscous Républicain"
+      ]
+    },
+    {
+      "t": "Teddy Riner - La Semaine de Naïm #76",
+      "d": "2026-11-15",
+      "n": [
+        "Teddy Riner"
+      ]
+    },
+    {
+      "t": "Macronistes aux bistrots, PS en PLS, Essence dans une flûte à champagne - On va pas s’énerver",
+      "d": "2026-10-04",
+      "n": [
+        "Jérémy Malaveau",
+        "Gabriel Frances Captation",
+        "Nathan Trompas",
+        "Jab Prod Graphisme",
+        "Sophiane Design Enregistré"
+      ]
+    },
+    {
+      "t": "L'Intelligence Artificielle et l'Abruti Naturel - # 53",
+      "d": "2025-02-17",
+      "n": [
+        "Intelligence Artificielle",
+        "Abruti Naturel"
+      ]
+    },
+    {
+      "t": "Naïm Président - # 41",
+      "d": "2024-09-02",
+      "n": [
+        "Naïm Président"
+      ]
+    },
+    {
+      "t": "Les Élections Européennes - # 38",
+      "d": "2024-06-03",
+      "n": [
+        "Élections Européennes"
+      ]
+    },
+    {
+      "t": "État Pickpocket - # 37",
+      "d": "2024-04-29",
+      "n": [
+        "État Pickpocket"
+      ]
+    }
+  ]
 }

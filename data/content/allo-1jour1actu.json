@@ -31,12 +31,21 @@
     {
       "titre": "Découvrez Même pas vrai !",
       "date": "2022-02-28",
+      "noms": [
+        "Aurélya Guerrero Réalisation",
+        "Milia Legasa Un",
+        "Milan Presse"
+      ],
       "audio": "https://audio.ausha.co/b7dM4teqrVPk.mp3?t=1651582704",
       "duree": 130
     },
     {
       "titre": "Pourquoi les footballeurs sont riches ?",
       "date": "2021-06-06",
+      "noms": [
+        "Kyllian Mbappé",
+        "Cristiano Ronaldo"
+      ],
       "audio": "https://audio.ausha.co/oZrQauYa7MNa.mp3?t=1651750984",
       "duree": 277
     },
@@ -55,6 +64,9 @@
     {
       "titre": "Pourquoi on détruit la forêt amazonienne ?",
       "date": "2021-02-28",
+      "noms": [
+        "Amérique du Sud"
+      ],
       "audio": "https://audio.ausha.co/brEGMiKJVqXQ.mp3?t=1651591444",
       "duree": 321
     }
@@ -86,5 +98,85 @@
         "texte": "Je connaissais déjà 1jour1question, ce podcast est super pendant le confinement"
       }
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Découvrez Même pas vrai !",
+      "d": "2022-02-28",
+      "n": [
+        "Découvrez Même",
+        "Aurélya Guerrero Réalisation",
+        "Milia Legasa Un",
+        "Milan Presse"
+      ]
+    },
+    {
+      "t": "Pourquoi les footballeurs sont riches ?",
+      "d": "2021-06-06",
+      "n": [
+        "Kyllian Mbappé",
+        "Cristiano Ronaldo"
+      ]
+    },
+    {
+      "t": "Pourquoi on détruit la forêt amazonienne ?",
+      "d": "2021-02-28",
+      "n": [
+        "Amérique du Sud"
+      ]
+    },
+    {
+      "t": "Pourquoi les enfants n’ont pas droit au vaccin contre le Covid-19 ?",
+      "d": "2021-02-07",
+      "n": [
+        "En France"
+      ]
+    },
+    {
+      "t": "Qu’est-ce que c’est, « Black Lives Matter » ?",
+      "d": "2021-01-17",
+      "n": [
+        "Black Lives Matter"
+      ]
+    },
+    {
+      "t": "Pourquoi il y a de moins en moins de neige ?",
+      "d": "2021-01-10",
+      "n": [
+        "Comme Esther"
+      ]
+    },
+    {
+      "t": "Pourquoi personne n'aime Donald Trump ?",
+      "d": "2020-11-29",
+      "n": [
+        "Donald Trump",
+        "Aux États-Unis",
+        "Joe Biden"
+      ]
+    },
+    {
+      "t": "Quel effet l’épidémie de Covid-19 a-t-elle eu sur la biodiversité ?",
+      "d": "2020-06-15",
+      "n": [
+        "François Gemenne",
+        "Univserité de Liège",
+        "Science Po"
+      ]
+    },
+    {
+      "t": "Quand va-t-on revoir du foot à la télé ?",
+      "d": "2020-06-08",
+      "n": [
+        "C'est Lionel Dangoumau"
+      ]
+    },
+    {
+      "t": "Les vacances d'été, gâchées par le Covid-19 ?",
+      "d": "2020-05-11",
+      "n": [
+        "L'épidémie de Covid"
+      ]
+    }
+  ]
 }

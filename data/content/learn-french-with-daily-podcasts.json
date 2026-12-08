@@ -54,36 +54,309 @@
   },
   "episodes_recents": [
     {
-      "titre": "Séisme en Californie du Nord (Northern California Earthquake)",
-      "date": "2026-11-22",
-      "audio": "https://sphinx.acast.com/p/open/s/66068dc22d276f001657edb1/e/675b8cea65cf55f4474e7980/media.mp3",
-      "duree": 192
+      "titre": "Brillant soleil (Bright sunshine)",
+      "date": "2026-12-07",
+      "audio": "https://sphinx.acast.com/p/open/s/66068dc22d276f001657edb1/e/db5c8e12-ed08-11ee-b1c6-778dd5a3024b/media.mp3",
+      "duree": 157
     },
     {
-      "titre": "L’appel du large (The lure of open waters)",
-      "date": "2026-11-20",
-      "audio": "https://sphinx.acast.com/p/open/s/66068dc22d276f001657edb1/e/6815929f6ac0e5213b6a212c/media.mp3",
-      "duree": 218
+      "titre": "L'industrie du cinéma américain : une diversité en question (The American Film Industry: Diversity in Question",
+      "date": "2026-12-04",
+      "audio": "https://sphinx.acast.com/p/open/s/66068dc22d276f001657edb1/e/67ca54c38c2cf351b1826cfe/media.mp3",
+      "duree": 202
     },
     {
-      "titre": "Grand écart climatique (Climate contradictions)",
-      "date": "2026-11-19",
-      "audio": "https://sphinx.acast.com/p/open/s/66068dc22d276f001657edb1/e/681592849704d99f842f44c6/media.mp3",
-      "duree": 319
+      "titre": "Sommet sur l'intelligence artificielle (Artificial Intelligence Summit)",
+      "date": "2026-12-03",
+      "noms": [
+        "In Paris",
+        "Artificial Intelligence Action Summit"
+      ],
+      "audio": "https://sphinx.acast.com/p/open/s/66068dc22d276f001657edb1/e/67c1127bcabc05e91c7dec42/media.mp3",
+      "duree": 226
     },
     {
-      "titre": "Le blé de la discorde (Contested Grain Shipment)",
-      "date": "2026-11-18",
-      "audio": "https://sphinx.acast.com/p/open/s/66068dc22d276f001657edb1/e/680b003d1d0310564896c906/media.mp3",
-      "duree": 215
+      "titre": "Un sanctuaire à l’épreuve du feu (A Fire-Tested Sanctuary)",
+      "date": "2026-12-02",
+      "noms": [
+        "France’s Amsterdam Island"
+      ],
+      "audio": "https://sphinx.acast.com/p/open/s/66068dc22d276f001657edb1/e/67b7d6fc6f2e96290cad2c51/media.mp3",
+      "duree": 190
     },
     {
-      "titre": "Prison : feu aux poudres (Prison System Under Fire)",
-      "date": "2026-11-17",
-      "audio": "https://sphinx.acast.com/p/open/s/66068dc22d276f001657edb1/e/680b00021d0310564896bcc0/media.mp3",
-      "duree": 225
+      "titre": "Très inquiétant (Very worrying)",
+      "date": "2026-12-01",
+      "noms": [
+        "Corée du Nord",
+        "North Korea",
+        "South Korean"
+      ],
+      "audio": "https://sphinx.acast.com/p/open/s/66068dc22d276f001657edb1/e/671b06b2d47efd7c68f9335d/media.mp3",
+      "duree": 182
     }
   ],
-  "derniere_activite": "2026-11-22",
-  "frequence_jours": 1
+  "derniere_activite": "2026-12-07",
+  "frequence_jours": 1,
+  "passages": [
+    {
+      "t": "L'industrie du cinéma américain : une diversité en question (The American Film Industry: Diversity in Question",
+      "d": "2026-12-04",
+      "n": [
+        "American Film Industry"
+      ]
+    },
+    {
+      "t": "Sommet sur l'intelligence artificielle (Artificial Intelligence Summit)",
+      "d": "2026-12-03",
+      "n": [
+        "Artificial Intelligence Summit",
+        "In Paris",
+        "Artificial Intelligence Action Summit"
+      ]
+    },
+    {
+      "t": "Un sanctuaire à l’épreuve du feu (A Fire-Tested Sanctuary)",
+      "d": "2026-12-02",
+      "n": [
+        "Fire-Tested Sanctuary",
+        "France’s Amsterdam Island"
+      ]
+    },
+    {
+      "t": "Très inquiétant (Very worrying)",
+      "d": "2026-12-01",
+      "n": [
+        "Corée du Nord",
+        "North Korea",
+        "South Korean"
+      ]
+    },
+    {
+      "t": "Attaque terroriste à Mulhouse (Terrorist Attack in Mulhouse)",
+      "d": "2026-11-27",
+      "n": [
+        "Terrorist Attack"
+      ]
+    },
+    {
+      "t": "Diplomatie en ébullition (Diplomatic Turmoil)",
+      "d": "2026-11-26",
+      "n": [
+        "Diplomatic Turmoil",
+        "Vladimir Poutine",
+        "Volodymyr Zelensky",
+        "Russian President Vladimir Putin",
+        "European Union"
+      ]
+    },
+    {
+      "t": "Un casse-tête hexagonal (France’s Gordian Knot)",
+      "d": "2026-11-24",
+      "n": [
+        "France’s Gordian Knot"
+      ]
+    },
+    {
+      "t": "Des insuffisances (Shortcomings)",
+      "d": "2026-11-23",
+      "n": [
+        "Marine Le Pen"
+      ]
+    },
+    {
+      "t": "Séisme en Californie du Nord (Northern California Earthquake)",
+      "d": "2026-11-22",
+      "n": [
+        "Californie du Nord",
+        "Northern California Earthquake",
+        "Northern California's"
+      ]
+    },
+    {
+      "t": "L’appel du large (The lure of open waters)",
+      "d": "2026-11-20",
+      "n": [
+        "Despite Italian"
+      ]
+    },
+    {
+      "t": "Le blé de la discorde (Contested Grain Shipment)",
+      "d": "2026-11-18",
+      "n": [
+        "Contested Grain Shipment"
+      ]
+    },
+    {
+      "t": "Prison : feu aux poudres (Prison System Under Fire)",
+      "d": "2026-11-17",
+      "n": [
+        "Prison System Under Fire"
+      ]
+    },
+    {
+      "t": "Mandats pour crimes de guerre (Warrants for War Crimes)",
+      "d": "2026-11-12",
+      "n": [
+        "War Crimes",
+        "International Criminal Court"
+      ]
+    },
+    {
+      "t": "Attentat meurtrier au Pakistan (Deadly Attack in Pakistan)",
+      "d": "2026-11-11",
+      "n": [
+        "Deadly Attack"
+      ]
+    },
+    {
+      "t": "Une grève de 6 jours (Six-day strike)",
+      "d": "2026-11-09",
+      "n": [
+        "Tour Eiffel",
+        "Eiffel Tower"
+      ]
+    },
+    {
+      "t": "Un appel (Call)",
+      "d": "2026-11-05",
+      "n": [
+        "Catholic Church"
+      ]
+    },
+    {
+      "t": "Une escalade (Escalation)",
+      "d": "2026-11-04",
+      "n": [
+        "Middle East"
+      ]
+    },
+    {
+      "t": "Première perte (First lost)",
+      "d": "2026-11-03",
+      "n": [
+        "Seconde Guerre",
+        "Royal New Zealand",
+        "World War Two"
+      ]
+    },
+    {
+      "t": "Bras de fer commercial transatlantique (Transatlantic Trade Showdown)",
+      "d": "2026-10-30",
+      "n": [
+        "Transatlantic Trade Showdown",
+        "Learn French",
+        "United States",
+        "European Union"
+      ]
+    },
+    {
+      "t": "Nouvelle édition du dictionnaire (New Dictionary Edition)",
+      "d": "2026-10-29",
+      "n": [
+        "Learn French",
+        "Académie Française"
+      ]
+    },
+    {
+      "t": "Mandat d’arrêt (Arrest warrant)",
+      "d": "2026-10-28",
+      "n": [
+        "Learn French",
+        "Benjamin Netanyahu",
+        "International Criminal Court",
+        "Prime Minister Binyamin Netanyahu"
+      ]
+    },
+    {
+      "t": "Zone bleue (Blue zone)",
+      "d": "2026-10-27",
+      "n": [
+        "Apple Podcastshttps",
+        "Asie du Sud-Est",
+        "Southeast Asia"
+      ]
+    },
+    {
+      "t": "La lave (Lava)",
+      "d": "2026-10-23",
+      "n": [
+        "Learn French",
+        "Iceland's Reykjanes Peninsula"
+      ]
+    },
+    {
+      "t": "Pour les amateurs de vin (For wine lovers)",
+      "d": "2026-10-22",
+      "n": [
+        "Learn French",
+        "Beaujolais Nouveau"
+      ]
+    },
+    {
+      "t": "L'importance de la biodiversité (The Importance of Biodiversity)",
+      "d": "2026-10-21",
+      "n": [
+        "Learn French"
+      ]
+    },
+    {
+      "t": "Diversité linguistique en péril (Linguistic Diversity at Risk)",
+      "d": "2026-10-19",
+      "n": [
+        "Linguistic Diversity"
+      ]
+    },
+    {
+      "t": "Intelligence artificielle et éthique (Artificial Intelligence and Ethics)",
+      "d": "2026-10-16",
+      "n": [
+        "Artificial Intelligence"
+      ]
+    },
+    {
+      "t": "Crise climatique mondiale (Global Climate Crisis)",
+      "d": "2026-10-15",
+      "n": [
+        "Global Climate Crisis"
+      ]
+    },
+    {
+      "t": "Près de 70% (Nearly 70%)",
+      "d": "2026-10-12",
+      "n": [
+        "Human Rights Office"
+      ]
+    },
+    {
+      "t": "L'économie de la circularité (The Circular Economy)",
+      "d": "2026-10-09",
+      "n": [
+        "Circular Economy"
+      ]
+    },
+    {
+      "t": "Sa vie a changé (His life changed)",
+      "d": "2026-10-08",
+      "n": [
+        "Pfizer Covid"
+      ]
+    },
+    {
+      "t": "Une petite somme (Small fee)",
+      "d": "2026-10-07",
+      "n": [
+        "Should France",
+        "Notre-Dame Cathedral"
+      ]
+    },
+    {
+      "t": "Leur enclos (Their pen)",
+      "d": "2026-10-05",
+      "n": [
+        "Caroline du Sud",
+        "South Carolina"
+      ]
+    }
+  ]
 }

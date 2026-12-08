@@ -28,37 +28,75 @@
   "updatedAt": "2026-12-06",
   "episodes_recents": [
     {
+      "titre": "Saint Nicolas : le saloir, Hans Trapp et le Père Noël",
+      "date": "2026-12-06",
+      "noms": [
+        "Hans Trapp",
+        "Père Noël",
+        "Saint Nicolas",
+        "Casino du Vin"
+      ],
+      "audio": "https://sphinx.acast.com/p/open/s/64d0e973f39e080011494df0/e/6b14f8b074e9ebcc8658edc1/media.mp3",
+      "duree": 281
+    },
+    {
+      "titre": "Vin chaud : son histoire, de Rome au marché de Noël de Strasbourg",
+      "date": "2026-11-29",
+      "noms": [
+        "Noël de Strasbourg",
+        "Moyen Âge",
+        "Hospices de Strasbourg",
+        "En Alsace",
+        "Jingle Bells Swing",
+        "Christmas Time",
+        "Casino du Vin"
+      ],
+      "audio": "https://sphinx.acast.com/p/open/s/64d0e973f39e080011494df0/e/6b0bba57c421126215fdf2ae/media.mp3",
+      "duree": 442
+    },
+    {
       "titre": "Le Double Rendez-vous des Saveurs à Blienschwiller",
       "date": "2026-09-23",
+      "noms": [
+        "Double Rendez-vous des Saveurs",
+        "Jérôme Meyer",
+        "Casino du Vin"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/64d0e973f39e080011494df0/e/6ab370abf161207303479012/media.mp3",
       "duree": 810
     },
     {
       "titre": "Épisode 1: Strasbourg, capitale du vin",
       "date": "2026-09-10",
+      "noms": [
+        "Au Moyen Âge",
+        "Europe du Nord",
+        "Jeu de Piste Dégustation",
+        "Maître Hans",
+        "Marin Marais",
+        "New Comma Baroque",
+        "Martha Goldstein"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/64d0e973f39e080011494df0/e/6aa286f97d9d1b1678b0dc89/media.mp3",
       "duree": 198
     },
     {
       "titre": "Mathieu Wassler (Domaine Wassler, Blienschwiller) : l'Alsace bousculée par l'expérimentation",
       "date": "2026-09-02",
+      "noms": [
+        "Mathieu Vassler",
+        "Château Henri Bonnaud",
+        "Grands Crus Vinzenberg",
+        "Sylvaner Tradition",
+        "Pinot Gris",
+        "Pinot Blanc",
+        "Pinot Noir"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/64d0e973f39e080011494df0/e/6a969bd30cefab2730514570/media.mp3",
       "duree": 2414
-    },
-    {
-      "titre": "[Rediff] Les vendanges 2023 au Domaine Motz",
-      "date": "2026-08-26",
-      "audio": "https://sphinx.acast.com/p/open/s/64d0e973f39e080011494df0/e/6a8eeb596634e0e9ba9cfa57/media.mp3",
-      "duree": 1434
-    },
-    {
-      "titre": "Vin de Strasbourg (Bande-annonce)",
-      "date": "2026-08-19",
-      "audio": "https://sphinx.acast.com/p/open/s/64d0e973f39e080011494df0/e/6a83361a7324a0381cba790c/media.mp3",
-      "duree": 64
     }
   ],
-  "derniere_activite": "2026-09-23",
+  "derniere_activite": "2026-12-06",
   "frequence_jours": 7,
   "avis_publics": {
     "source": "apple",
@@ -85,5 +123,443 @@
         "texte": "J’ai écouté un épisode pour savoir et je suis devenu accroc. Intéressant de découvrir les vignerons d’Alsace quand on est loin de la France et des domaines que j’ai envie d’importer pour goûter et faire aimer les vrais vins. Encore merci"
       }
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Saint Nicolas : le saloir, Hans Trapp et le Père Noël",
+      "d": "2026-12-06",
+      "n": [
+        "Saint Nicolas",
+        "Hans Trapp",
+        "Père Noël"
+      ]
+    },
+    {
+      "t": "Vin chaud : son histoire, de Rome au marché de Noël de Strasbourg",
+      "d": "2026-11-29",
+      "n": [
+        "Noël de Strasbourg",
+        "Moyen Âge",
+        "Hospices de Strasbourg",
+        "En Alsace",
+        "Jingle Bells Swing"
+      ]
+    },
+    {
+      "t": "Le Double Rendez-vous des Saveurs à Blienschwiller",
+      "d": "2026-09-23",
+      "n": [
+        "Double Rendez-vous des Saveurs",
+        "Jérôme Meyer"
+      ]
+    },
+    {
+      "t": "Épisode 1: Strasbourg, capitale du vin",
+      "d": "2026-09-10",
+      "n": [
+        "Au Moyen Âge",
+        "Europe du Nord",
+        "Jeu de Piste Dégustation",
+        "Maître Hans",
+        "Marin Marais"
+      ]
+    },
+    {
+      "t": "Mathieu Wassler (Domaine Wassler, Blienschwiller) : l'Alsace bousculée par l'expérimentation",
+      "d": "2026-09-02",
+      "n": [
+        "Mathieu Wassler",
+        "Domaine Wassler",
+        "Mathieu Vassler",
+        "Château Henri Bonnaud",
+        "Grands Crus Vinzenberg"
+      ]
+    },
+    {
+      "t": "[Rediff] Les vendanges 2023 au Domaine Motz",
+      "d": "2026-08-26",
+      "n": [
+        "Domaine Motz",
+        "Nicolas Motz"
+      ]
+    },
+    {
+      "t": "Vin de Strasbourg (Bande-annonce)",
+      "d": "2026-08-19",
+      "n": [
+        "Vin de Strasbourg",
+        "Hôtel de Ville",
+        "Frédéric Mistral",
+        "Général Leclerc",
+        "Sous le Pont du Corbeau"
+      ]
+    },
+    {
+      "t": "[Rediff] Yann Durrmann (Domaine Durrmann, Andlau) : le vin Nature et les coteaux que personne ne voulait",
+      "d": "2026-08-19",
+      "n": [
+        "Yann Durrmann",
+        "Domaine Durrmann",
+        "Grand Cru Kastelberg"
+      ]
+    },
+    {
+      "t": "Didier Barral (Domaine Léon Barral) : la masterclass du vin nature, enregistrée à Strasbourg",
+      "d": "2026-08-11",
+      "n": [
+        "Didier Barral",
+        "Domaine Léon Barral",
+        "Au Fil du Vin Libre",
+        "Quai des Bateliers",
+        "Balade Vigneronne"
+      ]
+    },
+    {
+      "t": "Domaine Fischbach: l'audace de réinventer le vin alsacien",
+      "d": "2026-06-02",
+      "n": [
+        "Domaine Fischbach",
+        "Jean Dreyfuss",
+        "Cuvée Ethnique"
+      ]
+    },
+    {
+      "t": "Henri KAES : Le vin, créateur de lien social",
+      "d": "2026-05-26",
+      "n": [
+        "Olympiades du Vin",
+        "Henri Kaes"
+      ]
+    },
+    {
+      "t": "Christophe Lindenlaub : Quand le vin d'Alsace retrouve son âme",
+      "d": "2026-05-19",
+      "n": [
+        "Christophe Lindenlaub",
+        "Grands Crus",
+        "Retrouvez Philippe",
+        "Retrouvez Philippe Brand",
+        "Olympiades du Vin"
+      ]
+    },
+    {
+      "t": "Philippe Brand : Vigneron Rebelle et Poète en Alsace",
+      "d": "2026-05-12",
+      "n": [
+        "Philippe Brand",
+        "Vigneron Rebelle",
+        "Domaine Brand",
+        "Guillaume Apollinaire",
+        "Pinot Gris"
+      ]
+    },
+    {
+      "t": "Florent et Nicolas Motz : de la PlayStation aux vignes centenaires de Bernardswiller",
+      "d": "2026-05-05",
+      "n": [
+        "Nicolas Motz",
+        "Seconde Guerre",
+        "Nature Oubliée",
+        "Colline Libre",
+        "Sentier Fleuris"
+      ]
+    },
+    {
+      "t": "Sommerfascht : La Fête du Vin Nature en Alsace",
+      "d": "2026-04-28",
+      "n": [
+        "Fête du Vin Nature",
+        "Association des Vins Libres",
+        "Domaine du Petit Poucet",
+        "Frères Gup",
+        "Domaine Clure"
+      ]
+    },
+    {
+      "t": "Caviste alternatif à Strasbourg : Le modèle de l'Œnosphère (Partie 4)",
+      "d": "2026-04-24",
+      "n": [
+        "Olympiades du Vin"
+      ]
+    },
+    {
+      "t": "Dégustation à l'aveugle et Pinot Noir d'Alsace : Le quotidien de l'Œnosphère (Partie 3)",
+      "d": "2026-04-23",
+      "n": [
+        "Pinot Noir",
+        "Olympiades du Vin",
+        "Pinot Noir de Guebwiller"
+      ]
+    },
+    {
+      "t": "Du Raisin et des Papilles (2/4) : Découverte de l'Œnosphère, Caviste Alternatif à Strasbourg",
+      "d": "2026-04-22",
+      "n": [
+        "Caviste Alternatif"
+      ]
+    },
+    {
+      "t": "Du Raisin et des Papilles (1/4) : Découverte de l'Œnosphère, Caviste Alternatif à Strasbourg",
+      "d": "2026-04-21",
+      "n": [
+        "Caviste Alternatif",
+        "Millésime Bio",
+        "Château Margaux",
+        "Gordon Ramsay"
+      ]
+    },
+    {
+      "t": "De peintre à vigneron : Yann vinifie ses vins d'Alsace dans des amphores géorgiennes",
+      "d": "2026-04-14",
+      "n": [
+        "Pinot Gris",
+        "Pinot Noir"
+      ]
+    },
+    {
+      "t": "L'Ambre Blanc : Du Stierkopf aux Kvevri en Vallée de la Bruche",
+      "d": "2026-04-13",
+      "n": [
+        "Ambre Blanc"
+      ]
+    },
+    {
+      "t": "Inauguration de Jus de la Vigne à Saverne | Dégustations & Rencontres | Raisin et des Papilles",
+      "d": "2026-04-07",
+      "n": [
+        "Inauguration de Jus",
+        "Palais des Rohan",
+        "Bourgogne Chardonnay",
+        "Arnaud Combier",
+        "Chablis de Julien Brocard"
+      ]
+    },
+    {
+      "t": "L'âme de Châteauneuf-du-Pape avec la famille Coulon (Domaine Beaurenard)",
+      "d": "2026-03-31",
+      "n": [
+        "L'âme de Châteauneuf-du-Pape",
+        "Domaine Beaurenard",
+        "Monsieur Coulon",
+        "Jean Metzger",
+        "Bois Renard Blanc"
+      ]
+    },
+    {
+      "t": "Bande-Annonce : L'héritage du Domaine Beaurenard - Châteauneuf-du-Pape",
+      "d": "2026-03-31",
+      "n": [
+        "L'héritage du Domaine Beaurenard",
+        "Domaine Beaurenard",
+        "Grand Partita"
+      ]
+    },
+    {
+      "t": "Saison 2026 : Nouveautés Podcast, Oenotourisme, Vins Paysans et Jeux en Alsace | Du Raisin et des Papilles",
+      "d": "2026-03-19",
+      "n": [
+        "Vins Paysans",
+        "Show Notes",
+        "Daniel Coulon",
+        "Grands Crus",
+        "Antoine du Domaine Loff"
+      ]
+    },
+    {
+      "t": "Les secrets du Château de l'Ou : Schiste et foudre rotatif",
+      "d": "2026-03-03",
+      "n": [
+        "Secret de Schiste",
+        "Côtes Catalanes"
+      ]
+    },
+    {
+      "t": "Jurançon sec : Domaine Bellegarde, Petit Manseng et Amphore",
+      "d": "2026-03-03",
+      "n": [
+        "Domaine Bellegarde",
+        "Petit Manseng",
+        "Découvrez le Domaine Bellegarde",
+        "Jurançon Sec",
+        "Cuvée Thibaut"
+      ]
+    },
+    {
+      "t": "Roussillon & Jurançon au Salon des Vignerons 2026 : Château de l'Ou et Domaine Bellegarde",
+      "d": "2026-03-03",
+      "n": [
+        "Salon des Vignerons",
+        "Domaine Bellegarde",
+        "Salon des Vignerons Indépendants de Strasbourg",
+        "Secret de Schiste",
+        "Domaine Bellegarde Sur"
+      ]
+    },
+    {
+      "t": "Le Sol fait le Climat : Sécheresse, inondations et agriculture biologique",
+      "d": "2026-02-17",
+      "n": [
+        "Maxime Guillaume"
+      ]
+    },
+    {
+      "t": "Louis Julian : \"Génération 17\", régénérer les sols et le cycle de l'eau face au changement climatique",
+      "d": "2026-02-03",
+      "n": [
+        "Louis Julian",
+        "Maxime Guillaume"
+      ]
+    },
+    {
+      "t": "S'Winterfescht : Le Vignoble de Strasbourg en Lumière",
+      "d": "2026-01-23",
+      "n": [
+        "Vignoble de Strasbourg",
+        "Bistrot du Barbier",
+        "Michael Weiss",
+        "Tribu des Gourmets"
+      ]
+    },
+    {
+      "t": "Rentrée 2026 : L'Agenda Vin, Winterfescht & Oenotourisme en Alsace",
+      "d": "2026-01-13",
+      "n": [
+        "Agenda Vin",
+        "Michael de Du Raisin",
+        "Bistrot du Barbu",
+        "Olympiades du Vin",
+        "Nouveautés Oenotourisme"
+      ]
+    },
+    {
+      "t": "Salon Brutes (Partie 2) : Vin Vivant, Militantisme et Terroirs",
+      "d": "2026-01-04",
+      "n": [
+        "Salon Brutes",
+        "Vin Vivant",
+        "Louis Terral",
+        "Raisin Sauvage",
+        "Closerie de Belle Poule"
+      ]
+    },
+    {
+      "t": "Salon Brutes à Mulhouse (Partie 1) : Immersion au cœur du vin nature et rencontres vigneronnes",
+      "d": "2025-12-27",
+      "n": [
+        "Salon Brutes",
+        "Clément Goepp",
+        "Savagnin Rose",
+        "Organisateur du Salon Brut",
+        "Antonin du Domaine Le Raisin"
+      ]
+    },
+    {
+      "t": "JOYEUX NOËL: Le cadeau ultime avec le duo Christian Binner & Philippe Brand",
+      "d": "2025-12-24",
+      "n": [
+        "Christian Binner",
+        "Philippe Brand",
+        "Cadeau de Noël",
+        "Sao Paulo",
+        "Vin Nature"
+      ]
+    },
+    {
+      "t": "Jour 24 : Le Noël \"tournant\" et le regard lucide de Jean-Pierre Frick",
+      "d": "2025-12-23",
+      "n": [
+        "Jean-Pierre Frick"
+      ]
+    },
+    {
+      "t": "Jour 23 : Foie gras et gelée de \"Gewurz\" chez les Schoech",
+      "d": "2025-12-22",
+      "n": [
+        "Domaine Schoech",
+        "Madeleine de Proust",
+        "Gewurztraminer Vendanges Tardives",
+        "Vendanges Tardives"
+      ]
+    },
+    {
+      "t": "Jour 22: \"Mon beau sapin\" a cappella avec le Domaine Hertz",
+      "d": "2025-12-21",
+      "n": [
+        "Domaine Hertz"
+      ]
+    },
+    {
+      "t": "Jour 21 : L' \"After\" de Noël dans une cave de 1622 avec le Domaine Sohler",
+      "d": "2025-12-21",
+      "n": [
+        "Domaine Sohler",
+        "Alexis Ditrich",
+        "Domaine Famille Ditrich"
+      ]
+    },
+    {
+      "t": "Jour 20 : L'émotion d'Alex (Double Zéro) et l'hommage à Mamie Simone",
+      "d": "2025-12-20",
+      "n": [
+        "Double Zéro",
+        "Mamie Simone",
+        "Marché Off",
+        "Yann Durrmann",
+        "Tribu des Gourmets"
+      ]
+    },
+    {
+      "t": "Jour 19 : L'orange de Noël et l'émotion de Jean Walch",
+      "d": "2025-12-18",
+      "n": [
+        "L'orange de Noël",
+        "Jean Walch"
+      ]
+    },
+    {
+      "t": "Jour 18: Noël en V.O. (Alsacienne) avec David de Cidre Renaissance",
+      "d": "2025-12-18",
+      "n": [
+        "David de Cidre Renaissance",
+        "L'esprit de Noël"
+      ]
+    },
+    {
+      "t": "Jour 17 : Les souvenirs de Noël de Christophe Lindenlaub (Bisque et -18°C)",
+      "d": "2025-12-17",
+      "n": [
+        "Noël de Christophe Lindenlaub",
+        "Christophe Lindenlaub"
+      ]
+    },
+    {
+      "t": "Jour 16: le Noel du Domaine Sauveterre",
+      "d": "2025-12-15",
+      "n": [
+        "Noel du Domaine Sauveterre"
+      ]
+    },
+    {
+      "t": "Jour 15 : La chaleur de Noël avec Christian Binner",
+      "d": "2025-12-14",
+      "n": [
+        "Christian Binner"
+      ]
+    },
+    {
+      "t": "Jour 14: \"Je vends une histoire\" : Vision du vin et crise des vocations en restauration",
+      "d": "2025-12-13",
+      "n": [
+        "Champagne Pierre Paillard",
+        "Champagne Pierre Paillardduraisinetdespapilles"
+      ]
+    },
+    {
+      "t": "Jour 12: Le Noel de Zephir",
+      "d": "2025-12-12",
+      "n": [
+        "Noel de Zephir"
+      ]
+    }
+  ]
 }

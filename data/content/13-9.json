@@ -31,30 +31,56 @@
     {
       "titre": "Pneumologues, diagnostic d’un héritage patriarcal ? avec le professeur Hélène Salvator et le docteur Jean Past",
       "date": "2026-01-05",
+      "noms": [
+        "Hélène Salvator",
+        "Jean Pastré"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/6777cb3c569bdb75d6f48817/e/69540ce95d6f68f3bfe434cf/media.mp3",
       "duree": 1873
     },
     {
       "titre": "Avocats, une robe noire encore genrée ? avec Elisa Wimmer et Sofian Feriani",
       "date": "2025-12-11",
+      "noms": [
+        "Maître Elisa Wimmer",
+        "Maître Sofian Feriani"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/6777cb3c569bdb75d6f48817/e/693a8fa7593d8f20b6df1091/media.mp3",
       "duree": 1813
     },
     {
       "titre": "Gastronomie, une cuisine masculine ? avec Justine Piluso et Juan Arbeláez, chefs cuisiniers",
       "date": "2025-04-09",
+      "noms": [
+        "Justine Piluso",
+        "Top Chef",
+        "Stéphanie Le Quellec",
+        "Anne-Sophie Pic",
+        "Manon Fleury"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/6777cb3c569bdb75d6f48817/e/67f63fe46a2126524dbfec41/media.mp3",
       "duree": 3343
     },
     {
       "titre": "Filières scientifiques : le défi de la parité ? avec Yasmine Belkaid et Antoine Petit",
       "date": "2025-02-11",
+      "noms": [
+        "Yasmine Belkaid",
+        "Institut Pasteur",
+        "Antoine Petit"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/6777cb3c569bdb75d6f48817/e/67a9e146505cb2a0a38e8c5a/media.mp3",
       "duree": 2332
     },
     {
       "titre": "Entrepreneurs, une affaire d’hommes ? avec Fanny Moizant et Louis Marty",
       "date": "2024-12-06",
+      "noms": [
+        "Fanny Moizant",
+        "Vestiaire Collective",
+        "Louis Marty",
+        "Merci Handy"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/6777cb3c569bdb75d6f48817/e/43acf00138529982b4d3ea20350dfcd2050dfac3/media.mp3",
       "duree": 2121
     }
@@ -86,5 +112,64 @@
         "texte": "Très bon podcast qui met en lumière un sujet essentiel qui nous touche toutes!!"
       }
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Pneumologues, diagnostic d’un héritage patriarcal ? avec le professeur Hélène Salvator et le docteur Jean Past",
+      "d": "2026-01-05",
+      "n": [
+        "Hélène Salvator",
+        "Jean Past",
+        "Jean Pastré"
+      ]
+    },
+    {
+      "t": "Avocats, une robe noire encore genrée ? avec Elisa Wimmer et Sofian Feriani",
+      "d": "2025-12-11",
+      "n": [
+        "Elisa Wimmer",
+        "Sofian Feriani",
+        "Maître Elisa Wimmer",
+        "Maître Sofian Feriani"
+      ]
+    },
+    {
+      "t": "Gastronomie, une cuisine masculine ? avec Justine Piluso et Juan Arbeláez, chefs cuisiniers",
+      "d": "2025-04-09",
+      "n": [
+        "Justine Piluso",
+        "Top Chef",
+        "Stéphanie Le Quellec",
+        "Anne-Sophie Pic",
+        "Manon Fleury"
+      ]
+    },
+    {
+      "t": "Filières scientifiques : le défi de la parité ? avec Yasmine Belkaid et Antoine Petit",
+      "d": "2025-02-11",
+      "n": [
+        "Yasmine Belkaid",
+        "Antoine Petit",
+        "Institut Pasteur"
+      ]
+    },
+    {
+      "t": "Entrepreneurs, une affaire d’hommes ? avec Fanny Moizant et Louis Marty",
+      "d": "2024-12-06",
+      "n": [
+        "Fanny Moizant",
+        "Louis Marty",
+        "Vestiaire Collective",
+        "Merci Handy"
+      ]
+    },
+    {
+      "t": "Sportifs, un terrain d’égalité ? avec Estelle Nze Minko et Vincent Gérard",
+      "d": "2024-10-30",
+      "n": [
+        "Estelle Nze Minko",
+        "Vincent Gérard"
+      ]
+    }
+  ]
 }

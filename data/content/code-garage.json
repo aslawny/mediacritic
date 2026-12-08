@@ -30,12 +30,21 @@
     {
       "titre": "Votre téléviseur vous espionne ?",
       "date": "2026-09-10",
+      "noms": [
+        "Gamers Nexus"
+      ],
       "audio": "https://anchor.fm/s/f961679c/podcast/play/125515094/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-10%2Fb023f9f5-f30e-558f-aa17-d0eb4852f8fe.mp3",
       "duree": 449
     },
     {
       "titre": "Comprendre le principe SOLID en programmation",
       "date": "2026-07-17",
+      "noms": [
+        "Single Responsibility",
+        "Liskov’s Substitution",
+        "Interface Segregation",
+        "Dependency Inversion"
+      ],
       "audio": "https://anchor.fm/s/f961679c/podcast/play/122954310/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-17%2Ff2654f59-861d-ae16-910a-b8ec8a6aab26.mp3",
       "duree": 762
     },
@@ -81,5 +90,115 @@
       "apple:mc/mosthelpful",
       "apple:mc/mostrecent"
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Votre téléviseur vous espionne ?",
+      "d": "2026-09-10",
+      "n": [
+        "Gamers Nexus"
+      ]
+    },
+    {
+      "t": "Comprendre le principe SOLID en programmation",
+      "d": "2026-07-17",
+      "n": [
+        "Single Responsibility",
+        "Liskov’s Substitution",
+        "Interface Segregation",
+        "Dependency Inversion"
+      ]
+    },
+    {
+      "t": "Le monde merveilleux des ADR !",
+      "d": "2026-06-03",
+      "n": [
+        "Architecture Decision Record"
+      ]
+    },
+    {
+      "t": "Comprendre les failles IDOR sans rien connaître au hacking",
+      "d": "2026-05-28",
+      "n": [
+        "Agence National des Titres Sécurisés"
+      ]
+    },
+    {
+      "t": "L'histoire du premier Hello World et des langages de programmation",
+      "d": "2025-11-12",
+      "n": [
+        "Hello World"
+      ]
+    },
+    {
+      "t": "Dofus, Eve Online : Romain Théry, cet autodidacte qui a travaillé partout dans le monde !",
+      "d": "2025-11-04",
+      "n": [
+        "Eve Online",
+        "Romain Théry",
+        "Customer Support",
+        "Game Developer",
+        "Game Programming Patterns"
+      ]
+    },
+    {
+      "t": "Le premier son jamais enregistré dans l'histoire de l'humanité",
+      "d": "2025-09-23",
+      "n": [
+        "Avant Spotify"
+      ]
+    },
+    {
+      "t": "Interview de Adrien Morin : il a créé sa propre école de dev en moins d'un an !",
+      "d": "2025-09-17",
+      "n": [
+        "Adrien Morin",
+        "Contacter Adrien"
+      ]
+    },
+    {
+      "t": "Comprendre le Virtual DOM",
+      "d": "2025-06-17",
+      "n": [
+        "Comprendre le Virtual"
+      ]
+    },
+    {
+      "t": "Code-Garage #126 - Comprendre la Screaming Architecture",
+      "d": "2025-06-10",
+      "n": [
+        "Comprendre la Screaming Architecture"
+      ]
+    },
+    {
+      "t": "Code-Garage #121 - Le Homebrew Computer Club",
+      "d": "2025-04-01",
+      "n": [
+        "Homebrew Computer Club",
+        "Computer Club"
+      ]
+    },
+    {
+      "t": "Circuits #9 - Le secret caché des CPU/GPU",
+      "d": "2025-03-03",
+      "n": [
+        "L'architecture Von Neumann"
+      ]
+    },
+    {
+      "t": "Code-Garage #116 - L'histoire du Xerox PARC",
+      "d": "2025-02-17",
+      "n": [
+        "L'histoire du Xerox"
+      ]
+    },
+    {
+      "t": "Interview de Manuel Dorne alias Korben, le bloggeur tech au 1 million de visiteurs mensuels !",
+      "d": "2025-02-03",
+      "n": [
+        "Manuel Dorne",
+        "Soutenir Korben"
+      ]
+    }
+  ]
 }

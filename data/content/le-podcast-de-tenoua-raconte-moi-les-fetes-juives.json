@@ -36,6 +36,9 @@
     {
       "titre": "12 - Raconte-moi les fêtes juives - Pessah",
       "date": "2024-04-08",
+      "noms": [
+        "Fêter Pessah"
+      ],
       "audio": "https://audio.ausha.co/vpe0lCqMn812.mp3?t=1712586206",
       "duree": 656
     },
@@ -48,12 +51,19 @@
     {
       "titre": "10 - Raconte-moi les fêtes juives - Yom Kippour",
       "date": "2023-09-20",
+      "noms": [
+        "Lab Tenou’a"
+      ],
       "audio": "https://audio.ausha.co/oaKXjmIO3Avr.mp3?t=1695131760",
       "duree": 669
     },
     {
       "titre": "9 - Raconte-moi les fêtes juives - Rosh Hashanah",
       "date": "2023-09-14",
+      "noms": [
+        "Rosh Hashana",
+        "Lab Tenou’a"
+      ],
       "audio": "https://audio.ausha.co/XZGlMcVW5gRE.mp3?t=1694685301",
       "duree": 491
     }
@@ -81,5 +91,46 @@
       "apple:mc/mosthelpful",
       "apple:mc/mostrecent"
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "12 - Raconte-moi les fêtes juives - Pessah",
+      "d": "2024-04-08",
+      "n": [
+        "Fêter Pessah"
+      ]
+    },
+    {
+      "t": "10 - Raconte-moi les fêtes juives - Yom Kippour",
+      "d": "2023-09-20",
+      "n": [
+        "Yom Kippour",
+        "Lab Tenou’a"
+      ]
+    },
+    {
+      "t": "9 - Raconte-moi les fêtes juives - Rosh Hashanah",
+      "d": "2023-09-14",
+      "n": [
+        "Rosh Hashanah",
+        "Rosh Hashana",
+        "Lab Tenou’a"
+      ]
+    },
+    {
+      "t": "3 - Abraham et Sarah - l'hospitalité",
+      "d": "2022-12-20",
+      "n": [
+        "Alma Weil",
+        "Stéphane Freiss"
+      ]
+    },
+    {
+      "t": "1 - Judah Macabée – l’espoir",
+      "d": "2022-12-18",
+      "n": [
+        "Judah Macabée"
+      ]
+    }
+  ]
 }

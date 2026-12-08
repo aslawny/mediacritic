@@ -38,24 +38,41 @@
     {
       "titre": "#6 Daenerys c'est Cléopâtre",
       "date": "2022-12-04",
+      "noms": [
+        "Henri Tudor"
+      ],
       "audio": "https://traffic.360.audion.fm/25ccfaed-5450-48cc-988e-e0cae8477212.mp3",
       "duree": 687
     },
     {
       "titre": "#5 Joffrey Baratheon c'est Néron",
       "date": "2022-11-27",
+      "noms": [
+        "Joffrey Baratheon",
+        "Cersei Lannister",
+        "Robert Baratheon",
+        "Edouard de Westminster"
+      ],
       "audio": "https://traffic.360.audion.fm/504f3fe1-23b3-4827-83ca-6b3b916c47e5.mp3",
       "duree": 649
     },
     {
       "titre": "#8 Tyrion c'est Machiavel",
       "date": "2022-11-20",
+      "noms": [
+        "Tyrion Lannister",
+        "Italien Machiavel"
+      ],
       "audio": "https://traffic.360.audion.fm/33972d7d-0eb9-489e-8c21-e8f1839998c7.mp3",
       "duree": 663
     },
     {
       "titre": "#4 Arya Stark c'est Catherine de Médicis et la reine Njinga",
       "date": "2022-11-13",
+      "noms": [
+        "Arya Stark",
+        "Catherine de Médicis"
+      ],
       "audio": "https://traffic.360.audion.fm/5434f9be-99a4-419e-b257-b27f011aceae.mp3",
       "duree": 595
     }
@@ -81,5 +98,68 @@
         "texte": "Entre vulgarisation de l’Histoire et connaissance approximative de la série ... Vraiment déçue !"
       }
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "#6 Daenerys c'est Cléopâtre",
+      "d": "2022-12-04",
+      "n": [
+        "Henri Tudor"
+      ]
+    },
+    {
+      "t": "#5 Joffrey Baratheon c'est Néron",
+      "d": "2022-11-27",
+      "n": [
+        "Joffrey Baratheon",
+        "Cersei Lannister",
+        "Robert Baratheon",
+        "Edouard de Westminster"
+      ]
+    },
+    {
+      "t": "#8 Tyrion c'est Machiavel",
+      "d": "2022-11-20",
+      "n": [
+        "Tyrion Lannister",
+        "Italien Machiavel"
+      ]
+    },
+    {
+      "t": "#4 Arya Stark c'est Catherine de Médicis et la reine Njinga",
+      "d": "2022-11-13",
+      "n": [
+        "Arya Stark",
+        "Catherine de Médicis"
+      ]
+    },
+    {
+      "t": "#3 Les Noces Pourpres, c'est le massacre de la Saint Barthélémy",
+      "d": "2022-11-06",
+      "n": [
+        "Noces Pourpres",
+        "Saint Barthélémy",
+        "Robb Stark",
+        "Lady Catelyn",
+        "Walder Frey"
+      ]
+    },
+    {
+      "t": "#2 Cersei Lannister c'est Marguerite d'Anjou",
+      "d": "2022-10-30",
+      "n": [
+        "Cersei Lannister"
+      ]
+    },
+    {
+      "t": "#1 Jon Snow c'est Guillaume le Conquérant",
+      "d": "2022-10-23",
+      "n": [
+        "Jon Snow",
+        "Guillaume le Conquérant",
+        "Eddard Stark",
+        "Catelyn Stark"
+      ]
+    }
+  ]
 }

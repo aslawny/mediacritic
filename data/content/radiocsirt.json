@@ -29,38 +29,66 @@
   "updatedAt": "2026-12-06",
   "episodes_recents": [
     {
-      "titre": "Ep.807 - Fraudes et IA : deepfakes, KYC, LLMjacking - Épisode spécial du dimanche 22 novembre 2026",
-      "date": "2026-11-22",
-      "audio": "https://track.podcastics.com/7830/440707.mp3",
-      "duree": 2119
+      "titre": "Ep.816 - Acronis Backup, Juniper Session Smart, XWiki - Flash info du vendredi 4 décembre 2026",
+      "date": "2026-12-04",
+      "noms": [
+        "Internet Security",
+        "Juniper Session Smart Router",
+        "Session Smart Conductor"
+      ],
+      "audio": "https://track.podcastics.com/7830/442837.mp3",
+      "duree": 707
     },
     {
-      "titre": "Ep.807 - Microsoft Entra Connect Health, F5 BIG-IP - Flash info du samedi 21 novembre 2026",
-      "date": "2026-11-21",
-      "audio": "https://track.podcastics.com/7830/440690.mp3",
-      "duree": 724
+      "titre": "Ep.815 - Bronze Sandcastle, NSA - Flash info du jeudi 3 décembre 2026",
+      "date": "2026-12-03",
+      "noms": [
+        "Bronze Sandcastle",
+        "Web Service",
+        "Bidirectional Communication",
+        "Group Policy Modification",
+        "Immediate Actions",
+        "Push Toward Post-Quantum",
+        "Selon The Record"
+      ],
+      "audio": "https://track.podcastics.com/7830/442133.mp3",
+      "duree": 691
     },
     {
-      "titre": "Ep.806 - KEV de la CISA, NSA - Flash info du vendredi 20 novembre 2026",
-      "date": "2026-11-20",
-      "audio": "https://track.podcastics.com/7830/440481.mp3",
-      "duree": 545
+      "titre": "Ep.814 - Google Chrome, Exim - Flash info du mercredi 2 décembre 2026",
+      "date": "2026-12-02",
+      "noms": [
+        "Google Play",
+        "Drive-by Compromise",
+        "Google Chrome",
+        "Exploit Public-Facing Application",
+        "Networking Central On-Premises"
+      ],
+      "audio": "https://track.podcastics.com/7830/442066.mp3",
+      "duree": 734
     },
     {
-      "titre": "Ep.805 - VMware vCenter, KEV de la CISA - Flash info du jeudi 19 novembre 2026",
-      "date": "2026-11-19",
-      "audio": "https://track.podcastics.com/7830/440382.mp3",
-      "duree": 856
+      "titre": "Ep.813 - Rejetto HFS, TYPO3 - Flash info du mardi 1er décembre 2026",
+      "date": "2026-12-01",
+      "noms": [
+        "Form Framework"
+      ],
+      "audio": "https://track.podcastics.com/7830/441934.mp3",
+      "duree": 1232
     },
     {
-      "titre": "Ep.804 • Oracle CSPU de novembre 2026 : 655 correctifs",
-      "date": "2026-11-18",
-      "audio": "https://track.podcastics.com/7830/440232.mp3",
-      "duree": 2654
+      "titre": "Ep.812 - libheif, Dell SONiC - Flash info du lundi 30 novembre 2026",
+      "date": "2026-11-30",
+      "noms": [
+        "Secure Connect Gateway Virtual",
+        "Agent Core"
+      ],
+      "audio": "https://track.podcastics.com/7830/441736.mp3",
+      "duree": 1042
     }
   ],
-  "derniere_activite": "2026-11-22",
-  "frequence_jours": 1,
+  "derniere_activite": "2026-12-04",
+  "frequence_jours": 0,
   "avis_publics": {
     "source": "apple",
     "boutique": "fr",
@@ -86,5 +114,451 @@
         "texte": "Nouveau podcast qui arrive dans mes oreilles au quotidien. Contenu super intéressant. Avec un peu d’humour au passage pour ne rien gâcher :) Merci Marc-Frédéric pour ce contenu de qualité. Sur ce, je vais reprendre un Prozac 😅"
       }
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Ep.816 - Acronis Backup, Juniper Session Smart, XWiki - Flash info du vendredi 4 décembre 2026",
+      "d": "2026-12-04",
+      "n": [
+        "Acronis Backup",
+        "Juniper Session Smart",
+        "Internet Security",
+        "Juniper Session Smart Router",
+        "Session Smart Conductor"
+      ]
+    },
+    {
+      "t": "Ep.815 - Bronze Sandcastle, NSA - Flash info du jeudi 3 décembre 2026",
+      "d": "2026-12-03",
+      "n": [
+        "Bronze Sandcastle",
+        "Web Service",
+        "Bidirectional Communication",
+        "Group Policy Modification",
+        "Immediate Actions"
+      ]
+    },
+    {
+      "t": "Ep.814 - Google Chrome, Exim - Flash info du mercredi 2 décembre 2026",
+      "d": "2026-12-02",
+      "n": [
+        "Google Chrome",
+        "Google Play",
+        "Drive-by Compromise",
+        "Exploit Public-Facing Application",
+        "Networking Central On-Premises"
+      ]
+    },
+    {
+      "t": "Ep.813 - Rejetto HFS, TYPO3 - Flash info du mardi 1er décembre 2026",
+      "d": "2026-12-01",
+      "n": [
+        "Form Framework"
+      ]
+    },
+    {
+      "t": "Ep.812 - libheif, Dell SONiC - Flash info du lundi 30 novembre 2026",
+      "d": "2026-11-30",
+      "n": [
+        "Secure Connect Gateway Virtual",
+        "Agent Core"
+      ]
+    },
+    {
+      "t": "Ep.811 - GeoServer et Drupal, Synology DSM - Flash info du vendredi 27 novembre 2026",
+      "d": "2026-11-27",
+      "n": [
+        "Exploit Public-Facing Application",
+        "Hacker News"
+      ]
+    },
+    {
+      "t": "Ep.810 - KEV de la CISA, Mitel MiCollab, Xen Orchestra - Jeudi 26 novembre 2026",
+      "d": "2026-11-26",
+      "n": [
+        "Xen Orchestra",
+        "Session Smart de Juniper",
+        "Juniper Session Smart Conductor"
+      ]
+    },
+    {
+      "t": "Ep.809 -Drupal et Optimizely, GeoServer - Flash info du mercredi 25 novembre 2026",
+      "d": "2026-11-25",
+      "n": [
+        "Optimizely Web Experimentation",
+        "Exploit Public-Facing Application",
+        "Drive-by Compromise",
+        "Forge Web Credentials",
+        "Web Cookies"
+      ]
+    },
+    {
+      "t": "Ep.808 - MONAI Label, Danfoss AK-SM - Flash info du mardi 24 novembre 2026",
+      "d": "2026-11-24",
+      "n": [
+        "Mail Assure",
+        "Improper Neutralization"
+      ]
+    },
+    {
+      "t": "Ep.807 - Debian, MISP - Flash info du lundi 23 novembre 2026",
+      "d": "2026-11-23",
+      "n": [
+        "Secure Boot"
+      ]
+    },
+    {
+      "t": "Ep.807 - Fraudes et IA : deepfakes, KYC, LLMjacking - Épisode spécial du dimanche 22 novembre 2026",
+      "d": "2026-11-22",
+      "n": [
+        "Jacob Soall",
+        "Sharon Hazan",
+        "Guy Sheetrit"
+      ]
+    },
+    {
+      "t": "Ep.807 - Microsoft Entra Connect Health, F5 BIG-IP - Flash info du samedi 21 novembre 2026",
+      "d": "2026-11-21",
+      "n": [
+        "Microsoft Entra Connect Health",
+        "Entra Connect Health",
+        "Exploit Public-Facing Application",
+        "Active Directory",
+        "Azure Service Health"
+      ]
+    },
+    {
+      "t": "Ep.806 - KEV de la CISA, NSA - Flash info du vendredi 20 novembre 2026",
+      "d": "2026-11-20",
+      "n": [
+        "Cisco Expressway",
+        "Exploit Public-Facing Application",
+        "Apache Roller",
+        "Armory Castle",
+        "Enterprise Portal"
+      ]
+    },
+    {
+      "t": "Ep.805 - VMware vCenter, KEV de la CISA - Flash info du jeudi 19 novembre 2026",
+      "d": "2026-11-19",
+      "n": [
+        "Directory Service",
+        "Armory Castle",
+        "Remote Support",
+        "Web Shell",
+        "Enhanced Linked Mode"
+      ]
+    },
+    {
+      "t": "Ep.804 • Oracle CSPU de novembre 2026 : 655 correctifs",
+      "d": "2026-11-18",
+      "n": [
+        "Critical Security Patch Update",
+        "Fusion Middleware",
+        "Oracle Access Manager",
+        "Oracle Platform Security",
+        "Database Server"
+      ]
+    },
+    {
+      "t": "Ep.802 - LiteLLM, Kerberos - Flash info du lundi 16 novembre 2026",
+      "d": "2026-11-16",
+      "n": [
+        "Internet Storm Center"
+      ]
+    },
+    {
+      "t": "Ep.801 - SectopRat, FaceStealer, Europol TorNado - Flash info du 15 novembre 2026",
+      "d": "2026-11-15",
+      "n": [
+        "Claude Desktop",
+        "Google Chrome",
+        "Docker Desktop",
+        "Binance Smart Chain",
+        "Arctic Wolf"
+      ]
+    },
+    {
+      "t": "Ep.800 Épisode spécial : SIFT 2026, Claude et MCP pour le forensic d'un poste Windows 11",
+      "d": "2026-11-15",
+      "n": [
+        "Sleuth Kit",
+        "Eric Zimmerman",
+        "Model Context Protocol",
+        "Linux Foundation",
+        "Claude Code"
+      ]
+    },
+    {
+      "t": "Ep.799 - Check Point, UnrealIRCd - Flash info du vendredi 13 novembre 2026",
+      "d": "2026-11-13",
+      "n": [
+        "Check Point",
+        "Multi-Domain Security Management Server",
+        "Scalable Platforms",
+        "Security Gateway",
+        "Security Management Server"
+      ]
+    },
+    {
+      "t": "Ep.797 - Barracuda ESG, N-able N-central - Flash info du mercredi 11 novembre 2026",
+      "d": "2026-11-11",
+      "n": [
+        "Exploit Public-Facing Application",
+        "Openwave Webtop Media Transcoder",
+        "Sean Bales"
+      ]
+    },
+    {
+      "t": "Ep.796 - Outlook, Patch Tuesday de novembre - Flash info du mardi 10 novembre 2026",
+      "d": "2026-11-10",
+      "n": [
+        "Patch Tuesday",
+        "L'export du Security Update Guide",
+        "Crabe Info",
+        "Windows Server",
+        "Windows Search"
+      ]
+    },
+    {
+      "t": "Ep.795 - Iran, Shahid Kaveh, C4 et CERT-FR - Épisode spécial du lundi 9 novembre 2026",
+      "d": "2026-11-09",
+      "n": [
+        "Shahid Kaveh",
+        "Shahid Shoostari",
+        "Emennet Pasargad",
+        "Charlie Hebdo",
+        "Lab Dookhtegan"
+      ]
+    },
+    {
+      "t": "Ep.794 - ARTEX, Storm-0940, Vapor Panda - Épisode spécial du 7 novembre 2026",
+      "d": "2026-11-08",
+      "n": [
+        "Vapor Panda",
+        "Corée du Sud",
+        "Exploit Public-Facing Application",
+        "Privilege Escalation"
+      ]
+    },
+    {
+      "t": "Ep.793 - RadioCSIRT Flash Info du samedi 7 novembre 2026",
+      "d": "2026-11-07",
+      "n": [
+        "Pointer Authentication",
+        "Correctifs Apple",
+        "Microsoft Paint",
+        "Microsoft Store",
+        "Windows Update"
+      ]
+    },
+    {
+      "t": "Ep.792 - Spécial OpenSSH, la faille sshole sur Alpine Linux - vendredi 6 novembre 2026",
+      "d": "2026-11-06",
+      "n": [
+        "Alpine Linux",
+        "Paquets Alpine",
+        "Help Net Security",
+        "Özgün Kültekin",
+        "Authentication Bypass Lets Hackers"
+      ]
+    },
+    {
+      "t": "Ep.791 - Zyxel GS1900, noyau Linux - Flash info du mercredi 4 novembre 2026",
+      "d": "2026-11-04",
+      "n": [
+        "Red Heron",
+        "Linus Torvalds",
+        "Selon Neowin"
+      ]
+    },
+    {
+      "t": "Ep.790 - mSecure, Redmine et Tenable Identity Exposure - Flash info RadioCSIRT du mardi 3 novembre 2026",
+      "d": "2026-11-03",
+      "n": [
+        "Tenable Identity Exposure",
+        "App Store",
+        "Identity Exposure"
+      ]
+    },
+    {
+      "t": "Ep.789 - NIST, noyau Linux - Flash info du lundi 2 novembre 2026",
+      "d": "2026-11-02",
+      "n": [
+        "Small Business Cybersecurity",
+        "Non-Employer Firms",
+        "Daniel Eliot",
+        "Savann Thorn",
+        "Red Hat"
+      ]
+    },
+    {
+      "t": "Ep. Spécial 788 : Créer un VOC et lui donner sa place dans une ETI",
+      "d": "2026-11-02",
+      "n": [
+        "Patch Tuesday",
+        "Security Affairs",
+        "Shell de Windows",
+        "Remote Desktop Gateway",
+        "Servers Plan"
+      ]
+    },
+    {
+      "t": "Ep.787 - PHP2Shell, Fragnesia - Spécial du dimanche 1er novembre 2026",
+      "d": "2026-11-01",
+      "n": [
+        "Selon Tenable",
+        "William Bowling"
+      ]
+    },
+    {
+      "t": "Ep.786 - Tails, JFrog, Adobe Commerce et Brotli - Flash info du mercredi 28 octobre 2026",
+      "d": "2026-10-28",
+      "n": [
+        "Adobe Commerce",
+        "Rapport Verizon",
+        "Magento Open Source",
+        "Google Brotli"
+      ]
+    },
+    {
+      "t": "Ep.785 - Plex Media Server, SiteGuard - Flash info du mardi 20 octobre 2026",
+      "d": "2026-10-20",
+      "n": [
+        "Plex Media Server",
+        "Hacker News",
+        "Zach Main",
+        "Secure Solutions"
+      ]
+    },
+    {
+      "t": "Ep.784 - CAPTCHA, Cisco Talos, Leboncoin et Vinted - Flash info du lundi 19 octobre 2026",
+      "d": "2026-10-19",
+      "n": [
+        "Cisco Talos",
+        "Oguzhan Salman",
+        "Kemal Bicakci",
+        "Bruce Schneier",
+        "Thorsten Rosendahl"
+      ]
+    },
+    {
+      "t": "Ep. Spécial du dimanche 18 octobre 2026 - Synthèse sur l'attaque des frigos en hyper (783)",
+      "d": "2026-10-18",
+      "n": [
+        "Nozomi Networks",
+        "Selon Censys",
+        "Internet Accessible Device",
+        "Modify Parameter",
+        "Selon Le Monde"
+      ]
+    },
+    {
+      "t": "Ep.782 - Huawei en entreprise, sécurité et géopolitique - Épisode spécial du samedi 17 octobre 2026",
+      "d": "2026-10-17",
+      "n": [
+        "Huawei Cyber Security",
+        "Evaluation Centre",
+        "Post Luxembourg"
+      ]
+    },
+    {
+      "t": "Ep.781 - Atlassian Data Center, TLS post-quantique - Flash info du vendredi 16 octobre 2026",
+      "d": "2026-10-16",
+      "n": [
+        "Atlassian Data Center",
+        "Jira Service Management",
+        "Jira Software",
+        "Fisheye Data Center"
+      ]
+    },
+    {
+      "t": "Ep.780 - PAN-OS, Cisco Secure Email Gateway - Flash info du jeudi 15 octobre 2026",
+      "d": "2026-10-15",
+      "n": [
+        "Cisco Secure Email Gateway",
+        "Palo Alto Networks",
+        "Prisma Access",
+        "File Reputation",
+        "Content Scanner Tools"
+      ]
+    },
+    {
+      "t": "Ep.779 - Patch Tuesday d'octobre 2026 du mardi 13 octobre 2026",
+      "d": "2026-10-13",
+      "n": [
+        "Patch Tuesday",
+        "Security Update Guide",
+        "Windows Server"
+      ]
+    },
+    {
+      "t": "Ep.778 - WatchGuard, VulcanRAT - Flash info du lundi 12 octobre 2026",
+      "d": "2026-10-12",
+      "n": [
+        "Simon Köck"
+      ]
+    },
+    {
+      "t": "Ep.776 - Qilin, Cray-1 - Flash info du samedi 10 octobre 2026",
+      "d": "2026-10-10",
+      "n": [
+        "Check Point",
+        "Die Linke",
+        "Museo de Historia"
+      ]
+    },
+    {
+      "t": "Ep.775 - Integrity Tech, Ceph, Mistral - Flash info du vendredi 9 octobre 2026",
+      "d": "2026-10-09",
+      "n": [
+        "Integrity Tech",
+        "Integrity Technology Group",
+        "Flax Typhoon",
+        "Ethereal Panda",
+        "Red Juliett"
+      ]
+    },
+    {
+      "t": "Ep.774 - GitHub Actions, MALFEX, CERT-FR - Flash info du jeudi 8 octobre 2026",
+      "d": "2026-10-08",
+      "n": [
+        "Black Lotus Labs"
+      ]
+    },
+    {
+      "t": "Ep.773 - Kaseya, Fortinet FortiGate - Flash info du mercredi 7 octobre 2026",
+      "d": "2026-10-07",
+      "n": [
+        "Change Healthcare",
+        "Crystal Valley",
+        "Secret Service"
+      ]
+    },
+    {
+      "t": "Ep.773 - Ubuntu 26.10, BTR Spectre v2, Atlassian Jira Confluence - Flash info du mardi 6 octobre 2026",
+      "d": "2026-10-06",
+      "n": [
+        "Atlassian Jira Confluence",
+        "Secure Boot",
+        "Red Hat",
+        "Intel Raptor Cove",
+        "Lion Cove"
+      ]
+    },
+    {
+      "t": "Ep.771 - Priorisation des vulnérabilités et stratégie de patch - Spécial du dimanche 4 octobre 2026",
+      "d": "2026-10-04",
+      "n": [
+        "Parallels Desktop"
+      ]
+    },
+    {
+      "t": "Ep.770 - OpenCTI, câbles sous-marins - Flash info du dimanche 4 octobre 2026",
+      "d": "2026-10-04",
+      "n": [
+        "Anton Chuvakin"
+      ]
+    }
+  ]
 }

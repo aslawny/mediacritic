@@ -63,25 +63,29 @@
   "derniere_activite": "2025-08-27",
   "frequence_jours": 14,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-05",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mostrecent",
+    "releve": "2026-12-08",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "Titoandyoyo",
+        "titre": "Un très bon travail d'éclaireur !",
+        "texte": "Le titre est une vraie promesse, et c'est peu dire qu'elle est parfaitement respectée. Ce podcast aurait pu être un nième podcast de marque ou d'autopromo, mais non.…"
+      },
+      {
+        "note": 5,
+        "auteur": "Pef w",
+        "titre": "Bravo !",
+        "texte": "Un podcast du niveau d’une émission de radio, et sur des livres, ça fait plaisir. Donner la parole aux médiathèques, aux libraires et aux auteurs, quelle bonne idée ! Grâce à votre podcast, mon smartphone me donne envie de lire, et ça c’est une belle prouesse !"
+      },
+      {
+        "note": 5,
+        "auteur": "AdelineAy",
+        "titre": "Un début alléchant",
+        "texte": "Un exercice a priori compliqué mais très bien maîtrisé, quelle belle idée d’avoir débuté avec Laure Adler et vivement le prochain format long! Et merci pour cette initiative."
+      }
     ]
   }
 }

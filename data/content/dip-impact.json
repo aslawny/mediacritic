@@ -29,30 +29,80 @@
     {
       "titre": "Les matches ATP à retenir de 2023, les joueurs à suivre en 2024 : la Der' de DiP Impact",
       "date": "2023-12-05",
+      "noms": [
+        "Jeu Set Maths",
+        "Novak Djokovic",
+        "Rafael Nadal",
+        "Arnaud Di Pasquale",
+        "Sébastien Petit",
+        "Camille Pin",
+        "Constance de Jeu Set Maths",
+        "Anne Boyer"
+      ],
       "audio": "https://sphinx.acast.com/p/acast/s/dip-impact/e/656f534f1ce7dc001275d0fa/media.mp3",
       "duree": 3322
     },
     {
       "titre": "Le succès de Jannik Sinner, de la Coupe Davis et les défis du Masters \"Next Gen\" au programme de Dip Impact",
       "date": "2023-11-28",
+      "noms": [
+        "Dip Impact",
+        "Coupe Davis",
+        "Jannik Sinner",
+        "Next Gen",
+        "Arthur Fils",
+        "Lucas Van Assche",
+        "Carlos Alcaraz",
+        "Holger Rune"
+      ],
       "audio": "https://sphinx.acast.com/p/acast/s/dip-impact/e/6565d677f7e6aa001257b41f/media.mp3",
       "duree": 2473
     },
     {
       "titre": "Paul-Henri Mathieu : \"Il y a encore de la place à prendre sur le circuit pour les Français\"",
       "date": "2023-11-20",
+      "noms": [
+        "Paul-Henri Mathieu",
+        "Coupe Davis",
+        "Jeux Olympiques de Paris",
+        "France de Coupe Davis",
+        "Arthur Fils",
+        "Lucas van Assche",
+        "Ugo Humbert",
+        "Novak Djokovic"
+      ],
       "audio": "https://sphinx.acast.com/p/acast/s/dip-impact/e/655bd22b6c95960012865fe3/media.mp3",
       "duree": 2269
     },
     {
       "titre": "Le tennis français à la fête, Djokovic et Swiatek au faîte de leur gloire : DiP Impact avec Alizé Lim",
       "date": "2023-11-14",
+      "noms": [
+        "Ugo Humbert",
+        "Adrian Mannarino",
+        "Jeu Set",
+        "L’œil de Dip",
+        "Iga Swiatek",
+        "Novak Djokovic",
+        "Arnaud Di Pasquale",
+        "Alizé Lim"
+      ],
       "audio": "https://sphinx.acast.com/p/acast/s/dip-impact/e/65536fa2633f520012bd7acc/media.mp3",
       "duree": 2938
     },
     {
       "titre": "L'implacable Djokovic, le déménagement du Rolex Paris Masters et l'absence de Ruud au Masters",
       "date": "2023-11-07",
+      "noms": [
+        "Novak Djokovic",
+        "Rolex Paris Masters",
+        "Grigor Dimitrov",
+        "Accor Arena",
+        "Oeil de Dip",
+        "Arnaud Di Pasquale",
+        "Maxime Battistella",
+        "Sébastien Petit"
+      ],
       "audio": "https://sphinx.acast.com/p/acast/s/dip-impact/e/654a3705ebb4400012ff832b/media.mp3",
       "duree": 2555
     }
@@ -84,5 +134,553 @@
         "texte": "Une belle découverte dont je ne me passe plus. Merci à toute l’équipe de passionnés! En revanche, la voix de DIP est à peine audible sans monter sensiblement le volume…"
       }
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Les matches ATP à retenir de 2023, les joueurs à suivre en 2024 : la Der' de DiP Impact",
+      "d": "2023-12-05",
+      "n": [
+        "Jeu Set Maths",
+        "Novak Djokovic",
+        "Rafael Nadal",
+        "Sébastien Petit",
+        "Camille Pin"
+      ]
+    },
+    {
+      "t": "Le succès de Jannik Sinner, de la Coupe Davis et les défis du Masters \"Next Gen\" au programme de Dip Impact",
+      "d": "2023-11-28",
+      "n": [
+        "Jannik Sinner",
+        "Coupe Davis",
+        "Next Gen",
+        "Dip Impact",
+        "Arthur Fils"
+      ]
+    },
+    {
+      "t": "Paul-Henri Mathieu : \"Il y a encore de la place à prendre sur le circuit pour les Français\"",
+      "d": "2023-11-20",
+      "n": [
+        "Paul-Henri Mathieu",
+        "Coupe Davis",
+        "Jeux Olympiques de Paris",
+        "France de Coupe Davis",
+        "Arthur Fils"
+      ]
+    },
+    {
+      "t": "Le tennis français à la fête, Djokovic et Swiatek au faîte de leur gloire : DiP Impact avec Alizé Lim",
+      "d": "2023-11-14",
+      "n": [
+        "Alizé Lim",
+        "Ugo Humbert",
+        "Adrian Mannarino",
+        "Jeu Set",
+        "L’œil de Dip"
+      ]
+    },
+    {
+      "t": "L'implacable Djokovic, le déménagement du Rolex Paris Masters et l'absence de Ruud au Masters",
+      "d": "2023-11-07",
+      "n": [
+        "L'implacable Djokovic",
+        "Rolex Paris Masters",
+        "Novak Djokovic",
+        "Grigor Dimitrov",
+        "Accor Arena"
+      ]
+    },
+    {
+      "t": "Le nouveau défi de Grosjean, la formidable longévité de Monfils et le sprint final pour le Masters dans Dip Im",
+      "d": "2023-10-24",
+      "n": [
+        "En Suède",
+        "Gaël Monfils",
+        "Arthur Fils",
+        "Alexander Bublik",
+        "Sébastien Grosjean"
+      ]
+    },
+    {
+      "t": "A Shanghaï, des surprises et des promesses, avec un Djokovic absent mais gagnant ? On fait le bilan",
+      "d": "2023-10-17",
+      "n": [
+        "Hubert Hurkacz",
+        "Andrei Rublev",
+        "Carlos Alcaraz",
+        "Maxime Battistella",
+        "Anne Boyer"
+      ]
+    },
+    {
+      "t": "L'embellie Humbert, l'inquiétude Tsitsipas et le drôle de calendrier ATP sur la tournée asiatique",
+      "d": "2023-10-10",
+      "n": [
+        "L'embellie Humbert",
+        "Ugo Humbert",
+        "Laurent Vergne",
+        "Maxime Battistella",
+        "Anne Boyer"
+      ]
+    },
+    {
+      "t": "Sinner impérial à Pékin, Mannarino et Atmane maîtres du temps en Asie",
+      "d": "2023-10-04",
+      "n": [
+        "Jannik Sinner",
+        "Daniil Medvedev",
+        "Adrian Mannarino",
+        "Jeu Set",
+        "Terence Atmane"
+      ]
+    },
+    {
+      "t": "\"Puissant, technique, impliqué et prometteur\" : Arthur Fils vu par son coach Laurent Raymond",
+      "d": "2023-09-26",
+      "n": [
+        "Arthur Fils",
+        "Laurent Raymond",
+        "Coupe Davis",
+        "Laver Cup",
+        "Team Europe"
+      ]
+    },
+    {
+      "t": "L'avenir de la Coupe Davis en question, le retour de la WTA en Chine et les galères de Lucas Pouille dans Dip ",
+      "d": "2023-09-19",
+      "n": [
+        "Coupe Davis",
+        "Lucas Pouille",
+        "Kosmos de Gérard Piqué",
+        "Peng Shuai",
+        "Bertrand Milliard"
+      ]
+    },
+    {
+      "t": "Djokovic champion ultime, Gauff championne attendue : DiP Impact débriefe l'US Open",
+      "d": "2023-09-12",
+      "n": [
+        "Coco Gauff",
+        "Novak Djokovic",
+        "Laurent Vergne",
+        "Maxime Battistella",
+        "Sébastien Petit"
+      ]
+    },
+    {
+      "t": "Alcaraz-Djokovic, des duels au sommet, Monfils le retour gagnant : l'US Open s'annonce bien !",
+      "d": "2023-08-22",
+      "n": [
+        "Novak Djokovic",
+        "Carlos Alcaraz",
+        "Cincinnati Un",
+        "Laurent Vergne",
+        "Anne Boyer"
+      ]
+    },
+    {
+      "t": "Alcaraz, Djokovic et les autres : débrief de la finale de Wimbledon",
+      "d": "2023-07-18",
+      "n": [
+        "Carlos Alcaraz",
+        "Novak Djokovic",
+        "Cyril Morin",
+        "Sébastien Petit"
+      ]
+    },
+    {
+      "t": "Couacs de l'organisation, favoris au rendez-vous et big 4 féminin : Wimbledon bat son plein",
+      "d": "2023-07-11",
+      "n": [
+        "Coupe Davis",
+        "Maxime Battistella",
+        "Anne Boyer"
+      ]
+    },
+    {
+      "t": "Les favoris pour Wimbledon, la malédiction de Halle et les Français ont la main verte",
+      "d": "2023-06-27",
+      "n": [
+        "Novak Djokovic",
+        "Carlos Alcaraz",
+        "Twitter Jeu",
+        "Maxime Battistella",
+        "Anne Boyer"
+      ]
+    },
+    {
+      "t": "Alcaraz herbo-compatible, Tiafoe dans le Top 10 et la 600e de Gasquet",
+      "d": "2023-06-20",
+      "n": [
+        "Frances Tiafoe",
+        "Jeu Set",
+        "Richard Gasquet",
+        "Laurent Vergne",
+        "Sébastien Petit"
+      ]
+    },
+    {
+      "t": "Tops/flops de Roland, pour ou contre les sessions de nuit à Paris ? et qui pour inquiéter Djokovic à Wimbledon",
+      "d": "2023-06-13",
+      "n": [
+        "Jeu Set",
+        "Bertrand Milliard",
+        "Maxime Battistella",
+        "Sébastien Petit"
+      ]
+    },
+    {
+      "t": "Novak Djokovic, monstre à 23 têtes",
+      "d": "2023-06-11",
+      "n": [
+        "Novak Djokovic",
+        "Casper Ruud",
+        "Grand Chelem",
+        "Bertrand Milliard",
+        "Sébastien Petit"
+      ]
+    },
+    {
+      "t": "Swiatek, déjà quatre titres du Grand Chelem, Djokovic en route pour la légende ?",
+      "d": "2023-06-10",
+      "n": [
+        "Grand Chelem",
+        "Iga Swiatek",
+        "Karolina Muchova",
+        "Bertrand Milliard",
+        "Twitter Jeu"
+      ]
+    },
+    {
+      "t": "Alcaraz rattrapé par l'émotion, Djokovic et Swiatek rattrapés par l'Histoire",
+      "d": "2023-06-09",
+      "n": [
+        "Novak Djokovic",
+        "Casper Ruud",
+        "Carlos Alcaraz",
+        "Alexander Zverev",
+        "Iga Swiatek"
+      ]
+    },
+    {
+      "t": "Muchova invitée surprise face à Swiatek, Alcaraz concurrent de feu face à Djokovic",
+      "d": "2023-06-08",
+      "n": [
+        "Karolina Muchova",
+        "Iga Swiatek",
+        "Jeu Set Maths",
+        "Bertrand Milliard",
+        "Maxime Battistella"
+      ]
+    },
+    {
+      "t": "Le phoenix Zverev, le tremblant Tsitsipas et l'implacable Swiatek",
+      "d": "2023-06-07",
+      "n": [
+        "Alexander Zverev",
+        "Tomas Martin Etcheverry",
+        "Stefanos Tsitsipas",
+        "Carlos Alcaraz",
+        "Jeu Set"
+      ]
+    },
+    {
+      "t": "Djokovic, la force de l'habitude, Sabalenka s'installe doucement et l'affiche Swiatek-Gauff",
+      "d": "2023-06-06",
+      "n": [
+        "Novak Djokovic",
+        "Karen Khachanov",
+        "Grand Chelem",
+        "Aryna Sabalenka",
+        "Elina Svitolina"
+      ]
+    },
+    {
+      "t": "Les 40 ans de Noah, les 19 de Gauff, les 4 heures de Rune",
+      "d": "2023-06-05",
+      "n": [
+        "Holger Rune",
+        "Casper Ruud",
+        "Jeu Set",
+        "Coco Gauff",
+        "Yannick Noah"
+      ]
+    },
+    {
+      "t": "Alcaraz insubmersible, Djokovic monstrueux, Svitolina la belle histoire",
+      "d": "2023-06-04",
+      "n": [
+        "Jeu Set Maths",
+        "Novak Djokovic",
+        "Elina Svitolina",
+        "Holger Rune",
+        "Francisco Cerundolo"
+      ]
+    },
+    {
+      "t": "Andreeva sortie avec les honneurs, Swiatek impitoyable et Alcaraz pour un premier vrai test",
+      "d": "2023-06-03",
+      "n": [
+        "Mirra Andreeva",
+        "Coco Gauff",
+        "Iga Swiatek",
+        "Xinyu Wang",
+        "Sloane Stephens"
+      ]
+    },
+    {
+      "t": "Djokovic révélé, Sabalenka libérée, Zverev attendu",
+      "d": "2023-06-02",
+      "n": [
+        "Davidovich Fokina",
+        "Jeu Set Maths",
+        "Aryna Sabalenka",
+        "Taylor Fritz",
+        "Alexander Zverev"
+      ]
+    },
+    {
+      "t": "Le choc Sinner, la sensation Andreeva et les routes tracées d'Alcaraz et Djokovic",
+      "d": "2023-06-01",
+      "n": [
+        "Jannik Sinner",
+        "Daniel Altmaier",
+        "Grand Chelem",
+        "Jeu Set Maths",
+        "Mirra Andreeva"
+      ]
+    },
+    {
+      "t": "Garcia, pourquoi ça coince ? Pouille, la fin de la belle histoire et l'affiche Monfils - Rune",
+      "d": "2023-05-31",
+      "n": [
+        "Caroline Garcia",
+        "Anna Blinkova",
+        "Lucas Pouille",
+        "Cameron Norrie",
+        "Stan Wawrinka"
+      ]
+    },
+    {
+      "t": "La surprise Medvedev, les jeunes tricolores encourageants et l'attente autour de l'affiche Pouille-Norrie",
+      "d": "2023-05-30",
+      "n": [
+        "Daniil Medvedev",
+        "Brésilien Thiago Seyboth Wild",
+        "Giovanni Mpetshi Perricard",
+        "Lucas Pouille",
+        "Cameron Norrie"
+      ]
+    },
+    {
+      "t": "Quelle suite pour Garcia ? La première de Fils et Monfils au scanner",
+      "d": "2023-05-29",
+      "n": [
+        "Caroline Garcia",
+        "Xiyu Wang",
+        "Arthur Fils",
+        "Alejandro Davidovich Fokina",
+        "Stan Wawrinka"
+      ]
+    },
+    {
+      "t": "Que peut espérer Fils ? Nos paris pour la quinzaine",
+      "d": "2023-05-28",
+      "n": [
+        "Stefanos Tsitsipas",
+        "Alizé Cornet",
+        "Arthur Fils",
+        "Alejandro Davidovich Fokina",
+        "Simonne Mathieu"
+      ]
+    },
+    {
+      "t": "Alcaraz et Swiatek favoris n°1 incontestables à Roland-Garros ? Humbert enfin libéré à Paris ?",
+      "d": "2023-05-23",
+      "n": [
+        "Internationaux de France",
+        "Rafael Nadal",
+        "Carlos Alcaraz",
+        "Iga Swiatek",
+        "Ugo Humbert"
+      ]
+    },
+    {
+      "t": "Alcaraz, une défaite inquiétante ? Les wild-cards de Roland-Garros décryptées et Garcia dans le dur",
+      "d": "2023-05-16",
+      "n": [
+        "Carlos Alcaraz",
+        "Benoit Paire",
+        "Hugo Gaston",
+        "Caroline Garcia",
+        "Roland Garros"
+      ]
+    },
+    {
+      "t": "Alcaraz seul sur terre, Swiatek plus seule au monde, Murray immortel",
+      "d": "2023-05-09",
+      "n": [
+        "Carlos Alcaraz",
+        "Aryna Sabalenka",
+        "Caja Magica",
+        "Jeu Set Maths",
+        "Andy Murray"
+      ]
+    },
+    {
+      "t": "Dominic Thiem de retour, la fin des juges de lignes et l'interrogation Felix Auger-Aliassime",
+      "d": "2023-05-02",
+      "n": [
+        "Dominic Thiem",
+        "Felix Auger-Aliassime",
+        "Dip Impact",
+        "Justine Hénin",
+        "Bertrand Milliard"
+      ]
+    },
+    {
+      "t": "Alcaraz impressionne, Djokovic inquiète, Swiatek invincible",
+      "d": "2023-04-25",
+      "n": [
+        "Carlos Alcaraz",
+        "Service Volée",
+        "Maxime Battistella",
+        "Holger Rune",
+        "Novak Djokovic"
+      ]
+    },
+    {
+      "t": "La next gen au pouvoir, Nadal inquiète, Van Assche régale",
+      "d": "2023-04-18",
+      "n": [
+        "Dip Impact",
+        "Camille Pin",
+        "Youtube Service",
+        "Laurent Vergne",
+        "Monte Carlo"
+      ]
+    },
+    {
+      "t": "Djokovic, un retour en question, quel bilan pour les Bleus en 2023 ?",
+      "d": "2023-04-12",
+      "n": [
+        "Novak Djokovic",
+        "Ivan Gakhov",
+        "Laurent Vergne",
+        "Maxime Batistella",
+        "Alexandre Muller"
+      ]
+    },
+    {
+      "t": "Nadal et Alcaraz forfaits à Monte Carlo, Medvedev en patron, grande première pour Luca Van Assche",
+      "d": "2023-04-04",
+      "n": [
+        "Monte Carlo",
+        "Luca Van Assche",
+        "Rafael Nadal",
+        "Carlos Alcaraz",
+        "Dip Impact"
+      ]
+    },
+    {
+      "t": "Frances Tiafoe lance un débat, Lucas Pouille se livre et Caroline Garcia interroge",
+      "d": "2023-03-28",
+      "n": [
+        "Frances Tiafoe",
+        "Lucas Pouille",
+        "Caroline Garcia",
+        "Dip Impact",
+        "Bertrand Milliard"
+      ]
+    },
+    {
+      "t": "Alcaraz irrésistible, Rune irrévérencieux, Big 3 féminin irrépressible : DiP Impact débriefe Indian Wells",
+      "d": "2023-03-21",
+      "n": [
+        "Indian Wells",
+        "Carlos Alcaraz",
+        "Elena Rybakina",
+        "Daniil Medvedev",
+        "Aryna Sabalenka"
+      ]
+    },
+    {
+      "t": "Medvedev exagère-t-il ? Jusqu'où ira Alcaraz ? Quels objectifs pour Monfils ?",
+      "d": "2023-03-14",
+      "n": [
+        "Indian Wells",
+        "Daniil Medvedev",
+        "Gaël Monfils",
+        "Carlos Alcaraz",
+        "Jeu Set Maths"
+      ]
+    },
+    {
+      "t": "Djokovic grand absent, Medvedev de retour au top et Garcia en confiance : cap sur Indian Wells !",
+      "d": "2023-03-07",
+      "n": [
+        "Indian Wells",
+        "Novak Djokovic",
+        "Oeil de Dip",
+        "Daniil Medvedev",
+        "Jeu Set"
+      ]
+    },
+    {
+      "t": "Faut-il vraiment s'inquiéter pour Djokovic et Alcaraz ?",
+      "d": "2023-02-28",
+      "n": [
+        "Novak Djokovic",
+        "Carlos Alcaraz",
+        "Buenos Aires",
+        "Jeu Set Maths",
+        "Bertrand Milliard"
+      ]
+    },
+    {
+      "t": "Medvedev et Alcaraz se rebellent, Djokovic se dresse devant Graf",
+      "d": "2023-02-21",
+      "n": [
+        "Daniil Medvedev",
+        "Carlos Alcaraz",
+        "Buenos Aires",
+        "Novak Djokovic",
+        "Steffi Graf"
+      ]
+    },
+    {
+      "t": "Doit-on s'enflammer pour Arthur Fils ? Et s'enthousiasmer pour Carlos Alcaraz ?",
+      "d": "2023-02-14",
+      "n": [
+        "Arthur Fils",
+        "Carlos Alcaraz",
+        "Caroline Garcia",
+        "Luca van Assche",
+        "Richard Gasquet"
+      ]
+    },
+    {
+      "t": "Nouvelle formule pour la Coupe Davis ? Nouveau vainqueur en Grand Chelem en 2023 ? DiP Impact fait le point su",
+      "d": "2023-02-07",
+      "n": [
+        "Coupe Davis",
+        "Grand Chelem",
+        "Kosmos Tennis",
+        "Fédération Internationale de Tennis",
+        "Novak Djokovic"
+      ]
+    },
+    {
+      "t": "Le monstre Djokovic, la bulle d'air Sabalenka : DiP Impact débriefe l'Open d'Australie",
+      "d": "2023-01-31",
+      "n": [
+        "Laurent Vergne",
+        "Bertrand Milliard",
+        "Sébastien Petit",
+        "Novak Djokovic",
+        "Aryna Sabalenka"
+      ]
+    }
+  ]
 }

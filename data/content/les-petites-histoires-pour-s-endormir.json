@@ -61,25 +61,29 @@
   "derniere_activite": "2025-11-30",
   "frequence_jours": 27,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-05",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mosthelpful",
+    "releve": "2026-12-08",
+    "extraits": [
+      {
+        "note": 4,
+        "auteur": "Prosacsopicsàe",
+        "titre": "Lolo",
+        "texte": "Bonjour à toutes et à tous comment ça va la voix n’est pas réelle ça me dérange un peu parce que ma fille n’arrive pas à s’endormir mais en vrai ça va l’histoire est bien c’est juste la voix j’aimerais que vous la changiez je n’ai pas d’autres critiques, j’espère que vous continu…"
+      },
+      {
+        "note": 1,
+        "auteur": "Ju_ju_de",
+        "titre": "👎",
+        "texte": "C’est nul on dirait la voie de Siri. Aucune ponctuation. Je ne recommande pas du tout"
+      },
+      {
+        "note": 4,
+        "auteur": "j es Turgeon te g",
+        "titre": "C’est dommage",
+        "texte": "C’est dommage que la voix n’évoque aucune émotion il faudrez la changer mais sinon l’es histoire sont bien 👍🏻 continuez mais svp arrêterez de mettre la voix robotisée on ne peut pas s’endormir avec cette voix remplacer la avec une voix plus douce qui évoque des émotions c’est dom…"
+      }
     ]
   }
 }

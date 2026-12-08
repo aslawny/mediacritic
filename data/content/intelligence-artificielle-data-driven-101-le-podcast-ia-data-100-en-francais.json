@@ -30,30 +30,54 @@
     {
       "titre": "Des tableaux aux insights : l’IA qui comprend vos données - Alexandre Pasquiou @NeuralkAI #92",
       "date": "2025-07-21",
+      "noms": [
+        "Alexandre Pasquiou"
+      ],
       "audio": "https://dts.podtrac.com/redirect.mp3/audio.ausha.co/WxJqZhZQj0vd.mp3?t=1752847731",
       "duree": 3002
     },
     {
       "titre": "Comment l’IA peut (vraiment) améliorer notre quotidien - Hamza Lamrani Directeur Coaching @MisterIA - #91",
       "date": "2025-07-14",
+      "noms": [
+        "Hamza Lamrani Speaker",
+        "Coaching Dirigeant",
+        "Data Driven"
+      ],
       "audio": "https://dts.podtrac.com/redirect.mp3/audio.ausha.co/PAkqmiGRKDjL.mp3?t=1752241561",
       "duree": 2234
     },
     {
       "titre": "Créer autrement : l’art au temps des données ( Julie Corver CEO @Artpoint)",
       "date": "2025-06-30",
+      "noms": [
+        "Julie Corver",
+        "Data Driven",
+        "Marc Sanselme"
+      ],
       "audio": "https://dts.podtrac.com/redirect.mp3/audio.ausha.co/je0n6h4gDdJm.mp3?t=1751049725",
       "duree": 2476
     },
     {
       "titre": "Faut-il sortir du cloud ? Réflexions sur la souveraineté numérique - Laurent Delaisse Directeur Tech & Sales L",
       "date": "2025-06-24",
+      "noms": [
+        "Laurent Delaisse",
+        "Hitachi Vantara",
+        "Laurent Delaisse Directeur Tech",
+        "Sales Lead",
+        "Data Driven"
+      ],
       "audio": "https://dts.podtrac.com/redirect.mp3/audio.ausha.co/3PwmvhRzvlpK.mp3?t=1750671621",
       "duree": 2713
     },
     {
       "titre": "Pourquoi l’observabilité est la nouvelle clé du pilotage business - (Stéphane Estevez consultant en observabil",
       "date": "2025-04-07",
+      "noms": [
+        "Stéphane Estevez",
+        "Data Driven"
+      ],
       "audio": "https://dts.podtrac.com/redirect.mp3/audio.ausha.co/qrAx6tJm6kkW.mp3?t=1744464331",
       "duree": 2574
     }
@@ -85,5 +109,496 @@
         "texte": "J’ai beaucoup aimé le dernier épisode « Ritavan, expert en data et auteur du livre Data Impact est l’invité de l’épisode 86 du podcast Data Driven 101 ».…"
       }
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Des tableaux aux insights : l’IA qui comprend vos données - Alexandre Pasquiou @NeuralkAI #92",
+      "d": "2025-07-21",
+      "n": [
+        "Alexandre Pasquiou"
+      ]
+    },
+    {
+      "t": "Comment l’IA peut (vraiment) améliorer notre quotidien - Hamza Lamrani Directeur Coaching @MisterIA - #91",
+      "d": "2025-07-14",
+      "n": [
+        "Hamza Lamrani Directeur Coaching",
+        "Hamza Lamrani Speaker",
+        "Coaching Dirigeant"
+      ]
+    },
+    {
+      "t": "Créer autrement : l’art au temps des données ( Julie Corver CEO @Artpoint)",
+      "d": "2025-06-30",
+      "n": [
+        "Julie Corver",
+        "Marc Sanselme"
+      ]
+    },
+    {
+      "t": "Faut-il sortir du cloud ? Réflexions sur la souveraineté numérique - Laurent Delaisse Directeur Tech & Sales L",
+      "d": "2025-06-24",
+      "n": [
+        "Laurent Delaisse Directeur Tech",
+        "Laurent Delaisse",
+        "Hitachi Vantara",
+        "Sales Lead"
+      ]
+    },
+    {
+      "t": "Pourquoi l’observabilité est la nouvelle clé du pilotage business - (Stéphane Estevez consultant en observabil",
+      "d": "2025-04-07",
+      "n": [
+        "Stéphane Estevez"
+      ]
+    },
+    {
+      "t": "Construire une IA sur mesure avec AI Tailor - Marc Sanselme CEO @ Scopeo #87",
+      "d": "2025-03-23",
+      "n": [
+        "Marc Sanselme"
+      ]
+    },
+    {
+      "t": "Réussir sa Stratégie Data : Les Clés d’un Succès Durable - Ritavan #86",
+      "d": "2025-03-17",
+      "n": [
+        "Stratégie Data",
+        "Succès Durable",
+        "Data Impact"
+      ]
+    },
+    {
+      "t": "L’éthique face à l’IA : Comment rester humain à l’ère du numérique ? - Mathieu Guillermin enseignant-chercheur",
+      "d": "2025-03-03",
+      "n": [
+        "Mathieu Guillermin",
+        "Université Catholique de Lyon",
+        "Matthieu Guillermin"
+      ]
+    },
+    {
+      "t": "Comment La Centrale transforme la data en moteur de croissance ? - Thomas Berger CTO @LaCentrale) #84",
+      "d": "2025-02-24",
+      "n": [
+        "Thomas Berger",
+        "L’histoire de La Centrale",
+        "Machine Learning"
+      ]
+    },
+    {
+      "t": "Quand la data sauve des vies : le rôle de Klineo dans l’accès aux essais cliniques - Nicolas Drizard CoFounder",
+      "d": "2025-02-17",
+      "n": [
+        "Nicolas Drizard"
+      ]
+    },
+    {
+      "t": "IA & gestion financière : Menace ou Opportunité pour les métiers comptables ? Nicolas Mellin Directeur Innovat",
+      "d": "2025-02-10",
+      "n": [
+        "Nicolas Mellin Directeur Innovat",
+        "Nicolas Mellin"
+      ]
+    },
+    {
+      "t": "Du fantasme dystopique à l’outil d’aide à la création : quelle place a l’IA dans la création littéraire ? Betr",
+      "d": "2025-02-03",
+      "n": [
+        "Bertrand Misonne",
+        "Nouveau Michel"
+      ]
+    },
+    {
+      "t": "Optimiser le management et la performance RH grâce à l'IA - Romain Galabert (CEO @Candiquest) #80",
+      "d": "2025-01-20",
+      "n": [
+        "Romain Galabert"
+      ]
+    },
+    {
+      "t": "L'IA et le cloud : Comment AWS révolutionne l'innovation en entreprise ( Stephan Hadinger directeur des techno",
+      "d": "2025-01-13",
+      "n": [
+        "Stephan Hadinger",
+        "Amazon Bedrock",
+        "Fox Intelligence",
+        "Graphics Processing Unit",
+        "Cloud Computing"
+      ]
+    },
+    {
+      "t": "Révolutionner le sport en entreprise avec l'intelligence artificielle - Grégoire Véron (directeur AI @eGym, co",
+      "d": "2025-01-06",
+      "n": [
+        "Grégoire Véron",
+        "Retrieval-Augmented Generation",
+        "Fine Tuning"
+      ]
+    },
+    {
+      "t": "L’IA au service de la transformation numérique - Michaël Deheneffe (VP Data AI @OrangeBusiness) #77",
+      "d": "2024-12-16",
+      "n": [
+        "Michaël Deheneffe",
+        "Orange Business",
+        "Cloud Computing",
+        "Fabrice Bonnifet",
+        "Directeur du Développement Durable"
+      ]
+    },
+    {
+      "t": "Agents conversationnels IA au service des ventes complexes - Louis Poirier (Cofounder & CTO @Kleio) #76",
+      "d": "2024-12-09",
+      "n": [
+        "Louis Poirier",
+        "Knowledge Graph",
+        "Retrieval-Augmented Generation",
+        "Inbound Lead",
+        "Small Language Model"
+      ]
+    },
+    {
+      "t": "Innovation & Mobilité : L’IA au service du train - Johan Maussion (Directeur Performance Business & Webanalyti",
+      "d": "2024-12-02",
+      "n": [
+        "Johan Maussion",
+        "Directeur Performance Business",
+        "Performance Business",
+        "Règlement Général",
+        "Protection des Données"
+      ]
+    },
+    {
+      "t": "IA et Éducation : Comment Nolej Révolutionne les Contenus Pédagogique - Nejma Belkhdim (CEO @Nolej) #74",
+      "d": "2024-11-25",
+      "n": [
+        "Nolej Révolutionne",
+        "Contenus Pédagogique",
+        "Nejma Belkhdim",
+        "Single Source",
+        "Natural Language Processing"
+      ]
+    },
+    {
+      "t": "Finance et Durabilité : Explorer l’Impact des Données ESG - Grégoire Hug ( CEO @ Weefin) # 73",
+      "d": "2024-11-18",
+      "n": [
+        "Impact des Données",
+        "Grégoire Hug",
+        "Single Source"
+      ]
+    },
+    {
+      "t": "Business Process Automation : Transformer les Processus Métiers - Emmanuelle Ertel (DG Innovation & Trust @Tes",
+      "d": "2024-11-10",
+      "n": [
+        "Business Process Automation",
+        "Processus Métiers",
+        "Emmanuelle Ertel",
+        "Directeur Générale Innovation",
+        "Business Process Outsourcing"
+      ]
+    },
+    {
+      "t": "Marketing Digital & IA : L'IA au service de la photographie produit - Gaëtan Rougevin-Baville CEO @Meero #71",
+      "d": "2024-11-03",
+      "n": [
+        "Marketing Digital",
+        "Gaëtan Rougevin-Baville",
+        "Computer Vision",
+        "Intelligence Artificielle",
+        "Jonas Botbol"
+      ]
+    },
+    {
+      "t": "Scikit-Learn : Titan du Machine Learning, Champion de l’open source - Gaël Varoquaux (Co Founder @SickitLearn ",
+      "d": "2024-10-20",
+      "n": [
+        "Titan du Machine Learning",
+        "Gaël Varoquaux",
+        "Co Founder",
+        "Sickit Learn"
+      ]
+    },
+    {
+      "t": "IA & Évaluation du risque : Financement des PME - Dany Srage (Data Scientist @DeFacto) #69",
+      "d": "2024-10-13",
+      "n": [
+        "Dany Srage",
+        "Data Scientist",
+        "Open Banking",
+        "Data Drift"
+      ]
+    },
+    {
+      "t": "CallBot : Des robots qui répondent au téléphone - Thomas Guenoux (CEO @YeldaAI) #68",
+      "d": "2024-10-06",
+      "n": [
+        "Thomas Guenoux",
+        "Natural Language Processing",
+        "Application Programming Interface",
+        "Large Language Model"
+      ]
+    },
+    {
+      "t": "IA, controverse & démocratie : Mobilisation citoyenne massive - David Mas (Chief AI Officer @Make.org) #67",
+      "d": "2024-09-29",
+      "n": [
+        "David Mas",
+        "Natural Language Processing",
+        "Retrieval-Augmented Generation"
+      ]
+    },
+    {
+      "t": "Art & Intelligence Artificielle : Processus créatif et recommandation - Jonas Botbol (CTO CoFondateur @YourArt",
+      "d": "2024-09-22",
+      "n": [
+        "Intelligence Artificielle",
+        "Jonas Botbol"
+      ]
+    },
+    {
+      "t": "Reinforcement Learning : un large champ d’applications industrielles - Thomas Lecat (Staff Research Engineer @",
+      "d": "2024-07-07",
+      "n": [
+        "Reinforcement Learning",
+        "Thomas Lecat",
+        "Staff Research Engineer",
+        "Deep Reinforcement Learning",
+        "Evolutionary Algorithms"
+      ]
+    },
+    {
+      "t": "Quantifier l'impact carbone grâce à l'IA - Anatole Parre (CTO @ SustainEcho) - #64",
+      "d": "2024-06-30",
+      "n": [
+        "Anatole Parre"
+      ]
+    },
+    {
+      "t": "Chatbot IA chez Schneider Electric : RAG et Finance - Sébastien Durand (Audit financier @ Schneider electric) ",
+      "d": "2024-06-22",
+      "n": [
+        "Schneider Electric",
+        "Sébastien Durand",
+        "Finance Assistant Chatbot",
+        "Digital Finance Awards",
+        "International Financial Reporting Standards"
+      ]
+    },
+    {
+      "t": "La culture de l'expérimentation : Data Analytics et VTC - Alexandre Saillard (Data scientist @ Lyft) - #62",
+      "d": "2024-06-17",
+      "n": [
+        "Data Analytics",
+        "Alexandre Saillard",
+        "Data Scientist",
+        "Product Manager",
+        "Machine Learning"
+      ]
+    },
+    {
+      "t": "Finetuner des Large Language Models - Pierre-Carl Langlais (CTO et cofondateur @ Pleias) - #61",
+      "d": "2024-06-09",
+      "n": [
+        "Finetuner des Large Language Models",
+        "Pierre-Carl Langlais",
+        "Retrieval-Augmented Generation",
+        "Projet Albert",
+        "Samuel Humeau"
+      ]
+    },
+    {
+      "t": "La Data et l’IA au service du bien commun - Ronan Sy (responsable projet @ Data for Good) - #60",
+      "d": "2024-06-02",
+      "n": [
+        "Ronan Sy",
+        "Carbon Bombs",
+        "Identification Automatique",
+        "Léa Caen",
+        "Marie Ramon-Daré"
+      ]
+    },
+    {
+      "t": "IA dans la consultation médicale - Samuel Humeau (Lead Machine Learning @ Nabla) - #59",
+      "d": "2024-05-26",
+      "n": [
+        "Samuel Humeau",
+        "Lead Machine Learning",
+        "Retrieval Augmented Generation",
+        "Jean-Emmanuel Bibault",
+        "Christophe Lanternier"
+      ]
+    },
+    {
+      "t": "État des lieux, inspections, immobillier : la place de l’IA - Sylvain Duchêne (co-fondateur & CTO @ Check & Vi",
+      "d": "2024-05-19",
+      "n": [
+        "Sylvain Duchêne",
+        "Hugo Borensztein",
+        "Alexandre Hannebelle",
+        "Marc de Beaucorps",
+        "Intelligence Artificielle"
+      ]
+    },
+    {
+      "t": "Faire pénétrer l’IA dans un grand groupe - Bruno Daunay (AI lead @ Leonard) #57",
+      "d": "2024-05-05",
+      "n": [
+        "Bruno Daunay",
+        "Intelligence Artificielle",
+        "Quentin Dubois",
+        "Marie Ramon-Daré",
+        "L’open Data"
+      ]
+    },
+    {
+      "t": "IA et Fraude documentaire - Marc de Beaucorps (CEO@ Finovox) - #56",
+      "d": "2024-04-28",
+      "n": [
+        "Marc de Beaucorps",
+        "Computer Vision",
+        "Renaud Allioux",
+        "Kili Technology",
+        "Valentin Geffrier"
+      ]
+    },
+    {
+      "t": "Netflix, Lyft et 360 Learning : Machine Learning et LLM - Marie Douriez (Machine learning engineer @ 360 learn",
+      "d": "2024-04-21",
+      "n": [
+        "Machine Learning",
+        "Marie Douriez",
+        "Laurent Jolie",
+        "Laetitia Jumel"
+      ]
+    },
+    {
+      "t": "3D et marketing: révolutionner le visuel des marques - Hugo Borensztein (cofondateur @ OMI) #54",
+      "d": "2024-04-14",
+      "n": [
+        "Hugo Borensztein",
+        "Renaud Allioux"
+      ]
+    },
+    {
+      "t": "IA médicale : Cancérologie et consultation - Jean-Emmanuel Bibault (Chercheur en IA appliquée à la médecine @ ",
+      "d": "2024-03-24",
+      "n": [
+        "Jean-Emmanuel Bibault",
+        "Université Paris-Cité"
+      ]
+    },
+    {
+      "t": "Météo, océan et climat : prédire et modéliser grâce à l’intelligence artificielle - Louis Thiry (chercheur @ I",
+      "d": "2024-03-17",
+      "n": [
+        "Louis Thiry",
+        "Renaud Allioux",
+        "Nataniel Ruiz",
+        "Research Scientist",
+        "Google Search"
+      ]
+    },
+    {
+      "t": "Qualité de l’IA, qualité de la data - Jean-Marie John Matthew (Cofondateur @ Giskard) #51",
+      "d": "2024-03-10",
+      "n": [
+        "Jean-Marie John Matthew",
+        "Cofondateur de Giskard",
+        "Large Language Models",
+        "Guillaume Lample",
+        "Chief Scientist"
+      ]
+    },
+    {
+      "t": "RSE, Data et greenwashing - Léa Caen (cofondatrice @ Kiosk) #50",
+      "d": "2024-03-03",
+      "n": [
+        "Léa Caen",
+        "Corporate Sustainability Reporting Directive",
+        "Fabrice Bonnifet",
+        "Directeur du Développement Durable",
+        "Alexandre Haag"
+      ]
+    },
+    {
+      "t": "Best of - Opinions 3",
+      "d": "2024-02-28",
+      "n": [
+        "David El Kaim",
+        "Bright Data Paul Maher",
+        "Iktos Hugo Lime",
+        "Matera Arthur André",
+        "Research Scientist"
+      ]
+    },
+    {
+      "t": "Best of - Anecdotes 3",
+      "d": "2024-02-25",
+      "n": [
+        "Victor Cluzel",
+        "Kili Technology Hamza Tajmouati",
+        "Iktos David El Kaim",
+        "Sales Director",
+        "Fondateur de Data"
+      ]
+    },
+    {
+      "t": "Best of - Opinions 2",
+      "d": "2024-02-21",
+      "n": [
+        "Charles Sutton",
+        "Data Scientest Nicolas Marchais",
+        "Spendesk Victor Azria",
+        "Victor Cluzel",
+        "Coralie Betbeder-Déchelette"
+      ]
+    },
+    {
+      "t": "Best of - Anecdotes 2",
+      "d": "2024-02-18",
+      "n": [
+        "Arnaud Delaunay Head",
+        "Farmwise Edouard Neuville",
+        "Albert School Jeremy Cheradame",
+        "France de Rugby Alexandre Miny",
+        "Vincent Otto"
+      ]
+    },
+    {
+      "t": "#49 Eloi Morlaàs (Software Engineer @ WhatsApp) : Messagerie, flux de données et chiffrement",
+      "d": "2024-02-11",
+      "n": [
+        "Eloi Morlaàs",
+        "Software Engineer",
+        "Data Center",
+        "Valentin Geffrier",
+        "Senior Data Scientist"
+      ]
+    },
+    {
+      "t": "#48 Antoine Buat (Dirigeant @ Digdash) : Business Intelligence, l’UX et la souveraineté",
+      "d": "2024-02-04",
+      "n": [
+        "Antoine Buat",
+        "Business Intelligence",
+        "Cloud Act",
+        "Data Exploration",
+        "Vector Database"
+      ]
+    },
+    {
+      "t": "#47 Renaud Allioux (cofondateur @ Preligens) : IA et l’imagerie satellite au service du renseignement",
+      "d": "2024-01-29",
+      "n": [
+        "Renaud Allioux",
+        "Pen Test",
+        "Segment Anything",
+        "Guillaume Lample",
+        "Chief Scientist"
+      ]
+    }
+  ]
 }

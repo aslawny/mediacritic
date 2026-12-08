@@ -29,18 +29,39 @@
     {
       "titre": "Docker, le dernier rempart avant les IA barbares",
       "date": "2026-11-01",
+      "noms": [
+        "Electro Monkeys",
+        "Guillaume Lours",
+        "Docker Compose",
+        "Philippe Charrière",
+        "Docker Sandbox",
+        "Claude Desktop",
+        "Compose Bridge"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/213a9041-09e9-46df-aa46-35ec6d38cf22.mp3?_=1793551030",
       "duree": 3999
     },
     {
       "titre": "Kestra, le petit dernier mais pas moins le plus prometteur des orchestrateurs",
       "date": "2024-03-27",
+      "noms": [
+        "Loic Mathieu"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/418092a3-b817-421a-a7d3-ead95217ff2f.mp3?_=1711570087",
       "duree": 3352
     },
     {
       "titre": "Cloud native security & Kubernetes",
       "date": "2023-10-13",
+      "noms": [
+        "Cloud Native",
+        "Imad Bensisaid",
+        "Maxime Coquerel",
+        "Mathieu Benoit",
+        "Cloud Lien",
+        "Vincent Ledan",
+        "Cloud Native Security"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/be5f8d36-2df5-493f-a7dd-831db0f014ff.mp3?_=1697215529",
       "duree": 3653
     },
@@ -53,6 +74,10 @@
     {
       "titre": "WebAssembly avec Philippe Charrière",
       "date": "2023-05-29",
+      "noms": [
+        "Philippe Charrière",
+        "Senior Customer Success Engineer"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/9ea3aa93-f4aa-4142-8ee3-3b703082fde4.mp3?_=1685536701",
       "duree": 4184
     }
@@ -84,5 +109,443 @@
         "texte": "Je recommande. Belle qualité de réalisation. Les interventions sont variées et sympa. On a parfois envie de plus d’interventions/de questions pour cadrer les invités mais globalement c est très bon"
       }
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Docker, le dernier rempart avant les IA barbares",
+      "d": "2026-11-01",
+      "n": [
+        "Electro Monkeys",
+        "Guillaume Lours",
+        "Docker Compose",
+        "Philippe Charrière",
+        "Docker Sandbox"
+      ]
+    },
+    {
+      "t": "Kestra, le petit dernier mais pas moins le plus prometteur des orchestrateurs",
+      "d": "2024-03-27",
+      "n": [
+        "Loic Mathieu"
+      ]
+    },
+    {
+      "t": "Cloud native security & Kubernetes",
+      "d": "2023-10-13",
+      "n": [
+        "Cloud Native",
+        "Imad Bensisaid",
+        "Maxime Coquerel",
+        "Mathieu Benoit",
+        "Cloud Lien"
+      ]
+    },
+    {
+      "t": "WebAssembly avec Philippe Charrière",
+      "d": "2023-05-29",
+      "n": [
+        "Philippe Charrière",
+        "Senior Customer Success Engineer"
+      ]
+    },
+    {
+      "t": "R2DEVOPS - Make your GitLab CI/CD simple and reusable",
+      "d": "2023-05-20",
+      "n": [
+        "Thomas Boni"
+      ]
+    },
+    {
+      "t": "Fairphone, un téléphone éthique",
+      "d": "2023-03-14",
+      "n": [
+        "Aujourd’hui Nous",
+        "Agnès Crepet",
+        "Ninja Squad",
+        "Java Championne",
+        "Aurore Stéphan"
+      ]
+    },
+    {
+      "t": "Team Topologies",
+      "d": "2023-02-21",
+      "n": [
+        "Team Topologies",
+        "Julien Topçu"
+      ]
+    },
+    {
+      "t": "Nouveautés Google Cloud Platform",
+      "d": "2023-01-17",
+      "n": [
+        "Nouveautés Google Cloud Platform",
+        "Alexis Moussine-Pouchkine",
+        "Google Cloud"
+      ]
+    },
+    {
+      "t": "Data Oriented Programming",
+      "d": "2022-11-22",
+      "n": [
+        "Data Oriented Programming",
+        "Yehonathan Sharvit",
+        "Data-Oriented Programming",
+        "L'article de Brian Goetz",
+        "Data-Oriented Programing"
+      ]
+    },
+    {
+      "t": "Mutiny, la librairie Java reactive et event-driven pour les mortel.le.s",
+      "d": "2022-10-18",
+      "n": [
+        "Clément Escoffier",
+        "Julien Ponge",
+        "Principal Software Engineer",
+        "Red Hat"
+      ]
+    },
+    {
+      "t": "Calico avec Stephane Reytan",
+      "d": "2022-09-13",
+      "n": [
+        "Stephane Reytan",
+        "Container Network Interface",
+        "Cloud Providers",
+        "Stéphane Reytan",
+        "Blue Trusty"
+      ]
+    },
+    {
+      "t": "SEO avec Jean-Marc Courtiade",
+      "d": "2022-07-19",
+      "n": [
+        "Jean-Marc Courtiade",
+        "Search Engine Optimization"
+      ]
+    },
+    {
+      "t": "Cilium, plus qu'un CNI Kubernetes grace a eBPF avec Robin Hahling et Raphael Pinson",
+      "d": "2022-05-24",
+      "n": [
+        "Robin Hahling",
+        "Raphael Pinson",
+        "Container Network Interface",
+        "Service Mesh",
+        "Software Engineer"
+      ]
+    },
+    {
+      "t": "La donnée en pratique avec Aurélien Allienne",
+      "d": "2022-03-01",
+      "n": [
+        "Aurélien Allienne"
+      ]
+    },
+    {
+      "t": "Kaisen Linux avec Kevin Chevreuil",
+      "d": "2022-02-22",
+      "n": [
+        "Kaisen Linux",
+        "Kevin Chevreuil"
+      ]
+    },
+    {
+      "t": "Brigad, de CTO à CPO avec Jean Lebrument",
+      "d": "2022-02-15",
+      "n": [
+        "Jean Lebrument"
+      ]
+    },
+    {
+      "t": "Rétro gaming avec David Hecq",
+      "d": "2022-02-08",
+      "n": [
+        "David Hecq",
+        "Raspberry Pi",
+        "Youtube Gunhed",
+        "Chroniques de Gunhed",
+        "Multi System"
+      ]
+    },
+    {
+      "t": "Gatling pour vos tests de charge avec Stéphane Landelle",
+      "d": "2022-02-01",
+      "n": [
+        "Stéphane Landelle"
+      ]
+    },
+    {
+      "t": "Froggit : un SaaS Git souverain avec Christophe Chaudier",
+      "d": "2022-01-25",
+      "n": [
+        "Christophe Chaudier",
+        "Linkedin de Christophe",
+        "L'article de Shahin Sorkh"
+      ]
+    },
+    {
+      "t": "Field engineer avec David Blaskow",
+      "d": "2022-01-18",
+      "n": [
+        "David Blaskow"
+      ]
+    },
+    {
+      "t": "Sécurité des conteneurs dans VMware",
+      "d": "2022-01-11",
+      "n": [
+        "Tuan Nguyen",
+        "Stéphane List",
+        "Container Networking",
+        "Deepdive Antrea",
+        "Carbon Black"
+      ]
+    },
+    {
+      "t": "Trouvez le job qui correspond à votre style de vie avec Paul Gratian",
+      "d": "2022-01-04",
+      "n": [
+        "Paul Gratian",
+        "Little Team"
+      ]
+    },
+    {
+      "t": "Vers un code durable avec Jérémie Drouet",
+      "d": "2021-12-14",
+      "n": [
+        "Jérémie Drouet",
+        "Remote Senior Software Engineer"
+      ]
+    },
+    {
+      "t": "Scaleway avec Gaspard Plantrou",
+      "d": "2021-12-07",
+      "n": [
+        "Gaspard Plantrou"
+      ]
+    },
+    {
+      "t": "IT et impact environnemental avec Benoît Petit",
+      "d": "2021-11-30",
+      "n": [
+        "Benoît Petit"
+      ]
+    },
+    {
+      "t": "La success story de Traefik Labs avec Emile Vauge",
+      "d": "2021-11-23",
+      "n": [
+        "Traefik Labs",
+        "Emile Vauge",
+        "Trafik Labs"
+      ]
+    },
+    {
+      "t": "Yugabyte, du PostgreSQL distribué avec Franck Pachot",
+      "d": "2021-11-16",
+      "n": [
+        "Franck Pachot",
+        "Google Spanner"
+      ]
+    },
+    {
+      "t": "Formation et autoformation avec Xavier Pestel",
+      "d": "2021-11-09",
+      "n": [
+        "Xavier Pestel",
+        "Youtube Xavki"
+      ]
+    },
+    {
+      "t": "Datadog et les 3 piliers de l'observabilité avec Nicolas Narbais",
+      "d": "2021-11-02",
+      "n": [
+        "Nicolas Narbais",
+        "Technical Account Manager"
+      ]
+    },
+    {
+      "t": "Portworx avec Gabriel Ferreira",
+      "d": "2021-10-26",
+      "n": [
+        "Gabriel Ferreira",
+        "Pure Storage",
+        "Directeur Technique France"
+      ]
+    },
+    {
+      "t": "Doctolib et la boring architecture avec David Gageot",
+      "d": "2021-10-19",
+      "n": [
+        "David Gageot",
+        "Chief Architect de Doctolib"
+      ]
+    },
+    {
+      "t": "OpenStack, l'état de l'art avec Thierry Carrez et Christophe Sauthier",
+      "d": "2021-10-12",
+      "n": [
+        "Thierry Carrez",
+        "Christophe Sauthier",
+        "Open Infrastructure Foundation",
+        "Christophe Sauthier Directeur",
+        "Amérique du Nord"
+      ]
+    },
+    {
+      "t": "Pure Storage avec Gabriel Ferreira",
+      "d": "2021-10-05",
+      "n": [
+        "Pure Storage",
+        "Gabriel Ferreira",
+        "Pure Storage France"
+      ]
+    },
+    {
+      "t": "VMware Tanzu, un virage vers l'open source avec Alexandre Caussignac et Alexandre Roman",
+      "d": "2021-09-28",
+      "n": [
+        "Alexandre Caussignac",
+        "Alexandre Roman",
+        "Senior Solution Engineering Manager",
+        "Tanzu Senior Solution Engineer",
+        "Cloud Native Buildpacks"
+      ]
+    },
+    {
+      "t": "L'art de la Dataviz avec Victor Baissait",
+      "d": "2021-09-21",
+      "n": [
+        "Victor Baissait",
+        "Twitch Hébergé"
+      ]
+    },
+    {
+      "t": "Edge avec Nicolas Barcet",
+      "d": "2021-09-14",
+      "n": [
+        "Nicolas Barcet",
+        "Senior Director Technology Strategy",
+        "Red Hat",
+        "David Szegedi"
+      ]
+    },
+    {
+      "t": "Algosup, une école supérieur pour les devs d'un genre nouveau avec Franck Jeannin",
+      "d": "2021-09-07",
+      "n": [
+        "Franck Jeannin",
+        "Retrouvez Franck"
+      ]
+    },
+    {
+      "t": "Les promesses non tenues de l'infrastructure as code avec Séven Le Mesle",
+      "d": "2021-08-31",
+      "n": [
+        "Séven Le Mesle",
+        "Code’s Broken Promises"
+      ]
+    },
+    {
+      "t": "Le Design des APIs Web avec Arnaud Lauret",
+      "d": "2021-08-24",
+      "n": [
+        "Arnaud Lauret",
+        "Design des Web"
+      ]
+    },
+    {
+      "t": "Protection des données avec Gatien Gheza et Stéphane Berthaud",
+      "d": "2021-08-17",
+      "n": [
+        "Gatien Gheza",
+        "Stéphane Berthaud",
+        "Senior Director Technical Sales",
+        "Gatien Senior System Engineer",
+        "Magic Quadrant"
+      ]
+    },
+    {
+      "t": "Enseignements de la Silicon Valley avec Léo Benkel",
+      "d": "2021-08-10",
+      "n": [
+        "Silicon Valley",
+        "Léo Benkel",
+        "Pure Lambda",
+        "Aujourd'hui Léo"
+      ]
+    },
+    {
+      "t": "New Relic et les challenges de l'observabilité avec Gregory Ouillon",
+      "d": "2021-08-03",
+      "n": [
+        "New Relic",
+        "Gregory Ouillon"
+      ]
+    },
+    {
+      "t": "Machine Learning avec Emmanuel Benazera",
+      "d": "2021-07-27",
+      "n": [
+        "Machine Learning",
+        "Emmanuel Benazera",
+        "D'après Emmanuel Benazera",
+        "Senior Research Engineer",
+        "Artificial Intelligence"
+      ]
+    },
+    {
+      "t": "Performance des Cloud Providers avec Anthony Monthe",
+      "d": "2021-07-20",
+      "n": [
+        "Performance des Cloud Providers",
+        "Anthony Monthe",
+        "Cloud Mercato"
+      ]
+    },
+    {
+      "t": "Message brokers avec Pierre Larboulette",
+      "d": "2021-07-13",
+      "n": [
+        "Pierre Larboulette",
+        "Software Engineer"
+      ]
+    },
+    {
+      "t": "Une IA pour tous avec Christophe Tricot",
+      "d": "2021-07-06",
+      "n": [
+        "Christophe Tricot"
+      ]
+    },
+    {
+      "t": "Tester son code avec Fabrice Nourisson",
+      "d": "2021-06-29",
+      "n": [
+        "Fabrice Nourisson"
+      ]
+    },
+    {
+      "t": "Data Science et Covid-19 avec Bertrand Delvaux",
+      "d": "2021-06-22",
+      "n": [
+        "Data Science",
+        "Bertrand Delvaux",
+        "Hong Kong",
+        "African Risk Capacity",
+        "Costa Rica"
+      ]
+    },
+    {
+      "t": "DevOps vu par les devs avec Yannick Grenzinger",
+      "d": "2021-06-15",
+      "n": [
+        "Yannick Grenzinger",
+        "Coach Flow",
+        "Flowcon France",
+        "Pierre Debenais",
+        "Itay Shakury"
+      ]
+    }
+  ]
 }

@@ -32,6 +32,9 @@
     {
       "titre": "Maroc - Road Trip, le podcast du Routard",
       "date": "2023-08-10",
+      "noms": [
+        "Direction le Maroc"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/9ea69450-6ad4-4761-91e9-95f7b8372eee.mp3?_=1690813969",
       "duree": 1046
     },
@@ -44,18 +47,27 @@
     {
       "titre": "Vietnam - Road trip, le podcast du Routard",
       "date": "2023-08-03",
+      "noms": [
+        "Ho Chi Minh-Ville"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/a9bb72d8-ecbe-43e5-837f-6b78120dd7a2.mp3?_=1690813159",
       "duree": 945
     },
     {
       "titre": "Argentine - Road Trip, le podcast du Routard",
       "date": "2023-07-27",
+      "noms": [
+        "Buenos Aires"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/4e52b57f-a331-4597-a556-4daedbdb0a6a.mp3?_=1688978421",
       "duree": 1036
     },
     {
       "titre": "Québec - Road Trip, le podcast du Routard",
       "date": "2023-07-20",
+      "noms": [
+        "Nord Américain"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/5c2c5e30-ab85-485a-acac-697bbef0a967.mp3?_=1688978233",
       "duree": 982
     }
@@ -87,5 +99,42 @@
         "texte": "J aime beaucoup ce format et j attends les prochains épisodes avec impatience pour découvrir de nouvelles destinations !"
       }
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Maroc - Road Trip, le podcast du Routard",
+      "d": "2023-08-10",
+      "n": [
+        "Direction le Maroc"
+      ]
+    },
+    {
+      "t": "Vietnam - Road trip, le podcast du Routard",
+      "d": "2023-08-03",
+      "n": [
+        "Ho Chi Minh-Ville"
+      ]
+    },
+    {
+      "t": "Argentine - Road Trip, le podcast du Routard",
+      "d": "2023-07-27",
+      "n": [
+        "Buenos Aires"
+      ]
+    },
+    {
+      "t": "Québec - Road Trip, le podcast du Routard",
+      "d": "2023-07-20",
+      "n": [
+        "Nord Américain"
+      ]
+    },
+    {
+      "t": "Costa Rica - Road Trip, le podcast du Routard",
+      "d": "2023-06-29",
+      "n": [
+        "Costa Rica"
+      ]
+    }
+  ]
 }

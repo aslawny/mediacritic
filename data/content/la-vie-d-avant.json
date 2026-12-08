@@ -58,36 +58,608 @@
   },
   "episodes_recents": [
     {
+      "titre": "Un jeune homme qui se cherche (en 1975)",
+      "date": "2026-12-05",
+      "noms": [
+        "Production Jacques Paugam",
+        "Sandra Escamez",
+        "Lætitia Fourmond",
+        "Edith Monnier",
+        "Anouk Valverde",
+        "Ian Debeerst",
+        "Guillaume Solignat",
+        "Julia Bousquet"
+      ],
+      "audio": "https://api.octopus.saooti.com/podcast/download/2931719.mp3?origin=rss&slug=itunes.apple.com",
+      "duree": 490
+    },
+    {
+      "titre": "Jean-Pierre, chasseur d'éléphant (en 1971)",
+      "date": "2026-11-28",
+      "noms": [
+        "Safari Lodge",
+        "Réalisation Bernard Saxel",
+        "Production Monique Gèze",
+        "Sandra Escamez",
+        "Lætitia Fourmond",
+        "Edith Monnier",
+        "Anouk Valverde",
+        "Ian Debeerst"
+      ],
+      "audio": "https://api.octopus.saooti.com/podcast/download/2931694.mp3?origin=rss&slug=itunes.apple.com",
+      "duree": 476
+    },
+    {
       "titre": "Wolf, concierge d'un palace (en 2000)",
       "date": "2026-11-21",
+      "noms": [
+        "Faubourg Saint-Honoré",
+        "Brigitte Luchaire",
+        "Catherine Rosier",
+        "Christine Lamazière",
+        "Sandra Escamez",
+        "Lætitia Fourmond",
+        "Edith Monnier",
+        "Anouk Valverde"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/2931675.mp3?origin=rss&slug=itunes.apple.com",
       "duree": 403
     },
     {
       "titre": "Un retraité s'est mis au patin à roulette (en 1975)",
       "date": "2026-11-14",
+      "noms": [
+        "Jacques Paugam",
+        "Sandra Escamez",
+        "Lætitia Fourmond",
+        "Edith Monnier",
+        "Anouk Valverde",
+        "Ian Debeerst",
+        "Guillaume Solignat",
+        "Hugo Valentin"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/2931647.mp3?origin=rss&slug=itunes.apple.com",
       "duree": 250
     },
     {
       "titre": "Sœur Marie du Saint-Esprit, une communiste entrée au couvent (en 1992)",
       "date": "2026-11-07",
+      "noms": [
+        "Soeur Marie du Saint Esprit",
+        "Catherine Soullard",
+        "Sandra Escamez",
+        "Lætitia Fourmond",
+        "Ian Debeerst",
+        "Guillaume Solignat",
+        "Hugo Valentin",
+        "Universal Production Music France"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/2931589.mp3?origin=rss&slug=itunes.apple.com",
       "duree": 786
-    },
-    {
-      "titre": "Freddy a vu un ovni (en 1977)",
-      "date": "2026-10-31",
-      "audio": "https://api.octopus.saooti.com/podcast/download/2850376.mp3?origin=rss&slug=itunes.apple.com",
-      "duree": 334
-    },
-    {
-      "titre": "Violette : vivre en HLM plutôt qu'en roulotte (en 1977)",
-      "date": "2026-10-24",
-      "audio": "https://api.octopus.saooti.com/podcast/download/2850367.mp3?origin=rss&slug=itunes.apple.com",
-      "duree": 386
     }
   ],
-  "derniere_activite": "2026-11-21",
-  "frequence_jours": 7
+  "derniere_activite": "2026-12-05",
+  "frequence_jours": 7,
+  "passages": [
+    {
+      "t": "Un jeune homme qui se cherche (en 1975)",
+      "d": "2026-12-05",
+      "n": [
+        "Production Jacques Paugam",
+        "Sandra Escamez",
+        "Edith Monnier",
+        "Guillaume Solignat",
+        "Julia Bousquet"
+      ]
+    },
+    {
+      "t": "Jean-Pierre, chasseur d'éléphant (en 1971)",
+      "d": "2026-11-28",
+      "n": [
+        "Safari Lodge",
+        "Réalisation Bernard Saxel",
+        "Production Monique Gèze",
+        "Sandra Escamez",
+        "Edith Monnier"
+      ]
+    },
+    {
+      "t": "Wolf, concierge d'un palace (en 2000)",
+      "d": "2026-11-21",
+      "n": [
+        "Faubourg Saint-Honoré",
+        "Brigitte Luchaire",
+        "Catherine Rosier",
+        "Christine Lamazière",
+        "Sandra Escamez"
+      ]
+    },
+    {
+      "t": "Un retraité s'est mis au patin à roulette (en 1975)",
+      "d": "2026-11-14",
+      "n": [
+        "Jacques Paugam",
+        "Sandra Escamez",
+        "Edith Monnier",
+        "Guillaume Solignat",
+        "Hugo Valentin"
+      ]
+    },
+    {
+      "t": "Sœur Marie du Saint-Esprit, une communiste entrée au couvent (en 1992)",
+      "d": "2026-11-07",
+      "n": [
+        "Sœur Marie du Saint-Esprit",
+        "Soeur Marie du Saint Esprit",
+        "Catherine Soullard",
+        "Sandra Escamez",
+        "Guillaume Solignat"
+      ]
+    },
+    {
+      "t": "Freddy a vu un ovni (en 1977)",
+      "d": "2026-10-31",
+      "n": [
+        "François Teste",
+        "Irène Omélianenko",
+        "Sandra Escamez",
+        "Edith Monnier",
+        "Guillaume Solignat"
+      ]
+    },
+    {
+      "t": "Violette : vivre en HLM plutôt qu'en roulotte (en 1977)",
+      "d": "2026-10-24",
+      "n": [
+        "Violette Bertrand",
+        "Jacques Paugam",
+        "Sandra Escamez",
+        "Edith Monnier",
+        "Guillaume Solignat"
+      ]
+    },
+    {
+      "t": "Mme Servière mène la danse pour une jeunesse dorée (en 1990)",
+      "d": "2026-10-17",
+      "n": [
+        "Mme Servière",
+        "Madame Servière",
+        "Iles de France",
+        "Geneviève Ladoues",
+        "Sandra Escamez"
+      ]
+    },
+    {
+      "t": "Rallyes mode d'emploi avec Marie-Amélie (en 1990)",
+      "d": "2026-10-10",
+      "n": [
+        "Monique Pinçon-Charlot",
+        "Michel Pinçon",
+        "Iles de France",
+        "Geneviève Ladoues",
+        "Sandra Escamez"
+      ]
+    },
+    {
+      "t": "En cuisine avec un couple franco-vietnamien (en 1993)",
+      "d": "2026-10-03",
+      "n": [
+        "Monique Veilletet",
+        "Catherine de La Clergerie",
+        "Sandra Escamez",
+        "Edith Monnier",
+        "Guillaume Solignat"
+      ]
+    },
+    {
+      "t": "Jean Bescond, miraculé de Lourdes (en 1978)",
+      "d": "2026-09-26",
+      "n": [
+        "Jean Bescond",
+        "Michel Tauriac",
+        "Sandra Escamez",
+        "Edith Monnier",
+        "Guillaume Solignat"
+      ]
+    },
+    {
+      "t": "Choc des générations à l'école de danse de l'Opéra (en 1996)",
+      "d": "2026-09-19",
+      "n": [
+        "Alexandre Joulia",
+        "Kaye Mortley",
+        "Colette Fellous",
+        "Sandra Escamez",
+        "Edith Monnier"
+      ]
+    },
+    {
+      "t": "Ktu arpente les catacombes depuis les années 80",
+      "d": "2026-09-12",
+      "n": [
+        "Gilles Mardirossian",
+        "Bastien Gallet",
+        "Cyril Montana",
+        "Edith Monnier"
+      ]
+    },
+    {
+      "t": "1960 - Le bon look pour aller au lycée",
+      "d": "2026-09-05",
+      "n": [
+        "Jean-Pierre Chartier",
+        "Hervé Evanno",
+        "Hélène Deudon",
+        "Elsa Coupard",
+        "Lætitia Furmond"
+      ]
+    },
+    {
+      "t": "1970 - Les Écoliers de Sartrouville et la découverte de la mixité à l'école",
+      "d": "2026-08-29",
+      "n": [
+        "Écoliers de Sartrouville",
+        "Gérard Poitou",
+        "Dim Dam Dom",
+        "Daisy de Gallard",
+        "Hervé Evanno"
+      ]
+    },
+    {
+      "t": "[Voilà l'été !] 1976 - Lucien, 60 ans, vigneron pur jus",
+      "d": "2026-08-22",
+      "n": [
+        "Lucien Morin",
+        "Reportage de Françoise Estèbe",
+        "Stéphanie Place",
+        "Stéphane Rives",
+        "Guillaume Solignat"
+      ]
+    },
+    {
+      "t": "[Voilà l'été !] 1990 - Nénette, une commerçante du Panier, à Marseille",
+      "d": "2026-08-15",
+      "n": [
+        "Irène Omélianenko",
+        "Stéphane Rives",
+        "Franck Couillard",
+        "Clara De Antoni"
+      ]
+    },
+    {
+      "t": "[Voilà l'été !] 1972 - Nicole, une vie de hippie en Californie",
+      "d": "2026-08-08",
+      "n": [
+        "Maxime Le Forestier",
+        "Elsa Coupard",
+        "Vincent Dupuis",
+        "Guillaume Solignat"
+      ]
+    },
+    {
+      "t": "[Voilà l'été !] 1995 - Les vacances naturistes avec Sandrine",
+      "d": "2026-08-01",
+      "n": [
+        "Bernard Andrieu",
+        "Amélie Lavin",
+        "Stéphane Rives",
+        "Franck Couillard"
+      ]
+    },
+    {
+      "t": "[Voilà l'été !] 1978 - Bernadette, la liberté la nuit",
+      "d": "2026-07-25",
+      "n": [
+        "Alain Veinstein",
+        "Stéphane Rives",
+        "Franck Couillard",
+        "Clara De Antoni"
+      ]
+    },
+    {
+      "t": "[Voilà l'été !] 1979 - En colo au Mont-Dore",
+      "d": "2026-07-18",
+      "n": [
+        "Werner Herzog",
+        "Isabelle Adjani",
+        "Production Sophie Barrouyer",
+        "Nadine Serres",
+        "Patrice Serres"
+      ]
+    },
+    {
+      "t": "[Voilà l'été !] 1974 - Ecrivez-vous encore des lettres d'amour ?",
+      "d": "2026-07-11",
+      "n": [
+        "Armand Jammot",
+        "Hélène Deudon",
+        "Elsa Coupard",
+        "Vincent Dupuis",
+        "Guillaume Solignat"
+      ]
+    },
+    {
+      "t": "[Voilà l'été !] 1976 - Georges, 86 ans : souvenirs de grandes vacances",
+      "d": "2026-07-04",
+      "n": [
+        "Christine Lamazière",
+        "Edith Monnier",
+        "Laurent Thomas",
+        "Clara De Antoni",
+        "Universal Production Music France"
+      ]
+    },
+    {
+      "t": "1997 - Diana et Rex, l'amour du cirque",
+      "d": "2026-06-27",
+      "n": [
+        "Diana Moreno",
+        "Rex Bormann",
+        "Christine Lamazière",
+        "Edith Monnier",
+        "Laurent Thomas"
+      ]
+    },
+    {
+      "t": "1985 - La Houppa, 85 ans, a la chanson dans la peau",
+      "d": "2026-06-20",
+      "n": [
+        "Francis Colnot",
+        "Edith Monnier",
+        "Lucie Prigent",
+        "Laurent Thomas",
+        "Clara De Antoni"
+      ]
+    },
+    {
+      "t": "1965 - Deux peintres de la butte Montmartre",
+      "d": "2026-06-13",
+      "n": [
+        "Jacques Février",
+        "Laurent Thomas",
+        "Clara De Antoni",
+        "Universal Production Music France"
+      ]
+    },
+    {
+      "t": "1957 - Renée Jolivet, ex-modèle pour Renoir",
+      "d": "2026-06-06",
+      "n": [
+        "Renée Jolivet",
+        "Auguste Renoir",
+        "Jacques Guinchard",
+        "André Gillois"
+      ]
+    },
+    {
+      "t": "1969 - VRP de père en fils",
+      "d": "2026-05-30",
+      "n": [
+        "Maurice Chalvin",
+        "Jacques Chancel",
+        "Laurent Thomas",
+        "Clara De Antoni"
+      ]
+    },
+    {
+      "t": "1995 - La guinguette de Mimi la sardine",
+      "d": "2026-05-23",
+      "n": [
+        "Christine Robert",
+        "Marion Thiba",
+        "Vincent Dupuis"
+      ]
+    },
+    {
+      "t": "1961 - Professeur de jeu de paume depuis 50 ans",
+      "d": "2026-05-16",
+      "n": [
+        "Monsieur Planais",
+        "Rolland Garros",
+        "Réalisation Alain Trutat",
+        "Reportage de Michel Polac",
+        "Paris Inter"
+      ]
+    },
+    {
+      "t": "1987 - François, cascadeur pour le cinéma",
+      "d": "2026-05-09",
+      "n": [
+        "François Nadal",
+        "Fanfan la Tulipe",
+        "James Bond",
+        "Roger Moore",
+        "Danielle Fontanarosa"
+      ]
+    },
+    {
+      "t": "1972 - Pierrette, 22 ans, future ingénieure chimiste",
+      "d": "2026-05-02",
+      "n": [
+        "André Weinfeld",
+        "Christiane Collange",
+        "Stéphane Rives"
+      ]
+    },
+    {
+      "t": "1984 - Le bon look selon Isabelle",
+      "d": "2026-04-25",
+      "n": [
+        "Stéphane Rives",
+        "Vincent Dupuis",
+        "Guillaume Solignat"
+      ]
+    },
+    {
+      "t": "1980 - Le voyage scolaire en Espagne",
+      "d": "2026-04-18",
+      "n": [
+        "Sophie Barrouyer",
+        "Nadine Serres",
+        "Patrice Serres"
+      ]
+    },
+    {
+      "t": "1989 - Aux jardins familiaux d'Orly",
+      "d": "2026-04-11",
+      "n": [
+        "Danielle Fontanarosa",
+        "Françoise Séloron",
+        "Stéphane Rives"
+      ]
+    },
+    {
+      "t": "1985 - Gisèle reine des jardiniers",
+      "d": "2026-04-04",
+      "n": [
+        "France Régions",
+        "Stéphane Rives",
+        "Vincent Dupuis"
+      ]
+    },
+    {
+      "t": "1964 - Provoya, l'ancêtre de Blablacar",
+      "d": "2026-03-28",
+      "n": [
+        "André Harris",
+        "Alain de Sedouy",
+        "Michel Friedman"
+      ]
+    },
+    {
+      "t": "1980 - Confessions d'un accro de la photo",
+      "d": "2026-03-21",
+      "n": [
+        "Bernard Treton",
+        "Alain Veinstein",
+        "Pierre Rebontier"
+      ]
+    },
+    {
+      "t": "1969 - Une fanfare en Champagne",
+      "d": "2026-03-14",
+      "n": [
+        "Orchestre Populaire Champenois",
+        "Vincent Dupuis",
+        "Guillaume Solignat"
+      ]
+    },
+    {
+      "t": "1996 - Les Goupil de Bouillé, un mariage heureux",
+      "d": "2026-03-07",
+      "n": [
+        "Goupil de Bouillé",
+        "Florence Goupil de Bouillé",
+        "Journaliste Alain Joannès"
+      ]
+    },
+    {
+      "t": "1986 - Jean-Michel, 27 ans, pianiste de bar",
+      "d": "2026-02-28",
+      "n": [
+        "Piano Man",
+        "Billy Joël",
+        "Journaliste Alain Joannès"
+      ]
+    },
+    {
+      "t": "1979 - A Pigalle, un commerçant pas tout à fait comme les autres",
+      "d": "2026-02-21",
+      "n": [
+        "Réalisation Monique Desbarbat",
+        "Production Claude Villers",
+        "Séverine Duchamp",
+        "Elsa Coupard",
+        "Vincent Dupuis"
+      ]
+    },
+    {
+      "t": "2002 - Boury, 27 ans, spectatrice inconditionnelle du Loft",
+      "d": "2026-02-14",
+      "n": [
+        "Loft Story",
+        "Reportage Annick Redolfi",
+        "Production Aline Pailler",
+        "Séverine Duchamp",
+        "Elsa Coupard"
+      ]
+    },
+    {
+      "t": "1967 - Mme Roche, maire d'Auneuil",
+      "d": "2026-02-07",
+      "n": [
+        "Mme Roche",
+        "Madame Roche",
+        "Réalisation Antoine Hirsch",
+        "Production Eliane Victor",
+        "Amélie Briand-Lejeune"
+      ]
+    },
+    {
+      "t": "1970 - Madame Lelouet, repasseuse de coiffe en Bretagne",
+      "d": "2026-01-31",
+      "n": [
+        "Madame Lelouet",
+        "Amélie Briand-Lejeune",
+        "Hélène Deudon",
+        "Elsa Coupard",
+        "Vincent Dupuis"
+      ]
+    },
+    {
+      "t": "1962 - Marthe, étudiante à Centrale [REDIFF]",
+      "d": "2026-01-24",
+      "n": [
+        "Amélie Briand-Lejeune",
+        "Hélène Deudon",
+        "Elsa Coupard",
+        "Vincent Dupuis",
+        "Guillaume Solignat"
+      ]
+    },
+    {
+      "t": "1994 - Carine, 16 ans, adore la politique mais pas que ! [REDIFF]",
+      "d": "2026-01-10",
+      "n": [
+        "François Mitterrand",
+        "Hervé Evanno",
+        "Mathilde Hurault",
+        "Haude Vassent",
+        "Elsa Coupard"
+      ]
+    },
+    {
+      "t": "1977 - Des jeunes à la découverte de Beaubourg [REDIFF]",
+      "d": "2026-01-03",
+      "n": [
+        "Jean Tinguely",
+        "Niki de Saint-Phalle",
+        "Bernard Linginbühl",
+        "Franck Couillard",
+        "Clara De Antoni"
+      ]
+    },
+    {
+      "t": "1966 - Robert, collectionneur de vieux jouets",
+      "d": "2025-12-27",
+      "n": [
+        "Production Suzy Hannier",
+        "Stéphanie Place",
+        "Stéphane Rives",
+        "Guillaume Solignat",
+        "Clara De Antoni"
+      ]
+    },
+    {
+      "t": "1984 - Patricia et les sapins de noël de son enfance",
+      "d": "2025-12-20",
+      "n": [
+        "Traditions de Noël",
+        "Réalisation Raymond Oster",
+        "Stéphanie Place",
+        "Stéphane Rives",
+        "Guillaume Solignat"
+      ]
+    }
+  ]
 }

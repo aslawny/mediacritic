@@ -30,6 +30,9 @@
     {
       "titre": "Felix Radu, et l'urgence de vivre",
       "date": "2026-11-11",
+      "noms": [
+        "Félix Radu"
+      ],
       "audio": "https://traffic.megaphone.fm/APO7933739810.mp3",
       "duree": 4400
     },
@@ -42,12 +45,18 @@
     {
       "titre": "Ahmed Sylla, derrière le sourire",
       "date": "2026-07-12",
+      "noms": [
+        "Ahmed Sylla"
+      ],
       "audio": "https://anchor.fm/s/d6429fc4/podcast/play/122488412/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-12%2F427794702-44100-2-3c4e572dfaa6e.mp3",
       "duree": 7212
     },
     {
       "titre": "Sam, derrière Samuel",
       "date": "2026-05-31",
+      "noms": [
+        "Samuel Umtiti"
+      ],
       "audio": "https://traffic.megaphone.fm/APO4037239758.mp3",
       "duree": 4396
     },
@@ -81,5 +90,36 @@
       "apple:mc/mosthelpful",
       "apple:mc/mostrecent"
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Felix Radu, et l'urgence de vivre",
+      "d": "2026-11-11",
+      "n": [
+        "Felix Radu",
+        "Félix Radu"
+      ]
+    },
+    {
+      "t": "Ahmed Sylla, derrière le sourire",
+      "d": "2026-07-12",
+      "n": [
+        "Ahmed Sylla"
+      ]
+    },
+    {
+      "t": "Sam, derrière Samuel",
+      "d": "2026-05-31",
+      "n": [
+        "Samuel Umtiti"
+      ]
+    },
+    {
+      "t": "Transformer la douleur en lumière – Marion Bertorello, podcast La Comète",
+      "d": "2025-10-28",
+      "n": [
+        "Marion Bertorello"
+      ]
+    }
+  ]
 }

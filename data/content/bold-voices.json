@@ -42,36 +42,512 @@
   },
   "episodes_recents": [
     {
+      "titre": "Charlotte Couallier, la meilleure défense, c’est l’attaque",
+      "date": "2026-12-01",
+      "noms": [
+        "Charlotte Couallier",
+        "Télécom Paris",
+        "Charlotte Couallier le Bold Future"
+      ],
+      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/4456c96d-66ad-4bc2-9f5e-48f62d953a42.mp3?_=1796118561",
+      "duree": 165
+    },
+    {
+      "titre": "Clémentine Larroumet, donner une âme aux marques",
+      "date": "2026-11-24",
+      "noms": [
+        "Clémentine Larroumet",
+        "C'est Antoine Ricardou",
+        "Pierre Bergé",
+        "Marie-France Cohen",
+        "Grand Bureau",
+        "Corentin Petit",
+        "Maison Veuve Clicquot"
+      ],
+      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/ffb229fb-561b-43f9-babe-40db46117be5.mp3?_=1793696868",
+      "duree": 2719
+    },
+    {
       "titre": "Clémentine Larroumet, donner une âme aux marques",
       "date": "2026-11-17",
+      "noms": [
+        "Clémentine Larroumet",
+        "C'est Antoine Ricardou",
+        "Pierre Bergé",
+        "Marie-France Cohen",
+        "Grand Bureau",
+        "Corentin Petit",
+        "Maison Veuve Clicquot"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/3a6e26cb-19e6-40a4-8a35-71f385eb1e71.mp3?_=1793696670",
       "duree": 162
     },
     {
       "titre": "Leila Neubauer, ne jamais céder le volant",
       "date": "2026-11-10",
+      "noms": [
+        "Leila Neubauer",
+        "Puces de Saint-Ouen",
+        "Hervé Neubauer",
+        "Bold Woman Award"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/b21817d4-87c3-4955-8505-7122bbafab23.mp3?_=1793631163",
       "duree": 2135
     },
     {
       "titre": "Leila Neubauer, ne jamais céder le volant",
       "date": "2026-11-03",
+      "noms": [
+        "Leila Neubauer",
+        "Puces de Saint-Ouen",
+        "Hervé Neubauer",
+        "Bold Woman Award"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/e4399abc-0664-4766-802a-267cb60d24a3.mp3?_=1793628640",
       "duree": 180
-    },
-    {
-      "titre": "Jeanne Signoles, l'équation du quotidien",
-      "date": "2026-10-27",
-      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/a7c84aef-b655-4407-b1b2-11a39947acfe.mp3?_=1792147764",
-      "duree": 2173
-    },
-    {
-      "titre": "Jeanne Signoles, l'équation du quotidien",
-      "date": "2026-10-20",
-      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/5f77b836-caa0-46a9-8304-9c9b9dfba1b7.mp3?_=1792147488",
-      "duree": 157
     }
   ],
-  "derniere_activite": "2026-11-17",
-  "frequence_jours": 7
+  "derniere_activite": "2026-12-01",
+  "frequence_jours": 7,
+  "passages": [
+    {
+      "t": "Charlotte Couallier, la meilleure défense, c’est l’attaque",
+      "d": "2026-12-01",
+      "n": [
+        "Charlotte Couallier",
+        "Télécom Paris",
+        "Charlotte Couallier le Bold Future"
+      ]
+    },
+    {
+      "t": "Clémentine Larroumet, donner une âme aux marques",
+      "d": "2026-11-24",
+      "n": [
+        "Clémentine Larroumet",
+        "C'est Antoine Ricardou",
+        "Pierre Bergé",
+        "Marie-France Cohen",
+        "Grand Bureau"
+      ]
+    },
+    {
+      "t": "Clémentine Larroumet, donner une âme aux marques",
+      "d": "2026-11-17",
+      "n": [
+        "Clémentine Larroumet",
+        "C'est Antoine Ricardou",
+        "Pierre Bergé",
+        "Marie-France Cohen",
+        "Grand Bureau"
+      ]
+    },
+    {
+      "t": "Leila Neubauer, ne jamais céder le volant",
+      "d": "2026-11-10",
+      "n": [
+        "Leila Neubauer",
+        "Puces de Saint-Ouen",
+        "Hervé Neubauer",
+        "Bold Woman Award"
+      ]
+    },
+    {
+      "t": "Leila Neubauer, ne jamais céder le volant",
+      "d": "2026-11-03",
+      "n": [
+        "Leila Neubauer",
+        "Puces de Saint-Ouen",
+        "Hervé Neubauer",
+        "Bold Woman Award"
+      ]
+    },
+    {
+      "t": "Jeanne Signoles, l'équation du quotidien",
+      "d": "2026-10-27",
+      "n": [
+        "Jeanne Signoles"
+      ]
+    },
+    {
+      "t": "Jeanne Signoles, l'équation du quotidien",
+      "d": "2026-10-20",
+      "n": [
+        "Jeanne Signoles"
+      ]
+    },
+    {
+      "t": "Elise Cabanes, de la médecine à la tech : réinventer le soin des personnes âgées",
+      "d": "2026-10-13",
+      "n": [
+        "Elise Cabanes",
+        "Porte Verte",
+        "Mariana Fernandez",
+        "Gagnante du Bold Woman Award"
+      ]
+    },
+    {
+      "t": "Elise Cabanes, de la médecine à la tech : réinventer le soin des personnes âgées",
+      "d": "2026-10-06",
+      "n": [
+        "Elise Cabanes",
+        "Porte Verte",
+        "Mariana Fernandez",
+        "Gagnante du Bold Woman Award"
+      ]
+    },
+    {
+      "t": "Nine d’Urso, se réinventer sans cesse",
+      "d": "2025-11-25",
+      "n": [
+        "Brillante Normalienne"
+      ]
+    },
+    {
+      "t": "Nine d’Urso, se réinventer sans cesse",
+      "d": "2025-11-18",
+      "n": [
+        "Brillante Normalienne"
+      ]
+    },
+    {
+      "t": "Annie Famose, des JO à l'hospitality de luxe : trajectoire d’une pionnière",
+      "d": "2025-10-28",
+      "n": [
+        "Annie Famose"
+      ]
+    },
+    {
+      "t": "Annie Famose, des JO à l'hospitality de luxe : trajectoire d’une pionnière",
+      "d": "2025-10-21",
+      "n": [
+        "Annie Famose"
+      ]
+    },
+    {
+      "t": "Mélissa Theuriau, choisir l’ombre pour mieux donner la parole",
+      "d": "2025-10-14",
+      "n": [
+        "Mélissa Theuriau",
+        "Léa Huitorel",
+        "Veuve Clicquot",
+        "Bold Woman Award"
+      ]
+    },
+    {
+      "t": "Mélissa Theuriau, choisir l’ombre pour mieux donner la parole",
+      "d": "2025-10-07",
+      "n": [
+        "Mélissa Theuriau",
+        "Léa Huitorel",
+        "Veuve Clicquot",
+        "Bold Woman Award"
+      ]
+    },
+    {
+      "t": "Maïssa Zard, fondatrice de Loyal.e la maison de joaillerie éthique et écoresponsable qui bouscule les codes du",
+      "d": "2025-07-22",
+      "n": [
+        "Maïssa Zard",
+        "Finaliste du Bold Future Award"
+      ]
+    },
+    {
+      "t": "Maïssa Zard, fondatrice de Loyal.e la maison de joaillerie éthique et écoresponsable qui bouscule les codes du",
+      "d": "2025-07-15",
+      "n": [
+        "Maïssa Zard",
+        "Finaliste du Bold Future Award"
+      ]
+    },
+    {
+      "t": "Coline Bertrand, la pharmacienne qui a co-fondé La Rosée",
+      "d": "2025-07-08",
+      "n": [
+        "Coline Bertrand",
+        "Mahault de Guibert",
+        "Lauréate du Bold Woman Award"
+      ]
+    },
+    {
+      "t": "Coline Bertrand, la pharmacienne qui a co-fondé La Rosée - Extrait",
+      "d": "2025-07-01",
+      "n": [
+        "Coline Bertrand",
+        "Mahault de Guibert",
+        "Lauréate du Bold Woman Award"
+      ]
+    },
+    {
+      "t": "La détermination de Laurence Mahéo, de La Prestic Ouiston à l’ostréiculture et retour!",
+      "d": "2025-06-24",
+      "n": [
+        "Laurence Mahéo",
+        "Prestic Ouiston",
+        "Finaliste du Bold Woman Award",
+        "Maison Veuve Clicquot"
+      ]
+    },
+    {
+      "t": "La détermination de Laurence Mahéo, de La Prestic Ouiston à l’ostréiculture et retour ! - Extrait",
+      "d": "2025-06-17",
+      "n": [
+        "Laurence Mahéo",
+        "Prestic Ouiston",
+        "Finaliste du Bold Woman Award",
+        "Maison Veuve Clicquot"
+      ]
+    },
+    {
+      "t": "Yasmine Iamarene : L'audace qui réinvente le dernier kilomètre !",
+      "d": "2025-06-10",
+      "n": [
+        "Yasmine Iamarene",
+        "Lauréate du Bold Future Award",
+        "Maison Veuve Clicquot"
+      ]
+    },
+    {
+      "t": "Yasmine Iamarene : L'audace qui réinvente le dernier kilomètre ! - Extrait",
+      "d": "2025-06-03",
+      "n": [
+        "Yasmine Iamarene",
+        "Lauréate du Bold Future Award",
+        "Maison Veuve Clicquot"
+      ]
+    },
+    {
+      "t": "Apollonia Poilâne, la boulangère qui prend le meilleur du passé pour nourrir au présent",
+      "d": "2025-05-27",
+      "n": [
+        "Apollonia Poilâne",
+        "Finaliste du Bold Woman Award"
+      ]
+    },
+    {
+      "t": "Apollonia Poilâne, la boulangère qui prend le meilleur du passé pour nourrir au présent - Extrait",
+      "d": "2025-05-20",
+      "n": [
+        "Apollonia Poilâne",
+        "Finaliste du Bold Woman Award"
+      ]
+    },
+    {
+      "t": "De Mademoiselle Agnès à Agnès Boulard, ou l’inverse",
+      "d": "2025-05-13",
+      "n": [
+        "Mademoiselle Agnès",
+        "Agnès Boulard",
+        "Miss Météo"
+      ]
+    },
+    {
+      "t": "De Mademoiselle Agnès à Agnès Boulard, ou l’inverse - Extrait",
+      "d": "2025-05-06",
+      "n": [
+        "Mademoiselle Agnès",
+        "Agnès Boulard",
+        "Miss Météo"
+      ]
+    },
+    {
+      "t": "Carole Benaroya, de la finance au cachemire : surprendre sans cesse",
+      "d": "2025-04-29",
+      "n": [
+        "Carole Benaroya",
+        "Stéphanie Eriksson",
+        "Finaliste du Bold Woman Award"
+      ]
+    },
+    {
+      "t": "Carole Benaroya, de la finance au cachemire : surprendre sans cesse - Extrait",
+      "d": "2025-04-20",
+      "n": [
+        "Carole Benaroya",
+        "Stéphanie Eriksson",
+        "Finaliste du Bold Woman Award"
+      ]
+    },
+    {
+      "t": "Clara Blocman, fondatrice d’Ysé, pour ne plus jamais cacher ce sein",
+      "d": "2024-05-28",
+      "n": [
+        "Clara Blocman",
+        "Bold Woman Award",
+        "Veuve Clicquot"
+      ]
+    },
+    {
+      "t": "Clara Blocman, fondatrice d’Ysé, pour ne plus jamais cacher ce sein - Extrait",
+      "d": "2024-05-21",
+      "n": [
+        "Clara Blocman",
+        "Bold Woman Award",
+        "Veuve Clicquot"
+      ]
+    },
+    {
+      "t": "Julie Chapon, co-fondatrice de l’application Yuka",
+      "d": "2024-05-07",
+      "n": [
+        "Julie Chapon",
+        "Bold Future Award"
+      ]
+    },
+    {
+      "t": "Julie Chapon, co-fondatrice de l’application Yuka - Extrait",
+      "d": "2024-04-30",
+      "n": [
+        "Julie Chapon",
+        "Bold Future Award"
+      ]
+    },
+    {
+      "t": "Alice Zagury, l’insubmersible et sensible co-fondatrice de The Family, la startup des startups",
+      "d": "2024-04-16",
+      "n": [
+        "Alice Zagury",
+        "Prix Clémentine",
+        "Family Diary",
+        "Alice Zagury Hébergé"
+      ]
+    },
+    {
+      "t": "Alice Zagury, l’insubmersible et sensible co-fondatrice de The Family, la startup des startups - Extrait",
+      "d": "2024-04-09",
+      "n": [
+        "Alice Zagury",
+        "Prix Clémentine"
+      ]
+    },
+    {
+      "t": "Cécile Khayat et Victoria Effantin, fondatrices de Mamiche : elles ont créé la boulangerie aux 100 000 followe",
+      "d": "2024-04-02",
+      "n": [
+        "Cécile Khayat",
+        "Victoria Effantin",
+        "Veuve Clicquot",
+        "Bold Future Award"
+      ]
+    },
+    {
+      "t": "Cécile Khayat et Victoria Effantin, fondatrices de Mamiche : elles ont créé la boulangerie aux 100 000 followe",
+      "d": "2024-03-26",
+      "n": [
+        "Cécile Khayat",
+        "Victoria Effantin",
+        "Veuve Clicquot",
+        "Bold Future Award"
+      ]
+    },
+    {
+      "t": "Delphine Plisson, celle qui a donné son nom à l’épicerie la plus chic de Paris",
+      "d": "2024-03-19",
+      "n": [
+        "Delphine Plisson",
+        "Claudie Pierlot",
+        "Yves Saint Laurent",
+        "Maison Plisson",
+        "Bold Woman Award"
+      ]
+    },
+    {
+      "t": "Delphine Plisson, celle qui a donné son nom à l’épicerie la plus chic de Paris - Extrait",
+      "d": "2024-03-12",
+      "n": [
+        "Delphine Plisson",
+        "Claudie Pierlot",
+        "Yves Saint Laurent",
+        "Maison Plisson",
+        "Bold Woman Award"
+      ]
+    },
+    {
+      "t": "Sophie Lacoste, co-présidente de Fusalp, la petite-fille devenue son propre role model",
+      "d": "2024-03-05",
+      "n": [
+        "Sophie Lacoste",
+        "Bold Woman Award"
+      ]
+    },
+    {
+      "t": "Sophie Lacoste, CEO de Fusalp, la petite-fille devenue son propre role model - Extrait",
+      "d": "2024-02-27",
+      "n": [
+        "Sophie Lacoste"
+      ]
+    },
+    {
+      "t": "Amélie Guicheney, changer la ville à pleine vitesse",
+      "d": "2024-02-20",
+      "n": [
+        "Amélie Guicheney",
+        "Bold Future Award",
+        "Maison Veuve Clicquot"
+      ]
+    },
+    {
+      "t": "Amélie Guicheney, changer la ville à pleine vitesse - Extrait",
+      "d": "2024-02-13",
+      "n": [
+        "Amélie Guicheney"
+      ]
+    },
+    {
+      "t": "Julie Davico-Pahin, la littéraire qui a séduit la greentech",
+      "d": "2024-02-06",
+      "n": [
+        "Julie Davico-Pahin",
+        "Bold Future Award",
+        "Total Energies"
+      ]
+    },
+    {
+      "t": "Julie Davico-Pahin, la littéraire qui a séduit la greentech - Extrait",
+      "d": "2024-01-30",
+      "n": [
+        "Julie Davico-Pahin"
+      ]
+    },
+    {
+      "t": "Elisabeth Laville, activiste et entrepreneure, même combat !",
+      "d": "2024-01-23",
+      "n": [
+        "Elisabeth Laville",
+        "Bold Woman Award"
+      ]
+    },
+    {
+      "t": "Élisabeth Laville, activiste et entrepreneure, même combat ! - Extrait",
+      "d": "2024-01-16",
+      "n": [
+        "Élisabeth Laville"
+      ]
+    },
+    {
+      "t": "Juliette Levy, la passionnée de beauté qui en a fait son métier",
+      "d": "2024-01-09",
+      "n": [
+        "Juliette Levy",
+        "Juliette Lévy",
+        "Bold Woman Award",
+        "Veuve Clicquot"
+      ]
+    },
+    {
+      "t": "Caroline Hilliet-Le Branchu : « Je me souviens très bien de mon père me dire “Mais tu te rends compte de ce qu",
+      "d": "2023-07-04",
+      "n": [
+        "Caroline Hilliet-Le Branchu"
+      ]
+    },
+    {
+      "t": "Amélie Matton : “Quand on est passionnée, je ne vois pas de différence entre lancer son entreprise ou la rejoi",
+      "d": "2023-03-28",
+      "n": [
+        "Amélie Matton",
+        "World Bank",
+        "Bold Woman Award"
+      ]
+    }
+  ]
 }

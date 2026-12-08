@@ -56,34 +56,399 @@
     {
       "titre": "L'armure japonaise",
       "date": "2026-11-19",
+      "noms": [
+        "Adeline Pavie",
+        "Delphine Peresan-Roudil"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/ed0fd291-1f7a-4526-b596-67d8d7e0ec18.mp3?_=1795084420",
       "duree": 280
     },
     {
       "titre": "Le portrait de Nelly Martyl",
       "date": "2026-11-19",
+      "noms": [
+        "Première Guerre",
+        "Adeline Pavie",
+        "Delphine Peresan-Roudil"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/b1088d35-0821-4147-ac1f-3e4f99b2c38c.mp3?_=1795084342",
       "duree": 255
     },
     {
       "titre": "La welbike d'André Jarrot",
       "date": "2026-10-02",
+      "noms": [
+        "Adeline Pavie",
+        "Léa Cambou"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/c2baf053-a470-48da-b8f7-9b05db5993fb.mp3?_=1789547560",
       "duree": 262
     },
     {
       "titre": "Le char Renaud FT",
       "date": "2026-09-23",
+      "noms": [
+        "Première Guerre",
+        "Adeline Pavie",
+        "Barthélémy Heran"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/cb258d91-fc98-46a5-a117-9caf33fa5729.mp3?_=1788858839",
       "duree": 220
     },
     {
       "titre": "Le bicorne de Napoléon",
       "date": "2026-09-09",
+      "noms": [
+        "Adeline Pavie",
+        "Barthélémy Heran"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/09af4c5f-e183-4adf-8625-d0c774274ad0.mp3?_=1787838549",
       "duree": 231
     }
   ],
   "derniere_activite": "2026-11-19",
-  "frequence_jours": 7
+  "frequence_jours": 7,
+  "passages": [
+    {
+      "t": "L'armure japonaise",
+      "d": "2026-11-19",
+      "n": [
+        "Delphine Peresan-Roudil"
+      ]
+    },
+    {
+      "t": "Le portrait de Nelly Martyl",
+      "d": "2026-11-19",
+      "n": [
+        "Nelly Martyl",
+        "Première Guerre",
+        "Delphine Peresan-Roudil"
+      ]
+    },
+    {
+      "t": "La welbike d'André Jarrot",
+      "d": "2026-10-02",
+      "n": [
+        "André Jarrot",
+        "Léa Cambou"
+      ]
+    },
+    {
+      "t": "Le char Renaud FT",
+      "d": "2026-09-23",
+      "n": [
+        "Première Guerre",
+        "Barthélémy Heran"
+      ]
+    },
+    {
+      "t": "Le bicorne de Napoléon",
+      "d": "2026-09-09",
+      "n": [
+        "Barthélémy Heran"
+      ]
+    },
+    {
+      "t": "Visite de la colònia Güell",
+      "d": "2025-11-20",
+      "n": [
+        "Eusebi Güell",
+        "Office de Tourisme de Catalogne",
+        "Delphine Peresan-Roudil",
+        "Charlotte Dubus-Hamel",
+        "Valentin Serey"
+      ]
+    },
+    {
+      "t": "Six personnages en quête de nom",
+      "d": "2025-04-29",
+      "n": [
+        "Berthe Morisot",
+        "Musée des Augustins"
+      ]
+    },
+    {
+      "t": "Erreur de commande ?",
+      "d": "2025-04-22",
+      "n": [
+        "Berthe Morisot",
+        "Musée des Augustins"
+      ]
+    },
+    {
+      "t": "Le secret d’un teint de rose",
+      "d": "2025-04-15",
+      "n": [
+        "Berthe Morisot",
+        "Musée des Augustins"
+      ]
+    },
+    {
+      "t": "Une Toulousaine bien perchée",
+      "d": "2025-04-08",
+      "n": [
+        "Berthe Morisot",
+        "Musée des Augustins"
+      ]
+    },
+    {
+      "t": "On voit double ?",
+      "d": "2025-04-01",
+      "n": [
+        "Berthe Morisot",
+        "Musée des Augustins"
+      ]
+    },
+    {
+      "t": "Le clou du spectacle",
+      "d": "2025-03-25",
+      "n": [
+        "Berthe Morisot",
+        "Musée des Augustins"
+      ]
+    },
+    {
+      "t": "Yvette Claerebout, résistante",
+      "d": "2025-02-11",
+      "n": [
+        "Yvette Claerebout",
+        "Seconde Guerre",
+        "Figure des Invalides",
+        "Léa Cambou"
+      ]
+    },
+    {
+      "t": "Édouard Detaille, peintre",
+      "d": "2025-02-04",
+      "n": [
+        "Édouard Detaille",
+        "Figure des Invalides"
+      ]
+    },
+    {
+      "t": "Louis Visconti, architecte",
+      "d": "2025-01-28",
+      "n": [
+        "Louis Visconti",
+        "L’architecte Louis Visconti",
+        "Figure des Invalides",
+        "Léa Cambou"
+      ]
+    },
+    {
+      "t": "Antoine Parmentier, apothicaire",
+      "d": "2025-01-21",
+      "n": [
+        "Antoine Parmentier",
+        "Figure des Invalides",
+        "Maxime Guez"
+      ]
+    },
+    {
+      "t": "Robert de France, vétéran",
+      "d": "2025-01-14",
+      "n": [
+        "Robert de France",
+        "Figure des Invalides"
+      ]
+    },
+    {
+      "t": "Arrière, Satan !",
+      "d": "2025-01-07",
+      "n": [
+        "Berthe Morisot",
+        "Musée des Augustins"
+      ]
+    },
+    {
+      "t": "Nouveau look pour une nouvelle Pietà",
+      "d": "2024-12-17",
+      "n": [
+        "Berthe Morisot",
+        "Musée des Augustins"
+      ]
+    },
+    {
+      "t": "Oh la chouchoute !",
+      "d": "2024-12-10",
+      "n": [
+        "Berthe Morisot",
+        "Musée des Augustins"
+      ]
+    },
+    {
+      "t": "Il crache du feu !",
+      "d": "2024-12-03",
+      "n": [
+        "Berthe Morisot",
+        "Musée des Augustins"
+      ]
+    },
+    {
+      "t": "Dégât des eaux en vue !",
+      "d": "2024-11-26",
+      "n": [
+        "Berthe Morisot",
+        "Musée des Augustins"
+      ]
+    },
+    {
+      "t": "Un mauvais pressentiment…",
+      "d": "2024-11-19",
+      "n": [
+        "Berthe Morisot",
+        "Musée des Augustins"
+      ]
+    },
+    {
+      "t": "Il court, il court, le fureteur",
+      "d": "2024-11-12",
+      "n": [
+        "Berthe Morisot",
+        "Musée des Augustins"
+      ]
+    },
+    {
+      "t": "Nous t’avons tant aimé !",
+      "d": "2024-11-05",
+      "n": [
+        "Berthe Morisot",
+        "Musée des Augustins"
+      ]
+    },
+    {
+      "t": "Les griffes de la nuit",
+      "d": "2024-10-29",
+      "n": [
+        "Berthe Morisot",
+        "Musée des Augustins"
+      ]
+    },
+    {
+      "t": "Un chasseur sachant chasser",
+      "d": "2024-10-22",
+      "n": [
+        "Berthe Morisot",
+        "Musée des Augustins"
+      ]
+    },
+    {
+      "t": "Hâtez-vous lentement !",
+      "d": "2024-10-15",
+      "n": [
+        "Berthe Morisot",
+        "Musée des Augustins"
+      ]
+    },
+    {
+      "t": "Qui part à la chasse… gagne sa place !",
+      "d": "2024-10-08",
+      "n": [
+        "Berthe Morisot",
+        "Musée des Augustins"
+      ]
+    },
+    {
+      "t": "Bon vent !",
+      "d": "2024-10-01",
+      "n": [
+        "Berthe Morisot",
+        "Musée des Augustins"
+      ]
+    },
+    {
+      "t": "Quel cirque !",
+      "d": "2024-09-24",
+      "n": [
+        "Berthe Morisot",
+        "Musée des Augustins"
+      ]
+    },
+    {
+      "t": "Château sur l’eau",
+      "d": "2023-11-14",
+      "n": [
+        "Val de Loire",
+        "Pernelle Richard",
+        "Camille Perrin Montée"
+      ]
+    },
+    {
+      "t": "Archi-convaincu",
+      "d": "2023-10-11",
+      "n": [
+        "Val de Loire",
+        "Pernelle Richard",
+        "Camille Perrin Montée"
+      ]
+    },
+    {
+      "t": "La coqueluche des riverains",
+      "d": "2023-09-01",
+      "n": [
+        "Val de Loire",
+        "Pernelle Richard",
+        "Camille Perrin Montée"
+      ]
+    },
+    {
+      "t": "Suivez le courant",
+      "d": "2023-08-01",
+      "n": [
+        "Val de Loire",
+        "Pernelle Richard",
+        "Camille Perrin Montée"
+      ]
+    },
+    {
+      "t": "Pas de fioritures !",
+      "d": "2023-07-26",
+      "n": [
+        "Merveilles de Bourgogne-Franche-Comté",
+        "Artly Production",
+        "Bourgogne-Franche-Comté Tourisme",
+        "Gabrielle Mirallié"
+      ]
+    },
+    {
+      "t": "Un problème de tuyauterie ?",
+      "d": "2023-07-18",
+      "n": [
+        "Notre-Dame du Haut",
+        "Après Le Corbusier",
+        "Jean Prouvé",
+        "Renzo Piano",
+        "Merveilles de Bourgogne-Franche-Comté"
+      ]
+    },
+    {
+      "t": "Attention, travaux",
+      "d": "2023-07-11",
+      "n": [
+        "Merveilles de Bourgogne-Franche-Comté",
+        "Artly Production",
+        "Bourgogne-Franche-Comté Tourisme",
+        "Gabrielle Mirallié"
+      ]
+    },
+    {
+      "t": "Il est pas frais mon poison ?",
+      "d": "2023-07-04",
+      "n": [
+        "Merveilles de Bourgogne-Franche-Comté",
+        "Artly Production",
+        "Bourgogne-Franche-Comté Tourisme",
+        "Gabrielle Mirallié"
+      ]
+    },
+    {
+      "t": "Voyage au centre de l’énergie",
+      "d": "2023-06-13",
+      "n": [
+        "Val de Loire",
+        "Pernelle Richard",
+        "Camille Perrin Montée"
+      ]
+    }
+  ]
 }

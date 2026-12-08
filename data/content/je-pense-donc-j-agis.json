@@ -60,25 +60,29 @@
   "derniere_activite": "2026-11-11",
   "frequence_jours": 2,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-05",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mostrecent",
+    "releve": "2026-12-08",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "Salinger24",
+        "titre": "Utile",
+        "texte": "Une émission que j’écoute depuis sa création en 2020.. des sujets passionnants, des invités finement sélectionnés et un Melchior Gormand très professionnel et sympathique. Bravo bravo"
+      },
+      {
+        "note": 5,
+        "auteur": "Marie despespérée",
+        "titre": "Des pépites",
+        "texte": "Je tombe sur une seconde emission canon sur la reindustialisation de la France. Chouette de voir qqch de concret et positif. Merci"
+      },
+      {
+        "note": 5,
+        "auteur": "Nikita Gzu",
+        "titre": "Émission sur la vie la vraie !",
+        "texte": "Écologie, culture, spiritualité , une superbe émission qui parle et donne la parole à tous !"
+      }
     ]
   }
 }

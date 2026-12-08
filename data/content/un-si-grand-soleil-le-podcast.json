@@ -44,34 +44,137 @@
     {
       "titre": "L'incendie de l'Escape Game",
       "date": "2020-02-27",
+      "noms": [
+        "Marthe Fieschi",
+        "Fred Bianconi",
+        "Vivian Roldo",
+        "Camille Collin",
+        "Escape Game",
+        "Léa Berville"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/1933047.mp3?origin=rss",
       "duree": 2574
     },
     {
       "titre": "Joyeux anniversaire Un si grand soleil",
       "date": "2019-09-06",
+      "noms": [
+        "Vivian Roldo",
+        "Maëlle Mietton",
+        "Auguste Yvon",
+        "Julia Girot-Benedetti",
+        "Sébastien Fabioux",
+        "Camille Collin"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/1933048.mp3?origin=rss",
       "duree": 2719
     },
     {
       "titre": "Alex et Manu, deux flics à Montpellier",
       "date": "2019-06-21",
+      "noms": [
+        "Vivian Roldo",
+        "Julia Fernandez",
+        "Anaïse Wittmann",
+        "Moïse Santamaria",
+        "Benjamin Bourgois",
+        "Camille Collin"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/1933051.mp3?origin=rss",
       "duree": 2319
     },
     {
       "titre": "Bruno Serrat, le braqueur magnifique",
       "date": "2019-05-09",
+      "noms": [
+        "Vivian Roldo",
+        "Julia Fernandez",
+        "Emma Colberti",
+        "Charles Clément",
+        "Camille Collin",
+        "Bruno Serrat"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/1933053.mp3?origin=rss",
       "duree": 2124
     },
     {
       "titre": "L'intrigue Mo-Lorin",
       "date": "2019-04-12",
+      "noms": [
+        "Vivian Roldo",
+        "Julia Fernandez",
+        "Frédérique Kamatari",
+        "Jochen Hägele",
+        "Stéphanie Tchou-Cotta",
+        "Arche Mo",
+        "Viols Femmes Informations"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/1933054.mp3?origin=rss",
       "duree": 1787
     }
   ],
   "derniere_activite": "2020-02-27",
-  "frequence_jours": 49
+  "frequence_jours": 49,
+  "passages": [
+    {
+      "t": "L'incendie de l'Escape Game",
+      "d": "2020-02-27",
+      "n": [
+        "Escape Game",
+        "Marthe Fieschi",
+        "Fred Bianconi",
+        "Léa Berville"
+      ]
+    },
+    {
+      "t": "Joyeux anniversaire Un si grand soleil",
+      "d": "2019-09-06",
+      "n": [
+        "Maëlle Mietton",
+        "Auguste Yvon",
+        "Julia Girot-Benedetti",
+        "Sébastien Fabioux"
+      ]
+    },
+    {
+      "t": "Alex et Manu, deux flics à Montpellier",
+      "d": "2019-06-21",
+      "n": [
+        "Anaïse Wittmann",
+        "Moïse Santamaria",
+        "Benjamin Bourgois"
+      ]
+    },
+    {
+      "t": "Bruno Serrat, le braqueur magnifique",
+      "d": "2019-05-09",
+      "n": [
+        "Bruno Serrat",
+        "Emma Colberti",
+        "Charles Clément"
+      ]
+    },
+    {
+      "t": "L'intrigue Mo-Lorin",
+      "d": "2019-04-12",
+      "n": [
+        "L'intrigue Mo-Lorin",
+        "Frédérique Kamatari",
+        "Jochen Hägele",
+        "Stéphanie Tchou-Cotta",
+        "Arche Mo"
+      ]
+    },
+    {
+      "t": "L'intrigue Manon-Maxime et les origines du feuilleton",
+      "d": "2019-02-22",
+      "n": [
+        "L'intrigue Manon-Maxime",
+        "Mélanie Robert",
+        "Benoit Michel",
+        "Eline Le Fur",
+        "Antoine Boilley"
+      ]
+    }
+  ]
 }

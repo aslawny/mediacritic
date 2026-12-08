@@ -32,30 +32,55 @@
     {
       "titre": "Question N°8 - Alors, cette Fashion Week?",
       "date": "2026-07-06",
+      "noms": [
+        "Marc Beaugé",
+        "Gauthier Borsarello",
+        "Gino Delmas"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/68c3e1b6ac97a487dfe405e8/e/6a4c1e285fd88ad005b3533f/media.mp3",
       "duree": 3348
     },
     {
       "titre": "Question N°7 - La fashion week, ça sert à quoi?",
       "date": "2026-01-28",
+      "noms": [
+        "Marc Beaugé",
+        "Gauthier Borsarello",
+        "Gino Delmas"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/68c3e1b6ac97a487dfe405e8/e/6978f0d2e23c68f310a97b99/media.mp3",
       "duree": 3608
     },
     {
       "titre": "Question N°6 - Comment consommer mieux?",
       "date": "2026-01-05",
+      "noms": [
+        "Marc Beaugé",
+        "Gauthier Borsarello",
+        "Sébastien Kopp"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/68c3e1b6ac97a487dfe405e8/e/695b589b18c941d6d692beb7/media.mp3",
       "duree": 3152
     },
     {
       "titre": "Question N°5 - C'est quoi un bon bijou?",
       "date": "2025-12-01",
+      "noms": [
+        "Marc Beaugé",
+        "Gauthier Borsarello",
+        "Laurent Kaus"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/68c3e1b6ac97a487dfe405e8/e/692c7cf5b7087a11101ed919/media.mp3",
       "duree": 3672
     },
     {
       "titre": "Question N°4 - Être bien chaussé, c'est quoi?",
       "date": "2025-11-10",
+      "noms": [
+        "Marc Beaugé",
+        "Gauthier Borsarello",
+        "Pierre Fournier"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/68c3e1b6ac97a487dfe405e8/e/6910f1444e59613eaf4b4ce7/media.mp3",
       "duree": 3646
     }
@@ -87,5 +112,64 @@
         "texte": "Un podcast instructif, bien rythmé, avec des personnalités qui font rêver !"
       }
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Question N°8 - Alors, cette Fashion Week?",
+      "d": "2026-07-06",
+      "n": [
+        "Fashion Week",
+        "Gino Delmas"
+      ]
+    },
+    {
+      "t": "Question N°7 - La fashion week, ça sert à quoi?",
+      "d": "2026-01-28",
+      "n": [
+        "Gino Delmas"
+      ]
+    },
+    {
+      "t": "Question N°6 - Comment consommer mieux?",
+      "d": "2026-01-05",
+      "n": [
+        "Sébastien Kopp"
+      ]
+    },
+    {
+      "t": "Question N°5 - C'est quoi un bon bijou?",
+      "d": "2025-12-01",
+      "n": [
+        "Laurent Kaus"
+      ]
+    },
+    {
+      "t": "Question N°4 - Être bien chaussé, c'est quoi?",
+      "d": "2025-11-10",
+      "n": [
+        "Pierre Fournier"
+      ]
+    },
+    {
+      "t": "Question N°3 - Y a-t-il un style français ?",
+      "d": "2025-10-13",
+      "n": [
+        "Basile Khadiry"
+      ]
+    },
+    {
+      "t": "Question N°2 - Si on ne peut avoir qu'une seule montre, laquelle choisir?",
+      "d": "2025-09-29",
+      "n": [
+        "Julien Torreto"
+      ]
+    },
+    {
+      "t": "Question N°1 - C’est quoi un bon jeans?",
+      "d": "2025-09-14",
+      "n": [
+        "Arthur Menguy"
+      ]
+    }
+  ]
 }

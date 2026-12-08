@@ -31,30 +31,79 @@
     {
       "titre": "Écouter le cinéma (5/5) : Shebam, blop, wizz !",
       "date": "2019-02-13",
+      "noms": [
+        "Star Wars",
+        "George Lucas",
+        "Pascal Villard",
+        "Guillaume Bouchateau",
+        "Grégory Vincent",
+        "Jean-Stéphane Guitton",
+        "Laetitia Druart",
+        "Samuel Hirsch"
+      ],
       "audio": "https://flex2.acast.com/s/ecouter-le-cinema/u/cdn.arteradio.com/permanent/arteradio/sites/default/files/sons/14ecouter_le_cinema5shebamplopwizz_hq_fr.mp3",
       "duree": 1089
     },
     {
       "titre": "Écouter le cinéma (4/5) : Un frisson dans la nuit",
       "date": "2019-02-07",
+      "noms": [
+        "King Kong",
+        "Silent Hill",
+        "Guillaume Bouchateau",
+        "Hôtel Overlook",
+        "Jean-Stéphane Guitton",
+        "Pascal Villard",
+        "Nicolas Becker",
+        "Nicolas Dubois"
+      ],
       "audio": "https://flex2.acast.com/s/ecouter-le-cinema/u/cdn.arteradio.com/permanent/arteradio/sites/default/files/sons/07ecouterlecinema4unfrissondanslanuit_hq_fr.mp3",
       "duree": 1146
     },
     {
       "titre": "Écouter le cinéma (3/5) : Marcher sur des os",
       "date": "2019-01-30",
+      "noms": [
+        "Total Western",
+        "Nicolas Dubois",
+        "Judith Guittier",
+        "Grégory Vincent",
+        "Princesse de Montpensier",
+        "Nicolas Becker",
+        "Pascal Villard",
+        "Laetitia Druart"
+      ],
       "audio": "https://flex2.acast.com/s/ecouter-le-cinema/u/cdn.arteradio.com/permanent/arteradio/sites/default/files/sons/30ecouterlecinema3marchersurdesos_hq_fr.mp3",
       "duree": 1156
     },
     {
       "titre": "Écouter le cinéma (1/5) : Du vent dans la plaine",
       "date": "2019-01-24",
+      "noms": [
+        "Blade Runner",
+        "Pascal Villard",
+        "Guillaume Bouchateau",
+        "Jean-Stéphane Guitton",
+        "Anne Le Campion",
+        "Miss Sloane",
+        "Nicolas Becker"
+      ],
       "audio": "https://flex2.acast.com/s/ecouter-le-cinema/u/cdn.arteradio.com/permanent/arteradio/sites/default/files/sons/24ecouterlecinemaduventdanslaplaine_hq_fr.mp3",
       "duree": 1277
     },
     {
       "titre": "Écouter le cinéma (2/5) : Le cri des monstres",
       "date": "2019-01-24",
+      "noms": [
+        "King Kong",
+        "Jurassic Park",
+        "Silent Hill",
+        "Nicolas Becker",
+        "Pascal Villard",
+        "Guillaume Bouchateau",
+        "Laetitia Druart",
+        "Samuel Hirsch"
+      ],
       "audio": "https://flex2.acast.com/s/ecouter-le-cinema/u/cdn.arteradio.com/permanent/arteradio/sites/default/files/sons/24ecouterlecinemalecridesmonstres_hq_fr.mp3",
       "duree": 1080
     }
@@ -86,5 +135,57 @@
         "texte": "Un podcast original, instructif et fascinant pour qui le cinéma représente plus qu’une distraction!"
       }
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Écouter le cinéma (1/5) : Du vent dans la plaine",
+      "d": "2019-01-24",
+      "n": [
+        "Blade Runner",
+        "Anne Le Campion",
+        "Miss Sloane"
+      ]
+    },
+    {
+      "t": "Écouter le cinéma (2/5) : Le cri des monstres",
+      "d": "2019-01-24",
+      "n": [
+        "King Kong",
+        "Jurassic Park",
+        "Silent Hill",
+        "Samuel Hirsch"
+      ]
+    },
+    {
+      "t": "Écouter le cinéma (3/5) : Marcher sur des os",
+      "d": "2019-01-30",
+      "n": [
+        "Total Western",
+        "Nicolas Dubois",
+        "Judith Guittier",
+        "Grégory Vincent",
+        "Princesse de Montpensier"
+      ]
+    },
+    {
+      "t": "Écouter le cinéma (4/5) : Un frisson dans la nuit",
+      "d": "2019-02-07",
+      "n": [
+        "King Kong",
+        "Silent Hill",
+        "Hôtel Overlook",
+        "Nicolas Dubois"
+      ]
+    },
+    {
+      "t": "Écouter le cinéma (5/5) : Shebam, blop, wizz !",
+      "d": "2019-02-13",
+      "n": [
+        "Star Wars",
+        "George Lucas",
+        "Grégory Vincent",
+        "Samuel Hirsch"
+      ]
+    }
+  ]
 }

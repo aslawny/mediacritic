@@ -31,30 +31,60 @@
     {
       "titre": "James Brown avec Frédéric Adrian",
       "date": "2026-11-14",
+      "noms": [
+        "Sex Machine",
+        "Cleophus James",
+        "Blues Brothers",
+        "James Brown",
+        "Raphaël Melki",
+        "Frédéric Adrian"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/73c4dae4-6cf4-45b7-be6d-6e2cf4876ffa.mp3?_=1794236473",
       "duree": 7189
     },
     {
       "titre": "Jimi Hendrix avec Yazid Manou",
       "date": "2026-10-10",
+      "noms": [
+        "Yazid Manou",
+        "Jimi Hendrix"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/13a03c98-c1e9-4ffb-b222-a82cbe5d09a8.mp3?_=1791214970",
       "duree": 7188
     },
     {
       "titre": "Madonna avec Benoit Clerc",
       "date": "2026-09-12",
+      "noms": [
+        "Sainte Trinité",
+        "Michael Jackson",
+        "Britney Spears",
+        "Katy Perry",
+        "Christina Aguilera",
+        "Sabrina Carpenter"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/15c763f2-c68a-4db8-a5ce-b388e1c796f6.mp3?_=1788943614",
       "duree": 7178
     },
     {
       "titre": "Céline Dion avec Valentin Grimaud",
       "date": "2026-05-09",
+      "noms": [
+        "Céline Dion",
+        "Valentin Grimaud"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/5b0c925b-8d00-4f3b-9d27-d7ab2faf92c2.mp3?_=1778319953",
       "duree": 3593
     },
     {
       "titre": "Earth Wind & Fire avec Belkacem Meziane",
       "date": "2026-04-11",
+      "noms": [
+        "Belkacem Meziane",
+        "Maurice White",
+        "Earth Wind",
+        "Aujourd'hui Belkacem Meziane"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/7e164aff-d728-4ac2-aca4-be4f0fb4fc09.mp3?_=1775552242",
       "duree": 3596
     }
@@ -86,5 +116,495 @@
         "texte": "Pourquoi le podcast intitulé Prince est en fait sur MJ? A part ça super podcast, plein d’infos, de bonnes sélections, merci"
       }
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "James Brown avec Frédéric Adrian",
+      "d": "2026-11-14",
+      "n": [
+        "James Brown",
+        "Frédéric Adrian",
+        "Sex Machine",
+        "Cleophus James",
+        "Blues Brothers"
+      ]
+    },
+    {
+      "t": "Jimi Hendrix avec Yazid Manou",
+      "d": "2026-10-10",
+      "n": [
+        "Jimi Hendrix",
+        "Yazid Manou"
+      ]
+    },
+    {
+      "t": "Madonna avec Benoit Clerc",
+      "d": "2026-09-12",
+      "n": [
+        "Benoit Clerc",
+        "Sainte Trinité",
+        "Michael Jackson",
+        "Britney Spears",
+        "Katy Perry"
+      ]
+    },
+    {
+      "t": "Céline Dion avec Valentin Grimaud",
+      "d": "2026-05-09",
+      "n": [
+        "Céline Dion",
+        "Valentin Grimaud"
+      ]
+    },
+    {
+      "t": "Earth Wind & Fire avec Belkacem Meziane",
+      "d": "2026-04-11",
+      "n": [
+        "Earth Wind",
+        "Belkacem Meziane",
+        "Maurice White",
+        "Aujourd'hui Belkacem Meziane"
+      ]
+    },
+    {
+      "t": "La \"Black music\" avec Hervé Bourhis",
+      "d": "2026-03-14",
+      "n": [
+        "Hervé Bourhis",
+        "Black Music",
+        "Minneapolis Sound",
+        "New Jack Swing",
+        "Aux États-Unis"
+      ]
+    },
+    {
+      "t": "Gojira avec Jean-Charles Desgroux",
+      "d": "2026-02-14",
+      "n": [
+        "Jean-Charles Desgroux",
+        "High Energy Rock",
+        "Jeux Olympiques",
+        "Ozzy Osbourne"
+      ]
+    },
+    {
+      "t": "Mariah Carey avec Valentin Grimaud",
+      "d": "2026-01-10",
+      "n": [
+        "Mariah Carey",
+        "Valentin Grimaud"
+      ]
+    },
+    {
+      "t": "The Cure avec Jérémy Wulc",
+      "d": "2025-12-13",
+      "n": [
+        "Jérémy Wulc",
+        "Robert Smith",
+        "Seventeen Seconds",
+        "In Orange"
+      ]
+    },
+    {
+      "t": "Michael Jackson avec Richard Lecocq",
+      "d": "2025-11-08",
+      "n": [
+        "Michael Jackson",
+        "Richard Lecocq",
+        "Oui Michael",
+        "Quincy Jones"
+      ]
+    },
+    {
+      "t": "Beyoncé avec Benoit Clerc",
+      "d": "2025-10-11",
+      "n": [
+        "Benoit Clerc",
+        "New Jack Swing",
+        "Teddy Riley",
+        "Destiny’s Child"
+      ]
+    },
+    {
+      "t": "Janet Jackson avec Valentin Grimaud",
+      "d": "2025-09-13",
+      "n": [
+        "Janet Jackson",
+        "Valentin Grimaud",
+        "Jimmy Jam",
+        "Terry Lewis",
+        "Super Bowl"
+      ]
+    },
+    {
+      "t": "New Wave avec Sylvain Fanet",
+      "d": "2025-06-14",
+      "n": [
+        "New Wave",
+        "Sylvain Fanet",
+        "Prenez la New Wave",
+        "Depeche Mode",
+        "Joy Division"
+      ]
+    },
+    {
+      "t": "Beck avec Pauline Guedj",
+      "d": "2025-05-10",
+      "n": [
+        "Pauline Guedj",
+        "Beatles de Liverpool",
+        "Prince de Minneapolis",
+        "Playlist Society"
+      ]
+    },
+    {
+      "t": "Talking Heads avec John Raby",
+      "d": "2025-02-08",
+      "n": [
+        "Talking Heads",
+        "John Raby",
+        "Psycho Killer",
+        "Burning Down",
+        "David Byrne"
+      ]
+    },
+    {
+      "t": "Aretha Franklin avec Frédéric Adrian",
+      "d": "2024-11-09",
+      "n": [
+        "Aretha Franklin",
+        "Frédéric Adrian",
+        "Elvis Presley",
+        "Michael Jackson",
+        "James Brown"
+      ]
+    },
+    {
+      "t": "Abba avec Benoit Clerc",
+      "d": "2024-10-12",
+      "n": [
+        "Benoit Clerc",
+        "Dancing Queen",
+        "Mamma Mia",
+        "Winner Takes It"
+      ]
+    },
+    {
+      "t": "Prince avec Ersin Leibowitch",
+      "d": "2024-07-13",
+      "n": [
+        "Ersin Leibowitch",
+        "Purple Rain",
+        "Prince Xperience",
+        "New Power Generation"
+      ]
+    },
+    {
+      "t": "Depeche Mode avec Sylvain Fanet",
+      "d": "2024-06-08",
+      "n": [
+        "Depeche Mode",
+        "Sylvain Fanet",
+        "Stade de France",
+        "Dave Gahan",
+        "Martin Gore"
+      ]
+    },
+    {
+      "t": "Téléphone avec Julien Deléglise",
+      "d": "2024-04-13",
+      "n": [
+        "Julien Deléglise",
+        "Jean-Louis Aubert",
+        "Richard Kolinka",
+        "Louis Bertignac",
+        "Point Ephémère"
+      ]
+    },
+    {
+      "t": "Féminismes et musiques avec Morgane Giuliani",
+      "d": "2024-03-09",
+      "n": [
+        "Morgane Giuliani"
+      ]
+    },
+    {
+      "t": "Ces chansons qui ont fait l'histoire avec Frédéric Granier",
+      "d": "2024-01-13",
+      "n": [
+        "Frédéric Granier",
+        "Perrin Le",
+        "Sam Cooke",
+        "Change Is Gonna Come",
+        "Barack Obama"
+      ]
+    },
+    {
+      "t": "Metallica avec Benoît Clerc",
+      "d": "2023-10-14",
+      "n": [
+        "Benoît Clerc",
+        "Benoit Clerc"
+      ]
+    },
+    {
+      "t": "George Clinton et le P-Funk avec Real Muzul",
+      "d": "2023-09-09",
+      "n": [
+        "George Clinton",
+        "Real Muzul",
+        "L'odyssée de George Clinton",
+        "George Clinton Parliament Funkadelic"
+      ]
+    },
+    {
+      "t": "Le Rhythm'n'Blues avec Belkacem Meziane",
+      "d": "2023-07-08",
+      "n": [
+        "Belkacem Meziane",
+        "Belkacem Mezziane"
+      ]
+    },
+    {
+      "t": "Les Citations dans le Rock avec Dominique Grandfils",
+      "d": "2023-06-10",
+      "n": [
+        "Dominique Grandfils",
+        "Camion Blanc Alors",
+        "John Lennon"
+      ]
+    },
+    {
+      "t": "Depeche Mode avec Marc Dufaud",
+      "d": "2023-04-08",
+      "n": [
+        "Depeche Mode",
+        "Marc Dufaud",
+        "Depeche Mode Celebration",
+        "Lorsque Depeche Mode",
+        "Dave Gahan Dave Gahan"
+      ]
+    },
+    {
+      "t": "Le Jazz Rock avec Julien Deléglise",
+      "d": "2023-03-11",
+      "n": [
+        "Jazz Rock",
+        "Julien Deléglise",
+        "Layeur En",
+        "Miles Davis",
+        "Silent Way"
+      ]
+    },
+    {
+      "t": "Jimi Hendrix avec Yazid Manou",
+      "d": "2022-12-10",
+      "n": [
+        "Jimi Hendrix",
+        "Yazid Manou",
+        "Petit Jimi Hendrix",
+        "Beach Boys",
+        "Rolling Stones"
+      ]
+    },
+    {
+      "t": "Prince avec Benoît Clerc",
+      "d": "2022-11-12",
+      "n": [
+        "Benoît Clerc",
+        "Benoit Clerc"
+      ]
+    },
+    {
+      "t": "High Energy Rock N Roll avec Jean Charles Desgroux",
+      "d": "2022-10-08",
+      "n": [
+        "High Energy Rock",
+        "Jean Charles Desgroux"
+      ]
+    },
+    {
+      "t": "Le Rap avec Thomas Morfin",
+      "d": "2022-06-11",
+      "n": [
+        "Thomas Morfin"
+      ]
+    },
+    {
+      "t": "Spécial fête de la radio avec Belkacem Meziane",
+      "d": "2022-06-03",
+      "n": [
+        "Belkacem Meziane",
+        "Raphael Melki"
+      ]
+    },
+    {
+      "t": "R.E.M. avec Thierry Jourdain",
+      "d": "2022-05-14",
+      "n": [
+        "Thierry Jourdain",
+        "Remember Every Moment",
+        "Boulon L'histoire",
+        "Bill Berry",
+        "Peter Buck"
+      ]
+    },
+    {
+      "t": "Nina Simone avec Frédéric Adrian",
+      "d": "2022-03-12",
+      "n": [
+        "Nina Simone",
+        "Frédéric Adrian",
+        "Atlantic City",
+        "Baby Just Cares"
+      ]
+    },
+    {
+      "t": "Prince en BD avec Tony Lourenço et Nicolas Finet",
+      "d": "2022-02-14",
+      "n": [
+        "Tony Lourenço",
+        "Nicolas Finet",
+        "Nicolas Finet Depuis"
+      ]
+    },
+    {
+      "t": "David Bowie avec Benoit Clerc",
+      "d": "2022-01-11",
+      "n": [
+        "David Bowie",
+        "Benoit Clerc",
+        "Benoit Clerc David Bowie"
+      ]
+    },
+    {
+      "t": "De La Soul avec Vincent Brunner",
+      "d": "2021-11-15",
+      "n": [
+        "Vincent Brunner",
+        "Castor Astral Physique",
+        "Me Myself",
+        "Castor Astral"
+      ]
+    },
+    {
+      "t": "L'histoire du RnB contemporain avec Belkacem Meziane",
+      "d": "2021-09-13",
+      "n": [
+        "Belkacem Meziane",
+        "Bobby Brown",
+        "Teddy Riley"
+      ]
+    },
+    {
+      "t": "Le Minneapolis Sound avec Fabrice Sapolsky",
+      "d": "2021-06-17",
+      "n": [
+        "Minneapolis Sound",
+        "Fabrice Sapolsky",
+        "Jimmy Jam",
+        "Terry Lewis",
+        "Jesse Johnson"
+      ]
+    },
+    {
+      "t": "Le Rock Fusion avec Jean-Charles Desgroux",
+      "d": "2021-05-13",
+      "n": [
+        "Rock Fusion",
+        "Jean-Charles Desgroux",
+        "Walk This Way",
+        "Living Colour",
+        "Red Hot Chili Peppers"
+      ]
+    },
+    {
+      "t": "Bruce Springsteen avec Jean Michel Guesdon",
+      "d": "2021-03-29",
+      "n": [
+        "Bruce Springsteen",
+        "Jean Michel Guesdon",
+        "New Jersey",
+        "Born To Run",
+        "Thunder Road"
+      ]
+    },
+    {
+      "t": "Queen : la totale avec Benoit Clerc",
+      "d": "2021-02-18",
+      "n": [
+        "Benoit Clerc",
+        "Brian May",
+        "Roger Taylor",
+        "Farrokh Bulsara",
+        "Freddie Mercury"
+      ]
+    },
+    {
+      "t": "Philippe Katerine avec Thierry Jourdain",
+      "d": "2020-11-14",
+      "n": [
+        "Philippe Katerine",
+        "Thierry Jourdain"
+      ]
+    },
+    {
+      "t": "Black Power : L’avènement de la pop culture noire américaine avec Sophie Rosemont",
+      "d": "2020-10-10",
+      "n": [
+        "Black Power",
+        "Sophie Rosemont"
+      ]
+    },
+    {
+      "t": "Histoire du disco avec Belkacem Meziane",
+      "d": "2020-09-12",
+      "n": [
+        "Belkacem Meziane",
+        "Belkacem Meziane Après",
+        "Night Fever",
+        "Nile Rodgers",
+        "Georgio Morroder"
+      ]
+    },
+    {
+      "t": "Rap féminin avec Sylvain Bertot",
+      "d": "2020-03-14",
+      "n": [
+        "Sylvain Bertot",
+        "Ladies First"
+      ]
+    },
+    {
+      "t": "Jimi Hendrix avec Jean-Michel Guesdon et Philippe Margotin",
+      "d": "2020-02-08",
+      "n": [
+        "Jimi Hendrix",
+        "Jean-Michel Guesdon",
+        "Philippe Margotin",
+        "Philippe Margotin Après",
+        "Pink Floyd"
+      ]
+    },
+    {
+      "t": "Prince avec Chakib Elmoutawakil et Frederic Dumeny",
+      "d": "2019-11-09",
+      "n": [
+        "Chakib Elmoutawakil",
+        "Frederic Dumeny",
+        "Frederic Dumeny Même",
+        "Dan Piepenbring"
+      ]
+    },
+    {
+      "t": "Earth, Wind and Fire avec Belkacem Meziane",
+      "d": "2019-10-12",
+      "n": [
+        "Belkacem Meziane",
+        "Belkacem Meziane Nous",
+        "L’histoire du Funk",
+        "L’autobiographie de Maurice"
+      ]
+    }
+  ]
 }

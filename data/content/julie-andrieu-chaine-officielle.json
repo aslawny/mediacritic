@@ -28,41 +28,75 @@
   "updatedAt": "2026-08-03",
   "episodes_recents": [
     {
-      "titre": "P'tit bistrot",
+      "titre": "Cocotte de fruits & de légumes",
+      "date": "2026-12-01",
+      "noms": [
+        "Fabuleuse Poêle",
+        "Alain Ducasse",
+        "Finca La Barca",
+        "Sel Pour",
+        "Jamaïque Quelques"
+      ],
+      "video": "Q4is-NaewaI"
+    },
+    {
+      "titre": "MUST TASTE - La crème de la crème à Châtelet ✨Zoom sur Madame Guan",
+      "date": "2026-12-01",
+      "video": "tLAVIHNhA_M"
+    },
+    {
+      "titre": "MUST TASTE - La crème de la crème à Châtelet ✨Zoom sur Les Dunes Blanches",
+      "date": "2026-11-27",
+      "noms": [
+        "Dunes Blanches"
+      ],
+      "video": "Wc2Al4parxA"
+    },
+    {
+      "titre": "MUST TASTE - Zoom sur MyFermentation",
+      "date": "2026-11-24",
+      "video": "ztl_NcPb9KU"
+    },
+    {
+      "titre": "MUST TASTE - Zoom sur MyFermentation",
       "date": "2026-11-20",
+      "noms": [
+        "P’tit Bistrot",
+        "Maison Conquet"
+      ],
       "video": "UlFkb9xSvAI"
-    },
-    {
-      "titre": "MUST TASTE – La crème de la crème à Châtelet ✨",
-      "date": "2026-11-18",
-      "video": "SwsZxl6emZg"
-    },
-    {
-      "titre": "Ramen express - avec mon Incroyable Cocotte",
-      "date": "2026-11-17",
-      "video": "M8y6tbl5zzc"
-    },
-    {
-      "titre": "La crème de la crème à Châtelet ✨",
-      "date": "2026-11-16",
-      "video": "BWne_eSwo7c"
-    },
-    {
-      "titre": "Tarte Tatin",
-      "date": "2026-10-14",
-      "video": "vXz8c98IKZc"
     }
   ],
-  "derniere_activite": "2026-11-20",
+  "derniere_activite": "2026-12-01",
   "frequence_jours": 2,
   "videos": [
     {
-      "titre": "P'tit bistrot",
+      "titre": "Cocotte de fruits & de légumes",
+      "date": "2026-12-01",
+      "video": "Q4is-NaewaI"
+    },
+    {
+      "titre": "MUST TASTE - La crème de la crème à Châtelet ✨Zoom sur Madame Guan",
+      "date": "2026-12-01",
+      "video": "tLAVIHNhA_M"
+    },
+    {
+      "titre": "MUST TASTE - La crème de la crème à Châtelet ✨Zoom sur Les Dunes Blanches",
+      "date": "2026-11-27",
+      "video": "Wc2Al4parxA"
+    },
+    {
+      "titre": "MUST TASTE - Zoom sur MyFermentation",
+      "date": "2026-11-24",
+      "video": "ztl_NcPb9KU"
+    },
+    {
+      "titre": "MUST TASTE - Zoom sur MyFermentation",
       "date": "2026-11-20",
       "video": "UlFkb9xSvAI"
     },
     {
-      "titre": "MUST TASTE – La crème de la crème à Châtelet ✨",
+      "titre": "MUST TASTE – Zoom sur le Café Maxime Frédéric at Louis Vuitton",
       "date": "2026-11-18",
       "video": "SwsZxl6emZg"
     },
@@ -72,7 +106,7 @@
       "video": "M8y6tbl5zzc"
     },
     {
-      "titre": "La crème de la crème à Châtelet ✨",
+      "titre": "MUST TASTE – La crème de la crème à Châtelet ✨",
       "date": "2026-11-16",
       "video": "BWne_eSwo7c"
     },
@@ -110,26 +144,69 @@
       "titre": "Pique-nique party 🧺 – 7 recettes – clap de fin !",
       "date": "2026-08-27",
       "video": "tx5llp6dBnk"
+    }
+  ],
+  "passages": [
+    {
+      "t": "Cocotte de fruits & de légumes",
+      "d": "2026-12-01",
+      "n": [
+        "Fabuleuse Poêle",
+        "Alain Ducasse",
+        "Finca La Barca",
+        "Sel Pour",
+        "Jamaïque Quelques"
+      ]
     },
     {
-      "titre": "🌿 Pique-nique party ☀️ recette n°7 - Tarte aux pêches 🍑",
-      "date": "2026-08-25",
-      "video": "JtOAu6K-HJw"
+      "t": "MUST TASTE - La crème de la crème à Châtelet ✨Zoom sur Les Dunes Blanches",
+      "d": "2026-11-27",
+      "n": [
+        "Dunes Blanches"
+      ]
     },
     {
-      "titre": "🌿 Pique-nique party ☀️ recette n°6 - Salade betterave-feta 🫜",
-      "date": "2026-08-24",
-      "video": "xMjzLn9TGsA"
+      "t": "MUST TASTE - Zoom sur MyFermentation",
+      "d": "2026-11-20",
+      "n": [
+        "P’tit Bistrot",
+        "Maison Conquet"
+      ]
     },
     {
-      "titre": "🌿 Pique-nique party ☀️ recette n°5 - Brochettes de poulet satay 🍗",
-      "date": "2026-08-21",
-      "video": "F6SyjxXFjOU"
+      "t": "MUST TASTE – Zoom sur le Café Maxime Frédéric at Louis Vuitton",
+      "d": "2026-11-18",
+      "n": [
+        "Café Maxime Frédéric",
+        "Louis Vuitton",
+        "Tour Eiffel",
+        "Tea Time"
+      ]
     },
     {
-      "titre": "🌿 Pique-nique party ☀️ recette n°4 - Citronnade",
-      "date": "2026-08-18",
-      "video": "vJe94aBTYHA"
+      "t": "Ramen express - avec mon Incroyable Cocotte",
+      "d": "2026-11-17",
+      "n": [
+        "Incroyable Cocotte"
+      ]
+    },
+    {
+      "t": "MUST TASTE – La crème de la crème à Châtelet ✨",
+      "d": "2026-11-16",
+      "n": [
+        "P’tit Bistrot",
+        "Dunes Blanches",
+        "Madame Guan",
+        "Café Maxime Frédéric",
+        "Louis Vuitton"
+      ]
+    },
+    {
+      "t": "Tajine au poulet et citron confit ! 🍋🍗",
+      "d": "2026-09-28",
+      "n": [
+        "Poivre Citrons"
+      ]
     }
   ]
 }

@@ -30,8 +30,21 @@
   "updatedAt": "2026-12-06",
   "episodes_recents": [
     {
+      "titre": "Montaigne : apprendre à mourir ou apprendre à vivre",
+      "date": "2026-12-05",
+      "noms": [
+        "Martha Nussbaum",
+        "Apprendre la Philosophie"
+      ],
+      "audio": "https://audio.ausha.co/AjxkMSM13Zpv.mp3?t=1796467884",
+      "duree": 783
+    },
+    {
       "titre": "Marc-Aurèle : l'empereur philosophe",
       "date": "2026-11-21",
+      "noms": [
+        "Apprendre la Philosophie"
+      ],
       "audio": "https://audio.ausha.co/Om9GrcWxeknZ.mp3?t=1795212162",
       "duree": 427
     },
@@ -52,15 +65,9 @@
       "date": "2025-10-16",
       "audio": "https://audio.ausha.co/p0AwpseDnQEj.mp3?t=1760430461",
       "duree": 548
-    },
-    {
-      "titre": "Le temps : définitions, auteurs et problèmes.",
-      "date": "2025-10-09",
-      "audio": "https://audio.ausha.co/kkKdVCAd9P9j.mp3?t=1759827573",
-      "duree": 455
     }
   ],
-  "derniere_activite": "2026-11-21",
+  "derniere_activite": "2026-12-05",
   "frequence_jours": 7,
   "avis_publics": {
     "source": "apple",
@@ -81,5 +88,61 @@
         "texte": "Et pourquoi ne pas penser aux bacheliers de l’enseignement technologique (notamment pour décrire l’épreuve du commentaire qui est différente) qui n’ont aucun support pour les aider. Ce côté bêtement élitiste français est quand même épuisant et tellement contre-productif!"
       }
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Montaigne : apprendre à mourir ou apprendre à vivre",
+      "d": "2026-12-05",
+      "n": [
+        "Martha Nussbaum",
+        "Apprendre la Philosophie"
+      ]
+    },
+    {
+      "t": "Marc-Aurèle : l'empereur philosophe",
+      "d": "2026-11-21",
+      "n": [
+        "Apprendre la Philosophie"
+      ]
+    },
+    {
+      "t": "L'histoire de Diogène le cynique",
+      "d": "2025-02-11",
+      "n": [
+        "L'histoire de Diogène",
+        "Diogène le Cynique",
+        "Diogène de Sinope"
+      ]
+    },
+    {
+      "t": "Hannah Arendt et la banalité du mal.",
+      "d": "2023-12-19",
+      "n": [
+        "Hannah Arendt",
+        "Adolph Eichmann"
+      ]
+    },
+    {
+      "t": "Freud : L'hypothèse de l'inconscient",
+      "d": "2023-12-04",
+      "n": [
+        "Sigmund Freud"
+      ]
+    },
+    {
+      "t": "Sartre : Nous sommes condamnés à la liberté",
+      "d": "2023-11-20",
+      "n": [
+        "Jean Paul Sartre",
+        "Selon Sartre"
+      ]
+    },
+    {
+      "t": "Peut-il être moral de mentir ?",
+      "d": "2023-10-22",
+      "n": [
+        "Benjamin Constant"
+      ]
+    }
+  ]
 }

@@ -31,30 +31,59 @@
     {
       "titre": "Episode 12 - Message pour Classdump, Readability, SnowStack, Developer Color Picker et Wrapper Obj-C pour SQLi",
       "date": "2009-07-23",
+      "noms": [
+        "Philippe Casgrain",
+        "Philippe Guitard",
+        "Developer Color Picker",
+        "Wrapper Obj"
+      ],
       "audio": "https://archive.org/download/cacaocast/cacaocast_12.mp3",
       "duree": 2006
     },
     {
       "titre": "Episode 11 - Google Quick Search Box, FastScripts, CocoaREST, l'App Store et Apple Design Awards",
       "date": "2009-06-29",
+      "noms": [
+        "Philippe Casgrain",
+        "Philippe Guitard",
+        "Jason Brennan",
+        "Google Quick Search Box",
+        "Apple Design Awards",
+        "World Community Grid"
+      ],
       "audio": "https://archive.org/download/cacaocast/cacaocast_11.mp3",
       "duree": 2887
     },
     {
       "titre": "Episode 10 - Les annonces de la WWDC 2009",
       "date": "2009-06-09",
+      "noms": [
+        "Philippe Casgrain",
+        "Philippe Guitard"
+      ],
       "audio": "https://archive.org/download/cacaocast/cacaocast_10.mp3",
       "duree": 2922
     },
     {
       "titre": "Episode 9 - Nos prédictions pour la WWDC 2009",
       "date": "2009-06-04",
+      "noms": [
+        "Philippe Casgrain",
+        "Philippe Guitard",
+        "Groupe Cocoa Development",
+        "App Store"
+      ],
       "audio": "https://archive.org/download/cacaocast/cacaocast_9.mp3",
       "duree": 3109
     },
     {
       "titre": "Episode 8 - Class Dump, KNAppGuide, JRFeedbackProvider, Quiz sur le langage C et Cappuccino 0.7",
       "date": "2009-05-21",
+      "noms": [
+        "Philippe Casgrain",
+        "Philippe Guitard",
+        "Class Dump"
+      ],
       "audio": "https://archive.org/download/cacaocast/cacaocast_8.mp3",
       "duree": 2306
     }
@@ -86,5 +115,378 @@
         "texte": "Je pensais avoir déjà commenté sur iTunes, mais j’en retrouve pas la trace. Podcast francophone que je suis depuis ses débuts et qui nous plonge dans l’actualité Apple et le développement MacOS/iOS.…"
       }
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Episode 1 - Snow Leopard, Open Radar, ClickToFlash et Qt",
+      "d": "2009-02-11",
+      "n": [
+        "Snow Leopard",
+        "Open Radar",
+        "Beta de Snow Leopard Open"
+      ]
+    },
+    {
+      "t": "Episode 2 - OmniObjectMeter, BWToolkit. 280 Atlas et Palm Pré",
+      "d": "2009-02-26",
+      "n": [
+        "Palm Pré",
+        "Brandon Walkin",
+        "Interface Builder",
+        "Framework Cocoa",
+        "Ruby On Rails"
+      ]
+    },
+    {
+      "t": "Episode 3 - OpenMeta, Pinch Media, Cocoa with Love et MacRuby",
+      "d": "2009-03-12",
+      "n": [
+        "Pinch Media",
+        "Core Animation"
+      ]
+    },
+    {
+      "t": "Episode 5 - WWDC 2009, MacHeist 3, Wolfenstein 3D, Slow Ride et Three20",
+      "d": "2009-04-02",
+      "n": [
+        "Slow Ride",
+        "Open Source Slow Ride"
+      ]
+    },
+    {
+      "t": "Episode 6 - App Store: le milliard, EyeTunes, JSTalk, Université Stanford et iPhone Tech Talk",
+      "d": "2009-04-25",
+      "n": [
+        "App Store",
+        "Université Stanford",
+        "Tech Talk",
+        "Framework Cocoa",
+        "Cours Cocoa Touch"
+      ]
+    },
+    {
+      "t": "Episode 7 - GitHub, Bitbucket, Launchpad et autres...",
+      "d": "2009-05-07",
+      "n": [
+        "Git Bitbucket",
+        "Mercurial Launchpad",
+        "Bazaar Murky",
+        "Client Subversion",
+        "Mac Google Code"
+      ]
+    },
+    {
+      "t": "Episode 8 - Class Dump, KNAppGuide, JRFeedbackProvider, Quiz sur le langage C et Cappuccino 0.7",
+      "d": "2009-05-21",
+      "n": [
+        "Class Dump"
+      ]
+    },
+    {
+      "t": "Episode 9 - Nos prédictions pour la WWDC 2009",
+      "d": "2009-06-04",
+      "n": [
+        "Groupe Cocoa Development",
+        "App Store"
+      ]
+    },
+    {
+      "t": "Episode 11 - Google Quick Search Box, FastScripts, CocoaREST, l'App Store et Apple Design Awards",
+      "d": "2009-06-29",
+      "n": [
+        "Google Quick Search Box",
+        "App Store",
+        "Apple Design Awards",
+        "Jason Brennan",
+        "World Community Grid"
+      ]
+    },
+    {
+      "t": "Episode 12 - Message pour Classdump, Readability, SnowStack, Developer Color Picker et Wrapper Obj-C pour SQLi",
+      "d": "2009-07-23",
+      "n": [
+        "Developer Color Picker",
+        "Wrapper Obj"
+      ]
+    },
+    {
+      "t": "Episode 13 - Daylight, jkraft.fr, ParseKit, RegexKit et quelques astuces...",
+      "d": "2009-08-19",
+      "n": [
+        "App Store Site",
+        "Jerome Kraft",
+        "Cocoa Astuce",
+        "Match Style",
+        "Tab Bars"
+      ]
+    },
+    {
+      "t": "Episode 14 - Nouveautés d'Apple, le nouveau job de Philippe, \"dot-notation\" en Obj-C 2.0, JQTouch et Clicktofl",
+      "d": "2009-09-11",
+      "n": [
+        "Steve Jobs"
+      ]
+    },
+    {
+      "t": "Episode 15 - C4[3], adoption de Snow Leopard, libdispatch, \"Weak Import\" en Obj-C et Instapaper",
+      "d": "2009-09-25",
+      "n": [
+        "Snow Leopard",
+        "Weak Import",
+        "Adoption de Snow Leopard",
+        "Omni Group",
+        "Grand Central Dispatch"
+      ]
+    },
+    {
+      "t": "Episode 16 - Un résumé de C4[3], CocoaBlitz et les six degrés de séparation sur Twitter",
+      "d": "2009-10-02",
+      "n": [
+        "Twitter Ecoutez"
+      ]
+    },
+    {
+      "t": "Episode 17 - CacaoBlitz 1",
+      "d": "2009-10-04",
+      "n": [
+        "Marketing Ecoutez"
+      ]
+    },
+    {
+      "t": "Episode 18 - CacaoBlitz 2",
+      "d": "2009-10-08",
+      "n": [
+        "Drance Boszko",
+        "Speirs Vazquez Lloyd Ecoutez"
+      ]
+    },
+    {
+      "t": "Episode 19 - CacaoBlitz 3",
+      "d": "2009-10-15",
+      "n": [
+        "Dribin Gerbarg Godwin-Jones Hess"
+      ]
+    },
+    {
+      "t": "Episode 20 - Nouveaux Macs, iPhone Tech Talk, App Store et Internationalisation des NIB...",
+      "d": "2009-10-22",
+      "n": [
+        "Nouveaux Macs",
+        "Tech Talk",
+        "App Store",
+        "Article de Wil Shipley",
+        "Article de Dan Wood Ecoutez"
+      ]
+    },
+    {
+      "t": "Episode 23 - ChocTop, M Cubed Software, iPhone Tech Talk, App Store et Pie Guy",
+      "d": "2009-11-29",
+      "n": [
+        "Cubed Software",
+        "Tech Talk",
+        "App Store",
+        "Pie Guy",
+        "Rogue Amoeba"
+      ]
+    },
+    {
+      "t": "Episode 24 - Shine, GCDrawKit, ZSync, Fossil et HGTip.com",
+      "d": "2009-12-10",
+      "n": [
+        "Mercurial Ecoutez"
+      ]
+    },
+    {
+      "t": "Episode 25 - BuildItWithMe.com, UIGetScreenImage, SnippetsApp, ack, LiveView et Mercurial Keyring Extension",
+      "d": "2009-12-24",
+      "n": [
+        "Mercurial Keyring Extension",
+        "Nicholas Zambetti",
+        "Aaron Hillegass",
+        "Trousseau Ecoutez"
+      ]
+    },
+    {
+      "t": "Episode 26 - ZSync, MagicHat, iPhone Simulator Cropper, liens vers l'App Store, 3D sur l'iPhone et Traduction",
+      "d": "2010-01-08",
+      "n": [
+        "Simulator Cropper",
+        "App Store",
+        "App Store Faites",
+        "Reilly Traduisez",
+        "Philippe Ecoutez"
+      ]
+    },
+    {
+      "t": "Episode 28 - Tweety10, PubSub, PNG sur iPhone et Nearest Neighbor",
+      "d": "2010-02-12",
+      "n": [
+        "Nearest Neighbor",
+        "Jeux Olympiques de Vancouver",
+        "Image Unit",
+        "Core Image Ecoutez"
+      ]
+    },
+    {
+      "t": "Episode 29 - Tweety10, App Store, Template Chooser, VirtualBox et hginit",
+      "d": "2010-02-25",
+      "n": [
+        "App Store",
+        "Template Chooser",
+        "Templace Chooser",
+        "Installez Linux",
+        "Mercurial Ecoutez"
+      ]
+    },
+    {
+      "t": "Episode 30 - L'App Store diabolique, Mac Developer Program et les Jeux sur Mac",
+      "d": "2010-03-11",
+      "n": [
+        "App Store",
+        "Mac Developer Program",
+        "Apple Mac Developer Program",
+        "Premium Les Jeux",
+        "Mac Ecoutez"
+      ]
+    },
+    {
+      "t": "Episode 31 - Bodega, CS5, Fraise, Safari Session Saver, MGTwitterEngine, XAuthTwitterEngine et cleanupd",
+      "d": "2010-03-26",
+      "n": [
+        "Safari Session Saver",
+        "App Store"
+      ]
+    },
+    {
+      "t": "Episode 32 - MonoTouch, Runtime Revolution Mobile, Objective-BASIC, HP Slate, Flash Mobile",
+      "d": "2010-04-01",
+      "n": [
+        "Runtime Revolution Mobile"
+      ]
+    },
+    {
+      "t": "Episode 34 - Gizmodo, API Dropbox, UMEKit, Sparkle Delta, QuickCursor, Dock iPad et iOctocat",
+      "d": "2010-04-22",
+      "n": [
+        "Sparkle Delta",
+        "Mac Sparkle Delta"
+      ]
+    },
+    {
+      "t": "Episode 35 - API Dropbox, WWDC 2010, PommeDev.com, Ingredients, mogenerator et Notational Velocity+SimpleNote",
+      "d": "2010-05-06",
+      "n": [
+        "Notational Velocity",
+        "Français Ingredients",
+        "Core Data"
+      ]
+    },
+    {
+      "t": "Episode 36 - C4, Ars Design Awards, Frameworks Omni, InAppSettingsKit, Mach-O-Scope, MacHg",
+      "d": "2010-05-21",
+      "n": [
+        "Ars Design Awards",
+        "Frameworks Omni",
+        "Mac Les",
+        "Mercurial Ecoutez"
+      ]
+    },
+    {
+      "t": "Episode 38 - En direct de la WWDC 2010",
+      "d": "2010-06-07",
+      "n": [
+        "Steve Jobs"
+      ]
+    },
+    {
+      "t": "Episode 39 - Les vidéos WWDC 2010, Safari 5, LLVM et LLDB, ThoMoNetworking",
+      "d": "2010-06-18",
+      "n": [
+        "Open Source"
+      ]
+    },
+    {
+      "t": "Episode 40 - MobileDL, iPhone Gradient Buttons, TouchJSON, TouchNotifications et ASIHTTPRequest",
+      "d": "2010-06-30",
+      "n": [
+        "Gradient Buttons"
+      ]
+    },
+    {
+      "t": "Episode 41 - AppStore, MacPaint au musée, libdispatch sur Debian, ShareKit, MGSplitViewController",
+      "d": "2010-08-26",
+      "n": [
+        "App Store",
+        "Grand Central Dispatch"
+      ]
+    },
+    {
+      "t": "Episode 42 - PhFacebook et les annonces Apple du 1er Septembre",
+      "d": "2010-09-02",
+      "n": [
+        "Philippe Casgrain Apple",
+        "Steve Jobs"
+      ]
+    },
+    {
+      "t": "Episode 43 - Philippe et son iPad, iOS 4.2 Beta, FlyCode, GitBox et un autre CocoaCast?",
+      "d": "2010-09-17",
+      "n": [
+        "L'expérience de Philippe",
+        "Thomas Balthazar"
+      ]
+    },
+    {
+      "t": "Episode 44 - l'AppleTV utilise iOS, Cours HTML5 chez O'Reilly, bitbucket, AppKido, iOS Beta Builder, XcodeColo",
+      "d": "2010-10-01",
+      "n": [
+        "Beta Builder"
+      ]
+    },
+    {
+      "t": "Episode 45 - OS X Lion?, GitX, HTTP Fetcher et Mobile Bookmark Bubble",
+      "d": "2010-10-15",
+      "n": [
+        "Mobile Bookmark Bubble"
+      ]
+    },
+    {
+      "t": "Episode 46 - Back to the Mac!",
+      "d": "2010-10-20",
+      "n": [
+        "Steve Jobs"
+      ]
+    },
+    {
+      "t": "Episode 47 - STO Synchro, Mac OS 10.6.5, Mockingbird, la vie sans Flash, KTPhotoBrowser et SDWebImage",
+      "d": "2010-11-11",
+      "n": [
+        "Synchro Mac"
+      ]
+    },
+    {
+      "t": "Episode 48 - iOS 4.2.1, Mac App Store, Hockey et TestFlight",
+      "d": "2010-11-25",
+      "n": [
+        "Mac App Store"
+      ]
+    },
+    {
+      "t": "Episode 49 - Codes promotionels, livres de nos auditeurs, AppFigures.com et ARKit",
+      "d": "2010-12-09",
+      "n": [
+        "Sylvain Gamel",
+        "Aurélien Gaymay"
+      ]
+    },
+    {
+      "t": "Episode 50 - Mac App Store, iAd Producer, Apple Developer Publications, Keynotopia et CocoaObjects.com",
+      "d": "2010-12-23",
+      "n": [
+        "Mac App Store",
+        "Apple Developer Publications",
+        "Store Keynotopia"
+      ]
+    }
+  ]
 }

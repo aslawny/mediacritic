@@ -28,36 +28,492 @@
   "updatedAt": "2026-11-23",
   "episodes_recents": [
     {
-      "titre": "Les coulisses du film \"Le gigolo\"",
-      "date": "2026-11-22",
-      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/414c9a1d-5c0e-4e39-8f8c-f75324f45c3b.mp3?_=1795324381",
-      "duree": 419
+      "titre": "Brigitte Fossey par Brigitte Fossey",
+      "date": "2026-12-06",
+      "noms": [
+        "Brigitte Fossey",
+        "Gens de Mogador",
+        "Cherche Midi",
+        "Vincent Perrot"
+      ],
+      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/35a2fa32-2663-4a5e-90ab-d5e641df4c51.mp3?_=1796535182",
+      "duree": 655
     },
     {
-      "titre": "Jean-Paul Belmondo par Patrick Sabatier",
-      "date": "2026-11-21",
-      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/f2a0fa9c-6479-417e-8af9-760d525a7ebc.mp3?_=1795237982",
-      "duree": 410
+      "titre": "Eliane Reyes revisite le cinéma !",
+      "date": "2026-12-05",
+      "noms": [
+        "Vincent Perrot",
+        "Eliane Reyes",
+        "Pop Ciné"
+      ],
+      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/6b200137-b82e-4ab4-ae52-d5876a15519e.mp3?_=1796449982",
+      "duree": 498
     },
     {
-      "titre": "Rocky n'est pas un film de boxe !",
-      "date": "2026-11-15",
-      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/de714989-4a2c-450e-b6f9-016c2414ea21.mp3?_=1794719883",
-      "duree": 623
+      "titre": "La pianiste classique Eliane Reyes revisite les BO de films",
+      "date": "2026-12-05",
+      "noms": [
+        "Vincent Perrot",
+        "Eliane Reyes",
+        "Pop Ciné"
+      ],
+      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/cb9a0466-a08d-4dd9-8ae1-7589365694e2.mp3?_=1796447882",
+      "duree": 710
     },
     {
-      "titre": "50 ans de cinéma en vidéo",
-      "date": "2026-11-14",
-      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/581d5c70-efce-432e-b0cc-557e9c900c7b.mp3?_=1794633481",
-      "duree": 412
+      "titre": "François de Roubaix : un caméléon sous la mer",
+      "date": "2026-11-29",
+      "noms": [
+        "François de Roubaix",
+        "Simon Lec'hvien",
+        "French Touch",
+        "Pop Ciné",
+        "Vincent Perrot"
+      ],
+      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/ce2afd58-946b-42c9-8876-0c6812eddd37.mp3?_=1795929482",
+      "duree": 467
     },
     {
-      "titre": "Alain Delon par Patrick Sabatier",
-      "date": "2026-11-08",
-      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/0a8ed576-d990-43fc-82c6-4d1696f85e8e.mp3?_=1794115082",
-      "duree": 643
+      "titre": "Philippe Noiret par Philippe Durant",
+      "date": "2026-11-28",
+      "noms": [
+        "Philippe Durant",
+        "Dominique Maillet",
+        "Philippe Noiret",
+        "Guy Trédaniel",
+        "Pop Ciné",
+        "Vincent Perrot"
+      ],
+      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/5bbe6761-bff6-476a-b12b-0854c511d003.mp3?_=1795843082",
+      "duree": 457
     }
   ],
-  "derniere_activite": "2026-11-22",
-  "frequence_jours": 5
+  "derniere_activite": "2026-12-06",
+  "frequence_jours": 1,
+  "passages": [
+    {
+      "t": "Brigitte Fossey par Brigitte Fossey",
+      "d": "2026-12-06",
+      "n": [
+        "Brigitte Fossey",
+        "Gens de Mogador",
+        "Cherche Midi"
+      ]
+    },
+    {
+      "t": "Eliane Reyes revisite le cinéma !",
+      "d": "2026-12-05",
+      "n": [
+        "Eliane Reyes"
+      ]
+    },
+    {
+      "t": "La pianiste classique Eliane Reyes revisite les BO de films",
+      "d": "2026-12-05",
+      "n": [
+        "Eliane Reyes"
+      ]
+    },
+    {
+      "t": "François de Roubaix : un caméléon sous la mer",
+      "d": "2026-11-29",
+      "n": [
+        "François de Roubaix",
+        "Simon Lec'hvien",
+        "French Touch"
+      ]
+    },
+    {
+      "t": "Philippe Noiret par Philippe Durant",
+      "d": "2026-11-28",
+      "n": [
+        "Philippe Noiret",
+        "Philippe Durant",
+        "Dominique Maillet",
+        "Guy Trédaniel"
+      ]
+    },
+    {
+      "t": "Les coulisses du film \"Le gigolo\"",
+      "d": "2026-11-22",
+      "n": [
+        "Jacques Deray",
+        "Jean-Claude Brialy",
+        "Agnès Vincent-Deray"
+      ]
+    },
+    {
+      "t": "Jean-Paul Belmondo par Patrick Sabatier",
+      "d": "2026-11-21",
+      "n": [
+        "Jean-Paul Belmondo",
+        "Patrick Sabatier"
+      ]
+    },
+    {
+      "t": "Rocky n'est pas un film de boxe !",
+      "d": "2026-11-15",
+      "n": [
+        "Sylvester Stallone",
+        "Laura Regouby",
+        "Rocky Balboa"
+      ]
+    },
+    {
+      "t": "50 ans de cinéma en vidéo",
+      "d": "2026-11-14",
+      "n": [
+        "Jérôme Wybon"
+      ]
+    },
+    {
+      "t": "Alain Delon par Patrick Sabatier",
+      "d": "2026-11-08",
+      "n": [
+        "Alain Delon",
+        "Patrick Sabatier",
+        "Editions du Rocher"
+      ]
+    },
+    {
+      "t": "Liane Foly, les souvenirs d'une cinéphile.",
+      "d": "2026-11-07",
+      "n": [
+        "Liane Foly",
+        "Claude Lelouch"
+      ]
+    },
+    {
+      "t": "Georges Lautner - l'œil du professionnel",
+      "d": "2026-11-01",
+      "n": [
+        "Georges Lautner",
+        "Sylvain Perret",
+        "Carlotta Films"
+      ]
+    },
+    {
+      "t": "Magnifique Belmondo",
+      "d": "2026-10-31",
+      "n": [
+        "Magnifique Belmondo",
+        "Cinémathèque Française",
+        "Clementine Deroudille"
+      ]
+    },
+    {
+      "t": "Alex Jaffray, ses disques à lui.",
+      "d": "2026-10-25",
+      "n": [
+        "Alex Jaffray",
+        "Au-delà de Supertramp",
+        "Stevie Wonder",
+        "Elton John",
+        "Ennio Morricone"
+      ]
+    },
+    {
+      "t": "David Lynch, entre rêve et réalité",
+      "d": "2026-10-24",
+      "n": [
+        "David Lynch",
+        "Twin Peaks",
+        "Elephant Man",
+        "Mulholland Drive",
+        "Odyssée David Lynch"
+      ]
+    },
+    {
+      "t": "Comment Clint Eastwood est-il devenu une icône du 7ème art ?",
+      "d": "2026-10-17",
+      "n": [
+        "Clint Eastwood",
+        "Sergio Leone",
+        "Inspecteur Harry",
+        "Philippe Lombard"
+      ]
+    },
+    {
+      "t": "« Fausse note » d'Alexandre Arcady",
+      "d": "2026-10-11",
+      "n": [
+        "Alexandre Arcady",
+        "Kad Merad",
+        "Benoît Poelvoorde"
+      ]
+    },
+    {
+      "t": "Laurent Ballesta \"fou de mer\" et d'image",
+      "d": "2026-10-10",
+      "n": [
+        "Laurent Ballesta",
+        "Fous de Mer",
+        "Festival International du Film",
+        "Image des Mondes Marins"
+      ]
+    },
+    {
+      "t": "Jean Gabin de A à Z",
+      "d": "2026-10-04",
+      "n": [
+        "Jean Gabin",
+        "Mathias Moncorgé"
+      ]
+    },
+    {
+      "t": "Alexandre Arcady en ciné-symphonie",
+      "d": "2026-10-03",
+      "n": [
+        "Alexandre Arcady",
+        "Grand Pardon",
+        "Symphonique Célébration",
+        "Palais des Congrès de Paris"
+      ]
+    },
+    {
+      "t": "Le meilleur de Jean Yanne selon François-Xavier Demaison",
+      "d": "2026-09-27",
+      "n": [
+        "Jean Yanne",
+        "François-Xavier Demaison",
+        "Cherche Midi"
+      ]
+    },
+    {
+      "t": "Le Paris de Dany Brillant",
+      "d": "2026-09-26",
+      "n": [
+        "Paris de Dany Brillant",
+        "Dany Brillant"
+      ]
+    },
+    {
+      "t": "Jean-Marie Poiré : Rire est une fête !",
+      "d": "2026-09-20",
+      "n": [
+        "Jean-Marie Poiré",
+        "Christian Clavier",
+        "Père Noël"
+      ]
+    },
+    {
+      "t": "Les meilleurs films à voir bientôt",
+      "d": "2026-09-19",
+      "n": [
+        "Stéphane Boudsocq",
+        "Alexandre Arcady",
+        "Brad Pitt",
+        "Tom Cruise"
+      ]
+    },
+    {
+      "t": "Bienvenue à Hollywood...sur Marne !",
+      "d": "2026-09-13",
+      "n": [
+        "Maude Guilbert la Présidente"
+      ]
+    },
+    {
+      "t": "Céline Dion et le cinéma",
+      "d": "2026-09-12",
+      "n": [
+        "Céline Dion",
+        "Fabien Lecoeuvre",
+        "Hugo Images",
+        "Stuart Little"
+      ]
+    },
+    {
+      "t": "RTL Pop Ciné - Hommage à Jean-Paul Rappeneau",
+      "d": "2026-09-06",
+      "n": [
+        "Jean-Paul Rappeneau",
+        "Michel Legrand"
+      ]
+    },
+    {
+      "t": "Philippe Besson, intime",
+      "d": "2026-09-05",
+      "n": [
+        "Philippe Besson",
+        "Éditions Julliard"
+      ]
+    },
+    {
+      "t": "Philippe Besson intime",
+      "d": "2026-09-05",
+      "n": [
+        "Philippe Besson",
+        "Éditions Julliard"
+      ]
+    },
+    {
+      "t": "Hommage à Dolly Parton",
+      "d": "2026-08-30",
+      "n": [
+        "Dolly Parton"
+      ]
+    },
+    {
+      "t": "Harry Potter à Versailles !",
+      "d": "2026-08-29",
+      "n": [
+        "Harry Potter"
+      ]
+    },
+    {
+      "t": "Alice Taglioni de la comédie à la musique",
+      "d": "2026-06-28",
+      "n": [
+        "Alice Taglioni"
+      ]
+    },
+    {
+      "t": "Les coulisses de \"Règlements de comptes à O.K. Corral\"",
+      "d": "2026-06-27",
+      "n": [
+        "Kirk Doulas",
+        "Burt Lancaster",
+        "Jean-François Giré"
+      ]
+    },
+    {
+      "t": "\"La petite\" de Louis malle : pourrait-on tourner ce film aujourd'hui ?",
+      "d": "2026-06-21",
+      "n": [
+        "Louis Malle",
+        "Pretty Baby",
+        "Brooke Shields",
+        "Aurore Renaud"
+      ]
+    },
+    {
+      "t": "Bruno Coulais, invité d'honneur du Festival Cinéma & Musique de La Baule.",
+      "d": "2026-06-20",
+      "n": [
+        "Bruno Coulais",
+        "Festival Cinéma",
+        "Musique de La Baule"
+      ]
+    },
+    {
+      "t": "\"James Bond contre l'Amazon\"",
+      "d": "2026-06-14",
+      "n": [
+        "James Bond",
+        "Festival de Cannes",
+        "Kevin Collette"
+      ]
+    },
+    {
+      "t": "\"Exile to Hollywood\", les BO mythiques de l'âge d'or du cinéma",
+      "d": "2026-06-13",
+      "n": [
+        "Exile To Hollywood",
+        "Isabelle Durin",
+        "Michael Ertzscheid",
+        "Alfred Hitchcock"
+      ]
+    },
+    {
+      "t": "Alex Vizorek , de la 1ère à la dernière œuvre",
+      "d": "2026-06-07",
+      "n": [
+        "Alex Vizorek",
+        "Michel Lafon",
+        "Alfred Hitchcock",
+        "Alain Delon"
+      ]
+    },
+    {
+      "t": "Marilyn Monroe, icône éternelle",
+      "d": "2026-06-06",
+      "n": [
+        "Marilyn Monroe",
+        "Laurent Morlet",
+        "Gouvernante de Marilyn",
+        "Eunice Murray"
+      ]
+    },
+    {
+      "t": "Lambert Wilson chante les classiques du cinéma",
+      "d": "2026-05-31",
+      "n": [
+        "Lambert Wilson",
+        "Salle Gaveau"
+      ]
+    },
+    {
+      "t": "Gérard Jugnot, invité d'honneur du Festival CineComedies de Lens-Liévin",
+      "d": "2026-05-30",
+      "n": [
+        "Gérard Jugnot"
+      ]
+    },
+    {
+      "t": "Dans les coulisses du tournage de la série Lucky Luke...en BD !",
+      "d": "2026-05-24",
+      "n": [
+        "Lucky Luke"
+      ]
+    },
+    {
+      "t": "Bourvil et Patrick Préjean à bicyclette",
+      "d": "2026-05-23",
+      "n": [
+        "Patrick Préjean",
+        "Alex Joffé",
+        "Monique Tarbès",
+        "Robert Hirsch"
+      ]
+    },
+    {
+      "t": "Pourquoi Marcel Pagnol est-il toujours aussi moderne ?",
+      "d": "2026-05-17",
+      "n": [
+        "Marcel Pagnol",
+        "Sylvain Chomet",
+        "Monsieur Pagnol",
+        "Nicolas Pagnol"
+      ]
+    },
+    {
+      "t": "\"J'ai tout fait à Cannes, sauf le ménage !\" : Claude Lelouch raconte ses souvenirs du Festival de Cannes",
+      "d": "2026-05-16",
+      "n": [
+        "Claude Lelouch",
+        "Festival de Cannes",
+        "Anouk Aimée",
+        "Jean-Louis Trintignant",
+        "Petit Matin Week-end"
+      ]
+    },
+    {
+      "t": "Sophie, la nouvelle héroïne de Katherine Pancol",
+      "d": "2026-05-10",
+      "n": [
+        "Katherine Pancol"
+      ]
+    },
+    {
+      "t": "Musiques et chansons chez Quentin Tarantino",
+      "d": "2026-05-09",
+      "n": [
+        "Quentin Tarantino",
+        "Festival de Cannes",
+        "Pulp Fiction",
+        "Philippe Roure",
+        "Hugo Doc"
+      ]
+    },
+    {
+      "t": "Fabien Onteniente, du HLM au box-office",
+      "d": "2026-05-03",
+      "n": [
+        "Fabien Onteniente",
+        "Michel Audiard"
+      ]
+    }
+  ]
 }

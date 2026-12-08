@@ -27,25 +27,29 @@
   "addedAt": "2026-08-14",
   "updatedAt": "2026-12-06",
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-05",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mostrecent",
+    "releve": "2026-12-08",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "123s456b",
+        "titre": "Super",
+        "texte": "Cela fait des années que j’écoute l’Afrique enchantée et maintenant l’Afrique en Solo. C’est toujours avec autant de plaisir que j’écoute cette émission.…"
+      },
+      {
+        "note": 5,
+        "auteur": "sekwon75",
+        "titre": "J'aime beaucoup !!!",
+        "texte": "Avec beaucoup de tristesse j'ai écouté la dernière de l'Afrique enchantée et pas le plus grand des hasards je ton sur notre amis Soro Solo.... Je suis super content. Continue à nous faire découvrir la culture et la musique du continent africain.... Merci"
+      },
+      {
+        "note": 5,
+        "auteur": "jrecamier28",
+        "titre": "Fantastique Soro",
+        "texte": "J’ai toujours aimé cette émission et suis heureuse de la retrouver quotidiennement cet été. Soro Solo nous parle d’histoire, de peuples et de conscience. Il nous fait écouter les plus belles musiques et les plus beaux textes d’Afrique. Merci"
+      }
     ]
   }
 }

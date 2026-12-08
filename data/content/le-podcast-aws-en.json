@@ -29,6 +29,12 @@
     {
       "titre": "Série d'été : le mic-mac — Mach, XNU, Darwin",
       "date": "2026-08-28",
+      "noms": [
+        "Carnegie Mellon",
+        "Mach de Richard Rashid",
+        "Avie Tevanian",
+        "Steve Jobs"
+      ],
       "audio": "https://op3.dev/e,pg=d8347e02-cf46-566b-924b-468b4d848aee/dts.podtrac.com/redirect.mp3/podcast.stormacq.net/awsfr/media/382.mp3",
       "duree": 2429
     },
@@ -80,5 +86,407 @@
       "apple:mc/mosthelpful",
       "apple:mc/mostrecent"
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Série d'été : le mic-mac — Mach, XNU, Darwin",
+      "d": "2026-08-28",
+      "n": [
+        "Carnegie Mellon",
+        "Mach de Richard Rashid",
+        "Avie Tevanian",
+        "Steve Jobs"
+      ]
+    },
+    {
+      "t": "Série d'été : la rébellion",
+      "d": "2026-07-17",
+      "n": [
+        "Bell Labs"
+      ]
+    },
+    {
+      "t": "Domotique DIY avec LoRaWAN et AWS IoT Core",
+      "d": "2026-07-03",
+      "n": [
+        "Maximilien Charlier",
+        "Neco Technologies",
+        "Grafana Cloud"
+      ]
+    },
+    {
+      "t": "WIT : La toile et ProPulse, l'inclusion numérique par EM Lyon",
+      "d": "2026-07-01",
+      "n": [
+        "Émilie Guichard",
+        "Lyon Business School",
+        "Tech School"
+      ]
+    },
+    {
+      "t": "Groupe SEB × Amazon Quick : l'IA au service du contenu produit",
+      "d": "2026-06-26",
+      "n": [
+        "Amazon Quick",
+        "Julie Paget",
+        "Content Factory du Groupe",
+        "Maëlle Boucher",
+        "Solution Architect"
+      ]
+    },
+    {
+      "t": "19 juin 2026 - S3 Annotations, WAF AI Monetization, Bedrock Knowledge Base, et AWS Blocks",
+      "d": "2026-06-19",
+      "n": [
+        "Bedrock Knowledge Base",
+        "Summit New York",
+        "Amazon Bedrock Managed Knowledge",
+        "Smart Parsing",
+        "Agentic Retriever"
+      ]
+    },
+    {
+      "t": "PayFit : -40% sur la facture AWS en migrant vers les services managés",
+      "d": "2026-06-12",
+      "n": [
+        "Staff Engineer"
+      ]
+    },
+    {
+      "t": "5 juin 2026 - Cognito multi-région, GPT-5.5 sur Bedrock, Claude Opus 4.8, Resilience Hub, OpenSearch Serverles",
+      "d": "2026-06-05",
+      "n": [
+        "Claude Opus",
+        "Resilience Hub",
+        "Amazon Cognito",
+        "Amazon Bedrock",
+        "Secrets Manager"
+      ]
+    },
+    {
+      "t": "La Centrale : de la marketplace auto à la plateforme d'agents IA avec Bedrock AgentCore",
+      "d": "2026-05-29",
+      "n": [
+        "Thomas Berger",
+        "Fabien Roussel",
+        "Amazon Bedrock",
+        "Strands Agents",
+        "Bedrock Converse"
+      ]
+    },
+    {
+      "t": "22 mai 2026 - Claude Platform on AWS, Interconnect avec OCI, ExtendDB, Aurora DSQL CDC, et nouveautés ECS, Clo",
+      "d": "2026-05-22",
+      "n": [
+        "Claude Platform",
+        "Oracle Cloud"
+      ]
+    },
+    {
+      "t": "AXA : l'IA agentique au service du développement logiciel",
+      "d": "2026-05-15",
+      "n": [
+        "Tanguy Combe",
+        "Lead Engineering Product Manager",
+        "Digital Commercial Platform"
+      ]
+    },
+    {
+      "t": "Willa : vingt ans d'engagement pour l'entrepreneuriat des femmes",
+      "d": "2026-05-13",
+      "n": [
+        "Flore Egnell"
+      ]
+    },
+    {
+      "t": "8 mai 2026 - AWS MCP Server GA, Agent Toolkit, WorkSpaces pour agents IA, AgentCore Payments, et SAM WebSocket",
+      "d": "2026-05-08",
+      "n": [
+        "Agent Toolkit",
+        "Data Analytics",
+        "Amazon Bedrock",
+        "Console Mobile App"
+      ]
+    },
+    {
+      "t": "CFM : 60000 CPUs et des milliers de jobs sur AWS Batch",
+      "d": "2026-05-01",
+      "n": [
+        "Capital Fund Management",
+        "Summit Paris",
+        "Julien Lafaye",
+        "Otmane El Ansary"
+      ]
+    },
+    {
+      "t": "Les talents du numérique : attirer, former, diversifier",
+      "d": "2026-04-29",
+      "n": [
+        "Rémi Ferrand",
+        "Talents du Numérique",
+        "Destination Numérique"
+      ]
+    },
+    {
+      "t": "Claude Opus 4.7, AWS Interconnect, AgentCore, Lambda Durable Functions, et S3 Files sur Lambda. Les nouveautés",
+      "d": "2026-04-24",
+      "n": [
+        "Claude Opus",
+        "Lambda Durable Functions",
+        "Anthropic Claude Opus",
+        "Amazon Bedrock",
+        "Google Cloud"
+      ]
+    },
+    {
+      "t": "Thales FlytEDGE : le cloud s'invite dans le divertissement en vol",
+      "d": "2026-04-17",
+      "n": [
+        "Thales In Fly Experience",
+        "Frédéric Faria",
+        "Chief Technology",
+        "Engineering Officer",
+        "Yann Nicolas"
+      ]
+    },
+    {
+      "t": "Ma Voie : Quand l'IA aide les jeunes à retrouver le chemin de l'emploi",
+      "d": "2026-04-15",
+      "n": [
+        "En France",
+        "France Travail"
+      ]
+    },
+    {
+      "t": "10 avril 2026 - S3 Files, ECS Managed Daemons, Sustainability Console, Polly Streaming, et services en fin de ",
+      "d": "2026-04-10",
+      "n": [
+        "Managed Daemons",
+        "Sustainability Console",
+        "Polly Streaming",
+        "Managed Instances",
+        "Amazon Polly"
+      ]
+    },
+    {
+      "t": "RunsOn : faites tourner vos GitHub Actions dans votre compte AWS",
+      "d": "2026-04-03",
+      "n": [
+        "Cyril Rohr",
+        "App Runner",
+        "Open Telemetry"
+      ]
+    },
+    {
+      "t": "80 % de sorties vers l'emploi : l'insertion par les infrastructures numériques",
+      "d": "2026-04-01",
+      "n": [
+        "Florian Du Boys",
+        "Impala Avenir",
+        "Plombiers du Numérique",
+        "Neo Telecom",
+        "Digital Reality"
+      ]
+    },
+    {
+      "t": "27 mars 2026 - S3 namespaces, SAM Kiro Power, Lambda Rust et Bedrock AgentCore Runtime",
+      "d": "2026-03-27",
+      "n": [
+        "Kiro Power",
+        "Lambda Rust",
+        "Unified Studio",
+        "Claude Code",
+        "Lambda Managed Instance"
+      ]
+    },
+    {
+      "t": "Aura Aero : 2000 coeurs pour concevoir un avion dans le cloud",
+      "d": "2026-03-20",
+      "n": [
+        "Aura Aero",
+        "Marc Germain",
+        "Rémi Magnon",
+        "Scale-Out Computing"
+      ]
+    },
+    {
+      "t": "Kesk'IA : l'IA au service des territoires, portée par les talents des quartiers populaires",
+      "d": "2026-03-18",
+      "n": [
+        "Morad Atik",
+        "Sarrah Difallah",
+        "Banque des Territoires"
+      ]
+    },
+    {
+      "t": "13 mars 2026 - Bedrock AgentCore, Bedrock Observability, Builder ID, Lightsail, AWS CLI, et Copilot CLI",
+      "d": "2026-03-13",
+      "n": [
+        "Bedrock Observability",
+        "Amazon Bedrock",
+        "Amazon Lightsail",
+        "Express Mode"
+      ]
+    },
+    {
+      "t": "Club Med : sans serveur pour 3 milliards de requêtes / mois",
+      "d": "2026-03-06",
+      "n": [
+        "Club Med",
+        "Jérémy Wallez"
+      ]
+    },
+    {
+      "t": "AWS in Communities : l'impact local de nos datacenters",
+      "d": "2026-03-04",
+      "n": [
+        "Carlos Valdes",
+        "Kevin Themyr",
+        "Impala Avenir",
+        "Plombiers du Numérique",
+        "Petite Planète"
+      ]
+    },
+    {
+      "t": "27 février 2026 - GameDay, EC2, Elemental Inference, SageMaker Nova, et Claude Sonnet 4.6",
+      "d": "2026-02-27",
+      "n": [
+        "Elemental Inference",
+        "Claude Sonnet",
+        "Amazon Bedrock"
+      ]
+    },
+    {
+      "t": "Doctolib : 20k requêtes/sec sur Graviton et Karpenter",
+      "d": "2026-02-20",
+      "n": [
+        "Bertrand Paquet",
+        "Principal Reliability Engineer"
+      ]
+    },
+    {
+      "t": "Sista Fund : l'entrepreneuriat comme nouveau féminisme",
+      "d": "2026-02-18",
+      "n": [
+        "Sista Fund",
+        "Tatiana Jama"
+      ]
+    },
+    {
+      "t": "13 février 2026 - Kiro 0.9, Opus 4.6, Bedrock, EC2, Aurora DSQL, et ECS",
+      "d": "2026-02-13",
+      "n": [
+        "Claude Opus",
+        "Coder Next",
+        "Amazon Bedrock",
+        "Intel Xeon",
+        "Network Load Balancers"
+      ]
+    },
+    {
+      "t": "Sista : lever les barrières du financement pour les femmes entrepreneurs",
+      "d": "2026-02-04",
+      "n": [
+        "Marie Millet",
+        "Dasha Zuyeva"
+      ]
+    },
+    {
+      "t": "Comprendre, calculer et réduire vos émissions carbone sur AWS",
+      "d": "2026-01-23",
+      "n": [
+        "Philippe Demaison",
+        "Customer Carbon Footprint Tool"
+      ]
+    },
+    {
+      "t": "WIT: AWS Tech Alliance",
+      "d": "2026-01-21",
+      "n": [
+        "Tech Alliance",
+        "Pierre Tschirhart",
+        "Tech Alliance France",
+        "Education Equity Initiative"
+      ]
+    },
+    {
+      "t": "16 janvier 2026 - AWS European Sovereign Cloud, Lambda, EC2, ECS et plus",
+      "d": "2026-01-16",
+      "n": [
+        "European Sovereign Cloud",
+        "Amazon Quick",
+        "Managed Instances",
+        "Availability Zone"
+      ]
+    },
+    {
+      "t": "Maturité, confiance et souveraineté : le trio gagnant en 2026",
+      "d": "2026-01-09",
+      "n": [
+        "Clément David",
+        "Théodo Cloud",
+        "Théodo Data"
+      ]
+    },
+    {
+      "t": "Comment échouer son architecture event-driven : 12 pièges à éviter",
+      "d": "2026-01-02",
+      "n": [
+        "Hassane Moustapha",
+        "Enterprise Service Bus"
+      ]
+    },
+    {
+      "t": "Faire tourner des modèles d'IA en JavaScript : expérimentation ou réalité ?",
+      "d": "2025-12-26",
+      "n": [
+        "Days Paris",
+        "Yassine Benabbas",
+        "Hugging Face",
+        "Web Workers",
+        "Gemini Nano"
+      ]
+    },
+    {
+      "t": "AWS European Sovereign Cloud : le cloud souverain européen",
+      "d": "2025-12-19",
+      "n": [
+        "European Sovereign Cloud",
+        "Stephan Hadinger",
+        "Stéphane Israël",
+        "Ariane Espace"
+      ]
+    },
+    {
+      "t": "Récap reInvent 2025 à froid : Graviton 5, Lambda évolue et les coûts baissent.",
+      "d": "2025-12-12",
+      "n": [
+        "Pascal Martin",
+        "Principal Engineer",
+        "Bedrock Streaming",
+        "Matt Garman",
+        "Werner Vogels"
+      ]
+    },
+    {
+      "t": "AWS re:Invent 25 re:Cap, partie 2",
+      "d": "2025-12-05",
+      "n": [
+        "Virginie Mativet",
+        "Nova Forge",
+        "Open Search"
+      ]
+    },
+    {
+      "t": "AWS re:Invent 25 re:Cap, partie 1",
+      "d": "2025-12-02",
+      "n": [
+        "Mathieu Bonnet",
+        "Cloud Center",
+        "Sopra Steria",
+        "Agent Core",
+        "Agent Core Memory"
+      ]
+    }
+  ]
 }

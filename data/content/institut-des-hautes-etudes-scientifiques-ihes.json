@@ -28,34 +28,77 @@
   "updatedAt": "2026-08-27",
   "episodes_recents": [
     {
-      "titre": "IHES - A Place of Freedom for Outstanding Scientists",
-      "date": "2026-11-18",
-      "video": "EqDF5PdH8Kw"
+      "titre": "Marc Burger - 2/4 Two Applications of the Arithmetic Margulis Lemma",
+      "date": "2026-12-05",
+      "noms": [
+        "Marc Burger"
+      ],
+      "video": "2VX05pKnSZE"
     },
     {
-      "titre": "Stéphanie Debette - Santé cérébrale, défi sociétal du 21e siècle",
-      "date": "2026-11-13",
-      "video": "q-YAqbmqzbM"
+      "titre": "Robert Penner - Geometric and Quasi-Thermodynamic Principles of Protein Dynamics",
+      "date": "2026-12-04",
+      "video": "uZR1g2Qltn0"
     },
     {
-      "titre": "Qiaochu Ma - Gromov's Simplicial Volume Vanishing Conjecture for Positive Scalar Curvature",
-      "date": "2026-11-03",
-      "video": "4FzeDq-FgRc"
+      "titre": "Marc Burger - 1/4 Two Applications of the Arithmetic Margulis Lemma",
+      "date": "2026-12-02",
+      "video": "kBZJpUijdc4"
     },
     {
-      "titre": "Vladimir Dragovich - Complexity of Lasso with Normalized Data",
-      "date": "2026-10-30",
-      "video": "U6sZpOF9XN0"
+      "titre": "Ruobing Zhang - Existence and rigidity of Poincaré-Einstein metrics (II)",
+      "date": "2026-11-30",
+      "noms": [
+        "Yuxin Ge",
+        "Ruobing Zhang",
+        "San Diego"
+      ],
+      "video": "CNZQeHTtJ5U"
     },
     {
-      "titre": "Yin-Chen He - 4/4 Fuzzy Sphere Meets CFT : 3D Ising, Fermions and Gauge Theories",
-      "date": "2026-10-28",
-      "video": "HIUyq-A-fxw"
+      "titre": "Sun-Yung Alice Chang - Existence and rigidity of Poincaré-Einstein metrics (I)",
+      "date": "2026-11-30",
+      "noms": [
+        "Yuxin Ge",
+        "Sun-Yung Alice Chang",
+        "Princeton University"
+      ],
+      "video": "XgrgsLyyvyY"
     }
   ],
-  "derniere_activite": "2026-11-18",
+  "derniere_activite": "2026-12-05",
   "frequence_jours": 1,
   "videos": [
+    {
+      "titre": "Marc Burger - 2/4 Two Applications of the Arithmetic Margulis Lemma",
+      "date": "2026-12-05",
+      "video": "2VX05pKnSZE"
+    },
+    {
+      "titre": "Robert Penner - Geometric and Quasi-Thermodynamic Principles of Protein Dynamics",
+      "date": "2026-12-04",
+      "video": "uZR1g2Qltn0"
+    },
+    {
+      "titre": "Marc Burger - 1/4 Two Applications of the Arithmetic Margulis Lemma",
+      "date": "2026-12-02",
+      "video": "kBZJpUijdc4"
+    },
+    {
+      "titre": "Ruobing Zhang - Existence and rigidity of Poincaré-Einstein metrics (II)",
+      "date": "2026-11-30",
+      "video": "CNZQeHTtJ5U"
+    },
+    {
+      "titre": "Sun-Yung Alice Chang - Existence and rigidity of Poincaré-Einstein metrics (I)",
+      "date": "2026-11-30",
+      "video": "XgrgsLyyvyY"
+    },
+    {
+      "titre": "Gioacchino Antonelli - Spaces of metrics with positive spectral scalar curvature",
+      "date": "2026-11-23",
+      "video": "Q-rMKpImAGk"
+    },
     {
       "titre": "IHES - A Place of Freedom for Outstanding Scientists",
       "date": "2026-11-18",
@@ -100,36 +143,106 @@
       "titre": "Xuan Yao - Quantification of $C^0$-convergence in dimension 3 (II)",
       "date": "2026-10-21",
       "video": "8B5wkXqSF1Y"
+    }
+  ],
+  "passages": [
+    {
+      "t": "Marc Burger - 2/4 Two Applications of the Arithmetic Margulis Lemma",
+      "d": "2026-12-05",
+      "n": [
+        "Marc Burger"
+      ]
     },
     {
-      "titre": "Liam Mazurowski - Quantification of $C^0$-convergence in dimension 3 (I)",
-      "date": "2026-10-21",
-      "video": "8bRx7LJNbl8"
+      "t": "Ruobing Zhang - Existence and rigidity of Poincaré-Einstein metrics (II)",
+      "d": "2026-11-30",
+      "n": [
+        "Yuxin Ge",
+        "Ruobing Zhang",
+        "San Diego"
+      ]
     },
     {
-      "titre": "Yin-Chen He - 1/4 Fuzzy Sphere Meets CFT : 3D Ising, Fermions and Gauge Theories",
-      "date": "2026-10-21",
-      "video": "in3N-o2dwoM"
+      "t": "Sun-Yung Alice Chang - Existence and rigidity of Poincaré-Einstein metrics (I)",
+      "d": "2026-11-30",
+      "n": [
+        "Yuxin Ge",
+        "Sun-Yung Alice Chang",
+        "Princeton University"
+      ]
     },
     {
-      "titre": "Jean-Baptiste Stiegler - Collapsing of Polygons",
-      "date": "2026-10-19",
-      "video": "EiikavJ-su8"
+      "t": "Gioacchino Antonelli - Spaces of metrics with positive spectral scalar curvature",
+      "d": "2026-11-23",
+      "n": [
+        "Gioacchino Antonelli"
+      ]
     },
     {
-      "titre": "Valentin Ovsienko - \"Quantum'' Rational Numbers",
-      "date": "2026-10-17",
-      "video": "zSAbQKq7Hg8"
+      "t": "Stéphanie Debette - Santé cérébrale, défi sociétal du 21e siècle",
+      "d": "2026-11-13",
+      "n": [
+        "Stéphanie Debette",
+        "Institut du Cerveau"
+      ]
     },
     {
-      "titre": "Vladimir Fock - Tau function and all that",
-      "date": "2026-10-17",
-      "video": "5TJHmmfhpHw"
+      "t": "Qiaochu Ma - Gromov's Simplicial Volume Vanishing Conjecture for Positive Scalar Curvature",
+      "d": "2026-11-03",
+      "n": [
+        "Jinmin Wang",
+        "Zhizhang Xie",
+        "Guoliang Yu",
+        "Qiaochu Ma"
+      ]
     },
     {
-      "titre": "Michal Zwierzynski - Area-Normalized Pentagram Map",
-      "date": "2026-10-17",
-      "video": "0BjLfrysNKg"
+      "t": "Vladimir Dragovich - Complexity of Lasso with Normalized Data",
+      "d": "2026-10-30",
+      "n": [
+        "Normalized Data Vladimir Dragovich"
+      ]
+    },
+    {
+      "t": "Yin-Chen He - 4/4 Fuzzy Sphere Meets CFT : 3D Ising, Fermions and Gauge Theories",
+      "d": "2026-10-28",
+      "n": [
+        "Yin-Chen He",
+        "Perimeter Institute"
+      ]
+    },
+    {
+      "t": "Sergei Tabachnikov - Movable n4 Configurations",
+      "d": "2026-10-27",
+      "n": [
+        "Sergei Tabachnikov",
+        "Penn State University"
+      ]
+    },
+    {
+      "t": "Yin-Chen He - 3/4 Fuzzy Sphere Meets CFT : 3D Ising, Fermions and Gauge Theories",
+      "d": "2026-10-26",
+      "n": [
+        "Yin-Chen He",
+        "Perimeter Institute"
+      ]
+    },
+    {
+      "t": "Yin-Chen He - 2/4 Fuzzy Sphere Meets CFT : 3D Ising, Fermions and Gauge Theories",
+      "d": "2026-10-23",
+      "n": [
+        "Yin-Chen He",
+        "Perimeter Institute"
+      ]
+    },
+    {
+      "t": "Xuan Yao - Quantification of $C^0$-convergence in dimension 3 (II)",
+      "d": "2026-10-21",
+      "n": [
+        "Gromov's Quantification",
+        "Convergence Conjecture",
+        "Xuan Yao"
+      ]
     }
   ]
 }

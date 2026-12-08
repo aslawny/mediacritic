@@ -28,34 +28,61 @@
   "updatedAt": "2026-09-18",
   "episodes_recents": [
     {
+      "titre": "Comment une cyberattaque progresse dans une entreprise ?",
+      "date": "2026-11-26",
+      "noms": [
+        "Red Team",
+        "Purple Team",
+        "Blue Team",
+        "Kali Linux",
+        "Bref Technologie"
+      ],
+      "video": "AXxO5UCohZA"
+    },
+    {
       "titre": "Cybersécurité, découvre 10 métiers et leurs vraies missions",
       "date": "2026-11-15",
+      "noms": [
+        "Kali Linux",
+        "Bref Technologie"
+      ],
       "video": "rYAdgJWy5bY"
     },
     {
       "titre": "Apprends la cybersécurité avec l’IA, sans esquiver l’effort",
       "date": "2026-11-11",
+      "noms": [
+        "Kali Linux",
+        "Bref Technologie"
+      ],
       "video": "DgqDFJ28zKE"
     },
     {
       "titre": "Si je devais apprendre la cybersécurité de zéro",
       "date": "2026-11-10",
+      "noms": [
+        "Kali Linux"
+      ],
       "video": "RIJN6tqNrc4"
     },
     {
       "titre": "Les logs révèlent ce qu’un scan ne voit pas",
       "date": "2026-11-10",
+      "noms": [
+        "Kali Linux",
+        "Bref Technologie"
+      ],
       "video": "oRMTPh_BJiU"
-    },
-    {
-      "titre": "Apprendre la cybersécurité : évite ces 11 pièges classiques 🔍 #cybersecurity #tech",
-      "date": "2026-10-30",
-      "video": "Le77vr6e3x0"
     }
   ],
-  "derniere_activite": "2026-11-15",
+  "derniere_activite": "2026-11-26",
   "frequence_jours": 5,
   "videos": [
+    {
+      "titre": "Comment une cyberattaque progresse dans une entreprise ?",
+      "date": "2026-11-26",
+      "video": "AXxO5UCohZA"
+    },
     {
       "titre": "Cybersécurité, découvre 10 métiers et leurs vraies missions",
       "date": "2026-11-15",
@@ -125,11 +152,24 @@
       "titre": "L'IA installe du code malveillant : comment est-ce possible ?",
       "date": "2026-09-13",
       "video": "iYOKk2vOTC4"
+    }
+  ],
+  "passages": [
+    {
+      "t": "Comment une cyberattaque progresse dans une entreprise ?",
+      "d": "2026-11-26",
+      "n": [
+        "Red Team",
+        "Purple Team",
+        "Blue Team"
+      ]
     },
     {
-      "titre": "Cybersécurité L'art du mini projet pour progresser vraiment !",
-      "date": "2026-09-02",
-      "video": "M_P6Kh_JBxQ"
+      "t": "Tu tapes la bonne adresse et arrives sur un faux site",
+      "d": "2026-10-09",
+      "n": [
+        "Cache Poisoning"
+      ]
     }
   ]
 }
