@@ -25,29 +25,64 @@
     "psychologie"
   ],
   "addedAt": "2026-05-20",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
       "titre": "04. Têtologie",
       "date": "2019-10-15",
+      "noms": [
+        "Terry Pratchett",
+        "Mémé Ciredutemps",
+        "Sir Terry Pratchett",
+        "Tiphaine Patraque"
+      ],
       "audio": "https://stats.podcloud.fr/devperso/04-tetologie/enclosure.96d6abf6279ad53e57c5f7786620fabebd35284635ca6865fb3309c0928b4b33.mp3?p=f",
       "duree": 2846
     },
     {
       "titre": "03. Miroirs et fumées",
       "date": "2018-11-07",
+      "noms": [
+        "Seigneur des Anneaux",
+        "Peter Jackson Star Wars",
+        "Georges Lucas",
+        "Neil Gaiman",
+        "Elisa Bes",
+        "César Bastos",
+        "Hommage Collatéral"
+      ],
       "audio": "https://stats.podcloud.fr/devperso/03-miroirs-et-fumees/enclosure.df7ea44866a95faa5f0f2c05f3e9de8dc297d64dcd21650fd211970cd0af27ad.mp3?p=f",
       "duree": 2694
     },
     {
       "titre": "02. La forêt empoisonnée",
       "date": "2018-05-25",
+      "noms": [
+        "Bene Gesserit",
+        "Vallée du Vent",
+        "Hayao Miyazaki",
+        "Franck Herbert",
+        "David Lynch",
+        "John Harrison",
+        "Elisa Bes",
+        "César Bastos"
+      ],
       "audio": "https://stats.podcloud.fr/devperso/02-la-foret-empoisonnee/enclosure.d8fe628c30c331a55e28de27c9d2aed930c30828074197634e9dd60408e17d6d.mp3?p=f",
       "duree": 2201
     },
     {
       "titre": "01. Le Moi-ombre",
       "date": "2018-03-28",
+      "noms": [
+        "Scott Pilgrim",
+        "Brian Lee",
+        "Oni Press",
+        "Brian Konietzko",
+        "Michael Dante",
+        "Mamoru Hosoda",
+        "Enfants Loups",
+        "Elisa Bes"
+      ],
       "audio": "https://stats.podcloud.fr/devperso/01-le-moi-ombre/enclosure.c4bdca946a8b678d9eac2965eb29bd7160515600b32dfac3a01c85ce9605638d.mp3?p=f",
       "duree": 2299
     }
@@ -79,5 +114,58 @@
         "texte": "Si l'enrobage de pop culture est appréciable, l'émission est bien plus profonde et permet non seulement de mieux connaître nos héros, mais aussi nous-même..."
       }
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "04. Têtologie",
+      "d": "2019-10-15",
+      "n": [
+        "Terry Pratchett",
+        "Mémé Ciredutemps",
+        "Sir Terry Pratchett",
+        "Tiphaine Patraque"
+      ]
+    },
+    {
+      "t": "03. Miroirs et fumées",
+      "d": "2018-11-07",
+      "n": [
+        "Seigneur des Anneaux",
+        "Peter Jackson Star Wars",
+        "Georges Lucas",
+        "Neil Gaiman",
+        "Elisa Bes",
+        "César Bastos",
+        "Hommage Collatéral"
+      ]
+    },
+    {
+      "t": "02. La forêt empoisonnée",
+      "d": "2018-05-25",
+      "n": [
+        "Bene Gesserit",
+        "Vallée du Vent",
+        "Hayao Miyazaki",
+        "Franck Herbert",
+        "David Lynch",
+        "John Harrison",
+        "Elisa Bes",
+        "César Bastos"
+      ]
+    },
+    {
+      "t": "01. Le Moi-ombre",
+      "d": "2018-03-28",
+      "n": [
+        "Scott Pilgrim",
+        "Brian Lee",
+        "Oni Press",
+        "Brian Konietzko",
+        "Michael Dante",
+        "Mamoru Hosoda",
+        "Enfants Loups",
+        "Elisa Bes"
+      ]
+    }
+  ]
 }

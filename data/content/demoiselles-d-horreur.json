@@ -27,23 +27,37 @@
     "series"
   ],
   "addedAt": "2026-05-16",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
       "titre": "SAINT MAUD : la folie et la sagesse",
       "date": "2022-12-05",
+      "noms": [
+        "Morfydd Clark",
+        "Saint Maud",
+        "Rose Glass"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/623c74ecf0d3ba0015f43f44/e/638a3df4fb2ba600111848b7/media.mp3",
       "duree": 1590
     },
     {
       "titre": "LE CARNAVAL DES AMES : la représentation du fleuve des morts",
       "date": "2022-05-02",
+      "noms": [
+        "Mary Henry",
+        "Carnaval des Ames",
+        "Herk Harvey"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/623c74ecf0d3ba0015f43f44/e/626e8f499cab5c0013f2ee46/media.mp3",
       "duree": 1863
     },
     {
       "titre": "RING : l'épouvante à travers la question de la technique",
       "date": "2022-04-13",
+      "noms": [
+        "Sadako Yamamura",
+        "Hideo Nakata"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/623c74ecf0d3ba0015f43f44/e/6255f44d7258120013411fb7/media.mp3",
       "duree": 1734
     },
@@ -77,5 +91,33 @@
       "apple:mc/mosthelpful",
       "apple:mc/mostrecent"
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "SAINT MAUD : la folie et la sagesse",
+      "d": "2022-12-05",
+      "n": [
+        "Morfydd Clark",
+        "Saint Maud",
+        "Rose Glass"
+      ]
+    },
+    {
+      "t": "LE CARNAVAL DES AMES : la représentation du fleuve des morts",
+      "d": "2022-05-02",
+      "n": [
+        "Mary Henry",
+        "Carnaval des Ames",
+        "Herk Harvey"
+      ]
+    },
+    {
+      "t": "RING : l'épouvante à travers la question de la technique",
+      "d": "2022-04-13",
+      "n": [
+        "Sadako Yamamura",
+        "Hideo Nakata"
+      ]
+    }
+  ]
 }

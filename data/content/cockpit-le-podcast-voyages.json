@@ -27,11 +27,24 @@
     "societe"
   ],
   "addedAt": "2026-05-25",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
+    {
+      "titre": "Visiter Budapest en 3 jours",
+      "date": "2026-12-08",
+      "audio": "https://audio.ausha.co/4AMmEHrYp7nD.mp3?t=1796661831",
+      "duree": 827
+    },
     {
       "titre": "Visiter Prague en 3 jours",
       "date": "2026-11-10",
+      "noms": [
+        "Château de Prague",
+        "Église Saint-Nicolas",
+        "Pont Charles",
+        "Vieille Ville",
+        "Église Saint"
+      ],
       "audio": "https://audio.ausha.co/zY4nPhKPkngO.mp3?t=1794237087",
       "duree": 653
     },
@@ -44,23 +57,25 @@
     {
       "titre": "Itinéraire en Sardaigne",
       "date": "2026-09-08",
+      "noms": [
+        "Costa Smeralda",
+        "Cala Goloritzé",
+        "Costa Rei"
+      ],
       "audio": "https://audio.ausha.co/rwk5PURkPaGw.mp3?t=1786536395",
       "duree": 628
     },
     {
       "titre": "Bhoutan : histoire, culture et secrets du pays le plus mystérieux d'Asie avec Bruno Maltor",
       "date": "2026-07-07",
+      "noms": [
+        "Bruno Maltor"
+      ],
       "audio": "https://audio.ausha.co/JdYKQFDaEnK0.mp3?t=1781707999",
       "duree": 1352
-    },
-    {
-      "titre": "Hawaï : plages paradisiaques, volcans et culture polynésienne",
-      "date": "2026-06-09",
-      "audio": "https://audio.ausha.co/PAOaeHGkNZvK.mp3?t=1780915106",
-      "duree": 994
     }
   ],
-  "derniere_activite": "2026-11-10",
+  "derniere_activite": "2026-12-08",
   "frequence_jours": 28,
   "avis_publics": {
     "source": "apple",
@@ -87,5 +102,445 @@
         "texte": "Excellent Podcast qui nous fait voyager et découvrir de nouvelles terres ! Mention Spéciale pour l’épisode sur la Crète qui donne vraiment envie de découvrir l’île !"
       }
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Visiter Budapest en 3 jours",
+      "d": "2026-12-08",
+      "n": [
+        "Visiter Budapest"
+      ]
+    },
+    {
+      "t": "Visiter Prague en 3 jours",
+      "d": "2026-11-10",
+      "n": [
+        "Visiter Prague",
+        "Château de Prague",
+        "Église Saint-Nicolas",
+        "Pont Charles",
+        "Vieille Ville"
+      ]
+    },
+    {
+      "t": "Itinéraire en Sardaigne",
+      "d": "2026-09-08",
+      "n": [
+        "Costa Smeralda",
+        "Cala Goloritzé",
+        "Costa Rei"
+      ]
+    },
+    {
+      "t": "Bhoutan : histoire, culture et secrets du pays le plus mystérieux d'Asie avec Bruno Maltor",
+      "d": "2026-07-07",
+      "n": [
+        "Bruno Maltor"
+      ]
+    },
+    {
+      "t": "Hawaï : plages paradisiaques, volcans et culture polynésienne",
+      "d": "2026-06-09",
+      "n": [
+        "Big Island"
+      ]
+    },
+    {
+      "t": "Voyage en Floride : les meilleurs endroits à voir pour un road trip inoubliable",
+      "d": "2026-05-12",
+      "n": [
+        "Buenos Aires",
+        "Région de Salta"
+      ]
+    },
+    {
+      "t": "Le voyage en Égypte de Bruno Maltor",
+      "d": "2026-04-21",
+      "n": [
+        "Égypte de Bruno Maltor",
+        "Bruno Maltor",
+        "Grand Sphinx de Gizeh",
+        "Grand Musée",
+        "Bazars Khan El Khalili"
+      ]
+    },
+    {
+      "t": "Que faire à Porto en 4 jours : les incontournables pour un week-end parfait",
+      "d": "2026-03-10",
+      "n": [
+        "Cathédrale Sé",
+        "Pont Dom",
+        "Vila Nova de Gaia",
+        "Librairie Lello",
+        "Santa Catarina"
+      ]
+    },
+    {
+      "t": "Circuit 15 jours en Argentine : que voir, que faire, où aller ?",
+      "d": "2026-02-10",
+      "n": [
+        "Buenos Aires",
+        "Région de Salta"
+      ]
+    },
+    {
+      "t": "Visiter la Suède en 1 semaine",
+      "d": "2026-01-27",
+      "n": [
+        "Visiter la Suède",
+        "Lac de Thoune",
+        "Lac de Constance"
+      ]
+    },
+    {
+      "t": "3 semaines à la découverte de l'Ouest Australien",
+      "d": "2026-01-13",
+      "n": [
+        "Ouest Australien",
+        "Cockpit de Selectour",
+        "Monkey Mia",
+        "Karijini National Park",
+        "Karijini National"
+      ]
+    },
+    {
+      "t": "Road Trip en van pour découvrir la Suisse",
+      "d": "2025-12-16",
+      "n": [
+        "Road Trip",
+        "Torgon Si",
+        "Swiss Vapeur Parc",
+        "Gruyères La",
+        "Lac de Thoune"
+      ]
+    },
+    {
+      "t": "Que faire en Turquie ?",
+      "d": "2025-12-09",
+      "n": [
+        "Passage des Fleurs",
+        "Grands Bazars",
+        "Direction la Cappadoce"
+      ]
+    },
+    {
+      "t": "Circuit au Sénégal",
+      "d": "2025-11-18",
+      "n": [
+        "Siné Saloum",
+        "Léopold Sédar Senghor",
+        "L'île de Fadiouth"
+      ]
+    },
+    {
+      "t": "Visiter le Pérou en 12 jours",
+      "d": "2025-11-04",
+      "n": [
+        "Visiter le Pérou",
+        "Machu Picchu",
+        "Vallée Sacrée",
+        "Découvrez Miraflores",
+        "Huaca Pucllana"
+      ]
+    },
+    {
+      "t": "Circuit de 11 jours au Cambodge",
+      "d": "2025-10-15",
+      "n": [
+        "Asie du Sud-Est",
+        "Siem Reap",
+        "Angkor Thom",
+        "Terrasse des Éléphants",
+        "Angkor Vat"
+      ]
+    },
+    {
+      "t": "Road trip de 8 jours en Irlande",
+      "d": "2025-10-07",
+      "n": [
+        "Trinity College",
+        "Long Room",
+        "Grafton Street",
+        "Temple Bar",
+        "Brazen Head"
+      ]
+    },
+    {
+      "t": "Long week-end à Florence",
+      "d": "2025-09-23",
+      "n": [
+        "David de Michel-Ange",
+        "Santa Maria",
+        "Santa Maria Novella",
+        "Basilique San",
+        "Campanile di Giotto"
+      ]
+    },
+    {
+      "t": "Itinéraire de 1 semaine à Chypre",
+      "d": "2025-09-09",
+      "n": [
+        "Hala Sultan Tekke",
+        "Chypre du Sud",
+        "Au Nord"
+      ]
+    },
+    {
+      "t": "Circuit en Tanzanie et à Zanzibar",
+      "d": "2025-07-15",
+      "n": [
+        "Stone Town"
+      ]
+    },
+    {
+      "t": "Road trip de 8 jours en Andalousie",
+      "d": "2025-07-01",
+      "n": [
+        "Alcazaba de Malaga",
+        "Théâtre Romain",
+        "Centre Pompidou de Malaga",
+        "Mirador de San Nicolas"
+      ]
+    },
+    {
+      "t": "Itinéraire en Croatie de Dubrovnik à Split",
+      "d": "2025-06-17",
+      "n": [
+        "Croatie de Dubrovnik",
+        "Mont Serge"
+      ]
+    },
+    {
+      "t": "Itinéraire de 2 semaines en Albanie",
+      "d": "2025-05-20",
+      "n": [
+        "Kabreau Don",
+        "Château de Kruja",
+        "Over Bay"
+      ]
+    },
+    {
+      "t": "Où aller en Sicile ?",
+      "d": "2025-05-06",
+      "n": [
+        "Palais des Normands",
+        "Quattro Canti",
+        "Piazza Pretoria",
+        "San Lorenzo",
+        "Piazza Republica"
+      ]
+    },
+    {
+      "t": "Visiter Sydney en 5 jours",
+      "d": "2025-04-22",
+      "n": [
+        "Visiter Sydney",
+        "Harbour Bridge",
+        "Chinese Garden",
+        "Sydney Opera",
+        "Darling Harbour"
+      ]
+    },
+    {
+      "t": "Croisière en Méditerranée",
+      "d": "2025-04-08",
+      "n": [
+        "Costa Smeralda",
+        "Sagrada Familia",
+        "Sea Destinations"
+      ]
+    },
+    {
+      "t": "Cap-Vert : quelle île choisir ?",
+      "d": "2025-03-25",
+      "n": [
+        "Monte Verde"
+      ]
+    },
+    {
+      "t": "Visiter Athènes en 4 jours",
+      "d": "2025-03-11",
+      "n": [
+        "Visiter Athènes",
+        "Jeux Olympiques",
+        "Agora Romaine"
+      ]
+    },
+    {
+      "t": "1 semaine en République Dominicaine",
+      "d": "2025-02-25",
+      "n": [
+        "République Dominicaine",
+        "Primada de América",
+        "Casas Reales",
+        "Los Tres Ojos",
+        "Dune de Bani"
+      ]
+    },
+    {
+      "t": "Road trip dans les Pouilles",
+      "d": "2025-02-11",
+      "n": [
+        "Road Trip",
+        "Faraglioni di Sant",
+        "Santa Maria",
+        "Santa Maria de Finibus",
+        "Lama Monachile"
+      ]
+    },
+    {
+      "t": "Que faire au Cambodge ?",
+      "d": "2025-01-28",
+      "n": [
+        "Angkor Wat",
+        "Phnom Penh",
+        "Siem Rep",
+        "Siem Reap",
+        "Temple de Bayon"
+      ]
+    },
+    {
+      "t": "Itinéraire de 2 semaines en Martinique",
+      "d": "2025-01-14",
+      "n": [
+        "Parc Floral",
+        "Montagne Pelée",
+        "Cascade du Saut Gendarme",
+        "Anse Couleuvre"
+      ]
+    },
+    {
+      "t": "Le voyage en Ouzbékistan de Bruno Maltor",
+      "d": "2024-12-17",
+      "n": [
+        "Ouzbékistan de Bruno Maltor",
+        "Bruno Maltor",
+        "Ouzbékistan de Bruno",
+        "Toprak Kala",
+        "Ayaz Kala"
+      ]
+    },
+    {
+      "t": "Circuit au Yucatán",
+      "d": "2024-12-03",
+      "n": [
+        "Chichen Itza",
+        "Sian Ka’an",
+        "Punta Halen"
+      ]
+    },
+    {
+      "t": "Que faire au Qatar en 10 jours",
+      "d": "2024-11-19",
+      "n": [
+        "Downtown Doha",
+        "Villaggio Mall",
+        "Doha Festival City"
+      ]
+    },
+    {
+      "t": "Road Trip dans l'Ouest Américain",
+      "d": "2024-11-05",
+      "n": [
+        "Road Trip",
+        "Ouest Américain",
+        "Golden Gate Bridge",
+        "Grand Canyon",
+        "Grand Canyon National"
+      ]
+    },
+    {
+      "t": "Voyage de noces aux Maldives",
+      "d": "2024-10-08",
+      "n": [
+        "Beach Villa"
+      ]
+    },
+    {
+      "t": "Que voir à Madère ?",
+      "d": "2024-09-24",
+      "n": [
+        "Art Sacré",
+        "Cabo Girao"
+      ]
+    },
+    {
+      "t": "Visiter l'Île Maurice en une semaine",
+      "d": "2024-09-10",
+      "n": [
+        "Île Maurice",
+        "Grand Baie",
+        "Cap Malheureux"
+      ]
+    },
+    {
+      "t": "Où aller en Corse ?",
+      "d": "2024-07-16",
+      "n": [
+        "Île de Beauté",
+        "Désert des Agriates",
+        "Sentier des Douaniers",
+        "Citadelle Génoise",
+        "Cathédrale de Nebbio"
+      ]
+    },
+    {
+      "t": "Visiter le Costa Rica en 10 jours",
+      "d": "2024-07-02",
+      "n": [
+        "Visiter le Costa Rica",
+        "Costa Rica",
+        "San José",
+        "Parc National de Tortuguero"
+      ]
+    },
+    {
+      "t": "Week-end à Barcelone",
+      "d": "2024-06-04",
+      "n": [
+        "Plaça de Catalunya",
+        "Las Ramblas",
+        "Barrio Gotic Il",
+        "Plaça Reial",
+        "Musée Picasso"
+      ]
+    },
+    {
+      "t": "Lisbonne en 4 jours",
+      "d": "2024-05-21",
+      "n": [
+        "Capitale du Portugal",
+        "Henri le Navigateur",
+        "Pasteis de Belém",
+        "Castelo de Sao Jorge"
+      ]
+    },
+    {
+      "t": "Découvrir Rome en 4 jours",
+      "d": "2024-04-23",
+      "n": [
+        "Découvrir Rome",
+        "Ville Éternelle",
+        "Basilique Saint",
+        "Basilique Saint-Pierre",
+        "Place Saint"
+      ]
+    },
+    {
+      "t": "Cyclades : quelle île choisir ?",
+      "d": "2024-04-09",
+      "n": [
+        "Sud de Santorin",
+        "Découverte de Santorin",
+        "Nord de Paros"
+      ]
+    },
+    {
+      "t": "Long week-end à Venise",
+      "d": "2024-03-26",
+      "n": [
+        "Basilique San"
+      ]
+    }
+  ]
 }

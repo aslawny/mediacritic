@@ -24,40 +24,79 @@
     "gastronomie",
     "cuisine"
   ],
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
+    {
+      "titre": "1513e émission - Thomas Regin et Lise Thérin",
+      "date": "2026-12-06",
+      "noms": [
+        "Domaine Regin",
+        "Thomas Regin",
+        "Lise Thérin",
+        "Clau de Lise",
+        "Vallée du Rhône"
+      ],
+      "audio": "https://audio.ausha.co/oLxgqi9RY3AD.mp3?t=1795539249",
+      "duree": 1270
+    },
+    {
+      "titre": "1512e émission - Vanessa Cherruau et Lidewij van Wilgen",
+      "date": "2026-12-05",
+      "noms": [
+        "Château de Plaisance",
+        "Val de Loire",
+        "Vanessa Cherruau",
+        "Quarts de Chaume",
+        "Lidewij van Wilgen",
+        "Domaine Terre des Dames",
+        "Terre des Dames"
+      ],
+      "audio": "https://audio.ausha.co/y0mwxFXp5wRL.mp3?t=1795538442",
+      "duree": 1240
+    },
+    {
+      "titre": "1511e émission - François-Xavier Barc et Pierre Jauffret",
+      "date": "2026-11-29",
+      "noms": [
+        "Xavier Barc",
+        "Maison Complices de Loire",
+        "Val de Loire",
+        "François-Xavier Barc",
+        "Gérald Vallée",
+        "Complices de Loire",
+        "Cabernet Franc",
+        "Pierre Jauffret"
+      ],
+      "audio": "https://audio.ausha.co/B4PwVijE3wxL.mp3?t=1794906999",
+      "duree": 1265
+    },
+    {
+      "titre": "1510e émission - Stéphane Yerle et Julien Franclet",
+      "date": "2026-11-28",
+      "noms": [
+        "Vila Voltaire",
+        "Stéphane Yerle",
+        "Cécile Garidou",
+        "Julien Franclet",
+        "Domaine Séailles",
+        "Côtes de Gascogne"
+      ],
+      "audio": "https://audio.ausha.co/brjQEU3eLXaQ.mp3?t=1794906888",
+      "duree": 1252
+    },
     {
       "titre": "1509e émission - Élie Gauthier et Cathy Collart Geiger",
       "date": "2026-11-22",
+      "noms": [
+        "Domaine Laurent Gauthier",
+        "Terroirs Originels",
+        "Cathy Collart Geiger"
+      ],
       "audio": "https://audio.ausha.co/yXLvAC5ldvjw.mp3?t=1794906772",
       "duree": 1257
-    },
-    {
-      "titre": "1508e émission - Gaëtan Dieusaert et Armelle Tafoiry",
-      "date": "2026-11-21",
-      "audio": "https://audio.ausha.co/Bx5rRU2ml02Z.mp3?t=1794906640",
-      "duree": 1263
-    },
-    {
-      "titre": "1507e émission - Clémence Médeville, Marie Pestoury et Marc Jacouton",
-      "date": "2026-11-15",
-      "audio": "https://audio.ausha.co/BQQmGHqla9RO.mp3?t=1792759031",
-      "duree": 1245
-    },
-    {
-      "titre": "1506e émission - Léandre, Matisse Cailleau et Claire Trichon",
-      "date": "2026-11-14",
-      "audio": "https://audio.ausha.co/yJZwqc8JYOd5.mp3?t=1792758894",
-      "duree": 1256
-    },
-    {
-      "titre": "1505e émission - Gilles Baude et Yannick Cadiou",
-      "date": "2026-11-08",
-      "audio": "https://audio.ausha.co/yJZwqcaGGEv0.mp3?t=1792758766",
-      "duree": 1222
     }
   ],
-  "derniere_activite": "2026-11-22",
+  "derniere_activite": "2026-12-06",
   "frequence_jours": 1,
   "avis_publics": {
     "epuise": true,
@@ -80,5 +119,528 @@
       "apple:mc/mosthelpful",
       "apple:mc/mostrecent"
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "1513e émission - Thomas Regin et Lise Thérin",
+      "d": "2026-12-06",
+      "n": [
+        "Thomas Regin",
+        "Lise Thérin",
+        "Domaine Regin",
+        "Clau de Lise",
+        "Vallée du Rhône"
+      ]
+    },
+    {
+      "t": "1512e émission - Vanessa Cherruau et Lidewij van Wilgen",
+      "d": "2026-12-05",
+      "n": [
+        "Vanessa Cherruau",
+        "Lidewij van Wilgen",
+        "Château de Plaisance",
+        "Val de Loire",
+        "Quarts de Chaume"
+      ]
+    },
+    {
+      "t": "1511e émission - François-Xavier Barc et Pierre Jauffret",
+      "d": "2026-11-29",
+      "n": [
+        "François-Xavier Barc",
+        "Pierre Jauffret",
+        "Xavier Barc",
+        "Maison Complices de Loire",
+        "Val de Loire"
+      ]
+    },
+    {
+      "t": "1510e émission - Stéphane Yerle et Julien Franclet",
+      "d": "2026-11-28",
+      "n": [
+        "Stéphane Yerle",
+        "Julien Franclet",
+        "Vila Voltaire",
+        "Cécile Garidou",
+        "Domaine Séailles"
+      ]
+    },
+    {
+      "t": "1509e émission - Élie Gauthier et Cathy Collart Geiger",
+      "d": "2026-11-22",
+      "n": [
+        "Élie Gauthier",
+        "Cathy Collart Geiger",
+        "Domaine Laurent Gauthier",
+        "Terroirs Originels"
+      ]
+    },
+    {
+      "t": "1508e émission - Gaëtan Dieusaert et Armelle Tafoiry",
+      "d": "2026-11-21",
+      "n": [
+        "Gaëtan Dieusaert",
+        "Armelle Tafoiry",
+        "Val de Loire",
+        "Domaine Les Terres"
+      ]
+    },
+    {
+      "t": "1507e émission - Clémence Médeville, Marie Pestoury et Marc Jacouton",
+      "d": "2026-11-15",
+      "n": [
+        "Clémence Médeville",
+        "Marie Pestoury",
+        "Marc Jacouton",
+        "Organisme de Défense",
+        "Gestion des Premières Côtes de Bordeaux"
+      ]
+    },
+    {
+      "t": "1506e émission - Léandre, Matisse Cailleau et Claire Trichon",
+      "d": "2026-11-14",
+      "n": [
+        "Matisse Cailleau",
+        "Claire Trichon",
+        "Château Bois Brinçon",
+        "Val de Loire",
+        "Château de Bois-Brinçon"
+      ]
+    },
+    {
+      "t": "1505e émission - Gilles Baude et Yannick Cadiou",
+      "d": "2026-11-08",
+      "n": [
+        "Gilles Baude",
+        "Yannick Cadiou",
+        "Domaine La Rose des Vents",
+        "Domaine Yannick Cadiou",
+        "Petit Chablis"
+      ]
+    },
+    {
+      "t": "1504e émission - Jérémy Onde et Michel Martischang",
+      "d": "2026-11-07",
+      "n": [
+        "Jérémy Onde",
+        "Michel Martischang",
+        "Domaine Les Ondines",
+        "Vallée du Rhône",
+        "Domaine des Ondines"
+      ]
+    },
+    {
+      "t": "1503e émission - Thierry Thomas et Thierry Bénitah",
+      "d": "2026-11-01",
+      "n": [
+        "Thierry Thomas",
+        "Thierry Bénitah",
+        "Mas du Novi",
+        "Maison du Whisky Depuis",
+        "Maison du Whisky"
+      ]
+    },
+    {
+      "t": "1502e émission - Jean-Laurent Granier et Dominique Faget",
+      "d": "2026-10-31",
+      "n": [
+        "Jean-Laurent Granier",
+        "Dominique Faget",
+        "Laurent Granier",
+        "Vallée du Rhône",
+        "Côtes-du-Rhône Villages"
+      ]
+    },
+    {
+      "t": "1501e émission - Nicolas Moine et Pierre Poligone",
+      "d": "2026-10-25",
+      "n": [
+        "Nicolas Moine",
+        "Pierre Poligone",
+        "Domaine de Sauzet",
+        "François Massol",
+        "Grands Esprits"
+      ]
+    },
+    {
+      "t": "1500e émission - Diane Legagneux et Loïc Savoye",
+      "d": "2026-10-24",
+      "n": [
+        "Diane Legagneux",
+        "Loïc Savoye",
+        "Domaine Escogriffe",
+        "Val de Loire",
+        "Domaine Christophe Savoye"
+      ]
+    },
+    {
+      "t": "1499e émission - Michel Baucé et Vivien Roussignol",
+      "d": "2026-10-18",
+      "n": [
+        "Michel Baucé",
+        "Vivien Roussignol",
+        "Château Pré la Lande",
+        "Sainte-Foy Côtes de Bordeaux"
+      ]
+    },
+    {
+      "t": "1498e émission - Rémy Nodin et Damien Lemasson",
+      "d": "2026-10-17",
+      "n": [
+        "Rémy Nodin",
+        "Damien Lemasson",
+        "Domaine Rémy Nodin",
+        "Vallée du Rhône",
+        "Cidre Lemasson"
+      ]
+    },
+    {
+      "t": "1497e émission - Anne-Sophie Raifaud et Gabriel Bran Lopez",
+      "d": "2026-10-11",
+      "n": [
+        "Anne-Sophie Raifaud",
+        "Gabriel Bran Lopez",
+        "Sophie Raifaud",
+        "Domaine La Folie Vigneronne",
+        "Folie Vigneronne"
+      ]
+    },
+    {
+      "t": "1496e émission - Jean-Baptiste Bourotte et Marc Guillaud",
+      "d": "2026-10-10",
+      "n": [
+        "Jean-Baptiste Bourotte",
+        "Marc Guillaud",
+        "Baptiste Bourotte",
+        "Domaines Bourotte-Audy",
+        "Entre Pomerol"
+      ]
+    },
+    {
+      "t": "1495e émission - Adrien Fays et Gabriel Cuisset",
+      "d": "2026-10-04",
+      "n": [
+        "Adrien Fays",
+        "Gabriel Cuisset",
+        "Atelier Fays",
+        "Côte des Bar",
+        "Entre Pinot Noir"
+      ]
+    },
+    {
+      "t": "1494e émission - Mireille Kennel et Patrick Moulène",
+      "d": "2026-10-03",
+      "n": [
+        "Mireille Kennel",
+        "Patrick Moulène",
+        "Domaine Kennel",
+        "Côtes de Provence",
+        "Nouveau Monde"
+      ]
+    },
+    {
+      "t": "1493e émission - Emmanuel Guillot-Broux et Brice de Roux",
+      "d": "2026-09-27",
+      "n": [
+        "Emmanuel Guillot-Broux",
+        "Brice de Roux",
+        "Domaine Guillot Broux",
+        "Pinot Noir",
+        "Domaine Attilon"
+      ]
+    },
+    {
+      "t": "1492e émission - Félix Pariente Lorenzetti et Pierre Alexandre Clément",
+      "d": "2026-09-26",
+      "n": [
+        "Félix Pariente Lorenzetti",
+        "Pierre Alexandre Clément",
+        "Pariente Lorenzetti",
+        "Château Pédesclaux",
+        "Grand Cru Classé"
+      ]
+    },
+    {
+      "t": "1491e émission - Michel Pousse et Aubin Lecomte",
+      "d": "2026-09-20",
+      "n": [
+        "Michel Pousse",
+        "Aubin Lecomte",
+        "Domaine Les Combes Cachées",
+        "Cru La Livinière",
+        "Montagne Noire"
+      ]
+    },
+    {
+      "t": "1490e émission - Olivier Brault et Mickael Alborghetti",
+      "d": "2026-09-19",
+      "n": [
+        "Olivier Brault",
+        "Mickael Alborghetti",
+        "Dumnacus Vignerons",
+        "Val de Loire"
+      ]
+    },
+    {
+      "t": "1489e émission - Marine, Clément Baudon et Anne Sutra de Germa",
+      "d": "2026-09-13",
+      "n": [
+        "Clément Baudon",
+        "Anne Sutra de Germa",
+        "Domaine Baudon",
+        "Domaine Monplezy"
+      ]
+    },
+    {
+      "t": "1488e émission - Frédéric Chaudière et Pierre Etienne Boilard",
+      "d": "2026-09-12",
+      "n": [
+        "Frédéric Chaudière",
+        "Pierre Etienne Boilard",
+        "Château Pesquié",
+        "Vallée du Rhône",
+        "Mont Ventoux"
+      ]
+    },
+    {
+      "t": "1487e émission - Jeanne Delaunay et Cathy Collart Geiger",
+      "d": "2026-09-06",
+      "n": [
+        "Jeanne Delaunay",
+        "Cathy Collart Geiger",
+        "Maison Abbotts",
+        "Chronique Maison Nicolas Le",
+        "Maison Nicolas"
+      ]
+    },
+    {
+      "t": "1486e émission - Camille Joliet et Louis Lienhart",
+      "d": "2026-09-05",
+      "n": [
+        "Camille Joliet",
+        "Louis Lienhart",
+        "Domaine Joliet",
+        "Côte de Nuits",
+        "Bénigne Joliet"
+      ]
+    },
+    {
+      "t": "1483e émission - Cyril Laudet et Sonia Ozanne",
+      "d": "2026-06-28",
+      "n": [
+        "Cyril Laudet",
+        "Sonia Ozanne",
+        "Domaine la Pointe",
+        "Domaine Laballe",
+        "Château Escot"
+      ]
+    },
+    {
+      "t": "1482e émission - Véronique Bourrigaud et Elise Gaillard",
+      "d": "2026-06-27",
+      "n": [
+        "Véronique Bourrigaud",
+        "Elise Gaillard",
+        "Château Champion",
+        "Saint-Émilion Grand Cru",
+        "Castillon-Côtes de Bordeaux"
+      ]
+    },
+    {
+      "t": "1481e émission - Pierre-Alexandre Gauthier et Chronique Maison Nicolas",
+      "d": "2026-06-21",
+      "n": [
+        "Pierre-Alexandre Gauthier",
+        "Chronique Maison Nicolas",
+        "Alexandre Gauthier",
+        "Domaine de Colette",
+        "Crus du Beaujolais"
+      ]
+    },
+    {
+      "t": "1480e émission - Pierre Duffort et César Compadre",
+      "d": "2026-06-20",
+      "n": [
+        "Pierre Duffort",
+        "César Compadre",
+        "Domaine de Rimauresq",
+        "Côtes de Provence",
+        "Cru Classé"
+      ]
+    },
+    {
+      "t": "1479e émission - Sonia Perrin et Jonathan Brunot",
+      "d": "2026-06-14",
+      "n": [
+        "Sonia Perrin",
+        "Jonathan Brunot",
+        "Château Lagrézette",
+        "Domaine Chofflet",
+        "Côte Chalonnaise"
+      ]
+    },
+    {
+      "t": "1478e émission - Vincent Goumard et Romain Parisis",
+      "d": "2026-06-13",
+      "n": [
+        "Vincent Goumard",
+        "Romain Parisis",
+        "Mas Cal Demoura",
+        "Terrasses du Larzac",
+        "Maison Godinat"
+      ]
+    },
+    {
+      "t": "1477e émission - Claire Delbard et Patrick Nouvel",
+      "d": "2026-06-07",
+      "n": [
+        "Claire Delbard",
+        "Patrick Nouvel",
+        "Atelier des Noyers",
+        "Anne Le Maître",
+        "Aubert de Villaine"
+      ]
+    },
+    {
+      "t": "1476e émission - Hélène Jaume et Louis de Lambert",
+      "d": "2026-06-06",
+      "n": [
+        "Hélène Jaume",
+        "Louis de Lambert",
+        "Vignobles Alain Jaume",
+        "Vallée du Rhône"
+      ]
+    },
+    {
+      "t": "1475e émission - Thierry Bellicaud et Yves Borel",
+      "d": "2026-05-31",
+      "n": [
+        "Thierry Bellicaud",
+        "Yves Borel",
+        "Maison Jean Loron",
+        "Gamay Noir",
+        "Cave de Saint-Chinian"
+      ]
+    },
+    {
+      "t": "1474e émission - Céline, Frédéric Gueguen et Anatole de La Brosse",
+      "d": "2026-05-30",
+      "n": [
+        "Frédéric Gueguen",
+        "Anatole de La Brosse",
+        "Domaine Céline",
+        "Domaine Patrick Baudouin",
+        "Val de Loire"
+      ]
+    },
+    {
+      "t": "1473e émission - Pierre Prost et Charles Faisant",
+      "d": "2026-05-24",
+      "n": [
+        "Pierre Prost",
+        "Charles Faisant",
+        "Château de Javernand",
+        "Arthur Fourneau",
+        "Famille Faisant"
+      ]
+    },
+    {
+      "t": "1472e émission - Elsa Tardieu Ferrand et Mathieu Zoeller",
+      "d": "2026-05-23",
+      "n": [
+        "Elsa Tardieu Ferrand",
+        "Mathieu Zoeller",
+        "Domaine Tardieu Ferrand",
+        "Vallée du Rhône",
+        "Entre Uzès"
+      ]
+    },
+    {
+      "t": "1471e émission - Lucie Charrier et Christine Sévillano",
+      "d": "2026-05-17",
+      "n": [
+        "Lucie Charrier",
+        "Christine Sévillano",
+        "Domaine du Moulié",
+        "Entre Madiran",
+        "Pacherenc du Vic-Bilh"
+      ]
+    },
+    {
+      "t": "1470e émission - Fabien Duveau et Emmanuel Boidron",
+      "d": "2026-05-16",
+      "n": [
+        "Fabien Duveau",
+        "Emmanuel Boidron",
+        "Fabien Duveau Vigneron",
+        "Val de Loire",
+        "Cabernet Franc"
+      ]
+    },
+    {
+      "t": "1469e émission - Philippe Feitussi et Sylvie Milhard",
+      "d": "2026-05-10",
+      "n": [
+        "Philippe Feitussi",
+        "Sylvie Milhard",
+        "Domaine Alauda",
+        "Val de Loire",
+        "Melon de Bourgogne"
+      ]
+    },
+    {
+      "t": "1468e émission - Maxime Harlin et Jérémie Castor",
+      "d": "2026-05-09",
+      "n": [
+        "Maxime Harlin",
+        "Jérémie Castor",
+        "Champagne Harlin Père",
+        "Château Saint Nabor",
+        "Vallée du Rhône"
+      ]
+    },
+    {
+      "t": "1467e émission - Nathalie Vancoillie-Vautrin et Corinne Richard Saier",
+      "d": "2026-05-03",
+      "n": [
+        "Nathalie Vancoillie-Vautrin",
+        "Corinne Richard Saier",
+        "Domaine du Clos",
+        "Côtes de Provence",
+        "Château de Corcelles"
+      ]
+    },
+    {
+      "t": "1466e émission - Alain Baccino et Ghislain d'Aboville",
+      "d": "2026-05-02",
+      "n": [
+        "Alain Baccino",
+        "Domaine des Peirecèdes",
+        "Côtes de Provence",
+        "Domaine Allegria"
+      ]
+    },
+    {
+      "t": "1465e émission - Michelle Primc et Arnould Lefébure",
+      "d": "2026-04-26",
+      "n": [
+        "Michelle Primc",
+        "Arnould Lefébure",
+        "Restaurant Vivide",
+        "Jérémy Grosdidier",
+        "Domaine du Château de Viviers"
+      ]
+    },
+    {
+      "t": "1464e émission - Jean-Philippe Guillot et Vianney Benoist",
+      "d": "2026-04-25",
+      "n": [
+        "Jean-Philippe Guillot",
+        "Vianney Benoist",
+        "Philippe Guillot",
+        "Domaine Guillot",
+        "Domaine Guillot-Gonin"
+      ]
+    }
+  ]
 }

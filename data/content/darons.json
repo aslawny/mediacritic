@@ -27,29 +27,42 @@
     "famille"
   ],
   "addedAt": "2026-05-28",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
       "titre": "LA DARONNERIE. ELODIE ARNOULD",
       "date": "2026-11-05",
+      "noms": [
+        "Élodie Arnould"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/6a67502d3e2f0b6f92e2964f/e/6aecc2e85e56bd617c70d09c/media.mp3",
       "duree": 3604
     },
     {
       "titre": "DARONS. ALEXIS LE ROSSIGNOL",
       "date": "2026-10-22",
+      "noms": [
+        "Alexis Le Rossignol",
+        "Alexis Le Rossignol Hébergé"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/6a67502d3e2f0b6f92e2964f/e/6ada36ca0a858cda4482d21c/media.mp3",
       "duree": 2737
     },
     {
       "titre": "DARONS . THOMAS PAPAVOINE",
       "date": "2026-09-21",
+      "noms": [
+        "Merci Thomas"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/6a67502d3e2f0b6f92e2964f/e/6ab04d0cba9b1fc06f0d67e3/media.mp3",
       "duree": 2460
     },
     {
       "titre": "DARONS / MATTHIAS DANDOIS",
       "date": "2026-05-26",
+      "noms": [
+        "Matthias Dandois"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/6a67502d3e2f0b6f92e2964f/e/4a15821a-9770-48a7-b95e-224cc8370762/media.mp3",
       "duree": 2755
     },
@@ -83,5 +96,98 @@
       "apple:mc/mosthelpful",
       "apple:mc/mostrecent"
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "LA DARONNERIE. ELODIE ARNOULD",
+      "d": "2026-11-05",
+      "n": [
+        "Élodie Arnould"
+      ]
+    },
+    {
+      "t": "DARONS. ALEXIS LE ROSSIGNOL",
+      "d": "2026-10-22",
+      "n": [
+        "Alexis Le Rossignol",
+        "Alexis Le Rossignol Hébergé"
+      ]
+    },
+    {
+      "t": "DARONS . THOMAS PAPAVOINE",
+      "d": "2026-09-21",
+      "n": [
+        "Merci Thomas"
+      ]
+    },
+    {
+      "t": "DARONS / MATTHIAS DANDOIS",
+      "d": "2026-05-26",
+      "n": [
+        "Matthias Dandois"
+      ]
+    },
+    {
+      "t": "LA DARONNERIE / CAMILLE TISSOT",
+      "d": "2026-02-19",
+      "n": [
+        "Camille Tissot"
+      ]
+    },
+    {
+      "t": "DARONS / MEHDI DJAADI",
+      "d": "2026-02-03",
+      "n": [
+        "Mehdi Djaadi",
+        "Merci Mehdi"
+      ]
+    },
+    {
+      "t": "DARONS / OXMO PUCCINO",
+      "d": "2025-10-30",
+      "n": [
+        "Oxmo Puccino"
+      ]
+    },
+    {
+      "t": "DARONS / MAXIME GASTEUIL",
+      "d": "2025-10-09",
+      "n": [
+        "Maxime Gasteuil"
+      ]
+    },
+    {
+      "t": "DARONS / TUNISIANO",
+      "d": "2025-03-25",
+      "n": [
+        "Re Pères"
+      ]
+    },
+    {
+      "t": "DARONS / ALY KONATÉ",
+      "d": "2025-01-27",
+      "n": [
+        "Aly Konate"
+      ]
+    },
+    {
+      "t": "DARONS / CHICANDIER",
+      "d": "2024-12-16",
+      "n": [
+        "Jacques Martin",
+        "Retrouvez Chicandier",
+        "Superbe Hébergé"
+      ]
+    },
+    {
+      "t": "DARONS / CHRISTOPHE BEAUGRAND",
+      "d": "2024-04-29",
+      "n": [
+        "Gestation Pour Autrui",
+        "Marion Maréchal Lepen",
+        "Simon Porte Jaquemus",
+        "Merci Christophe"
+      ]
+    }
+  ]
 }

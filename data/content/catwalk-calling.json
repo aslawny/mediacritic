@@ -27,35 +27,85 @@
     "culture"
   ],
   "addedAt": "2026-06-06",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
       "titre": "La Mode et la Jeune Création",
       "date": "2025-10-29",
+      "noms": [
+        "Duran Lantink",
+        "Egon Lab",
+        "Esther Manas",
+        "Catwalk Calling",
+        "Haute Couture",
+        "Isabel Marant",
+        "Nathalie Dufour",
+        "Sophie Abriat"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/660d75c1088d5100152ae3ce/e/68a5ee173b6c865497031aed/media.mp3",
       "duree": 1516
     },
     {
       "titre": "La Mode et les Médias",
       "date": "2025-10-15",
+      "noms": [
+        "Catwalk Calling",
+        "Haute Couture",
+        "Marie-Pierre Lannelongue",
+        "Emilie Hammen",
+        "Jeanne Balibar",
+        "Lacmé Production",
+        "Chloé Wibaux",
+        "Hélène Carbonnel"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/660d75c1088d5100152ae3ce/e/68a5ed8a352b565debb3e261/media.mp3",
       "duree": 1350
     },
     {
       "titre": "La Mode et les Égéries",
       "date": "2025-10-01",
+      "noms": [
+        "Isabelle Huppert",
+        "Adrian Brody",
+        "Catwalk Calling",
+        "Haute Couture",
+        "Lucky Love",
+        "Youssef Marquis",
+        "Jonathan Huguet",
+        "Jeanne Balibar"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/660d75c1088d5100152ae3ce/e/68a5ed023b6c86549702b297/media.mp3",
       "duree": 1346
     },
     {
       "titre": "La Mode et les Musées",
       "date": "2025-09-17",
+      "noms": [
+        "Christian Dior",
+        "Planète Mode de Jean-Paul",
+        "Catwalk Calling",
+        "Haute Couture",
+        "Florence Muller",
+        "Alexandre Samson",
+        "Laurence Benaïm",
+        "Jeanne Balibar"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/660d75c1088d5100152ae3ce/e/68a5ebf573bf5b62980a1de3/media.mp3",
       "duree": 1393
     },
     {
       "titre": "La Mode et les Défilés",
       "date": "2025-09-03",
+      "noms": [
+        "Tour Eiffel",
+        "St Laurent",
+        "Paris Fashion Week",
+        "Catwalk Calling",
+        "Haute Couture",
+        "Alexandre de Betak",
+        "Lucien Pagès",
+        "Michel Gaubert"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/660d75c1088d5100152ae3ce/e/68a5eaf6352b565debb2a1d4/media.mp3",
       "duree": 1530
     }
@@ -83,5 +133,149 @@
       "apple:mc/mosthelpful",
       "apple:mc/mostrecent"
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "La Mode et la Jeune Création",
+      "d": "2025-10-29",
+      "n": [
+        "Jeune Création",
+        "Duran Lantink",
+        "Egon Lab",
+        "Esther Manas",
+        "Isabel Marant"
+      ]
+    },
+    {
+      "t": "La Mode et les Médias",
+      "d": "2025-10-15",
+      "n": [
+        "Marie-Pierre Lannelongue",
+        "Emilie Hammen",
+        "Lacmé Production",
+        "Chloé Wibaux",
+        "Hélène Carbonnel"
+      ]
+    },
+    {
+      "t": "La Mode et les Égéries",
+      "d": "2025-10-01",
+      "n": [
+        "Isabelle Huppert",
+        "Adrian Brody",
+        "Lucky Love",
+        "Youssef Marquis",
+        "Jonathan Huguet"
+      ]
+    },
+    {
+      "t": "La Mode et les Musées",
+      "d": "2025-09-17",
+      "n": [
+        "Christian Dior",
+        "Planète Mode de Jean-Paul",
+        "Florence Muller",
+        "Alexandre Samson",
+        "Laurence Benaïm"
+      ]
+    },
+    {
+      "t": "La Mode et les Défilés",
+      "d": "2025-09-03",
+      "n": [
+        "Tour Eiffel",
+        "St Laurent",
+        "Paris Fashion Week",
+        "Alexandre de Betak",
+        "Lucien Pagès"
+      ]
+    },
+    {
+      "t": "Bande-annonce (saison 2)",
+      "d": "2025-08-25",
+      "n": [
+        "Lacmé Production",
+        "Hélène Carbonnel",
+        "Thomas Rozès",
+        "Bureau Future"
+      ]
+    },
+    {
+      "t": "Paris Fashion Week®",
+      "d": "2024-06-19",
+      "n": [
+        "Paris Fashion Week",
+        "Pascal Morand",
+        "Président Exécutif",
+        "Loïc Prigent",
+        "Claude Brouet"
+      ]
+    },
+    {
+      "t": "Sportswear : La plus haute marche du podium",
+      "d": "2024-06-05",
+      "n": [
+        "Sophie Lemahieu",
+        "Musée des Arts",
+        "Pascal Monfort",
+        "Trends Marketing",
+        "Stéphane Ashpool"
+      ]
+    },
+    {
+      "t": "Queer",
+      "d": "2024-05-22",
+      "n": [
+        "Sarah Banon",
+        "Jeanne Friot",
+        "Jean-Pierre Blanc",
+        "Villa Noailles",
+        "Eddy De Pretto"
+      ]
+    },
+    {
+      "t": "Punk is not dead",
+      "d": "2024-05-07",
+      "n": [
+        "Sex Pistols",
+        "Adrian Kammarti",
+        "Victor Weinsanto",
+        "Michèle Lamy",
+        "Lacmé Production"
+      ]
+    },
+    {
+      "t": "Y2K : Strass et paillettes",
+      "d": "2024-04-24",
+      "n": [
+        "Lamine Kouyaté",
+        "Manon Renault",
+        "Alice Pfeiffer",
+        "Lacmé Production",
+        "Lola Bertet"
+      ]
+    },
+    {
+      "t": "Quiet Luxury : If you know, you know",
+      "d": "2024-04-10",
+      "n": [
+        "Quiet Luxury",
+        "Pierre Mahéo",
+        "Officine Générale",
+        "Saveria Mendella",
+        "Sophie Fontanel"
+      ]
+    },
+    {
+      "t": "Bande-annonce (saison 1)",
+      "d": "2024-04-04",
+      "n": [
+        "Quiet Luxury",
+        "Paris Fashion Week",
+        "Lacmé Production",
+        "Lola Bertet",
+        "Thomas Rozès"
+      ]
+    }
+  ]
 }

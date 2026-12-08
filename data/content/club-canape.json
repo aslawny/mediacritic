@@ -15,7 +15,7 @@
       "url": "https://podcasts.apple.com/fr/podcast/club-canap%C3%A9/id6821040382?uo=2",
       "trackId": 6821040382,
       "rating": 3.9,
-      "ratingCount": 15,
+      "ratingCount": 16,
       "episodeCount": null
     }
   },
@@ -25,41 +25,86 @@
     "series"
   ],
   "addedAt": "2026-10-11",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
+    {
+      "titre": "La prod contrôle tout à la Star Ac ?? avec Pierre-Paul Audi",
+      "date": "2026-12-03",
+      "noms": [
+        "Club Canapé",
+        "Pierre-Paul Audi",
+        "Alix Martineau",
+        "Astrid Verdun",
+        "Super Concept",
+        "Benjamin Saeptem Hours",
+        "Jules Benveniste",
+        "Thomas Le"
+      ],
+      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/062f1d1c-de1a-4309-a5ce-83bfac5e1ba0.mp3?_=1796321131",
+      "duree": 3753
+    },
+    {
+      "titre": "On a stalké tous les élèves de la Star Ac (leur passé, leurs secrets)",
+      "date": "2026-11-26",
+      "noms": [
+        "Club Canapé",
+        "Alix Martineau",
+        "Astrid Verdun",
+        "Benjamin Saeptem Hours",
+        "Jules Benveniste",
+        "Thomas Le"
+      ],
+      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/91412bf5-16a2-4dbc-a047-77f6d9633902.mp3?_=1795713208",
+      "duree": 3996
+    },
     {
       "titre": "Pourquoi Nikos est notre préféré à la Star Academy ? avec Anninka",
       "date": "2026-11-19",
+      "noms": [
+        "Club Canapé",
+        "Alix Martineau",
+        "Astrid Verdun",
+        "Nanani Nanana",
+        "Benjamin Saeptem Hours",
+        "Jules Benveniste",
+        "Thomas Le"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/b45539ae-a3fa-44b7-ad29-057d2c26686a.mp3?_=1795107399",
       "duree": 3986
     },
     {
       "titre": "Invités problématiques, erreurs de style : ce qu’on changerait à la Star Ac’",
       "date": "2026-11-12",
+      "noms": [
+        "Club Canapé",
+        "Johnny Depp",
+        "Star Academy",
+        "Alix Martineau",
+        "Astrid Verdun",
+        "Benjamin Saeptem Hours",
+        "Jules Benveniste",
+        "Thomas Le"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/9a389318-832b-4302-9ff2-ef955c790bc9.mp3?_=1794501800",
       "duree": 3233
     },
     {
       "titre": "Un mois de StarAc, quel est le vrai niveau des élèves ?",
       "date": "2026-11-05",
+      "noms": [
+        "Club Canapé",
+        "Alix Martineau",
+        "Astrid Verdun",
+        "Benjamin Saeptem Hours",
+        "Jules Benveniste",
+        "Thomas Le"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/52562e1f-7719-452c-a272-3494967367eb.mp3?_=1793900448",
       "duree": 4036
-    },
-    {
-      "titre": "Star Academy : notre hot take sur Kylian & le rôle des parrains avec Louise Pétrouchka",
-      "date": "2026-10-29",
-      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/1455af66-e574-487b-92c7-11e053cfdcdd.mp3?_=1793297872",
-      "duree": 3981
-    },
-    {
-      "titre": "Star Ac', NMA… et pourquoi on est les baddies de Vianney",
-      "date": "2026-10-22",
-      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/30d91fd7-3e82-4c87-91c0-1be8aa23a775.mp3?_=1792687752",
-      "duree": 3260
     }
   ],
-  "derniere_activite": "2026-11-19",
-  "frequence_jours": 6,
+  "derniere_activite": "2026-12-03",
+  "frequence_jours": 7,
   "avis_publics": {
     "epuise": true,
     "releve": "2026-11-27",
@@ -81,5 +126,36 @@
       "apple:mc/mosthelpful",
       "apple:mc/mostrecent"
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "La prod contrôle tout à la Star Ac ?? avec Pierre-Paul Audi",
+      "d": "2026-12-03",
+      "n": [
+        "Pierre-Paul Audi",
+        "Super Concept"
+      ]
+    },
+    {
+      "t": "Pourquoi Nikos est notre préféré à la Star Academy ? avec Anninka",
+      "d": "2026-11-19",
+      "n": [
+        "Nanani Nanana"
+      ]
+    },
+    {
+      "t": "Invités problématiques, erreurs de style : ce qu’on changerait à la Star Ac’",
+      "d": "2026-11-12",
+      "n": [
+        "Johnny Depp"
+      ]
+    },
+    {
+      "t": "Star Academy : notre hot take sur Kylian & le rôle des parrains avec Louise Pétrouchka",
+      "d": "2026-10-29",
+      "n": [
+        "Louise Pétrouchka"
+      ]
+    }
+  ]
 }

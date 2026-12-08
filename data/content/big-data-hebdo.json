@@ -27,35 +27,64 @@
     "numerique"
   ],
   "addedAt": "2026-06-03",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
       "titre": "Episode 232 - DuckDB avec Michel Caradec",
       "date": "2026-10-15",
+      "noms": [
+        "Michel Caradec",
+        "Lead Software Data Engineer",
+        "Vincent Heuschling",
+        "Nicolas Steinmetz",
+        "Pipeline Elasticsearch",
+        "Elastic Duck"
+      ],
       "audio": "https://api.spreaker.com/download/episode/75803790/episode_232_duckdb_avec_michel_caradec.mp3",
       "duree": 4859
     },
     {
       "titre": "Episode 231 - Hermes Agent",
       "date": "2026-07-23",
+      "noms": [
+        "Vincent Heuschling",
+        "Nicolas Steinmetz",
+        "Hermès Agent"
+      ],
       "audio": "https://api.spreaker.com/download/episode/73121065/episode_231_hermes_agent.mp3",
       "duree": 2560
     },
     {
       "titre": "Episode 230 : Greycat avec Francois Fouquet",
       "date": "2026-07-03",
+      "noms": [
+        "François Fouquet",
+        "Big Data Hebdo",
+        "Vincent Heuschling",
+        "Raspberry Pi"
+      ],
       "audio": "https://api.spreaker.com/download/episode/72808122/interview_francois_fouquet.mp3",
       "duree": 3523
     },
     {
       "titre": "Episode 229 : La fin de la récréation dans l'IA",
       "date": "2026-05-22",
+      "noms": [
+        "Sub-Quadratic Sparse Attention",
+        "Semantic Layers Le"
+      ],
       "audio": "https://api.spreaker.com/download/episode/72115605/riverside_nicolas_heuschling_bigdata_hebdo_1.mp3",
       "duree": 2645
     },
     {
       "titre": "Episode 228 : Enregistrement à Devoxx Paris 2026",
       "date": "2026-05-11",
+      "noms": [
+        "Big Data Hebdo",
+        "Devoxx Paris",
+        "Clever Cloud",
+        "Stéphane Walter"
+      ],
       "audio": "https://api.spreaker.com/download/episode/71954497/devoxxparis2026.mp3",
       "duree": 4813
     }
@@ -81,5 +110,339 @@
         "texte": "Merci pour ce moment d’information éclairée et toujours avec humour et franc parler. J’adore!"
       }
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Episode 232 - DuckDB avec Michel Caradec",
+      "d": "2026-10-15",
+      "n": [
+        "Michel Caradec",
+        "Lead Software Data Engineer",
+        "Vincent Heuschling",
+        "Nicolas Steinmetz",
+        "Pipeline Elasticsearch"
+      ]
+    },
+    {
+      "t": "Episode 231 - Hermes Agent",
+      "d": "2026-07-23",
+      "n": [
+        "Hermes Agent",
+        "Vincent Heuschling",
+        "Nicolas Steinmetz",
+        "Hermès Agent"
+      ]
+    },
+    {
+      "t": "Episode 230 : Greycat avec Francois Fouquet",
+      "d": "2026-07-03",
+      "n": [
+        "Francois Fouquet",
+        "François Fouquet",
+        "Big Data Hebdo",
+        "Vincent Heuschling",
+        "Raspberry Pi"
+      ]
+    },
+    {
+      "t": "Episode 229 : La fin de la récréation dans l'IA",
+      "d": "2026-05-22",
+      "n": [
+        "Sub-Quadratic Sparse Attention",
+        "Semantic Layers Le"
+      ]
+    },
+    {
+      "t": "Episode 228 : Enregistrement à Devoxx Paris 2026",
+      "d": "2026-05-11",
+      "n": [
+        "Devoxx Paris",
+        "Big Data Hebdo",
+        "Clever Cloud",
+        "Stéphane Walter"
+      ]
+    },
+    {
+      "t": "Episode 227 : Starburst et Trino avec Victor Coustenoble",
+      "d": "2026-03-18",
+      "n": [
+        "Victor Coustenoble",
+        "Big Data Hebdo",
+        "Vincent Heuschling",
+        "Nicolas Steinmetz",
+        "Historique de Trino"
+      ]
+    },
+    {
+      "t": "Episode 226 : Starlake.AI avec Hayssam Saleh",
+      "d": "2026-02-20",
+      "n": [
+        "Hayssam Saleh",
+        "Vincent Heuschling",
+        "Snowflake Tasks",
+        "Clever Cloud"
+      ]
+    },
+    {
+      "t": "Episode 225 : La guerre des agents SDK",
+      "d": "2025-11-04",
+      "n": [
+        "Vincent Heuschling",
+        "Paul Peton",
+        "App Store"
+      ]
+    },
+    {
+      "t": "Episode 224 : Données non structurées et modern OCR",
+      "d": "2025-10-28",
+      "n": [
+        "Retrieval-Augmented Generation",
+        "L'équipe du Bigdata Hebdo",
+        "Mistral Document"
+      ]
+    },
+    {
+      "t": "Episode 223 : Aerospike",
+      "d": "2025-10-16",
+      "n": [
+        "Big Data Hebdo",
+        "Vincent Heuschling",
+        "Nicolas Wlodarczyk",
+        "Modèles de Consommation"
+      ]
+    },
+    {
+      "t": "Episode 222 - Chemise hawaienne et GPT5 qui flop",
+      "d": "2025-10-10",
+      "n": [
+        "Big Data Hebdo",
+        "Vincent Heuschling",
+        "Paul Peton",
+        "Jérôme Mainaud",
+        "Big Data"
+      ]
+    },
+    {
+      "t": "Episode 221 : Data vibe coding avec NAO",
+      "d": "2025-08-06",
+      "n": [
+        "Christophe Blefari"
+      ]
+    },
+    {
+      "t": "Episode 220 : Databricks Data and AI Summit 2025",
+      "d": "2025-07-25",
+      "n": [
+        "Databricks Data",
+        "Big Data Hebdo",
+        "Vincent Heuschling",
+        "Quentin Ambard",
+        "L'acquisition de Néon"
+      ]
+    },
+    {
+      "t": "Episode 219 : Format Table Iceberg, Delta et Ducklake",
+      "d": "2025-07-11",
+      "n": [
+        "Format Table Iceberg",
+        "Big Data Hebdo",
+        "Delta Lake",
+        "Duck Lake"
+      ]
+    },
+    {
+      "t": "Episode 218 : Agents IA",
+      "d": "2025-07-02",
+      "n": [
+        "Frameworks Dans"
+      ]
+    },
+    {
+      "t": "Episode 217 : BDH live à Devoxx Paris 2025",
+      "d": "2025-05-28",
+      "n": [
+        "Devoxx Paris",
+        "Conférence Bug Bash",
+        "Ariga Atlas",
+        "Big Data Hebdo"
+      ]
+    },
+    {
+      "t": "Episode 216 : DBT vs SQLMesh",
+      "d": "2025-04-11",
+      "n": [
+        "Analytic Engineer"
+      ]
+    },
+    {
+      "t": "Episode 215 : Le RAG en 2025 toujours d'actualité ?",
+      "d": "2025-04-07",
+      "n": [
+        "Big Data Hebdo",
+        "Retrieval-Augmented Generation"
+      ]
+    },
+    {
+      "t": "Episode 214 : Plus vite et moins cher sur Snowflake avec Indexima",
+      "d": "2025-03-21",
+      "n": [
+        "Big Data Hebdo",
+        "Nicolas Korchia de Indexima",
+        "Dynamic Tables"
+      ]
+    },
+    {
+      "t": "episode 213 : Timeseries et SQL avec Warp10",
+      "d": "2025-02-21",
+      "n": [
+        "Mathias Herbert"
+      ]
+    },
+    {
+      "t": "Episode 212 Analytique en Cloud Hybride",
+      "d": "2025-02-03",
+      "n": [
+        "Cloud Hybride",
+        "Florian Caringi",
+        "Big Data",
+        "Google Cloud"
+      ]
+    },
+    {
+      "t": "Episode 211 - Motherduck",
+      "d": "2025-01-23",
+      "n": [
+        "Developer Advocate",
+        "Data Warehouse"
+      ]
+    },
+    {
+      "t": "Episode 207 : Live au Salon Data & IA de Nantes 2024",
+      "d": "2024-11-01",
+      "n": [
+        "Salon Data"
+      ]
+    },
+    {
+      "t": "Episode 205 : Kestra avec Ludovic Dehon",
+      "d": "2024-09-27",
+      "n": [
+        "Ludovic Dehon"
+      ]
+    },
+    {
+      "t": "Episode 202 : Data Architecture avec Frédéric Brossard de Dcube",
+      "d": "2024-07-27",
+      "n": [
+        "Data Architecture",
+        "Frédéric Brossard de Dcube"
+      ]
+    },
+    {
+      "t": "Episode 201 : Snowflake Summit 24 - part 2 ML et Generative AI",
+      "d": "2024-07-16",
+      "n": [
+        "Snowflake Summit"
+      ]
+    },
+    {
+      "t": "Episode 200 : Snowflake Summit 24 part 1 Data-Engineering",
+      "d": "2024-07-09",
+      "n": [
+        "Snowflake Summit"
+      ]
+    },
+    {
+      "t": "Episode 199 : Databricks Data & AI Summit 2024",
+      "d": "2024-07-02",
+      "n": [
+        "Databricks Data"
+      ]
+    },
+    {
+      "t": "Episode 197 : GLADIA avec Jean-Louis Queguiner",
+      "d": "2024-06-11",
+      "n": [
+        "Jean-Louis Queguiner"
+      ]
+    },
+    {
+      "t": "Episode 195 : DBT avec Florian Eiden",
+      "d": "2024-05-28",
+      "n": [
+        "Florian Eiden"
+      ]
+    },
+    {
+      "t": "Episode 194 : Self Service Data - Tristan Mayer - CastorDoc",
+      "d": "2024-05-21",
+      "n": [
+        "Self Service Data",
+        "Tristan Mayer"
+      ]
+    },
+    {
+      "t": "Episode 193 : Microsoft Fabric avec Marie Aubert",
+      "d": "2024-05-14",
+      "n": [
+        "Microsoft Fabric",
+        "Marie Aubert"
+      ]
+    },
+    {
+      "t": "Episode 192 : DuckDB et autres avec Christophe Blefari",
+      "d": "2024-05-10",
+      "n": [
+        "Christophe Blefari"
+      ]
+    },
+    {
+      "t": "Episode 191 : Popsink avec Benjamin Djidi",
+      "d": "2024-04-29",
+      "n": [
+        "Benjamin Djidi"
+      ]
+    },
+    {
+      "t": "Episode 190 : Databricks DBRX avec Quentin Ambard",
+      "d": "2024-04-22",
+      "n": [
+        "Quentin Ambard"
+      ]
+    },
+    {
+      "t": "Episode 188 : Data-Ops avec Matthieu Rousseau",
+      "d": "2024-03-29",
+      "n": [
+        "Matthieu Rousseau"
+      ]
+    },
+    {
+      "t": "Episode 187 : La data chez Nickel avec Paul Marcombes",
+      "d": "2024-03-20",
+      "n": [
+        "Paul Marcombes"
+      ]
+    },
+    {
+      "t": "Episode 185 : C'est génial jusqu'au moment ou c'est plus génial",
+      "d": "2024-03-01",
+      "n": [
+        "From Silos",
+        "Democratized Data Framework",
+        "Meetup Python"
+      ]
+    },
+    {
+      "t": "Episode 183 : Promptologues de l'infra",
+      "d": "2024-02-09",
+      "n": [
+        "Using Prompt Compression",
+        "Prompt Compression",
+        "Introducing Pinecone Serverless",
+        "Open Source",
+        "Large Language Model Abstractions"
+      ]
+    }
+  ]
 }

@@ -26,35 +26,84 @@
     "famille"
   ],
   "addedAt": "2026-05-16",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
       "titre": "Le Livre de la jungle - Épisode 8/8",
       "date": "2025-02-26",
+      "noms": [
+        "Rudyard Kipling",
+        "Muse Dalbray",
+        "Henri Soubeyran",
+        "Jean-Louis Jemma",
+        "Tristan Sévère",
+        "Jacques Degor",
+        "Jacques Hilling",
+        "Bernadette Lange"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/2081556.mp3?origin=rss&slug=itunes.apple.com",
       "duree": 1768
     },
     {
       "titre": "Le Livre de la jungle - Épisode 7/8",
       "date": "2025-02-19",
+      "noms": [
+        "Rudyard Kipling",
+        "Muse Dalbray",
+        "Henri Soubeyran",
+        "Henri Nassiet",
+        "Jacques Degor",
+        "Tristan Sévère",
+        "Jacques Hilling",
+        "Alexandre Rignault"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/2081557.mp3?origin=rss&slug=itunes.apple.com",
       "duree": 1768
     },
     {
       "titre": "Le Livre de la jungle - Épisode 6/8",
       "date": "2025-02-12",
+      "noms": [
+        "Rudyard Kipling",
+        "Muse Dalbray",
+        "Henri Soubeyran",
+        "Linette Lemercier",
+        "Jacques Hilling",
+        "Georges Cusin",
+        "Radiodiffusion Télévision Française"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/2081559.mp3?origin=rss&slug=itunes.apple.com",
       "duree": 1804
     },
     {
       "titre": "Le Livre de la jungle - Épisode 5/8",
       "date": "2025-02-05",
+      "noms": [
+        "Rudyard Kipling",
+        "Muse Dalbray",
+        "Henri Soubeyran",
+        "Linette Lemercier",
+        "Jeanne Dorival",
+        "Jacques Degor",
+        "Tristan Sévère",
+        "Henri Nassiet"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/2081561.mp3?origin=rss&slug=itunes.apple.com",
       "duree": 1766
     },
     {
       "titre": "Le Livre de la jungle - Épisode 4/8",
       "date": "2025-01-29",
+      "noms": [
+        "Shere Khan",
+        "Rudyard Kipling",
+        "Muse Dalbray",
+        "Henri Soubeyran",
+        "Linette Lemercier",
+        "Alexandre Rignault",
+        "Yves Peneau",
+        "Marcel Lestan"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/2081563.mp3?origin=rss&slug=itunes.apple.com",
       "duree": 1776
     }
@@ -82,5 +131,77 @@
       "apple:mc/mosthelpful",
       "apple:mc/mostrecent"
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Le Livre de la jungle - Épisode 8/8",
+      "d": "2025-02-26",
+      "n": [
+        "Jean-Louis Jemma",
+        "Bernadette Lange"
+      ]
+    },
+    {
+      "t": "Le Livre de la jungle - Épisode 7/8",
+      "d": "2025-02-19",
+      "n": [
+        "Henri Nassiet",
+        "Alexandre Rignault"
+      ]
+    },
+    {
+      "t": "Le Livre de la jungle - Épisode 6/8",
+      "d": "2025-02-12",
+      "n": [
+        "Georges Cusin",
+        "Radiodiffusion Télévision Française"
+      ]
+    },
+    {
+      "t": "Le Livre de la jungle - Épisode 5/8",
+      "d": "2025-02-05",
+      "n": [
+        "Jeanne Dorival",
+        "Henri Nassiet"
+      ]
+    },
+    {
+      "t": "Le Livre de la jungle - Épisode 4/8",
+      "d": "2025-01-29",
+      "n": [
+        "Shere Khan",
+        "Alexandre Rignault",
+        "Yves Peneau",
+        "Marcel Lestan"
+      ]
+    },
+    {
+      "t": "Le Livre de la jungle - Épisode 3/8",
+      "d": "2025-01-22",
+      "n": [
+        "René Hiéronimus",
+        "Harry Krimer",
+        "Jeanne Dorival"
+      ]
+    },
+    {
+      "t": "Le Livre de la jungle - Épisode 2/8",
+      "d": "2025-01-15",
+      "n": [
+        "Gaétan Jor",
+        "Dominique Page"
+      ]
+    },
+    {
+      "t": "Le Livre de la jungle - Épisode 1/8",
+      "d": "2025-01-08",
+      "n": [
+        "Shere Khan",
+        "Harry Krimer",
+        "Jean Dorival",
+        "Maurice Nasil",
+        "Habib Benglia"
+      ]
+    }
+  ]
 }

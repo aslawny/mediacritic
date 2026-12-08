@@ -25,17 +25,47 @@
     "news"
   ],
   "addedAt": "2026-06-15",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
+    {
+      "titre": "Les 350 data centers français ont un gros problème",
+      "date": "2026-12-05",
+      "noms": [
+        "Harold Grand",
+        "Conclusion Hébergé"
+      ],
+      "audio": "https://sphinx.acast.com/p/open/s/69ce32b0d2e95f51313d8b96/e/6b1160a38a98d206dbb5c5b1/media.mp3",
+      "duree": 1164
+    },
+    {
+      "titre": "Starlink, l'Europe et les fréquences : le clash de l'espace",
+      "date": "2026-11-28",
+      "noms": [
+        "Fleur Bouron"
+      ],
+      "audio": "https://sphinx.acast.com/p/open/s/69ce32b0d2e95f51313d8b96/e/6b09ab7386c077de3f909c78/media.mp3",
+      "duree": 754
+    },
     {
       "titre": "RISC-V, la nouvelle bataille des puces",
       "date": "2026-11-21",
+      "noms": [
+        "Eva Talma"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/69ce32b0d2e95f51313d8b96/e/6b0073e4f240299bbf6c751a/media.mp3",
       "duree": 959
     },
     {
       "titre": "Pourquoi la Chine a 20 ans d'avance en Arctique",
       "date": "2026-11-14",
+      "noms": [
+        "Dubai Tower",
+        "Arctic Express",
+        "Sea Legend",
+        "Pauline Vallée",
+        "L’alliance Chine-Russie",
+        "Conclusion Hébergé"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/69ce32b0d2e95f51313d8b96/e/6af5b309b79e80c9aab7fb2c/media.mp3",
       "duree": 674
     },
@@ -44,21 +74,9 @@
       "date": "2026-11-07",
       "audio": "https://sphinx.acast.com/p/open/s/69ce32b0d2e95f51313d8b96/e/6aee05f6cf6bf573981f2e4b/media.mp3",
       "duree": 509
-    },
-    {
-      "titre": "Pourquoi il n'y a que deux mines au Groenland ?",
-      "date": "2026-10-31",
-      "audio": "https://sphinx.acast.com/p/open/s/69ce32b0d2e95f51313d8b96/e/6ae4c7d7c73408bcfaaab83d/media.mp3",
-      "duree": 651
-    },
-    {
-      "titre": "Les dark pools : le concurrent obscur de la bourse",
-      "date": "2026-10-24",
-      "audio": "https://sphinx.acast.com/p/open/s/69ce32b0d2e95f51313d8b96/e/6adb8072110b099eb948cce2/media.mp3",
-      "duree": 1100
     }
   ],
-  "derniere_activite": "2026-11-21",
+  "derniere_activite": "2026-12-05",
   "frequence_jours": 7,
   "avis_publics": {
     "epuise": true,
@@ -81,5 +99,84 @@
       "apple:mc/mosthelpful",
       "apple:mc/mostrecent"
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Les 350 data centers français ont un gros problème",
+      "d": "2026-12-05",
+      "n": [
+        "Harold Grand"
+      ]
+    },
+    {
+      "t": "Starlink, l'Europe et les fréquences : le clash de l'espace",
+      "d": "2026-11-28",
+      "n": [
+        "Fleur Bouron"
+      ]
+    },
+    {
+      "t": "RISC-V, la nouvelle bataille des puces",
+      "d": "2026-11-21",
+      "n": [
+        "Eva Talma"
+      ]
+    },
+    {
+      "t": "Pourquoi la Chine a 20 ans d'avance en Arctique",
+      "d": "2026-11-14",
+      "n": [
+        "Dubai Tower",
+        "Arctic Express",
+        "Sea Legend",
+        "Pauline Vallée",
+        "L’alliance Chine-Russie"
+      ]
+    },
+    {
+      "t": "Les dark pools : le concurrent obscur de la bourse",
+      "d": "2026-10-24",
+      "n": [
+        "Harold Grand"
+      ]
+    },
+    {
+      "t": "L’IMAX, l’écran le plus rare (et le plus rentable) du cinéma",
+      "d": "2026-10-10",
+      "n": [
+        "Eva Talma"
+      ]
+    },
+    {
+      "t": "Comment l’industrie chimique gagne des milliards grâce à l’IA",
+      "d": "2026-09-19",
+      "n": [
+        "Air Liquide",
+        "Air Products"
+      ]
+    },
+    {
+      "t": "Toute l'industrie des puces dépend d'une mine américaine",
+      "d": "2026-07-11",
+      "n": [
+        "Caroline du Nord",
+        "Spruce Pine"
+      ]
+    },
+    {
+      "t": "Le trading, la face cachée (et ultra-rentable) du pétrole",
+      "d": "2026-06-20",
+      "n": [
+        "Harold Grand",
+        "Seven Sisters"
+      ]
+    },
+    {
+      "t": "Roland-Garros : le business méconnu de la terre battue",
+      "d": "2026-05-23",
+      "n": [
+        "Roland Garros"
+      ]
+    }
+  ]
 }

@@ -27,35 +27,73 @@
     "societe"
   ],
   "addedAt": "2026-05-20",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
       "titre": "Avec Nadia Roz sur la presqu'île de Quiberon",
       "date": "2022-10-20",
+      "noms": [
+        "Marine Baousson",
+        "Nadia Roz",
+        "Marie-Catherine Puget",
+        "Sylvain de Surfing Paradise",
+        "Christophe Payet"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/62b43f0920f79900134eead0/e/634ec9dd584c0900113d5649/media.mp3",
       "duree": 2026
     },
     {
       "titre": "Avec Bérengère Krief à Saint-Brieuc",
       "date": "2022-10-13",
+      "noms": [
+        "Marine Baousson",
+        "Bérengère Krief",
+        "Art Rock",
+        "Atelier Bingo",
+        "Rock’n Toques",
+        "Just Do Paint"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/62b43f0920f79900134eead0/e/6345449b38763e0012180658/media.mp3",
       "duree": 1881
     },
     {
       "titre": "Avec Olivia Moore à Brocéliande",
       "date": "2022-10-06",
+      "noms": [
+        "Marine Baousson",
+        "Olivia Moore",
+        "Direction la Brocéliande",
+        "Cidrerie Coat Albret",
+        "Christophe Payet"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/62b43f0920f79900134eead0/e/633e90e6f60fcd0011141a45/media.mp3",
       "duree": 2019
     },
     {
       "titre": "Avec Marie Reno dans le Finistère",
       "date": "2022-09-29",
+      "noms": [
+        "Marine Baousson",
+        "Marie Reno",
+        "Direction la Pointe Saint-Mathieu",
+        "Caroline Madec",
+        "Jean-Marc Hobe",
+        "Nolwenn Corre",
+        "Pointe Saint Mathieu",
+        "Christophe Payet"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/62b43f0920f79900134eead0/e/633461d59acc5a0013ff8c06/media.mp3",
       "duree": 2360
     },
     {
       "titre": "Avec Laura Domenge en Coeur de Bretagne",
       "date": "2022-09-22",
+      "noms": [
+        "Marine Baousson",
+        "Laura Domenge",
+        "Cœur de Bretagne",
+        "Christophe Payet"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/62b43f0920f79900134eead0/e/632b30969c8a260012df6361/media.mp3",
       "duree": 1883
     }
@@ -87,5 +125,77 @@
         "texte": "C’était vraiment super et maintenant j’ai envie de manger des huîtres plates !"
       }
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Avec Nadia Roz sur la presqu'île de Quiberon",
+      "d": "2022-10-20",
+      "n": [
+        "Nadia Roz",
+        "Marie-Catherine Puget",
+        "Sylvain de Surfing Paradise"
+      ]
+    },
+    {
+      "t": "Avec Bérengère Krief à Saint-Brieuc",
+      "d": "2022-10-13",
+      "n": [
+        "Bérengère Krief",
+        "Art Rock",
+        "Atelier Bingo",
+        "Rock’n Toques",
+        "Just Do Paint"
+      ]
+    },
+    {
+      "t": "Avec Olivia Moore à Brocéliande",
+      "d": "2022-10-06",
+      "n": [
+        "Olivia Moore",
+        "Direction la Brocéliande",
+        "Cidrerie Coat Albret"
+      ]
+    },
+    {
+      "t": "Avec Marie Reno dans le Finistère",
+      "d": "2022-09-29",
+      "n": [
+        "Marie Reno",
+        "Direction la Pointe Saint-Mathieu",
+        "Caroline Madec",
+        "Jean-Marc Hobe",
+        "Nolwenn Corre"
+      ]
+    },
+    {
+      "t": "Avec Laura Domenge en Coeur de Bretagne",
+      "d": "2022-09-22",
+      "n": [
+        "Laura Domenge",
+        "Coeur de Bretagne",
+        "Cœur de Bretagne"
+      ]
+    },
+    {
+      "t": "Avec Lucien Maine dans le Golfe du Morbihan",
+      "d": "2022-09-15",
+      "n": [
+        "Lucien Maine",
+        "Golfe du Morbihan",
+        "Direction Vannes",
+        "Au Rythme des Marées"
+      ]
+    },
+    {
+      "t": "Teaser : partez à l'aventure en terres bretonnes avec Marine Baousson et ses invités",
+      "d": "2022-06-27",
+      "n": [
+        "Bérangère Krief",
+        "Laura Domenge",
+        "Nadia Roz",
+        "Lucien Maine",
+        "Marie Reno"
+      ]
+    }
+  ]
 }

@@ -26,7 +26,7 @@
     "societe"
   ],
   "addedAt": "2026-07-27",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
       "titre": "Lyon, scène de lumières",
@@ -37,24 +37,39 @@
     {
       "titre": "Chambéry, ode aux flâneries",
       "date": "2021-11-22",
+      "noms": [
+        "Stéphane Buisson",
+        "Jean-Luc Botti",
+        "Jean-Jacques Rousseau"
+      ],
       "audio": "https://sphinx.acast.com/p/acast/s/auvergne-rhone-alpes-tourisme/e/6197bed3c71e840014c78eb8/media.mp3",
       "duree": 1189
     },
     {
       "titre": "Annecy, la respiration créative",
       "date": "2021-10-28",
+      "noms": [
+        "Laurent Petit"
+      ],
       "audio": "https://sphinx.acast.com/p/acast/s/auvergne-rhone-alpes-tourisme/e/617a943c01841600139ac98e/media.mp3",
       "duree": 1280
     },
     {
       "titre": "Grenoble, l'art du mouvement",
       "date": "2021-10-08",
+      "noms": [
+        "Jean-Claude Gallotta"
+      ],
       "audio": "https://sphinx.acast.com/p/acast/s/auvergne-rhone-alpes-tourisme/e/61600b1ccb37160012ee1ac8/media.mp3",
       "duree": 1319
     },
     {
       "titre": "Clermont-Ferrand, l’œil des volcans",
       "date": "2021-10-04",
+      "noms": [
+        "Marielsa Niels",
+        "Hôtel Fontfreyde"
+      ],
       "audio": "https://sphinx.acast.com/p/acast/s/auvergne-rhone-alpes-tourisme/e/61557a18505bc80015b56239/media.mp3",
       "duree": 862
     }
@@ -86,5 +101,140 @@
         "texte": "Récemment arrivée à Lyon en provenance d'Annecy, les montagnes et la Haute-Savoie me manquent et j’ai trouvé un plaisir immense à écouter ce podcast. Bravo !"
       }
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Chambéry, ode aux flâneries",
+      "d": "2021-11-22",
+      "n": [
+        "Stéphane Buisson",
+        "Jean-Luc Botti",
+        "Jean-Jacques Rousseau"
+      ]
+    },
+    {
+      "t": "Annecy, la respiration créative",
+      "d": "2021-10-28",
+      "n": [
+        "Laurent Petit"
+      ]
+    },
+    {
+      "t": "Grenoble, l'art du mouvement",
+      "d": "2021-10-08",
+      "n": [
+        "Jean-Claude Gallotta"
+      ]
+    },
+    {
+      "t": "Clermont-Ferrand, l’œil des volcans",
+      "d": "2021-10-04",
+      "n": [
+        "Marielsa Niels",
+        "Hôtel Fontfreyde"
+      ]
+    },
+    {
+      "t": "Saint-Étienne, une rencontre artistique",
+      "d": "2021-09-27",
+      "n": [
+        "Direction Saint-Etienne"
+      ]
+    },
+    {
+      "t": "Valence, cultures du sud",
+      "d": "2021-09-20",
+      "n": [
+        "Hélène Friren"
+      ]
+    },
+    {
+      "t": "Vichy, la belle verte",
+      "d": "2021-09-13",
+      "n": [
+        "Direction Vichy",
+        "Guillaume Portero"
+      ]
+    },
+    {
+      "t": "Renaître ici - Saison 2 - Teaser",
+      "d": "2021-09-09",
+      "n": [
+        "Merry Royer",
+        "Saint Etienne",
+        "Théo Boulenger",
+        "Audrey Largouët",
+        "Auvergne-Rhône-Alpes Tourisme"
+      ]
+    },
+    {
+      "t": "Se fondre dans l'hiver avec Vincent Larue",
+      "d": "2021-02-12",
+      "n": [
+        "Vincent Larue",
+        "Direction la Chartreuse"
+      ]
+    },
+    {
+      "t": "Explorer de nouvelles pistes avec Sarah Del Ben & Luc Jacquet",
+      "d": "2021-02-08",
+      "n": [
+        "Sarah Del Ben",
+        "Luc Jacquet"
+      ]
+    },
+    {
+      "t": "Glisser le long du fleuve vivant avec Jean-Louis Michelot",
+      "d": "2020-10-10",
+      "n": [
+        "Jean-Louis Michelot"
+      ]
+    },
+    {
+      "t": "Accorder terre & vin avec Claire Chasselay",
+      "d": "2020-10-03",
+      "n": [
+        "Claire Chasselay"
+      ]
+    },
+    {
+      "t": "Puiser la force des volcans avec Cécile Coulon",
+      "d": "2020-09-09",
+      "n": [
+        "Cécile Coulon"
+      ]
+    },
+    {
+      "t": "Butiner les paysages avec Bruno Villar",
+      "d": "2020-08-08",
+      "n": [
+        "Bruno Villar"
+      ]
+    },
+    {
+      "t": "Apprivoiser les sommets avec Liv Sansoz",
+      "d": "2020-07-29",
+      "n": [
+        "Liv Sansoz",
+        "Direction la Haute-Savoie"
+      ]
+    },
+    {
+      "t": "S’enforester avec Baptiste Morizot",
+      "d": "2020-07-08",
+      "n": [
+        "Baptiste Morizot",
+        "Parc Naturel Régional du Vercors",
+        "Auvergne-Rhône-Alpes Tourisme"
+      ]
+    },
+    {
+      "t": "Renaître ici - Teaser",
+      "d": "2020-06-30",
+      "n": [
+        "Auvergne-Rhône-Alpes Tourisme",
+        "Tarabust Hébergé"
+      ]
+    }
+  ]
 }

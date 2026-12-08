@@ -25,35 +25,57 @@
     "sport"
   ],
   "addedAt": "2026-05-17",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
       "titre": "Rencontre avec la médecin Céline Greco : \"Pour la première fois de ma vie j'ai fait quelque chose pour moi\"",
       "date": "2026-05-07",
+      "noms": [
+        "Céline Greco",
+        "Clémence de Bernis"
+      ],
       "audio": "https://audio.ausha.co/ZgJWPTY2dWW0.mp3?t=1778155847",
       "duree": 1935
     },
     {
       "titre": "Rencontre avec la plombière Clarisse Nigrelli : « En devenant plombière je me suis libérée ! »",
       "date": "2026-03-26",
+      "noms": [
+        "Clarisse Nigrelli",
+        "Clémence de Bernis"
+      ],
       "audio": "https://audio.ausha.co/w0d47C3W0Ynp.mp3?t=1774446086",
       "duree": 1614
     },
     {
       "titre": "Rencontre avec l’avocate pénaliste Isabelle Steyer : « Je suis un objet judiciaire non identifié »",
       "date": "2026-02-26",
+      "noms": [
+        "Isabelle Steyer",
+        "Clémence de Bernis",
+        "Aux Assises"
+      ],
       "audio": "https://audio.ausha.co/xqdm7hk6k6Pv.mp3?t=1772702382",
       "duree": 2048
     },
     {
       "titre": "Rencontre avec la pionnière de l’IA Marjolaine Grondin : « Je n’ai pas su dire stop assez vite ! »",
       "date": "2026-02-05",
+      "noms": [
+        "Marjolaine Grondin",
+        "Clémence de Bernis",
+        "Intelligence Artificielle"
+      ],
       "audio": "https://audio.ausha.co/mXj0dU007epD.mp3?t=1770239357",
       "duree": 1798
     },
     {
       "titre": "Rencontre avec la publicitaire Mercedes Erra : « Je n’arrive pas à me taire ! »",
       "date": "2026-01-15",
+      "noms": [
+        "Clémence de Bernis",
+        "Mercedes Erra"
+      ],
       "audio": "https://audio.ausha.co/rwvg7u92p5Dm.mp3?t=1768240602",
       "duree": 1835
     }
@@ -85,5 +107,357 @@
         "texte": "J’ai découvert des personnes et des métiers que je connaissais pas ou mal ! Super intéressant d’aller au fond des choses comme ça. Hâte d’écouter les prochaines femmes invitées 🤩🤩"
       }
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Rencontre avec la médecin Céline Greco : \"Pour la première fois de ma vie j'ai fait quelque chose pour moi\"",
+      "d": "2026-05-07",
+      "n": [
+        "Céline Greco"
+      ]
+    },
+    {
+      "t": "Rencontre avec la plombière Clarisse Nigrelli : « En devenant plombière je me suis libérée ! »",
+      "d": "2026-03-26",
+      "n": [
+        "Clarisse Nigrelli"
+      ]
+    },
+    {
+      "t": "Rencontre avec l’avocate pénaliste Isabelle Steyer : « Je suis un objet judiciaire non identifié »",
+      "d": "2026-02-26",
+      "n": [
+        "Isabelle Steyer",
+        "Aux Assises"
+      ]
+    },
+    {
+      "t": "Rencontre avec la pionnière de l’IA Marjolaine Grondin : « Je n’ai pas su dire stop assez vite ! »",
+      "d": "2026-02-05",
+      "n": [
+        "Marjolaine Grondin",
+        "Intelligence Artificielle"
+      ]
+    },
+    {
+      "t": "Rencontre avec la publicitaire Mercedes Erra : « Je n’arrive pas à me taire ! »",
+      "d": "2026-01-15",
+      "n": [
+        "Mercedes Erra"
+      ]
+    },
+    {
+      "t": "Rencontre avec la journaliste Anaïs Bouton : « J’ai vaincu mon trac ! »",
+      "d": "2025-12-25",
+      "n": [
+        "Anaïs Bouton"
+      ]
+    },
+    {
+      "t": "Rencontre avec la championne paralympique Marie-Amélie Le Fur : « Je ne peux pas faire repousser cette jambe !",
+      "d": "2025-12-04",
+      "n": [
+        "Marie-Amélie Le Fur",
+        "Comité Paralympique",
+        "Sportif Français"
+      ]
+    },
+    {
+      "t": "Rencontre avec la comédienne, réalisatrice et productrice, Julie Gayet : « Tourner ce n’est que du bonheur ! »",
+      "d": "2025-11-13",
+      "n": [
+        "Julie Gayet"
+      ]
+    },
+    {
+      "t": "Rencontre avec la chanteuse Clara Ysé : « Ma vie c’est la musique ! »",
+      "d": "2025-10-23",
+      "n": [
+        "Clara Ysé"
+      ]
+    },
+    {
+      "t": "Rencontre avec la cycliste Isabeau Courdurier : « C’est le risque qui fait que l’on progresse »",
+      "d": "2025-08-21",
+      "n": [
+        "Isabeau Courdurier"
+      ]
+    },
+    {
+      "t": "Rencontre avec la “Chocologue” Victoire Finaz : \"Ma gourmandise est devenue une passion et une obstination\"",
+      "d": "2025-07-31",
+      "n": [
+        "Victoire Finaz"
+      ]
+    },
+    {
+      "t": "Rencontre avec la négociatrice du RAID Tatiana Brillant : « J’ai cru perdre deux enfants lors d’une interventi",
+      "d": "2025-07-10",
+      "n": [
+        "Tatiana Brillant"
+      ]
+    },
+    {
+      "t": "Rencontre avec l'autrice Florence Servan-Schreiber : “Je fais les choses avec beaucoup de sérieux mais jamais ",
+      "d": "2025-06-21",
+      "n": [
+        "Florence Servan-Schreiber"
+      ]
+    },
+    {
+      "t": "Rencontre avec l’aviatrice Dorine Bourneton : « J’ai fait de l’impossible... un possible ! »",
+      "d": "2025-05-22",
+      "n": [
+        "Dorine Bourneton"
+      ]
+    },
+    {
+      "t": "Rencontre avec la spationaute Sabrina Andiappane : « L’Espace est un environnement vraiment hostile ! »",
+      "d": "2025-05-01",
+      "n": [
+        "Sabrina Andiappane"
+      ]
+    },
+    {
+      "t": "Rencontre avec l’alpiniste Marion Poitevin : « Ne pas essayer, c’est pire qu’échouer ! »",
+      "d": "2025-04-10",
+      "n": [
+        "Marion Poitevin"
+      ]
+    },
+    {
+      "t": "Rencontre avec la décoratrice architecte d’intérieur Sarah Poniatowski : « Rêvez, osez, créez et...recommencez",
+      "d": "2025-03-20",
+      "n": [
+        "Sarah Poniatowski",
+        "Bleu Sarah"
+      ]
+    },
+    {
+      "t": "Rencontre avec l’artiste Mathilda May : « Je suis passée d’objet à sujet »",
+      "d": "2025-02-27",
+      "n": [
+        "Mathilda May"
+      ]
+    },
+    {
+      "t": "Rencontre avec la cheffe d’orchestre Zahia Ziouani : “Ce n’est pas rien de jouer la Marseillaise pour clôturer",
+      "d": "2025-01-09",
+      "n": [
+        "Zahia Ziouani"
+      ]
+    },
+    {
+      "t": "Rencontre avec la pilote de moto et influenceuse Emilia Dobrev : « L’adrénaline est une drogue, on en veut tou",
+      "d": "2024-11-21",
+      "n": [
+        "Emilia Dobrev"
+      ]
+    },
+    {
+      "t": "Rencontre avec la danseuse Marie-Agnès Gillot : « Il faut rester à la hauteur de son étoile, il faut être étoi",
+      "d": "2024-10-31",
+      "n": [
+        "Marie-Agnès Gillot",
+        "Opéra de Paris"
+      ]
+    },
+    {
+      "t": "Rencontre avec la comédienne Dorothée Pousséo : « Si elle pleure je pleure, si elle rit je ris »",
+      "d": "2024-10-10",
+      "n": [
+        "Dorothée Pousséo",
+        "Harley Quinn"
+      ]
+    },
+    {
+      "t": "Rencontre avec la navigatrice Marie Tabarly : « Transport d’armes, de drogues, piraterie, ça fait peur »",
+      "d": "2024-09-25",
+      "n": [
+        "Marie Tabarly",
+        "Éric Tabarly",
+        "Pen Duick"
+      ]
+    },
+    {
+      "t": "Rencontre avec la co-fondatrice d’Omni Charlotte Alaux : « Mes parents m’ont toujours répété que le handicap n",
+      "d": "2024-08-29",
+      "n": [
+        "Omni Charlotte Alaux",
+        "Charlotte Alaux"
+      ]
+    },
+    {
+      "t": "Rencontre avec la tatoueuse Léah Blum : “Le tatouage c’est mieux qu’une séance chez le psy”",
+      "d": "2024-08-08",
+      "n": [
+        "Léah Blum"
+      ]
+    },
+    {
+      "t": "Rencontre avec la championne de judo Asmaa Niang : “Plus on me dit que c’est impossible, plus je me dis que je",
+      "d": "2024-07-18",
+      "n": [
+        "Asmaa Niang",
+        "Jeux Olympiques"
+      ]
+    },
+    {
+      "t": "Rencontre avec l’apnéiste Alice Modolo : « Les sensations fortes sont ma normalité !»",
+      "d": "2024-06-27",
+      "n": [
+        "Alice Modolo"
+      ]
+    },
+    {
+      "t": "Rencontre avec la cheffe Justine Piluso : « On pourrait régler les guerres avec un bon repas »",
+      "d": "2024-05-16",
+      "n": [
+        "Justine Piluso",
+        "Top Chef",
+        "Jamie Oliver"
+      ]
+    },
+    {
+      "t": "Rencontre avec Elisabeth Moreno : « Aucun pays ne peut affirmer qu’il donne les mêmes chances aux filles et au",
+      "d": "2024-04-16",
+      "n": [
+        "Elisabeth Moreno"
+      ]
+    },
+    {
+      "t": "Rencontre avec Marie-Laure Buisson : « Quand j’entends parler de sexe faible, ça me fait rire ! »",
+      "d": "2024-03-21",
+      "n": [
+        "Marie-Laure Buisson"
+      ]
+    },
+    {
+      "t": "Rencontre avec Lisa Mary : « Si demain il n’y a plus de paysans, on va tous crever de faim ! »",
+      "d": "2024-03-05",
+      "n": [
+        "Lisa Mary"
+      ]
+    },
+    {
+      "t": "Rencontre avec Isabelle Couturet : « Je ne cherche pas à être la meilleure ! »",
+      "d": "2024-01-23",
+      "n": [
+        "Isabelle Couturet",
+        "Swatch Group"
+      ]
+    },
+    {
+      "t": "Rencontre avec Alexia Laroche-Joubert : « J’avais les mains moites quand je montais sur le plateau de la Star ",
+      "d": "2024-01-09",
+      "n": [
+        "Alexia Laroche-Joubert",
+        "Fort Boyard",
+        "Miss France"
+      ]
+    },
+    {
+      "t": "Rencontre avec Diane Wattrelos : « Les médecins m’ont demandé de faire mon testament »",
+      "d": "2023-12-14",
+      "n": [
+        "Diane Wattrelos"
+      ]
+    },
+    {
+      "t": "Rencontre avec Kareen Guiock Thuram : « Il y a de l’injustice parce qu’il y a de la colère »",
+      "d": "2023-11-28",
+      "n": [
+        "Kareen Guiock Thuram"
+      ]
+    },
+    {
+      "t": "Rencontre avec Ophélie Cohen : « Je suis entrée dans un film d’horreur, avant je les regardais à la télé »",
+      "d": "2023-11-14",
+      "n": [
+        "Ophélie Cohen"
+      ]
+    },
+    {
+      "t": "Rencontre avec Charlotte de Fayet : « Personne ne vous attend »",
+      "d": "2023-10-17",
+      "n": [
+        "Charlotte de Fayet"
+      ]
+    },
+    {
+      "t": "Rencontre avec Dorothée Bonassies : « Les obstacles sont juste faits pour être franchis ! »",
+      "d": "2023-08-24",
+      "n": [
+        "Dorothée Bonassies",
+        "Directrice Générale"
+      ]
+    },
+    {
+      "t": "Rencontre avec Céline Argente : « Je suis née dans les fleurs ! »",
+      "d": "2023-08-05",
+      "n": [
+        "Céline Argente",
+        "Notre-Dame de Paris",
+        "Opéras de Paris"
+      ]
+    },
+    {
+      "t": "Rencontre avec Carole Tabourot : « J’aime bien la page blanche ! »",
+      "d": "2023-07-20",
+      "n": [
+        "Carole Tabourot",
+        "Expérience Clients"
+      ]
+    },
+    {
+      "t": "Rencontre avec Margot Laffite : « On doit mériter la place que l’on prend ! »",
+      "d": "2023-07-05",
+      "n": [
+        "Margot Laffite"
+      ]
+    },
+    {
+      "t": "Rencontre avec Cecilia Lorenzi Lerer : « Quand on est une femme on a plus à prouver ! »",
+      "d": "2023-06-20",
+      "n": [
+        "Cecilia Lorenzi Lerer",
+        "Pékin Express"
+      ]
+    },
+    {
+      "t": "Rencontre avec Léa Le Garrec : « Je voulais tout faire comme un garçon ! »",
+      "d": "2023-06-06",
+      "n": [
+        "Léa Le Garrec"
+      ]
+    },
+    {
+      "t": "Rencontre avec Luana Belmondo : « Je n’aurais pas pu me construire sans ma famille »",
+      "d": "2023-05-22",
+      "n": [
+        "Luana Belmondo"
+      ]
+    },
+    {
+      "t": "Rencontre avec Lauranne Munk Koefoed : « La Samaritaine, un projet vertigineux ! »",
+      "d": "2023-05-02",
+      "n": [
+        "Lauranne Munk Koefoed"
+      ]
+    },
+    {
+      "t": "Rencontre avec Sylvie Lancrenon : « Photographier une grande star est à chaque fois un défi »",
+      "d": "2023-04-16",
+      "n": [
+        "Sylvie Lancrenon"
+      ]
+    },
+    {
+      "t": "Rencontre avec Cécile de Ménibus : « J’irai tout droit, le présent est déjà le passé »",
+      "d": "2023-04-11",
+      "n": [
+        "Cécile de Ménibus"
+      ]
+    }
+  ]
 }

@@ -23,10 +23,24 @@
     "education"
   ],
   "addedAt": "2026-10-02",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
-      "titre": "321Vegan avec Camille - ANTISPÉ #3",
+      "titre": "Tofu Radical, Partie 2 - ANTISPÉ #5",
+      "date": "2026-11-30",
+      "noms": [
+        "Tofu Radical",
+        "Réseaux de Nicolas",
+        "Farm Transparency",
+        "They Are Someone",
+        "Anonymous For The Voiceless",
+        "We The Free"
+      ],
+      "audio": "https://sphinx.acast.com/p/open/s/6aba853a6ffb28f8d65d95f2/e/6b0abfd27055afc838c6cf87/media.mp3",
+      "duree": 4094
+    },
+    {
+      "titre": "321Vegan avec Camille - ANTISPÉ #4",
       "date": "2026-11-16",
       "audio": "https://sphinx.acast.com/p/open/s/6aba853a6ffb28f8d65d95f2/e/6afa192bcc76a302c48ac0f1/media.mp3",
       "duree": 3406
@@ -34,29 +48,37 @@
     {
       "titre": "Vulgarisation et Politique avec Florence Dellerie - ANTSPÉ #3",
       "date": "2026-11-02",
+      "noms": [
+        "Florence Dellerie",
+        "Reseaux de Florence",
+        "Présentation de Florence Dellerie"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/6aba853a6ffb28f8d65d95f2/e/6ae78a8e339f23a72654edd5/media.mp3",
       "duree": 4112
     },
     {
       "titre": "Féminisme, Antispécisme et Apiculture, avec Lisa - ANTISPÉ #2",
       "date": "2026-10-19",
+      "noms": [
+        "Présentation de Lisa"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/6aba853a6ffb28f8d65d95f2/e/6acd08ae8f340788895c285b/media.mp3",
       "duree": 3002
     },
     {
       "titre": "Qui est Tofu Radical ? ANTISPÉ",
       "date": "2026-10-05",
+      "noms": [
+        "Laury Dr",
+        "Tofu Radical",
+        "We The Free",
+        "Conclusion Hébergé"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/6aba853a6ffb28f8d65d95f2/e/6abe86f56d06b1436e7d4936/media.mp3",
       "duree": 3229
-    },
-    {
-      "titre": "TEASER - Antispé",
-      "date": "2026-09-28",
-      "audio": "https://sphinx.acast.com/p/open/s/6aba853a6ffb28f8d65d95f2/e/6aba88934e059d44b5b33adf/media.mp3",
-      "duree": 32
     }
   ],
-  "derniere_activite": "2026-11-16",
+  "derniere_activite": "2026-11-30",
   "avis_publics": {
     "epuise": true,
     "releve": "2026-12-08",
@@ -79,5 +101,45 @@
       "apple:mc/mostrecent"
     ]
   },
-  "frequence_jours": 14
+  "frequence_jours": 14,
+  "passages": [
+    {
+      "t": "Tofu Radical, Partie 2 - ANTISPÉ #5",
+      "d": "2026-11-30",
+      "n": [
+        "Tofu Radical",
+        "Réseaux de Nicolas",
+        "Farm Transparency",
+        "They Are Someone",
+        "Anonymous For The Voiceless",
+        "We The Free"
+      ]
+    },
+    {
+      "t": "Vulgarisation et Politique avec Florence Dellerie - ANTSPÉ #3",
+      "d": "2026-11-02",
+      "n": [
+        "Florence Dellerie",
+        "Reseaux de Florence",
+        "Présentation de Florence Dellerie"
+      ]
+    },
+    {
+      "t": "Féminisme, Antispécisme et Apiculture, avec Lisa - ANTISPÉ #2",
+      "d": "2026-10-19",
+      "n": [
+        "Présentation de Lisa"
+      ]
+    },
+    {
+      "t": "Qui est Tofu Radical ? ANTISPÉ",
+      "d": "2026-10-05",
+      "n": [
+        "Tofu Radical",
+        "Laury Dr",
+        "We The Free",
+        "Conclusion Hébergé"
+      ]
+    }
+  ]
 }

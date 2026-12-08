@@ -24,35 +24,70 @@
     "famille"
   ],
   "addedAt": "2026-05-16",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
       "titre": "[Noël] La légende des oursons de Noël",
       "date": "2026-11-23",
+      "noms": [
+        "Crédits Archives",
+        "Françoise Thévenet",
+        "Patrice Pellerin",
+        "Jacques Trémolin",
+        "Marie-Odile Monchicourt"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/3056395.mp3?origin=rss&slug=itunes.apple.com",
       "duree": 362
     },
     {
       "titre": "[Noël] Des bouquets de fleurs pour maman ourse",
       "date": "2026-11-23",
+      "noms": [
+        "Jacques Trémolin",
+        "Crédits Archives",
+        "Chronique de Jacques Trémolin"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/3056392.mp3?origin=rss&slug=itunes.apple.com",
       "duree": 354
     },
     {
       "titre": "[Noël] Au secours des jeunes chamois",
       "date": "2026-11-23",
+      "noms": [
+        "Jacques Trémolin",
+        "Crédits Archives",
+        "Chronique de Jacques Trémolin",
+        "Claude Ruben"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/3056360.mp3?origin=rss&slug=itunes.apple.com",
       "duree": 374
     },
     {
       "titre": "[Noël] Les amours glacées du manchot empereur",
       "date": "2026-11-23",
+      "noms": [
+        "Jacques Trémolin",
+        "Crédits Archives",
+        "Françoise Thévenet",
+        "Patrice Pellerin",
+        "Marie-Odile Monchicourt"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/3056351.mp3?origin=rss&slug=itunes.apple.com",
       "duree": 430
     },
     {
       "titre": "[Noël] Le renne, un allié pour vivre dans le Grand Nord",
       "date": "2026-11-23",
+      "noms": [
+        "Père Noël",
+        "Grand Nord",
+        "Jacques Trémolin",
+        "En Sibérie",
+        "Crédits Archives",
+        "Martine Gibert",
+        "Patrice Pellerin",
+        "Marie-Odile Monchicourt"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/3056336.mp3?origin=rss&slug=itunes.apple.com",
       "duree": 399
     }
@@ -80,5 +115,301 @@
       "apple:mc/mosthelpful",
       "apple:mc/mostrecent"
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "[Noël] La légende des oursons de Noël",
+      "d": "2026-11-23",
+      "n": [
+        "Françoise Thévenet",
+        "Patrice Pellerin",
+        "Marie-Odile Monchicourt"
+      ]
+    },
+    {
+      "t": "[Noël] Au secours des jeunes chamois",
+      "d": "2026-11-23",
+      "n": [
+        "Claude Ruben"
+      ]
+    },
+    {
+      "t": "[Noël] Les amours glacées du manchot empereur",
+      "d": "2026-11-23",
+      "n": [
+        "Françoise Thévenet",
+        "Patrice Pellerin",
+        "Marie-Odile Monchicourt"
+      ]
+    },
+    {
+      "t": "[Noël] Le renne, un allié pour vivre dans le Grand Nord",
+      "d": "2026-11-23",
+      "n": [
+        "Grand Nord",
+        "Père Noël",
+        "En Sibérie",
+        "Martine Gibert",
+        "Patrice Pellerin"
+      ]
+    },
+    {
+      "t": "[Noël] Jacques, le sanglier qui revenait chaque Noël",
+      "d": "2026-11-23",
+      "n": [
+        "Martine Gibert",
+        "Patrice Pellerin",
+        "Marie-Odile Monchicourt"
+      ]
+    },
+    {
+      "t": "[Oiseaux migrateurs] Les Flamants roses, les valseurs séducteurs",
+      "d": "2026-10-14",
+      "n": [
+        "Soizic Corne Première"
+      ]
+    },
+    {
+      "t": "[Oiseaux migrateurs] La Fauvette, une voyageuse sans boussole",
+      "d": "2026-10-14",
+      "n": [
+        "Marie Odile Monchicourt"
+      ]
+    },
+    {
+      "t": "[Oiseaux migrateurs] La Grive musicienne, une chanteuse haut de gamme",
+      "d": "2026-10-14",
+      "n": [
+        "Sylvain Augier"
+      ]
+    },
+    {
+      "t": "[Oiseaux migrateurs] L'Hirondelle, la fidèle porte-bonheur",
+      "d": "2026-10-14",
+      "n": [
+        "Afrique du Nord",
+        "Soizic Corne Première"
+      ]
+    },
+    {
+      "t": "[Oiseaux migrateurs] La Grue, une ballerine trompettiste",
+      "d": "2026-10-14",
+      "n": [
+        "Sylvain Augier"
+      ]
+    },
+    {
+      "t": "[Oiseaux migrateurs] Le Martinet, petit oiseau - grande vitesse !",
+      "d": "2026-10-14",
+      "n": [
+        "Soizic Corne Première"
+      ]
+    },
+    {
+      "t": "[Animaux du bord de l'eau] La Loutre, charmante valseuse",
+      "d": "2026-08-26",
+      "n": [
+        "Sylvain Aigier"
+      ]
+    },
+    {
+      "t": "[Animaux du bord de l'eau] Le Triton, bien caché dans la vase",
+      "d": "2026-08-26",
+      "n": [
+        "Madame Triton"
+      ]
+    },
+    {
+      "t": "[Animaux du bord de l'eau] Le Castor, architecte des cours d'eau",
+      "d": "2026-08-26",
+      "n": [
+        "Sylvain Aigier"
+      ]
+    },
+    {
+      "t": "[Animaux du bord de l'eau] Le Ragondin, maître des souterrains",
+      "d": "2026-08-26",
+      "n": [
+        "Noëlle Bréham"
+      ]
+    },
+    {
+      "t": "[Animaux du bord de l'eau] La Grenouille aux milles visages",
+      "d": "2026-08-26",
+      "n": [
+        "Monsieur Galvani"
+      ]
+    },
+    {
+      "t": "[P'tites bêtes] L'Araignée, une séduisante solitaire",
+      "d": "2026-07-25",
+      "n": [
+        "Noëlle Bréham"
+      ]
+    },
+    {
+      "t": "[P'tites bêtes] La Guêpe, une sacrée bâtisseuse",
+      "d": "2026-07-25",
+      "n": [
+        "Sylvain Augier"
+      ]
+    },
+    {
+      "t": "[P'tites bêtes] Maman Perce-oreille, une vraie mère poule",
+      "d": "2026-07-25",
+      "n": [
+        "Maman Perce-oreille",
+        "Henri Dès"
+      ]
+    },
+    {
+      "t": "[P'tites bêtes] Le Sphinx tête de mort, pirate des airs",
+      "d": "2026-07-25",
+      "n": [
+        "Selon Jacques Trémolin",
+        "Sylvain Augier"
+      ]
+    },
+    {
+      "t": "[P'tites bêtes] Le Grillon, un thermomètre sur pattes",
+      "d": "2026-07-25",
+      "n": [
+        "Soizic Corne"
+      ]
+    },
+    {
+      "t": "[P'tites bêtes] Le Monarque, papillon-voyageur",
+      "d": "2026-07-25",
+      "n": [
+        "Soizic Corne"
+      ]
+    },
+    {
+      "t": "[Animaux du fond des mers] L'Éponge, l'être le plus sage du monde",
+      "d": "2026-06-29",
+      "n": [
+        "Sylvain Augier"
+      ]
+    },
+    {
+      "t": "[Animaux du fond des mers] Le Dragonnet, un danseur amoureux",
+      "d": "2026-06-27",
+      "n": [
+        "Sylvain Augier"
+      ]
+    },
+    {
+      "t": "[Animaux du fond des mers] Les Coraux, une forêt vivante sous la mer",
+      "d": "2026-06-27",
+      "n": [
+        "Commandant Cousteau",
+        "Noëlle Bréham"
+      ]
+    },
+    {
+      "t": "[Animaux du fond des mers] L'Anémone de mer, une jolie fleur qui trompe son monde",
+      "d": "2026-06-27",
+      "n": [
+        "Noëlle Bréham"
+      ]
+    },
+    {
+      "t": "[Animaux du fond des mers] L'Étoile de mer, belle et redoutable",
+      "d": "2026-06-27",
+      "n": [
+        "Noëlle Bréham"
+      ]
+    },
+    {
+      "t": "[Animaux du fond des mers] La Pieuvre, sacrée maligne",
+      "d": "2026-06-27",
+      "n": [
+        "Michèle Tournier",
+        "Soizic Corne"
+      ]
+    },
+    {
+      "t": "[Les Animaux de la forêt] Le loup, ce mal-aimé",
+      "d": "2026-04-01",
+      "n": [
+        "Marie-Odile Monchicourt"
+      ]
+    },
+    {
+      "t": "[Les Animaux de la forêt] La chouette, redoutable chasseuse",
+      "d": "2026-04-01",
+      "n": [
+        "Suivons Jacques Trémolin",
+        "Marie-Odile Monchicourt"
+      ]
+    },
+    {
+      "t": "[Les Animaux de la forêt] L'écureuil, acrobate de la forêt",
+      "d": "2026-04-01",
+      "n": [
+        "Ecoutons Jacques Trémolin",
+        "Marie-Odile Monchicourt"
+      ]
+    },
+    {
+      "t": "[Les Animaux de la forêt] Le blaireau, un pantouflard bien tranquille",
+      "d": "2026-04-01",
+      "n": [
+        "C’est Monsieur",
+        "Écoutons Jacques Trémolin",
+        "Marie-Odile Monchicourt"
+      ]
+    },
+    {
+      "t": "[Les Animaux de la forêt] Le sanglier, roi des bois",
+      "d": "2026-04-01",
+      "n": [
+        "Sylvain Augier"
+      ]
+    },
+    {
+      "t": "[Les Animaux de la montagne] Le Bouquetin l'anarchiste des cimes",
+      "d": "2026-02-18",
+      "n": [
+        "Écoutons Jacques Trémolin"
+      ]
+    },
+    {
+      "t": "[Les Animaux de la montagne] Le Vautour fauve fait place nette",
+      "d": "2026-02-18",
+      "n": [
+        "Écoutons Jacques Trémolin"
+      ]
+    },
+    {
+      "t": "[Les Animaux de la montagne] Le Lièvre variable se fond dans le décor",
+      "d": "2026-02-18",
+      "n": [
+        "Écoutons Jacques Trémolin",
+        "Sylvain Augier"
+      ]
+    },
+    {
+      "t": "[Les Animaux de la montagne] L'Ours brun des Pyrénées",
+      "d": "2026-02-18",
+      "n": [
+        "Écoutons Jacques Trémolin",
+        "Marie-Odile Monchicourt"
+      ]
+    },
+    {
+      "t": "[Les Animaux de la montagne] La Marmotte, la dame qui dort",
+      "d": "2026-02-18",
+      "n": [
+        "Sylvain Augier"
+      ]
+    },
+    {
+      "t": "[Les Animaux de la montagne] Le Chamois, prince des montagnes",
+      "d": "2026-02-18",
+      "n": [
+        "Sylvain Augier"
+      ]
+    }
+  ]
 }

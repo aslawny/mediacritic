@@ -26,40 +26,86 @@
     "culture"
   ],
   "addedAt": "2026-08-05",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
+    {
+      "titre": "Adeline Dieudonné - Épisode 5",
+      "date": "2026-12-06",
+      "noms": [
+        "Adeline Dieudonné",
+        "Vraie Vie",
+        "Prix Fnac",
+        "Jean-Jacques Goldman",
+        "Georges Perec",
+        "Carine Hazan",
+        "Dolores Claiborne",
+        "Stephen King"
+      ],
+      "audio": "https://audio.ausha.co/LAkvRtqYmJD4.mp3?t=1796289306",
+      "duree": 3473
+    },
     {
       "titre": "Éric Chacour - Épisode 4",
       "date": "2026-11-08",
+      "noms": [
+        "Éric Chacour",
+        "Prix des Libraires",
+        "Prix Femina",
+        "Mylène Farmer",
+        "Céline Dion",
+        "Patricia Kaas",
+        "Lady Gaga",
+        "Philippe Rey"
+      ],
       "audio": "https://audio.ausha.co/PP18WT5KkK8g.mp3?t=1793714758",
       "duree": 3146
     },
     {
       "titre": "Julia Kerninon - Épisode 3",
       "date": "2026-10-11",
+      "noms": [
+        "Julia Kerninon",
+        "Cindy Sander",
+        "Star Academy",
+        "Liv Maria"
+      ],
       "audio": "https://audio.ausha.co/a0AgEi0JPDk9.mp3?t=1791557231",
       "duree": 3275
     },
     {
       "titre": "Joy Majdalani - Épisode 2",
       "date": "2026-09-13",
+      "noms": [
+        "Joy Majdalani",
+        "Taylor Swift",
+        "Lana Del Rey",
+        "Manic Pixie Dream Girl",
+        "Emma Becker",
+        "Wendy Delorme",
+        "Charlotte Pudlowski",
+        "Emmanuelle Richard"
+      ],
       "audio": "https://audio.ausha.co/26AjNT0AW38P.mp3?t=1788447765",
       "duree": 2819
     },
     {
       "titre": "Nadia Daam - Épisode 1",
       "date": "2026-08-09",
+      "noms": [
+        "Nadia Daam",
+        "Livre de Poche",
+        "Cati Baur",
+        "Rue de Sèvres",
+        "Grégoire Borst",
+        "Anne Cordier",
+        "Robert Laffont",
+        "Vernon Subutex"
+      ],
       "audio": "https://audio.ausha.co/a0AgEiL5kLE0.mp3?t=1788178520",
       "duree": 3395
-    },
-    {
-      "titre": "Bande-annonce Littérapop",
-      "date": "2026-08-02",
-      "audio": "https://audio.ausha.co/vAgEvtWaW6m8.mp3?t=1788173127",
-      "duree": 83
     }
   ],
-  "derniere_activite": "2026-11-08",
+  "derniere_activite": "2026-12-06",
   "frequence_jours": 28,
   "avis_publics": {
     "source": "apple",
@@ -86,5 +132,71 @@
         "texte": "Génial ! Les références pop, la littérature, Nadia Daam évidemment et les 2 animateurs. C’est passionnant, c’est bien écrit, c’est drôle bref foncez !"
       }
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Adeline Dieudonné - Épisode 5",
+      "d": "2026-12-06",
+      "n": [
+        "Adeline Dieudonné",
+        "Vraie Vie",
+        "Prix Fnac",
+        "Jean-Jacques Goldman",
+        "Georges Perec"
+      ]
+    },
+    {
+      "t": "Éric Chacour - Épisode 4",
+      "d": "2026-11-08",
+      "n": [
+        "Éric Chacour",
+        "Prix des Libraires",
+        "Prix Femina",
+        "Mylène Farmer",
+        "Céline Dion"
+      ]
+    },
+    {
+      "t": "Julia Kerninon - Épisode 3",
+      "d": "2026-10-11",
+      "n": [
+        "Julia Kerninon",
+        "Cindy Sander",
+        "Star Academy",
+        "Liv Maria"
+      ]
+    },
+    {
+      "t": "Joy Majdalani - Épisode 2",
+      "d": "2026-09-13",
+      "n": [
+        "Joy Majdalani",
+        "Taylor Swift",
+        "Lana Del Rey",
+        "Manic Pixie Dream Girl",
+        "Emma Becker"
+      ]
+    },
+    {
+      "t": "Nadia Daam - Épisode 1",
+      "d": "2026-08-09",
+      "n": [
+        "Nadia Daam",
+        "Livre de Poche",
+        "Cati Baur",
+        "Rue de Sèvres",
+        "Grégoire Borst"
+      ]
+    },
+    {
+      "t": "Bande-annonce Littérapop",
+      "d": "2026-08-02",
+      "n": [
+        "Bande-annonce Littérapop",
+        "Mylène Farmer Bienvenue",
+        "Marcel Proust",
+        "Nikos Alliagas"
+      ]
+    }
+  ]
 }

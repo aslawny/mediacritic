@@ -28,34 +28,76 @@
   "updatedAt": "2026-09-30",
   "episodes_recents": [
     {
+      "titre": "Qwen4 35B en local ! Installer et utiliser IA Qwen 4 sur ordinateur gratuit ! Strata & LM Studio",
+      "date": "2026-12-07",
+      "noms": [
+        "Présentation de Strata",
+        "Liens Utiles",
+        "Strata Abonnez-vous"
+      ],
+      "video": "gsmN_xXk1PM"
+    },
+    {
+      "titre": "IA Qwen4 35B A3B : Nouvelle AI open source gratuit Qwen 4 de Alibaba ! Test complet",
+      "date": "2026-12-05",
+      "noms": [
+        "Tour Eiffel",
+        "Claude Opus",
+        "Liens Utiles",
+        "Hugging Face"
+      ],
+      "video": "WFzqdFCVf-U"
+    },
+    {
       "titre": "Inkling 2 Mini : Nouvelle IA en local gratuit mieux que Qwen3.8 27b ?",
       "date": "2026-11-23",
+      "noms": [
+        "Découvrez Inkling",
+        "Thinking Machines",
+        "Hugging Face",
+        "Mini de Thinking Machine",
+        "Liens Utiles"
+      ],
       "video": "GVXs0P7bsmE"
     },
     {
       "titre": "Qwen 4 Max : Nouvelle IA Qwen4 Max de Alibaba surpuissante ! Test complet gratuit AI 🤖",
       "date": "2026-11-18",
+      "noms": [
+        "Max de Alibaba",
+        "Claude Opus",
+        "Vibe Coding",
+        "Liens Utiles"
+      ],
       "video": "MFnmfIE0uII"
     },
     {
       "titre": "Agent Desktop : Donner le contrôle de votre ordinateur à une IA avec Agent Desktop de Vercel Labs",
       "date": "2026-11-16",
+      "noms": [
+        "Découvrez Agent Desktop de Vercel",
+        "Claude Code",
+        "Google Chrome",
+        "Agent Desktop de Vercel Labs",
+        "Agent Desktop",
+        "Navigation Google Chrome"
+      ],
       "video": "UXJe9cSznJo"
-    },
-    {
-      "titre": "Qwen 4 Max Preview : La nouvelle IA Qwen4 de Alibaba vaut-elle vraiment le coup ? Test complet 🤖",
-      "date": "2026-11-12",
-      "video": "CCiftjYN-eo"
-    },
-    {
-      "titre": "Hy4 : Meilleure IA que DeepSeek v4.1 Flash 1017 ? Test complet de AI Hy4 de Tencent",
-      "date": "2026-11-06",
-      "video": "PAvHHN2IY1I"
     }
   ],
-  "derniere_activite": "2026-11-23",
+  "derniere_activite": "2026-12-07",
   "frequence_jours": 2,
   "videos": [
+    {
+      "titre": "Qwen4 35B en local ! Installer et utiliser IA Qwen 4 sur ordinateur gratuit ! Strata & LM Studio",
+      "date": "2026-12-07",
+      "video": "gsmN_xXk1PM"
+    },
+    {
+      "titre": "IA Qwen4 35B A3B : Nouvelle AI open source gratuit Qwen 4 de Alibaba ! Test complet",
+      "date": "2026-12-05",
+      "video": "WFzqdFCVf-U"
+    },
     {
       "titre": "Inkling 2 Mini : Nouvelle IA en local gratuit mieux que Qwen3.8 27b ?",
       "date": "2026-11-23",
@@ -120,16 +162,123 @@
       "titre": "ArtCraft MCP x IA : Automatiser retouche photo et vidéo sur Claude Code avec PhotoCraft & FilmCraft",
       "date": "2026-10-16",
       "video": "ztcAk3X-NUU"
+    }
+  ],
+  "passages": [
+    {
+      "t": "Qwen4 35B en local ! Installer et utiliser IA Qwen 4 sur ordinateur gratuit ! Strata & LM Studio",
+      "d": "2026-12-07",
+      "n": [
+        "Présentation de Strata",
+        "Strata Abonnez-vous"
+      ]
     },
     {
-      "titre": "Muse Wonder : Nouvelle IA de Meta AI aussi performante que Claude Opus 5.5 & Mythos 5.1 ?Test + Avis",
-      "date": "2026-10-13",
-      "video": "5kULwY_L-o4"
+      "t": "IA Qwen4 35B A3B : Nouvelle AI open source gratuit Qwen 4 de Alibaba ! Test complet",
+      "d": "2026-12-05",
+      "n": [
+        "Tour Eiffel",
+        "Claude Opus",
+        "Hugging Face"
+      ]
     },
     {
-      "titre": "REA : Reverse Engineer n'importe quelle application avec vos IA !!!!",
-      "date": "2026-10-12",
-      "video": "hafejDoRfDc"
+      "t": "Inkling 2 Mini : Nouvelle IA en local gratuit mieux que Qwen3.8 27b ?",
+      "d": "2026-11-23",
+      "n": [
+        "Découvrez Inkling",
+        "Thinking Machines",
+        "Hugging Face",
+        "Mini de Thinking Machine"
+      ]
+    },
+    {
+      "t": "Qwen 4 Max : Nouvelle IA Qwen4 Max de Alibaba surpuissante ! Test complet gratuit AI 🤖",
+      "d": "2026-11-18",
+      "n": [
+        "Max de Alibaba",
+        "Claude Opus",
+        "Vibe Coding"
+      ]
+    },
+    {
+      "t": "Agent Desktop : Donner le contrôle de votre ordinateur à une IA avec Agent Desktop de Vercel Labs",
+      "d": "2026-11-16",
+      "n": [
+        "Découvrez Agent Desktop de Vercel",
+        "Claude Code",
+        "Google Chrome",
+        "Agent Desktop de Vercel Labs",
+        "Agent Desktop"
+      ]
+    },
+    {
+      "t": "Qwen 4 Max Preview : La nouvelle IA Qwen4 de Alibaba vaut-elle vraiment le coup ? Test complet 🤖",
+      "d": "2026-11-12",
+      "n": [
+        "Max Preview",
+        "Château de Versailles",
+        "Max Preview de Alibaba",
+        "Configuration de Qwen"
+      ]
+    },
+    {
+      "t": "TradingAgents : Comment investir / analyser les marchés financiers avec des IA Agents ! Bourse & IA",
+      "d": "2026-11-01",
+      "n": [
+        "Claude Opus"
+      ]
+    },
+    {
+      "t": "AI Jailbreaks : Contourner les Filtres de Sécurité des IA / Jailbreak n'importe quel IA gratuit",
+      "d": "2026-10-31",
+      "n": [
+        "Claude Opus"
+      ]
+    },
+    {
+      "t": "Nanbeige 4.3 33B : Meilleure IA en local gratuit que Qwen 3.8 27B ? Test complet de AI Nanbeige4.3",
+      "d": "2026-10-27",
+      "n": [
+        "Vibe Coding",
+        "Comparatif Nanbeige"
+      ]
+    },
+    {
+      "t": "Kimi K3.1 Pro : Nouvelle IA Chinoise de Kimi - Puissante et rapide ! Rivalise avec Claude Opus 5.5 ?",
+      "d": "2026-10-24",
+      "n": [
+        "Claude Opus",
+        "Kimi Code",
+        "Pro de Moonshot",
+        "Vibe Coding",
+        "Versailles Paris France"
+      ]
+    },
+    {
+      "t": "MiniMax M3.1 Flash : Nouvelle IA Flash open source meilleure que DeepSeek v4.1 Flash 1017 ?",
+      "d": "2026-10-22",
+      "n": [
+        "Vibe Coding",
+        "Palais de Versailles"
+      ]
+    },
+    {
+      "t": "IA DeepSeek v4.1 Flash 1017 incroyable ! Test DeepSeek Harness DSH + AI 4.1 Flash",
+      "d": "2026-10-18",
+      "n": [
+        "Sponsor Alpha",
+        "Trading D'actif",
+        "Vibe Coding"
+      ]
+    },
+    {
+      "t": "ArtCraft MCP x IA : Automatiser retouche photo et vidéo sur Claude Code avec PhotoCraft & FilmCraft",
+      "d": "2026-10-16",
+      "n": [
+        "Premiere Pro",
+        "Claude Code"
+      ]
     }
   ]
 }

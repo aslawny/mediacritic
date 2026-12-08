@@ -25,40 +25,58 @@
     "numerique"
   ],
   "addedAt": "2026-05-16",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
+    {
+      "titre": "Modèles de décision, une IA qui répond en 10 ms",
+      "date": "2026-11-25",
+      "audio": "https://cdn.double-slash.dev/episodes/DS_148_decision_model.mp3",
+      "duree": 2559
+    },
     {
       "titre": "News novembre 2026, Discord lâche Electron, OVH lance son premier LLM et Cactus met l'IA dans une montre",
       "date": "2026-11-18",
+      "noms": [
+        "Project Phoenix",
+        "Docker Desktop",
+        "Daniel Roe"
+      ],
       "audio": "https://cdn.double-slash.dev/episodes/DS_147_news-nov26.mp3",
       "duree": 2733
     },
     {
       "titre": "React Native, encore valable en 2026 ? avec David Leuliette",
       "date": "2026-11-05",
+      "noms": [
+        "React Native",
+        "David Leuliette"
+      ],
       "audio": "https://cdn.double-slash.dev/episodes/DS_146_react-native.mp3",
       "duree": 3687
     },
     {
       "titre": "News octobre 2026, adieu Arc, Brotli fait trembler Node et Nuxt souffle ses 10 bougies",
       "date": "2026-10-29",
+      "noms": [
+        "Rust Proa",
+        "Copilot Fusion",
+        "Nolan Lawson"
+      ],
       "audio": "https://cdn.double-slash.dev/episodes/DS_145_news-oct-26-rc3.mp3",
       "duree": 3431
     },
     {
       "titre": "News octobre 2026 RC2, Deno file chez Cloudflare, qui possède l'open source JS et PHP sonne l'alerte",
       "date": "2026-10-21",
+      "noms": [
+        "Deno Deploy",
+        "Nuxt Fonts"
+      ],
       "audio": "https://cdn.double-slash.dev/episodes/DS_144_news-oct-26-rc2.mp3",
       "duree": 2698
-    },
-    {
-      "titre": "EmDash, le CMS de Cloudflare taillé pour les agents ?",
-      "date": "2026-10-16",
-      "audio": "https://cdn.double-slash.dev/episodes/DS_143_emdash.mp3",
-      "duree": 3715
     }
   ],
-  "derniere_activite": "2026-11-18",
+  "derniere_activite": "2026-11-25",
   "frequence_jours": 8,
   "avis_publics": {
     "source": "apple",
@@ -85,5 +103,288 @@
         "texte": "Bien que je préfère dire barre oblique barre oblique, double slash me permet de devenir un meilleur dev alors pour ça et pour vos conseils et aides merci beaucoup ✌🏼"
       }
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "News novembre 2026, Discord lâche Electron, OVH lance son premier LLM et Cactus met l'IA dans une montre",
+      "d": "2026-11-18",
+      "n": [
+        "Project Phoenix",
+        "Docker Desktop",
+        "Daniel Roe"
+      ]
+    },
+    {
+      "t": "React Native, encore valable en 2026 ? avec David Leuliette",
+      "d": "2026-11-05",
+      "n": [
+        "React Native",
+        "David Leuliette"
+      ]
+    },
+    {
+      "t": "News octobre 2026, adieu Arc, Brotli fait trembler Node et Nuxt souffle ses 10 bougies",
+      "d": "2026-10-29",
+      "n": [
+        "Rust Proa",
+        "Copilot Fusion",
+        "Nolan Lawson"
+      ]
+    },
+    {
+      "t": "News octobre 2026 RC2, Deno file chez Cloudflare, qui possède l'open source JS et PHP sonne l'alerte",
+      "d": "2026-10-21",
+      "n": [
+        "Deno Deploy",
+        "Nuxt Fonts"
+      ]
+    },
+    {
+      "t": "EmDash, le CMS de Cloudflare taillé pour les agents ?",
+      "d": "2026-10-16",
+      "n": [
+        "Portable Text"
+      ]
+    },
+    {
+      "t": "News octobre 2026, Cloudflare Birthday Week, Shaders open source et pencils down",
+      "d": "2026-10-07",
+      "n": [
+        "Cloudflare Birthday Week",
+        "Sciences Po",
+        "Upstash Blob"
+      ]
+    },
+    {
+      "t": "On a rendu Double Slash 100 % Agent Ready, et voilà comment",
+      "d": "2026-09-23",
+      "n": [
+        "Double Slash",
+        "Agent Ready"
+      ]
+    },
+    {
+      "t": "News septembre 2026 RC2, Tailwind rejoint Shopify, des tokens gratuits et Homebrew UI",
+      "d": "2026-09-16",
+      "n": [
+        "Tailwind Labs",
+        "Apple Silicon",
+        "Desert Ant",
+        "Recorder Select"
+      ]
+    },
+    {
+      "t": "BunJS, l'environement JS ultime ?",
+      "d": "2026-09-11",
+      "n": [
+        "Jarred Sumner"
+      ]
+    },
+    {
+      "t": "News Septembre 2026 RC1, OpenAI coupe Cursor, Omarchy, HTMX 4 et Bun 1.4",
+      "d": "2026-09-03",
+      "n": [
+        "News Septembre",
+        "Mistral Vibe"
+      ]
+    },
+    {
+      "t": "News août 2026 : Cursor Origin, requêtes HTTP, Lerd et modèles IA open-weight",
+      "d": "2026-08-21",
+      "n": [
+        "Cursor Origin"
+      ]
+    },
+    {
+      "t": "Workflow SDK, orchestrer des tâches asynchrones sans usine à gaz",
+      "d": "2026-07-17",
+      "n": [
+        "Présentation de Workflow"
+      ]
+    },
+    {
+      "t": "News Juillet 2026, TypeScript 7 RC, Astro 7 et des pièges pour agents IA",
+      "d": "2026-07-01",
+      "n": [
+        "News Juillet",
+        "Mitchell Hashimoto",
+        "Deno Desktop",
+        "Firecrawl Keyless"
+      ]
+    },
+    {
+      "t": "News Juin 2026 RC2, React quitte Meta, VoidZero rejoint Cloudflare et IA locale",
+      "d": "2026-06-17",
+      "n": [
+        "News Juin",
+        "Linux Foundation",
+        "React Foundation",
+        "Protect The Shire",
+        "Declarative Partial Updates"
+      ]
+    },
+    {
+      "t": "News Juin 2026, Bun passe à Rust, npm verrouille les scripts et SEO pour l'IA",
+      "d": "2026-06-03",
+      "n": [
+        "News Juin",
+        "Bun de Zig",
+        "Devin Desktop",
+        "Liquid Dom"
+      ]
+    },
+    {
+      "t": "News Mai 2026, TypeScript 7 en beta, faux package TanStack et agent Cursor destructeur",
+      "d": "2026-05-06",
+      "n": [
+        "News Mai",
+        "React Email"
+      ]
+    },
+    {
+      "t": "News Mars 2026, Vite+, Void Cloud, du drama et de l'IA",
+      "d": "2026-03-18",
+      "n": [
+        "News Mars",
+        "Void Cloud",
+        "Void Zero",
+        "Vite Plus"
+      ]
+    },
+    {
+      "t": "News Février 2026, du WebMCP, des agents spammeurs et du Markdown.",
+      "d": "2026-02-18",
+      "n": [
+        "News Février"
+      ]
+    },
+    {
+      "t": "🤖 News Janvier 2026 : Open Code, Qwen Code et un peu de code",
+      "d": "2026-01-28",
+      "n": [
+        "News Janvier",
+        "Open Code",
+        "Qwen Code",
+        "Claude Code"
+      ]
+    },
+    {
+      "t": "🤖 News Décembre 2025 : de l'IA, de la bêta et des pannes",
+      "d": "2025-12-10",
+      "n": [
+        "News Décembre"
+      ]
+    },
+    {
+      "t": "🔥 News Novembre 2025 : 1an de MCP, Vercel Workflow, AI SDK et Mastra V1",
+      "d": "2025-11-14",
+      "n": [
+        "News Novembre",
+        "Vercel Workflow",
+        "React Foundation"
+      ]
+    },
+    {
+      "t": "Better Auth, la solution ultime pour l'authentification",
+      "d": "2025-10-30",
+      "n": [
+        "Better Auth"
+      ]
+    },
+    {
+      "t": "Les news Web Dev d’octobre 2025. Adonis, Laravel, React Compiler, Vite+ et bien plus encore !",
+      "d": "2025-10-15",
+      "n": [
+        "Web Dev",
+        "React Compiler"
+      ]
+    },
+    {
+      "t": "Architecture logicielle",
+      "d": "2025-10-02",
+      "n": [
+        "Double Slash"
+      ]
+    },
+    {
+      "t": "Les news sur le développement web et l'IA pour septembre 2025 RC1",
+      "d": "2025-09-03",
+      "n": [
+        "Browser Echo"
+      ]
+    },
+    {
+      "t": "Les news web dev et IA pour mai 2025 RC2",
+      "d": "2025-05-26",
+      "n": [
+        "Stack Overflow"
+      ]
+    },
+    {
+      "t": "Les news web dev et IA pour mai 2025",
+      "d": "2025-05-14",
+      "n": [
+        "Figma Site"
+      ]
+    },
+    {
+      "t": "Les news web dev pour avril 2025",
+      "d": "2025-04-24",
+      "n": [
+        "Firebase Studio"
+      ]
+    },
+    {
+      "t": "Développer des projets IA - Comprendre les RAG",
+      "d": "2025-04-07",
+      "n": [
+        "Retrieval Augmented Generation"
+      ]
+    },
+    {
+      "t": "Les news web dev pour mars 2025 RC2",
+      "d": "2025-03-26",
+      "n": [
+        "Cline Bot",
+        "Meilisearch Launch Week"
+      ]
+    },
+    {
+      "t": "Développer des projets IA - introduction",
+      "d": "2025-01-15",
+      "n": [
+        "Hugging Face"
+      ]
+    },
+    {
+      "t": "Self Hosting et Kamal 2 avec Guillaume Briday",
+      "d": "2024-12-03",
+      "n": [
+        "Self Hosting",
+        "Guillaume Briday"
+      ]
+    },
+    {
+      "t": "Les news web dev pour novembre 2024 - RC 1.0",
+      "d": "2024-11-21",
+      "n": [
+        "Framer Motion"
+      ]
+    },
+    {
+      "t": "Épisode 100 - Questions/Réponses",
+      "d": "2024-11-14",
+      "n": [
+        "Double Slash"
+      ]
+    },
+    {
+      "t": "Les news web dev pour octobre 2024 - RC 3.0",
+      "d": "2024-10-29",
+      "n": [
+        "React Compiler",
+        "Local First"
+      ]
+    }
+  ]
 }

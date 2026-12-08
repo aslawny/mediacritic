@@ -24,40 +24,55 @@
     "sciences"
   ],
   "addedAt": "2026-05-23",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
+    {
+      "titre": "Comment prévoir le retour d'une comète ? Une histoire de l'Académie des sciences",
+      "date": "2026-12-01",
+      "noms": [
+        "Étienne Ghys"
+      ],
+      "audio": "https://api.podcasts.institutdefrance.fr/sites/default/files/audios/phds196.mp3",
+      "duree": 884
+    },
+    {
+      "titre": "La naissance de l'Académie des sciences",
+      "date": "2026-11-25",
+      "noms": [
+        "Étienne Ghys"
+      ],
+      "audio": "https://api.podcasts.institutdefrance.fr/sites/default/files/audios/phds195.mp3",
+      "duree": 760
+    },
     {
       "titre": "La recherche en informatique : ce qui marche en France",
       "date": "2026-11-17",
+      "noms": [
+        "Étienne Ghys"
+      ],
       "audio": "https://api.podcasts.institutdefrance.fr/sites/default/files/audios/phds194.mp3",
       "duree": 1022
     },
     {
       "titre": "Les atouts de la cryptographie française",
       "date": "2026-11-10",
+      "noms": [
+        "Étienne Ghys"
+      ],
       "audio": "https://api.podcasts.institutdefrance.fr/sites/default/files/audios/phds193bis.mp3",
       "duree": 1129
     },
     {
       "titre": "Étudier le patrimoine sans l’abîmer : un atout de la recherche française",
       "date": "2026-11-05",
+      "noms": [
+        "Étienne Ghys"
+      ],
       "audio": "https://api.podcasts.institutdefrance.fr/sites/default/files/audios/phds192%20%281%29.mp3",
       "duree": 996
-    },
-    {
-      "titre": "Les atouts de la recherche française en lien avec l’industrie",
-      "date": "2026-10-28",
-      "audio": "https://api.podcasts.institutdefrance.fr/sites/default/files/audios/phds191.mp3",
-      "duree": 1185
-    },
-    {
-      "titre": "Les atouts des mathématiques françaises résisteront-ils à l’intelligence artificielle ?",
-      "date": "2026-10-21",
-      "audio": "https://api.podcasts.institutdefrance.fr/sites/default/files/audios/phds190.wav",
-      "duree": 1236
     }
   ],
-  "derniere_activite": "2026-11-17",
+  "derniere_activite": "2026-12-01",
   "frequence_jours": 6,
   "avis_publics": {
     "epuise": true,
@@ -80,5 +95,98 @@
       "apple:mc/mosthelpful",
       "apple:mc/mostrecent"
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Sauver la science française : la mission de Louis Rapkine (8/13)",
+      "d": "2026-08-20",
+      "n": [
+        "Louis Rapkine"
+      ]
+    },
+    {
+      "t": "Au-dessus du Mont Wilson, des étoiles ! (5/13)",
+      "d": "2026-07-30",
+      "n": [
+        "Au-dessus du Mont Wilson"
+      ]
+    },
+    {
+      "t": "Des sciences et des politiques : l’aventure de l’Institut Henri Poincaré (4/13)",
+      "d": "2026-07-23",
+      "n": [
+        "Institut Henri Poincaré"
+      ]
+    },
+    {
+      "t": "Un été de science entre la France et l'Amérique (1/13)",
+      "d": "2026-07-02",
+      "n": [
+        "Benjamin Franklin"
+      ]
+    },
+    {
+      "t": "Le Songe de Kepler",
+      "d": "2026-04-21",
+      "n": [
+        "Songe de Kepler"
+      ]
+    },
+    {
+      "t": "Comment le jeune François Arago a participé à inventer le mètre",
+      "d": "2026-03-18",
+      "n": [
+        "François Arago"
+      ]
+    },
+    {
+      "t": "L'aventure de Maupertuis en Laponie",
+      "d": "2026-03-11",
+      "n": [
+        "L'aventure de Maupertuis"
+      ]
+    },
+    {
+      "t": "Ukichiro Nakaya, l’homme qui fabriquait la neige",
+      "d": "2026-01-19",
+      "n": [
+        "Ukichiro Nakaya"
+      ]
+    },
+    {
+      "t": "Wilson Bentley, l’homme qui a photographié les flocons",
+      "d": "2026-01-15",
+      "n": [
+        "Wilson Bentley"
+      ]
+    },
+    {
+      "t": "William Scoresby, navigateur et observateur des flocons",
+      "d": "2026-01-08",
+      "n": [
+        "William Scoresby"
+      ]
+    },
+    {
+      "t": "Le flocon de neige à l’âge des Lumières",
+      "d": "2026-01-01",
+      "n": [
+        "Jean-Jacques Dortous de Mairan"
+      ]
+    },
+    {
+      "t": "Quand un religieux interprétait le flocon de neige",
+      "d": "2025-12-25",
+      "n": [
+        "Johannes Florentius Martinet"
+      ]
+    },
+    {
+      "t": "Quand Descartes observe la neige",
+      "d": "2025-12-16",
+      "n": [
+        "René Descartes"
+      ]
+    }
+  ]
 }

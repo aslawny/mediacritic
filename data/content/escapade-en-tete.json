@@ -25,7 +25,7 @@
     "culture"
   ],
   "addedAt": "2026-10-20",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
       "titre": "#BONUS - 5 min pour s'équiper pour une itinérance à vélo",
@@ -36,6 +36,10 @@
     {
       "titre": "#4 - Naviguer un an sur l'atlantique - une vie en voilier",
       "date": "2020-11-14",
+      "noms": [
+        "L'école des Glénans Pour",
+        "Boat Pour"
+      ],
       "audio": "https://audio.ausha.co/yeGxGUdxMJl7.mp3?t=1651585862",
       "duree": 1581
     },
@@ -54,6 +58,10 @@
     {
       "titre": "#1-Et si on pédalait de Québec à Ushuaïa ? - Les Amériques à vélo",
       "date": "2020-07-26",
+      "noms": [
+        "Android Apple",
+        "Android Appstore Equipement"
+      ],
       "audio": "https://audio.ausha.co/ypglgCNWxGN8.mp3?t=1651581529",
       "duree": 1545
     }
@@ -85,5 +93,37 @@
         "texte": "Loin des expéditions qui font rêver mais semblent inaccessibles, j’ai enfin trouvé un podcast qui inspire tout en mettant l’aventure à la portée de tout ceux qui souhaitent s’y essayer. Ça donne envie de ressortir le vélo et de partir à l’aventure !"
       }
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "#4 - Naviguer un an sur l'atlantique - une vie en voilier",
+      "d": "2020-11-14",
+      "n": [
+        "L'école des Glénans Pour",
+        "Boat Pour"
+      ]
+    },
+    {
+      "t": "#3- En Kayak au milieu des icebergs - 3 semaines en autonomie au Groenland",
+      "d": "2020-10-02",
+      "n": [
+        "En Kayak"
+      ]
+    },
+    {
+      "t": "#2 - Oser la France à cheval - 2 mois d'itinérance en solitaire",
+      "d": "2020-08-22",
+      "n": [
+        "Oser la France"
+      ]
+    },
+    {
+      "t": "#1-Et si on pédalait de Québec à Ushuaïa ? - Les Amériques à vélo",
+      "d": "2020-07-26",
+      "n": [
+        "Android Apple",
+        "Android Appstore Equipement"
+      ]
+    }
+  ]
 }

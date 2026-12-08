@@ -24,35 +24,53 @@
   "tags": [
     "gaming"
   ],
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
       "titre": "Nos jeux préférés, dernière du Grand Geek (Grand Geek #33)",
       "date": "2014-06-06",
+      "noms": [
+        "Grand Geek"
+      ],
       "audio": "http://www.podtrac.com/pts/redirect.mp3/dl.radiokawa.com/que-le-grand-geek-me-croque/QLGG33.mp3",
       "duree": 7150
     },
     {
       "titre": "Paper Mario, les spin-off dans le JV (Grand Geek #32)",
       "date": "2014-05-02",
+      "noms": [
+        "Paper Mario",
+        "Mario Kart"
+      ],
       "audio": "http://www.podtrac.com/pts/redirect.mp3/dl.radiokawa.com/que-le-grand-geek-me-croque/QLGG32.mp3",
       "duree": 7187
     },
     {
       "titre": "Paper Mario, les spin-off dans le JV (Grand Geek #32)",
       "date": "2014-05-02",
+      "noms": [
+        "Paper Mario",
+        "Mario Kart"
+      ],
       "audio": "http://www.podtrac.com/pts/redirect.mp3/dl.radiokawa.com/que-le-grand-geek-me-croque/QLGG32.mp3",
       "duree": 7187
     },
     {
       "titre": "TrackMania, les jeux narratifs (Grand Geek #31)",
       "date": "2014-04-04",
+      "noms": [
+        "Sylvain Joly"
+      ],
       "audio": "http://www.podtrac.com/pts/redirect.mp3/dl.radiokawa.com/que-le-grand-geek-me-croque/QLGG31.mp3",
       "duree": 7201
     },
     {
       "titre": "MegaMan, le backlog de la honte (Grand Geek #30)",
       "date": "2014-02-28",
+      "noms": [
+        "Irrational Game",
+        "Twitch Plays Pokémon"
+      ],
       "audio": "http://www.podtrac.com/pts/redirect.mp3/dl.radiokawa.com/que-le-grand-geek-me-croque/QLGG30.mp3",
       "duree": 7187
     }
@@ -60,25 +78,373 @@
   "derniere_activite": "2014-06-06",
   "frequence_jours": 28,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-06",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mosthelpful",
+    "releve": "2026-12-08",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "BTOFROMSL",
+        "titre": "Y U NO LISTEN IT YET ?",
+        "texte": "Très certainement un des podcasts jeux vidéo les plus intéressants, complets et divertissants de la scène française. Des invités toujours passionnants, des animateurs maîtres du sujet et de l'antenne et une interactivité bienvenue avec l'audience. À écouter im-pé-ra-ti-ve-ment !!"
+      },
+      {
+        "note": 1,
+        "auteur": "nicolas.1234",
+        "titre": "Nul, vulgaire, irrespectueux, etc..",
+        "texte": "Il ne suffit pas de jouer (ou d'avoir joué) aux jeux vidéos pour être journaliste ou même un bon critique. Un \"podcast\" qui devrait resté chez lui pour boire... Dommage que les efforts de certains soient gachés par le manque de travail et de professionnalisme des autres.…"
+      },
+      {
+        "note": 5,
+        "auteur": "barberouss",
+        "titre": "dubitatif au départ, mais finalement conquis",
+        "texte": "UN podcast de qualité, des intervenants interessants, passionnants et passionés. Que du bon, très amusant à écouter. Coup de chapeau a que le grand Quizz me croque, absolument fantastique a écouter, de grands moment de rigolade. a écouter absolument."
+      }
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Paper Mario, les spin-off dans le JV (Grand Geek #32)",
+      "d": "2014-05-02",
+      "n": [
+        "Paper Mario",
+        "Mario Kart"
+      ]
+    },
+    {
+      "t": "Paper Mario, les spin-off dans le JV (Grand Geek #32)",
+      "d": "2014-05-02",
+      "n": [
+        "Paper Mario",
+        "Mario Kart"
+      ]
+    },
+    {
+      "t": "TrackMania, les jeux narratifs (Grand Geek #31)",
+      "d": "2014-04-04",
+      "n": [
+        "Sylvain Joly"
+      ]
+    },
+    {
+      "t": "MegaMan, le backlog de la honte (Grand Geek #30)",
+      "d": "2014-02-28",
+      "n": [
+        "Irrational Game",
+        "Twitch Plays Pokémon"
+      ]
+    },
+    {
+      "t": "Kirby, l'eldorado du 1080p/60fps (Grand Geek #29)",
+      "d": "2014-01-31",
+      "n": [
+        "Xbox One"
+      ]
+    },
+    {
+      "t": "Paupiette vs. Merguez (Grand Quiz #9)",
+      "d": "2014-01-10",
+      "n": [
+        "Grand Quiz",
+        "Corentin Lamy"
+      ]
+    },
+    {
+      "t": "La Dreamcast, NiGHTS Into Dreams (Grand Geek #28)",
+      "d": "2013-12-06",
+      "n": [
+        "Into Dreams"
+      ]
+    },
+    {
+      "t": "La peur dans le jeu vidéo, Secret of Evermore (Grand Geek #27)",
+      "d": "2013-11-01",
+      "n": [
+        "Bruno Pennes",
+        "Corentin Lamy"
+      ]
+    },
+    {
+      "t": "Streets of Rage, marre des tutos ? (Grand Geek #26)",
+      "d": "2013-10-04",
+      "n": [
+        "Smashing Penguin",
+        "Force Rose",
+        "Baptiste Peyron"
+      ]
+    },
+    {
+      "t": "Twitter vs. Grospixels (Grand Quiz #8)",
+      "d": "2013-08-09",
+      "n": [
+        "Grand Quiz"
+      ]
+    },
+    {
+      "t": "Plume vs. le monde (Grand Quiz #7)",
+      "d": "2013-06-29",
+      "n": [
+        "Grand Quiz"
+      ]
+    },
+    {
+      "t": "Mario Kart, le multijoueur, interview de Mario86 (Grand Geek #24)",
+      "d": "2013-05-31",
+      "n": [
+        "Mario Kart",
+        "Fédération Française de Super Mario"
+      ]
+    },
+    {
+      "t": "BioShock, avenir de la presse web, interview de Damien Menuet (Grand Geek #23)",
+      "d": "2013-05-03",
+      "n": [
+        "Damien Menuet"
+      ]
+    },
+    {
+      "t": "Oblivion, contenus créés par les joueurs, interview de Merween (Grand Geek #21)",
+      "d": "2013-03-01",
+      "n": [
+        "Elder Scrolls",
+        "Black Hand"
+      ]
+    },
+    {
+      "t": "Fallout, mort de GAME, interview d'Anthony Avila (Grand Geek #20)",
+      "d": "2013-02-01",
+      "n": [
+        "Anthony Avila"
+      ]
+    },
+    {
+      "t": "Pipoti vs. Kamentin (Grand Quiz #6)",
+      "d": "2013-01-12",
+      "n": [
+        "Grand Quiz",
+        "Corentin Lamy",
+        "Ecole Multimédia"
+      ]
+    },
+    {
+      "t": "État de la presse, Castle of Illusion, interview de Damien Coulomb (Grand Geek #19)",
+      "d": "2012-12-07",
+      "n": [
+        "Damien Coulomb",
+        "Force Rose",
+        "Vincent Matalon",
+        "France Télévisions",
+        "Late Late Boudoir Gambetta"
+      ]
+    },
+    {
+      "t": "La communication, Alex Kidd, interview de Mickaël Newton (Grand Geek #18)",
+      "d": "2012-11-02",
+      "n": [
+        "Alex Kidd",
+        "Mickaël Newton",
+        "Journées Mondiales du Jeu Vidéo",
+        "Frantz Rogeon",
+        "Gravity Europe"
+      ]
+    },
+    {
+      "t": "La traduction de jeux, Rayman, interview de Le Yéti (Grand Geek #17)",
+      "d": "2012-10-05",
+      "n": [
+        "C'est Chloé",
+        "Michel Pimpant",
+        "Game Concepts",
+        "Concombre Masqué"
+      ]
+    },
+    {
+      "t": "Monkey Island, ludo-éducatif, interview de Skiski (Grand Geek #16)",
+      "d": "2012-09-07",
+      "n": [
+        "Monkey Island",
+        "C'est Alvin",
+        "Traversée du Stick",
+        "Vanessa Lalo"
+      ]
+    },
+    {
+      "t": "Le retour des héros (Grand Quiz #5)",
+      "d": "2012-08-24",
+      "n": [
+        "Grand Quiz",
+        "Canard Console"
+      ]
+    },
+    {
+      "t": "Prolongez l'expérience Hurtigruta ! (Grand Quiz#4)",
+      "d": "2012-07-27",
+      "n": [
+        "Grand Quiz",
+        "Mini Marquises",
+        "Romain Fonteneau",
+        "Concombre Masqué"
+      ]
+    },
+    {
+      "t": "Diablo, les périphériques, interview de Corentin Lamy (Grand Geek #15)",
+      "d": "2012-06-08",
+      "n": [
+        "Corentin Lamy",
+        "Traversée du Stick",
+        "Faster Than Light"
+      ]
+    },
+    {
+      "t": "Jeu vidéo et politique, Mario Party, interview de Gaylord Chesnay (Grand Geek #14)",
+      "d": "2012-05-04",
+      "n": [
+        "Mario Party",
+        "Gaylord Chesnay",
+        "Franck Guillaume",
+        "Vie de Geek",
+        "David Brukarz"
+      ]
+    },
+    {
+      "t": "Peter Molyneux, déclin du style naïf, interview de Marc Lejeune (Grand Geek #13)",
+      "d": "2012-04-06",
+      "n": [
+        "Peter Molyneux",
+        "Marc Lejeune",
+        "Nioki Adventure",
+        "Pocket Gamer",
+        "Adrien Elric"
+      ]
+    },
+    {
+      "t": "Donkey Kong Country, RPG japonais, interview de K.mi (Grand Geek #12)",
+      "d": "2012-03-02",
+      "n": [
+        "Donkey Kong Country",
+        "Bikini Sandwich",
+        "Grégoire Hellot"
+      ]
+    },
+    {
+      "t": "Edmund McMillen, studios français, interview de Pipomantis (Grand Geek #11)",
+      "d": "2012-02-03",
+      "n": [
+        "L'interview de Pipomantis"
+      ]
+    },
+    {
+      "t": "Camden, Kocobé, BTO et Kitsuntsun (Grand Quiz #3)",
+      "d": "2012-01-06",
+      "n": [
+        "Grand Quiz"
+      ]
+    },
+    {
+      "t": "Sonic, le genre plateforme, interview de MaSQuE (Grand Geek #10)",
+      "d": "2011-12-02",
+      "n": [
+        "Arthur Meurant"
+      ]
+    },
+    {
+      "t": "Tomb Raider, le physique des héros, interview de Bertrand Amar (Grand Geek #9)",
+      "d": "2011-11-04",
+      "n": [
+        "Tomb Raider",
+        "Bertrand Amar",
+        "L'interview de Bertrand Amar"
+      ]
+    },
+    {
+      "t": "Final Fantasy VI et VII, l'épopée dans le jeu vidéo, interview de William Audureau (Grand Geek #8)",
+      "d": "2011-09-30",
+      "n": [
+        "Final Fantasy",
+        "William Audureau",
+        "Histoire de Mario"
+      ]
+    },
+    {
+      "t": "Super Mario World, princesse en détresse, interview de Florent Gorges (Grand Geek #7)",
+      "d": "2011-09-02",
+      "n": [
+        "Super Mario World",
+        "Florent Gorges",
+        "Blocks That Matter",
+        "Counter Strike",
+        "Global Offensive"
+      ]
+    },
+    {
+      "t": "Fox, Dr. Miaou, Signez et Azmar (Grand Quiz #2)",
+      "d": "2011-08-26",
+      "n": [
+        "Grand Quiz"
+      ]
+    },
+    {
+      "t": "Boulapoire, Chloé Woitier, Pipomantis et Katya Mokolo (Grand Quiz #1)",
+      "d": "2011-07-29",
+      "n": [
+        "Chloé Woitier",
+        "Katya Mokolo",
+        "Grand Quiz",
+        "Questions Ouvertes",
+        "Mini Marquise Abricot"
+      ]
+    },
+    {
+      "t": "La PEGI, Grand Theft Auto, interview de Jay (Grand Geek #6)",
+      "d": "2011-06-24",
+      "n": [
+        "Grand Theft Auto",
+        "Team Fortress"
+      ]
+    },
+    {
+      "t": "Interview d'Omar Boulon, Sim City, crise du jeu « bac-à-sable » ? (Grand Geek #5)",
+      "d": "2011-05-27",
+      "n": [
+        "Omar Boulon",
+        "Sim City",
+        "Project Café"
+      ]
+    },
+    {
+      "t": "Homsexualité et jeu vidéo, Portal, interview d'Orioto (Grand Geek #4)",
+      "d": "2011-05-07",
+      "n": [
+        "Resident Evil",
+        "Swimming Under Clouds"
+      ]
+    },
+    {
+      "t": "Pokémon, la mort de la mort, interview de Grégoire Hellot (Grand Geek #3)",
+      "d": "2011-03-25",
+      "n": [
+        "Grégoire Hellot",
+        "Gregoire Hellot"
+      ]
+    },
+    {
+      "t": "La figure féminine, Resident Evil, interview de Moossye (Grand Geek #2)",
+      "d": "2011-02-25",
+      "n": [
+        "Resident Evil",
+        "Katya Mokolo",
+        "Chloé Woitier"
+      ]
+    },
+    {
+      "t": "Banjo-Kazooie, les niveaux aquatiques, interview d'Alexis Blanchet (Grand Geek #1)",
+      "d": "2011-01-29",
+      "n": [
+        "Alexis Blanchet",
+        "Antwon Mitchell",
+        "Jean-Baptiste Chiabrando"
+      ]
+    }
+  ]
 }

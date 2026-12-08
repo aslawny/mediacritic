@@ -24,35 +24,64 @@
     "tech",
     "numérique"
   ],
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
       "titre": "Bilan",
       "date": "2021-06-04",
+      "noms": [
+        "Catch Me If You",
+        "Félicien Goguey",
+        "Olivier Tesquet",
+        "David Dufresnes",
+        "Full Spectrum Dominance"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/6569f298ff391100123ba68c/e/67bf87276b976c33513bf441/media.mp3",
       "duree": 4703
     },
     {
       "titre": "Manifestations",
       "date": "2020-06-12",
+      "noms": [
+        "Sabrina Calvo",
+        "Racial Justice",
+        "Rami Malek",
+        "Black Flags",
+        "Atari Teenage Riot",
+        "Hacker Citizen",
+        "From Beirut"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/6569f298ff391100123ba68c/e/67bf86889f453431220f4b9a/media.mp3",
       "duree": 4641
     },
     {
       "titre": "Coronavirus",
       "date": "2020-04-23",
+      "noms": [
+        "L'outil Folding",
+        "Risques Traçage"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/6569f298ff391100123ba68c/e/67bf85f764dd907537588243/media.mp3",
       "duree": 4500
     },
     {
       "titre": "Mitnick",
       "date": "2020-03-10",
+      "noms": [
+        "Kevin Mitnick",
+        "Dual Core"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/6569f298ff391100123ba68c/e/67bf8590ddaea755a7ea7f5e/media.mp3",
       "duree": 3804
     },
     {
       "titre": "Esthétique",
       "date": "2019-11-03",
+      "noms": [
+        "L'outil Datak",
+        "Mémoires Vives",
+        "So So Modern"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/6569f298ff391100123ba68c/e/67bf853a9f453431220eff63/media.mp3",
       "duree": 4478
     }
@@ -80,5 +109,102 @@
       "apple:mc/mosthelpful",
       "apple:mc/mostrecent"
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Bilan",
+      "d": "2021-06-04",
+      "n": [
+        "Catch Me If You",
+        "Félicien Goguey",
+        "Olivier Tesquet",
+        "David Dufresnes",
+        "Full Spectrum Dominance"
+      ]
+    },
+    {
+      "t": "Manifestations",
+      "d": "2020-06-12",
+      "n": [
+        "Sabrina Calvo",
+        "Racial Justice",
+        "Rami Malek",
+        "Black Flags",
+        "Atari Teenage Riot"
+      ]
+    },
+    {
+      "t": "Coronavirus",
+      "d": "2020-04-23",
+      "n": [
+        "L'outil Folding",
+        "Risques Traçage"
+      ]
+    },
+    {
+      "t": "Mitnick",
+      "d": "2020-03-10",
+      "n": [
+        "Kevin Mitnick",
+        "Dual Core"
+      ]
+    },
+    {
+      "t": "Esthétique",
+      "d": "2019-11-03",
+      "n": [
+        "L'outil Datak",
+        "Mémoires Vives",
+        "So So Modern"
+      ]
+    },
+    {
+      "t": "Racines",
+      "d": "2019-02-18",
+      "n": [
+        "Manifeste du Hacker",
+        "Tech Model Railroad Club"
+      ]
+    },
+    {
+      "t": "Palantir",
+      "d": "2018-10-09",
+      "n": [
+        "Olivier Tesquet"
+      ]
+    },
+    {
+      "t": "Facebookgate",
+      "d": "2018-03-27",
+      "n": [
+        "Cambridge Analytica",
+        "Mark Zuckerberg",
+        "Mobile World Congress"
+      ]
+    },
+    {
+      "t": "Hackers",
+      "d": "2018-02-01",
+      "n": [
+        "Lord Nikon",
+        "Crash Override",
+        "Acid Burn",
+        "Cereal Killer"
+      ]
+    },
+    {
+      "t": "Setups",
+      "d": "2017-07-07",
+      "n": [
+        "Alien Isolation"
+      ]
+    },
+    {
+      "t": "Snowden",
+      "d": "2017-03-22",
+      "n": [
+        "Edward Snowden"
+      ]
+    }
+  ]
 }

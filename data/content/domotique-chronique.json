@@ -25,17 +25,23 @@
     "numerique"
   ],
   "addedAt": "2026-05-17",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
       "titre": "Home Assistant : Créez un tableau de bord avec votre maison en 3D isométrique",
       "date": "2026-10-29",
+      "noms": [
+        "Home Assistant"
+      ],
       "audio": "https://www.buzzsprout.com/1961508/episodes/20032599-home-assistant-creez-un-tableau-de-bord-avec-votre-maison-en-3d-isometrique.mp3",
       "duree": 1515
     },
     {
       "titre": "Proxy Bluetooth ESPHome : le Bluetooth fiable dans Home Assistant",
       "date": "2026-09-29",
+      "noms": [
+        "Home Assistant"
+      ],
       "audio": "https://www.buzzsprout.com/1961508/episodes/19875229-proxy-bluetooth-esphome-le-bluetooth-fiable-dans-home-assistant.mp3",
       "duree": 1098
     },
@@ -48,12 +54,19 @@
     {
       "titre": "La domotique en vacances - Checklist et simulation de présence intelligente",
       "date": "2026-07-16",
+      "noms": [
+        "Domotique Chronique"
+      ],
       "audio": "https://www.buzzsprout.com/1961508/episodes/19478330-la-domotique-en-vacances-checklist-et-simulation-de-presence-intelligente.mp3",
       "duree": 1025
     },
     {
       "titre": "L'IA prend de contrôle de Home Assistant pour tout faire simplement avec HA MCP",
       "date": "2026-06-29",
+      "noms": [
+        "Home Assistant",
+        "Domotique Chronique"
+      ],
       "audio": "https://www.buzzsprout.com/1961508/episodes/19377351-l-ia-prend-de-controle-de-home-assistant-pour-tout-faire-simplement-avec-ha-mcp.mp3",
       "duree": 1098
     }
@@ -81,5 +94,74 @@
       "apple:mc/mosthelpful",
       "apple:mc/mostrecent"
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Proxy Bluetooth ESPHome : le Bluetooth fiable dans Home Assistant",
+      "d": "2026-09-29",
+      "n": [
+        "Proxy Bluetooth"
+      ]
+    },
+    {
+      "t": "Piscine Intelligente 2.0 : Pilotage domotique infaillible et nettoyage par l'IA",
+      "d": "2026-05-28",
+      "n": [
+        "Piscine Intelligente"
+      ]
+    },
+    {
+      "t": "Z-Wave, Zigbee et Matter : Le point sur les protocoles domotiques en 2026",
+      "d": "2026-04-29",
+      "n": [
+        "Long Range"
+      ]
+    },
+    {
+      "t": "L' IA et la domotique - Quand l'IA donne vie à votre Domotique",
+      "d": "2026-03-26",
+      "n": [
+        "Intelligence Artificielle",
+        "Google Gemini"
+      ]
+    },
+    {
+      "t": "Créer une domotique immortelle et indestructible avec un cluster Proxmox",
+      "d": "2026-02-26",
+      "n": [
+        "Haute Disponibilité"
+      ]
+    },
+    {
+      "t": "Tout sur Philips Hue Pro: De l'installation à la migration en passant par Hue Motion Aware",
+      "d": "2025-11-13",
+      "n": [
+        "Philips Hue Pro",
+        "Hue Motion Aware",
+        "Philips Hue"
+      ]
+    },
+    {
+      "t": "Aqara Climate Sensor W100, la belle découverte Zigbee/Matter",
+      "d": "2025-05-22",
+      "n": [
+        "Aqara Climate Sensor"
+      ]
+    },
+    {
+      "t": "Les box domotiques Home Assistant Green et Yellow: Quelle box choisir ?",
+      "d": "2024-09-25",
+      "n": [
+        "Home Assistant Green",
+        "Nabu Casa"
+      ]
+    },
+    {
+      "t": "Anatomie d’une refonte domotique avec Home Assistant",
+      "d": "2024-04-08",
+      "n": [
+        "Nabu Casa"
+      ]
+    }
+  ]
 }

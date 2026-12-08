@@ -27,35 +27,80 @@
     "societe"
   ],
   "addedAt": "2026-06-03",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
       "titre": "Vivre au pied d'un volcan : le lac Lalolalo",
       "date": "2024-02-06",
+      "noms": [
+        "David Bilbault",
+        "Grace Leplat",
+        "Martin Delzescaux",
+        "Corentin Billette",
+        "Sarah Delannoy",
+        "France Télévisions"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/1951556.mp3?origin=rss",
       "duree": 1234
     },
     {
       "titre": "Vivre au pied d'un volcan : la Montagne Pelée",
       "date": "2024-02-06",
+      "noms": [
+        "Cécile Rémusat",
+        "Montagne Pelée",
+        "Grace Leplat",
+        "Martin Delzescaux",
+        "Corentin Billette",
+        "Sarah Delannoy",
+        "France Télévisions"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/1951557.mp3?origin=rss",
       "duree": 1138
     },
     {
       "titre": "Vivre au pied d'un volcan : le Mont Teurafaatiu",
       "date": "2024-02-06",
+      "noms": [
+        "Mereini Gamblin",
+        "Bora Bora",
+        "Mont Teurafaatiu",
+        "Mamie Augusta",
+        "Grace Leplat",
+        "Martin Delzescaux",
+        "Corentin Billette",
+        "Sarah Delannoy"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/1951558.mp3?origin=rss",
       "duree": 826
     },
     {
       "titre": "Vivre au pied d'un volcan : Fani Maoré",
       "date": "2023-12-20",
+      "noms": [
+        "Lola Fourmy",
+        "Fani Maoré",
+        "Grace Leplat",
+        "Martin Delzescaux",
+        "Corentin Billette",
+        "Sarah Delannoy",
+        "Portail des Outre-mer de France Télévisions"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/1951560.mp3?origin=rss",
       "duree": 1093
     },
     {
       "titre": "Vivre au pied d'un volcan : le Piton de la Fournaise",
       "date": "2023-12-14",
+      "noms": [
+        "Lola Fourmy",
+        "Aline Peltier",
+        "Grace Leplat",
+        "Martin Delzescaux",
+        "Corentin Billette",
+        "Sarah Delannoy",
+        "Portail des Outre-mer de France Télévisions"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/1951561.mp3?origin=rss",
       "duree": 1103
     }
@@ -83,5 +128,52 @@
       "apple:mc/mosthelpful",
       "apple:mc/mostrecent"
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Vivre au pied d'un volcan : le lac Lalolalo",
+      "d": "2024-02-06",
+      "n": [
+        "David Bilbault",
+        "France Télévisions"
+      ]
+    },
+    {
+      "t": "Vivre au pied d'un volcan : la Montagne Pelée",
+      "d": "2024-02-06",
+      "n": [
+        "Montagne Pelée",
+        "Cécile Rémusat",
+        "France Télévisions"
+      ]
+    },
+    {
+      "t": "Vivre au pied d'un volcan : le Mont Teurafaatiu",
+      "d": "2024-02-06",
+      "n": [
+        "Mont Teurafaatiu",
+        "Mereini Gamblin",
+        "Bora Bora",
+        "Mamie Augusta"
+      ]
+    },
+    {
+      "t": "Vivre au pied d'un volcan : Fani Maoré",
+      "d": "2023-12-20",
+      "n": [
+        "Fani Maoré",
+        "Lola Fourmy",
+        "Portail des Outre-mer de France Télévisions"
+      ]
+    },
+    {
+      "t": "Vivre au pied d'un volcan : le Piton de la Fournaise",
+      "d": "2023-12-14",
+      "n": [
+        "Lola Fourmy",
+        "Aline Peltier",
+        "Portail des Outre-mer de France Télévisions"
+      ]
+    }
+  ]
 }

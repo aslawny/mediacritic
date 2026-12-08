@@ -26,29 +26,42 @@
     "famille"
   ],
   "addedAt": "2026-07-15",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
       "titre": "Noisette découvre la Tanzanie",
       "date": "2025-03-14",
+      "noms": [
+        "Aventures de Noisette"
+      ],
       "audio": "https://anchor.fm/s/fc8d29c4/podcast/play/99848881/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-2-14%2Fda7c1d76-ebc0-33b1-7708-b165635b7559.m4a",
       "duree": 269
     },
     {
       "titre": "Noisette découvre le Costa Rica",
       "date": "2025-02-26",
+      "noms": [
+        "Aventures de Noisette",
+        "Costa Rica"
+      ],
       "audio": "https://anchor.fm/s/fc8d29c4/podcast/play/99050760/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-1-26%2Fdc554b12-b488-1903-8d86-62989ec3848d.m4a",
       "duree": 290
     },
     {
       "titre": "Noisette découvre la Thaïlande",
       "date": "2025-02-12",
+      "noms": [
+        "Aventures de Noisette"
+      ],
       "audio": "https://anchor.fm/s/fc8d29c4/podcast/play/97502660/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-0-24%2F76657528-c185-3b4b-e06e-b59556b752c1.m4a",
       "duree": 301
     },
     {
       "titre": "Noisette découvre Madagascar",
       "date": "2025-01-29",
+      "noms": [
+        "Aventures de Noisette"
+      ],
       "audio": "https://anchor.fm/s/fc8d29c4/podcast/play/97499929/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-0-24%2F0b50bcc3-de9e-325d-38cc-c89990436354.m4a",
       "duree": 269
     },
@@ -82,5 +95,21 @@
       "apple:mc/mosthelpful",
       "apple:mc/mostrecent"
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Noisette découvre le Costa Rica",
+      "d": "2025-02-26",
+      "n": [
+        "Costa Rica"
+      ]
+    },
+    {
+      "t": "Noisette découvre le Pérou",
+      "d": "2024-12-11",
+      "n": [
+        "Machu Pichu"
+      ]
+    }
+  ]
 }

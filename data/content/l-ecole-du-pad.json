@@ -24,29 +24,65 @@
     "cinéma",
     "séries"
   ],
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
       "titre": "Le métier de maire : SimCity versus réalité",
       "date": "2020-02-26",
+      "noms": [
+        "École du Pad",
+        "Accompagné de Philipe Sarre",
+        "Mukashi Mukashi",
+        "Sim City",
+        "Chris Tilton",
+        "Camille Schoell",
+        "Punk Musique",
+        "Piotr Musiat"
+      ],
       "audio": "https://sphinx.acast.com/l-ecole-du-pad/lemetierdemaire-simcityversusrealite/media.mp3",
       "duree": 6886
     },
     {
       "titre": "Plongée dans la schizophrenie d’Hellblade",
       "date": "2019-11-13",
+      "noms": [
+        "École du Pad",
+        "Hellblade Senua’s Sacrifice",
+        "Baptiste Pignon",
+        "L’école du Pad",
+        "Assassin’s Creed Origins",
+        "Sim City",
+        "Deus Ex",
+        "Creed Origins"
+      ],
       "audio": "https://sphinx.acast.com/l-ecole-du-pad/plongeedanslaschizophrenied-hellblade/media.mp3",
       "duree": 5119
     },
     {
       "titre": "L’Égypte antique à travers Assassin’s Creed Origins",
       "date": "2019-03-27",
+      "noms": [
+        "Assassin’s Creed Origins",
+        "Jean-Guillaume Olette-Pelletier",
+        "École Du Pad",
+        "L’école du Pad",
+        "Sim City",
+        "Deus Ex"
+      ],
       "audio": "https://sphinx.acast.com/l-ecole-du-pad/l-egypteantiqueatraversassassin-screedorigins/media.mp3",
       "duree": 5120
     },
     {
       "titre": "Bande annonce",
       "date": "2019-03-18",
+      "noms": [
+        "L’école du Pad",
+        "Assassin’s Creed Origins",
+        "Sim City",
+        "Deus Ex",
+        "Retrouvez Mukashi Mukashi",
+        "Ecole Du Pad"
+      ],
       "audio": "https://sphinx.acast.com/l-ecole-du-pad/bandeannonce/media.mp3",
       "duree": 66
     }
@@ -78,5 +114,59 @@
         "texte": "Joueur et ayant fais de l’histoire de l’art antique, j’ai trouvé ce podcast passionnant. Hâte d’ecouter la suite !"
       }
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Le métier de maire : SimCity versus réalité",
+      "d": "2020-02-26",
+      "n": [
+        "École du Pad",
+        "Accompagné de Philipe Sarre",
+        "Mukashi Mukashi",
+        "Sim City",
+        "Chris Tilton",
+        "Camille Schoell",
+        "Punk Musique",
+        "Piotr Musiat"
+      ]
+    },
+    {
+      "t": "Plongée dans la schizophrenie d’Hellblade",
+      "d": "2019-11-13",
+      "n": [
+        "École du Pad",
+        "Hellblade Senua’s Sacrifice",
+        "Baptiste Pignon",
+        "L’école du Pad",
+        "Assassin’s Creed Origins",
+        "Sim City",
+        "Deus Ex",
+        "Creed Origins"
+      ]
+    },
+    {
+      "t": "L’Égypte antique à travers Assassin’s Creed Origins",
+      "d": "2019-03-27",
+      "n": [
+        "Assassin’s Creed Origins",
+        "Jean-Guillaume Olette-Pelletier",
+        "École Du Pad",
+        "L’école du Pad",
+        "Sim City",
+        "Deus Ex"
+      ]
+    },
+    {
+      "t": "Bande annonce",
+      "d": "2019-03-18",
+      "n": [
+        "L’école du Pad",
+        "Assassin’s Creed Origins",
+        "Sim City",
+        "Deus Ex",
+        "Retrouvez Mukashi Mukashi",
+        "Ecole Du Pad"
+      ]
+    }
+  ]
 }

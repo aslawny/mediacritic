@@ -27,35 +27,85 @@
     "famille"
   ],
   "addedAt": "2026-06-21",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
       "titre": "L'Ile au trésor E6/6 - La Découverte du trésor",
       "date": "2025-06-25",
+      "noms": [
+        "Robert Louis Stevenson",
+        "Raymond Rouleau",
+        "Pierre-Christian Renard",
+        "Madeleine Robinson",
+        "Pierre Trabaud",
+        "Gérard Oury",
+        "Jean Temerson",
+        "Renaud Mary"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/2081623.mp3?origin=rss&slug=itunes.apple.com",
       "duree": 1236
     },
     {
       "titre": "L'Ile au trésor E5/6 - Jim capturé",
       "date": "2025-06-18",
+      "noms": [
+        "Long John Silver",
+        "Robert Louis Stevenson",
+        "Raymond Rouleau",
+        "Pierre-Christian Renard",
+        "Madeleine Robinson",
+        "Pierre Trabaud",
+        "Gérard Oury",
+        "Jean Temerson"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/2081624.mp3?origin=rss&slug=itunes.apple.com",
       "duree": 1001
     },
     {
       "titre": "L'Ile au trésor E4/6 - Deux capitaines s'affrontent",
       "date": "2025-06-11",
+      "noms": [
+        "L’escapade de Jim",
+        "Long John Silver",
+        "Capitaine Flint",
+        "Robert Louis Stevenson",
+        "Raymond Rouleau",
+        "Pierre-Christian Renard",
+        "Madeleine Robinson",
+        "Pierre Trabaud"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/2081625.mp3?origin=rss&slug=itunes.apple.com",
       "duree": 1350
     },
     {
       "titre": "L'Ile au trésor E3/6 - Secrets à bord de la goélette l'Hispaniola",
       "date": "2025-06-04",
+      "noms": [
+        "Long John Silver",
+        "Capitaine Flint",
+        "Robert Louis Stevenson",
+        "Raymond Rouleau",
+        "Pierre-Christian Renard",
+        "Madeleine Robinson",
+        "Pierre Trabaud",
+        "Gérard Oury"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/2081626.mp3?origin=rss&slug=itunes.apple.com",
       "duree": 1294
     },
     {
       "titre": "L'Ile au trésor E2/6 - En route pour l'aventure !",
       "date": "2025-05-28",
+      "noms": [
+        "Capitaine Smollet",
+        "Long John Silver",
+        "Robert Louis Stevenson",
+        "Raymond Rouleau",
+        "Pierre-Christian Renard",
+        "Madeleine Robinson",
+        "Pierre Trabaud",
+        "Gérard Oury"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/2081627.mp3?origin=rss&slug=itunes.apple.com",
       "duree": 1067
     }
@@ -83,5 +133,52 @@
       "apple:mc/mosthelpful",
       "apple:mc/mostrecent"
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "L'Ile au trésor E6/6 - La Découverte du trésor",
+      "d": "2025-06-25",
+      "n": [
+        "Jean Temerson",
+        "Renaud Mary"
+      ]
+    },
+    {
+      "t": "L'Ile au trésor E5/6 - Jim capturé",
+      "d": "2025-06-18",
+      "n": [
+        "Jean Temerson"
+      ]
+    },
+    {
+      "t": "L'Ile au trésor E4/6 - Deux capitaines s'affrontent",
+      "d": "2025-06-11",
+      "n": [
+        "L’escapade de Jim",
+        "Capitaine Flint"
+      ]
+    },
+    {
+      "t": "L'Ile au trésor E3/6 - Secrets à bord de la goélette l'Hispaniola",
+      "d": "2025-06-04",
+      "n": [
+        "Capitaine Flint"
+      ]
+    },
+    {
+      "t": "L'Ile au trésor E2/6 - En route pour l'aventure !",
+      "d": "2025-05-28",
+      "n": [
+        "Capitaine Smollet"
+      ]
+    },
+    {
+      "t": "L'Ile au trésor E1/6 - Un vieux loup de mer",
+      "d": "2025-05-21",
+      "n": [
+        "Jim Hawkins",
+        "Billy Bones"
+      ]
+    }
+  ]
 }

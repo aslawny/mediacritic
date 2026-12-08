@@ -25,41 +25,82 @@
     "education"
   ],
   "addedAt": "2026-07-24",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
+    {
+      "titre": "Tu es sale, et tu ne le sais même pas",
+      "date": "2026-11-26",
+      "noms": [
+        "Alexandre Cressiot",
+        "Noé Périquet",
+        "Ines Dos"
+      ],
+      "audio": "https://sphinx.acast.com/p/open/s/68cd84b8ef1d2c878d7b14f4/e/6b085b12c356f28bdbd2e80e/media.mp3",
+      "duree": 1383
+    },
     {
       "titre": "Vit-on un nouveau Mai 68 ?",
       "date": "2026-11-02",
+      "noms": [
+        "Ludivine Bantigny Mai",
+        "Boris Gobille Le Jour",
+        "Virginie Linhard",
+        "Laurie Gaudiau Rédactrice",
+        "Laurie Gaudiau Rédacteur",
+        "Benjamin Aleberteau Cadreurs",
+        "Vanon Borget",
+        "Noé Périquet Monteur"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/68cd84b8ef1d2c878d7b14f4/e/6ae8b4d948d00702d7c3d967/media.mp3",
       "duree": 788
     },
     {
       "titre": "Tout ce que tu dois savoir sur le sexe",
       "date": "2026-10-19",
+      "noms": [
+        "Laurie Gaudiau Avec",
+        "Meganne Roublet Rédactrice",
+        "Laurie Gaudiau Rédacteur",
+        "Benjamin Aleberteau Cadreurs",
+        "Noé Périquet",
+        "Benjamin Carrion Ingénieure",
+        "Inês Dos Santos Maquilleuse",
+        "Kim Desnoyers Monteur"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/68cd84b8ef1d2c878d7b14f4/e/6abfbb918da1db2e6fa6c33f/media.mp3",
       "duree": 2353
     },
     {
       "titre": "Voici pourquoi tu galères à trouver un appart",
       "date": "2026-09-21",
+      "noms": [
+        "Loup de Wall Street",
+        "Emmanuelle Grégoire",
+        "Grégory Doucet",
+        "Benoît Payan"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/68cd84b8ef1d2c878d7b14f4/e/6ab160c735231e4f55b41bf6/media.mp3",
       "duree": 680
     },
     {
       "titre": "Les jeunes ne veulent plus travailler.",
       "date": "2026-08-21",
+      "noms": [
+        "Arnisa Qorolli Rédactrice",
+        "Laurie Gaudiau Rédacteur",
+        "Benjamin Aleberteau Journaliste Elan",
+        "Arnisa Qorolli Cadreur",
+        "Noé Périquet Monteuse",
+        "Manon Langlais Miniature",
+        "Doryan Hincker Chargé",
+        "Clément Chaulet Chargée"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/68cd84b8ef1d2c878d7b14f4/e/6a8828dfe6bd25c99551a2de/media.mp3",
       "duree": 769
-    },
-    {
-      "titre": "Tu peux enfin arrêter de perdre de l’argent",
-      "date": "2026-07-24",
-      "audio": "https://sphinx.acast.com/p/open/s/68cd84b8ef1d2c878d7b14f4/e/6a6322ddfa6cc1e0304b86c1/media.mp3",
-      "duree": 1623
     }
   ],
-  "derniere_activite": "2026-11-02",
-  "frequence_jours": 14,
+  "derniere_activite": "2026-11-26",
+  "frequence_jours": 24,
   "avis_publics": {
     "epuise": true,
     "releve": "2026-11-07",
@@ -81,5 +122,276 @@
       "apple:mc/mosthelpful",
       "apple:mc/mostrecent"
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Tu es sale, et tu ne le sais même pas",
+      "d": "2026-11-26",
+      "n": [
+        "Alexandre Cressiot",
+        "Noé Périquet",
+        "Ines Dos"
+      ]
+    },
+    {
+      "t": "Vit-on un nouveau Mai 68 ?",
+      "d": "2026-11-02",
+      "n": [
+        "Ludivine Bantigny Mai",
+        "Boris Gobille Le Jour",
+        "Virginie Linhard",
+        "Laurie Gaudiau Rédactrice",
+        "Laurie Gaudiau Rédacteur"
+      ]
+    },
+    {
+      "t": "Tout ce que tu dois savoir sur le sexe",
+      "d": "2026-10-19",
+      "n": [
+        "Laurie Gaudiau Avec",
+        "Meganne Roublet Rédactrice",
+        "Laurie Gaudiau Rédacteur",
+        "Benjamin Aleberteau Cadreurs",
+        "Noé Périquet"
+      ]
+    },
+    {
+      "t": "Voici pourquoi tu galères à trouver un appart",
+      "d": "2026-09-21",
+      "n": [
+        "Loup de Wall Street",
+        "Emmanuelle Grégoire",
+        "Grégory Doucet",
+        "Benoît Payan"
+      ]
+    },
+    {
+      "t": "Les jeunes ne veulent plus travailler.",
+      "d": "2026-08-21",
+      "n": [
+        "Arnisa Qorolli Rédactrice",
+        "Laurie Gaudiau Rédacteur",
+        "Benjamin Aleberteau Journaliste Elan",
+        "Arnisa Qorolli Cadreur",
+        "Noé Périquet Monteuse"
+      ]
+    },
+    {
+      "t": "Tu peux enfin arrêter de perdre de l’argent",
+      "d": "2026-07-24",
+      "n": [
+        "Laurie Gaudiau Avec",
+        "Paul Lequien Rédactrice",
+        "Laurie Gaudiau Rédacteur",
+        "Benjamin Aleberteau Cadreurs",
+        "Noé Périquet"
+      ]
+    },
+    {
+      "t": "Tu manges probablement mal, voici nos conseils",
+      "d": "2026-06-18",
+      "n": [
+        "Célia Rédactrice",
+        "Noé Périquet",
+        "Inês Dos",
+        "Jacques Etcheberry Miniature",
+        "Emeric Iooss Crédits"
+      ]
+    },
+    {
+      "t": "Le bac est-il vraiment devenu trop simple ?",
+      "d": "2026-06-04",
+      "n": [
+        "Laurie Gaudiau Rédacteur",
+        "Emeric Iooss Cadreur",
+        "Noé Périquet Monteuse",
+        "Manon Langlais Miniature",
+        "Ina Mediaclip"
+      ]
+    },
+    {
+      "t": "Le problème invisible de l'école en France",
+      "d": "2026-05-21",
+      "n": [
+        "Arnisa Qorolli Directrice",
+        "Vanon Borget Monteur",
+        "Alexandre Soubeyrand Miniature",
+        "Pr Pierre Philip"
+      ]
+    },
+    {
+      "t": "Voici pourquoi on est tous stressés",
+      "d": "2026-05-07",
+      "n": [
+        "Laurène Le Gall",
+        "Noé Périquet Monteur",
+        "Anthony Ochoa Miniature",
+        "Christophe Ferveur"
+      ]
+    },
+    {
+      "t": "Sans ça, tu aurais passé ta vie au travail",
+      "d": "2026-04-01",
+      "n": [
+        "Noé Périquet Monteuse"
+      ]
+    },
+    {
+      "t": "Ce qui peut arriver si tu ne marches pas assez",
+      "d": "2026-03-25",
+      "n": [
+        "Arnisa Qorolli Rédacteur",
+        "Arnisa Qorolli Productrice"
+      ]
+    },
+    {
+      "t": "TOUT ce que tu dois savoir pour sauver quelqu'un",
+      "d": "2026-03-18",
+      "n": [
+        "Hugo Oumess Rédactrice",
+        "Vanon Borget",
+        "Benjamin Carrion",
+        "Noé Périquet Ingénieure",
+        "Inês Dos"
+      ]
+    },
+    {
+      "t": "Un hacker me révèle comment ne jamais se faire pirater",
+      "d": "2026-03-13",
+      "n": [
+        "Arnisa Qorolli Avec",
+        "Rémi Martin de Abia Rédacteur",
+        "Benjamin Aleberteau Rédactrice",
+        "Laurie Gaudiau Journaliste Elan",
+        "Arnisa Qorolli Productrice"
+      ]
+    },
+    {
+      "t": "Notre génération ne sera jamais propriétaire, explication",
+      "d": "2026-03-05",
+      "n": [
+        "Arnisa Qorolli Rédacteur",
+        "Laurie Gaudiau Journaliste Elan",
+        "Arnisa Qorolli Productrice",
+        "Clara Lesage Directrice",
+        "Marie Delvallée Chargés"
+      ]
+    },
+    {
+      "t": "La PIRE année de l'histoire des examens",
+      "d": "2026-02-26",
+      "n": [
+        "Laurie Gaudiau Rédactrice",
+        "Laurie Gaudiau Productrice",
+        "Clara Lesage Directrice",
+        "Marie Delvallée Chargés",
+        "Clément Chaulet"
+      ]
+    },
+    {
+      "t": "Je ne trouve pas de travail à cause de mon handicap",
+      "d": "2025-11-26",
+      "n": [
+        "Klara Radic",
+        "Clément Chaulet",
+        "Noé Périquet",
+        "Yoën Cousot"
+      ]
+    },
+    {
+      "t": "Perdus ensemble - Pourquoi je change tout le temps de job",
+      "d": "2025-11-19",
+      "n": [
+        "Élise Lefrant",
+        "Clément Chaulet",
+        "Noé Périquet",
+        "Yoën Cousot",
+        "Jacques Etcheberry"
+      ]
+    },
+    {
+      "t": "Perdus ensemble - Je n'arrive pas à me projeter",
+      "d": "2025-11-12",
+      "n": [
+        "Retrouvez Marlène Legay",
+        "Marlène Legay",
+        "Benjamin Carrion",
+        "Yoën Cousot",
+        "Keven Akyurek"
+      ]
+    },
+    {
+      "t": "Perdus ensemble - Je suis accro à mon téléphone",
+      "d": "2025-11-05",
+      "n": [
+        "Retrouvez Laurène Le Gall",
+        "Laurène Le Gall",
+        "Clément Chaulet",
+        "Noé Périquet",
+        "Yoën Cousot"
+      ]
+    },
+    {
+      "t": "Perdus ensemble - Je suis au chômage depuis 1 an",
+      "d": "2025-10-29",
+      "n": [
+        "Klara Radic",
+        "Benjamin Carrion",
+        "Yoën Cousot"
+      ]
+    },
+    {
+      "t": "Perdus ensemble - Je n’ai pas de passion, c’est grave ?",
+      "d": "2025-10-22",
+      "n": [
+        "Maïté Tranzer",
+        "Noé Périquet",
+        "Yoën Cousot",
+        "Voiles Dehors"
+      ]
+    },
+    {
+      "t": "Perdus ensemble - Pourquoi j'ai peur de me réorienter",
+      "d": "2025-10-15",
+      "n": [
+        "Retrouvez Marlène Legay",
+        "Marlène Legay",
+        "Benjamin Carrion",
+        "Yoën Cousot",
+        "Voiles Dehors"
+      ]
+    },
+    {
+      "t": "Perdus ensemble - J'ai peur d'aller chez le psy",
+      "d": "2025-10-08",
+      "n": [
+        "Maïté Tranzer",
+        "Noé Périquet",
+        "Yoën Cousot",
+        "Voiles Dehors"
+      ]
+    },
+    {
+      "t": "Perdus ensemble - Je ne trouve pas d’alternance",
+      "d": "2025-10-01",
+      "n": [
+        "Retrouvez Jasmine Manet",
+        "Jasmine Manet",
+        "Noé Périquet",
+        "Yoën Cousot",
+        "Voiles Dehors"
+      ]
+    },
+    {
+      "t": "Perdus ensemble - Je ne comprends rien au travail",
+      "d": "2025-09-24",
+      "n": [
+        "Retrouvez Marlène Legay",
+        "Marlène Legay",
+        "Benjamin Carrion",
+        "Yoën Cousot",
+        "Voiles Dehors"
+      ]
+    }
+  ]
 }

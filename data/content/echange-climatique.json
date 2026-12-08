@@ -26,35 +26,60 @@
     "international"
   ],
   "addedAt": "2026-06-06",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
       "titre": "Réindustrialisation, transition énergétique : Où en est la France ? Avec Ludovic Leroy",
       "date": "2025-11-05",
+      "noms": [
+        "Emmanuel Macron",
+        "Ludovic Leroy"
+      ],
       "audio": "https://audio.ausha.co/M3zxYtgJDzQ7.mp3?t=1762326618",
       "duree": 3826
     },
     {
       "titre": "CLIMAT : COMMENT ENCOURAGER L'ACTION COLLECTIVE ? Avec Mélusine Boon-Falleur",
       "date": "2025-09-01",
+      "noms": [
+        "Green Deal",
+        "Mélusine Boon-Falleur",
+        "Sciences Po Paris",
+        "Échange Climatique"
+      ],
       "audio": "https://audio.ausha.co/AjO9zSra6GQK.mp3?t=1756753399",
       "duree": 2967
     },
     {
       "titre": "La voiture électrique est-elle bonne pour la planète ? Avec Cédric Philibert",
       "date": "2025-08-09",
+      "noms": [
+        "Cédric Philibert",
+        "Échange Climatique",
+        "Christophe Cuny",
+        "Quentin Laporte",
+        "Arthur de Lassus"
+      ],
       "audio": "https://audio.ausha.co/RW1GOhX3DNwl.mp3?t=1754742775",
       "duree": 3206
     },
     {
       "titre": "La crise de la biodiversité met-elle l'humanité en danger ?",
       "date": "2025-07-13",
+      "noms": [
+        "Tatiana Giraud",
+        "Échange Climatique"
+      ],
       "audio": "https://audio.ausha.co/3PaGAhvpa0D3.mp3?t=1752382519",
       "duree": 3121
     },
     {
       "titre": "Qui sont les climatosceptiques ? Avec Amélie Deloffre",
       "date": "2025-06-23",
+      "noms": [
+        "Amélie Deloffre",
+        "Parlons Climat"
+      ],
       "audio": "https://audio.ausha.co/kkxZLhQaOK7O.mp3?t=1750700188",
       "duree": 1967
     }
@@ -63,7 +88,7 @@
   "frequence_jours": 24,
   "avis_publics": {
     "epuise": true,
-    "releve": "2026-11-05",
+    "releve": "2026-12-08",
     "sources_tentees": [
       "apple:fr/mosthelpful",
       "apple:fr/mostrecent",
@@ -82,5 +107,435 @@
       "apple:mc/mosthelpful",
       "apple:mc/mostrecent"
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Réindustrialisation, transition énergétique : Où en est la France ? Avec Ludovic Leroy",
+      "d": "2025-11-05",
+      "n": [
+        "Ludovic Leroy",
+        "Emmanuel Macron"
+      ]
+    },
+    {
+      "t": "CLIMAT : COMMENT ENCOURAGER L'ACTION COLLECTIVE ? Avec Mélusine Boon-Falleur",
+      "d": "2025-09-01",
+      "n": [
+        "Mélusine Boon-Falleur",
+        "Green Deal",
+        "Sciences Po Paris",
+        "Échange Climatique"
+      ]
+    },
+    {
+      "t": "La voiture électrique est-elle bonne pour la planète ? Avec Cédric Philibert",
+      "d": "2025-08-09",
+      "n": [
+        "Cédric Philibert",
+        "Échange Climatique",
+        "Christophe Cuny",
+        "Quentin Laporte",
+        "Arthur de Lassus"
+      ]
+    },
+    {
+      "t": "La crise de la biodiversité met-elle l'humanité en danger ?",
+      "d": "2025-07-13",
+      "n": [
+        "Tatiana Giraud",
+        "Échange Climatique"
+      ]
+    },
+    {
+      "t": "Qui sont les climatosceptiques ? Avec Amélie Deloffre",
+      "d": "2025-06-23",
+      "n": [
+        "Amélie Deloffre",
+        "Parlons Climat"
+      ]
+    },
+    {
+      "t": "La technologie sauvera-t-elle la planète ? Avec François Jarrige",
+      "d": "2025-04-28",
+      "n": [
+        "François Jarrige",
+        "Échange Climatique"
+      ]
+    },
+    {
+      "t": "Antibiorésistance, la prochaine pandémie ? Avec Nalini Rama Rao",
+      "d": "2025-04-04",
+      "n": [
+        "Nalini Rama Rao",
+        "Alexander Fleming"
+      ]
+    },
+    {
+      "t": "Jusqu'où peut-on s'adapter au changement climatique ? Avec Juliette Nouel",
+      "d": "2025-03-10",
+      "n": [
+        "Juliette Nouel",
+        "Échange Climatique",
+        "Changement Climatique"
+      ]
+    },
+    {
+      "t": "Comment l'IA révolutionne la guerre? Avec Jean-Michel Valantin",
+      "d": "2025-02-14",
+      "n": [
+        "Jean-Michel Valantin",
+        "Jean-Michel Valentin",
+        "Nouveau Monde"
+      ]
+    },
+    {
+      "t": "Va-t-on manquer de ressources ? Avec Philippe Bihouix",
+      "d": "2025-01-31",
+      "n": [
+        "Philippe Bihouix",
+        "Échange Climatique"
+      ]
+    },
+    {
+      "t": "AMOC: Point de bascule imminent ? Avec Julie Deshayes",
+      "d": "2024-10-18",
+      "n": [
+        "Julie Deshayes",
+        "Échange Climatique"
+      ]
+    },
+    {
+      "t": "Les climats du passé. Avec Arnaud Lemaistre",
+      "d": "2024-10-06",
+      "n": [
+        "Arnaud Lemaistre",
+        "Arnaud Lemaître"
+      ]
+    },
+    {
+      "t": "Que faire des pires déchets nucléaires ? Avec Sébastien Farin",
+      "d": "2024-09-13",
+      "n": [
+        "Sébastien Farin",
+        "Echange Climatique"
+      ]
+    },
+    {
+      "t": "Tout comprendre sur la radioactivité. Avec Emmanuelle Galichet",
+      "d": "2024-07-17",
+      "n": [
+        "Emmanuelle Galichet",
+        "Enseignante-Chercheure de Physique Nucléaire"
+      ]
+    },
+    {
+      "t": "Le Pacte Vert Européen est-il en danger ? Avec Phuc-Vinh Nguyen",
+      "d": "2024-06-03",
+      "n": [
+        "Pacte Vert Européen",
+        "Phuc-Vinh Nguyen",
+        "Politique Agricole Commune",
+        "Albane Crespel",
+        "Antoine Trouche"
+      ]
+    },
+    {
+      "t": "L'intelligence artificielle : Pire que le changement climatique ? Avec Lê Nguyen Hoang",
+      "d": "2024-05-24",
+      "n": [
+        "Lê Nguyen Hoang",
+        "Échange Climatique"
+      ]
+    },
+    {
+      "t": "Nucléaire: Tout comprendre sur les SMR et les AMR. Avec Maxence Cordiez et Stéphane Sarrade",
+      "d": "2024-04-30",
+      "n": [
+        "Maxence Cordiez",
+        "Stéphane Sarrade",
+        "Directeur des Programmes Énergie",
+        "Échange Climatique"
+      ]
+    },
+    {
+      "t": "L'Histoire du nucléaire français. Avec Franck Carré",
+      "d": "2024-04-11",
+      "n": [
+        "Franck Carré",
+        "En France",
+        "Échange Climatique Infos"
+      ]
+    },
+    {
+      "t": "Le pic d'émission de CO2 est-il pour 2024 ? Avec Pierre Friedlingstein",
+      "d": "2024-03-13",
+      "n": [
+        "Pierre Friedlingstein",
+        "Global Carbon Project"
+      ]
+    },
+    {
+      "t": "Qu'attendre du prochain rapport du GIEC ? Avec Robert Vautard",
+      "d": "2024-02-16",
+      "n": [
+        "Robert Vautard",
+        "Alors Que",
+        "Valérie Masson-Delmotte"
+      ]
+    },
+    {
+      "t": "L'humain a-t-il toujours détruit son environnement ? Avec Laurent Testot",
+      "d": "2024-01-23",
+      "n": [
+        "Laurent Testot"
+      ]
+    },
+    {
+      "t": "Le Pas-de-Calais est-il condamné à être inondé? Avec Pascal Maugis",
+      "d": "2024-01-17",
+      "n": [
+        "Pascal Maugis",
+        "Laboratoire des Sciences du Climat"
+      ]
+    },
+    {
+      "t": "Quel sera l'impact d'El Niño en 2024 ? Avec Laurent Testot",
+      "d": "2024-01-07",
+      "n": [
+        "Laurent Testot",
+        "Jean-Michel Valantin"
+      ]
+    },
+    {
+      "t": "Métaux, le nouvel or noir ? Avec Emmanuel Hache",
+      "d": "2023-11-21",
+      "n": [
+        "Emmanuel Hache",
+        "Union Européenne"
+      ]
+    },
+    {
+      "t": "Réacteurs à Neutrons Rapides : Le futur du nucléaire ?",
+      "d": "2023-10-31",
+      "n": [
+        "Neutrons Rapides",
+        "Tristan Kamin Ingénieur"
+      ]
+    },
+    {
+      "t": "Faut-il faire peur pour sauver la planète ? Avec Oriane Sarrasin",
+      "d": "2023-10-15",
+      "n": [
+        "Oriane Sarrasin",
+        "Sandrine Rousseau"
+      ]
+    },
+    {
+      "t": "Hydrogène : Miracle ou mirage ? Avec Ludovic Leroy",
+      "d": "2023-09-19",
+      "n": [
+        "Ludovic Leroy",
+        "Institut Français du Pétrole",
+        "Énergies Nouvelles"
+      ]
+    },
+    {
+      "t": "Comment se passer de la voiture ? Avec Aurélien Bigo",
+      "d": "2023-08-16",
+      "n": [
+        "Aurélien Bigo",
+        "Tania Éditions",
+        "Magazine Hébergé"
+      ]
+    },
+    {
+      "t": "Comment la voiture est-elle devenue indispensable ? Avec Aurélien Bigo",
+      "d": "2023-08-08",
+      "n": [
+        "Aurélien Bigo",
+        "Échange Climatique",
+        "Tania Éditions"
+      ]
+    },
+    {
+      "t": "Qu'est-ce que l'agrivoltaïsme ? Avec Pauline Gény et Gabrielle Dufour",
+      "d": "2023-07-13",
+      "n": [
+        "Pauline Gény",
+        "Gabrielle Dufour",
+        "Pauline Gény Responsable du Programme",
+        "Énergies Renouvelables",
+        "Responsable Communication"
+      ]
+    },
+    {
+      "t": "Quel futur pour le nucléaire en France ? Avec Valérie Faudon",
+      "d": "2023-05-31",
+      "n": [
+        "Valérie Faudon",
+        "Echange Climatique"
+      ]
+    },
+    {
+      "t": "Comment stopper l'artificialisation des sols ? Avec Philippe Bihouix",
+      "d": "2023-05-04",
+      "n": [
+        "Philippe Bihouix",
+        "Zéro Artificialisation",
+        "Directeur Général",
+        "Ville Stationnaire",
+        "Echange Climatique"
+      ]
+    },
+    {
+      "t": "Quelle transition énergétique pour la France ? Ludo Torbey et Stef Lambert d'Osons Causer",
+      "d": "2023-03-28",
+      "n": [
+        "Ludo Torbey",
+        "Stef Lambert",
+        "Osons Causer",
+        "Ludovic Torbey",
+        "Stéphane Lambert"
+      ]
+    },
+    {
+      "t": "Comment lutter contre la pollution de l'air ? Avec Tony Renucci",
+      "d": "2023-03-04",
+      "n": [
+        "Tony Renucci"
+      ]
+    },
+    {
+      "t": "Capturer le carbone, la solution miracle ? Avec Florence Delprat-Jannaud",
+      "d": "2023-02-03",
+      "n": [
+        "Florence Delprat-Jannaud",
+        "Séquestration du Carbone",
+        "Institut Français du Pétrole",
+        "Énergies Nouvelles"
+      ]
+    },
+    {
+      "t": "Action climatique : Pourquoi ça patine ? Avec François Gemenne",
+      "d": "2023-01-04",
+      "n": [
+        "François Gemenne"
+      ]
+    },
+    {
+      "t": "Notre cerveau nous pousse-t-il à détruire la planète ? Avec Jean-Michel Hupé",
+      "d": "2022-12-07",
+      "n": [
+        "Jean-Michel Hupé",
+        "Sapiens de Yuval Noah Harari",
+        "Sébastien Bohler"
+      ]
+    },
+    {
+      "t": "Comment parler de climat au grand public ? Avec Valérie Masson-Delmotte",
+      "d": "2022-09-29",
+      "n": [
+        "Valérie Masson-Delmotte",
+        "Eunice Foote",
+        "Valérie Masson Delmotte"
+      ]
+    },
+    {
+      "t": "Été 2022: Quand les rapports du GIEC se réalisent. Avec Valérie Masson Delmotte",
+      "d": "2022-09-02",
+      "n": [
+        "Valérie Masson Delmotte"
+      ]
+    },
+    {
+      "t": "L'Union Européenne face à la crise énergétique. Avec Maxence Cordiez",
+      "d": "2022-08-26",
+      "n": [
+        "Union Européenne",
+        "Maxence Cordiez",
+        "Tana Éditions"
+      ]
+    },
+    {
+      "t": "Les défis de l'industrie française. Avec Anaïs Voy-Gillis",
+      "d": "2022-07-26",
+      "n": [
+        "Anaïs Voy-Gillis",
+        "Réindustrialiser la France",
+        "Anaïs Voy Gillis"
+      ]
+    },
+    {
+      "t": "Le France risque-t-elle le blackout cet hiver ? Avec Nicolas Goldberg",
+      "d": "2022-07-22",
+      "n": [
+        "Nicolas Goldberg",
+        "Colombus Consulting"
+      ]
+    },
+    {
+      "t": "Comment le greenwashing freine-t-il la transition écologique ? Avec Laure Teulières",
+      "d": "2022-06-10",
+      "n": [
+        "Laure Teulières"
+      ]
+    },
+    {
+      "t": "Modification de la météo : À quel prix ? Avec Marine De Guglielmo",
+      "d": "2022-05-15",
+      "n": [
+        "Marine De Guglielmo",
+        "C’est Marine de Guglielmo"
+      ]
+    },
+    {
+      "t": "Plongée au cœur du ministère de l'écologie. Avec Justine Reix",
+      "d": "2022-04-07",
+      "n": [
+        "Justine Reix",
+        "Robert Poujade"
+      ]
+    },
+    {
+      "t": "La géo-ingénierie est-elle salvatrice ou dangereuse ? Avec Sofia Kabbej",
+      "d": "2022-03-15",
+      "n": [
+        "Sofia Kabbej",
+        "Sofia Kabbel",
+        "Pôle Climat",
+        "Institut de Relations Internationales"
+      ]
+    },
+    {
+      "t": "Doit-on réellement se passer de plastique ? Avec Kako Naït Ali",
+      "d": "2022-03-02",
+      "n": [
+        "Kako Naït Ali",
+        "Blog de Kako"
+      ]
+    },
+    {
+      "t": "Mieux comprendre la crise énergétique. Avec Alicia Bassière",
+      "d": "2022-02-20",
+      "n": [
+        "Alicia Bassière"
+      ]
+    },
+    {
+      "t": "Est-ce raisonnable de faire encore des enfants ? Avec Emmanuel Pont",
+      "d": "2022-02-08",
+      "n": [
+        "Emmanuel Pont"
+      ]
+    },
+    {
+      "t": "Les enjeux de la transition énergétique. Avec Greg De Temmerman",
+      "d": "2022-01-15",
+      "n": [
+        "Greg De Temmerman",
+        "Greg de Temmerman",
+        "Greg de Termmerman"
+      ]
+    }
+  ]
 }

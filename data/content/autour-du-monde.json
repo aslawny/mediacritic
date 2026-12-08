@@ -27,35 +27,71 @@
     "societe"
   ],
   "addedAt": "2026-05-20",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
       "titre": "Japon - La forêt des suicides",
       "date": "2025-01-26",
+      "noms": [
+        "Autour du Monde",
+        "Studio Biloba",
+        "Cindy Féroc",
+        "Science Infuse",
+        "Arsène Lupin Hébergé"
+      ],
       "audio": "https://sphinx.acast.com/p/acast/s/autour-du-monde/e/62618f89e8e03a00139f080f/media.mp3",
       "duree": 459
     },
     {
       "titre": "Italie - Pourquoi la Tour de Pise est-elle penchée ?",
       "date": "2025-01-13",
+      "noms": [
+        "Tour de Pise",
+        "Autour du Monde",
+        "Studio Biloba",
+        "Cindy Féroc",
+        "Science Infuse",
+        "Arsène Lupin Hébergé"
+      ],
       "audio": "https://sphinx.acast.com/p/acast/s/autour-du-monde/e/6267e08dcff25300138eb21d/media.mp3",
       "duree": 387
     },
     {
       "titre": "Portugal - La chapelle des os d'Évora",
       "date": "2022-08-22",
+      "noms": [
+        "Autour du Monde",
+        "Studio Biloba",
+        "Cindy Féroc",
+        "Meilleur Résumé",
+        "Science Infuse Hébergé"
+      ],
       "audio": "https://sphinx.acast.com/p/acast/s/autour-du-monde/e/6303528dd1b48d00146bcecb/media.mp3",
       "duree": 275
     },
     {
       "titre": "Pays basque - L'île des Faisans coupe la poire en deux",
       "date": "2022-07-09",
+      "noms": [
+        "Autour du Monde",
+        "Studio Biloba",
+        "Cindy Féroc",
+        "Science Infuse",
+        "Arsène Lupin Hébergé"
+      ],
       "audio": "https://sphinx.acast.com/p/acast/s/autour-du-monde/e/62c86d84f93e7c0012eaeaba/media.mp3",
       "duree": 453
     },
     {
       "titre": "Océan Atlantique - Le triangle des Bermudes, danger de mort ?",
       "date": "2022-06-10",
+      "noms": [
+        "Autour du Monde",
+        "Studio Biloba",
+        "Cindy Féroc",
+        "Science Infuse",
+        "Arsène Lupin Hébergé"
+      ],
       "audio": "https://sphinx.acast.com/p/acast/s/autour-du-monde/e/62a3155c7f8b1d0014516324/media.mp3",
       "duree": 351
     }
@@ -81,5 +117,52 @@
         "texte": "J adore ses podcasts ! Pouvez-vous en faire d autres????merci"
       }
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Italie - Pourquoi la Tour de Pise est-elle penchée ?",
+      "d": "2025-01-13",
+      "n": [
+        "Tour de Pise"
+      ]
+    },
+    {
+      "t": "Portugal - La chapelle des os d'Évora",
+      "d": "2022-08-22",
+      "n": [
+        "Meilleur Résumé",
+        "Science Infuse Hébergé"
+      ]
+    },
+    {
+      "t": "Pays basque - L'île des Faisans coupe la poire en deux",
+      "d": "2022-07-09",
+      "n": [
+        "L'île des Faisans"
+      ]
+    },
+    {
+      "t": "Océan Atlantique - Le triangle des Bermudes, danger de mort ?",
+      "d": "2022-06-10",
+      "n": [
+        "Océan Atlantique"
+      ]
+    },
+    {
+      "t": "Espagne - La mosquée-cathédrale de Cordoue",
+      "d": "2022-05-06",
+      "n": [
+        "Omeyyades de Cordoue"
+      ]
+    },
+    {
+      "t": "Brésil - La statue du Cristo Redentor",
+      "d": "2022-04-15",
+      "n": [
+        "Cristo Redentor",
+        "Rio de Janeiro",
+        "Christ Rédempteur"
+      ]
+    }
+  ]
 }

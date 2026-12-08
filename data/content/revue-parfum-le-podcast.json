@@ -25,17 +25,27 @@
     "lifestyle"
   ],
   "addedAt": "2026-09-08",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
       "titre": "Versailles, la cour parfumée : de l'Orangerie de Louis XIV au parfum de Marie-Antoinette",
       "date": "2026-11-04",
+      "noms": [
+        "Nicolas Fouquet",
+        "Puis Louis",
+        "Revue Parfum"
+      ],
       "audio": "https://audio.ausha.co/XEzXVIVdDJJ5.mp3?t=1793832487",
       "duree": 664
     },
     {
       "titre": "De la peste à la Renaissance : le parfum, de remède à objet de désir",
       "date": "2026-10-19",
+      "noms": [
+        "Moyen Âge",
+        "Puis Catherine de Médicis",
+        "Jusqu'à Grasse"
+      ],
       "audio": "https://audio.ausha.co/vAE8McYDaLGP.mp3?t=1792444700",
       "duree": 469
     },
@@ -48,12 +58,20 @@
     {
       "titre": "Grèce et Rome : quand le parfum est descendu sur la peau des hommes",
       "date": "2026-09-26",
+      "noms": [
+        "Alexandre le Grand",
+        "Jusqu'aux Amours"
+      ],
       "audio": "https://audio.ausha.co/KXQ14u7g7j91.mp3?t=1790626663",
       "duree": 583
     },
     {
       "titre": "Pourquoi dit-on un parfum ? L'histoire cachée derrière le mot que vous dites tous les jours",
       "date": "2026-09-06",
+      "noms": [
+        "Sandrine Videault",
+        "Edmond Roudnitska"
+      ],
       "audio": "https://audio.ausha.co/7wNrxtV9AdVP.mp3?t=1790626661",
       "duree": 561
     }
@@ -81,5 +99,42 @@
       "apple:mc/mostrecent"
     ]
   },
-  "frequence_jours": 15
+  "frequence_jours": 15,
+  "passages": [
+    {
+      "t": "Versailles, la cour parfumée : de l'Orangerie de Louis XIV au parfum de Marie-Antoinette",
+      "d": "2026-11-04",
+      "n": [
+        "Orangerie de Louis",
+        "Nicolas Fouquet",
+        "Puis Louis",
+        "Revue Parfum"
+      ]
+    },
+    {
+      "t": "De la peste à la Renaissance : le parfum, de remède à objet de désir",
+      "d": "2026-10-19",
+      "n": [
+        "Moyen Âge",
+        "Puis Catherine de Médicis",
+        "Jusqu'à Grasse"
+      ]
+    },
+    {
+      "t": "Grèce et Rome : quand le parfum est descendu sur la peau des hommes",
+      "d": "2026-09-26",
+      "n": [
+        "Alexandre le Grand",
+        "Jusqu'aux Amours"
+      ]
+    },
+    {
+      "t": "Pourquoi dit-on un parfum ? L'histoire cachée derrière le mot que vous dites tous les jours",
+      "d": "2026-09-06",
+      "n": [
+        "Sandrine Videault",
+        "Edmond Roudnitska"
+      ]
+    }
+  ]
 }

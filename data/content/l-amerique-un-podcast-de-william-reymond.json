@@ -27,11 +27,14 @@
     "societe"
   ],
   "addedAt": "2026-05-31",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
       "titre": "L'Amérique de... Cédric Faiche",
       "date": "2020-12-28",
+      "noms": [
+        "Cédric Faiche"
+      ],
       "audio": "https://www.buzzsprout.com/1576090/episodes/7042330-l-amerique-de-cedric-faiche.mp3",
       "duree": 3269
     },
@@ -64,5 +67,14 @@
       "apple:mc/mosthelpful",
       "apple:mc/mostrecent"
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "L'Amérique de... Cédric Faiche",
+      "d": "2020-12-28",
+      "n": [
+        "Cédric Faiche"
+      ]
+    }
+  ]
 }

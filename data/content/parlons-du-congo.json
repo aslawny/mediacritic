@@ -26,23 +26,40 @@
     "international"
   ],
   "addedAt": "2026-05-23",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
       "titre": "Episode 8 - Ecologie en guerre : au delà des parcs naturels",
       "date": "2026-09-16",
+      "noms": [
+        "Olivier Van Bremen",
+        "Guillaume Blanc",
+        "Mathieu Guérin",
+        "Grégory Quenet",
+        "Marc Laffite",
+        "Dessin de Couverture",
+        "Tresor Ikulu"
+      ],
       "audio": "https://api.spreaker.com/download/episode/75049623/episode_8_pdc_v2.mp3",
       "duree": 1453
     },
     {
       "titre": "Episode 7- La Paix Impossible ?",
       "date": "2026-03-11",
+      "noms": [
+        "Président Trump",
+        "Aymar Nyenyezi Bisoka",
+        "Koen Vlassenroot"
+      ],
       "audio": "https://api.spreaker.com/download/episode/70555226/episode_07.mp3",
       "duree": 1735
     },
     {
       "titre": "Episode 6- Prendre Les Armes : Les Groupes Armés en RDC",
       "date": "2026-01-14",
+      "noms": [
+        "République Démocratique du Congo"
+      ],
       "audio": "https://api.spreaker.com/download/episode/69394202/episode_06_wav_final.mp3",
       "duree": 1759
     },
@@ -55,6 +72,16 @@
     {
       "titre": "Episode 4- Colonie Multinationale : Capitalisme et Violence au Congo",
       "date": "2025-09-24",
+      "noms": [
+        "L’histoire du Congo",
+        "Isidore Ndaywel",
+        "Bogumil Koss Jewsiewicki",
+        "Histoire du Congo",
+        "Fabrien Lebrun",
+        "Barbarie Numérique",
+        "François-Xavier Fauvelle",
+        "Fantômes du Roi Léopold"
+      ],
       "audio": "https://api.spreaker.com/download/episode/67848846/episode_4_final.mp3",
       "duree": 1862
     }
@@ -82,5 +109,76 @@
       "apple:mc/mosthelpful",
       "apple:mc/mostrecent"
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Episode 8 - Ecologie en guerre : au delà des parcs naturels",
+      "d": "2026-09-16",
+      "n": [
+        "Olivier Van Bremen",
+        "Guillaume Blanc",
+        "Mathieu Guérin",
+        "Grégory Quenet",
+        "Marc Laffite"
+      ]
+    },
+    {
+      "t": "Episode 7- La Paix Impossible ?",
+      "d": "2026-03-11",
+      "n": [
+        "Paix Impossible",
+        "Président Trump",
+        "Aymar Nyenyezi Bisoka",
+        "Koen Vlassenroot"
+      ]
+    },
+    {
+      "t": "Episode 6- Prendre Les Armes : Les Groupes Armés en RDC",
+      "d": "2026-01-14",
+      "n": [
+        "Prendre Les Armes",
+        "Groupes Armés",
+        "République Démocratique du Congo"
+      ]
+    },
+    {
+      "t": "Episode 5- Minerais Congolais : une Exploitation Meurtrière",
+      "d": "2025-11-12",
+      "n": [
+        "Minerais Congolais",
+        "Exploitation Meurtrière"
+      ]
+    },
+    {
+      "t": "Episode 4- Colonie Multinationale : Capitalisme et Violence au Congo",
+      "d": "2025-09-24",
+      "n": [
+        "Colonie Multinationale",
+        "L’histoire du Congo",
+        "Isidore Ndaywel",
+        "Bogumil Koss Jewsiewicki",
+        "Histoire du Congo"
+      ]
+    },
+    {
+      "t": "Episode 3- Congolais et Rwandais : L'origine d'une Frontière Sanglante",
+      "d": "2025-09-03",
+      "n": [
+        "Frontière Sanglante",
+        "Isidore Ndaywel",
+        "Histoire du Congo",
+        "Mathys Fractured Pasts",
+        "Lake Kivu’s"
+      ]
+    },
+    {
+      "t": "Bande-annonce Parlons du Congo",
+      "d": "2025-04-13",
+      "n": [
+        "Bande-annonce Parlons du Congo",
+        "Parlons du Congo",
+        "Est du Congo"
+      ]
+    }
+  ]
 }

@@ -14,8 +14,8 @@
     "apple": {
       "url": "https://podcasts.apple.com/fr/podcast/ally-et-le-royaume-des-myst%C3%A8res/id6829070127?uo=2",
       "trackId": 6829070127,
-      "rating": 4.5,
-      "ratingCount": 13,
+      "rating": 4.6,
+      "ratingCount": 14,
       "episodeCount": null
     }
   },
@@ -25,11 +25,14 @@
     "education"
   ],
   "addedAt": "2026-11-02",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
       "titre": "Épisode 1 : L'âge de raison",
       "date": "2026-10-30",
+      "noms": [
+        "Royaume des Mystères"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/e9c6444c-9a6e-4c21-8fc5-776cb797e5d0.mp3?_=1793391701",
       "duree": 488
     }
@@ -56,5 +59,14 @@
       "apple:mc/mosthelpful",
       "apple:mc/mostrecent"
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Épisode 1 : L'âge de raison",
+      "d": "2026-10-30",
+      "n": [
+        "Royaume des Mystères"
+      ]
+    }
+  ]
 }

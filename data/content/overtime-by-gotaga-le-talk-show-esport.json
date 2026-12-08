@@ -27,17 +27,24 @@
     "numerique"
   ],
   "addedAt": "2026-07-27",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
       "titre": "S1E6 - On fait le point sur 2026 entre CEO GentleMates",
       "date": "2026-11-18",
+      "noms": [
+        "Gentle Mates"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/6758468c6d1777b368376da9/e/6afda7cfb0bd188b8c2cccc9/media.mp3",
       "duree": 4698
     },
     {
       "titre": "S1E5 - On fait le point sur 2025 entre CEO GentleMates",
       "date": "2025-09-12",
+      "noms": [
+        "Gentle Mates",
+        "Worlds Fortnite"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/6758468c6d1777b368376da9/e/68c4447086eb67a6f61ada54/media.mp3",
       "duree": 8101
     },
@@ -50,12 +57,19 @@
     {
       "titre": "S1E3 - Il a gagné 6 Millions d’€ avec l’Esport",
       "date": "2025-03-04",
+      "noms": [
+        "Laure Valée",
+        "Karmine Corp"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/6758468c6d1777b368376da9/e/67c73aee3384591a385889fb/media.mp3",
       "duree": 8978
     },
     {
       "titre": "S1E2 - CEO's de structures Esport, quel est le mode d'emploi ?",
       "date": "2025-01-14",
+      "noms": [
+        "Arthur Perticoz"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/6758468c6d1777b368376da9/e/6786845d3ceecdbe85d4a304/media.mp3",
       "duree": 7088
     }
@@ -83,5 +97,45 @@
       "apple:mc/mosthelpful",
       "apple:mc/mostrecent"
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "S1E6 - On fait le point sur 2026 entre CEO GentleMates",
+      "d": "2026-11-18",
+      "n": [
+        "Gentle Mates"
+      ]
+    },
+    {
+      "t": "S1E5 - On fait le point sur 2025 entre CEO GentleMates",
+      "d": "2025-09-12",
+      "n": [
+        "Gentle Mates",
+        "Worlds Fortnite"
+      ]
+    },
+    {
+      "t": "S1E3 - Il a gagné 6 Millions d’€ avec l’Esport",
+      "d": "2025-03-04",
+      "n": [
+        "Laure Valée",
+        "Karmine Corp"
+      ]
+    },
+    {
+      "t": "S1E2 - CEO's de structures Esport, quel est le mode d'emploi ?",
+      "d": "2025-01-14",
+      "n": [
+        "Arthur Perticoz"
+      ]
+    },
+    {
+      "t": "S1E1 - Est-ce qu'un Leak peut ruiner un projet Esportif ?",
+      "d": "2024-12-11",
+      "n": [
+        "Paul Arrivé",
+        "Rocket League"
+      ]
+    }
+  ]
 }

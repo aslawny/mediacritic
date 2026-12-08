@@ -26,35 +26,82 @@
     "gastronomie",
     "cuisine"
   ],
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
       "titre": "Friedmann & Versace : “Le mobilier, c'est comme les mots d'une phrase : il raconte notre histoire.” | Interior",
       "date": "2025-10-08",
+      "noms": [
+        "Max Flageollet",
+        "Virginie Friedmann",
+        "Delphine Versace",
+        "Paris Society",
+        "Mory Sacko",
+        "Georges Perec",
+        "Sheena Patel",
+        "Yves Saint Laurent At"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/6787afd56a8940b081e4f3e7/e/68d14b5125240725f75b2dee/media.mp3",
       "duree": 2481
     },
     {
       "titre": "Pierre Gagnaire : “Un restaurant, ça vit, ça se détruit, ça s'abîme.” | Gastronomie, Architecture d’intérieur,",
       "date": "2025-09-10",
+      "noms": [
+        "Max Flageollet",
+        "Pierre Gagnaire",
+        "Mark Rothko",
+        "Adel Abdessemed",
+        "Marcelo Joulia",
+        "François Bauchet",
+        "Anne Dufourmantelle",
+        "Blind Date"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/6787afd56a8940b081e4f3e7/e/68adcbc219edea8a0a087540/media.mp3",
       "duree": 2097
     },
     {
       "titre": "Replay · Sarah Poniatowski : “Moi je fais des lieux pour rassembler les gens.” | Maison Sarah Lavoine, Hospita",
       "date": "2025-08-13",
+      "noms": [
+        "Max Flageollet",
+        "Sarah Poniatowski",
+        "Maison Sarah Lavoine",
+        "Editions Philippe",
+        "Couleurs Sarah",
+        "Philippe Toussaint",
+        "Anne Debonne",
+        "Equipe de Prévention du Risque Infectieux"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/6787afd56a8940b081e4f3e7/e/68624f5a653df36e7be2952d/media.mp3",
       "duree": 1573
     },
     {
       "titre": "Bande-annonce \"Sofa, À la poursuite du Togo\"",
       "date": "2025-07-24",
+      "noms": [
+        "Ligne Roset",
+        "Michel Ducaroy",
+        "Aurélie Sfez",
+        "Charles de Cillia",
+        "Poursuite du Togo"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/6787afd56a8940b081e4f3e7/e/68824b092a38d6f5cb52c757/media.mp3",
       "duree": 115
     },
     {
       "titre": "Tristan Auer : “L’objet réussi, c'est celui qui a un vrai usage et dont on ne se séparera jamais.” | Design d’",
       "date": "2025-07-16",
+      "noms": [
+        "Max Flageollet",
+        "Tristan Auer",
+        "Bains Douches",
+        "Carlo Mollino",
+        "Andrée Putman",
+        "Christian Liaigre",
+        "Philippe Starck",
+        "Paolo Sorrentino"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/6787afd56a8940b081e4f3e7/e/686ba06791efcd9815eab7b8/media.mp3",
       "duree": 2319
     }
@@ -63,7 +110,7 @@
   "frequence_jours": 27,
   "avis_publics": {
     "epuise": true,
-    "releve": "2026-11-05",
+    "releve": "2026-12-08",
     "sources_tentees": [
       "apple:fr/mosthelpful",
       "apple:fr/mostrecent",
@@ -82,5 +129,150 @@
       "apple:mc/mosthelpful",
       "apple:mc/mostrecent"
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Friedmann & Versace : “Le mobilier, c'est comme les mots d'une phrase : il raconte notre histoire.” | Interior",
+      "d": "2025-10-08",
+      "n": [
+        "Virginie Friedmann",
+        "Delphine Versace",
+        "Paris Society",
+        "Mory Sacko",
+        "Georges Perec"
+      ]
+    },
+    {
+      "t": "Pierre Gagnaire : “Un restaurant, ça vit, ça se détruit, ça s'abîme.” | Gastronomie, Architecture d’intérieur,",
+      "d": "2025-09-10",
+      "n": [
+        "Pierre Gagnaire",
+        "Mark Rothko",
+        "Adel Abdessemed",
+        "Marcelo Joulia",
+        "François Bauchet"
+      ]
+    },
+    {
+      "t": "Replay · Sarah Poniatowski : “Moi je fais des lieux pour rassembler les gens.” | Maison Sarah Lavoine, Hospita",
+      "d": "2025-08-13",
+      "n": [
+        "Sarah Poniatowski",
+        "Maison Sarah Lavoine",
+        "Editions Philippe",
+        "Couleurs Sarah",
+        "Philippe Toussaint"
+      ]
+    },
+    {
+      "t": "Bande-annonce \"Sofa, À la poursuite du Togo\"",
+      "d": "2025-07-24",
+      "n": [
+        "Ligne Roset",
+        "Michel Ducaroy",
+        "Aurélie Sfez",
+        "Charles de Cillia",
+        "Poursuite du Togo"
+      ]
+    },
+    {
+      "t": "Tristan Auer : “L’objet réussi, c'est celui qui a un vrai usage et dont on ne se séparera jamais.” | Design d’",
+      "d": "2025-07-16",
+      "n": [
+        "Tristan Auer",
+        "Bains Douches",
+        "Carlo Mollino",
+        "Andrée Putman",
+        "Christian Liaigre"
+      ]
+    },
+    {
+      "t": "Patrick Jouin : “Chaque architecte met un brin d’ADN dans les lieux qu’il transforme.” | Rénovation hôtelière,",
+      "d": "2025-06-25",
+      "n": [
+        "Patrick Jouin",
+        "Jouin Manku",
+        "Plaza Athénée",
+        "Grand Paris",
+        "Air France de Roissy"
+      ]
+    },
+    {
+      "t": "Chloé Nègre : “Pourquoi toujours refaire une énième chaise ou un énième canapé ?” | Mobilier, Interior Design,",
+      "d": "2025-05-21",
+      "n": [
+        "Chloé Nègre",
+        "Interior Design",
+        "Studio Chloé Nègre",
+        "India Mahdavi",
+        "Téo Cabanel"
+      ]
+    },
+    {
+      "t": "Ramy Fischler : “Le design est un élément clé, pivot du changement.” | RF Studio, Designer, RSE",
+      "d": "2025-04-23",
+      "n": [
+        "Ramy Fischler",
+        "Marcel Breuer",
+        "Brady Corbet",
+        "Johanna Couvreur",
+        "Stéphanie Roland-Gosselin"
+      ]
+    },
+    {
+      "t": "Sarah Poniatowski : “Moi je fais des lieux pour rassembler les gens.” | Maison Sarah Lavoine, Hospitality",
+      "d": "2025-03-26",
+      "n": [
+        "Sarah Poniatowski",
+        "Maison Sarah Lavoine",
+        "Editions Philippe",
+        "Couleurs Sarah",
+        "Philippe Toussaint"
+      ]
+    },
+    {
+      "t": "Solenne Ojea-Devys : “On va tous devoir transitionner vers un tourisme un peu différent.” | Okko Hotels, RSE",
+      "d": "2025-02-26",
+      "n": [
+        "Solenne Ojea-Devys",
+        "Okko Hotels",
+        "Joris-Karl Huysmans",
+        "Jean-Marc Jancovici",
+        "Ligne Roset Contract"
+      ]
+    },
+    {
+      "t": "Daphné Desjeux : “Il faut absolument remettre de la vie normale dans les hôtels de luxe.” | Tourisme durable, ",
+      "d": "2025-01-29",
+      "n": [
+        "Daphné Desjeux",
+        "Gaston Bachelard",
+        "Club de Rome",
+        "Rapport Meadows",
+        "Universe Books"
+      ]
+    },
+    {
+      "t": "Jean-Philippe Nuel : \"Les projets tu les crées, tu les fais grandir et après ils ne t’appartiennent plus du to",
+      "d": "2025-01-29",
+      "n": [
+        "Jean-Philippe Nuel",
+        "Grand Hôtel-Dieu",
+        "Georges Perec",
+        "Éditions Galilée",
+        "Éditions de Minuit"
+      ]
+    },
+    {
+      "t": "Bande-annonce",
+      "d": "2025-01-28",
+      "n": [
+        "L’hôtel Morgans",
+        "Andrée Putman",
+        "Marqués de Riscal",
+        "Frank Gehry",
+        "Too Hôtel"
+      ]
+    }
+  ]
 }

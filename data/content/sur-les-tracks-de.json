@@ -25,29 +25,47 @@
     "culture"
   ],
   "addedAt": "2026-07-30",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
       "titre": "Rita Mitsouko",
       "date": "2026-10-30",
+      "noms": [
+        "Rita Mitsouko",
+        "Marcia Baïla",
+        "David Bowie",
+        "Nina Hagen",
+        "Oum Kalthoum",
+        "Blonde Redhead"
+      ],
       "audio": "https://track.podcastics.com/9346/437264.mp3",
       "duree": 3879
     },
     {
       "titre": "Stevie Wonder",
       "date": "2026-09-25",
+      "noms": [
+        "Stevie Wonder"
+      ],
       "audio": "https://track.podcastics.com/9346/433550.mp3",
       "duree": 3698
     },
     {
       "titre": "Amy Winehouse",
       "date": "2026-08-21",
+      "noms": [
+        "Amy Winehouse"
+      ],
       "audio": "https://track.podcastics.com/9346/429743.mp3",
       "duree": 3889
     },
     {
       "titre": "Brian Wilson",
       "date": "2026-07-29",
+      "noms": [
+        "Beach Boys",
+        "Brian Wilson"
+      ],
       "audio": "https://track.podcastics.com/9346/428310.mp3",
       "duree": 3697
     }
@@ -79,5 +97,41 @@
         "texte": "Bien plus enrichissant qu’une playlist IA…Merci pour les découvertes et les redécouvertes !"
       }
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Rita Mitsouko",
+      "d": "2026-10-30",
+      "n": [
+        "Rita Mitsouko",
+        "Marcia Baïla",
+        "David Bowie",
+        "Nina Hagen",
+        "Oum Kalthoum",
+        "Blonde Redhead"
+      ]
+    },
+    {
+      "t": "Stevie Wonder",
+      "d": "2026-09-25",
+      "n": [
+        "Stevie Wonder"
+      ]
+    },
+    {
+      "t": "Amy Winehouse",
+      "d": "2026-08-21",
+      "n": [
+        "Amy Winehouse"
+      ]
+    },
+    {
+      "t": "Brian Wilson",
+      "d": "2026-07-29",
+      "n": [
+        "Brian Wilson",
+        "Beach Boys"
+      ]
+    }
+  ]
 }

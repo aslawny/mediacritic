@@ -27,8 +27,14 @@
     "societe"
   ],
   "addedAt": "2026-05-16",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
+    {
+      "titre": "Marc et le faux photographe de mode",
+      "date": "2026-11-28",
+      "audio": "https://audio.ausha.co/XZ9W1t43VmDa.mp3?t=1795016976",
+      "duree": 752
+    },
     {
       "titre": "Thomas et la bande de voleurs de cartes anciennes",
       "date": "2025-11-15",
@@ -52,15 +58,9 @@
       "date": "2025-08-16",
       "audio": "https://audio.ausha.co/w0LODf4g0W7e.mp3?t=1754395643",
       "duree": 752
-    },
-    {
-      "titre": "Olivier et l'antiquaire malhonnête",
-      "date": "2025-07-19",
-      "audio": "https://audio.ausha.co/01ArLh2mxgKW.mp3?t=1750934564",
-      "duree": 739
     }
   ],
-  "derniere_activite": "2025-11-15",
+  "derniere_activite": "2026-11-28",
   "frequence_jours": 28,
   "avis_publics": {
     "epuise": true,
@@ -83,5 +83,40 @@
       "apple:mc/mosthelpful",
       "apple:mc/mostrecent"
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Romain face à une séquestration",
+      "d": "2023-09-16",
+      "n": [
+        "Henri Verneuil"
+      ]
+    },
+    {
+      "t": "Valérie face aux familles des victimes du 13 novembre",
+      "d": "2023-06-09",
+      "n": [
+        "Zone de Défense",
+        "Sécurité de Paris",
+        "Novembre de Cédric Jimenez",
+        "Chi-Fou-Mi Productions",
+        "Reportage de France",
+        "François Hollande"
+      ]
+    },
+    {
+      "t": "Jean-Yves face au duo masqué",
+      "d": "2023-05-26",
+      "n": [
+        "Groupe de Répression du Banditisme de Seine-Saint-Denis",
+        "Quentin Tarantino",
+        "Jersey Films",
+        "Band Apart",
+        "Fantomas de André Hunebelle",
+        "Voyou de Georges Lautner",
+        "Cerito Films",
+        "Gaumont International"
+      ]
+    }
+  ]
 }

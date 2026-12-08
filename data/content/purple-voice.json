@@ -26,35 +26,57 @@
     "numerique"
   ],
   "addedAt": "2026-07-12",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
       "titre": "Saison 2, Épisode 6 : Les fondamentaux de la prévention",
       "date": "2026-07-23",
+      "noms": [
+        "Accès Initial"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/68065b0838088415692025d0/e/6a6135925092e5d571d3e49f/media.mp3",
       "duree": 1549
     },
     {
       "titre": "Saison 2, Épisode 4 : Secrets Leaks - GitGuardian",
       "date": "2026-07-16",
+      "noms": [
+        "Guillaume Valadon"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/68065b0838088415692025d0/e/6a5680da039f51de131cc402/media.mp3",
       "duree": 4138
     },
     {
       "titre": "Saison 2, Épisode 5 : Initial Access Défensif #1",
       "date": "2026-07-09",
+      "noms": [
+        "Purple Voice",
+        "Mathilde Gay",
+        "Business Email Compromise"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/68065b0838088415692025d0/e/6a4eee2f1c8f5a97d88bcde3/media.mp3",
       "duree": 2824
     },
     {
       "titre": "Saison 2, Épisode 3 : Initial Access Offensif #2 - Synacktiv",
       "date": "2026-07-03",
+      "noms": [
+        "Purple Voice",
+        "Paul Barbe",
+        "Red Teamer",
+        "Red Team"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/68065b0838088415692025d0/e/6a46c3490069388b7ad5fa40/media.mp3",
       "duree": 4518
     },
     {
       "titre": "Saison 2, Épisode 2 : Initial Access Offensif #1 - Synacktiv",
       "date": "2026-06-18",
+      "noms": [
+        "Purple Voice",
+        "Initial Access",
+        "Red Teams"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/68065b0838088415692025d0/e/6a33357f0eff831521a2df8a/media.mp3",
       "duree": 6416
     }
@@ -86,5 +108,156 @@
         "texte": "Les interviews et les sujets sont intéressants mais sur les épisodes récents on a l’impression que c’est une IA avec vos voix qui parle à votre place (ou alors vous lisez un texte généré par IA). L’intonation plus naturelle (comme dans les interviews) reste à privilégier"
       }
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Saison 2, Épisode 6 : Les fondamentaux de la prévention",
+      "d": "2026-07-23",
+      "n": [
+        "Accès Initial"
+      ]
+    },
+    {
+      "t": "Saison 2, Épisode 4 : Secrets Leaks - GitGuardian",
+      "d": "2026-07-16",
+      "n": [
+        "Secrets Leaks",
+        "Guillaume Valadon"
+      ]
+    },
+    {
+      "t": "Saison 2, Épisode 5 : Initial Access Défensif #1",
+      "d": "2026-07-09",
+      "n": [
+        "Initial Access Défensif",
+        "Purple Voice",
+        "Mathilde Gay",
+        "Business Email Compromise"
+      ]
+    },
+    {
+      "t": "Saison 2, Épisode 3 : Initial Access Offensif #2 - Synacktiv",
+      "d": "2026-07-03",
+      "n": [
+        "Initial Access Offensif",
+        "Purple Voice",
+        "Paul Barbe",
+        "Red Teamer",
+        "Red Team"
+      ]
+    },
+    {
+      "t": "Saison 2, Épisode 2 : Initial Access Offensif #1 - Synacktiv",
+      "d": "2026-06-18",
+      "n": [
+        "Initial Access Offensif",
+        "Purple Voice",
+        "Initial Access",
+        "Red Teams"
+      ]
+    },
+    {
+      "t": "Saison 2 — L’accès initial : là où tout commence - Concept",
+      "d": "2026-06-11",
+      "n": [
+        "Purple Voice"
+      ]
+    },
+    {
+      "t": "Épisode hors-série — Scattered Spider / Lapsus / ShinyHunters - Défense",
+      "d": "2025-11-17",
+      "n": [
+        "Scattered Spider",
+        "Purple Voice"
+      ]
+    },
+    {
+      "t": "Épisode hors-série — Scattered Spider / Lapsus / ShinyHunters",
+      "d": "2025-10-28",
+      "n": [
+        "Scattered Spider",
+        "Purple Voice",
+        "Dark Web"
+      ]
+    },
+    {
+      "t": "Vols d'identifiants - Episode 4 : Détection",
+      "d": "2025-08-05",
+      "n": [
+        "Vincent Étienne"
+      ]
+    },
+    {
+      "t": "Vols d'identifiants - Episode 3 : Prévention",
+      "d": "2025-07-29",
+      "n": [
+        "Vincent Étienne",
+        "Purple Team",
+        "Active Directory"
+      ]
+    },
+    {
+      "t": "Vol d'identifiants - Episode 2 : Offensif",
+      "d": "2025-07-22",
+      "n": [
+        "Quentin Lataud",
+        "Red Teamer",
+        "Red Team"
+      ]
+    },
+    {
+      "t": "Vols d'identifiants - Episode 1 : Concept",
+      "d": "2025-07-15",
+      "n": [
+        "Active Directory"
+      ]
+    },
+    {
+      "t": "Élévation de privilèges - Episode 3 : Défense",
+      "d": "2025-07-08",
+      "n": [
+        "Gil Noirot",
+        "Jordan Théodore"
+      ]
+    },
+    {
+      "t": "Élévation de privilèges - Episode 2 : Offensif",
+      "d": "2025-07-01",
+      "n": [
+        "Red Teamer Yann Gascuel"
+      ]
+    },
+    {
+      "t": "Élévation de privilèges - Episode 1 - Concept",
+      "d": "2025-06-24",
+      "n": [
+        "Victor Rocheron",
+        "Nabil Diab",
+        "Raphaël Ellouz"
+      ]
+    },
+    {
+      "t": "Mouvements latéraux - Episode 2 : Offensif",
+      "d": "2025-06-02",
+      "n": [
+        "Red Team Yann Ferrere"
+      ]
+    },
+    {
+      "t": "Mouvements latéraux - Episode 1 : Concept",
+      "d": "2025-05-27",
+      "n": [
+        "Victor Rocheron",
+        "Nabil Diab",
+        "Raphaël Ellouz"
+      ]
+    },
+    {
+      "t": "Purple Voice - Introduction",
+      "d": "2025-05-20",
+      "n": [
+        "Purple Voice"
+      ]
+    }
+  ]
 }

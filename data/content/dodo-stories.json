@@ -26,11 +26,14 @@
     "famille"
   ],
   "addedAt": "2026-05-20",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
       "titre": "Le Chat Botté",
       "date": "2026-08-30",
+      "noms": [
+        "Charles Perrault"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/69fde1fe2b71c054a3b9da07/e/6a944ceccbb5391397c2b10b/media.mp3",
       "duree": 1364
     },
@@ -43,18 +46,27 @@
     {
       "titre": "La Belle au bois dormant",
       "date": "2026-05-24",
+      "noms": [
+        "Charles Perrault"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/69fde1fe2b71c054a3b9da07/e/6a12cedd9feea1b67ee4858d/media.mp3",
       "duree": 1603
     },
     {
       "titre": "Cendrillon, épisode 2",
       "date": "2026-05-09",
+      "noms": [
+        "Serge Bonafous"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/69fde1fe2b71c054a3b9da07/e/69fec833dcea0196ad718ecd/media.mp3",
       "duree": 1191
     },
     {
       "titre": "Cendrillon, épisode 1",
       "date": "2026-05-08",
+      "noms": [
+        "Serge Bonafous"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/69fde1fe2b71c054a3b9da07/e/69fe20b8385e8d5e30eb5b9c/media.mp3",
       "duree": 1223
     }
@@ -86,5 +98,45 @@
         "texte": "Des idées : conter une histoire, faire des exercices respiratoires, utiliser l’humour c’est bien mais pourquoi modifier votre voix au début dans la partie histoire et pourquoi choisir des contes traditionnels et complètement dépassés : quel enfant arrive à s’endormir sereinement…"
       }
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Le Chat Botté",
+      "d": "2026-08-30",
+      "n": [
+        "Chat Botté",
+        "Charles Perrault"
+      ]
+    },
+    {
+      "t": "La Belle au bois dormant",
+      "d": "2026-05-24",
+      "n": [
+        "Charles Perrault"
+      ]
+    },
+    {
+      "t": "Cendrillon, épisode 2",
+      "d": "2026-05-09",
+      "n": [
+        "Serge Bonafous"
+      ]
+    },
+    {
+      "t": "Cendrillon, épisode 1",
+      "d": "2026-05-08",
+      "n": [
+        "Serge Bonafous"
+      ]
+    },
+    {
+      "t": "Le petit Chaperon Rouge",
+      "d": "2026-05-08",
+      "n": [
+        "Chaperon Rouge",
+        "Dodo Stories",
+        "Petit Chaperon Rouge"
+      ]
+    }
+  ]
 }

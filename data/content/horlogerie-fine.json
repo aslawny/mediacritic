@@ -25,11 +25,14 @@
     "numerique"
   ],
   "addedAt": "2026-07-15",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
       "titre": "Dubois Depraz ou le nivellement de l'horlogerie par le bas",
       "date": "2024-07-23",
+      "noms": [
+        "Dubois Despraz"
+      ],
       "audio": "https://stats.podcloud.fr/chronometre-et-chronographe/dubois-depraz-ou-le-nivellement-de-lhorlogerie-par-le-bas/enclosure.569a27b127ff054c447a0d97cd150ea41047df935c90455577af9368a963d688.mp3?p=f",
       "duree": 602
     },
@@ -42,6 +45,10 @@
     {
       "titre": "Reconvertion dans l'horlogerie",
       "date": "2023-01-31",
+      "noms": [
+        "Bryan Durand",
+        "David Snug"
+      ],
       "audio": "https://stats.podcloud.fr/chronometre-et-chronographe/reconvertion-dans-lhorlogerie/enclosure.6b6f9011f0d625c8ccd7b9a9a2b752e2ad2fbf19c6d481b983c41d3b30366a39.mp3?p=f",
       "duree": 3129
     },
@@ -81,5 +88,23 @@
       "apple:mc/mosthelpful",
       "apple:mc/mostrecent"
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Dubois Depraz ou le nivellement de l'horlogerie par le bas",
+      "d": "2024-07-23",
+      "n": [
+        "Dubois Depraz",
+        "Dubois Despraz"
+      ]
+    },
+    {
+      "t": "Reconvertion dans l'horlogerie",
+      "d": "2023-01-31",
+      "n": [
+        "Bryan Durand",
+        "David Snug"
+      ]
+    }
+  ]
 }

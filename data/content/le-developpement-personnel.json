@@ -24,23 +24,35 @@
     "psychologie"
   ],
   "addedAt": "2026-05-20",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
       "titre": "Le développement de Soi",
       "date": "2020-02-21",
+      "noms": [
+        "Développement de Soi"
+      ],
       "audio": "https://media.blubrry.com/blogledeveloppementpersonnel/blog-le-developpement-personnel.fr/wp-content/uploads/2020/02/Le-Developpement-de-Soi-.mp3",
       "duree": 176
     },
     {
       "titre": "La relation de Flammes Jumelles",
       "date": "2020-01-03",
+      "noms": [
+        "Flammes Jumelles",
+        "Flammes Jumelles Deux"
+      ],
       "audio": "https://media.blubrry.com/blogledeveloppementpersonnel/blog-le-developpement-personnel.fr/wp-content/uploads/2020/01/Flammes-Jumelles.mp3",
       "duree": 784
     },
     {
       "titre": "Dépendance affective : s’en libérer en 20 étapes !",
       "date": "2019-02-03",
+      "noms": [
+        "Aurélie Dubois",
+        "Marion du Blog Le Développement",
+        "Marion Alègre"
+      ],
       "audio": "https://media.blubrry.com/blogledeveloppementpersonnel/blog-le-developpement-personnel.fr/wp-content/uploads/2019/02/Interview-Aurelie-Dubois-comment-se-liberer-de-la-dependance-affective.mp3",
       "duree": 3303
     },
@@ -74,5 +86,31 @@
       "apple:mc/mosthelpful",
       "apple:mc/mostrecent"
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Le développement de Soi",
+      "d": "2020-02-21",
+      "n": [
+        "Développement de Soi"
+      ]
+    },
+    {
+      "t": "La relation de Flammes Jumelles",
+      "d": "2020-01-03",
+      "n": [
+        "Flammes Jumelles",
+        "Flammes Jumelles Deux"
+      ]
+    },
+    {
+      "t": "Dépendance affective : s’en libérer en 20 étapes !",
+      "d": "2019-02-03",
+      "n": [
+        "Aurélie Dubois",
+        "Marion du Blog Le Développement",
+        "Marion Alègre"
+      ]
+    }
+  ]
 }

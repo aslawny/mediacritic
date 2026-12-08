@@ -25,29 +25,43 @@
     "islam"
   ],
   "addedAt": "2026-10-17",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
       "titre": "Podcast : Récit de conversion ép.8 - L'islam est une évidence (Qays)",
       "date": "2025-05-13",
+      "noms": [
+        "Récits de Conversion"
+      ],
       "audio": "https://anchor.fm/s/fb61d2e8/podcast/play/102590933/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-4-13%2F913ee323-08ec-e3aa-312c-ae89ff046b1d.mp3",
       "duree": 6587
     },
     {
       "titre": "Podcast Hijrah au Maroc : Témoignage d'un frère Muhajir (Andrea)",
       "date": "2025-05-13",
+      "noms": [
+        "Littérature Islamique"
+      ],
       "audio": "https://anchor.fm/s/fb61d2e8/podcast/play/102590771/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-4-13%2F469b70a9-9d6e-1ae0-59fd-682d85c4873e.mp3",
       "duree": 5442
     },
     {
       "titre": "Podcast Hijrah en Égypte : Témoignage d'un frère muhajir (avec le frère AbdelKarim Abu Assiyah)",
       "date": "2025-04-27",
+      "noms": [
+        "Littérature Islamique"
+      ],
       "audio": "https://anchor.fm/s/fb61d2e8/podcast/play/101855390/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-3-27%2F0112290d-05fc-45f1-8ff0-f0401084d740.mp3",
       "duree": 11891
     },
     {
       "titre": "Podcast : Discussion au sujet des troubles psychiques et psychologiques avec un médecin musulman",
       "date": "2025-04-06",
+      "noms": [
+        "Dr Mohamed Belahda",
+        "Ali Moussa",
+        "Abi Hazim"
+      ],
       "audio": "https://anchor.fm/s/fb61d2e8/podcast/play/100922006/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-3-6%2Ffccdd435-6ee9-b852-1553-2854af9c373f.mp3",
       "duree": 7293
     },
@@ -81,5 +95,38 @@
       "apple:mc/mosthelpful",
       "apple:mc/mostrecent"
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Podcast : Récit de conversion ép.8 - L'islam est une évidence (Qays)",
+      "d": "2025-05-13",
+      "n": [
+        "Récits de Conversion"
+      ]
+    },
+    {
+      "t": "Podcast Hijrah au Maroc : Témoignage d'un frère Muhajir (Andrea)",
+      "d": "2025-05-13",
+      "n": [
+        "Littérature Islamique"
+      ]
+    },
+    {
+      "t": "Podcast Hijrah en Égypte : Témoignage d'un frère muhajir (avec le frère AbdelKarim Abu Assiyah)",
+      "d": "2025-04-27",
+      "n": [
+        "Abu Assiyah",
+        "Littérature Islamique"
+      ]
+    },
+    {
+      "t": "Podcast : Discussion au sujet des troubles psychiques et psychologiques avec un médecin musulman",
+      "d": "2025-04-06",
+      "n": [
+        "Dr Mohamed Belahda",
+        "Ali Moussa",
+        "Abi Hazim"
+      ]
+    }
+  ]
 }

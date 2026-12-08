@@ -27,23 +27,42 @@
     "famille"
   ],
   "addedAt": "2026-05-20",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
       "titre": "\"Le jour où mon père m'a ouvert le ciel\" avec Pierre Durieux & Alexis de Labarthe",
       "date": "2026-06-29",
+      "noms": [
+        "Mont Saint-Michel",
+        "Pierre Durieux",
+        "Saint Joseph",
+        "Alexis de Labarthe",
+        "Amaru Cazenave",
+        "Vinz le Mariachi"
+      ],
       "audio": "https://audio.ausha.co/030L3Ik1a2VZ.mp3?t=1782674856",
       "duree": 2143
     },
     {
       "titre": "« Il ne s’agit pas tant de faire que de se laisser faire. » avec Benoît de Blanpré",
       "date": "2026-06-22",
+      "noms": [
+        "Benoît de Blanpré",
+        "Éditions Mame",
+        "Amaru Cazenave",
+        "Vinz le Mariachi"
+      ],
       "audio": "https://audio.ausha.co/XEq1Eh56Z7PY.mp3?t=1782077911",
       "duree": 2066
     },
     {
       "titre": "\"Pour être père, il faut d’abord faire la vérité sur son propre père.\" Avec Arnaud Bouthéon",
       "date": "2026-06-08",
+      "noms": [
+        "Arnaud Bouthéon",
+        "Amaru Cazenave",
+        "Vinz le Mariachi"
+      ],
       "audio": "https://audio.ausha.co/9pGxps5zjVzP.mp3?t=1780672611",
       "duree": 1951
     },
@@ -56,6 +75,9 @@
     {
       "titre": "Le jour où j’ai arrêté d’en vouloir à mon père avec Guillaume Cail",
       "date": "2026-05-11",
+      "noms": [
+        "Guillaume Cail"
+      ],
       "audio": "https://audio.ausha.co/MAnYACEYdE2R.mp3?t=1778441729",
       "duree": 1988
     }
@@ -83,5 +105,55 @@
       "apple:mc/mosthelpful",
       "apple:mc/mostrecent"
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "\"Le jour où mon père m'a ouvert le ciel\" avec Pierre Durieux & Alexis de Labarthe",
+      "d": "2026-06-29",
+      "n": [
+        "Pierre Durieux",
+        "Alexis de Labarthe",
+        "Mont Saint-Michel",
+        "Saint Joseph"
+      ]
+    },
+    {
+      "t": "« Il ne s’agit pas tant de faire que de se laisser faire. » avec Benoît de Blanpré",
+      "d": "2026-06-22",
+      "n": [
+        "Benoît de Blanpré",
+        "Éditions Mame"
+      ]
+    },
+    {
+      "t": "\"Pour être père, il faut d’abord faire la vérité sur son propre père.\" Avec Arnaud Bouthéon",
+      "d": "2026-06-08",
+      "n": [
+        "Arnaud Bouthéon"
+      ]
+    },
+    {
+      "t": "Le jour où j’ai arrêté d’en vouloir à mon père avec Guillaume Cail",
+      "d": "2026-05-11",
+      "n": [
+        "Guillaume Cail"
+      ]
+    },
+    {
+      "t": "L’importance des différentes figures paternelles avec François-Xavier Maigre",
+      "d": "2026-04-27",
+      "n": [
+        "François-Xavier Maigre",
+        "Bayard Presse",
+        "Clayton Ravine"
+      ]
+    },
+    {
+      "t": "“Pendant 6 mois, je n’arrivais pas à devenir le père de ma fille” avec Nicolas de Palmaert",
+      "d": "2026-04-13",
+      "n": [
+        "Nicolas de Palmaert"
+      ]
+    }
+  ]
 }

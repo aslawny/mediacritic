@@ -26,35 +26,75 @@
     "culture"
   ],
   "addedAt": "2026-05-23",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
       "titre": "Saison 3 Episode 10: Le Son du Silence",
       "date": "2026-06-01",
+      "noms": [
+        "Richard Wagner",
+        "Vaisseau Fantôme",
+        "Opéra National de Paris",
+        "Giacomo Puccini",
+        "Hector Berlioz",
+        "Damnation de Faust",
+        "Opera House Covent Garden",
+        "Charlotte Goupille"
+      ],
       "audio": "https://audio.ausha.co/kk4LPhK9KvZZ.mp3?t=1778610464",
       "duree": 1461
     },
     {
       "titre": "TEASER Saison 3 Ep 10: Le Son du Silence",
       "date": "2026-05-15",
+      "noms": [
+        "Hector Berlioz",
+        "Damnation de Faust",
+        "Opéra National de Paris",
+        "Opera House Covent Garden",
+        "Charlotte Goupille",
+        "Tik Tok"
+      ],
       "audio": "https://audio.ausha.co/je4NATX4VD8M.mp3?t=1778610216",
       "duree": 76
     },
     {
       "titre": "Saison 3 Ep9: L'Opéra Déjanté",
       "date": "2026-05-01",
+      "noms": [
+        "Flore Philis",
+        "Charlotte Goupille",
+        "Grégoire Peil Retrouvez",
+        "Tik Tok"
+      ],
       "audio": "https://audio.ausha.co/qrMgmF4lZEl3.mp3?t=1756547401",
       "duree": 1175
     },
     {
       "titre": "TEASER Saison 3 Ep9: L'Opéra déjanté",
       "date": "2026-04-15",
+      "noms": [
+        "Flore Philis",
+        "Charlotte Goupille",
+        "Grégoire Peil Retrouvez",
+        "Tik Tok"
+      ],
       "audio": "https://audio.ausha.co/lD4A5I0RN6RM.mp3?t=1756546162",
       "duree": 77
     },
     {
       "titre": "Saison 3 Ep8: Celle qui éclaire est toujours dans l'ombre",
       "date": "2026-04-01",
+      "noms": [
+        "Maud Plantec",
+        "Opéra de Nantes",
+        "Angers Nantes Opéra",
+        "Théâtre Graslin Crédits",
+        "Georges Bizet",
+        "Opéra National de Paris",
+        "Claude Debussy",
+        "Ambroise Thomas"
+      ],
       "audio": "https://audio.ausha.co/DP7A9cL1QEw0.mp3?t=1756545861",
       "duree": 1097
     }
@@ -86,5 +126,425 @@
         "texte": "Qu’on soit passionné d’opéra ou qu’on n’y connaisse rien, ce super podcast permet de partager l’essentiel: l’émotion! Merci et bravo À Charlotte"
       }
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Saison 3 Episode 10: Le Son du Silence",
+      "d": "2026-06-01",
+      "n": [
+        "Richard Wagner",
+        "Vaisseau Fantôme",
+        "Opéra National de Paris",
+        "Giacomo Puccini",
+        "Hector Berlioz"
+      ]
+    },
+    {
+      "t": "TEASER Saison 3 Ep 10: Le Son du Silence",
+      "d": "2026-05-15",
+      "n": [
+        "Hector Berlioz",
+        "Damnation de Faust",
+        "Opéra National de Paris",
+        "Opera House Covent Garden"
+      ]
+    },
+    {
+      "t": "Saison 3 Ep9: L'Opéra Déjanté",
+      "d": "2026-05-01",
+      "n": [
+        "Opéra Déjanté",
+        "Flore Philis"
+      ]
+    },
+    {
+      "t": "TEASER Saison 3 Ep9: L'Opéra déjanté",
+      "d": "2026-04-15",
+      "n": [
+        "Flore Philis"
+      ]
+    },
+    {
+      "t": "Saison 3 Ep8: Celle qui éclaire est toujours dans l'ombre",
+      "d": "2026-04-01",
+      "n": [
+        "Maud Plantec",
+        "Opéra de Nantes",
+        "Angers Nantes Opéra",
+        "Théâtre Graslin Crédits",
+        "Georges Bizet"
+      ]
+    },
+    {
+      "t": "TEASER Saison 3 Ep8: Celle qui éclaire est toujours dans l'ombre",
+      "d": "2026-03-15",
+      "n": [
+        "Maud Plantec",
+        "Opéra de Nantes",
+        "Angers Nantes Opéra",
+        "Théâtre Graslin",
+        "Georges Bizet"
+      ]
+    },
+    {
+      "t": "Saison 3 Ep7: Croquer l'Opéra",
+      "d": "2026-03-01",
+      "n": [
+        "Christelle Téa",
+        "Georg Friedrich Haendel",
+        "Giulio Cesare",
+        "Opéra National de Paris",
+        "Maurice Ravel"
+      ]
+    },
+    {
+      "t": "TEASER Saison 3 Ep7: Croquer l'Opéra",
+      "d": "2026-02-15",
+      "n": [
+        "Christelle Téa",
+        "Maurice Ravel",
+        "Opéra National"
+      ]
+    },
+    {
+      "t": "Saison 3 Ep6: Un tour en fosse",
+      "d": "2026-02-01",
+      "n": [
+        "Céline Bouissou",
+        "Maurice Ravel",
+        "Opéra National de Paris",
+        "Carl Maria Von Weber",
+        "Der Freischütz"
+      ]
+    },
+    {
+      "t": "TEASER Saison 3 Ep6: Un tour en fosse",
+      "d": "2026-01-15",
+      "n": [
+        "Céline Bouissou",
+        "Carl Maria Von Weber",
+        "Der Freischütz",
+        "Théâtre des Champs-Elysées Opéra Mon"
+      ]
+    },
+    {
+      "t": "Saison 3 Ep5: Des lendemains qui chantent",
+      "d": "2026-01-01",
+      "n": [
+        "Alexia Stresi",
+        "Elio Leone",
+        "Giuseppe Verdi",
+        "Opéra National de Paris",
+        "Forza Del Destino"
+      ]
+    },
+    {
+      "t": "TEASER Saison 3 Ep5: Des lendemains qui chantent",
+      "d": "2025-12-15",
+      "n": [
+        "Alexia Stresi",
+        "Elio Leone",
+        "Giuseppe Verdi",
+        "Opéra National"
+      ]
+    },
+    {
+      "t": "Saison 3 Ep4: Mettre en valeur",
+      "d": "2025-12-01",
+      "n": [
+        "Nathalie Giraud",
+        "Angers Nantes Opéra",
+        "Théâtre Graslin",
+        "Giuseppe Verdi",
+        "Nantes Opéra"
+      ]
+    },
+    {
+      "t": "TEASER Saison 3 Ep4: Mettre en valeur",
+      "d": "2025-11-15",
+      "n": [
+        "Angers Nantes Opéra",
+        "Angers-Nantes Opéra Crédits",
+        "Giuseppe Verdi",
+        "Nantes Opéra",
+        "Orchestre National de Pays"
+      ]
+    },
+    {
+      "t": "Saison 3 Ep3: Choeur à coeur",
+      "d": "2025-11-01",
+      "n": [
+        "Pierre Ledru",
+        "Giuseppe Verdi",
+        "Jean-François Borras",
+        "Opéra National de Paris",
+        "Georges Bizet"
+      ]
+    },
+    {
+      "t": "TEASER Saison 3 Ep3: Choeur à coeur",
+      "d": "2025-10-15",
+      "n": [
+        "Pierre Ledru",
+        "Giuseppe Verdi",
+        "Jean-François Borras",
+        "Opéra National"
+      ]
+    },
+    {
+      "t": "Saison 3 Ep2: Belle nuit, oh nuit d'amour",
+      "d": "2025-10-01",
+      "n": [
+        "Vincent Pontet",
+        "Georg Friedrich Haendel",
+        "Giulio Cesare",
+        "Opéra National de Paris",
+        "Hector Berlioz"
+      ]
+    },
+    {
+      "t": "TEASER Saison 3 Ep2: Belle nuit, oh nuit d'amour",
+      "d": "2025-09-15",
+      "n": [
+        "Vincent Pontet",
+        "Giacomo Puccini",
+        "Gianni Schicchi",
+        "Opéra National"
+      ]
+    },
+    {
+      "t": "Saison 3 Ep1: Le ténor a sa fenêtre",
+      "d": "2025-09-01",
+      "n": [
+        "Stéphane Sénéchal",
+        "Michel Sénéchal",
+        "Love From",
+        "Marisol Delevie",
+        "Marty Friedman"
+      ]
+    },
+    {
+      "t": "TEASER Saison 3 Ep1 : Le ténor a sa fenêtre",
+      "d": "2025-08-21",
+      "n": [
+        "Stéphane Sénéchal",
+        "Michel Sénéchal",
+        "Love From",
+        "Marisol Delevie"
+      ]
+    },
+    {
+      "t": "Saison 2 Episode 11: \"30 mètres au dessus de la scène\"",
+      "d": "2025-07-01",
+      "n": [
+        "Opéra National de Paris Opéra"
+      ]
+    },
+    {
+      "t": "TEASER SO2EP11: \"30 mètres au dessus de la scène\"",
+      "d": "2025-06-16",
+      "n": [
+        "Opéra National de Paris Opéra"
+      ]
+    },
+    {
+      "t": "Saison 2 Episode 10: L'insolence de l'Opéra",
+      "d": "2025-06-01",
+      "n": [
+        "Opéra Clandestin"
+      ]
+    },
+    {
+      "t": "TEASER S02EP10: \"L'insolence de l'Opéra\"",
+      "d": "2025-05-14",
+      "n": [
+        "Opéra Clandestin"
+      ]
+    },
+    {
+      "t": "Saison 2 Episode 9: De l'audace",
+      "d": "2025-05-01",
+      "n": [
+        "Etienne De Dianous",
+        "Giuseppe Verdi",
+        "Opéra National de Paris",
+        "Giacomo Puccini",
+        "Atalla Ayan"
+      ]
+    },
+    {
+      "t": "Saison 2 Episode 8: Déterrer des Trésors",
+      "d": "2025-04-01",
+      "n": [
+        "Déterrer des Trésors"
+      ]
+    },
+    {
+      "t": "TEASER SAISON02EP08: Déterrer des Trésors",
+      "d": "2025-03-16",
+      "n": [
+        "Déterrer des Trésors"
+      ]
+    },
+    {
+      "t": "Saison 2 Episode 7: Trouver sa voie parmi les voix",
+      "d": "2025-03-01",
+      "n": [
+        "Gioacchino Rossini",
+        "Guillaume Tell",
+        "Chicago Symphony",
+        "Liber Liber",
+        "Opéra National de Paris"
+      ]
+    },
+    {
+      "t": "TEASER SO2EP07: Trouver sa voie parmi les voix",
+      "d": "2025-02-16",
+      "n": [
+        "Opéra National de Paris"
+      ]
+    },
+    {
+      "t": "SAISON 2 épisode 6: Exubérance et Tolérance",
+      "d": "2025-02-01",
+      "n": [
+        "Elysée Moon",
+        "Théâtre du Chatelet"
+      ]
+    },
+    {
+      "t": "TEASER S02EP06 Exubérance et Tolérance",
+      "d": "2025-01-16",
+      "n": [
+        "Elysée Moon"
+      ]
+    },
+    {
+      "t": "SAISON 2 Episode 5: Notes d'humour",
+      "d": "2025-01-01",
+      "n": [
+        "Clémence Chabrand",
+        "Petites Fiches Opéra"
+      ]
+    },
+    {
+      "t": "TEASER S02EP05 Notes d'humour",
+      "d": "2024-12-14",
+      "n": [
+        "Clémence Chabrand",
+        "Petites Fiches Opéra"
+      ]
+    },
+    {
+      "t": "SAINSON 2 Episode 4: Le temps suspendu",
+      "d": "2024-12-01",
+      "n": [
+        "Sébastien Guèze"
+      ]
+    },
+    {
+      "t": "Episode Inédit: Roselyne Bachelot \"Le choc amoureux\"",
+      "d": "2024-11-25",
+      "n": [
+        "Roselyne Bachelot",
+        "Opéra National de Paris",
+        "Giuseppe Verdi",
+        "Opéra National",
+        "Joshua Guerrero"
+      ]
+    },
+    {
+      "t": "Teaser: Roselyne Bachelot - Episode Inédit: Le choc amoureux",
+      "d": "2024-11-23",
+      "n": [
+        "Roselyne Bachelot",
+        "Opéra National de Paris",
+        "Ludovic Tezier"
+      ]
+    },
+    {
+      "t": "SAISON 2 Episode 3: Le coeur qui bat",
+      "d": "2024-11-01",
+      "n": [
+        "Opéra de Paris Jules",
+        "Don Quichotte",
+        "Opéra National de Paris"
+      ]
+    },
+    {
+      "t": "TEASER S02EP03 Le coeur qui bat",
+      "d": "2024-10-19",
+      "n": [
+        "Marine Gabarroche",
+        "Opéra National de Paris",
+        "Opéra de Paris",
+        "Jules Massenet",
+        "Don Quichotte"
+      ]
+    },
+    {
+      "t": "SAISON 2 Episode 2: La guérison de l'âme",
+      "d": "2024-10-01",
+      "n": [
+        "Wintney Houston",
+        "Tim Burton",
+        "Opéra Locos"
+      ]
+    },
+    {
+      "t": "TEASER S02EP02 La guérison de l'âme",
+      "d": "2024-09-22",
+      "n": [
+        "Wintney Houston",
+        "Tim Burton",
+        "Opéra Locos"
+      ]
+    },
+    {
+      "t": "S02 Episode 1: Notes de C(h)oeur",
+      "d": "2024-09-01",
+      "n": [
+        "Opéra Garnier",
+        "Madame Butterfly",
+        "Charlotte Goupille-Lebret",
+        "Grégoire Peil"
+      ]
+    },
+    {
+      "t": "Teaser S02EP01 Notes de c(h)oeur",
+      "d": "2024-08-29",
+      "n": [
+        "Opéra Garnier",
+        "Madame Butterfly",
+        "Charlotte Goupille-Lebret",
+        "Grégoire Peil"
+      ]
+    },
+    {
+      "t": "Episode 8: \"Je veux que les jeunes se sentent à leur place à l'Opéra\".",
+      "d": "2024-04-01",
+      "n": [
+        "Guillaume Le Bourgeois",
+        "Charlotte Goupille-Lebret",
+        "Grégoire Peil"
+      ]
+    },
+    {
+      "t": "Episode 7: \"La sensation ne se prépare pas, elle se vit\".",
+      "d": "2024-03-01",
+      "n": [
+        "Jean Spenlehauer",
+        "Charlotte Goupille-Lebret",
+        "Grégoire Peil"
+      ]
+    },
+    {
+      "t": "Olivier Py: \"Enlever toutes les étiquettes, fermer les yeux et monter au ciel\".",
+      "d": "2024-02-13",
+      "n": [
+        "Olivier Py",
+        "Théâtre du Châtelet"
+      ]
+    }
+  ]
 }

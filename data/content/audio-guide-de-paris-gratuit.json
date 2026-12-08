@@ -26,31 +26,74 @@
     "societe"
   ],
   "addedAt": "2026-07-27",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
       "titre": "Eglise de la Madeleine",
       "date": "2006-11-27",
+      "noms": [
+        "Madeleine La",
+        "Galeries Lafayette Le Boulevard",
+        "Concorde La",
+        "Saint-Honoré Metro",
+        "Madeleine Quartier",
+        "Concorde Madeleine Tel",
+        "Paris Heures"
+      ],
       "audio": "http://www.cityzeum.com/cityzeum/multimedia/audio/fr/EgliseDeLaMadeleine.mp3"
     },
     {
       "titre": "Arc de Triomphe",
       "date": "2006-11-17",
+      "noms": [
+        "Arc de Triomphe",
+        "Arc de Triomphe Les Champs",
+        "Voie Royale",
+        "Etoile Les Champs Elysées",
+        "Avenue Foch La",
+        "Ternes Metro",
+        "Charles de Gaulle",
+        "Etoile Tel"
+      ],
       "audio": "http://www.cityzeum.com/cityzeum/multimedia/audio/fr/ArcDeTriomphe.mp3"
     },
     {
       "titre": "Beaubourg Centre Pompidou",
       "date": "2006-11-17",
+      "noms": [
+        "Beaubourg Centre Pompidou",
+        "Visiter le Musée",
+        "Niki de Saint-Phalle",
+        "Horloge Le",
+        "Place Georges Pompidou Quartier",
+        "Beaubourg Tel",
+        "Paris Prix"
+      ],
       "audio": "http://www.cityzeum.com/cityzeum/multimedia/audio/fr/BeaubourgCentrePompidou.mp3"
     },
     {
       "titre": "Vosges (place des)",
       "date": "2006-11-17",
+      "noms": [
+        "Victor Hugo",
+        "Francs-Bourgeois L'église Saint Paul",
+        "Chemin Vert",
+        "Vosges Quartier",
+        "Marais Fax"
+      ],
       "audio": "http://www.cityzeum.com/cityzeum/multimedia/audio/fr/VosgesPlaceDes.mp3"
     },
     {
       "titre": "Vendôme (place)",
       "date": "2006-11-17",
+      "noms": [
+        "L'hôtel Ritz Les",
+        "Paix La",
+        "Opéra Garnier Le Jardin",
+        "Tuileries Metro",
+        "Vendôme Quartier",
+        "Louvre Tuileries Fax"
+      ],
       "audio": "http://www.cityzeum.com/cityzeum/multimedia/audio/fr/VendomePlace.mp3"
     }
   ],
@@ -81,5 +124,370 @@
         "texte": "Petits memos sur différents lieux historiques. Tout ceci est intéressant mais j'y ai noté de subtiles erreurs (point graves mais bon) à cause desquelles je ne puis attribuer plus de 3 étoiles. Celà dit ce podcast est plutôt sympa :-)"
       }
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Arc de Triomphe",
+      "d": "2006-11-17",
+      "n": [
+        "Arc de Triomphe",
+        "Arc de Triomphe Les Champs",
+        "Voie Royale",
+        "Etoile Les Champs Elysées",
+        "Avenue Foch La"
+      ]
+    },
+    {
+      "t": "Beaubourg Centre Pompidou",
+      "d": "2006-11-17",
+      "n": [
+        "Beaubourg Centre Pompidou",
+        "Visiter le Musée",
+        "Niki de Saint-Phalle",
+        "Horloge Le",
+        "Place Georges Pompidou Quartier"
+      ]
+    },
+    {
+      "t": "Vosges (place des)",
+      "d": "2006-11-17",
+      "n": [
+        "Victor Hugo",
+        "Francs-Bourgeois L'église Saint Paul",
+        "Chemin Vert",
+        "Vosges Quartier",
+        "Marais Fax"
+      ]
+    },
+    {
+      "t": "Vendôme (place)",
+      "d": "2006-11-17",
+      "n": [
+        "L'hôtel Ritz Les",
+        "Paix La",
+        "Opéra Garnier Le Jardin",
+        "Tuileries Metro",
+        "Vendôme Quartier"
+      ]
+    },
+    {
+      "t": "Eglise de la Madeleine",
+      "d": "2006-11-27",
+      "n": [
+        "Madeleine La",
+        "Galeries Lafayette Le Boulevard",
+        "Concorde La",
+        "Saint-Honoré Metro",
+        "Madeleine Quartier"
+      ]
+    },
+    {
+      "t": "Saint Germain des Pres (quartier)",
+      "d": "2006-11-17",
+      "n": [
+        "Saint Germain des Pres",
+        "Eglise Saint-Germain-des-Prés L'école des Beaux-Arts",
+        "Institut de France Les",
+        "Antiquaires Les",
+        "Saint Germain"
+      ]
+    },
+    {
+      "t": "Sainte Chapelle",
+      "d": "2006-11-17",
+      "n": [
+        "Sainte Chapelle",
+        "Palais de Justice La",
+        "Conciergerie La",
+        "Notre-Dame Metro",
+        "Palais Quartier"
+      ]
+    },
+    {
+      "t": "Sacre Coeur",
+      "d": "2006-11-17",
+      "n": [
+        "Sacre Coeur",
+        "Sacré-Coeur Le",
+        "Eglise Saint Pierre de Montmartre",
+        "Halle Saint Pierre",
+        "Montmartre Metro"
+      ]
+    },
+    {
+      "t": "Pantheon",
+      "d": "2006-11-17",
+      "n": [
+        "Foucault Les",
+        "Panthéon La Sorbonne La",
+        "Contre Escarpe La",
+        "Mouffetard Le",
+        "Luxembourg Metro"
+      ]
+    },
+    {
+      "t": "Musée Orsay",
+      "d": "2006-11-17",
+      "n": [
+        "Musée Orsay",
+        "Tuileries Le",
+        "Palais du Louvre La",
+        "Tuileries Metro",
+        "Honneur Quartier"
+      ]
+    },
+    {
+      "t": "Musée Louvre",
+      "d": "2006-11-17",
+      "n": [
+        "Musée Louvre",
+        "Victoire de Samothrace",
+        "Vénus de Milo",
+        "Palais du Louvre",
+        "Jardin des Tuileries"
+      ]
+    },
+    {
+      "t": "Montmartre (quartier)",
+      "d": "2006-11-17",
+      "n": [
+        "Sacré-Coeur La",
+        "Tertre Les",
+        "Montmartre Le Bateau-Lavoir Le",
+        "Sacré-Coeur Les",
+        "Montmartre Se"
+      ]
+    },
+    {
+      "t": "Ile Saint Louis ( quartier)",
+      "d": "2006-11-17",
+      "n": [
+        "Ile Saint Louis",
+        "L'église Saint-Louis L'hôtel de Lauzun",
+        "Berthillon Se",
+        "Pont Marie",
+        "Iles Cité-Saint Louis Fax"
+      ]
+    },
+    {
+      "t": "Ile de la Cite (quartier)",
+      "d": "2006-11-17",
+      "n": [
+        "Dame La Conciergerie",
+        "Sainte-Chapelle La Place",
+        "Dauphine Le",
+        "Notre-Dame Déambuler",
+        "Iles Cité-Saint Louis Fax"
+      ]
+    },
+    {
+      "t": "Eglise Notre-Dame de Paris",
+      "d": "2006-11-15",
+      "n": [
+        "Eglise Notre-Dame de Paris",
+        "Notre-Dame Le",
+        "Paris Descendre",
+        "Sainte-Chapelle La Conciergerie",
+        "Cité Metro"
+      ]
+    },
+    {
+      "t": "Concorde (place de la)",
+      "d": "2006-11-17",
+      "n": [
+        "Assemblée Nationale",
+        "L'hôtel de Crillon",
+        "Obélisque Les",
+        "Marly Le",
+        "Crillon Boutiques"
+      ]
+    },
+    {
+      "t": "Champs Elysées (avenue)",
+      "d": "2006-11-17",
+      "n": [
+        "Champs Elysées",
+        "Gabriel Les",
+        "Fouquet's Les",
+        "Queen L'animation",
+        "Grand Palais Visiter"
+      ]
+    },
+    {
+      "t": "Musée Carnavalet",
+      "d": "2006-11-27",
+      "n": [
+        "Musée Carnavalet",
+        "Marcel Proust",
+        "Proximité La",
+        "Cognac-Jay La",
+        "Hôtel Lamoignon Metro"
+      ]
+    },
+    {
+      "t": "Parc Monceau",
+      "d": "2006-11-27",
+      "n": [
+        "Parc Monceau",
+        "Nissim de Camondo",
+        "Cernuschi La",
+        "Levis Le",
+        "Banque de France"
+      ]
+    },
+    {
+      "t": "Beaubourg Centre Pompidou",
+      "d": "2006-11-17",
+      "n": [
+        "Beaubourg Centre Pompidou",
+        "Visiter le Musée",
+        "Niki de Saint-Phalle",
+        "Horloge Le",
+        "Place Georges Pompidou Quartier"
+      ]
+    },
+    {
+      "t": "Champs Elysées (avenue)",
+      "d": "2006-11-17",
+      "n": [
+        "Champs Elysées",
+        "Gabriel Les",
+        "Fouquet's Les",
+        "Queen L'animation",
+        "Grand Palais Visiter"
+      ]
+    },
+    {
+      "t": "Eglise de la Madeleine",
+      "d": "2006-11-27",
+      "n": [
+        "Madeleine La",
+        "Galeries Lafayette Le Boulevard",
+        "Concorde La",
+        "Saint-Honoré Metro",
+        "Madeleine Quartier"
+      ]
+    },
+    {
+      "t": "Eglise Notre-Dame de Paris",
+      "d": "2006-11-15",
+      "n": [
+        "Eglise Notre-Dame de Paris",
+        "Notre-Dame Le",
+        "Paris Descendre",
+        "Sainte-Chapelle La Conciergerie",
+        "Cité Metro"
+      ]
+    },
+    {
+      "t": "Musée Orsay",
+      "d": "2006-11-17",
+      "n": [
+        "Musée Orsay",
+        "Tuileries Le",
+        "Palais du Louvre La",
+        "Tuileries Metro",
+        "Honneur Quartier"
+      ]
+    },
+    {
+      "t": "Pantheon",
+      "d": "2006-11-17",
+      "n": [
+        "Foucault Les",
+        "Panthéon La Sorbonne La",
+        "Contre Escarpe La",
+        "Mouffetard Le",
+        "Luxembourg Metro"
+      ]
+    },
+    {
+      "t": "Arc de Triomphe",
+      "d": "2006-11-17",
+      "n": [
+        "Arc de Triomphe",
+        "Arc de Triomphe Les Champs",
+        "Voie Royale",
+        "Etoile Les Champs Elysées",
+        "Avenue Foch La"
+      ]
+    },
+    {
+      "t": "Abbaye (rue de l')",
+      "d": "2007-01-22",
+      "n": [
+        "Buci Le",
+        "Saint Germain des Près Metro",
+        "Abbaye Quartier",
+        "Saint Germain",
+        "Quartier Latin Fax"
+      ]
+    },
+    {
+      "t": "American Church",
+      "d": "2007-01-22",
+      "n": [
+        "American Church",
+        "Invalides La",
+        "Eiffel Le",
+        "Alma Metro",
+        "American Church Quartier"
+      ]
+    },
+    {
+      "t": "Champs de Mars",
+      "d": "2007-01-22",
+      "n": [
+        "Champs de Mars",
+        "Tour Eiffel Le",
+        "Tour Eiffel",
+        "Quai Branly Le Village",
+        "Champs de Mars Tour Eiffel"
+      ]
+    },
+    {
+      "t": "Château de Vaux le Vicomte",
+      "d": "2007-01-22",
+      "n": [
+        "Château de Vaux le Vicomte",
+        "Grand Salon",
+        "Outside Paris Adresse",
+        "Château de Vaux le Vicomte Quartier",
+        "Outside Paris Tel"
+      ]
+    },
+    {
+      "t": "Dauphine (rue)",
+      "d": "2007-01-22",
+      "n": [
+        "Hôtel des Monnaies La",
+        "Buci La",
+        "Saint-André des Arts Metro",
+        "Dauphine Quartier",
+        "Saint Germain"
+      ]
+    },
+    {
+      "t": "Esplanade Invalides",
+      "d": "2007-01-22",
+      "n": [
+        "Esplanade Invalides",
+        "Pont Alexandre",
+        "L'hôtel des Invalides Metro",
+        "Esplanade des Invalides Quartier",
+        "Invalides Fax"
+      ]
+    },
+    {
+      "t": "Levis (rue de)",
+      "d": "2007-01-25",
+      "n": [
+        "Parc Monceau Le",
+        "Batignolles La",
+        "Catroux La",
+        "Levis Quartier",
+        "Monceau Fax"
+      ]
+    }
+  ]
 }

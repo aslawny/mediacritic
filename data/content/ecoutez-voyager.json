@@ -27,35 +27,85 @@
     "societe"
   ],
   "addedAt": "2026-06-18",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
       "titre": "La France hors des sentiers battus",
       "date": "2021-08-06",
+      "noms": [
+        "Vincent Noyoux",
+        "Didier Férat Production",
+        "Marie Thureau",
+        "Empreinte Magnétique Réalisation",
+        "Charles De",
+        "Arrière Boutique",
+        "Adrien Beccaria",
+        "Thibault Delage"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/60b4d2ae09eea00019c9f8c0/e/60ffd06cb45dbd0015f9e2d1/media.mp3",
       "duree": 1762
     },
     {
       "titre": "En quoi les réseaux sociaux changent-ils notre manière de voyager ?",
       "date": "2021-07-30",
+      "noms": [
+        "Cyril Blanchet",
+        "Tik Tok",
+        "Didier Férat Production",
+        "Marie Thureau",
+        "Empreinte Magnétique Réalisation",
+        "Charles De",
+        "Arrière Boutique",
+        "Adrien Beccaria"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/60b4d2ae09eea00019c9f8c0/e/60ffce3d66c6d2001353a82d/media.mp3",
       "duree": 1840
     },
     {
       "titre": "L'avenir de la montagne sera-t-il vert ? Épisode 2 : les Alpes",
       "date": "2021-07-23",
+      "noms": [
+        "Fanny Schmutz",
+        "Didier Férat Production",
+        "Marie Thureau",
+        "Empreinte Magnétique Réalisation",
+        "Charles De",
+        "Arrière Boutique",
+        "Adrien Beccaria",
+        "Thibault Delage"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/60b4d2ae09eea00019c9f8c0/e/60f96c4f26930a00130eb86c/media.mp3",
       "duree": 1784
     },
     {
       "titre": "Le van, le voyage en liberté ?",
       "date": "2021-07-16",
+      "noms": [
+        "Dana Tentea",
+        "Stéphane Boitel",
+        "Monde de Tikal",
+        "Didier Férat Production",
+        "Marie Thureau",
+        "Empreinte Magnétique Réalisation",
+        "Charles De",
+        "Arrière Boutique"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/60b4d2ae09eea00019c9f8c0/e/60f05ced6d3ad30012d8cd32/media.mp3",
       "duree": 1906
     },
     {
       "titre": "L'avenir de la montagne sera-t-il vert ? Episode 1 : les Pyrénées",
       "date": "2021-07-09",
+      "noms": [
+        "Laurence Fleury",
+        "Didier Férat Production",
+        "Marie Thureau",
+        "Empreinte Magnétique Réalisation",
+        "Charles De",
+        "Arrière Boutique",
+        "Adrien Beccaria",
+        "Thibault Delage"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/60b4d2ae09eea00019c9f8c0/e/60e70ddcda23f200120f3e5c/media.mp3",
       "duree": 1846
     }
@@ -83,5 +133,86 @@
       "apple:mc/mosthelpful",
       "apple:mc/mostrecent"
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "La France hors des sentiers battus",
+      "d": "2021-08-06",
+      "n": [
+        "Vincent Noyoux"
+      ]
+    },
+    {
+      "t": "En quoi les réseaux sociaux changent-ils notre manière de voyager ?",
+      "d": "2021-07-30",
+      "n": [
+        "Cyril Blanchet",
+        "Tik Tok"
+      ]
+    },
+    {
+      "t": "L'avenir de la montagne sera-t-il vert ? Épisode 2 : les Alpes",
+      "d": "2021-07-23",
+      "n": [
+        "Fanny Schmutz"
+      ]
+    },
+    {
+      "t": "Le van, le voyage en liberté ?",
+      "d": "2021-07-16",
+      "n": [
+        "Dana Tentea",
+        "Stéphane Boitel",
+        "Monde de Tikal"
+      ]
+    },
+    {
+      "t": "L'avenir de la montagne sera-t-il vert ? Episode 1 : les Pyrénées",
+      "d": "2021-07-09",
+      "n": [
+        "Laurence Fleury"
+      ]
+    },
+    {
+      "t": "Le voyage est-il encore une aventure ?",
+      "d": "2021-07-02",
+      "n": [
+        "Cédric Gras",
+        "Alpinistes de Staline"
+      ]
+    },
+    {
+      "t": "Les films et les séries nous font-ils voyager ?",
+      "d": "2021-06-25",
+      "n": [
+        "Joffrey Ricome",
+        "Planète Geek",
+        "Lonely Planet"
+      ]
+    },
+    {
+      "t": "Bretagne, comment sortir des sentiers battus ?",
+      "d": "2021-06-18",
+      "n": [
+        "Yann Peucat",
+        "Charles De Cillia Prise"
+      ]
+    },
+    {
+      "t": "Au-delà des mythes et des clichés, voyager est-il plus difficile quand on est une femme ?",
+      "d": "2021-06-11",
+      "n": [
+        "Lucie Azema",
+        "Charles De Cillia Prise"
+      ]
+    },
+    {
+      "t": "Le vélo est-il l'avenir du voyage ?",
+      "d": "2021-06-04",
+      "n": [
+        "Pierre Gouyou-Beauchamps",
+        "Charles De Cillia Prise"
+      ]
+    }
+  ]
 }

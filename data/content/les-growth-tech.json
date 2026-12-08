@@ -24,35 +24,75 @@
     "tech",
     "numérique"
   ],
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
       "titre": "#6 The Family x GoldUp x Koudetat - avec Alice Zagury, Mélanie Dinane, Nesrine Sahraoui, Quentin Adam, Simon R",
       "date": "2021-12-16",
+      "noms": [
+        "Dark Soul",
+        "Alice Zagury de The Family",
+        "Mélanie Dinane de Goldup",
+        "Nesrine Sarhaouide Koudetat",
+        "Growth Tech",
+        "Quentin Adam",
+        "Quentin Adam de Clever Cloud",
+        "Simon Robic de Screeb"
+      ],
       "audio": "https://audio.ausha.co/ypgq8SLQZN1Z.mp3?t=1651639657",
       "duree": 6531
     },
     {
       "titre": "#5 Guest Suite - avec Anaïs Vivion, Florian Hervéou, Baptiste Jamin, Thomas Mathieu, Alexandra Moulain et Clém",
       "date": "2021-10-26",
+      "noms": [
+        "Guest Suite",
+        "Growth Tech"
+      ],
       "audio": "https://audio.ausha.co/bzeg8iVpqadw.mp3?t=1651690591",
       "duree": 4694
     },
     {
       "titre": "#4 Shopopop - avec Laure Bouguen, Baptiste Jamin, Florian Hervéout, Antoine Cheul, Delphine De La Gournerie, J",
       "date": "2021-04-15",
+      "noms": [
+        "Ohé Ohé",
+        "Mimie Mathy",
+        "Palace Nantes",
+        "Laure Bo"
+      ],
       "audio": "https://audio.ausha.co/B1v4khp0YZDx.mp3?t=1651672370",
       "duree": 3357
     },
     {
       "titre": "#3 Faguo - avec Simon Robic, Magali Olivier, Quentin Adam, Nicolas Rohr, Fred Mugnier, Irène Jousse",
       "date": "2020-10-07",
+      "noms": [
+        "Growth Tech",
+        "Bon Faguo",
+        "Birkenstock de Quentin Adam",
+        "Nicolas Rohr",
+        "Fred Mugnier",
+        "Irène Jousse",
+        "Magali Olivier",
+        "Quentin Adam"
+      ],
       "audio": "https://audio.ausha.co/yADA2tvjkeJo.mp3?t=1651604839",
       "duree": 6040
     },
     {
       "titre": "#2 Akeneo - avec Magali Olivier, Quentin Adam, Baptiste Jamin, Fred De Gombert, Nicolas Dupont, Emilie Giele",
       "date": "2020-06-30",
+      "noms": [
+        "Émilie Gieler",
+        "Nicolas Dupont",
+        "Frederic de Gombert",
+        "Growth Tech",
+        "Magali Olivier de La Cantine",
+        "Quentin Adam de Clever Cloud",
+        "Baptiste Jamin de Crisp",
+        "Speedy Quizz"
+      ],
       "audio": "https://audio.ausha.co/BD5mvfz6EOXE.mp3?t=1651580083",
       "duree": 4129
     }
@@ -84,5 +124,73 @@
         "texte": "Super podcast, drôle, bien animé et rythmé. Continuez comme ça on attend la suite!!"
       }
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "#6 The Family x GoldUp x Koudetat - avec Alice Zagury, Mélanie Dinane, Nesrine Sahraoui, Quentin Adam, Simon R",
+      "d": "2021-12-16",
+      "n": [
+        "Alice Zagury",
+        "Mélanie Dinane",
+        "Nesrine Sahraoui",
+        "Dark Soul",
+        "Alice Zagury de The Family"
+      ]
+    },
+    {
+      "t": "#5 Guest Suite - avec Anaïs Vivion, Florian Hervéou, Baptiste Jamin, Thomas Mathieu, Alexandra Moulain et Clém",
+      "d": "2021-10-26",
+      "n": [
+        "Guest Suite",
+        "Anaïs Vivion",
+        "Florian Hervéou",
+        "Thomas Mathieu",
+        "Alexandra Moulain"
+      ]
+    },
+    {
+      "t": "#4 Shopopop - avec Laure Bouguen, Baptiste Jamin, Florian Hervéout, Antoine Cheul, Delphine De La Gournerie, J",
+      "d": "2021-04-15",
+      "n": [
+        "Laure Bouguen",
+        "Florian Hervéout",
+        "Antoine Cheul",
+        "Delphine De La Gournerie",
+        "Ohé Ohé"
+      ]
+    },
+    {
+      "t": "#3 Faguo - avec Simon Robic, Magali Olivier, Quentin Adam, Nicolas Rohr, Fred Mugnier, Irène Jousse",
+      "d": "2020-10-07",
+      "n": [
+        "Simon Robic",
+        "Magali Olivier",
+        "Nicolas Rohr",
+        "Fred Mugnier",
+        "Irène Jousse"
+      ]
+    },
+    {
+      "t": "#2 Akeneo - avec Magali Olivier, Quentin Adam, Baptiste Jamin, Fred De Gombert, Nicolas Dupont, Emilie Giele",
+      "d": "2020-06-30",
+      "n": [
+        "Magali Olivier",
+        "Fred De Gombert",
+        "Nicolas Dupont",
+        "Emilie Giele",
+        "Émilie Gieler"
+      ]
+    },
+    {
+      "t": "#1 O°Code - avec Laure Bouguen, Quentin Adam, Baptiste Jamin, Vincent Roux, Jean Baptiste Pondevy, Marie Laure",
+      "d": "2020-03-16",
+      "n": [
+        "Laure Bouguen",
+        "Vincent Roux",
+        "Jean Baptiste Pondevy",
+        "Marie Laure",
+        "Marie Laure Deplace"
+      ]
+    }
+  ]
 }

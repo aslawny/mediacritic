@@ -25,11 +25,15 @@
     "numerique"
   ],
   "addedAt": "2026-05-28",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
       "titre": "0x38 Mizu | Recherche de 0days et XSS dans dompurify",
       "date": "2026-08-24",
+      "noms": [
+        "Kevin Mizu",
+        "Twitter Mizu"
+      ],
       "audio": "https://anchor.fm/s/435c0d58/podcast/play/123955240/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-7-8%2F5e384d63-1a22-ad7f-7c24-2dcb0b15f599.mp3",
       "duree": 4684
     },
@@ -81,5 +85,110 @@
       "apple:mc/mosthelpful",
       "apple:mc/mostrecent"
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "0x38 Mizu | Recherche de 0days et XSS dans dompurify",
+      "d": "2026-08-24",
+      "n": [
+        "Kevin Mizu",
+        "Twitter Mizu"
+      ]
+    },
+    {
+      "t": "0x37 lgandx (Laurent Gaffié) | De l'IA pour le pentest, whatsapp IA, un conseil (partie 2)",
+      "d": "2026-06-26",
+      "n": [
+        "Laurent Gaffié"
+      ]
+    },
+    {
+      "t": "0x36 lgandx (Laurent Gaffié) | Responder, Secorizon, de l'IA (partie1)",
+      "d": "2026-06-26",
+      "n": [
+        "Laurent Gaffié"
+      ]
+    },
+    {
+      "t": "0x33 Zwindler (Denis Germain) | Du Kubernetes, de la sécurité, une anectode",
+      "d": "2026-01-30",
+      "n": [
+        "Denis Germain"
+      ]
+    },
+    {
+      "t": "0x32 Retour sur le CTF Active Directory Windows Barbhack (2/4)",
+      "d": "2025-12-28",
+      "n": [
+        "Active Directory Windows Barbhack"
+      ]
+    },
+    {
+      "t": "0x28 poly & Vdehors | Hacking de Tesla, la pwn2own, des anecdotes",
+      "d": "2024-08-29",
+      "n": [
+        "Hacking de Tesla"
+      ]
+    },
+    {
+      "t": "0x24 Arnaud Pilon | De la réponse à incident, retour d'expérience ...",
+      "d": "2023-12-04",
+      "n": [
+        "Arnaud Pilon"
+      ]
+    },
+    {
+      "t": "0x22 - Renaud Feil | De la passion, de l'entreprenariat, une société: Synacktiv",
+      "d": "2023-09-29",
+      "n": [
+        "Renaud Feil"
+      ]
+    },
+    {
+      "t": "0x20 - @BitK_ & @sakiirsecurity | Objectif top10 CtfTime, faire un bon ctf, les voyages, une anecdote croustil",
+      "d": "2023-07-31",
+      "n": [
+        "Twitter Sakiir"
+      ]
+    },
+    {
+      "t": "0x1E - @Agarri_FR | Un peu d'histoire, la formation Mastering Burp Suite Pro, le bug bounty (XXE, XSLT, SSRF)",
+      "d": "2023-05-15",
+      "n": [
+        "Mastering Burp Suite Pro",
+        "Twitter Agarri",
+        "Formation Burp Suite",
+        "Blog Agarri"
+      ]
+    },
+    {
+      "t": "0x1C - @Blaklis_ | Bug Bounty full time, un reward à 75k, la création du club Paris HackerOne",
+      "d": "2023-02-27",
+      "n": [
+        "Bug Bounty",
+        "Lien Club Paris Discord"
+      ]
+    },
+    {
+      "t": "Hors-serie : Debrief du Workshop CrackMapExec (difficulté facile) à leHack 2022",
+      "d": "2022-06-27",
+      "n": [
+        "Debrief du Workshop"
+      ]
+    },
+    {
+      "t": "0x11 - 0xLupin | Un parcours atypique, gagner la coupe du monde de Bug Bounty organisée par @Hackerone",
+      "d": "2022-03-02",
+      "n": [
+        "Bug Bounty"
+      ]
+    },
+    {
+      "t": "0x0D - Amat Cama | Gagner la Pwn2Own avec @fluoroacetate, la sth4ck, \"w3challs c'est mieux que root-me !\"",
+      "d": "2021-10-29",
+      "n": [
+        "Amat Cama"
+      ]
+    }
+  ]
 }

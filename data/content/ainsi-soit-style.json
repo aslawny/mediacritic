@@ -27,7 +27,7 @@
     "culture"
   ],
   "addedAt": "2026-05-20",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
       "titre": "Les livres de l'été - Hors Série",
@@ -38,24 +38,37 @@
     {
       "titre": "Partir",
       "date": "2026-06-16",
+      "noms": [
+        "Lisa Azuelos"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/69ac8b366ffdcd8188e3fa40/e/6a2ac6a71029ec14b9cff732/media.mp3",
       "duree": 1606
     },
     {
       "titre": "Bien recevoir",
       "date": "2026-06-02",
+      "noms": [
+        "Marie Poniatowski"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/69ac8b366ffdcd8188e3fa40/e/6a1c9f29ad55909da6856d5d/media.mp3",
       "duree": 926
     },
     {
       "titre": "Prendre soin de son temps",
       "date": "2026-05-19",
+      "noms": [
+        "Garance Doré"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/69ac8b366ffdcd8188e3fa40/e/6a0ad48f4239db8b8758ec1a/media.mp3",
       "duree": 1174
     },
     {
       "titre": "Prendre sa place",
       "date": "2026-05-05",
+      "noms": [
+        "Anaïde Rozam",
+        "Claire Marin"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/69ac8b366ffdcd8188e3fa40/e/69f2675eae2fba210fde46d1/media.mp3",
       "duree": 1077
     }
@@ -83,5 +96,91 @@
       "apple:mc/mosthelpful",
       "apple:mc/mostrecent"
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Partir",
+      "d": "2026-06-16",
+      "n": [
+        "Lisa Azuelos"
+      ]
+    },
+    {
+      "t": "Bien recevoir",
+      "d": "2026-06-02",
+      "n": [
+        "Marie Poniatowski"
+      ]
+    },
+    {
+      "t": "Prendre soin de son temps",
+      "d": "2026-05-19",
+      "n": [
+        "Garance Doré"
+      ]
+    },
+    {
+      "t": "Prendre sa place",
+      "d": "2026-05-05",
+      "n": [
+        "Anaïde Rozam",
+        "Claire Marin"
+      ]
+    },
+    {
+      "t": "Créer sa marque",
+      "d": "2026-04-21",
+      "n": [
+        "Sarah Poniatowski",
+        "Just Kids de Patti Smith",
+        "Félix Radu"
+      ]
+    },
+    {
+      "t": "Créativité",
+      "d": "2026-04-07",
+      "n": [
+        "Sophie Fontanel"
+      ]
+    },
+    {
+      "t": "Bien s'entourer",
+      "d": "2026-03-31",
+      "n": [
+        "Marie Robert"
+      ]
+    },
+    {
+      "t": "Changer (ou pas)",
+      "d": "2026-03-24",
+      "n": [
+        "Maison Sarah Lavoine",
+        "Jonathan Lambert",
+        "Grace Jones"
+      ]
+    },
+    {
+      "t": "Se lancer",
+      "d": "2026-03-17",
+      "n": [
+        "Maison Sarah Lavoine",
+        "Agathe Lecaron",
+        "Barbara Streisand"
+      ]
+    },
+    {
+      "t": "La place de l'intuition",
+      "d": "2026-03-10",
+      "n": [
+        "Mademoiselle Agnès"
+      ]
+    },
+    {
+      "t": "Ainsi Soit Style - Teaser",
+      "d": "2026-03-09",
+      "n": [
+        "Ainsi Soit Style"
+      ]
+    }
+  ]
 }

@@ -27,35 +27,50 @@
     "famille"
   ],
   "addedAt": "2026-07-03",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
       "titre": "Perdu dans la forêt sonore | Zimzam et le Grossilence #1",
       "date": "2021-09-08",
+      "noms": [
+        "Maurice Ravel"
+      ],
       "audio": "https://traffic.megaphone.fm/PPH4801110335.mp3?updated=1633357635",
       "duree": 610
     },
     {
       "titre": "La grotte des vents | Zimzam et le Grossilence #2",
       "date": "2021-09-07",
+      "noms": [
+        "Johann Sebastian Bach"
+      ],
       "audio": "https://traffic.megaphone.fm/PPH4169405726.mp3?updated=1633357578",
       "duree": 592
     },
     {
       "titre": "Le bal des lucioles | Zimzam et le Grossilence #3",
       "date": "2021-09-06",
+      "noms": [
+        "Ludwig van Beethoven"
+      ],
       "audio": "https://traffic.megaphone.fm/PPH7093617722.mp3?updated=1633357527",
       "duree": 568
     },
     {
       "titre": "La boule chantante | Zimzam et le Grossilence #4",
       "date": "2021-09-05",
+      "noms": [
+        "Georges Bizet"
+      ],
       "audio": "https://traffic.megaphone.fm/PPH1562509882.mp3?updated=1633357487",
       "duree": 658
     },
     {
       "titre": "Le sac à musiques | Zimzam et le Grossilence #5",
       "date": "2021-09-04",
+      "noms": [
+        "Wolgang Amadeus Mozart"
+      ],
       "audio": "https://traffic.megaphone.fm/PPH6423469186.mp3?updated=1633357427",
       "duree": 440
     }
@@ -83,5 +98,63 @@
       "apple:mc/mosthelpful",
       "apple:mc/mostrecent"
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Perdu dans la forêt sonore | Zimzam et le Grossilence #1",
+      "d": "2021-09-08",
+      "n": [
+        "Maurice Ravel"
+      ]
+    },
+    {
+      "t": "La grotte des vents | Zimzam et le Grossilence #2",
+      "d": "2021-09-07",
+      "n": [
+        "Johann Sebastian Bach"
+      ]
+    },
+    {
+      "t": "Le bal des lucioles | Zimzam et le Grossilence #3",
+      "d": "2021-09-06",
+      "n": [
+        "Ludwig van Beethoven"
+      ]
+    },
+    {
+      "t": "La boule chantante | Zimzam et le Grossilence #4",
+      "d": "2021-09-05",
+      "n": [
+        "Georges Bizet"
+      ]
+    },
+    {
+      "t": "Le sac à musiques | Zimzam et le Grossilence #5",
+      "d": "2021-09-04",
+      "n": [
+        "Wolgang Amadeus Mozart"
+      ]
+    },
+    {
+      "t": "La conversation des trompettes | Zimzam et le Grossilence #6",
+      "d": "2021-09-03",
+      "n": [
+        "Duke Ellington"
+      ]
+    },
+    {
+      "t": "La liberté | Zimzam et le Grossilence #7",
+      "d": "2021-09-02",
+      "n": [
+        "Daft Punk"
+      ]
+    },
+    {
+      "t": "La musique est partout | Zimzam et le Grossilence #8",
+      "d": "2021-09-01",
+      "n": [
+        "Christine Groult"
+      ]
+    }
+  ]
 }

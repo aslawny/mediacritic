@@ -25,40 +25,65 @@
     "numerique"
   ],
   "addedAt": "2026-05-16",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
+    {
+      "titre": "How To Build The Future: Supabase",
+      "date": "2026-12-04",
+      "noms": [
+        "For How",
+        "Paul Copplestone",
+        "Ant Wilson",
+        "Hacker News"
+      ],
+      "audio": "https://anchor.fm/s/8c1524bc/podcast/play/130614273/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-3%2F438318970-44100-2-8666678b1c151.mp3",
+      "duree": 3240
+    },
+    {
+      "titre": "He Helped Build Grok. Now He’s Betting Against the Labs.",
+      "date": "2026-12-03",
+      "noms": [
+        "Igor Babuschkin"
+      ],
+      "audio": "https://anchor.fm/s/8c1524bc/podcast/play/130613604/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-3%2F438317953-44100-2-b4ba1cabf08c98.mp3",
+      "duree": 2916
+    },
+    {
+      "titre": "How To Build A Jet Engine From Scratch",
+      "date": "2026-11-24",
+      "noms": [
+        "Boom Supersonic",
+        "Hard Tech",
+        "Blake Scholl",
+        "Jared Friedman",
+        "Superpower Superfactory"
+      ],
+      "audio": "https://anchor.fm/s/8c1524bc/podcast/play/130033740/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-24%2F437527709-44100-2-32eca6510f9318.mp3",
+      "duree": 952
+    },
     {
       "titre": "How To Build The Future: Eric Glyman, Co-CEO of Ramp",
       "date": "2026-11-18",
+      "noms": [
+        "Eric Glyman",
+        "Garry Tan"
+      ],
       "audio": "https://anchor.fm/s/8c1524bc/podcast/play/129695325/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-18%2F437067230-44100-2-b93c04f63dda58.mp3",
       "duree": 3258
     },
     {
       "titre": "The Rise Of AI Coworkers",
       "date": "2026-11-16",
+      "noms": [
+        "Lauren Tan",
+        "Roman Ugarte",
+        "Grok Bot"
+      ],
       "audio": "https://anchor.fm/s/8c1524bc/podcast/play/129571480/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-16%2F436903346-44100-2-734c511b058aa.mp3",
       "duree": 3605
-    },
-    {
-      "titre": "How To Build The Future: Paul Graham & Amjad Masad",
-      "date": "2026-11-07",
-      "audio": "https://anchor.fm/s/8c1524bc/podcast/play/129003575/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-7%2F436159544-44100-2-6781469a2ec6e8.mp3",
-      "duree": 2654
-    },
-    {
-      "titre": "How To Go From Researcher to Founder",
-      "date": "2026-11-04",
-      "audio": "https://anchor.fm/s/8c1524bc/podcast/play/128779518/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-4%2F435876461-44100-2-a6b25954a9ece.mp3",
-      "duree": 591
-    },
-    {
-      "titre": "What Happens When Everyone Can Build Software",
-      "date": "2026-10-30",
-      "audio": "https://anchor.fm/s/8c1524bc/podcast/play/128439961/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-30%2F435443834-44100-2-4c3222fd064fb.mp3",
-      "duree": 2925
     }
   ],
-  "derniere_activite": "2026-11-18",
+  "derniere_activite": "2026-12-04",
   "frequence_jours": 4,
   "avis_publics": {
     "epuise": true,
@@ -81,5 +106,504 @@
       "apple:mc/mosthelpful",
       "apple:mc/mostrecent"
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "How To Build The Future: Supabase",
+      "d": "2026-12-04",
+      "n": [
+        "To Build The",
+        "For How",
+        "Paul Copplestone",
+        "Ant Wilson",
+        "Hacker News"
+      ]
+    },
+    {
+      "t": "He Helped Build Grok. Now He’s Betting Against the Labs.",
+      "d": "2026-12-03",
+      "n": [
+        "He Helped Build Grok",
+        "Now He’s Betting Against",
+        "Igor Babuschkin"
+      ]
+    },
+    {
+      "t": "How To Build A Jet Engine From Scratch",
+      "d": "2026-11-24",
+      "n": [
+        "To Build",
+        "Jet Engine From Scratch",
+        "Boom Supersonic",
+        "Hard Tech",
+        "Blake Scholl"
+      ]
+    },
+    {
+      "t": "How To Build The Future: Eric Glyman, Co-CEO of Ramp",
+      "d": "2026-11-18",
+      "n": [
+        "To Build The",
+        "Eric Glyman",
+        "Garry Tan"
+      ]
+    },
+    {
+      "t": "The Rise Of AI Coworkers",
+      "d": "2026-11-16",
+      "n": [
+        "Lauren Tan",
+        "Roman Ugarte",
+        "Grok Bot"
+      ]
+    },
+    {
+      "t": "How To Build The Future: Paul Graham & Amjad Masad",
+      "d": "2026-11-07",
+      "n": [
+        "To Build The",
+        "Paul Graham",
+        "Amjad Masad"
+      ]
+    },
+    {
+      "t": "How To Go From Researcher to Founder",
+      "d": "2026-11-04",
+      "n": [
+        "To Go From",
+        "Visiting Partner Francois Chaubard",
+        "Fei-Fei Li’s",
+        "Focal Systems",
+        "Startup School"
+      ]
+    },
+    {
+      "t": "What Happens When Everyone Can Build Software",
+      "d": "2026-10-30",
+      "n": [
+        "Happens When Everyone",
+        "Can Build Software",
+        "Paul Copplestone"
+      ]
+    },
+    {
+      "t": "The New Full-Stack Designer",
+      "d": "2026-10-28",
+      "n": [
+        "New Full-Stack Designer",
+        "Marvin Schwaibold",
+        "Before Shopify",
+        "Design Review",
+        "Aaron Epstein"
+      ]
+    },
+    {
+      "t": "This Is How You Should Actually Make Launch Videos",
+      "d": "2026-10-23",
+      "n": [
+        "Should Actually Make Launch",
+        "But Farza Majeed",
+        "Aaron Epstein"
+      ]
+    },
+    {
+      "t": "How To Stand Out In A World Of AI Designs",
+      "d": "2026-10-22",
+      "n": [
+        "To Stand Out",
+        "Magic Patterns",
+        "Alex Danilowicz",
+        "Design Review",
+        "Aaron Epstein"
+      ]
+    },
+    {
+      "t": "Robot-Use Agents: Why General-Purpose Models May Win in Robotics",
+      "d": "2026-09-26",
+      "n": [
+        "Robot-Use Agents",
+        "General-Purpose Models May",
+        "Philip Isola",
+        "Waddle Labs"
+      ]
+    },
+    {
+      "t": "8 Ways To Improve Your Outbound Sales",
+      "d": "2026-09-13",
+      "n": [
+        "Ways To Improve Your",
+        "Outbound Sales",
+        "Visiting Partner Christina Gilbert"
+      ]
+    },
+    {
+      "t": "Open Models Change The Economics of AI",
+      "d": "2026-09-12",
+      "n": [
+        "Open Models Change The",
+        "Jeffrey Morgan",
+        "Ollama Cloud"
+      ]
+    },
+    {
+      "t": "Paul Graham On Startups, Ambition, and Great Founders",
+      "d": "2026-09-05",
+      "n": [
+        "Paul Graham On Startups",
+        "Great Founders",
+        "Visiting Partner Vivian Shen",
+        "Paul Graham",
+        "Mountain View"
+      ]
+    },
+    {
+      "t": "The World’s Largest Electric Aircraft Just Flew",
+      "d": "2026-09-04",
+      "n": [
+        "World’s Largest Electric",
+        "Aircraft Just Flew",
+        "Heart Aerospace",
+        "Hard Tech",
+        "Gustaf Alströmer"
+      ]
+    },
+    {
+      "t": "Max Junestrand: You Need The Willingness To Learn Faster Than Anyone Else",
+      "d": "2026-08-29",
+      "n": [
+        "Max Junestrand",
+        "You Need The Willingness",
+        "To Learn Faster Than",
+        "Anyone Else",
+        "At Startup School"
+      ]
+    },
+    {
+      "t": "Susan Kare: Designing Icons & Graphics For the Original Mac",
+      "d": "2026-08-28",
+      "n": [
+        "Susan Kare",
+        "Designing Icons",
+        "Graphics For",
+        "Original Mac",
+        "At Startup School"
+      ]
+    },
+    {
+      "t": "Chelsea Finn: This is the State of the Art in Robotics",
+      "d": "2026-08-13",
+      "n": [
+        "Chelsea Finn",
+        "At Startup School",
+        "Physical Intelligence"
+      ]
+    },
+    {
+      "t": "Peter Steinberger: \"Fun Is Velocity\"",
+      "d": "2026-08-11",
+      "n": [
+        "Peter Steinberger",
+        "Fun Is Velocity",
+        "Last November",
+        "At Startup School"
+      ]
+    },
+    {
+      "t": "Max Hodak: How Startups Build Speed",
+      "d": "2026-08-10",
+      "n": [
+        "Max Hodak",
+        "Startups Build Speed",
+        "At Startup School"
+      ]
+    },
+    {
+      "t": "How To Design In The Agent Era",
+      "d": "2026-08-07",
+      "n": [
+        "To Design In",
+        "Agent Era",
+        "Design Review",
+        "Stephen Haney",
+        "General Partner Aaron Epstein"
+      ]
+    },
+    {
+      "t": "Garry Tan: Own Your Intelligence",
+      "d": "2026-08-06",
+      "n": [
+        "Garry Tan",
+        "Own Your Intelligence",
+        "At Startup School"
+      ]
+    },
+    {
+      "t": "Building the First Data Centers in Space",
+      "d": "2026-08-05",
+      "n": [
+        "First Data Centers",
+        "Philip Johnston",
+        "In November"
+      ]
+    },
+    {
+      "t": "Waymo Co-CEO Dmitri Dolgov: \"Move Fast And Ship Safely\"",
+      "d": "2026-08-04",
+      "n": [
+        "Waymo Co",
+        "Dmitri Dolgov",
+        "Move Fast And Ship",
+        "Waymo Driver",
+        "At Startup School"
+      ]
+    },
+    {
+      "t": "Patrick Collison: \"What If You Succeed?\"",
+      "d": "2026-08-03",
+      "n": [
+        "Patrick Collison",
+        "If You Succeed",
+        "John Collison",
+        "Startup School",
+        "Potrero Hill"
+      ]
+    },
+    {
+      "t": "Jeff Dean: The 1% Rule for Building in AI",
+      "d": "2026-08-01",
+      "n": [
+        "Jeff Dean",
+        "Sanjay Ghemawat",
+        "At Startup School",
+        "Google’s Chief Scientist",
+        "Diana Hu"
+      ]
+    },
+    {
+      "t": "Alexandr Wang: “This is a Once-in-a-Civilization Opportunity”",
+      "d": "2026-07-31",
+      "n": [
+        "Alexandr Wang",
+        "Once-in-a-Civilization Opportunity",
+        "Alexandr Wang's",
+        "At Startup School",
+        "Meta's Superintelligence Labs"
+      ]
+    },
+    {
+      "t": "Blake Scholl: Breaking the Supersonic Ban",
+      "d": "2026-07-29",
+      "n": [
+        "Blake Scholl",
+        "Supersonic Ban",
+        "Boom Supersonic",
+        "At Startup School",
+        "Office Depot"
+      ]
+    },
+    {
+      "t": "Sam Altman: \"Never a Better Time to Do a Startup\"",
+      "d": "2026-07-28",
+      "n": [
+        "Sam Altman",
+        "Better Time",
+        "Paul Graham",
+        "Startup School",
+        "Garry Tan"
+      ]
+    },
+    {
+      "t": "Boris Cherny: Building Claude Code",
+      "d": "2026-07-28",
+      "n": [
+        "Boris Cherny",
+        "Building Claude Code",
+        "Claude Code",
+        "Diana Hu",
+        "Startup School"
+      ]
+    },
+    {
+      "t": "Jensen Huang: The Mindset That Built NVIDIA",
+      "d": "2026-07-27",
+      "n": [
+        "Jensen Huang",
+        "Mindset That Built",
+        "At Startup School",
+        "Chase Center",
+        "Garry Tan"
+      ]
+    },
+    {
+      "t": "World Models, Explained",
+      "d": "2026-07-17",
+      "n": [
+        "World Models",
+        "Ankit Gupta",
+        "Francois Chaubard",
+        "Full Transcript"
+      ]
+    },
+    {
+      "t": "How To Better Understand Your Users",
+      "d": "2026-07-09",
+      "n": [
+        "To Better Understand",
+        "Startup School",
+        "David Lieb"
+      ]
+    },
+    {
+      "t": "Why Domain Experts Are Winning In The Age Of AI",
+      "d": "2026-06-19",
+      "n": [
+        "Domain Experts Are",
+        "Winning In The Age",
+        "Bryant Chou",
+        "Experience Gives You",
+        "Meet Bryant Chou"
+      ]
+    },
+    {
+      "t": "How To Pick A Startup Idea",
+      "d": "2026-06-17",
+      "n": [
+        "To Pick",
+        "Startup Idea",
+        "Startup School"
+      ]
+    },
+    {
+      "t": "\"The CEO Must Be the Chief AI Officer\"",
+      "d": "2026-06-10",
+      "n": [
+        "Must Be",
+        "Pedro Franceschi"
+      ]
+    },
+    {
+      "t": "How to Build an AI-Native Services Company",
+      "d": "2026-06-03",
+      "n": [
+        "Native Services Company",
+        "Startup School",
+        "Visiting Partner Charlie Warren",
+        "Likes Right",
+        "Sam Altman"
+      ]
+    },
+    {
+      "t": "How To Build Superintelligence Inside Your Company",
+      "d": "2026-05-27",
+      "n": [
+        "To Build Superintelligence",
+        "Inside Your Company",
+        "Pete Koomen",
+        "Finance Team Problem",
+        "Started It"
+      ]
+    },
+    {
+      "t": "How The Best Companies Defend Against Mediocrity And Rot",
+      "d": "2026-05-25",
+      "n": [
+        "Defend Against Mediocrity And",
+        "Main Function Garry",
+        "Eric Ries",
+        "Lean Startup",
+        "Good Companies Go"
+      ]
+    },
+    {
+      "t": "Paul Graham: Should you move to Silicon Valley?",
+      "d": "2026-05-13",
+      "n": [
+        "Paul Graham",
+        "Silicon Valley"
+      ]
+    },
+    {
+      "t": "Tokenmaxxing: How Top Builders Use AI To Do The Work Of 400 Engineers",
+      "d": "2026-05-08",
+      "n": [
+        "Top Builders Use",
+        "To Do The Work",
+        "Claude Code"
+      ]
+    },
+    {
+      "t": "Beyond Bigger Models: Recursion As The Next Scaling Law In AI",
+      "d": "2026-05-01",
+      "n": [
+        "Beyond Bigger Models",
+        "Recursion As The Next",
+        "Scaling Law In",
+        "Ankit Gupta",
+        "Francois Chaubard"
+      ]
+    },
+    {
+      "t": "How to Build the Future: Demis Hassabis",
+      "d": "2026-04-29",
+      "n": [
+        "Demis Hassabis",
+        "Nobel Prize",
+        "Garry Tan",
+        "From Chess Prodigy",
+        "What’s Missing Before We"
+      ]
+    },
+    {
+      "t": "The $9B Startup That Wants to Create a Billion New Developers",
+      "d": "2026-04-25",
+      "n": [
+        "Startup That Wants",
+        "Billion New Developers",
+        "Founder Firesides",
+        "Amjad Masad",
+        "Andrew Miklas"
+      ]
+    },
+    {
+      "t": "The Playbook For Building An AI Native Company",
+      "d": "2026-04-24",
+      "n": [
+        "Playbook For Building",
+        "Native Company",
+        "Startup School",
+        "Partner Diana Hu"
+      ]
+    },
+    {
+      "t": "Stripe Head of Design Katie Dill Breaks Down Their New Website",
+      "d": "2026-04-22",
+      "n": [
+        "Stripe Head",
+        "Design Katie Dill Breaks",
+        "Down Their New Website",
+        "Take Stripe",
+        "Design Review"
+      ]
+    },
+    {
+      "t": "The GPT Moment for Robotics Is Here",
+      "d": "2026-04-16",
+      "n": [
+        "Robotics Is Here",
+        "Physical Intelligence",
+        "Quan Vuong"
+      ]
+    },
+    {
+      "t": "This Startup Wants To Catch Cancer Before It Spreads",
+      "d": "2026-04-06",
+      "n": [
+        "Startup Wants To",
+        "Catch Cancer Before It",
+        "Hard Tech",
+        "Jared Friedman",
+        "David Tsao"
+      ]
+    }
+  ]
 }

@@ -25,40 +25,61 @@
     "numerique"
   ],
   "addedAt": "2026-05-16",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
+    {
+      "titre": "#571: Hello Python 3.15, now we can use 3.11",
+      "date": "2026-12-04",
+      "noms": [
+        "Simon Willison"
+      ],
+      "audio": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/talkpython.fm/episodes/download/571/hello-python-3.15-now-we-can-use-3.11.mp3?v=2",
+      "duree": 3795
+    },
+    {
+      "titre": "#570: Free-Threaded Python",
+      "date": "2026-11-26",
+      "noms": [
+        "Christopher Ariza",
+        "Free-threaded Python"
+      ],
+      "audio": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/talkpython.fm/episodes/download/570/free-threaded-python.mp3?v=2",
+      "duree": 3709
+    },
     {
       "titre": "#569: Connecting Agents to Data via MCP, CLI, and More",
       "date": "2026-11-16",
+      "noms": [
+        "Pamela Fox"
+      ],
       "audio": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/talkpython.fm/episodes/download/569/connecting-agents-to-data-via-mcp-cli-and-more.mp3?v=2",
       "duree": 3764
     },
     {
       "titre": "#568: Cloudflare Python Workers",
       "date": "2026-11-03",
+      "noms": [
+        "Python Workers",
+        "Hood Chatham",
+        "Gyeongjae Choi",
+        "Dominik Picheta",
+        "Cloudflare Workers"
+      ],
       "audio": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/talkpython.fm/episodes/download/568/cloudflare-python-workers.mp3?v=2",
       "duree": 3731
     },
     {
       "titre": "#567: Personal AI Agents for Pythonistas",
       "date": "2026-10-27",
+      "noms": [
+        "It's Hermes",
+        "Jeff Triplett"
+      ],
       "audio": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/talkpython.fm/episodes/download/567/personal-ai-agents-for-pythonistas.mp3?v=2",
       "duree": 3998
-    },
-    {
-      "titre": "#566: State of the art in Python 2026",
-      "date": "2026-10-17",
-      "audio": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/talkpython.fm/episodes/download/566/state-of-the-art-in-python-2026.mp3?v=2",
-      "duree": 3913
-    },
-    {
-      "titre": "#565: Tachyon, Python 3.15's Built-in Sampling Profiler",
-      "date": "2026-10-02",
-      "audio": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/talkpython.fm/episodes/download/565/tachyon-python-3.15s-built-in-sampling-profiler.mp3",
-      "duree": 5266
     }
   ],
-  "derniere_activite": "2026-11-16",
+  "derniere_activite": "2026-12-04",
   "frequence_jours": 8,
   "avis_publics": {
     "epuise": true,
@@ -81,5 +102,467 @@
       "apple:mc/mosthelpful",
       "apple:mc/mostrecent"
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "#571: Hello Python 3.15, now we can use 3.11",
+      "d": "2026-12-04",
+      "n": [
+        "Hello Python",
+        "Simon Willison"
+      ]
+    },
+    {
+      "t": "#570: Free-Threaded Python",
+      "d": "2026-11-26",
+      "n": [
+        "Free-Threaded Python",
+        "Christopher Ariza",
+        "Free-threaded Python"
+      ]
+    },
+    {
+      "t": "#569: Connecting Agents to Data via MCP, CLI, and More",
+      "d": "2026-11-16",
+      "n": [
+        "Connecting Agents",
+        "Pamela Fox"
+      ]
+    },
+    {
+      "t": "#568: Cloudflare Python Workers",
+      "d": "2026-11-03",
+      "n": [
+        "Cloudflare Python Workers",
+        "Python Workers",
+        "Hood Chatham",
+        "Gyeongjae Choi",
+        "Dominik Picheta"
+      ]
+    },
+    {
+      "t": "#567: Personal AI Agents for Pythonistas",
+      "d": "2026-10-27",
+      "n": [
+        "It's Hermes",
+        "Jeff Triplett"
+      ]
+    },
+    {
+      "t": "#566: State of the art in Python 2026",
+      "d": "2026-10-17",
+      "n": [
+        "Calvin Hendryx-Parker",
+        "Six Feet Up",
+        "Pat Decker",
+        "Reuven Lerner",
+        "Sydney Runkle"
+      ]
+    },
+    {
+      "t": "#565: Tachyon, Python 3.15's Built-in Sampling Profiler",
+      "d": "2026-10-02",
+      "n": [
+        "Built-in Sampling Profiler",
+        "Pablo Galindo Salgado",
+        "Steering Council",
+        "Bloomberg's Python"
+      ]
+    },
+    {
+      "t": "#564: EVE Online Departs for Python 3",
+      "d": "2026-09-22",
+      "n": [
+        "Online Departs",
+        "Kristinn Sigurbergsson",
+        "Jamie Bannister",
+        "Thomas Dähling"
+      ]
+    },
+    {
+      "t": "#563: Getting Started with Rust as Python Devs",
+      "d": "2026-09-16",
+      "n": [
+        "Getting Started",
+        "Python Devs",
+        "Christopher Trudeau",
+        "Talk Python"
+      ]
+    },
+    {
+      "t": "#562: DuckLake: The Lakehouse That's Just SQL and Parquet",
+      "d": "2026-09-10",
+      "n": [
+        "Lakehouse That's Just",
+        "Pedro Holanda",
+        "Guillermo Sanchez Dionis",
+        "With Quack"
+      ]
+    },
+    {
+      "t": "#561: TonIO, a Multi-threaded Async Runtime for Python",
+      "d": "2026-09-04",
+      "n": [
+        "Multi-threaded Async Runtime",
+        "So Giovanni Barillari",
+        "Talk Python"
+      ]
+    },
+    {
+      "t": "#560: Building a Research OS: From Django to 30,000 Samples",
+      "d": "2026-08-26",
+      "n": [
+        "From Django",
+        "Microsoft Excel",
+        "Shaun Chuah"
+      ]
+    },
+    {
+      "t": "#559: 12 Things You Should (and Shouldn't) Do in AWS",
+      "d": "2026-08-19",
+      "n": [
+        "Things You Should",
+        "Matt Lea",
+        "Cloud War Games"
+      ]
+    },
+    {
+      "t": "#558: Hyper-Personal Software with Python",
+      "d": "2026-08-10",
+      "n": [
+        "Hyper-Personal Software",
+        "Michael Booth"
+      ]
+    },
+    {
+      "t": "#557: Security of everything at PyCon 2026",
+      "d": "2026-08-02",
+      "n": [
+        "Seth Larson",
+        "Security Developer",
+        "Python Software Foundation",
+        "Juanita Gomez",
+        "Santa Cruz"
+      ]
+    },
+    {
+      "t": "#556: Updates on Django's Async Story",
+      "d": "2026-07-26",
+      "n": [
+        "Django's Async Story",
+        "Carlton Gibson",
+        "Django Fellow"
+      ]
+    },
+    {
+      "t": "#555: Marimo Pair - A Canvas for Agent + Developers Collaboration",
+      "d": "2026-07-13",
+      "n": [
+        "Marimo Pair",
+        "Developers Collaboration",
+        "Just Python",
+        "Trevor Manz"
+      ]
+    },
+    {
+      "t": "#554: Trustworthy AI in Healthcare and Longevity",
+      "d": "2026-07-10",
+      "n": [
+        "Sumit Gundawar"
+      ]
+    },
+    {
+      "t": "#553: All of our tools",
+      "d": "2026-06-26",
+      "n": [
+        "Python Bytes",
+        "Brian Okken",
+        "Calvin Hendryx-Parker",
+        "All Our Tools"
+      ]
+    },
+    {
+      "t": "#552: Astral joins OpenAI",
+      "d": "2026-06-17",
+      "n": [
+        "Charlie Marsh"
+      ]
+    },
+    {
+      "t": "#551: Stroll Down Startup Lane - 2026",
+      "d": "2026-06-11",
+      "n": [
+        "Stroll Down Startup Lane",
+        "Startup Row",
+        "Paul Graham",
+        "And Pixeltable",
+        "Marcel Kornacker"
+      ]
+    },
+    {
+      "t": "#550: AI Contributions and Maintainer Load in Open Source",
+      "d": "2026-05-30",
+      "n": [
+        "Maintainer Load",
+        "Open Source",
+        "Paolo Melchiorre",
+        "Django Software Foundation",
+        "Django Girls"
+      ]
+    },
+    {
+      "t": "#549: Great Docs",
+      "d": "2026-05-25",
+      "n": [
+        "Great Docs",
+        "Rich Iannone",
+        "Michael Chow",
+        "Talk Python",
+        "Great Tables"
+      ]
+    },
+    {
+      "t": "#548: Event Sourcing Design Pattern",
+      "d": "2026-05-11",
+      "n": [
+        "Event Sourcing Design Pattern",
+        "Chris May",
+        "Talk Python"
+      ]
+    },
+    {
+      "t": "#547: Parallel Python at Anyscale with Ray",
+      "d": "2026-05-06",
+      "n": [
+        "Parallel Python",
+        "Apache Spark",
+        "Edward Oakes",
+        "Richard Liaw",
+        "Talk Python"
+      ]
+    },
+    {
+      "t": "#546: Self hosting apps for Python people",
+      "d": "2026-04-27",
+      "n": [
+        "Alex Kretzschmar",
+        "Home Assistant",
+        "Docker Compose"
+      ]
+    },
+    {
+      "t": "#545: OWASP Top 10 (2025 List) for Python Devs",
+      "d": "2026-04-16",
+      "n": [
+        "Python Devs",
+        "Tanya Janca",
+        "Talk Python",
+        "Claude Code"
+      ]
+    },
+    {
+      "t": "#544: Wheel Next + Packaging PEPs",
+      "d": "2026-04-10",
+      "n": [
+        "Wheel Next",
+        "Jonathan Dekhtiar",
+        "Ralf Gommers",
+        "Charlie Marsh"
+      ]
+    },
+    {
+      "t": "#543: Deep Agents: LangChain's SDK for Agents That Plan and Delegate",
+      "d": "2026-04-01",
+      "n": [
+        "Deep Agents",
+        "Agents That Plan",
+        "Claude Code",
+        "Sydney Runkle",
+        "Talk Python"
+      ]
+    },
+    {
+      "t": "#542: Zensical - a modern static site generator",
+      "d": "2026-03-25",
+      "n": [
+        "Martin Donath's",
+        "His Material"
+      ]
+    },
+    {
+      "t": "#541: Monty - Python in Rust for AI",
+      "d": "2026-03-19",
+      "n": [
+        "Samuel Colvin"
+      ]
+    },
+    {
+      "t": "#540: Modern Python monorepo with uv and prek",
+      "d": "2026-03-13",
+      "n": [
+        "Modern Python",
+        "Apache Airflow",
+        "Jarek Potiuk",
+        "Amogh Desai"
+      ]
+    },
+    {
+      "t": "#539: Catching up with the Python Typing Council",
+      "d": "2026-03-06",
+      "n": [
+        "Python Typing Council",
+        "Jelle Zijlstra",
+        "Rebecca Chen",
+        "Carl Meyer"
+      ]
+    },
+    {
+      "t": "#538: Python in Digital Humanities",
+      "d": "2026-02-28",
+      "n": [
+        "Digital Humanities",
+        "Today I’m",
+        "David Flood"
+      ]
+    },
+    {
+      "t": "#537: Datastar: Modern web dev, simplified",
+      "d": "2026-02-21",
+      "n": [
+        "That's Datastar",
+        "Delaney Gillilan",
+        "Chris May"
+      ]
+    },
+    {
+      "t": "#536: Fly inside FastAPI Cloud",
+      "d": "2026-02-10",
+      "n": [
+        "Sebastian Ramirez",
+        "Patrick Arminio",
+        "Savannah Ostrowski",
+        "Jonathan Ehwald"
+      ]
+    },
+    {
+      "t": "#535: PyView: Real-time Python Web Apps",
+      "d": "2026-01-23",
+      "n": [
+        "Real-time Python Web Apps",
+        "Larry Ogrodnek"
+      ]
+    },
+    {
+      "t": "#534: diskcache: Your secret Python perf weapon",
+      "d": "2026-01-13",
+      "n": [
+        "Vincent Warmerdam"
+      ]
+    },
+    {
+      "t": "#533: Web Frameworks in Prod by Their Creators",
+      "d": "2026-01-05",
+      "n": [
+        "Web Frameworks",
+        "Their Creators",
+        "Talk Python",
+        "For Django",
+        "Carlton Gibson"
+      ]
+    },
+    {
+      "t": "#532: 2025 Python Year in Review",
+      "d": "2025-12-29",
+      "n": [
+        "Python Year",
+        "Barry Warsaw",
+        "Brett Cannon",
+        "Gregory Kapfhammer",
+        "Jodie Burchell"
+      ]
+    },
+    {
+      "t": "#531: Talk Python in Production",
+      "d": "2025-12-18",
+      "n": [
+        "Talk Python",
+        "Michael Kennedy"
+      ]
+    },
+    {
+      "t": "#530: anywidget: Jupyter Widgets made easy",
+      "d": "2025-12-13",
+      "n": [
+        "Jupyter Widgets",
+        "Trevor Manz"
+      ]
+    },
+    {
+      "t": "#529: Computer Science from Scratch",
+      "d": "2025-12-03",
+      "n": [
+        "Computer Science",
+        "David Kopec"
+      ]
+    },
+    {
+      "t": "#528: Python apps with LLM building blocks",
+      "d": "2025-11-30",
+      "n": [
+        "Vincent Warmerdam"
+      ]
+    },
+    {
+      "t": "#527: MCP Servers for Python Devs",
+      "d": "2025-11-10",
+      "n": [
+        "Python Devs",
+        "Model Context Protocol",
+        "Claude Code",
+        "Den Delimarsky"
+      ]
+    },
+    {
+      "t": "#526: Building Data Science with Foundation LLM Models",
+      "d": "2025-11-01",
+      "n": [
+        "Building Data Science",
+        "Hugo Bowne-Anderson"
+      ]
+    },
+    {
+      "t": "#525: NiceGUI Goes 3.0",
+      "d": "2025-10-27",
+      "n": [
+        "Nice Guy",
+        "Rodja Trappe",
+        "Falko Schindler"
+      ]
+    },
+    {
+      "t": "#524: 38 things Python developers should learn in 2025",
+      "d": "2025-10-20",
+      "n": [
+        "Peter Wang",
+        "Calvin Hendrix-Parker"
+      ]
+    },
+    {
+      "t": "#523: Pyrefly: Fast, IDE-friendly typing for Python",
+      "d": "2025-10-13",
+      "n": [
+        "Abby Mitchell",
+        "Danny Yang",
+        "Kyle Into"
+      ]
+    },
+    {
+      "t": "#522: Data Sci Tips and Tricks from CodeCut.ai",
+      "d": "2025-10-06",
+      "n": [
+        "Data Sci Tips",
+        "Khuyen Tran"
+      ]
+    }
+  ]
 }

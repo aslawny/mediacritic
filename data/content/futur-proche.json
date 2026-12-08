@@ -26,35 +26,61 @@
     "histoire"
   ],
   "addedAt": "2026-08-05",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
       "titre": "Marketing & ROI : ton CEO ne comprend pas tes chiffres",
       "date": "2026-11-16",
+      "noms": [
+        "Dominique Trémouille",
+        "Georges Augue",
+        "Marketing Science Advisor",
+        "Marketing Science Lead",
+        "Marie Miguet"
+      ],
       "audio": "https://audio.ausha.co/b3qGg7h2aP3G.mp3?t=1794772296",
       "duree": 3620
     },
     {
       "titre": "Salaires & Rem : on sait combien tu gagnes",
       "date": "2026-10-22",
+      "noms": [
+        "Dominique Trémouille",
+        "Baromètre Rémunération",
+        "Sarah Vallet de Payraud"
+      ],
       "audio": "https://audio.ausha.co/OdYDPSanNew7.mp3?t=1792649045",
       "duree": 2904
     },
     {
       "titre": "Social Ads : ce que les plateformes ne disent pas",
       "date": "2026-10-01",
+      "noms": [
+        "Dominique Trémouille",
+        "Social Ads",
+        "Mony Chhim",
+        "Maxence Vanderswalmen",
+        "Make Sense",
+        "Romain Delhomme"
+      ],
       "audio": "https://audio.ausha.co/0mYlGTX8LQv3.mp3?t=1790796473",
       "duree": 4247
     },
     {
       "titre": "D'où on vient, où on va : futur proche évolue",
       "date": "2026-08-24",
+      "noms": [
+        "Dominique Trémouille"
+      ],
       "audio": "https://audio.ausha.co/ZG54kHm38Wzm.mp3?t=1787524890",
       "duree": 1853
     },
     {
       "titre": "AI Overviews débarque - Moins de clics + plus chers = ?",
       "date": "2026-08-04",
+      "noms": [
+        "Dominique Trémouille"
+      ],
       "audio": "https://audio.ausha.co/gk1AWHGv7ZqK.mp3?t=1785827450",
       "duree": 3388
     }
@@ -86,5 +112,300 @@
         "texte": "Un incontournable pour les passionnés de marketing, au sens large"
       }
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Marketing & ROI : ton CEO ne comprend pas tes chiffres",
+      "d": "2026-11-16",
+      "n": [
+        "Georges Augue",
+        "Marketing Science Advisor",
+        "Marketing Science Lead",
+        "Marie Miguet"
+      ]
+    },
+    {
+      "t": "Salaires & Rem : on sait combien tu gagnes",
+      "d": "2026-10-22",
+      "n": [
+        "Baromètre Rémunération",
+        "Sarah Vallet de Payraud"
+      ]
+    },
+    {
+      "t": "Social Ads : ce que les plateformes ne disent pas",
+      "d": "2026-10-01",
+      "n": [
+        "Social Ads",
+        "Mony Chhim",
+        "Maxence Vanderswalmen",
+        "Make Sense",
+        "Romain Delhomme"
+      ]
+    },
+    {
+      "t": "On a cassé le revenu : on fait quoi maintenant ?",
+      "d": "2026-07-15",
+      "n": [
+        "Selma Chauvin",
+        "Lise Yacoub",
+        "Marketing Partner",
+        "Pascale Splingart",
+        "Business Partner"
+      ]
+    },
+    {
+      "t": "IA & Marketing : où est la créativité ?",
+      "d": "2026-06-24",
+      "n": [
+        "Jonathan Gilbert",
+        "Directeur du Planning Strat"
+      ]
+    },
+    {
+      "t": "Les RP explosent : médias, créateurs, LLM",
+      "d": "2026-05-25",
+      "n": [
+        "Relations Presse",
+        "Hugo Décrypte",
+        "Julie Albet",
+        "Corporate Comm Lea"
+      ]
+    },
+    {
+      "t": "Communauté : side project ou game changer ?",
+      "d": "2026-04-20",
+      "n": [
+        "Faustine Rohr-Lacoste",
+        "Community Lead",
+        "Ambre Prigent"
+      ]
+    },
+    {
+      "t": "Sans Brand, c'est déjà la fin (B2C, B2B, même combat)",
+      "d": "2026-03-19",
+      "n": [
+        "Ici Dom",
+        "Gap France",
+        "Florian Deveaux",
+        "Bonne Gueule",
+        "Nicolas Hurbin"
+      ]
+    },
+    {
+      "t": "Outbound : strat' premium ou spam organisé ?",
+      "d": "2026-02-17",
+      "n": [
+        "Communauté Marketing",
+        "Ici Dom",
+        "Romain Rougier",
+        "Outbound Expert",
+        "Julien Rio"
+      ]
+    },
+    {
+      "t": "Impact & business : et si agir rapportait gros ?",
+      "d": "2026-01-20",
+      "n": [
+        "Ici Dom",
+        "Hélène Draoulec",
+        "Manon Le Bourdiec",
+        "Pauline Vettier",
+        "Chief Impact Officer"
+      ]
+    },
+    {
+      "t": "SEO / GEO : la fin d'une ère ?",
+      "d": "2025-11-30",
+      "n": [
+        "Generative Engine Optimization",
+        "Search Console",
+        "Edouard Hocde",
+        "Captain Contrat",
+        "Valentine Chelius"
+      ]
+    },
+    {
+      "t": "L'international, c'est pas si loin ! (avec le Marketing bien placé)",
+      "d": "2025-10-16",
+      "n": [
+        "Leaders Marketing",
+        "Marketing Withings",
+        "Dorothée Grou",
+        "Dir Market Chivas"
+      ]
+    },
+    {
+      "t": "IA, choisis ton camp : réel fossoyeur ou émancipateur du marketing ?",
+      "d": "2025-07-24",
+      "n": [
+        "Ici Dominique Trémouille",
+        "Leaders Marketing",
+        "Charles Hagelsteen",
+        "Gaëlle Le Goff"
+      ]
+    },
+    {
+      "t": "Teaser 09 : en 2025, l'IA bouleverse le jeu Marketing en profondeur",
+      "d": "2025-07-20",
+      "n": [
+        "Leaders Marketing",
+        "Charles Hagelsteen"
+      ]
+    },
+    {
+      "t": "Sapiens, émotions & leadership marketing : 50 000 ans plus tard",
+      "d": "2025-06-26",
+      "n": [
+        "Ici Dominique Trémouille",
+        "Leaders Marketing",
+        "L'apparition de Sapiens",
+        "Sandie Giacobi",
+        "Marketing Experience"
+      ]
+    },
+    {
+      "t": "Teaser #08 : la peur, la meilleure amie du Marketeur",
+      "d": "2025-06-23",
+      "n": [
+        "Ici Dominique Trémouille",
+        "Leaders Marketing",
+        "L'apparition de Sapiens",
+        "Sandie Giacobi",
+        "Marketing Experience"
+      ]
+    },
+    {
+      "t": "Search, Marque, Grands Comptes : tout bascule !",
+      "d": "2025-05-27",
+      "n": [
+        "Grands Comptes",
+        "Leaders Marketing",
+        "L'évolution du Search",
+        "Mix Marketing",
+        "Jérémy Lacoste"
+      ]
+    },
+    {
+      "t": "Teaser #07 : la fin du Search qu'on connaissait ? (spoiler : oui)",
+      "d": "2025-05-19",
+      "n": [
+        "Leaders Marketing",
+        "Jérémy Lacoste",
+        "Elise Bioche",
+        "Demand Gen",
+        "Content Director"
+      ]
+    },
+    {
+      "t": "Retail & Marketing : les liaisons précieuses ?",
+      "d": "2025-04-24",
+      "n": [
+        "Leaders Marketing",
+        "Mathilde Avenati",
+        "Chief Marketing",
+        "Retail Officer de La Chambre",
+        "Open Garden"
+      ]
+    },
+    {
+      "t": "Teaser #06 : le retail media, si game changer que ça ?",
+      "d": "2025-04-20",
+      "n": [
+        "Leaders Marketing",
+        "Mathilde Avenati",
+        "Chief Marketing",
+        "Retail Officer de La Chambre"
+      ]
+    },
+    {
+      "t": "2025 : enfin la fin du marketing traditionnel ?",
+      "d": "2025-03-12",
+      "n": [
+        "Jolhane Leite",
+        "Community Guy",
+        "Lise Yacoub",
+        "Business Sidekick",
+        "Sarah Perrin"
+      ]
+    },
+    {
+      "t": "Teaser #05 : les secrets du Community Mode",
+      "d": "2025-03-04",
+      "n": [
+        "Community Mode",
+        "Ici Dominique Trémouille",
+        "Jolhane Leite",
+        "Business Sidekick",
+        "Field Marketing Manager"
+      ]
+    },
+    {
+      "t": "Incarner son Marketing : events, personal branding, réseau pro",
+      "d": "2025-02-13",
+      "n": [
+        "Agence La Toile",
+        "Ici Dominique Trémouille",
+        "Air France",
+        "Selma Chauvin"
+      ]
+    },
+    {
+      "t": "Teaser #04 : les events : c'est quoi le ROI, en vrai ?",
+      "d": "2025-02-04",
+      "n": [
+        "Ici Dominique Trémouille",
+        "Rachel Lesage",
+        "Agence La"
+      ]
+    },
+    {
+      "t": "En 2025, marketer autrement : néobanque verte, B2B de niche & silver economy",
+      "d": "2025-01-12",
+      "n": [
+        "Manager Marketing",
+        "Lucie De Antoni",
+        "Sébastien Jentile",
+        "Delphine Feautrier"
+      ]
+    },
+    {
+      "t": "Teaser 03 : Marketer une néobanque verte & des marchés de niche",
+      "d": "2025-01-06",
+      "n": [
+        "Lucie De Antoni"
+      ]
+    },
+    {
+      "t": "Marketing B2B, la révolution : peak season, innovation & exploser à l'international",
+      "d": "2024-12-02",
+      "n": [
+        "Marine Hérande",
+        "Gift Cards",
+        "Peak Season",
+        "Innovation Collective"
+      ]
+    },
+    {
+      "t": "Teaser 02 : Peak season, Innovation & Performer à l'inter",
+      "d": "2024-11-26",
+      "n": [
+        "Peak Season",
+        "Innovation Collective",
+        "Marine Hérande",
+        "Gift Cards",
+        "Manager Marketing"
+      ]
+    },
+    {
+      "t": "Marketing For Good, for real ? Consigne, Branding & nouveaux modèles",
+      "d": "2024-11-10",
+      "n": [
+        "Marketing For Good",
+        "Clara Bruet",
+        "Queen du Branding",
+        "Puis Nicolas"
+      ]
+    }
+  ]
 }

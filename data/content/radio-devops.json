@@ -25,11 +25,14 @@
     "tech",
     "numérique"
   ],
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
       "titre": "🐳 Les limites du Docker Hub | En Solo",
       "date": "2025-04-02",
+      "noms": [
+        "Docker Hub"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/5df7c112b9e5bf6d176cbfcb/e/67ed5049506c6c628c14e243/media.mp3",
       "duree": 920
     },
@@ -42,18 +45,29 @@
     {
       "titre": "✊ C'est quoi un syndicat ? | Radio DevOps Hors Série 1/3",
       "date": "2024-10-30",
+      "noms": [
+        "L'image de Solidaires"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/5df7c112b9e5bf6d176cbfcb/e/672100f1b4c51fd5694e1d93/media.mp3",
       "duree": 5629
     },
     {
       "titre": "😓 Pourquoi j'appelle les ESN \"Marchands de viande\" ? | En Solo HS",
       "date": "2024-09-04",
+      "noms": [
+        "Christophe Casalegno"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/5df7c112b9e5bf6d176cbfcb/e/66d5b2070091d48517ef2ab1/media.mp3",
       "duree": 1741
     },
     {
       "titre": "🛑 J'arrête Actus DevOps ! | En Solo",
       "date": "2024-08-05",
+      "noms": [
+        "Baptiste Gaillet",
+        "Centre Scientifique",
+        "Technique du Bâtiment"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/5df7c112b9e5bf6d176cbfcb/e/66b0eee7a406fc4eb1e278a0/media.mp3",
       "duree": 1063
     }
@@ -85,5 +99,432 @@
         "texte": "Un excellent podcast sur le Devops et tout ce qui tourne autour. En tant qu’architecte Si je n’ai pas toujours le temps de tout creuser et ce podcast me permet d’avoir le vernis nécessaire et surtout des vrais retours terrain avec des intervenants passionnés et de qualité.…"
       }
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "🐳 Les limites du Docker Hub | En Solo",
+      "d": "2025-04-02",
+      "n": [
+        "Docker Hub",
+        "En Solo"
+      ]
+    },
+    {
+      "t": "✊ C'est quoi un syndicat ? | Radio DevOps Hors Série 1/3",
+      "d": "2024-10-30",
+      "n": [
+        "L'image de Solidaires"
+      ]
+    },
+    {
+      "t": "😓 Pourquoi j'appelle les ESN \"Marchands de viande\" ? | En Solo HS",
+      "d": "2024-09-04",
+      "n": [
+        "En Solo",
+        "Christophe Casalegno"
+      ]
+    },
+    {
+      "t": "🛑 J'arrête Actus DevOps ! | En Solo",
+      "d": "2024-08-05",
+      "n": [
+        "J'arrête Actus",
+        "En Solo",
+        "Baptiste Gaillet",
+        "Centre Scientifique",
+        "Technique du Bâtiment"
+      ]
+    },
+    {
+      "t": "🍿 Suite du feuilleton Broadcom VMWare | ADO Court",
+      "d": "2024-07-14",
+      "n": [
+        "René Ribaud",
+        "Software Engineer",
+        "Nida Légé"
+      ]
+    },
+    {
+      "t": "🪦 L’open source d’entreprise est mort ! | ADO Court",
+      "d": "2024-07-07",
+      "n": [
+        "René Ribaud",
+        "Software Engineer",
+        "Nida Légé"
+      ]
+    },
+    {
+      "t": "💲 647 000 australiens sans retraite à cause de Google Cloud ! | ADO Court",
+      "d": "2024-06-30",
+      "n": [
+        "Google Cloud",
+        "René Ribaud",
+        "Software Engineer",
+        "Nida Légé"
+      ]
+    },
+    {
+      "t": "🗑️ Google cloud perd des données | Actus DevOps juin 2024",
+      "d": "2024-06-26",
+      "n": [
+        "Sortie de Traefik",
+        "René Ribaud",
+        "Software Engineer"
+      ]
+    },
+    {
+      "t": "🎉 Sortie de Traefik 3.0 | ADO Court",
+      "d": "2024-06-24",
+      "n": [
+        "Sortie de Traefik",
+        "René Ribaud",
+        "Software Engineer",
+        "Nida Légé"
+      ]
+    },
+    {
+      "t": "💣 Attaque de Microsoft Office 365 | ADO Court",
+      "d": "2024-06-17",
+      "n": [
+        "Attaque de Microsoft Office",
+        "René Ribaud",
+        "Software Engineer",
+        "Nicolas Ledez"
+      ]
+    },
+    {
+      "t": "📺 Les vidéos de Devoxx sont sorties | ADO Court",
+      "d": "2024-06-16",
+      "n": [
+        "Nicolas Ledez",
+        "Software Engineer"
+      ]
+    },
+    {
+      "t": "↩️ NGINX : Retour à l'open source | ADO Court",
+      "d": "2024-06-10",
+      "n": [
+        "René Ribaud",
+        "Software Engineer",
+        "Nicolas Ledez"
+      ]
+    },
+    {
+      "t": "🖥️ Proxmox VE 8.2 | ADO Court",
+      "d": "2024-06-09",
+      "n": [
+        "En Aparté",
+        "Valentin Ouvrard",
+        "Nicolas Ledez"
+      ]
+    },
+    {
+      "t": "🤔 C'est quoi le DevOps | ADO Court",
+      "d": "2024-06-03",
+      "n": [
+        "René Ribaud",
+        "Software Engineer",
+        "Nicolas Ledez"
+      ]
+    },
+    {
+      "t": "⚡ Comment améliorer la performance des applications ? | ADO Court",
+      "d": "2024-06-02",
+      "n": [
+        "Nicolas Ledez"
+      ]
+    },
+    {
+      "t": "💰 Terraform et Ansible chez Red Hat | Actus DevOps Mai 2024",
+      "d": "2024-05-29",
+      "n": [
+        "Red Hat",
+        "Nicolas Ledez"
+      ]
+    },
+    {
+      "t": "🆕 L'offre Scaleway RISC-V | ADO Court",
+      "d": "2024-05-27",
+      "n": [
+        "L'offre Scaleway",
+        "Léonard de Vinci"
+      ]
+    },
+    {
+      "t": "💵 IBM achète HashiCorp | ADO Court",
+      "d": "2024-05-26",
+      "n": [
+        "Red Hat"
+      ]
+    },
+    {
+      "t": "🍮 Le DevOps c'est du flan | ADO Court",
+      "d": "2024-05-19",
+      "n": [
+        "René Ribaud",
+        "Software Engineer"
+      ]
+    },
+    {
+      "t": "Changements sur le podcast | En Solo Hors-Série",
+      "d": "2024-05-17",
+      "n": [
+        "En Solo Hors-Série",
+        "Baptiste Gaillet",
+        "Centre Scientifique",
+        "Technique du Bâtiment"
+      ]
+    },
+    {
+      "t": "🌩️ Les plus gros fournisseurs cloud | Actus DevOps Avril 2024",
+      "d": "2024-04-24",
+      "n": [
+        "Nouvel Équilibre du Cloud"
+      ]
+    },
+    {
+      "t": "🤔 Qu'est-ce que le DevOps et pourquoi il est mort ? | Actus DevOps Mars 2024",
+      "d": "2024-03-26",
+      "n": [
+        "Attaque de Microsoft",
+        "René Ribaud",
+        "Software Engineer"
+      ]
+    },
+    {
+      "t": "🤑 Deviens freelance DevOps en collectif | En Aparté avec Daniel Gonçalves",
+      "d": "2024-03-13",
+      "n": [
+        "En Aparté",
+        "Daniel Gonçalves",
+        "Kevin Hoffman"
+      ]
+    },
+    {
+      "t": "🪦 La CNIL enterre la souveraineté numérique | Actus DevOps février 2024",
+      "d": "2024-02-21",
+      "n": [
+        "Léonard de Vinci"
+      ]
+    },
+    {
+      "t": "😱 Ça bouge chez Hashicorp | Actus DevOps janvier 2024",
+      "d": "2024-01-24",
+      "n": [
+        "Sortie de Rudder",
+        "Léonard de Vinci"
+      ]
+    },
+    {
+      "t": "🤯 Il deploie 200 VM avec terraform et proxmox | En Aparté avec Valentin Ouvrard",
+      "d": "2024-01-10",
+      "n": [
+        "En Aparté",
+        "Valentin Ouvrard",
+        "Utiliser Terraform",
+        "Interface Web",
+        "Kelsey Hightower"
+      ]
+    },
+    {
+      "t": "🤼‍♂️ Debat Kubernetes et LTS | Actus DevOps decembre 2023",
+      "d": "2023-12-20",
+      "n": [
+        "Debat Kubernetes",
+        "Christophe Chaudier"
+      ]
+    },
+    {
+      "t": "🤯 API Kube pour Docker ! | Actus DevOps novembre 2023",
+      "d": "2023-11-29",
+      "n": [
+        "Linux Kernel",
+        "Openstack Bobcat",
+        "Nicolas Ledez"
+      ]
+    },
+    {
+      "t": "🧰 Nos setups Hardware & Software indispensables pour Freelances et pros du DevOps ! | Radio DevOps #35",
+      "d": "2023-11-01",
+      "n": [
+        "Christophe Chaudier",
+        "Léonard de Vinci"
+      ]
+    },
+    {
+      "t": "🔎 Le DevOps en 2023 ? | Actus DevOps Octobre 2023",
+      "d": "2023-10-18",
+      "n": [
+        "Rapport Dora",
+        "Christophe Chaudier"
+      ]
+    },
+    {
+      "t": "🛋️ DevOps fullstack | En Aparté avec Nicolas Ledez",
+      "d": "2023-10-04",
+      "n": [
+        "En Aparté",
+        "Nicolas Ledez",
+        "Découvrez Nicolas",
+        "École Admin Sys",
+        "Christophe Chaudier"
+      ]
+    },
+    {
+      "t": "⚡️ Changement de licence pour Terraform ! | Actus DevOps Septembre 2023",
+      "d": "2023-09-20",
+      "n": [
+        "Christophe Chaudier",
+        "René Ribaud",
+        "Software Engineer"
+      ]
+    },
+    {
+      "t": "🛋️Le métier de Consultant DevOps | En Aparté avec Axel Demontoux",
+      "d": "2023-09-06",
+      "n": [
+        "En Aparté",
+        "Axel Demontoux",
+        "Litte Team",
+        "Administrateur Cloud"
+      ]
+    },
+    {
+      "t": "📉 Déclin de l'Open Source en Europe ? | Actus DevOps Août 2023",
+      "d": "2023-08-23",
+      "n": [
+        "Open Source",
+        "Docker Hub",
+        "Logiciel Libre",
+        "Rejoins Lydra",
+        "Christophe Chaudier"
+      ]
+    },
+    {
+      "t": "🐋 Docker fait l'acquisition de Mutagen ! | Actus DevOps Juillet 2023",
+      "d": "2023-07-26",
+      "n": [
+        "Drama Red Hathttps",
+        "Firefox Multi-Account Containers"
+      ]
+    },
+    {
+      "t": "🛋️ Le métier d'Administrateur Système DevOps | En Aparté Rahma Sinien",
+      "d": "2023-07-12",
+      "n": [
+        "Administrateur Système",
+        "En Aparté Rahma Sinien",
+        "Rahma Sinien"
+      ]
+    },
+    {
+      "t": "💼Vague de licenciement dans la tech ? | Actus DevOps Juin 2023",
+      "d": "2023-06-28",
+      "n": [
+        "Christophe Chaudier",
+        "René Ribaud",
+        "Erwan Ben Soudien",
+        "Baptiste Gaillet"
+      ]
+    },
+    {
+      "t": "🖥️ L'ARM revient chez Scaleway | En Aparté avec Sébastien Luttringer",
+      "d": "2023-06-14",
+      "n": [
+        "En Aparté",
+        "Sébastien Luttringer",
+        "L'équipe Scaleway Labs"
+      ]
+    },
+    {
+      "t": "🌨️ Nouveau service de stockage à froid chez OVH Cloud | Actus DevOps Mai 2023",
+      "d": "2023-05-24",
+      "n": [
+        "Vidéo de Linus Tech Tips"
+      ]
+    },
+    {
+      "t": "🛋️ Streameuse, Home Lab et Rudder | En Aparté avec Nida",
+      "d": "2023-05-10",
+      "n": [
+        "Home Lab",
+        "En Aparté",
+        "Utilisation de Proxmox"
+      ]
+    },
+    {
+      "t": "🦊 Mozilla se lance dans l'intelligence artificielle ? | Actus DevOps Avril 2023",
+      "d": "2023-04-26",
+      "n": [
+        "Souveraineté Numérique",
+        "Octave Klaba",
+        "Christophe Chaudier",
+        "Télécom Saint-Étienne",
+        "Nicolas Ledez"
+      ]
+    },
+    {
+      "t": "📻 Modules et Playbooks, cap sur Ansible ! | Radio DevOps #33",
+      "d": "2023-04-12",
+      "n": [
+        "Christophe Chaudier"
+      ]
+    },
+    {
+      "t": "🔵 Retour sur la première KCD France ! | Actus DevOps Mars 2023",
+      "d": "2023-03-29",
+      "n": [
+        "Christophe Chaudier",
+        "Télécom Saint-Étienne",
+        "Nicolas Ledez",
+        "René Ribaud"
+      ]
+    },
+    {
+      "t": "🛋️ SRE, Le métier DevOps par excellence ! | En Aparté avec Kevin Davin",
+      "d": "2023-03-15",
+      "n": [
+        "En Aparté",
+        "Kevin Davin",
+        "Site Reliability Engineer",
+        "Kubernetes The Hard Way",
+        "Télécom Saint-Étienne"
+      ]
+    },
+    {
+      "t": "📻 Quel stack pour des conteneurs en prod ? | Radio DevOps #32",
+      "d": "2023-03-01",
+      "n": [
+        "Serverless Containers",
+        "Christophe Chaudier"
+      ]
+    },
+    {
+      "t": "🌩️ OVH Cloud Dans La Sauce | Actus DevOps Février 2023",
+      "d": "2023-02-22",
+      "n": [
+        "Cloud Dans La Sauce",
+        "Xen Orchestra"
+      ]
+    },
+    {
+      "t": "🛋️ Technicien support | En Aparté #13 avec Cyprien Wacogne",
+      "d": "2023-02-08",
+      "n": [
+        "En Aparté",
+        "Cyprien Wacogne",
+        "Télécom Saint-Étie"
+      ]
+    },
+    {
+      "t": "📻 Le Savoir-être en entreprise | Radio DevOps #31",
+      "d": "2023-02-02",
+      "n": [
+        "Christophe Chaudier",
+        "René Ribaud",
+        "Erwan Ben Soudien",
+        "Toucan Toco"
+      ]
+    }
+  ]
 }

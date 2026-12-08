@@ -24,35 +24,53 @@
     "endurance"
   ],
   "addedAt": "2026-06-03",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
       "titre": "Pourquoi Messi s'appelle-t-il Lionel ?",
       "date": "2022-12-16",
+      "noms": [
+        "Lionel Messi",
+        "Clément Lefebvre"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/61a505294caabf0012ce350e/e/639c8f4e68d14400115332c2/media.mp3",
       "duree": 114
     },
     {
       "titre": "Pourquoi le Super Bowl a été créé ?",
       "date": "2022-12-16",
+      "noms": [
+        "Clément Lefebvre",
+        "Super Bowl"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/61a505294caabf0012ce350e/e/639c4b50c69dde001139f83e/media.mp3",
       "duree": 151
     },
     {
       "titre": "Pourquoi certains footballeurs jouent avec des chaussettes trouées ?",
       "date": "2022-12-15",
+      "noms": [
+        "Clément Lefebvre"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/61a505294caabf0012ce350e/e/639c4af7ed65dd0011869517/media.mp3",
       "duree": 114
     },
     {
       "titre": "Pourquoi le ballon de football a longtemps été noir et blanc ?",
       "date": "2022-12-13",
+      "noms": [
+        "Clément Lefebvre"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/61a505294caabf0012ce350e/e/6398f91dacab8f001150f7eb/media.mp3",
       "duree": 123
     },
     {
       "titre": "Pourquoi Cristiano Ronaldo porte le numéro 7 ?",
       "date": "2022-12-13",
+      "noms": [
+        "Clément Lefebvre",
+        "Cristiano Ronaldo"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/61a505294caabf0012ce350e/e/6398f8e690f16a001061a746/media.mp3",
       "duree": 122
     }
@@ -80,5 +98,177 @@
       "apple:mc/mosthelpful",
       "apple:mc/mostrecent"
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Pourquoi Messi s'appelle-t-il Lionel ?",
+      "d": "2022-12-16",
+      "n": [
+        "Lionel Messi"
+      ]
+    },
+    {
+      "t": "Pourquoi le Super Bowl a été créé ?",
+      "d": "2022-12-16",
+      "n": [
+        "Super Bowl"
+      ]
+    },
+    {
+      "t": "Pourquoi Cristiano Ronaldo porte le numéro 7 ?",
+      "d": "2022-12-13",
+      "n": [
+        "Cristiano Ronaldo"
+      ]
+    },
+    {
+      "t": "[REDIFFUSION] Pourquoi Edson Arantes do Nascimento s'appelle Pelé ?",
+      "d": "2022-12-09",
+      "n": [
+        "Edson Arantes",
+        "Lionel Messi",
+        "Cristiano Ronaldo",
+        "Zinédine Zidane"
+      ]
+    },
+    {
+      "t": "Pourquoi Michael Jordan a contribué à l’arrivée des shorts longs au basket ?",
+      "d": "2022-11-28",
+      "n": [
+        "Michael Jordan"
+      ]
+    },
+    {
+      "t": "Pourquoi Nadal joue-t-il de la main gauche... alors qu'il est droitier ?",
+      "d": "2022-11-24",
+      "n": [
+        "Rafael Nadal"
+      ]
+    },
+    {
+      "t": "Pourquoi Tiger Woods porte-t-il du rouge le dernier jour de chaque tournoi ?",
+      "d": "2022-11-23",
+      "n": [
+        "Tiger Woods"
+      ]
+    },
+    {
+      "t": "Pourquoi Lewis Hamilton porte le numéro 44 sur sa Formule 1 ?",
+      "d": "2022-11-16",
+      "n": [
+        "Lewis Hamilton"
+      ]
+    },
+    {
+      "t": "Pourquoi les All Blacks réalisent le haka avant un match ?",
+      "d": "2022-11-15",
+      "n": [
+        "All Blacks"
+      ]
+    },
+    {
+      "t": "Pourquoi les Jeux Olympiques ont-ils une mascotte ?",
+      "d": "2022-11-13",
+      "n": [
+        "Jeux Olympiques",
+        "Jeux Olympiques de Paris"
+      ]
+    },
+    {
+      "t": "Pourquoi le départ du Vendée Globe n'est pas donné à une heure ronde ?",
+      "d": "2022-11-09",
+      "n": [
+        "Vendée Globe"
+      ]
+    },
+    {
+      "t": "Pourquoi Cantona a écopé de neuf mois de suspension en 1995 ?",
+      "d": "2022-11-07",
+      "n": [
+        "Eric Cantona"
+      ]
+    },
+    {
+      "t": "Pourquoi la Route du Rhum s’appelle ainsi ?",
+      "d": "2022-11-02",
+      "n": [
+        "Route du Rhum"
+      ]
+    },
+    {
+      "t": "Pourquoi les joueurs de West Ham sont-ils appelés les \"Marteaux\" ?",
+      "d": "2022-11-02",
+      "n": [
+        "West Ham"
+      ]
+    },
+    {
+      "t": "Pourquoi la Juventus Turin joue avec un maillot noir et blanc ?",
+      "d": "2022-10-24",
+      "n": [
+        "Juventus Turin"
+      ]
+    },
+    {
+      "t": "Pourquoi y a-t-il des jets d'eau à l'arrivée des plongeurs ?",
+      "d": "2022-10-23",
+      "n": [
+        "Au Red Bull Cliff"
+      ]
+    },
+    {
+      "t": "Pourquoi Borg a pris sa retraite à 26 ans ?",
+      "d": "2022-10-17",
+      "n": [
+        "Björn Borg",
+        "Grand Chelem"
+      ]
+    },
+    {
+      "t": "Pourquoi faut-il shooter en 24 secondes maximum au basket ?",
+      "d": "2022-10-17",
+      "n": [
+        "Danny Biasone"
+      ]
+    },
+    {
+      "t": "Pourquoi le PSG et l'OM se détestent ?",
+      "d": "2022-10-12",
+      "n": [
+        "Olympique de Marseille",
+        "Paris Saint-Germain"
+      ]
+    },
+    {
+      "t": "[REDIFFUSION] Pourquoi l'hymne du RC Toulon s'appelle le \"Pilou Pilou\" ?",
+      "d": "2022-10-06",
+      "n": [
+        "Pilou Pilou",
+        "Rugby Club Toulonnais"
+      ]
+    },
+    {
+      "t": "Pourquoi Pierre Gasly porte le numéro 10 sur sa Formule 1 ?",
+      "d": "2022-10-05",
+      "n": [
+        "Pierre Gasly",
+        "Grand Prix"
+      ]
+    },
+    {
+      "t": "Pourquoi y a-t-il un départ fictif lors des étapes du Tour de France ?",
+      "d": "2022-10-04",
+      "n": [
+        "Tour de France"
+      ]
+    },
+    {
+      "t": "Pourquoi la Juventus Turin est surnommée la Vieille Dame ?",
+      "d": "2022-10-03",
+      "n": [
+        "Juventus Turin",
+        "Vieille Dame"
+      ]
+    }
+  ]
 }

@@ -26,8 +26,14 @@
     "famille"
   ],
   "addedAt": "2026-07-21",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
+    {
+      "titre": "Le flocon de neige",
+      "date": "2026-11-25",
+      "audio": "https://anchor.fm/s/10771b238/podcast/play/129795581/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-20%2Fce614af2-4e5e-e689-6cdd-6918b76ec6ea.mp3",
+      "duree": 608
+    },
     {
       "titre": "Pourquoi les crottes d’oreille n’ont-elles pas le goût du miel ?",
       "date": "2026-11-11",
@@ -43,6 +49,9 @@
     {
       "titre": "Pourquoi les gymnastes sont petits ?",
       "date": "2026-10-14",
+      "noms": [
+        "Centre de Préparation des Gymnastes"
+      ],
       "audio": "https://anchor.fm/s/10771b238/podcast/play/127006243/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-7%2F59262249-20f5-28cc-fd9f-403ecffe815c.mp3",
       "duree": 505
     },
@@ -51,16 +60,10 @@
       "date": "2026-09-30",
       "audio": "https://anchor.fm/s/10771b238/podcast/play/126178353/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-23%2Fa1120a0c-1c4d-6472-40d9-d0cf9536f345.mp3",
       "duree": 558
-    },
-    {
-      "titre": "Comment se sont créées les planètes ?",
-      "date": "2026-09-16",
-      "audio": "https://anchor.fm/s/10771b238/podcast/play/125445281/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-9%2F57d42cf0-dc23-97d0-a91d-2d441c1a847f.mp3",
-      "duree": 480
     }
   ],
-  "derniere_activite": "2026-11-11",
-  "frequence_jours": 7,
+  "derniere_activite": "2026-11-25",
+  "frequence_jours": 13,
   "avis_publics": {
     "epuise": true,
     "releve": "2026-11-11",
@@ -82,5 +85,64 @@
       "apple:mc/mosthelpful",
       "apple:mc/mostrecent"
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "On joue ! Petit Bac spécial automne",
+      "d": "2026-10-28",
+      "n": [
+        "Petit Bac"
+      ]
+    },
+    {
+      "t": "Pourquoi les gymnastes sont petits ?",
+      "d": "2026-10-14",
+      "n": [
+        "Centre de Préparation des Gymnastes"
+      ]
+    },
+    {
+      "t": "Pourquoi on a des grains de beauté ?",
+      "d": "2026-06-17",
+      "n": [
+        "Semeurs de Beauté"
+      ]
+    },
+    {
+      "t": "Pourquoi le maïs saute pour faire du pop-corn ?",
+      "d": "2026-02-25",
+      "n": [
+        "Entraînement des Super-Maïs",
+        "Costume Nuage"
+      ]
+    },
+    {
+      "t": "Tu préfères - Version Noël 🎄",
+      "d": "2025-12-17",
+      "n": [
+        "Version Noël"
+      ]
+    },
+    {
+      "t": "Pourquoi les bonhommes en pain d'épices sont en forme de bonhomme ?",
+      "d": "2025-12-03",
+      "n": [
+        "Moyen Âge"
+      ]
+    },
+    {
+      "t": "Interview de Petite Héroïne : Rose - 6 ans",
+      "d": "2025-11-12",
+      "n": [
+        "Petite Héroïne"
+      ]
+    },
+    {
+      "t": "Interview de Petit Héros : Gaspard - 6 ans",
+      "d": "2025-10-15",
+      "n": [
+        "Petit Héros"
+      ]
+    }
+  ]
 }

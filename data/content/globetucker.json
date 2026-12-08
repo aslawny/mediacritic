@@ -26,7 +26,7 @@
     "culture"
   ],
   "addedAt": "2026-06-24",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
       "titre": "Globetucker - Étape 44 : Cuba !",
@@ -43,18 +43,29 @@
     {
       "titre": "Globetucker - Etape 42 : la Republique dominicaine !",
       "date": "2025-04-21",
+      "noms": [
+        "République Dominicaine",
+        "Las Terrenas"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/6533d9e210feb40013d67fd9/e/68065f4d3808841569213ed1/media.mp3",
       "duree": 4126
     },
     {
       "titre": "Globetucker - Étape 41 : le Sri Lanka !",
       "date": "2025-04-07",
+      "noms": [
+        "Sri Lanka"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/6533d9e210feb40013d67fd9/e/67ed6113d4b40d7b30ebbda2/media.mp3",
       "duree": 4052
     },
     {
       "titre": "Globetucker - Escale 8 : Entretien avec Le P’tit Reporter en Afrique !",
       "date": "2025-02-17",
+      "noms": [
+        "Afrique du Maroc",
+        "Cape Town"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/6533d9e210feb40013d67fd9/e/67b32b8abce64a06018ab9b5/media.mp3",
       "duree": 4084
     }
@@ -86,5 +97,126 @@
         "texte": "Samuel est agréable à écouter. À chaque nouvel épisode, découvrez un nouveau pays grâce aux paroles de ses invités. Les sujets sont intéressants.…"
       }
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Globetucker - Etape 42 : la Republique dominicaine !",
+      "d": "2025-04-21",
+      "n": [
+        "République Dominicaine",
+        "Las Terrenas"
+      ]
+    },
+    {
+      "t": "Globetucker - Étape 41 : le Sri Lanka !",
+      "d": "2025-04-07",
+      "n": [
+        "Sri Lanka"
+      ]
+    },
+    {
+      "t": "Globetucker - Escale 8 : Entretien avec Le P’tit Reporter en Afrique !",
+      "d": "2025-02-17",
+      "n": [
+        "P’tit Reporter",
+        "Afrique du Maroc",
+        "Cape Town"
+      ]
+    },
+    {
+      "t": "Globetucker - Etape 40 : le Cambodge !",
+      "d": "2025-02-03",
+      "n": [
+        "Angkor Wat",
+        "Phnom Penh",
+        "Koh Rong"
+      ]
+    },
+    {
+      "t": "Globetucker - Étape 39 : Maurice !",
+      "d": "2025-01-20",
+      "n": [
+        "Morne Brabant"
+      ]
+    },
+    {
+      "t": "Globetucker - Étape 37 : L’Estonie et la Finlande !",
+      "d": "2024-12-23",
+      "n": [
+        "En Estonie"
+      ]
+    },
+    {
+      "t": "Globetucker - Escale 6 : PVT en Australie !",
+      "d": "2024-11-18",
+      "n": [
+        "Programme Vacances-Travail"
+      ]
+    },
+    {
+      "t": "Globetucker - Étape 34 : EAU et Oman !",
+      "d": "2024-11-04",
+      "n": [
+        "Émirats Arabes Unis",
+        "Abu Dhabi"
+      ]
+    },
+    {
+      "t": "Globetucker - Étape 29 : Madagascar !",
+      "d": "2024-09-23",
+      "n": [
+        "Océan Indien"
+      ]
+    },
+    {
+      "t": "Globetucker - Étape 25 : la Namibie !",
+      "d": "2024-06-11",
+      "n": [
+        "Océan Atlantique"
+      ]
+    },
+    {
+      "t": "Globetucker - Étape 22 : Salvador et Honduras !",
+      "d": "2024-05-20",
+      "n": [
+        "Amérique Centrale"
+      ]
+    },
+    {
+      "t": "Globetucker - Étape 20 : La Colombie !",
+      "d": "2024-05-06",
+      "n": [
+        "Amérique du Sud"
+      ]
+    },
+    {
+      "t": "Globetucker - Étape 17 : l’Afrique du Sud !",
+      "d": "2024-04-15",
+      "n": [
+        "Afrique du Sud",
+        "Nelson Mandela"
+      ]
+    },
+    {
+      "t": "Globetucker - Escale 1 : le Programme Vacances Travail (PVT) !",
+      "d": "2023-12-25",
+      "n": [
+        "Programme Vacances Travail"
+      ]
+    },
+    {
+      "t": "Globetucker - Étape 6 : Le Mexique !",
+      "d": "2023-12-18",
+      "n": [
+        "Baja California Del Sur"
+      ]
+    },
+    {
+      "t": "Globetucker - Etape 4 : La Malaisie !",
+      "d": "2023-12-04",
+      "n": [
+        "Kuala Lumpur"
+      ]
+    }
+  ]
 }

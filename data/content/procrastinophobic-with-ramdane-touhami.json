@@ -25,35 +25,64 @@
     "business"
   ],
   "addedAt": "2026-10-26",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
       "titre": "Barbara Hulanicki, a world within a store",
       "date": "2026-10-25",
+      "noms": [
+        "Ramdane Touhami",
+        "In Procrastinophobic",
+        "Barbara Hulanicki"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/64abc2c6e55ebb0011b86569/e/6ad8d7b9f92693313cc35d69/media.mp3",
       "duree": 1963
     },
     {
       "titre": "James Wines, the deconstructing architect",
       "date": "2025-09-25",
+      "noms": [
+        "Ramdane Touhami",
+        "In Procrastinophobic",
+        "James Wines"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/64abc2c6e55ebb0011b86569/e/68c05df3b494ca82a2f0e03c/media.mp3",
       "duree": 1556
     },
     {
       "titre": "Jonio Takahashi, a journey in fashion design pt.2",
       "date": "2025-07-14",
+      "noms": [
+        "Ramdane Touhami",
+        "In Procrastinophobic"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/64abc2c6e55ebb0011b86569/e/6874e88bea74e132fbb1deed/media.mp3",
       "duree": 1398
     },
     {
       "titre": "Jonio Takahashi, a journey in fashion design pt.1",
       "date": "2025-07-07",
+      "noms": [
+        "Ramdane Touhami",
+        "In Procrastinophobic",
+        "Rei Kawakubo",
+        "Comme des Garçons"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/64abc2c6e55ebb0011b86569/e/686bf5e0adc6a61ba8ed4493/media.mp3",
       "duree": 1310
     },
     {
       "titre": "Vijay Prashad, a story of humanism",
       "date": "2024-07-10",
+      "noms": [
+        "Ramdane Touhami",
+        "In Procrastinophobic",
+        "Indian Marxist",
+        "Professor Vijay Prashad",
+        "Tri-Continental Institute For Social",
+        "Noam Chomksy",
+        "Elsa Daynac Hosted"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/64abc2c6e55ebb0011b86569/e/668e5abad8d91bef335f2067/media.mp3",
       "duree": 4419
     }
@@ -81,5 +110,73 @@
       "apple:mc/mosthelpful",
       "apple:mc/mostrecent"
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Barbara Hulanicki, a world within a store",
+      "d": "2026-10-25",
+      "n": [
+        "Barbara Hulanicki"
+      ]
+    },
+    {
+      "t": "James Wines, the deconstructing architect",
+      "d": "2025-09-25",
+      "n": [
+        "James Wines"
+      ]
+    },
+    {
+      "t": "Jonio Takahashi, a journey in fashion design pt.2",
+      "d": "2025-07-14",
+      "n": [
+        "Jonio Takahashi"
+      ]
+    },
+    {
+      "t": "Jonio Takahashi, a journey in fashion design pt.1",
+      "d": "2025-07-07",
+      "n": [
+        "Jonio Takahashi",
+        "Rei Kawakubo",
+        "Comme des Garçons"
+      ]
+    },
+    {
+      "t": "Vijay Prashad, a story of humanism",
+      "d": "2024-07-10",
+      "n": [
+        "Vijay Prashad",
+        "Indian Marxist",
+        "Professor Vijay Prashad",
+        "Tri-Continental Institute For Social",
+        "Noam Chomksy"
+      ]
+    },
+    {
+      "t": "Nigel Cabourn, the legendary designer",
+      "d": "2024-06-13",
+      "n": [
+        "Nigel Cabourn",
+        "Newcastle Fashion College",
+        "Cricket Manufacturing Limited",
+        "Paul Smith"
+      ]
+    },
+    {
+      "t": "Laraaji, music as a cure",
+      "d": "2024-01-19",
+      "n": [
+        "New Age",
+        "Brian Eno"
+      ]
+    },
+    {
+      "t": "Yvon Lambert, une vie au service de l' Art",
+      "d": "2023-12-24",
+      "n": [
+        "Yvon Lambert"
+      ]
+    }
+  ]
 }

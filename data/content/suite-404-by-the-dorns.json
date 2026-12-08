@@ -27,7 +27,7 @@
     "famille"
   ],
   "addedAt": "2026-05-16",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
       "titre": "S1. E16. Les dessous de l'influence Partie 2",
@@ -50,12 +50,19 @@
     {
       "titre": "S1. E13. Dans les coulisses du Festival de Cannes",
       "date": "2026-06-07",
+      "noms": [
+        "Festival de Cannes"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/699f2a71ed94f5e3264d579e/e/6a214f31e25fe33c7c3afc1b/media.mp3",
       "duree": 1743
     },
     {
       "titre": "S1. E12. Je te donnerais un rein, mais pas la dernière tartine de Nutella - Lola & Hugo sans filtre",
       "date": "2026-05-31",
+      "noms": [
+        "Peninsula Paris",
+        "Oréal Professionnel"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/699f2a71ed94f5e3264d579e/e/6a183da1029c20a5f6e2377d/media.mp3",
       "duree": 1582
     }
@@ -83,5 +90,124 @@
       "apple:mc/mosthelpful",
       "apple:mc/mostrecent"
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "S1. E13. Dans les coulisses du Festival de Cannes",
+      "d": "2026-06-07",
+      "n": [
+        "Festival de Cannes"
+      ]
+    },
+    {
+      "t": "S1. E12. Je te donnerais un rein, mais pas la dernière tartine de Nutella - Lola & Hugo sans filtre",
+      "d": "2026-05-31",
+      "n": [
+        "Peninsula Paris",
+        "Oréal Professionnel"
+      ]
+    },
+    {
+      "t": "S1. E11. Argent, vision du couple et liberté : la reconstruction de Sophie",
+      "d": "2026-05-17",
+      "n": [
+        "Peninsula Paris"
+      ]
+    },
+    {
+      "t": "S1. E10. Concilier études et influence, mission possible ?",
+      "d": "2026-05-10",
+      "n": [
+        "Peninsula Paris",
+        "Oréal Professionnel"
+      ]
+    },
+    {
+      "t": "S1. E9. Les dessous de l'influence",
+      "d": "2026-05-03",
+      "n": [
+        "Peninsula Paris",
+        "Oréal Professionnel"
+      ]
+    },
+    {
+      "t": "S1. E8. On répond à VOS questions !",
+      "d": "2026-04-26",
+      "n": [
+        "Royal Monceau",
+        "Estée Lauder"
+      ]
+    },
+    {
+      "t": "S1. E7. De femme à femme ft. Sylvie Tellier",
+      "d": "2026-04-19",
+      "n": [
+        "Sylvie Tellier",
+        "Élue Miss France",
+        "Royal Monceau",
+        "Estée Lauder"
+      ]
+    },
+    {
+      "t": "S1. E6. Le divorce : le nouveau départ qui a tout fait basculer",
+      "d": "2026-04-12",
+      "n": [
+        "Royal Monceau",
+        "Estée Lauder"
+      ]
+    },
+    {
+      "t": "S1. E5. La famille s'agrandit ! Ft. Lena et Alex Tamburini",
+      "d": "2026-04-05",
+      "n": [
+        "Alex Tamburini",
+        "Royal Monceau",
+        "Estée Lauder"
+      ]
+    },
+    {
+      "t": "S1. E4. Grandir avec les réseaux sociaux, ça change quoi ?",
+      "d": "2026-03-22",
+      "n": [
+        "Mademoiselle Soph",
+        "Lola Dorn",
+        "Hugo Dorn",
+        "Hôtel Kimpton Saint-Honoré Paris",
+        "Oréal Paris"
+      ]
+    },
+    {
+      "t": "S1. E3. C'est quoi \"réussir sa vie\" ?",
+      "d": "2026-03-15",
+      "n": [
+        "Mademoiselle Soph",
+        "Lola Dorn",
+        "Hugo Dorn",
+        "Hôtel Kimpton Saint-Honoré Paris",
+        "Oréal Paris"
+      ]
+    },
+    {
+      "t": "S1. E2. Comment gérer un business familial ?",
+      "d": "2026-03-08",
+      "n": [
+        "Mademoiselle Soph",
+        "Lola Dorn",
+        "Hugo Dorn",
+        "Family Business",
+        "Looks du Jour"
+      ]
+    },
+    {
+      "t": "S1. E1. Qui sommes-nous ?",
+      "d": "2026-02-28",
+      "n": [
+        "Mademoiselle Soph",
+        "Lola Dorn",
+        "Hugo Dorn",
+        "Hôtel Kimpton Saint-Honoré",
+        "Oréal Paris"
+      ]
+    }
+  ]
 }

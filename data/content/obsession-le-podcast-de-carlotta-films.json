@@ -27,23 +27,46 @@
     "series"
   ],
   "addedAt": "2026-05-31",
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
       "titre": "Épisode 3 : BERGMAN",
       "date": "2023-01-13",
+      "noms": [
+        "Fabrice du Welz",
+        "Fathi Beddiar",
+        "Ingmar Bergman",
+        "David Lynch",
+        "Lars von Trier",
+        "Takeshi Kitano",
+        "Walter Hill",
+        "Bergman Photos"
+      ],
       "audio": "https://audio.ausha.co/yekMEimpNYD0.mp3?t=1673260123",
       "duree": 4804
     },
     {
       "titre": "Épisode 2 : MIDNIGHT COLLECTION",
       "date": "2022-12-16",
+      "noms": [
+        "Fabrice du Welz",
+        "Fathi Beddiar",
+        "Midnight Collection",
+        "Midninight Collection",
+        "Amaury Voslion"
+      ],
       "audio": "https://audio.ausha.co/blpn9t6O086m.mp3?t=1671094527",
       "duree": 4577
     },
     {
       "titre": "Épisode 1 : PASOLINI",
       "date": "2022-11-11",
+      "noms": [
+        "Fabrice du Welz",
+        "Fathi Beddiar",
+        "Pier Paolo Pasolini",
+        "Amaury Voslion"
+      ],
       "audio": "https://audio.ausha.co/omZkjuG7AMzE.mp3?t=1667898646",
       "duree": 4936
     }
@@ -71,5 +94,42 @@
       "apple:mc/mosthelpful",
       "apple:mc/mostrecent"
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Épisode 3 : BERGMAN",
+      "d": "2023-01-13",
+      "n": [
+        "Fabrice du Welz",
+        "Fathi Beddiar",
+        "Ingmar Bergman",
+        "David Lynch",
+        "Lars von Trier",
+        "Takeshi Kitano",
+        "Walter Hill",
+        "Bergman Photos"
+      ]
+    },
+    {
+      "t": "Épisode 2 : MIDNIGHT COLLECTION",
+      "d": "2022-12-16",
+      "n": [
+        "Fabrice du Welz",
+        "Fathi Beddiar",
+        "Midnight Collection",
+        "Midninight Collection",
+        "Amaury Voslion"
+      ]
+    },
+    {
+      "t": "Épisode 1 : PASOLINI",
+      "d": "2022-11-11",
+      "n": [
+        "Fabrice du Welz",
+        "Fathi Beddiar",
+        "Pier Paolo Pasolini",
+        "Amaury Voslion"
+      ]
+    }
+  ]
 }

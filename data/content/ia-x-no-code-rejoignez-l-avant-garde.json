@@ -25,35 +25,62 @@
     "numerique"
   ],
   "addedAt": "2026-05-16",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
       "titre": "No-Code & Voyages #6 : Discussion avec Axel, télétravailler en Asie avec une armée d'agents IA",
       "date": "2026-11-19",
+      "noms": [
+        "Hong Kong",
+        "Japantown de Saigon"
+      ],
       "audio": "https://audio.hosakka.studio/episodes/podcast-alex.mp3",
       "duree": 3506
     },
     {
       "titre": "No-Code & Voyages #5 : discussion avec Patrice Nordey, expert du numérique en Chine",
       "date": "2026-11-12",
+      "noms": [
+        "Patrice Nordey",
+        "Suivre Patrice",
+        "Site de Trajectry"
+      ],
       "audio": "https://audio.hosakka.studio/episodes/itw-patrice-nordey.mp3",
       "duree": 2750
     },
     {
       "titre": "Note vocale #102 : en live depuis Hanoï (agents IA, Fable 5.2 et burnout)",
       "date": "2026-11-11",
+      "noms": [
+        "Mathieu Stefani",
+        "Claude Code",
+        "Brain Fry",
+        "Context Fatigue",
+        "Approval Fatigue",
+        "Bending Spoons",
+        "Documentaire Mathieu Stefani"
+      ],
       "audio": "https://audio.hosakka.studio/episodes/episodedu11112026.mp3",
       "duree": 984
     },
     {
       "titre": "AI Game #20 : Vibe coding anarchique, cybersécurité et IA",
       "date": "2026-11-09",
+      "noms": [
+        "Elon Musk",
+        "Mistral Large",
+        "Mistral Vibe",
+        "L'arrêt des Custom"
+      ],
       "audio": "https://audio.hosakka.studio/episodes/aigame20.mp3",
       "duree": 2702
     },
     {
       "titre": "Note vocale #101 : Depuis la Chine : IA, cyberpunk et sieste au WeWork",
       "date": "2026-11-04",
+      "noms": [
+        "Hong Kong"
+      ],
       "audio": "https://audio.hosakka.studio/episodes/04-11-2026%2C%2014-47_canal_gauche.mp3",
       "duree": 808
     }
@@ -81,5 +108,372 @@
       "apple:mc/mosthelpful",
       "apple:mc/mostrecent"
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "No-Code & Voyages #6 : Discussion avec Axel, télétravailler en Asie avec une armée d'agents IA",
+      "d": "2026-11-19",
+      "n": [
+        "Hong Kong",
+        "Japantown de Saigon"
+      ]
+    },
+    {
+      "t": "No-Code & Voyages #5 : discussion avec Patrice Nordey, expert du numérique en Chine",
+      "d": "2026-11-12",
+      "n": [
+        "Patrice Nordey",
+        "Suivre Patrice",
+        "Site de Trajectry"
+      ]
+    },
+    {
+      "t": "Note vocale #102 : en live depuis Hanoï (agents IA, Fable 5.2 et burnout)",
+      "d": "2026-11-11",
+      "n": [
+        "Mathieu Stefani",
+        "Claude Code",
+        "Brain Fry",
+        "Context Fatigue",
+        "Approval Fatigue"
+      ]
+    },
+    {
+      "t": "AI Game #20 : Vibe coding anarchique, cybersécurité et IA",
+      "d": "2026-11-09",
+      "n": [
+        "Elon Musk",
+        "Mistral Large",
+        "Mistral Vibe",
+        "L'arrêt des Custom"
+      ]
+    },
+    {
+      "t": "Note vocale #101 : Depuis la Chine : IA, cyberpunk et sieste au WeWork",
+      "d": "2026-11-04",
+      "n": [
+        "Depuis la Chine",
+        "Hong Kong"
+      ]
+    },
+    {
+      "t": "Not Only Code #9 : freelances no-code en difficultés et nouvelles technos",
+      "d": "2026-10-21",
+      "n": [
+        "Not Only Code",
+        "Miniature Studio",
+        "Benjamin Code",
+        "Quitter Vercel"
+      ]
+    },
+    {
+      "t": "Radio Vibe Code #12 : Administrer ses serveurs avec des agents IA",
+      "d": "2026-10-19",
+      "n": [
+        "Vibe Coding",
+        "Uptime Kuma"
+      ]
+    },
+    {
+      "t": "Note vocale #100 : modèles IA, le grand bluff ?",
+      "d": "2026-10-07",
+      "n": [
+        "Sortie de Mistral",
+        "Muse de Meta",
+        "Hugging Face"
+      ]
+    },
+    {
+      "t": "AI Game #19 : Micro-SaaS menacés, skills Claude et rachat d'Airtable",
+      "d": "2026-09-29",
+      "n": [
+        "Claude Code",
+        "Grok Bot",
+        "Muse de Meta",
+        "Bending Spoon",
+        "Hugging Face"
+      ]
+    },
+    {
+      "t": "Interview #5 : Shubham Sharma et le futur de l'automatisation",
+      "d": "2026-09-25",
+      "n": [
+        "Shubham Sharma",
+        "Claude Code"
+      ]
+    },
+    {
+      "t": "Not Only Code #8 : le point de rentrée",
+      "d": "2026-09-19",
+      "n": [
+        "Not Only Code",
+        "Bending Spoons",
+        "Cybernetica de Tariq Krim",
+        "Plugin Make"
+      ]
+    },
+    {
+      "t": "No-Code & Voyages #4 : Rencontre avec Pierre-Yves Garcia de 9x à Berlin",
+      "d": "2026-09-17",
+      "n": [
+        "Pierre-Yves Garcia",
+        "Cambridge Innovation Campus"
+      ]
+    },
+    {
+      "t": "Note vocale #97 : OpenRouter racheté par Stripe : le futur du routage IA",
+      "d": "2026-08-20",
+      "n": [
+        "Hugging Face",
+        "Black Hat"
+      ]
+    },
+    {
+      "t": "Note vocale #96 : Hack de Hugging Face, agents IA et transcription de podcast en local",
+      "d": "2026-08-16",
+      "n": [
+        "Hack de Hugging Face",
+        "Hugging Face",
+        "Luna Invicta"
+      ]
+    },
+    {
+      "t": "Note vocale #95 : Acquisition d'Airtable par Bending Spoons : faut-il s'inquiéter ?",
+      "d": "2026-08-12",
+      "n": [
+        "Bending Spoons",
+        "Portfolio Bending Spoons"
+      ]
+    },
+    {
+      "t": "Note vocale #94 : Modèles frontières, Kimi 3 et agents qui effacent vos fichiers",
+      "d": "2026-07-18",
+      "n": [
+        "Vidéo de Mo Bitar"
+      ]
+    },
+    {
+      "t": "Radio Vibe Code #10 : On répond aux questions des auditeur.rices avec Xavier",
+      "d": "2026-07-14",
+      "n": [
+        "No-Code France",
+        "Vibe Coding",
+        "Claude Code",
+        "Pi Agent"
+      ]
+    },
+    {
+      "t": "Note vocale #93 : Reprendre la main sur nos outils et nos cerveaux ?",
+      "d": "2026-07-13",
+      "n": [
+        "Anne Alombert",
+        "Cybernetica de Tariq Krim",
+        "Vidéo Arte",
+        "Livre Anne Alombert"
+      ]
+    },
+    {
+      "t": "AI Game #18 : Vibe coding, agents IA et opportunités freelance",
+      "d": "2026-07-10",
+      "n": [
+        "Claude Code"
+      ]
+    },
+    {
+      "t": "Note vocale #92 : Retour de No-Code Week, acquisition de Contournement et réflexions sur l'IA",
+      "d": "2026-07-06",
+      "n": [
+        "Retour de No-Code Week",
+        "No-Code Week",
+        "Stéphane Distinguin",
+        "Sophia Antipolis",
+        "Human After All de Daft"
+      ]
+    },
+    {
+      "t": "Not Only Code #7 : Discussion sur l'automatisation et l'IA à mi-2026",
+      "d": "2026-06-15",
+      "n": [
+        "Not Only Code",
+        "Actu de Lilian"
+      ]
+    },
+    {
+      "t": "Note vocale #91 : Claude Fable et Mythos 5 : la fin des forfaits illimités",
+      "d": "2026-06-10",
+      "n": [
+        "Claude Fable",
+        "Présentation de Claude Fable"
+      ]
+    },
+    {
+      "t": "Radio Vibe Code #9 : On en est où du développement assisté par IA ?",
+      "d": "2026-06-09",
+      "n": [
+        "Alex So"
+      ]
+    },
+    {
+      "t": "Interview #4 : Alex So yes et le futur du dev avec l'IA (enregistré à TechReady)",
+      "d": "2026-06-06",
+      "n": [
+        "Alex So",
+        "Driven Development",
+        "Product Owner",
+        "Drive Dev"
+      ]
+    },
+    {
+      "t": "AI Game #17 : Claude Code, Xano et l'essor du vibe coding en équipe",
+      "d": "2026-05-29",
+      "n": [
+        "Claude Code",
+        "Écosystème Anthropic"
+      ]
+    },
+    {
+      "t": "Note vocale #90 : Anthropic, SpaceX et le retour de rando",
+      "d": "2026-05-25",
+      "n": [
+        "Demis Hassabis",
+        "André Karpathy"
+      ]
+    },
+    {
+      "t": "Note vocale #89 : Décryptage de la construction de l'écosystème Anthropic",
+      "d": "2026-05-04",
+      "n": [
+        "Entre Claude Code",
+        "Claude Code",
+        "Claude Cowork",
+        "Claude Routines"
+      ]
+    },
+    {
+      "t": "AI Game #16 : OpenClaw vs Hermès, Claude en mode Teams et adoption par les équipes",
+      "d": "2026-04-24",
+      "n": [
+        "Déploiement de Claude Team"
+      ]
+    },
+    {
+      "t": "Note vocale #88 : Tokenmaxxing, Claude Opus 4.7 et conférence GenAI France",
+      "d": "2026-04-20",
+      "n": [
+        "Claude Opus"
+      ]
+    },
+    {
+      "t": "Not Only Code #6 : Quand l'entrepreneur devient augmenté",
+      "d": "2026-04-09",
+      "n": [
+        "Not Only Code"
+      ]
+    },
+    {
+      "t": "AI Game #15 : OpenClaw en équipe : architecture, sécurité et skills",
+      "d": "2026-03-27",
+      "n": [
+        "Claude Cowork"
+      ]
+    },
+    {
+      "t": "Note vocale #87 : OpenAI ferme Sora pour un recentrage stratégique face à Anthropic",
+      "d": "2026-03-25",
+      "n": [
+        "Newsletter Ben Tossell",
+        "Fermeture de Sora",
+        "Claude Code",
+        "Claude Cowork"
+      ]
+    },
+    {
+      "t": "Note vocale #86 : Vibe Coding chez Contournement, Claw vs Cowork : L'ère agentique",
+      "d": "2026-03-20",
+      "n": [
+        "Vibe Coding",
+        "Petit Traité de Vibe Coding",
+        "Nicolas Grenier",
+        "Cercle des Ops",
+        "Claude Cowork"
+      ]
+    },
+    {
+      "t": "Radio Vibe Code #7 : État des lieux 2025 : outils, workflows et nouvelles pratiques",
+      "d": "2026-03-10",
+      "n": [
+        "Workflow de Xavier"
+      ]
+    },
+    {
+      "t": "Note vocale #85 : Ecrire un livre avec Claude Code et mes reflexions sur l'IA",
+      "d": "2026-03-09",
+      "n": [
+        "Claude Code",
+        "Open Code",
+        "Newsletter Tariq Krim"
+      ]
+    },
+    {
+      "t": "Not Only Code #5 : Refaire ses propres SaaS avec l'IA",
+      "d": "2026-03-03",
+      "n": [
+        "Not Only Code",
+        "Claude Code",
+        "Meilleur Tools"
+      ]
+    },
+    {
+      "t": "AI Game #14 : OpenClaw, Claude Cowork et les agents IA au travail",
+      "d": "2026-02-27",
+      "n": [
+        "Claude Cowork",
+        "Claude Code",
+        "Cloud Cowork"
+      ]
+    },
+    {
+      "t": "Note vocale #84 : Distillation chinoise, sécurité IA et mes recos culturelles",
+      "d": "2026-02-26",
+      "n": [
+        "Maniac de Benjamin Labatut",
+        "John von Neumann",
+        "Claude Code Security",
+        "Livre Maniac"
+      ]
+    },
+    {
+      "t": "Note vocale #83 : Touraine Tech, OpenClaw décevant et LLMs chinois",
+      "d": "2026-02-16",
+      "n": [
+        "Touraine Tech"
+      ]
+    },
+    {
+      "t": "Note vocale #81 : Moltbook et OpenClaw : l'expérience fascinante autour des agents IA",
+      "d": "2026-02-02",
+      "n": [
+        "Rejoindre Moltbook"
+      ]
+    },
+    {
+      "t": "Note vocale #80 : Kimi K2.5 face à Claude (et Clawdbot 🤦)",
+      "d": "2026-01-29",
+      "n": [
+        "Claude Opus",
+        "Cercle des Ops",
+        "Article Linkedin"
+      ]
+    },
+    {
+      "t": "Note vocale #79 : Claude Code : arrêtez l'over-engineering et revenez aux fondamentaux",
+      "d": "2026-01-22",
+      "n": [
+        "Claude Code",
+        "Snow Camp",
+        "Vibe Coding Camp",
+        "Claude Cowork"
+      ]
+    }
+  ]
 }

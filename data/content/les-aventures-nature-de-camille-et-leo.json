@@ -27,35 +27,84 @@
     "famille"
   ],
   "addedAt": "2026-07-06",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
       "titre": "#12 Action Grand Tétras",
       "date": "2023-11-21",
+      "noms": [
+        "Alice Butaud",
+        "Laurence Courtois",
+        "Sabine Zovighian",
+        "Studio Radio France",
+        "Sophie Bissantz",
+        "Manuel Couturier",
+        "Pierre Henry",
+        "Aurélie Miermont"
+      ],
       "audio": "https://audio.ausha.co/BQxa1cG6W8xb.mp3?t=1692610838",
       "duree": 681
     },
     {
       "titre": "#11 Un cerf en galère",
       "date": "2023-08-29",
+      "noms": [
+        "Alice Butaud",
+        "Laurence Courtois",
+        "Studio Radio France",
+        "Gilles Marsalet",
+        "Manuel Couturier",
+        "Titouan Labarre",
+        "Étienne Colin",
+        "Aurélie Miermont"
+      ],
       "audio": "https://audio.ausha.co/oZeL2tzMDmRL.mp3?t=1692609912",
       "duree": 575
     },
     {
       "titre": "# 10 Expédition Écureuil",
       "date": "2023-06-28",
+      "noms": [
+        "Maman Écureuil",
+        "Laurence Courtois",
+        "Studio Radio France Bruitages",
+        "Sophie Bissantz Prise",
+        "Manuel Couturier",
+        "Aurélie Miermont Musique",
+        "Agathe Le Bourdonnec",
+        "Rémi Goutalier"
+      ],
       "audio": "https://audio.ausha.co/B6K1asx8LEY5.mp3?t=1687942560",
       "duree": 710
     },
     {
       "titre": "#9 Défi Papillon de nuit",
       "date": "2023-06-28",
+      "noms": [
+        "Laurence Courtois",
+        "Sabine Zovighian Production",
+        "Studio Radio France Bruitages",
+        "Manuel Couturier",
+        "Rémi Goutalier",
+        "Samuel Charle",
+        "Découvrez Ekolien"
+      ],
       "audio": "https://audio.ausha.co/BMDGzFxKMZ8Z.mp3?t=1687942494",
       "duree": 591
     },
     {
       "titre": "#8 Un lièvre en péril",
       "date": "2023-06-28",
+      "noms": [
+        "Alice Butaud Réalisation",
+        "Laurence Courtois",
+        "Studio Radio France Bruitages",
+        "Manuel Couturier",
+        "Michaël Liot Avec Agathe",
+        "Rémi Goutalier",
+        "Jean-Christophe Frèche",
+        "Découvrez Ekolien"
+      ],
       "audio": "https://audio.ausha.co/yAJDOT9G1EKP.mp3?t=1687942450",
       "duree": 674
     }
@@ -83,5 +132,128 @@
       "apple:mc/mosthelpful",
       "apple:mc/mostrecent"
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "#12 Action Grand Tétras",
+      "d": "2023-11-21",
+      "n": [
+        "Action Grand Tétras",
+        "Sophie Bissantz",
+        "Pierre Henry"
+      ]
+    },
+    {
+      "t": "#11 Un cerf en galère",
+      "d": "2023-08-29",
+      "n": [
+        "Gilles Marsalet",
+        "Titouan Labarre",
+        "Étienne Colin"
+      ]
+    },
+    {
+      "t": "# 10 Expédition Écureuil",
+      "d": "2023-06-28",
+      "n": [
+        "Expédition Écureuil",
+        "Maman Écureuil",
+        "Studio Radio France Bruitages",
+        "Sophie Bissantz Prise",
+        "Aurélie Miermont Musique"
+      ]
+    },
+    {
+      "t": "#9 Défi Papillon de nuit",
+      "d": "2023-06-28",
+      "n": [
+        "Défi Papillon",
+        "Sabine Zovighian Production",
+        "Studio Radio France Bruitages",
+        "Rémi Goutalier",
+        "Samuel Charle"
+      ]
+    },
+    {
+      "t": "#8 Un lièvre en péril",
+      "d": "2023-06-28",
+      "n": [
+        "Alice Butaud Réalisation",
+        "Studio Radio France Bruitages",
+        "Michaël Liot Avec Agathe",
+        "Rémi Goutalier",
+        "Jean-Christophe Frèche"
+      ]
+    },
+    {
+      "t": "#7 Gendarmes à la rescousse !",
+      "d": "2023-03-21",
+      "n": [
+        "Gilles Marsalet",
+        "Titouan Labarre",
+        "Étienne Colin"
+      ]
+    },
+    {
+      "t": "#6 SOS Canards Siffleurs",
+      "d": "2022-12-01",
+      "n": [
+        "Canards Siffleurs",
+        "Gilles Marsalet",
+        "Titouan Labarre",
+        "Étienne Colin"
+      ]
+    },
+    {
+      "t": "#5 Opération Hérisson",
+      "d": "2022-11-24",
+      "n": [
+        "Opération Hérisson",
+        "Gilles Marsalet",
+        "Titouan Labarre",
+        "Étienne Colin"
+      ]
+    },
+    {
+      "t": "#4 Alerte chez les Marmottes",
+      "d": "2022-05-16",
+      "n": [
+        "Bertrand Amiel",
+        "Éric Boisset",
+        "Kevin Delcourt",
+        "Bruno Mourlan"
+      ]
+    },
+    {
+      "t": "#3 Tempête chez les Hulottes",
+      "d": "2022-05-16",
+      "n": [
+        "Bertrand Amiel",
+        "Éric Boisset",
+        "Kevin Delcourt",
+        "Bruno Mourlan"
+      ]
+    },
+    {
+      "t": "#2 Panique à la ruche",
+      "d": "2022-05-16",
+      "n": [
+        "Bertrand Amiel",
+        "Éric Boisset",
+        "Kevin Delcourt",
+        "Bruno Mourlan"
+      ]
+    },
+    {
+      "t": "#1 Mission Grenouille",
+      "d": "2022-05-16",
+      "n": [
+        "Mission Grenouille",
+        "Bertrand Amiel",
+        "Éric Boisset",
+        "Kevin Delcourt",
+        "Bruno Mourlan"
+      ]
+    }
+  ]
 }

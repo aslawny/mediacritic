@@ -27,17 +27,24 @@
     "societe"
   ],
   "addedAt": "2026-06-03",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
       "titre": "Du voyage en camping-car à l'expatriation au Québec : une famille guidée par la soif de liberté et l'amour du ",
       "date": "2026-07-22",
+      "noms": [
+        "Robin des Bois",
+        "Harry Potter"
+      ],
       "audio": "https://audio.ausha.co/DeJQ5SG8R2vz.mp3?t=1783695162",
       "duree": 3708
     },
     {
       "titre": "Traverser l'Afrique en camion aménagé en famille : Namibie, Angola, Afrique du Sud, Malawi, Zambie... la réali",
       "date": "2026-06-25",
+      "noms": [
+        "Afrique du Sud"
+      ],
       "audio": "https://audio.ausha.co/2rZ2kt0nWkz1.mp3?t=1782300668",
       "duree": 4246
     },
@@ -50,6 +57,10 @@
     {
       "titre": "S'expatrier en Thaïlande en famille : tout quitter pour vivre en famille une nouvelle vie à Chiang Mai (avec F",
       "date": "2026-06-04",
+      "noms": [
+        "Chiang Maï",
+        "Retrouvez Émeline"
+      ],
       "audio": "https://audio.ausha.co/xAOK1ud2N9Av.mp3?t=1780505924",
       "duree": 3711
     },
@@ -83,5 +94,62 @@
       "apple:mc/mosthelpful",
       "apple:mc/mostrecent"
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Du voyage en camping-car à l'expatriation au Québec : une famille guidée par la soif de liberté et l'amour du ",
+      "d": "2026-07-22",
+      "n": [
+        "Robin des Bois",
+        "Harry Potter"
+      ]
+    },
+    {
+      "t": "Traverser l'Afrique en camion aménagé en famille : Namibie, Angola, Afrique du Sud, Malawi, Zambie... la réali",
+      "d": "2026-06-25",
+      "n": [
+        "Afrique du Sud"
+      ]
+    },
+    {
+      "t": "S'expatrier en Thaïlande en famille : tout quitter pour vivre en famille une nouvelle vie à Chiang Mai (avec F",
+      "d": "2026-06-04",
+      "n": [
+        "Chiang Mai",
+        "Chiang Maï",
+        "Retrouvez Émeline"
+      ]
+    },
+    {
+      "t": "Vie nomade : Ils vivent leurs rêves en camion d'expédition à travers le monde (avec Sans Destination Finale)",
+      "d": "2026-04-23",
+      "n": [
+        "Destination Finale"
+      ]
+    },
+    {
+      "t": "Vivre un an en Amérique en camping-car (Canada, Etats-Unis, Mexique...): itinéraire et retour d'expérience (av",
+      "d": "2026-02-26",
+      "n": [
+        "Costa Rica",
+        "Amérique du Nord"
+      ]
+    },
+    {
+      "t": "Voyager tout en gagnant sa vie grâce au business en ligne : liberté, contraintes et responsabilités (avec En Q",
+      "d": "2026-02-12",
+      "n": [
+        "En Quête de Liberté",
+        "Retrouve Caroline"
+      ]
+    },
+    {
+      "t": "École en voyage : Comment apprendre sur la route, en famille, et faire de la vie nomade une aventure ? (avec I",
+      "d": "2026-02-05",
+      "n": [
+        "Inspire Explore",
+        "Retrouve Sarah"
+      ]
+    }
+  ]
 }

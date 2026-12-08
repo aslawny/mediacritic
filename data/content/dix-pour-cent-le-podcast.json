@@ -25,35 +25,66 @@
     "interview"
   ],
   "addedAt": "2026-10-05",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
       "titre": "Ophélia Kolb, comédienne",
       "date": "2020-11-03",
+      "noms": [
+        "Dominique Besnehard",
+        "Ophélia Kolb",
+        "Dix Pour Cent"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/2045564.mp3?origin=rss",
       "duree": 1852
     },
     {
       "titre": "Alexis Michalik, metteur en scène",
       "date": "2020-10-27",
+      "noms": [
+        "Dominique Besnehard",
+        "Alexis Michalik",
+        "Kaboul Kitchen"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/2045574.mp3?origin=rss",
       "duree": 2014
     },
     {
       "titre": "Fanny Minvielle, agent",
       "date": "2020-10-20",
+      "noms": [
+        "Dominique Besnehard",
+        "Fanny Minvielle",
+        "Camille Valentini",
+        "Dix Pour Cent"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/2045578.mp3?origin=rss",
       "duree": 2860
     },
     {
       "titre": "Marie Roussin, scénariste",
       "date": "2020-10-13",
+      "noms": [
+        "Dominique Besnehard",
+        "Marie Roussin",
+        "Fais Pas Ci",
+        "Fais Pas",
+        "Village Français",
+        "Bracelets Rouges",
+        "Prime Vidéo"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/2045581.mp3?origin=rss",
       "duree": 2411
     },
     {
       "titre": "Maxime Delauney, producteur",
       "date": "2020-10-06",
+      "noms": [
+        "Dominique Besnehard",
+        "Maxime Delauney",
+        "Alex Beaupain",
+        "Charlotte Gainsbourg"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/2045586.mp3?origin=rss",
       "duree": 2433
     }
@@ -81,5 +112,52 @@
       "apple:mc/mosthelpful",
       "apple:mc/mostrecent"
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Ophélia Kolb, comédienne",
+      "d": "2020-11-03",
+      "n": [
+        "Ophélia Kolb",
+        "Dix Pour Cent"
+      ]
+    },
+    {
+      "t": "Alexis Michalik, metteur en scène",
+      "d": "2020-10-27",
+      "n": [
+        "Alexis Michalik",
+        "Kaboul Kitchen"
+      ]
+    },
+    {
+      "t": "Fanny Minvielle, agent",
+      "d": "2020-10-20",
+      "n": [
+        "Fanny Minvielle",
+        "Camille Valentini",
+        "Dix Pour Cent"
+      ]
+    },
+    {
+      "t": "Marie Roussin, scénariste",
+      "d": "2020-10-13",
+      "n": [
+        "Marie Roussin",
+        "Fais Pas Ci",
+        "Fais Pas",
+        "Village Français",
+        "Bracelets Rouges"
+      ]
+    },
+    {
+      "t": "Maxime Delauney, producteur",
+      "d": "2020-10-06",
+      "n": [
+        "Maxime Delauney",
+        "Alex Beaupain",
+        "Charlotte Gainsbourg"
+      ]
+    }
+  ]
 }

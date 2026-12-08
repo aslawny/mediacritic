@@ -26,17 +26,33 @@
     "societe"
   ],
   "addedAt": "2026-06-21",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
       "titre": "TOKYO - KOENJI NAKANO KICHIJOJI",
       "date": "2020-03-11",
+      "noms": [
+        "Marie Arquié",
+        "Jérôme Schmidt",
+        "Ramdane Touhami",
+        "Princesse Mononoké"
+      ],
       "audio": "https://sphinx.acast.com/sosososo/tokyo-koenjinakanokichijoji/media.mp3",
       "duree": 2978
     },
     {
       "titre": "TOKYO - SHINJUKU",
       "date": "2020-02-19",
+      "noms": [
+        "Jérôme Schmidt",
+        "Marie Arquie",
+        "François Simon",
+        "Kaori Ito",
+        "Cantine de Minuit",
+        "Antonio Inoki",
+        "Shuji Terayama",
+        "Mark Gill"
+      ],
       "audio": "https://sphinx.acast.com/sosososo/sososososo-shinjuku/media.mp3",
       "duree": 3843
     },
@@ -62,5 +78,31 @@
         "texte": "Mais vite ! Enregistrez l’épisode 3 et faites de la promo. C’est dingue que je vous découvre seulement maintenant 🤪"
       }
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "TOKYO - KOENJI NAKANO KICHIJOJI",
+      "d": "2020-03-11",
+      "n": [
+        "Marie Arquié",
+        "Jérôme Schmidt",
+        "Ramdane Touhami",
+        "Princesse Mononoké"
+      ]
+    },
+    {
+      "t": "TOKYO - SHINJUKU",
+      "d": "2020-02-19",
+      "n": [
+        "Jérôme Schmidt",
+        "Marie Arquie",
+        "François Simon",
+        "Kaori Ito",
+        "Cantine de Minuit",
+        "Antonio Inoki",
+        "Shuji Terayama",
+        "Mark Gill"
+      ]
+    }
+  ]
 }

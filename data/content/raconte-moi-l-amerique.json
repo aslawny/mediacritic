@@ -26,7 +26,7 @@
     "societe"
   ],
   "addedAt": "2026-06-27",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
       "titre": "S01E06 - Le jour le plus long : La journée du 6 juin 1944",
@@ -37,24 +37,44 @@
     {
       "titre": "S01E05 - L'attaque de Pearl Harbor",
       "date": "2024-02-21",
+      "noms": [
+        "L'attaque de Pearl Harbor",
+        "Empire du Japon",
+        "Pearl Harbor",
+        "Seconde Guerre"
+      ],
       "audio": "https://anchor.fm/s/ebf6c7f0/podcast/play/82957222/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-1-20%2F170ccf2f-c797-1279-23ac-af9380cb2788.mp3",
       "duree": 4602
     },
     {
       "titre": "S01E04 - Entretien avec Mélanie Toubeau (La Manie du Cinéma) qui nous raconte son périple entre New York et Or",
       "date": "2024-01-10",
+      "noms": [
+        "Mélanie Toubeau",
+        "Manie du Cinéma",
+        "Cap Canaveral",
+        "Disney World"
+      ],
       "audio": "https://anchor.fm/s/ebf6c7f0/podcast/play/81065984/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-0-12%2F336fb84f-abcd-6a77-0426-188c38cb131e.mp3",
       "duree": 5656
     },
     {
       "titre": "S01E03 - La révolution américaine",
       "date": "2023-11-28",
+      "noms": [
+        "Thomas Jefferson",
+        "Yankees de New York"
+      ],
       "audio": "https://anchor.fm/s/ebf6c7f0/podcast/play/79215814/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-10-27%2Fed500faa-35ae-2d4c-1f30-0c1cca1509ff.mp3",
       "duree": 3450
     },
     {
       "titre": "S01E02 - Entretien avec l'équipe de la boutique Brooklyn Fizz",
       "date": "2023-11-21",
+      "noms": [
+        "Brooklyn Fizz",
+        "Yankees de New York"
+      ],
       "audio": "https://anchor.fm/s/ebf6c7f0/podcast/play/78930026/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-10-21%2Faeea41c4-a438-dec2-0e23-19dcdebfd75d.mp3",
       "duree": 4408
     }
@@ -82,5 +102,43 @@
       "apple:mc/mosthelpful",
       "apple:mc/mostrecent"
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "S01E05 - L'attaque de Pearl Harbor",
+      "d": "2024-02-21",
+      "n": [
+        "L'attaque de Pearl Harbor",
+        "Empire du Japon",
+        "Pearl Harbor",
+        "Seconde Guerre"
+      ]
+    },
+    {
+      "t": "S01E04 - Entretien avec Mélanie Toubeau (La Manie du Cinéma) qui nous raconte son périple entre New York et Or",
+      "d": "2024-01-10",
+      "n": [
+        "Mélanie Toubeau",
+        "Manie du Cinéma",
+        "Cap Canaveral",
+        "Disney World"
+      ]
+    },
+    {
+      "t": "S01E03 - La révolution américaine",
+      "d": "2023-11-28",
+      "n": [
+        "Thomas Jefferson",
+        "Yankees de New York"
+      ]
+    },
+    {
+      "t": "S01E02 - Entretien avec l'équipe de la boutique Brooklyn Fizz",
+      "d": "2023-11-21",
+      "n": [
+        "Brooklyn Fizz",
+        "Yankees de New York"
+      ]
+    }
+  ]
 }

@@ -16,8 +16,8 @@
     "apple": {
       "url": "https://podcasts.apple.com/fr/podcast/les-petits-r%C3%AAveurs-histoires-et-aventures-pour-enfants/id1601852117?uo=2",
       "trackId": 1601852117,
-      "rating": 3.5,
-      "ratingCount": 26,
+      "rating": 3.6,
+      "ratingCount": 27,
       "episodeCount": null
     }
   },
@@ -27,8 +27,26 @@
     "culture"
   ],
   "addedAt": "2026-07-15",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
+    {
+      "titre": "Saint Nicolas fait une pause",
+      "date": "2026-12-02",
+      "noms": [
+        "Petits Rêveurs"
+      ],
+      "audio": "https://api.spreaker.com/download/episode/76727025/380823_saint_nicolas_fait_une_pause.mp3",
+      "duree": 297
+    },
+    {
+      "titre": "Sur les pas de Sacha - REDIFF",
+      "date": "2026-11-25",
+      "noms": [
+        "Petits Rêveurs"
+      ],
+      "audio": "https://api.spreaker.com/download/episode/76559007/319579_sur_les_pas_de_sacha.mp3",
+      "duree": 706
+    },
     {
       "titre": "Léonard et les secrets des dieux de l'Olympe - REDIFF",
       "date": "2026-11-18",
@@ -38,33 +56,29 @@
     {
       "titre": "Oskar et le drakkar de la nuit",
       "date": "2026-11-11",
+      "noms": [
+        "Petits Rêveurs",
+        "Sankt Hans"
+      ],
       "audio": "https://api.spreaker.com/download/episode/76284346/378953_oskar_et_le_drakkar_de_la_nuit.mp3",
       "duree": 510
     },
     {
       "titre": "Le petit renard ose enfin !",
       "date": "2026-11-04",
+      "noms": [
+        "Petits Rêveurs",
+        "Manon Memoli"
+      ],
       "audio": "https://api.spreaker.com/download/episode/76154845/378601_le_petit_renard_ose_enfin.mp3",
       "duree": 177
-    },
-    {
-      "titre": "Zélie et l’anniversaire d’Amalia Citrouille",
-      "date": "2026-10-28",
-      "audio": "https://api.spreaker.com/download/episode/76001531/377092_zelie_et_l_anniversaire_d_amalia_citrouille.mp3",
-      "duree": 393
-    },
-    {
-      "titre": "Le jardin du vieux Gaspard",
-      "date": "2026-10-21",
-      "audio": "https://api.spreaker.com/download/episode/75724104/376005_le_jardin_du_vieux_gaspard.mp3",
-      "duree": 433
     }
   ],
-  "derniere_activite": "2026-11-18",
+  "derniere_activite": "2026-12-02",
   "frequence_jours": 7,
   "avis_publics": {
     "epuise": true,
-    "releve": "2026-11-07",
+    "releve": "2026-12-08",
     "sources_tentees": [
       "apple:fr/mosthelpful",
       "apple:fr/mostrecent",
@@ -83,5 +97,196 @@
       "apple:mc/mosthelpful",
       "apple:mc/mostrecent"
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Saint Nicolas fait une pause",
+      "d": "2026-12-02",
+      "n": [
+        "Saint Nicolas"
+      ]
+    },
+    {
+      "t": "Oskar et le drakkar de la nuit",
+      "d": "2026-11-11",
+      "n": [
+        "Sankt Hans"
+      ]
+    },
+    {
+      "t": "Le petit renard ose enfin !",
+      "d": "2026-11-04",
+      "n": [
+        "Manon Memoli"
+      ]
+    },
+    {
+      "t": "Zélie et l’anniversaire d’Amalia Citrouille",
+      "d": "2026-10-28",
+      "n": [
+        "Amalia Citrouille"
+      ]
+    },
+    {
+      "t": "Matéo ne veut pas dormir",
+      "d": "2026-09-16",
+      "n": [
+        "Doudou Hibou"
+      ]
+    },
+    {
+      "t": "Bart et la Valise de l’Été",
+      "d": "2026-09-02",
+      "n": [
+        "Citadelle de Namur"
+      ]
+    },
+    {
+      "t": "Picot et la rentrée qui pique",
+      "d": "2026-08-26",
+      "n": [
+        "Forêt Verte",
+        "Lorsque Madame Chouette"
+      ]
+    },
+    {
+      "t": "Léonard et l’étoile fuyante",
+      "d": "2026-07-22",
+      "n": [
+        "Croix du Sud"
+      ]
+    },
+    {
+      "t": "Valentina et Émilie sous le Soleil de Madrid",
+      "d": "2026-07-08",
+      "n": [
+        "Soleil de Madrid",
+        "Fontaine de Cybèle"
+      ]
+    },
+    {
+      "t": "Giovanni le transparent - Episode 5",
+      "d": "2026-06-03",
+      "n": [
+        "Grand Magicien"
+      ]
+    },
+    {
+      "t": "Ecouter Giovanni le transparent - Episode 4",
+      "d": "2026-05-28",
+      "n": [
+        "Ecouter Giovanni",
+        "Grand Magicien"
+      ]
+    },
+    {
+      "t": "Giovanni le transparent - Episode 3",
+      "d": "2026-05-20",
+      "n": [
+        "Grand Magicien"
+      ]
+    },
+    {
+      "t": "Giovanni le transparent - Episode 2",
+      "d": "2026-05-13",
+      "n": [
+        "Grand Magicien"
+      ]
+    },
+    {
+      "t": "Giovanni le transparent",
+      "d": "2026-05-06",
+      "n": [
+        "Grand Magicien"
+      ]
+    },
+    {
+      "t": "Victoria et Venusia",
+      "d": "2026-04-29",
+      "n": [
+        "Cup Cats"
+      ]
+    },
+    {
+      "t": "Marcel, le guide magique",
+      "d": "2026-04-15",
+      "n": [
+        "Gérard Jugnot",
+        "Musée du Louvre",
+        "Mona Lisa"
+      ]
+    },
+    {
+      "t": "Urkan",
+      "d": "2026-04-08",
+      "n": [
+        "Grand-Place de Bruxelles"
+      ]
+    },
+    {
+      "t": "Selena et les empanadas magicas - REDIFF",
+      "d": "2026-04-01",
+      "n": [
+        "Buenos Aires",
+        "Amérique du Sud"
+      ]
+    },
+    {
+      "t": "Le royaume des souris",
+      "d": "2026-03-11",
+      "n": [
+        "Au Japon",
+        "Mukashi Mukashi",
+        "Contes du Japon",
+        "Éditions Issekinicho"
+      ]
+    },
+    {
+      "t": "Issun Bôshi - REDIFF",
+      "d": "2026-03-04",
+      "n": [
+        "Issun Bôshi",
+        "Éditions Issekinicho",
+        "Mukashi Mukashi",
+        "Contes du Japon"
+      ]
+    },
+    {
+      "t": "Urashima Taro",
+      "d": "2026-02-25",
+      "n": [
+        "Urashima Taro"
+      ]
+    },
+    {
+      "t": "L'apprenti marchand de pluie",
+      "d": "2026-02-18",
+      "n": [
+        "Mukashi Mukashi",
+        "Au Japon",
+        "Contes du Japon"
+      ]
+    },
+    {
+      "t": "Noisette, le petit ourson qui ne voulait pas dormir",
+      "d": "2026-02-04",
+      "n": [
+        "Maman Ourse"
+      ]
+    },
+    {
+      "t": "Tom et l'incroyable Home Run - REDIFF",
+      "d": "2026-01-21",
+      "n": [
+        "Home Run"
+      ]
+    },
+    {
+      "t": "Candice et son cousin grognon",
+      "d": "2025-12-31",
+      "n": [
+        "Alors Candice"
+      ]
+    }
+  ]
 }

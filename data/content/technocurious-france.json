@@ -25,29 +25,64 @@
     "retro"
   ],
   "addedAt": "2026-05-17",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
       "titre": "5G : la révolution numérique aura-t-elle lieu ?",
       "date": "2020-02-13",
+      "noms": [
+        "Donald Trump",
+        "Emmanuel Macron",
+        "Daft Punk",
+        "Discovery Salut",
+        "Flavien Berger",
+        "Jean Girault Discours",
+        "Augustin Pour",
+        "Raphaël Balenieri"
+      ],
       "audio": "https://feeds.soundcloud.com/stream/759462901-user-614024993-5g-la-revolution-numerique-aura-t-elle-lieu.mp3",
       "duree": 1794
     },
     {
       "titre": "La chaise électrique : une concurrence mortelle",
       "date": "2019-11-29",
+      "noms": [
+        "Thomas Edison",
+        "Mauvais Genres",
+        "Christopher Lee",
+        "François Angelier",
+        "Laurent Paulré Frank Miller",
+        "Robert Rodriguez",
+        "Sin City",
+        "Dimension Films Frank Darabont"
+      ],
       "audio": "https://feeds.soundcloud.com/stream/718505035-user-614024993-la-chaise-electrique-une-concurrence-mortelle.mp3",
       "duree": 911
     },
     {
       "titre": "Technocritiques : les détracteurs de la technologie à l’ère des machines",
       "date": "2019-11-12",
+      "noms": [
+        "Georges Bernanos",
+        "Maxime Morin",
+        "Emmanuelle Swiercz Mr",
+        "Styx Les",
+        "Victor Hugo",
+        "Denis Podalydès La France",
+        "Georges Bernanos La Grande",
+        "Georges Bernanos Aux"
+      ],
       "audio": "https://feeds.soundcloud.com/stream/711907141-user-614024993-technocritiques-les-detracteurs-de-la-technologie-a-lere-des-machines.mp3",
       "duree": 1844
     },
     {
       "titre": "Amazon : derrière le succès, de redoutables technologies",
       "date": "2019-10-28",
+      "noms": [
+        "Jeff Bezos",
+        "Blue Origin",
+        "Benoît Berthelot"
+      ],
       "audio": "https://feeds.soundcloud.com/stream/702803350-user-614024993-amazon-derriere-le-succes-de-redoutables-technologies.mp3",
       "duree": 2134
     }
@@ -73,5 +108,58 @@
         "texte": "On apprend toujours plein de choses que l’on s’y connaisse ou pas en nouvelles technologies...!"
       }
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "5G : la révolution numérique aura-t-elle lieu ?",
+      "d": "2020-02-13",
+      "n": [
+        "Donald Trump",
+        "Emmanuel Macron",
+        "Daft Punk",
+        "Discovery Salut",
+        "Flavien Berger",
+        "Jean Girault Discours",
+        "Augustin Pour",
+        "Raphaël Balenieri"
+      ]
+    },
+    {
+      "t": "La chaise électrique : une concurrence mortelle",
+      "d": "2019-11-29",
+      "n": [
+        "Thomas Edison",
+        "Mauvais Genres",
+        "Christopher Lee",
+        "François Angelier",
+        "Laurent Paulré Frank Miller",
+        "Robert Rodriguez",
+        "Sin City",
+        "Dimension Films Frank Darabont"
+      ]
+    },
+    {
+      "t": "Technocritiques : les détracteurs de la technologie à l’ère des machines",
+      "d": "2019-11-12",
+      "n": [
+        "Georges Bernanos",
+        "Maxime Morin",
+        "Emmanuelle Swiercz Mr",
+        "Styx Les",
+        "Victor Hugo",
+        "Denis Podalydès La France",
+        "Georges Bernanos La Grande",
+        "Georges Bernanos Aux"
+      ]
+    },
+    {
+      "t": "Amazon : derrière le succès, de redoutables technologies",
+      "d": "2019-10-28",
+      "n": [
+        "Jeff Bezos",
+        "Blue Origin",
+        "Benoît Berthelot"
+      ]
+    }
+  ]
 }

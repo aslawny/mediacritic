@@ -25,11 +25,14 @@
     "culture"
   ],
   "addedAt": "2026-07-03",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
       "titre": "La critique d’art : juger ou transmettre ?",
       "date": "2026-07-17",
+      "noms": [
+        "Jeanne Mathas"
+      ],
       "audio": "https://anchor.fm/s/10c14cf00/podcast/play/122919586/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-16%2F428072636-44100-2-590e127d12e7b.m4a",
       "duree": 2171
     },
@@ -42,18 +45,29 @@
     {
       "titre": "Écrire sur l’art ? Dans l’oeil de Charles Gaucher",
       "date": "2026-06-18",
+      "noms": [
+        "Charles Gaucher"
+      ],
       "audio": "https://anchor.fm/s/10c14cf00/podcast/play/121623149/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-5-17%2F426334827-44100-2-29a1892f281fc.m4a",
       "duree": 1652
     },
     {
       "titre": "L’expressionnisme abstrait, l’affirmation de l’art américain.",
       "date": "2026-06-04",
+      "noms": [
+        "Jackson Pollock",
+        "Mark Rothko",
+        "Seconde Guerre"
+      ],
       "audio": "https://anchor.fm/s/10c14cf00/podcast/play/120941125/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-5-3%2F425422967-44100-2-5a1ba3ec6e4c3.m4a",
       "duree": 703
     },
     {
       "titre": "Peindre ? Les mondes de Zélie Nguyen",
       "date": "2026-05-21",
+      "noms": [
+        "Zélie Nguyen"
+      ],
       "audio": "https://anchor.fm/s/10c14cf00/podcast/play/120304052/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-20%2F424574416-44100-2-faac4bdac0c0d.m4a",
       "duree": 1226
     }
@@ -81,5 +95,61 @@
       "apple:mc/mosthelpful",
       "apple:mc/mostrecent"
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "La critique d’art : juger ou transmettre ?",
+      "d": "2026-07-17",
+      "n": [
+        "Jeanne Mathas"
+      ]
+    },
+    {
+      "t": "Écrire sur l’art ? Dans l’oeil de Charles Gaucher",
+      "d": "2026-06-18",
+      "n": [
+        "Charles Gaucher"
+      ]
+    },
+    {
+      "t": "L’expressionnisme abstrait, l’affirmation de l’art américain.",
+      "d": "2026-06-04",
+      "n": [
+        "Jackson Pollock",
+        "Mark Rothko",
+        "Seconde Guerre"
+      ]
+    },
+    {
+      "t": "Peindre ? Les mondes de Zélie Nguyen",
+      "d": "2026-05-21",
+      "n": [
+        "Zélie Nguyen"
+      ]
+    },
+    {
+      "t": "Exposer, c’est raconter ? Le rôle du commissaire.",
+      "d": "2026-03-26",
+      "n": [
+        "Madeleine Filippi"
+      ]
+    },
+    {
+      "t": "Le FAC : comment l’art s’exporte ?",
+      "d": "2026-02-26",
+      "n": [
+        "Liliana Tavares Ribeiro",
+        "Art Contemporain Paris Collections",
+        "Ville de Paris"
+      ]
+    },
+    {
+      "t": "Qui à peur de l’art ? Le rôle de la médiation culturelle.",
+      "d": "2026-01-29",
+      "n": [
+        "Kelem Coll",
+        "Centre Pompidou-Metz"
+      ]
+    }
+  ]
 }

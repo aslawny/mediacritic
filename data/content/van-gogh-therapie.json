@@ -25,29 +25,50 @@
     "design"
   ],
   "addedAt": "2026-10-17",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
       "titre": "4. Une éternelle fin",
       "date": "2023-10-02",
+      "noms": [
+        "Beaux Arts",
+        "Stéphane Lambert"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/651aca12a9b1c100112703f3/e/651ad00bca3a9300117a2db6/media.mp3",
       "duree": 1015
     },
     {
       "titre": "3. Le métier de dément",
       "date": "2023-10-02",
+      "noms": [
+        "Saint-Paul de Mausole",
+        "Mercure de France",
+        "Anna Boch",
+        "Beaux Arts",
+        "Stéphane Lambert"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/651aca12a9b1c100112703f3/e/651acf42213ad800110d58e9/media.mp3",
       "duree": 864
     },
     {
       "titre": "2. La nostalgie de la vraie vie",
       "date": "2023-10-02",
+      "noms": [
+        "Direction Arles",
+        "Paul Gauguin",
+        "Beaux Arts",
+        "Stéphane Lambert"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/651aca12a9b1c100112703f3/e/651ace45213ad800110d28f2/media.mp3",
       "duree": 938
     },
     {
       "titre": "1. Une locomotive à peindre",
       "date": "2023-10-02",
+      "noms": [
+        "Beaux Arts",
+        "Stéphane Lambert"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/651aca12a9b1c100112703f3/e/651acb94213ad800110c9ead/media.mp3",
       "duree": 871
     }
@@ -75,5 +96,44 @@
       "apple:mc/mosthelpful",
       "apple:mc/mostrecent"
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "4. Une éternelle fin",
+      "d": "2023-10-02",
+      "n": [
+        "Beaux Arts",
+        "Stéphane Lambert"
+      ]
+    },
+    {
+      "t": "3. Le métier de dément",
+      "d": "2023-10-02",
+      "n": [
+        "Saint-Paul de Mausole",
+        "Mercure de France",
+        "Anna Boch",
+        "Beaux Arts",
+        "Stéphane Lambert"
+      ]
+    },
+    {
+      "t": "2. La nostalgie de la vraie vie",
+      "d": "2023-10-02",
+      "n": [
+        "Direction Arles",
+        "Paul Gauguin",
+        "Beaux Arts",
+        "Stéphane Lambert"
+      ]
+    },
+    {
+      "t": "1. Une locomotive à peindre",
+      "d": "2023-10-02",
+      "n": [
+        "Beaux Arts",
+        "Stéphane Lambert"
+      ]
+    }
+  ]
 }

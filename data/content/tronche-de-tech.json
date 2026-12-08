@@ -25,40 +25,61 @@
     "numerique"
   ],
   "addedAt": "2026-05-16",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
+    {
+      "titre": "#83 - Pascal Massimino - La genèse de Street View",
+      "date": "2026-11-26",
+      "audio": "https://sphinx.acast.com/p/open/s/6484c005e432cf001030c493/e/6b075450f82f6a279c1e6399/media.mp3",
+      "duree": 7305
+    },
     {
       "titre": "#82 - Marie Sacksick - La crème de l'IA française",
       "date": "2026-11-05",
+      "noms": [
+        "Machine Learning",
+        "Car Scikit-learn",
+        "Marie Sacksick",
+        "Retrouvez Marie"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/6484c005e432cf001030c493/e/6aea4c9ddc2860cef4c6ae2e/media.mp3",
       "duree": 3628
     },
     {
       "titre": "#81 - Franck Jeannin - La plus grosse DB du monde",
       "date": "2026-10-15",
+      "noms": [
+        "Michael Dell",
+        "Comme Google",
+        "Retrouvez Franck",
+        "Mathieu Sanchez",
+        "Tronche de Tech"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/6484c005e432cf001030c493/e/6acd343c37f0bd18cc07a70b/media.mp3",
       "duree": 5935
     },
     {
       "titre": "#80 - Gabrielle Prat - Fraude à l'assurance",
       "date": "2026-10-01",
+      "noms": [
+        "Minority Report"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/6484c005e432cf001030c493/e/6abc22534e059d44b5396bf9/media.mp3",
       "duree": 3836
     },
     {
       "titre": "#79 - Florian Bruniaux - Coder 5x plus vite",
       "date": "2026-09-17",
+      "noms": [
+        "Florian Bruniaux",
+        "Tronche de Tech",
+        "Rust Token Killer"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/6484c005e432cf001030c493/e/6aab0839bf7eb386d3c40a5a/media.mp3",
       "duree": 5058
-    },
-    {
-      "titre": "#78 - Estelle Ruellan - Startup Criminelle",
-      "date": "2026-09-03",
-      "audio": "https://sphinx.acast.com/p/open/s/6484c005e432cf001030c493/e/6a987ac8be98057961a74205/media.mp3",
-      "duree": 3704
     }
   ],
-  "derniere_activite": "2026-11-05",
+  "derniere_activite": "2026-11-26",
   "frequence_jours": 14,
   "avis_publics": {
     "epuise": true,
@@ -81,5 +102,419 @@
       "apple:mc/mosthelpful",
       "apple:mc/mostrecent"
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "#83 - Pascal Massimino - La genèse de Street View",
+      "d": "2026-11-26",
+      "n": [
+        "Pascal Massimino",
+        "Street View"
+      ]
+    },
+    {
+      "t": "#82 - Marie Sacksick - La crème de l'IA française",
+      "d": "2026-11-05",
+      "n": [
+        "Marie Sacksick",
+        "Machine Learning",
+        "Car Scikit-learn",
+        "Retrouvez Marie"
+      ]
+    },
+    {
+      "t": "#81 - Franck Jeannin - La plus grosse DB du monde",
+      "d": "2026-10-15",
+      "n": [
+        "Franck Jeannin",
+        "Michael Dell",
+        "Comme Google",
+        "Retrouvez Franck",
+        "Mathieu Sanchez"
+      ]
+    },
+    {
+      "t": "#80 - Gabrielle Prat - Fraude à l'assurance",
+      "d": "2026-10-01",
+      "n": [
+        "Gabrielle Prat",
+        "Minority Report"
+      ]
+    },
+    {
+      "t": "#79 - Florian Bruniaux - Coder 5x plus vite",
+      "d": "2026-09-17",
+      "n": [
+        "Florian Bruniaux",
+        "Tronche de Tech",
+        "Rust Token Killer"
+      ]
+    },
+    {
+      "t": "#78 - Estelle Ruellan - Startup Criminelle",
+      "d": "2026-09-03",
+      "n": [
+        "Estelle Ruellan",
+        "Startup Criminelle",
+        "Tronche de Tech",
+        "Retrouvez Estelle"
+      ]
+    },
+    {
+      "t": "#77 - Sylvain Hajri - Espion 2.0",
+      "d": "2026-08-20",
+      "n": [
+        "Sylvain Hajri"
+      ]
+    },
+    {
+      "t": "#76 - Cassandre Notton - IA Quantique",
+      "d": "2026-07-16",
+      "n": [
+        "Cassandre Notton",
+        "Quantum Processing Unit",
+        "Celle du Machine Learning Quantique",
+        "Machine Learning Quantique"
+      ]
+    },
+    {
+      "t": "#75 - Tariq Krim - Défaite numérique",
+      "d": "2026-07-02",
+      "n": [
+        "Tariq Krim",
+        "French Tech",
+        "Silicon Valley",
+        "Créateur de Netvibes"
+      ]
+    },
+    {
+      "t": "#74 - Marine Le Morvan - Meilleur que les LLMs",
+      "d": "2026-06-18",
+      "n": [
+        "Marine Le Morvan",
+        "Tabular Foundation Models"
+      ]
+    },
+    {
+      "t": "#73 - Bertrand Charpentier - Faire maigrir les IAs",
+      "d": "2026-06-04",
+      "n": [
+        "Bertrand Charpentier",
+        "Elon Musk",
+        "Optimal Brain Damage"
+      ]
+    },
+    {
+      "t": "#72 - Ophélie Coelho - Résister aux GAFAMs",
+      "d": "2026-05-21",
+      "n": [
+        "Ophélie Coelho"
+      ]
+    },
+    {
+      "t": "#71 - Matt Suiche - Exposer la NSA",
+      "d": "2026-05-07",
+      "n": [
+        "Matt Suiche",
+        "Shadow Brokers"
+      ]
+    },
+    {
+      "t": "#70 - Loubna Ben Allal - Le secret des meilleures IAs",
+      "d": "2026-04-23",
+      "n": [
+        "Loubna Ben Allal"
+      ]
+    },
+    {
+      "t": "#69 - Solomon Hykes - Le créateur de Docker",
+      "d": "2026-04-02",
+      "n": [
+        "Solomon Hykes"
+      ]
+    },
+    {
+      "t": "#68 - Alejandra Paredes - De zéro à Criteo",
+      "d": "2026-03-19",
+      "n": [
+        "Alejandra Paredes"
+      ]
+    },
+    {
+      "t": "#67 - Laurent Mazare - L'OpenAI français",
+      "d": "2026-03-05",
+      "n": [
+        "Laurent Mazare",
+        "Xavier Niel",
+        "Rodolphe Saadé",
+        "En Anglais"
+      ]
+    },
+    {
+      "t": "#66 - Agnès Crepet - Faire plier Apple",
+      "d": "2026-02-19",
+      "n": [
+        "Agnès Crepet"
+      ]
+    },
+    {
+      "t": "#65 - Baptiste Robert - Confessions d'un ex-hacker",
+      "d": "2026-02-05",
+      "n": [
+        "Baptiste Robert",
+        "Elliot Alderson",
+        "Mr Robot"
+      ]
+    },
+    {
+      "t": "#64 - Adeline Bailly - Une IA en orbite",
+      "d": "2026-01-22",
+      "n": [
+        "Adeline Bailly"
+      ]
+    },
+    {
+      "t": "#63 - Romain Guy - Le projet secret de Google",
+      "d": "2026-01-08",
+      "n": [
+        "Romain Guy",
+        "Sun Microsystems",
+        "Silicon Valley"
+      ]
+    },
+    {
+      "t": "#62 - Justine Bonnot - Du code ultra-efficace",
+      "d": "2025-12-18",
+      "n": [
+        "Justine Bonnot"
+      ]
+    },
+    {
+      "t": "#61 - Emilien Lebegue - Le maillon faible",
+      "d": "2025-12-04",
+      "n": [
+        "Emilien Lebegue",
+        "Car Emilien"
+      ]
+    },
+    {
+      "t": "#60 - Karen Jex - Les secrets de Postgres",
+      "d": "2025-11-20",
+      "n": [
+        "Karen Jex"
+      ]
+    },
+    {
+      "t": "#59 - Tom Guillermin - Un exploit Made in France",
+      "d": "2025-11-06",
+      "n": [
+        "Tom Guillermin",
+        "Clair Obscur",
+        "Car Tom"
+      ]
+    },
+    {
+      "t": "#58 - Marina Vinyes - Elle a recodé ChatGPT",
+      "d": "2025-10-23",
+      "n": [
+        "Marina Vinyes",
+        "Machine Learning"
+      ]
+    },
+    {
+      "t": "#57 - Yann Collet - Son algo a tout changé",
+      "d": "2025-10-09",
+      "n": [
+        "Yann Collet",
+        "Alors Yann"
+      ]
+    },
+    {
+      "t": "#56 - Katia Gil Guzman - La vérité sur GPT-5",
+      "d": "2025-09-18",
+      "n": [
+        "Katia Gil Guzman"
+      ]
+    },
+    {
+      "t": "#55 - Laurent Sifre - Un pionnier de l'IA",
+      "d": "2025-09-04",
+      "n": [
+        "Laurent Sifre",
+        "Google Brain"
+      ]
+    },
+    {
+      "t": "#54 - Claire Gouze - Touche pas à ma data",
+      "d": "2025-08-21",
+      "n": [
+        "Claire Gouze"
+      ]
+    },
+    {
+      "t": "#53 - Julien Gilli - À la tête de Node.JS",
+      "d": "2025-08-07",
+      "n": [
+        "Julien Gilli",
+        "Assassin’s Creed"
+      ]
+    },
+    {
+      "t": "#52 - Marie Couvé - La bataille de l'IA",
+      "d": "2025-07-24",
+      "n": [
+        "Marie Couvé",
+        "Data Scientist"
+      ]
+    },
+    {
+      "t": "#51 - Thomas Roccia - Traquer le cyber-crime (chez Microsoft)",
+      "d": "2025-07-10",
+      "n": [
+        "Thomas Roccia"
+      ]
+    },
+    {
+      "t": "#50 - Marie Paindavoine - L'IA volée à Google",
+      "d": "2025-06-26",
+      "n": [
+        "Marie Paindavoine",
+        "Google Photo",
+        "Car Marie",
+        "L’objectif de Marie"
+      ]
+    },
+    {
+      "t": "#49 - Roni Carta - Le mal du siècle",
+      "d": "2025-06-12",
+      "n": [
+        "Roni Carta",
+        "L’ambition de Roni",
+        "Dont Google"
+      ]
+    },
+    {
+      "t": "#48 - Marine Du Mesnil - Disséquons les failles web",
+      "d": "2025-05-29",
+      "n": [
+        "Marine Du Mesnil",
+        "Car Marine"
+      ]
+    },
+    {
+      "t": "#47 - Julien Danjou - L'Open-Source dans la peau",
+      "d": "2025-05-15",
+      "n": [
+        "Julien Danjou"
+      ]
+    },
+    {
+      "t": "#46 - Sofia Bekrar - Hackeuse d'élite (chez un GAFAM)",
+      "d": "2025-05-01",
+      "n": [
+        "Sofia Bekrar",
+        "Retrouvez Sofia"
+      ]
+    },
+    {
+      "t": "#45 - Mathis Hammel - L'éternel bug Python",
+      "d": "2025-04-17",
+      "n": [
+        "Mathis Hammel"
+      ]
+    },
+    {
+      "t": "#44 - Karolina Gorna - Les failles d'Ethereum",
+      "d": "2025-04-03",
+      "n": [
+        "Karolina Gorna"
+      ]
+    },
+    {
+      "t": "#43 - Eddy Montus - Au coeur d'une cyber-attaque [Spécial Podcasthon]",
+      "d": "2025-03-20",
+      "n": [
+        "Eddy Montus",
+        "Fin Janvier",
+        "En France"
+      ]
+    },
+    {
+      "t": "#42 - Mélissa Rossi - La crypto \"post-quantique\"",
+      "d": "2025-03-06",
+      "n": [
+        "Mélissa Rossi",
+        "Puis Google",
+        "L’algorithme de Shor"
+      ]
+    },
+    {
+      "t": "#41 - Stanislas Polu - Sous le capot d'OpenAI",
+      "d": "2025-02-20",
+      "n": [
+        "Stanislas Polu",
+        "Ilya Sutskever",
+        "Chief Scientist"
+      ]
+    },
+    {
+      "t": "#40 - Zineb Bendhiba - Vivre d'Open-Source",
+      "d": "2025-02-06",
+      "n": [
+        "Zineb Bendhiba",
+        "Principal Engineer"
+      ]
+    },
+    {
+      "t": "#39 - Vladimir de Turckheim - Le King de Node.JS",
+      "d": "2025-01-23",
+      "n": [
+        "Vladimir de Turckheim",
+        "King de Node",
+        "En Java"
+      ]
+    },
+    {
+      "t": "#38 - Sihame Allali - Dans la vie d'une DSI",
+      "d": "2025-01-09",
+      "n": [
+        "Sihame Allali",
+        "Société Générale",
+        "Retrouvez Sihame"
+      ]
+    },
+    {
+      "t": "#37 - Benoit Gantaume - Artisan Développeur Reloaded",
+      "d": "2024-12-12",
+      "n": [
+        "Benoit Gantaume",
+        "Artisan Développeur Reloaded",
+        "Artisan Développeur",
+        "Tronche de Tech"
+      ]
+    },
+    {
+      "t": "#36 - Amel Negra - Pour l'amour du jeu (vidéo)",
+      "d": "2024-11-28",
+      "n": [
+        "Amel Negra",
+        "Pokemon Go",
+        "Among Us"
+      ]
+    },
+    {
+      "t": "#35 - Anthony Boens - Mentir. Trahir. Sécuriser.",
+      "d": "2024-11-14",
+      "n": [
+        "Anthony Boens"
+      ]
+    },
+    {
+      "t": "#34 - Marie Terrier - Une IA qui fait vraiment peur",
+      "d": "2024-10-31",
+      "n": [
+        "Marie Terrier"
+      ]
+    }
+  ]
 }

@@ -25,35 +25,54 @@
     "culture geek"
   ],
   "addedAt": "2026-05-25",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
       "titre": "05 - Aussi frais qu'un bon thé glacé",
       "date": "2024-07-26",
+      "noms": [
+        "Analysis Paralysis",
+        "Spiel des Jahres",
+        "Xavier Lardy"
+      ],
       "audio": "https://audio.ausha.co/RWvGNuLzOl8A.mp3?t=1721930762",
       "duree": 7843
     },
     {
       "titre": "04 - Analyse à chaud",
       "date": "2024-05-24",
+      "noms": [
+        "Analysis Paralysis",
+        "Jeu Thème"
+      ],
       "audio": "https://audio.ausha.co/nraY6uRWQ02z.mp3?t=1716405222",
       "duree": 6471
     },
     {
       "titre": "03 - Si vous vouliez parler de jeux vidéo fallait faire un podcast de jeux vidéo",
       "date": "2024-02-19",
+      "noms": [
+        "Analysis Paralysis"
+      ],
       "audio": "https://audio.ausha.co/M34xjuE7QMrn.mp3?t=1708288878",
       "duree": 7618
     },
     {
       "titre": "02 - Retour en analyse",
       "date": "2023-12-20",
+      "noms": [
+        "Analysis Paralysis",
+        "Zeph Iriel"
+      ],
       "audio": "https://audio.ausha.co/7z4eLfOOw79v.mp3?t=1703021442",
       "duree": 7697
     },
     {
       "titre": "01 - Première analyse",
       "date": "2023-10-18",
+      "noms": [
+        "Analysis Paralysis"
+      ],
       "audio": "https://audio.ausha.co/aK6jehrANejk.mp3?t=1697530636",
       "duree": 7589
     }
@@ -62,7 +81,7 @@
   "frequence_jours": 63,
   "avis_publics": {
     "epuise": true,
-    "releve": "2026-11-06",
+    "releve": "2026-12-08",
     "sources_tentees": [
       "apple:fr/mosthelpful",
       "apple:fr/mostrecent",
@@ -81,5 +100,29 @@
       "apple:mc/mosthelpful",
       "apple:mc/mostrecent"
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "05 - Aussi frais qu'un bon thé glacé",
+      "d": "2024-07-26",
+      "n": [
+        "Spiel des Jahres",
+        "Xavier Lardy"
+      ]
+    },
+    {
+      "t": "04 - Analyse à chaud",
+      "d": "2024-05-24",
+      "n": [
+        "Jeu Thème"
+      ]
+    },
+    {
+      "t": "02 - Retour en analyse",
+      "d": "2023-12-20",
+      "n": [
+        "Zeph Iriel"
+      ]
+    }
+  ]
 }

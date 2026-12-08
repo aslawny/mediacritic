@@ -25,35 +25,74 @@
     "histoire"
   ],
   "addedAt": "2026-09-14",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
       "titre": "Le Keur Samba : l'étoile noire de la nuit parisienne",
       "date": "2022-03-22",
+      "noms": [
+        "Keur Samba",
+        "Culture Club",
+        "Sylvester Stallone",
+        "Serge Gainsbourg",
+        "Yannick Noah",
+        "Johnny Hallyday",
+        "Roland Dumas",
+        "Patrick Balkany"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/609906fa7374c25cd2af33a1/e/6239b651deea590013e8a83d/media.mp3",
       "duree": 852
     },
     {
       "titre": "Le B 018 : Beyrouth danse sous les bombes",
       "date": "2022-02-07",
+      "noms": [
+        "Naji Gebran",
+        "Sin El Fin",
+        "Bernard Khoury",
+        "Culture Club",
+        "Mael Buron",
+        "Thomas Ducres"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/609906fa7374c25cd2af33a1/e/62011dcfd52d29001231f036/media.mp3",
       "duree": 698
     },
     {
       "titre": "Le Village Vanguard : mélodie en sous-sol",
       "date": "2022-01-04",
+      "noms": [
+        "Village Vanguard",
+        "Carnegie Hall",
+        "Hollywood Bowl",
+        "Miles Davis",
+        "Thelonious Monk",
+        "John Coltrane",
+        "Bill Evans",
+        "Max Gordon"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/609906fa7374c25cd2af33a1/e/61d424f0f4100f0012cd7105/media.mp3",
       "duree": 721
     },
     {
       "titre": "La Concrete : les nuits barges",
       "date": "2021-12-07",
+      "noms": [
+        "Culture Club",
+        "Laurent Garnier",
+        "Brice Coudert",
+        "Nina Kraviz"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/609906fa7374c25cd2af33a1/e/61af4218ef7cad0012050e58/media.mp3",
       "duree": 699
     },
     {
       "titre": "Le Berghain : le club qui a su dire « nein » !",
       "date": "2021-06-14",
+      "noms": [
+        "Culture Club",
+        "Marcel Dettman",
+        "Sven Marquardt"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/609906fa7374c25cd2af33a1/e/60c71a27f3b61c001384a698/media.mp3",
       "duree": 690
     }
@@ -85,5 +124,106 @@
         "texte": "Super podcast très immersif, qui nous rappelle à quel point il est urgent de nous retrouver, ensemble, dans la pénombre de nos clubs préférés !"
       }
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Le Keur Samba : l'étoile noire de la nuit parisienne",
+      "d": "2022-03-22",
+      "n": [
+        "Keur Samba",
+        "Sylvester Stallone",
+        "Serge Gainsbourg",
+        "Yannick Noah",
+        "Johnny Hallyday"
+      ]
+    },
+    {
+      "t": "Le B 018 : Beyrouth danse sous les bombes",
+      "d": "2022-02-07",
+      "n": [
+        "Naji Gebran",
+        "Sin El Fin",
+        "Bernard Khoury",
+        "Thomas Ducres"
+      ]
+    },
+    {
+      "t": "Le Village Vanguard : mélodie en sous-sol",
+      "d": "2022-01-04",
+      "n": [
+        "Village Vanguard",
+        "Carnegie Hall",
+        "Hollywood Bowl",
+        "Miles Davis",
+        "Thelonious Monk"
+      ]
+    },
+    {
+      "t": "La Concrete : les nuits barges",
+      "d": "2021-12-07",
+      "n": [
+        "Laurent Garnier",
+        "Brice Coudert",
+        "Nina Kraviz"
+      ]
+    },
+    {
+      "t": "Le Berghain : le club qui a su dire « nein » !",
+      "d": "2021-06-14",
+      "n": [
+        "Marcel Dettman",
+        "Sven Marquardt"
+      ]
+    },
+    {
+      "t": "Le UFO Club : rencontre avec le club du troisième type",
+      "d": "2021-06-09",
+      "n": [
+        "Pink Floyd",
+        "Swinging London",
+        "Joe Boyd",
+        "John Hoppy Hopkins",
+        "Syd Barett"
+      ]
+    },
+    {
+      "t": "Le Tunnel : le triomphe du hip-hop",
+      "d": "2021-06-02",
+      "n": [
+        "Jessica Rosenblum",
+        "Lost Boyz",
+        "Mobb Deep",
+        "Rudy Guiliani"
+      ]
+    },
+    {
+      "t": "L'Haçienda : pluie acid sur Manchester",
+      "d": "2021-05-18",
+      "n": [
+        "Peter Hook",
+        "Tony Wilson",
+        "Thomas Ducres"
+      ]
+    },
+    {
+      "t": "Le Studio 54 : sex, club & disco",
+      "d": "2021-05-18",
+      "n": [
+        "Au Studio",
+        "Andy Warhol",
+        "Mick Jagger",
+        "Car New-York",
+        "Steve Rubbel"
+      ]
+    },
+    {
+      "t": "Le Rex Club : Paris est une fête électro",
+      "d": "2021-05-17",
+      "n": [
+        "Rex Club",
+        "Grand Rex",
+        "Thomas Ducres"
+      ]
+    }
+  ]
 }

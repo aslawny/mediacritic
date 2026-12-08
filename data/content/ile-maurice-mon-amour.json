@@ -26,11 +26,15 @@
     "societe"
   ],
   "addedAt": "2026-05-31",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
       "titre": "Djuneid et sa muse, l’île Maurice",
       "date": "2024-06-20",
+      "noms": [
+        "Djuneid Dulloo",
+        "Après Nairobi"
+      ],
       "audio": "https://audio.ausha.co/ygRwnSG0ln5E.mp3?t=1718869576",
       "duree": 1949
     },
@@ -43,6 +47,9 @@
     {
       "titre": "Rahul, en quête de liberté",
       "date": "2024-05-23",
+      "noms": [
+        "L’île Maurice"
+      ],
       "audio": "https://audio.ausha.co/blZd1hwk1RzQ.mp3?t=1716450362",
       "duree": 1853
     },
@@ -55,6 +62,9 @@
     {
       "titre": "Agnès, métier-passion sans frontière",
       "date": "2024-04-25",
+      "noms": [
+        "Car Agnès"
+      ],
       "audio": "https://audio.ausha.co/B6dPAsmWNmz1.mp3?t=1714022683",
       "duree": 1473
     }
@@ -86,5 +96,85 @@
         "texte": "Un bel entretien d’un Mauricien qui ouvre la porte de sa vie et qui sait partager ses envies, ses aspirations au fil de sa vie. Un beau moment avec plein d’humanité. Vivement le prochain entretien!"
       }
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Djuneid et sa muse, l’île Maurice",
+      "d": "2024-06-20",
+      "n": [
+        "Djuneid Dulloo",
+        "Après Nairobi"
+      ]
+    },
+    {
+      "t": "Rahul, en quête de liberté",
+      "d": "2024-05-23",
+      "n": [
+        "L’île Maurice"
+      ]
+    },
+    {
+      "t": "Agnès, métier-passion sans frontière",
+      "d": "2024-04-25",
+      "n": [
+        "Car Agnès"
+      ]
+    },
+    {
+      "t": "Julie, partir pour grandir",
+      "d": "2024-04-11",
+      "n": [
+        "Silicon Valley"
+      ]
+    },
+    {
+      "t": "Ahkash, du pavé parisien au village mauricien",
+      "d": "2024-03-28",
+      "n": [
+        "Ile Maurice",
+        "Champs Elysées"
+      ]
+    },
+    {
+      "t": "Bande-annonce",
+      "d": "2024-03-25",
+      "n": [
+        "Maurice du Morne",
+        "Anse la Raie",
+        "Grand Gaube",
+        "Ile Maurice",
+        "Hôtels Attitude"
+      ]
+    },
+    {
+      "t": "Xavier, nature sensible",
+      "d": "2020-03-02",
+      "n": [
+        "Peter Both"
+      ]
+    },
+    {
+      "t": "Clément, celui qui faisait aimer la mer",
+      "d": "2020-01-20",
+      "n": [
+        "Car Clément"
+      ]
+    },
+    {
+      "t": "Eric, le steward de la compagnie Air Mauritius",
+      "d": "2020-01-02",
+      "n": [
+        "Air Mauritius"
+      ]
+    },
+    {
+      "t": "Bande-annonce",
+      "d": "2019-12-16",
+      "n": [
+        "Ile Maurice",
+        "Fleur Chrétien",
+        "Hôtels Attitude"
+      ]
+    }
+  ]
 }

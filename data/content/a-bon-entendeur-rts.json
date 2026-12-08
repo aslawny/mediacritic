@@ -25,8 +25,16 @@
     "series"
   ],
   "addedAt": "2026-10-26",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
+    {
+      "titre": "Parfums : les codes du luxe réinventés",
+      "date": "2026-12-01"
+    },
+    {
+      "titre": "Locataires à bout: récits de conflits ordinaires",
+      "date": "2026-11-24"
+    },
     {
       "titre": "Sécheresse: quel avenir pour le Gruyère?",
       "date": "2026-11-17"
@@ -38,17 +46,9 @@
     {
       "titre": "Electroménager : la panne suisse",
       "date": "2026-11-03"
-    },
-    {
-      "titre": "Prix à la pompe: qu'est-ce qui se cache derrière les chiffres",
-      "date": "2026-10-27"
-    },
-    {
-      "titre": "Du poulet à toutes les sauces, mais à quel prix ?",
-      "date": "2026-10-20"
     }
   ],
-  "derniere_activite": "2026-11-17",
+  "derniere_activite": "2026-12-01",
   "frequence_jours": 7,
   "avis_publics": {
     "epuise": true,
@@ -71,5 +71,35 @@
       "apple:mc/mosthelpful",
       "apple:mc/mostrecent"
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Cadmium: faut-il s'inquiéter?",
+      "d": "2026-08-25",
+      "n": [
+        "En France"
+      ]
+    },
+    {
+      "t": "Nestlé: trop de sucre pour certains enfants",
+      "d": "2026-05-26",
+      "n": [
+        "Au Sénégal"
+      ]
+    },
+    {
+      "t": "Des fruits tropicaux espagnols, une fausse bonne idée?",
+      "d": "2026-02-10",
+      "n": [
+        "Costa Tropical"
+      ]
+    },
+    {
+      "t": "French tacos : au sommet de la malbouffe",
+      "d": "2025-12-09",
+      "n": [
+        "Arrivé de France"
+      ]
+    }
+  ]
 }

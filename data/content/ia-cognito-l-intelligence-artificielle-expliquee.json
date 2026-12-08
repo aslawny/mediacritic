@@ -27,11 +27,14 @@
     "numerique"
   ],
   "addedAt": "2026-05-16",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
       "titre": "IA COGNITO - EP09 - La Recherche Opérationelle",
       "date": "2022-03-17",
+      "noms": [
+        "Recherche Opérationnelle"
+      ],
       "audio": "https://audio.ausha.co/oKKeEUer56Mv.mp3?t=1651651278",
       "duree": 840
     },
@@ -44,18 +47,29 @@
     {
       "titre": "IA COGNITO - EP07 - Le NLP",
       "date": "2021-12-16",
+      "noms": [
+        "Computer Vision",
+        "Natural Language Processing",
+        "Traitement Automatique du Langage Naturel"
+      ],
       "audio": "https://audio.ausha.co/b2nJpiwE57Ob.mp3?t=1651639636",
       "duree": 1075
     },
     {
       "titre": "IA COGNITO - EP06 - La Computer Vision",
       "date": "2021-11-16",
+      "noms": [
+        "Computer Vision"
+      ],
       "audio": "https://audio.ausha.co/yXKRNU4Nd5MD.mp3?t=1651635093",
       "duree": 1042
     },
     {
       "titre": "IA COGNITO - EP05 - Les composants du Machine Learning",
       "date": "2021-09-07",
+      "noms": [
+        "Machine Learning"
+      ],
       "audio": "https://audio.ausha.co/om37Nh1Lr55v.mp3?t=1651740203",
       "duree": 649
     }
@@ -83,5 +97,74 @@
       "apple:mc/mosthelpful",
       "apple:mc/mostrecent"
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "IA COGNITO - EP09 - La Recherche Opérationelle",
+      "d": "2022-03-17",
+      "n": [
+        "Recherche Opérationelle",
+        "Recherche Opérationnelle"
+      ]
+    },
+    {
+      "t": "IA COGNITO - EP08 - L'Analyse Prédictive",
+      "d": "2022-02-15",
+      "n": [
+        "Analyse Prédictive"
+      ]
+    },
+    {
+      "t": "IA COGNITO - EP07 - Le NLP",
+      "d": "2021-12-16",
+      "n": [
+        "Computer Vision",
+        "Natural Language Processing",
+        "Traitement Automatique du Langage Naturel"
+      ]
+    },
+    {
+      "t": "IA COGNITO - EP06 - La Computer Vision",
+      "d": "2021-11-16",
+      "n": [
+        "Computer Vision"
+      ]
+    },
+    {
+      "t": "IA COGNITO - EP05 - Les composants du Machine Learning",
+      "d": "2021-09-07",
+      "n": [
+        "Machine Learning"
+      ]
+    },
+    {
+      "t": "IA COGNITO - EP04 - Du Machine Learning au Deep Learning",
+      "d": "2021-07-08",
+      "n": [
+        "Machine Learning",
+        "Deep Learning"
+      ]
+    },
+    {
+      "t": "IA COGNITO - EP03 - Le Machine Learning",
+      "d": "2021-06-08",
+      "n": [
+        "Machine Learning"
+      ]
+    },
+    {
+      "t": "IA COGNITO - EP01 - Démystifions l'Intelligence Artificielle",
+      "d": "2021-05-11",
+      "n": [
+        "Intelligence Artificielle"
+      ]
+    },
+    {
+      "t": "IA COGNITO - EP02 - Ethique & Intelligence Artificielle",
+      "d": "2021-05-11",
+      "n": [
+        "Intelligence Artificielle"
+      ]
+    }
+  ]
 }

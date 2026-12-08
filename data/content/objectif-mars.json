@@ -27,7 +27,7 @@
     "series"
   ],
   "addedAt": "2026-06-03",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
       "titre": "La découverte",
@@ -44,6 +44,9 @@
     {
       "titre": "Objectif Mars",
       "date": "2019-02-08",
+      "noms": [
+        "National Geographic"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/5c5c684aa74474e24d1abd7d/e/5c5c6938ae5c8be0216c6aab/media.mp3",
       "duree": 1099
     }
@@ -71,5 +74,15 @@
       "apple:mc/mosthelpful",
       "apple:mc/mostrecent"
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Objectif Mars",
+      "d": "2019-02-08",
+      "n": [
+        "Objectif Mars",
+        "National Geographic"
+      ]
+    }
+  ]
 }
