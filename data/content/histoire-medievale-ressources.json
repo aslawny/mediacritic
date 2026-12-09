@@ -26,7 +26,11 @@
   "episodes_recents": [
     {
       "titre": "Le roman de renart",
-      "date": "2012-03-08"
+      "date": "2012-03-08",
+      "noms": [
+        "Roman de Renart",
+        "Moyen Âge"
+      ]
     },
     {
       "titre": "Les drôleries",
@@ -34,17 +38,57 @@
     },
     {
       "titre": "Hybrides et animaux fabuleux",
-      "date": "2012-03-08"
+      "date": "2012-03-08",
+      "noms": [
+        "Moyen Âge"
+      ]
     },
     {
       "titre": "L'art de chasser avec les oiseaux",
-      "date": "2012-03-08"
+      "date": "2012-03-08",
+      "noms": [
+        "Moyen Âge"
+      ]
     },
     {
       "titre": "Le dragon et les bêtes de l'Apocalypse",
-      "date": "2012-03-08"
+      "date": "2012-03-08",
+      "noms": [
+        "Moyen Âge"
+      ]
     }
   ],
   "derniere_activite": "2012-03-08",
-  "frequence_jours": 0
+  "frequence_jours": 0,
+  "passages": [
+    {
+      "t": "Le roman de renart",
+      "d": "2012-03-08",
+      "n": [
+        "Roman de Renart",
+        "Moyen Âge"
+      ]
+    },
+    {
+      "t": "Hybrides et animaux fabuleux",
+      "d": "2012-03-08",
+      "n": [
+        "Moyen Âge"
+      ]
+    },
+    {
+      "t": "L'art de chasser avec les oiseaux",
+      "d": "2012-03-08",
+      "n": [
+        "Moyen Âge"
+      ]
+    },
+    {
+      "t": "Le dragon et les bêtes de l'Apocalypse",
+      "d": "2012-03-08",
+      "n": [
+        "Moyen Âge"
+      ]
+    }
+  ]
 }

@@ -29,6 +29,12 @@
   "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
+      "titre": "Le Son du Voyage - L'Ouzbékistan",
+      "date": "2026-11-25",
+      "audio": "https://audio.ausha.co/GA2zpSgekl2D.mp3?t=1794836658",
+      "duree": 979
+    },
+    {
       "titre": "Le Son du Voyage - Bangkok et le Nord de la Thaïlande",
       "date": "2026-06-10",
       "audio": "https://audio.ausha.co/6r1pEImq43aK.mp3?t=1777996162",
@@ -37,6 +43,9 @@
     {
       "titre": "Le Son du Voyage - La Colombie",
       "date": "2026-05-20",
+      "noms": [
+        "Villa de Leyva"
+      ],
       "audio": "https://audio.ausha.co/4AWDzSnvG3v5.mp3?t=1777297504",
       "duree": 638
     },
@@ -51,15 +60,9 @@
       "date": "2026-04-08",
       "audio": "https://audio.ausha.co/bYPdYViEwZad.mp3?t=1774274477",
       "duree": 685
-    },
-    {
-      "titre": "Le Son du Voyage - La Thaïlande en famille",
-      "date": "2026-03-11",
-      "audio": "https://audio.ausha.co/mXgrniGad6VX.mp3?t=1772622592",
-      "duree": 1022
     }
   ],
-  "derniere_activite": "2026-06-10",
+  "derniere_activite": "2026-11-25",
   "frequence_jours": 21,
   "avis_publics": {
     "epuise": true,
@@ -82,5 +85,160 @@
       "apple:mc/mosthelpful",
       "apple:mc/mostrecent"
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Le Son du Voyage - La Colombie",
+      "d": "2026-05-20",
+      "n": [
+        "Villa de Leyva"
+      ]
+    },
+    {
+      "t": "Le Son du Voyage - La Californie du Sud",
+      "d": "2026-01-28",
+      "n": [
+        "Californie du Sud",
+        "Santa Monica",
+        "Palm Springs",
+        "Joshua Tree"
+      ]
+    },
+    {
+      "t": "Le Son du Voyage - l'Afrique du Sud",
+      "d": "2025-12-10",
+      "n": [
+        "Afrique du Sud",
+        "Blyde River Canyon"
+      ]
+    },
+    {
+      "t": "Le Son du Voyage - Nosy Be",
+      "d": "2025-11-26",
+      "n": [
+        "Nosy Be"
+      ]
+    },
+    {
+      "t": "Le son du Voyage - Les Pouilles",
+      "d": "2025-11-12",
+      "n": [
+        "C’est Sonia"
+      ]
+    },
+    {
+      "t": "Le Son du Voyage - Les Bahamas",
+      "d": "2025-07-16",
+      "n": [
+        "Out Islands",
+        "Aux Bahamas"
+      ]
+    },
+    {
+      "t": "Le Son du Voyage - Singapour",
+      "d": "2025-02-05",
+      "n": [
+        "Asie du Sud-Est"
+      ]
+    },
+    {
+      "t": "Le Son du Voyage - Le Brésil, la côte verte",
+      "d": "2025-01-08",
+      "n": [
+        "Verte du Bre",
+        "Rio de Janeiro",
+        "Ilha Grande"
+      ]
+    },
+    {
+      "t": "Le Son du Voyage - La Birmanie",
+      "d": "2024-11-06",
+      "n": [
+        "État de Shan"
+      ]
+    },
+    {
+      "t": "Le Son du Voyage - L'Ouest Américain",
+      "d": "2024-10-09",
+      "n": [
+        "Ouest Américain"
+      ]
+    },
+    {
+      "t": "Le son du Voyage - Le Sri Lanka",
+      "d": "2024-09-25",
+      "n": [
+        "Sri Lanka"
+      ]
+    },
+    {
+      "t": "Le Son du Voyage - L'Ouest Australien",
+      "d": "2024-08-28",
+      "n": [
+        "Ouest Australien"
+      ]
+    },
+    {
+      "t": "Le Son du Voyage - La Laponie Finlandaise",
+      "d": "2024-08-14",
+      "n": [
+        "Laponie Finlandaise",
+        "Grand Nord"
+      ]
+    },
+    {
+      "t": "Le Son du Voyage - Java",
+      "d": "2024-05-29",
+      "n": [
+        "Nature de Java"
+      ]
+    },
+    {
+      "t": "Le Son du Voyage - La Polynésie Française",
+      "d": "2024-05-01",
+      "n": [
+        "Polynésie Française"
+      ]
+    },
+    {
+      "t": "Le Son du Voyage - Les Seychelles",
+      "d": "2024-03-06",
+      "n": [
+        "Grande Anse"
+      ]
+    },
+    {
+      "t": "Le Son du Voyage - Le Kenya",
+      "d": "2024-01-17",
+      "n": [
+        "Masai Mara",
+        "Mont Kenya"
+      ]
+    },
+    {
+      "t": "Le Son du Voyage - L'Argentine",
+      "d": "2023-12-13",
+      "n": [
+        "Buenos Aires",
+        "Puerto Madryn",
+        "Peninsula Valdes",
+        "Terre de Feu"
+      ]
+    },
+    {
+      "t": "Le Son du Voyage - New York City",
+      "d": "2023-11-29",
+      "n": [
+        "New York City"
+      ]
+    },
+    {
+      "t": "Le Son du Voyage - Rapa Nui",
+      "d": "2023-10-04",
+      "n": [
+        "Rapa Nui",
+        "Santiago du Chili"
+      ]
+    }
+  ]
 }

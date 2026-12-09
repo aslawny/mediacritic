@@ -28,36 +28,638 @@
   "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
+      "titre": "Un Morceau d’Histoire du Rock – Émission du 07/12/2026",
+      "date": "2026-12-07",
+      "noms": [
+        "April March",
+        "Keep On Your Mean",
+        "White Stripes",
+        "Talkin’ Honky Blues La",
+        "Nuit Est Là",
+        "Somewhere Up Above",
+        "Coral Bracelet",
+        "Code Rural"
+      ],
+      "audio": "https://op3.dev/e/https://www.graffitiradio.fr/podcasts/2026-12-07-19-30.mp3",
+      "duree": 7259
+    },
+    {
+      "titre": "Un Morceau d’Histoire du Rock – Émission du 30/11/2026",
+      "date": "2026-11-30",
+      "noms": [
+        "Music Kills Me",
+        "Sonic Youth",
+        "Murray Street",
+        "David Bowie",
+        "Heathen La Playlist",
+        "Rock Summer",
+        "Lost Love",
+        "Dead Flowers"
+      ],
+      "audio": "https://op3.dev/e/https://www.graffitiradio.fr/podcasts/2026-11-30-19-30.mp3",
+      "duree": 7127
+    },
+    {
+      "titre": "Un Morceau d’Histoire du Rock – Émission du 23/11/2026",
+      "date": "2026-11-23",
+      "noms": [
+        "Philippe Katerine",
+        "Godspeed You Black Emperor",
+        "Sigur Ros",
+        "Jesse Sykes",
+        "Sweet Hereafter La Playlist",
+        "Vais La",
+        "Grands Restaurants",
+        "Rockets Fall On Rocket"
+      ],
+      "audio": "https://op3.dev/e/https://www.graffitiradio.fr/podcasts/2026-11-23-19-30.mp3",
+      "duree": 7212
+    },
+    {
       "titre": "Un Morceau d’Histoire du Rock – Émission du 16/11/2026",
       "date": "2026-11-16",
+      "noms": [
+        "Piano Magic",
+        "Writers Without Homes",
+        "His Name Is Alive",
+        "Last Night",
+        "Life On Other Planets",
+        "Amon Tobin",
+        "Out From Out Where",
+        "Music Won’t Save You"
+      ],
       "audio": "https://op3.dev/e/https://www.graffitiradio.fr/podcasts/2026-11-16-19-30.mp3",
       "duree": 7228
     },
     {
       "titre": "Un Morceau d’Histoire du Rock – Émission du 09/11/2026",
       "date": "2026-11-09",
+      "noms": [
+        "System On",
+        "Beth Gibbons",
+        "Rustin Man",
+        "Last Broadcast",
+        "Sea Change",
+        "Johann Johannsson",
+        "Englabörn La Playlist",
+        "To Dorothy Parker"
+      ],
       "audio": "https://op3.dev/e/https://www.graffitiradio.fr/podcasts/2026-11-09-19-30.mp3",
       "duree": 7237
-    },
-    {
-      "titre": "Un Morceau d’Histoire du Rock – Émission du 02/11/2026",
-      "date": "2026-11-02",
-      "audio": "https://op3.dev/e/https://www.graffitiradio.fr/podcasts/2026-11-02-19-30.mp3",
-      "duree": 7213
-    },
-    {
-      "titre": "Un Morceau d’Histoire du Rock – Émission du 26/10/2026",
-      "date": "2026-10-26",
-      "audio": "https://op3.dev/e/https://www.graffitiradio.fr/podcasts/2026-10-26-19-30.mp3",
-      "duree": 7175
-    },
-    {
-      "titre": "Un Morceau d’Histoire du Rock – Émission du 19/10/2026",
-      "date": "2026-10-19",
-      "audio": "https://op3.dev/e/https://www.graffitiradio.fr/podcasts/2026-10-19-19-30.mp3",
-      "duree": 7209
     }
   ],
-  "derniere_activite": "2026-11-16",
-  "frequence_jours": 7
+  "derniere_activite": "2026-12-07",
+  "frequence_jours": 7,
+  "passages": [
+    {
+      "t": "Un Morceau d’Histoire du Rock – Émission du 07/12/2026",
+      "d": "2026-12-07",
+      "n": [
+        "April March",
+        "Keep On Your Mean",
+        "White Stripes",
+        "Talkin’ Honky Blues La",
+        "Nuit Est Là"
+      ]
+    },
+    {
+      "t": "Un Morceau d’Histoire du Rock – Émission du 30/11/2026",
+      "d": "2026-11-30",
+      "n": [
+        "Music Kills Me",
+        "Sonic Youth",
+        "Murray Street",
+        "David Bowie",
+        "Heathen La Playlist"
+      ]
+    },
+    {
+      "t": "Un Morceau d’Histoire du Rock – Émission du 23/11/2026",
+      "d": "2026-11-23",
+      "n": [
+        "Philippe Katerine",
+        "Godspeed You Black Emperor",
+        "Sigur Ros",
+        "Jesse Sykes",
+        "Sweet Hereafter La Playlist"
+      ]
+    },
+    {
+      "t": "Un Morceau d’Histoire du Rock – Émission du 16/11/2026",
+      "d": "2026-11-16",
+      "n": [
+        "Piano Magic",
+        "Writers Without Homes",
+        "His Name Is Alive",
+        "Last Night",
+        "Life On Other Planets"
+      ]
+    },
+    {
+      "t": "Un Morceau d’Histoire du Rock – Émission du 09/11/2026",
+      "d": "2026-11-09",
+      "n": [
+        "System On",
+        "Beth Gibbons",
+        "Rustin Man",
+        "Last Broadcast",
+        "Sea Change"
+      ]
+    },
+    {
+      "t": "Un Morceau d’Histoire du Rock – Émission du 02/11/2026",
+      "d": "2026-11-02",
+      "n": [
+        "Rubin Steiner",
+        "Wunderbar Drei",
+        "Amy Winehouse",
+        "Death In Vegas",
+        "Scorpio Rising La Playlist"
+      ]
+    },
+    {
+      "t": "Un Morceau d’Histoire du Rock – Émission du 26/10/2026",
+      "d": "2026-10-26",
+      "n": [
+        "Trash Palace",
+        "They Trew Us All",
+        "Trench And Stuck",
+        "Monument On Top",
+        "Metro Area"
+      ]
+    },
+    {
+      "t": "Un Morceau d’Histoire du Rock – Émission du 19/10/2026",
+      "d": "2026-10-19",
+      "n": [
+        "Up The Bracket",
+        "To Hell With",
+        "Alias David Lynch",
+        "Eighties Matchbox",
+        "Line Disaster"
+      ]
+    },
+    {
+      "t": "Un Morceau d’Histoire du Rock – Émission du 12/10/2026",
+      "d": "2026-10-12",
+      "n": [
+        "Highly Evolded",
+        "Turn On The Bright",
+        "Stone Age",
+        "Songs For",
+        "Datsuns La Playlist"
+      ]
+    },
+    {
+      "t": "Un Morceau d’Histoire du Rock – Émission du 05/10/2026",
+      "d": "2026-10-05",
+      "n": [
+        "Yankee Hotel Foxtrot",
+        "You All Look",
+        "Same To Me",
+        "I'm The Man Who",
+        "Loves You"
+      ]
+    },
+    {
+      "t": "Un Morceau d’Histoire du Rock – Émission du 28/09/2026",
+      "d": "2026-09-28",
+      "n": [
+        "Wonderful Life",
+        "Gotan Project",
+        "Revancha Del Tango",
+        "Gotten Gains",
+        "Gold Day"
+      ]
+    },
+    {
+      "t": "Un Morceau d’Histoire du Rock – Émission du 21/09/2026",
+      "d": "2026-09-21",
+      "n": [
+        "Blue Screen Life",
+        "Hz Legend",
+        "New Order",
+        "Get Ready La Playlist",
+        "Packt Like Sardines In"
+      ]
+    },
+    {
+      "t": "Un Morceau d’Histoire du Rock – Émission du 14/09/2026",
+      "d": "2026-09-14",
+      "n": [
+        "Little Rabbits",
+        "Grande Musique",
+        "Rufus Wainwright",
+        "Explosions In The Sky",
+        "Those Who Tell"
+      ]
+    },
+    {
+      "t": "Un Morceau d’Histoire du Rock – Émission du 07/09/2026",
+      "d": "2026-09-07",
+      "n": [
+        "Left You",
+        "Daft Punk",
+        "Miss Kittin",
+        "First Album",
+        "Thee Silver Mount Zion"
+      ]
+    },
+    {
+      "t": "Un Morceau d’Histoire du Rock – Émission du 31/08/2026",
+      "d": "2026-08-31",
+      "n": [
+        "Arab Strap",
+        "Red Thread",
+        "Newton Plum",
+        "White Stripes",
+        "White Blood Cells"
+      ]
+    },
+    {
+      "t": "Un Morceau d’Histoire du Rock – Émission du 24/08/2026",
+      "d": "2026-08-24",
+      "n": [
+        "Bertrand Burgalat",
+        "Meet As Dragon",
+        "Herman Düne",
+        "Switzerland Heritage",
+        "Ed Harcourt"
+      ]
+    },
+    {
+      "t": "Un Morceau d’Histoire du Rock – Émission du 17/08/2026",
+      "d": "2026-08-17",
+      "n": [
+        "Black Rebel Motorcycle Club",
+        "Richmond Sluts",
+        "Ultraglide In Black",
+        "Love Burns",
+        "Red Eyes"
+      ]
+    },
+    {
+      "t": "Un Morceau d’Histoire du Rock – Émission du 10/08/2026",
+      "d": "2026-08-10",
+      "n": [
+        "Blossom Filled Streets",
+        "Do Make Say Think",
+        "Goodbye Enemy Airship",
+        "Landlord Is Dead",
+        "Yo La Tengo"
+      ]
+    },
+    {
+      "t": "Un Morceau d’Histoire du Rock – Émission du 03/08/2026",
+      "d": "2026-08-03",
+      "n": [
+        "Black Market Music",
+        "Stone Age",
+        "Sonic Youth",
+        "Taste In Men",
+        "Blue American"
+      ]
+    },
+    {
+      "t": "Un Morceau d’Histoire du Rock – Émission du 27/07/2026",
+      "d": "2026-07-27",
+      "n": [
+        "Hot Rail",
+        "Cat Power",
+        "Covers Record",
+        "Cheval De Frise",
+        "Etienne Daho"
+      ]
+    },
+    {
+      "t": "Un Morceau d’Histoire du Rock – Émission du 20/07/2026",
+      "d": "2026-07-20",
+      "n": [
+        "Day One",
+        "Ordinary Man",
+        "Virgin Suicides",
+        "Belle And Sebastian",
+        "Fold Your Hands Child"
+      ]
+    },
+    {
+      "t": "Un Morceau d’Histoire du Rock – Émission du 13/07/2026",
+      "d": "2026-07-13",
+      "n": [
+        "Bright Eyes",
+        "Fevers And Mirrors",
+        "Blonde Redhead",
+        "Badly Drawn Boy",
+        "Lost Sols"
+      ]
+    },
+    {
+      "t": "Un Morceau d’Histoire du Rock – Émission du 06/07/2026",
+      "d": "2026-07-06",
+      "n": [
+        "Explosions In The Sky",
+        "White Stripes",
+        "Elliott Smith",
+        "Sophtware Slump La",
+        "Time Stops"
+      ]
+    },
+    {
+      "t": "Un Morceau d’Histoire du Rock – Émission du 29/06/2026",
+      "d": "2026-06-29",
+      "n": [
+        "Veni Vidi Vicious",
+        "Emerald Liquid Odyssey",
+        "Animal Collective",
+        "Spirit They’re Gone Spirit",
+        "They’ve Vanished"
+      ]
+    },
+    {
+      "t": "Un Morceau d’Histoire du Rock – Émission du 22/06/2026",
+      "d": "2026-06-22",
+      "n": [
+        "Shannon Wright",
+        "Internal Wrangler La Playlist",
+        "Within The",
+        "Flask Welder",
+        "Dirty Facade"
+      ]
+    },
+    {
+      "t": "Un Morceau d’Histoire du Rock – Émission du 15/06/2026",
+      "d": "2026-06-15",
+      "n": [
+        "Stories From",
+        "Stories From The Sea",
+        "Open Transport",
+        "We Have Come For",
+        "Tender Is"
+      ]
+    },
+    {
+      "t": "Un Morceau d’Histoire du Rock – Émission du 08/06/2026",
+      "d": "2026-06-08",
+      "n": [
+        "Michel Houellebecq",
+        "Présence Humaine",
+        "Sophie Moleta",
+        "Dandy Warhols",
+        "Thirteen Tales From Urban"
+      ]
+    },
+    {
+      "t": "Un Morceau d’Histoire du Rock – Émission du 01/06/2026",
+      "d": "2026-06-01",
+      "n": [
+        "David Bowie",
+        "Sonic Youth",
+        "Belle Inutile La",
+        "Mellow Song",
+        "Trimm Trabb"
+      ]
+    },
+    {
+      "t": "Un Morceau d’Histoire du Rock – Émission du 25/05/2026",
+      "d": "2026-05-25",
+      "n": [
+        "Rythmes Digitales",
+        "Take My Head",
+        "Simple Pleasure",
+        "Sigur Ros",
+        "Agaetis Byrjun La Playlist"
+      ]
+    },
+    {
+      "t": "Un Morceau d’Histoire du Rock – Émission du 18/05/2026",
+      "d": "2026-05-18",
+      "n": [
+        "Knock Knock",
+        "Medium Crash",
+        "Créatures La Playlist",
+        "River Guard",
+        "Teenage Spaceship"
+      ]
+    },
+    {
+      "t": "Un Morceau d’Histoire du Rock – Émission du 11/05/2026",
+      "d": "2026-05-11",
+      "n": [
+        "Jean-Louis Murat",
+        "Jon Spencer Blues",
+        "Midnite Vultures La Playlist",
+        "L’héritier Des Flynn",
+        "Nu Dans La Crevasse"
+      ]
+    },
+    {
+      "t": "Un Morceau d’Histoire du Rock – Émission du 04/05/2026",
+      "d": "2026-05-04",
+      "n": [
+        "Chemical Brothers",
+        "Death In Vegas",
+        "Contino Sessions La Playlist",
+        "Many Weathers Apart",
+        "Engine Heart"
+      ]
+    },
+    {
+      "t": "Un Morceau d’Histoire du Rock – Émission du 27/04/2026",
+      "d": "2026-04-27",
+      "n": [
+        "Falling Right Down",
+        "Mr Oizo",
+        "Analog Worms Attack",
+        "Felt Mountain",
+        "White Stripes"
+      ]
+    },
+    {
+      "t": "Un Morceau d’Histoire du Rock – Émission du 20/04/2026",
+      "d": "2026-04-20",
+      "n": [
+        "Watcha Doin",
+        "Oughtta Give You",
+        "Installation Sonore La Playlist",
+        "Prelude To",
+        "Something Big"
+      ]
+    },
+    {
+      "t": "Un Morceau d’Histoire du Rock – Émission du 13/04/2026",
+      "d": "2026-04-13",
+      "n": [
+        "Terror Twilight",
+        "Ideal Crash",
+        "Ozark Henry",
+        "Flaming Lips",
+        "Soft Bulletin La"
+      ]
+    },
+    {
+      "t": "Un Morceau d’Histoire du Rock – Émission du 06/04/2026",
+      "d": "2026-04-06",
+      "n": [
+        "Blonde Redhead",
+        "Music Has The Right",
+        "To Children",
+        "Godspeed You Black Emperor",
+        "Slow Riot For New"
+      ]
+    },
+    {
+      "t": "Un Morceau d’Histoire du Rock – Émission du 30/03/2026",
+      "d": "2026-03-30",
+      "n": [
+        "Boo Radleys",
+        "Jay Jay Johanson",
+        "Little Rabbits",
+        "Sonic Youth",
+        "Thousand Leaves La Playlist"
+      ]
+    },
+    {
+      "t": "Un Morceau d’Histoire du Rock – Émission du 23/03/2026",
+      "d": "2026-03-23",
+      "n": [
+        "Without You I’m Nothing",
+        "Silver Jews",
+        "American Water",
+        "Mutations La Playlist",
+        "Pure Morning"
+      ]
+    },
+    {
+      "t": "Un Morceau d’Histoire du Rock – Émission du 16/03/2026",
+      "d": "2026-03-16",
+      "n": [
+        "Boy With",
+        "Arab Strap",
+        "Cat Power",
+        "Moon Pix",
+        "Prendre La Playlist"
+      ]
+    },
+    {
+      "t": "Un Morceau d’Histoire du Rock – Émission du 09/03/2026",
+      "d": "2026-03-09",
+      "n": [
+        "Rustic Houses",
+        "Forlon Valleys",
+        "Unbelievable Truth",
+        "Almoste Here",
+        "Godspeed You"
+      ]
+    },
+    {
+      "t": "Un Morceau d’Histoire du Rock – Émission du 02/03/2026",
+      "d": "2026-03-02",
+      "n": [
+        "Beastie Boys",
+        "Hello Nasty",
+        "Yann Tiersen",
+        "Perry Blake",
+        "Fantsma La Playlist"
+      ]
+    },
+    {
+      "t": "Un Morceau d’Histoire du Rock – Émission du 23/02/2026",
+      "d": "2026-02-23",
+      "n": [
+        "Mercury Rev",
+        "Deserter’s Songs",
+        "Psyence Fiction",
+        "Elliott Smith",
+        "Moon Safari La Playlist"
+      ]
+    },
+    {
+      "t": "Un Morceau d’Histoire du Rock – Émission du 16/02/2026",
+      "d": "2026-02-16",
+      "n": [
+        "Amon Tobin",
+        "Drive In",
+        "Alain Bashung",
+        "Fantaisie Militaire",
+        "Massive Attack"
+      ]
+    },
+    {
+      "t": "Un Morceau d’Histoire du Rock – Émission du 09/02/2026",
+      "d": "2026-02-09",
+      "n": [
+        "Will Oldham",
+        "Michael Head",
+        "Mi Media Naranja",
+        "Let It Be",
+        "Be Still"
+      ]
+    },
+    {
+      "t": "Un Morceau d’Histoire du Rock – Émission du 02/02/2026",
+      "d": "2026-02-02",
+      "n": [
+        "Blonde Redhead",
+        "Fake Can Be Just",
+        "As Good",
+        "Brighten The Corners",
+        "Around The Fur La"
+      ]
+    },
+    {
+      "t": "Un Morceau d’Histoire du Rock – Émission du 26/01/2026",
+      "d": "2026-01-26",
+      "n": [
+        "Urban Hymns",
+        "Western Freeway La Playlist",
+        "Half Day Closing",
+        "All Mine",
+        "Only You"
+      ]
+    },
+    {
+      "t": "Un Morceau d’Histoire du Rock – Émission du 19/01/2026",
+      "d": "2026-01-19",
+      "n": [
+        "Bad Timing",
+        "Come From Heaven",
+        "Robert Wyatt",
+        "Shleep La Playlist",
+        "Sometime Later"
+      ]
+    },
+    {
+      "t": "Un Morceau d’Histoire du Rock – Émission du 12/01/2026",
+      "d": "2026-01-12",
+      "n": [
+        "Autour de Lucie",
+        "Red Apple Falls",
+        "Gentlemen We Are Floating",
+        "Françoiz Breut",
+        "Teenage Fanclub"
+      ]
+    },
+    {
+      "t": "Un Morceau d’Histoire du Rock – Émission du 05/01/2026",
+      "d": "2026-01-05",
+      "n": [
+        "Yo La Tengo",
+        "Can Hear",
+        "Heart Beating As One",
+        "Depeche Mode",
+        "Computer La Playlist"
+      ]
+    },
+    {
+      "t": "Un Morceau d’Histoire du Rock – Émission du 29/12/2025",
+      "d": "2025-12-29",
+      "n": [
+        "Daft Punk",
+        "Elliott Smith",
+        "Chemical Brothers",
+        "Dig Your Own Hole",
+        "Baiser La Playlist"
+      ]
+    }
+  ]
 }

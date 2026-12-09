@@ -28,36 +28,503 @@
   "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
+      "titre": "How two basketball coaches built an AI assistant coach with Claude Code | Bill Dettering and Mike Murphy (Hoop",
+      "date": "2026-12-07",
+      "noms": [
+        "Bill Dettering",
+        "Mike Murphy",
+        "Claude Code",
+        "Meet Coach Bill",
+        "Coach Mike"
+      ],
+      "audio": "https://anchor.fm/s/1035b1568/podcast/play/130610879/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-3%2F438313267-44100-2-2d119780d60c4.mp3",
+      "duree": 2457
+    },
+    {
+      "titre": "My AI video stack: 5 workflows with Gemini 4 Neon and Claude Opus 5.5",
+      "date": "2026-11-30",
+      "noms": [
+        "Claude Opus",
+        "Claude Fable"
+      ],
+      "audio": "https://anchor.fm/s/1035b1568/podcast/play/130124272/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-26%2F437664863-44100-2-33b67c7adf5fa.mp3",
+      "duree": 1943
+    },
+    {
+      "titre": "Gemini 4 Neon beat GPT-6.2 and Claude in my 25-task AI benchmark",
+      "date": "2026-11-25",
+      "noms": [
+        "Claude Fable",
+        "Claire Annoyance Bench",
+        "Annoyance Bench",
+        "Product Discovery"
+      ],
+      "audio": "https://anchor.fm/s/1035b1568/podcast/play/129988588/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-24%2F437531031-44100-2-394e5b53dfed68.mp3",
+      "duree": 1909
+    },
+    {
       "titre": "OpenClaw for executives: Automate every 1% annoyance",
       "date": "2026-11-23",
+      "noms": [
+        "Ankit Maheshwari",
+        "Mac Mini"
+      ],
       "audio": "https://anchor.fm/s/1035b1568/podcast/play/129719641/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-19%2F437108353-44100-2-36133b93c3aec8.mp3",
       "duree": 1884
     },
     {
       "titre": "How I fight token fraud as a solo founder",
       "date": "2026-11-16",
+      "noms": [
+        "Today I’m",
+        "Stripe Radar"
+      ],
       "audio": "https://anchor.fm/s/1035b1568/podcast/play/129333644/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-12%2F436600883-44100-2-1ab8e49c524fd.mp3",
       "duree": 2386
-    },
-    {
-      "titre": "Claude Code + Obsidian: My family’s AI brain | Scott Farrar",
-      "date": "2026-11-11",
-      "audio": "https://anchor.fm/s/1035b1568/podcast/play/129150939/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-9%2F436346758-44100-2-de4d195a8ec87.mp3",
-      "duree": 2054
-    },
-    {
-      "titre": "Claude Fable 5.2 review: fast, creative, and finally not annoying",
-      "date": "2026-11-09",
-      "audio": "https://anchor.fm/s/1035b1568/podcast/play/129147209/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-9%2F436340738-44100-2-8aabe9d6fb5bb.mp3",
-      "duree": 1486
-    },
-    {
-      "titre": "How this founder built a better Duolingo with Codex | William Imoh",
-      "date": "2026-11-09",
-      "audio": "https://anchor.fm/s/1035b1568/podcast/play/128782551/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-4%2F435882575-44100-2-fb1a4377b8b01.mp3",
-      "duree": 2313
     }
   ],
-  "derniere_activite": "2026-11-23",
-  "frequence_jours": 4
+  "derniere_activite": "2026-12-07",
+  "frequence_jours": 5,
+  "passages": [
+    {
+      "t": "How two basketball coaches built an AI assistant coach with Claude Code | Bill Dettering and Mike Murphy (Hoop",
+      "d": "2026-12-07",
+      "n": [
+        "Claude Code",
+        "Bill Dettering",
+        "Mike Murphy",
+        "Meet Coach Bill",
+        "Coach Mike"
+      ]
+    },
+    {
+      "t": "My AI video stack: 5 workflows with Gemini 4 Neon and Claude Opus 5.5",
+      "d": "2026-11-30",
+      "n": [
+        "Claude Opus",
+        "Claude Fable"
+      ]
+    },
+    {
+      "t": "Gemini 4 Neon beat GPT-6.2 and Claude in my 25-task AI benchmark",
+      "d": "2026-11-25",
+      "n": [
+        "Claude Fable",
+        "Claire Annoyance Bench",
+        "Annoyance Bench",
+        "Product Discovery"
+      ]
+    },
+    {
+      "t": "OpenClaw for executives: Automate every 1% annoyance",
+      "d": "2026-11-23",
+      "n": [
+        "Ankit Maheshwari",
+        "Mac Mini"
+      ]
+    },
+    {
+      "t": "How I fight token fraud as a solo founder",
+      "d": "2026-11-16",
+      "n": [
+        "Today I’m",
+        "Stripe Radar"
+      ]
+    },
+    {
+      "t": "Claude Code + Obsidian: My family’s AI brain | Scott Farrar",
+      "d": "2026-11-11",
+      "n": [
+        "Claude Code",
+        "Scott Farrar",
+        "Product Discovery"
+      ]
+    },
+    {
+      "t": "Claude Fable 5.2 review: fast, creative, and finally not annoying",
+      "d": "2026-11-09",
+      "n": [
+        "Claude Fable"
+      ]
+    },
+    {
+      "t": "How this founder built a better Duolingo with Codex | William Imoh",
+      "d": "2026-11-09",
+      "n": [
+        "William Imoh",
+        "Grok Bot"
+      ]
+    },
+    {
+      "t": "How Figma’s PMs actually use AI every day | Ezra Mechaber (PM, Figma)",
+      "d": "2026-11-02",
+      "n": [
+        "Ezra Mechaber",
+        "Claude Code",
+        "Product Discovery"
+      ]
+    },
+    {
+      "t": "Grok vs. Dot vs. Muse vs. Claude Duet: which one crushes the competition?",
+      "d": "2026-10-28",
+      "n": [
+        "Claude Duet",
+        "Grok Bot",
+        "Product Intelligence",
+        "Meta Muse"
+      ]
+    },
+    {
+      "t": "Why Reddit built its own AI prototyping tool | Blair Metcalf",
+      "d": "2026-10-26",
+      "n": [
+        "Blair Metcalf",
+        "Reddit Proto",
+        "Figma’s Model Context Protocol",
+        "Code Connect"
+      ]
+    },
+    {
+      "t": "Claude Duet is beautiful. I still forgot to use it",
+      "d": "2026-10-21",
+      "n": [
+        "Claude Duet",
+        "Google Docs"
+      ]
+    },
+    {
+      "t": "“Claude cuts my TikTok”: How this creator is scaling video with AI | Brooke Lacey",
+      "d": "2026-10-19",
+      "n": [
+        "Brooke Lacey",
+        "Claude Code"
+      ]
+    },
+    {
+      "t": "Meta’s new ‘Muse Wonder’ model: good for AI agents, bad for design",
+      "d": "2026-10-14",
+      "n": [
+        "Muse Wonder",
+        "Wonder Full",
+        "Where Muse",
+        "Whether I’m",
+        "Product Discovery"
+      ]
+    },
+    {
+      "t": "How Meta designed Muse: an AI agent people actually want to talk to | Alex Cornell (Design Director)",
+      "d": "2026-10-12",
+      "n": [
+        "Alex Cornell",
+        "Design Director",
+        "Designing Muse"
+      ]
+    },
+    {
+      "t": "How OpenAI uses ChatGPT Sites (live at DevDay!) | Kath Korevec (Product Lead)",
+      "d": "2026-10-05",
+      "n": [
+        "Kath Korevec",
+        "Product Lead",
+        "Plugin Insights",
+        "Awesome Sites"
+      ]
+    },
+    {
+      "t": "Jev: 8 real use cases for the fastest, cheapest model I’ve ever used | John Lindquist",
+      "d": "2026-09-30",
+      "n": [
+        "John Lindquist"
+      ]
+    },
+    {
+      "t": "OpenAI Dev Day 2026: The releases that actually matter",
+      "d": "2026-09-30",
+      "n": [
+        "Dev Day"
+      ]
+    },
+    {
+      "t": "Jev for beginners: how to use it and what to build",
+      "d": "2026-09-28",
+      "n": [
+        "Understanding Jev"
+      ]
+    },
+    {
+      "t": "Opus 5.5 vs. GPT-6 Sol: which model won my blind taste test?",
+      "d": "2026-09-22",
+      "n": [
+        "Then Anthropic",
+        "Claude Opus",
+        "Barbie Bench"
+      ]
+    },
+    {
+      "t": "I left Claude for months. Opus 5.5 is why I'm back",
+      "d": "2026-09-22",
+      "n": [
+        "Then Anthropic"
+      ]
+    },
+    {
+      "t": "How Warp ships 2,000 PRs a month with AI factories | Zach Lloyd (CEO, Warp)",
+      "d": "2026-09-21",
+      "n": [
+        "Zach Lloyd",
+        "Before Warp",
+        "Google Sheets"
+      ]
+    },
+    {
+      "t": "Muse review: The personal AI agent that gets consumer UX right",
+      "d": "2026-09-16",
+      "n": [
+        "Meta’s Muse",
+        "Claude Code"
+      ]
+    },
+    {
+      "t": "How Grok Bot designers use AI agents to build personal sites and product prototypes | John Bai & Peng Zheng",
+      "d": "2026-09-14",
+      "n": [
+        "Grok Bot",
+        "John Bai",
+        "Peng Zheng",
+        "Designing Grok Bot",
+        "John’s Figma Bro"
+      ]
+    },
+    {
+      "t": "Build your own company brain: the enterprise AI playbook from Stripe’s engineering team | Sharadh Krishnamurth",
+      "d": "2026-09-07",
+      "n": [
+        "Sharadh Krishnamurth",
+        "Sharadh Krishnamurthy",
+        "Introducing Sharadh"
+      ]
+    },
+    {
+      "t": "GPT-6 Astra is a banger - here’s everything I’ve built",
+      "d": "2026-09-03",
+      "n": [
+        "Barbie Bench"
+      ]
+    },
+    {
+      "t": "Grok Bot vs. OpenClaw: How I replaced my entire agent stack",
+      "d": "2026-09-02",
+      "n": [
+        "Grok Bot",
+        "Holly Helpdesk"
+      ]
+    },
+    {
+      "t": "How I turned Claude into a self-improving PM assistant | Daniel Blum (PM, Melio)",
+      "d": "2026-08-31",
+      "n": [
+        "Daniel Blum"
+      ]
+    },
+    {
+      "t": "I spent $20,000 on Devin in a month. Here’s what I learned | Ryan Carson (solo founder)",
+      "d": "2026-08-24",
+      "n": [
+        "Ryan Carson",
+        "Before Untangle",
+        "Claude Design"
+      ]
+    },
+    {
+      "t": "I tested Grok Bot, Grok 4.6, and Cursor Origin - here’s my honest take",
+      "d": "2026-08-18",
+      "n": [
+        "Grok Bot",
+        "Cursor Origin",
+        "Grok Bots",
+        "Claire Weighted Index",
+        "Claude Sonnet"
+      ]
+    },
+    {
+      "t": "How a solo founder used Codex and ChatGPT to launch a fashion brand without engineers | Yana Welinder",
+      "d": "2026-08-17",
+      "n": [
+        "Yana Welinder",
+        "Yana Bana",
+        "Introducing Yana Welinder"
+      ]
+    },
+    {
+      "t": "Claude Code for normal people: skills, voice mode, and how to collaborate with AI",
+      "d": "2026-08-10",
+      "n": [
+        "Claude Code",
+        "Grace Clarke"
+      ]
+    },
+    {
+      "t": "Build an AI code review bot in 30 minutes with Vercel Eve",
+      "d": "2026-08-05",
+      "n": [
+        "Vercel Eve",
+        "Merge Mommy",
+        "Enterprise Ready"
+      ]
+    },
+    {
+      "t": "ChatGPT Codex Voice + browser + Sites: an expert’s AI workflow | Nick Baumann (OpenAI)",
+      "d": "2026-08-03",
+      "n": [
+        "Codex Voice",
+        "Nick Baumann",
+        "Developer Experience"
+      ]
+    },
+    {
+      "t": "From zero coding background to hardware hacker: How Cursor + a Raspberry Pi makes AI fun",
+      "d": "2026-07-27",
+      "n": [
+        "Raspberry Pi",
+        "Maddie Reese"
+      ]
+    },
+    {
+      "t": "Claude Opus 5 review: this model is brilliant (but annoying)",
+      "d": "2026-07-24",
+      "n": [
+        "Claude Opus",
+        "Where Opus",
+        "Claude Slop"
+      ]
+    },
+    {
+      "t": "Computer & browser use in Codex (5 real examples)",
+      "d": "2026-07-22",
+      "n": [
+        "Today I’m",
+        "Free People’s",
+        "Google Sheets"
+      ]
+    },
+    {
+      "t": "How the founder of Morning Brew built a Claude content machine that never runs out of ideas and never sounds l",
+      "d": "2026-07-20",
+      "n": [
+        "Morning Brew",
+        "Alex Lieberman",
+        "Business Insider",
+        "Cringe Mountain",
+        "Content Machine"
+      ]
+    },
+    {
+      "t": "This solo builder runs 24/7 local AI on his own hardware | Alex Finn",
+      "d": "2026-07-13",
+      "n": [
+        "Alex Finn",
+        "Vibe Code Academy",
+        "Mac Studio",
+        "Claude Code",
+        "Product Discovery"
+      ]
+    },
+    {
+      "t": "GPT-5.6 Sol vs. Claude Fable: Why OpenAI’s new model crushes my benchmark",
+      "d": "2026-07-09",
+      "n": [
+        "Claude Fable",
+        "Claire Weighted Index",
+        "Terminal Bench"
+      ]
+    },
+    {
+      "t": "What a harness is and how to build one with Claude Agent SDK",
+      "d": "2026-07-08",
+      "n": [
+        "Claude Agent",
+        "Claude Code",
+        "Claude Opus"
+      ]
+    },
+    {
+      "t": "How I run autonomous coding agents from my phone with OpenAI Symphony + Linear | Alessio Fanelli (Kernel Labs)",
+      "d": "2026-07-06",
+      "n": [
+        "Alessio Fanelli",
+        "Kernel Labs",
+        "Latent Space",
+        "San Carlos",
+        "Merlin Games"
+      ]
+    },
+    {
+      "t": "Sonnet 5 review: I ran 64 generations to find out if it's worth it",
+      "d": "2026-06-30",
+      "n": [
+        "Claude Code"
+      ]
+    },
+    {
+      "t": "No Figma. No Jira. No docs. How Gusto built a new product line with Claude Code | Eddie Kim (CTO)",
+      "d": "2026-06-29",
+      "n": [
+        "No Figma",
+        "No Jira",
+        "Claude Code",
+        "Eddie Kim",
+        "Gusto Cofounder"
+      ]
+    },
+    {
+      "t": "GLM 5.2: why I’m replacing Opus in Claude Code with this new model",
+      "d": "2026-06-24",
+      "n": [
+        "Claude Code"
+      ]
+    },
+    {
+      "t": "How Claude Mythos found a 15-year-old bug in Mozilla Firefox | Brian Grinstead",
+      "d": "2026-06-22",
+      "n": [
+        "Claude Mythos",
+        "Mozilla Firefox",
+        "Brian Grinstead",
+        "Claude Code"
+      ]
+    },
+    {
+      "t": "How to design AI agent loops: schedules, goals, and subagents in Claude Code and Codex",
+      "d": "2026-06-17",
+      "n": [
+        "Claude Code"
+      ]
+    },
+    {
+      "t": "How Braintrust uses AI agents, evals, and CI to ship better software | Ankur Goyal",
+      "d": "2026-06-15",
+      "n": [
+        "Ankur Goyal"
+      ]
+    },
+    {
+      "t": "Claude Fable 5 review: what the new Mythos model gets right (and very wrong)",
+      "d": "2026-06-09",
+      "n": [
+        "Claude Fable",
+        "Managed Agents",
+        "Claude Managed Agents",
+        "Claire Vo"
+      ]
+    },
+    {
+      "t": "Shopping with Claude: How to find quality brands, automate returns, and buy things that last 100 years | Nicol",
+      "d": "2026-06-08",
+      "n": [
+        "Nicole Ruiz",
+        "Claude Project",
+        "Claude Cowork"
+      ]
+    }
+  ]
 }

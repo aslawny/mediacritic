@@ -31,12 +31,18 @@
     {
       "titre": "Episode 11 - Spécial Chicago !",
       "date": "2018-07-29",
+      "noms": [
+        "Windy City"
+      ],
       "audio": "https://op3.dev/e/stats.podcloud.fr/route66/episode-11-special-chicago/enclosure.5ca0f5af1010a2e095301cf3dc6fd8a9201332b7ce2d4cf741286f16804989d7.mp3?p=f",
       "duree": 1448
     },
     {
       "titre": "Episode 10 - au Missouri et dans l'Illinois, la conquête de l'Ouest et Abraham Lincoln",
       "date": "2018-07-18",
+      "noms": [
+        "Abraham Lincoln"
+      ],
       "audio": "https://op3.dev/e/stats.podcloud.fr/route66/episode-10-au-missouri-et-dans-lillinois-la-conquete-de-louest-et-abraham-lincoln/enclosure.92e9d65c69d40175f9ed7f024ed14c97cdb84ae987ac7b110f0bf32ad8f00a9f.mp3?p=f",
       "duree": 1385
     },
@@ -49,6 +55,9 @@
     {
       "titre": "Episode 8 - Dans l'Oklahoma et au Kansas : baleines, granges et sodas ! Avec un bonus à Kansas City !",
       "date": "2018-07-14",
+      "noms": [
+        "Kansas City"
+      ],
       "audio": "https://op3.dev/e/stats.podcloud.fr/route66/episode-8-dans-loklahoma-et-au-kansas-baleines-granges-et-sodas-avec-un-bonus-a-kansas-city/enclosure.21f6b70fab3a9e1b772cc79fa7a1e66361411552a64ebc2e2191730f70cbd526.mp3?p=f",
       "duree": 1020
     },
@@ -60,5 +69,57 @@
     }
   ],
   "derniere_activite": "2018-07-29",
-  "frequence_jours": 7
+  "frequence_jours": 7,
+  "passages": [
+    {
+      "t": "Episode 11 - Spécial Chicago !",
+      "d": "2018-07-29",
+      "n": [
+        "Windy City"
+      ]
+    },
+    {
+      "t": "Episode 10 - au Missouri et dans l'Illinois, la conquête de l'Ouest et Abraham Lincoln",
+      "d": "2018-07-18",
+      "n": [
+        "Abraham Lincoln"
+      ]
+    },
+    {
+      "t": "Episode 9 - Au Missouri : motels, drive-in et parade \"made in USA\" !",
+      "d": "2018-07-16",
+      "n": [
+        "Au Missouri"
+      ]
+    },
+    {
+      "t": "Episode 8 - Dans l'Oklahoma et au Kansas : baleines, granges et sodas ! Avec un bonus à Kansas City !",
+      "d": "2018-07-14",
+      "n": [
+        "Kansas City"
+      ]
+    },
+    {
+      "t": "Episode 6 - Du Grand Canyon au Meteor Crater, un épisode \"spécial trous\" et paysages spectaculaires !",
+      "d": "2018-07-03",
+      "n": [
+        "Grand Canyon",
+        "Meteor Crater"
+      ]
+    },
+    {
+      "t": "Episode 5 - de Santa Monica à Kingman, en Arizona (avec un bonus sur Las Vegas !)",
+      "d": "2018-06-28",
+      "n": [
+        "Santa Monica"
+      ]
+    },
+    {
+      "t": "Episode 4 - Los Angeles, la cité des anges et des étoiles",
+      "d": "2018-06-23",
+      "n": [
+        "Cité des Anges"
+      ]
+    }
+  ]
 }

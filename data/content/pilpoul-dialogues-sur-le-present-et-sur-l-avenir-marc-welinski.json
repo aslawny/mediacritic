@@ -28,31 +28,538 @@
   "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
+      "titre": "Jean-François Colosimo pour son livre « Quand la Chine vacillera »",
+      "date": "2026-12-06",
+      "noms": [
+        "Marc Welinski",
+        "Jean-François Colosimo",
+        "Albin Michel",
+        "Marco Polo",
+        "Xi Jinping"
+      ],
+      "audio": "http://audio-rcj.s3.eu-west-1.amazonaws.com/00-2026-12/2026_12_06_PILPOUL_JEAN_FRANCOIS_COLOSIMO_POUR_QUAND_LA_CHINE_VACILLERA_CHEZ_ALBIN_MICHEL.mp3"
+    },
+    {
+      "titre": "Monique Canto-Sperber pour son livre « La Fin de la culture française »",
+      "date": "2026-11-29",
+      "noms": [
+        "Marc Welinski",
+        "Monique Canto-Sperber",
+        "Albin Michel",
+        "Albin Michel Les Français"
+      ],
+      "audio": "http://audio-rcj.s3.eu-west-1.amazonaws.com/00-2026-11/2026_11_29_PILPOUL_MONIQUE_CANTO_SPERBER_POUR_LA_FIN_DE_LA_CULTURE_FRANCAISE_CHEZ_ALBIN_MICHEL.mp3"
+    },
+    {
       "titre": "Simone Berno pour son livre « Dialoguez avec vos anges »",
       "date": "2026-11-22",
+      "noms": [
+        "Marc Welinski",
+        "Simone Berno",
+        "Belles Personnes",
+        "Belles Personnes Le"
+      ],
       "audio": "http://audio-rcj.s3.eu-west-1.amazonaws.com/00-2026-11/2026_11_22_PILPOUL_SIMONE_BERNO_POUR_DIALOGUER_AVEC_VOS_ANGES_CHEZ_LES_BELLES_PERSONNES.mp3"
     },
     {
       "titre": "Denis Marquet pour ses livres « Aimez à l’infini » et « Osez désirer tout »",
       "date": "2026-11-08",
+      "noms": [
+        "Marc Welinski",
+        "Denis Marquet"
+      ],
       "audio": "http://audio-rcj.s3.eu-west-1.amazonaws.com/00-2026-11/2026_11_08_PILPOUL_DENIS_MARQUET_POUR_LA_VERITABLE_PHILOSOPHIE_DU_CHRIST_CHEZ_J_AI_LU.mp3"
     },
     {
       "titre": "Gilles Kepel pour la sortie de son livre « Pèlerinage français ; comprendre les failles de notre identité »",
       "date": "2026-11-01",
+      "noms": [
+        "Marc Welinski",
+        "Gilles Kepel",
+        "Albin Michel",
+        "Albin Michel Parcourir"
+      ],
       "audio": "http://audio-rcj.s3.eu-west-1.amazonaws.com/00-2026-11/2026_11_01_PILPOUL_GILLES_KEPEL_POUR_PELERINAGE_FRANCAIS_CHEZ_ALBIN_MICHEL.mp3"
-    },
-    {
-      "titre": "Christophe Bourseiller pour son livre « La saga des libertariens : d’Ayn Rand à Elon Musk »",
-      "date": "2026-10-25",
-      "audio": "http://audio-rcj.s3.eu-west-1.amazonaws.com/00-2026-10/2026_10_25_PILPOUL_CHRISTOPHE_BOURSELLIER_POUR_LA_SAGA_DES_LIBERTARIENS_CHEZ_DU_CERF.mp3"
-    },
-    {
-      "titre": "Nicolas Dufourq pour son livre « La dette sociale de la France 1974- 2024 »",
-      "date": "2026-10-18",
-      "audio": "http://audio-rcj.s3.eu-west-1.amazonaws.com/00-2026-10/2026_10_18_PILPOUL_NICOLAS_DUFOURCQ_POUR_LA_DETTE_SOCIALE_DE_LA_FRANCE_1974_2024_CHEZ_ODILE_JACOB.mp3"
     }
   ],
-  "derniere_activite": "2026-11-22",
-  "frequence_jours": 14
+  "derniere_activite": "2026-12-06",
+  "frequence_jours": 7,
+  "passages": [
+    {
+      "t": "Jean-François Colosimo pour son livre « Quand la Chine vacillera »",
+      "d": "2026-12-06",
+      "n": [
+        "Jean-François Colosimo",
+        "Albin Michel",
+        "Marco Polo",
+        "Xi Jinping"
+      ]
+    },
+    {
+      "t": "Monique Canto-Sperber pour son livre « La Fin de la culture française »",
+      "d": "2026-11-29",
+      "n": [
+        "Monique Canto-Sperber",
+        "Albin Michel",
+        "Albin Michel Les Français"
+      ]
+    },
+    {
+      "t": "Simone Berno pour son livre « Dialoguez avec vos anges »",
+      "d": "2026-11-22",
+      "n": [
+        "Simone Berno",
+        "Belles Personnes",
+        "Belles Personnes Le"
+      ]
+    },
+    {
+      "t": "Denis Marquet pour ses livres « Aimez à l’infini » et « Osez désirer tout »",
+      "d": "2026-11-08",
+      "n": [
+        "Denis Marquet"
+      ]
+    },
+    {
+      "t": "Gilles Kepel pour la sortie de son livre « Pèlerinage français ; comprendre les failles de notre identité »",
+      "d": "2026-11-01",
+      "n": [
+        "Gilles Kepel",
+        "Albin Michel",
+        "Albin Michel Parcourir"
+      ]
+    },
+    {
+      "t": "Christophe Bourseiller pour son livre « La saga des libertariens : d’Ayn Rand à Elon Musk »",
+      "d": "2026-10-25",
+      "n": [
+        "Christophe Bourseiller",
+        "Ayn Rand",
+        "Elon Musk",
+        "Cerf Qui",
+        "Silicon Valley"
+      ]
+    },
+    {
+      "t": "Nicolas Dufourq pour son livre « La dette sociale de la France 1974- 2024 »",
+      "d": "2026-10-18",
+      "n": [
+        "Nicolas Dufourq",
+        "Odile Jacob"
+      ]
+    },
+    {
+      "t": "Yann Boissière pour son livre « Philosophie du Talmud – Rationalité, interprétation, discussion »",
+      "d": "2026-10-11",
+      "n": [
+        "Yann Boissière",
+        "Philosophie du Talmud",
+        "Rabbin Yann Boissière"
+      ]
+    },
+    {
+      "t": "Jennifer Tamas pour son livre « Barbe Bleue, contre-enquête – Ce qui fait trembler les hommes »",
+      "d": "2026-09-20",
+      "n": [
+        "Jennifer Tamas",
+        "Barbe Bleue",
+        "L’affaire Barbe Bleue",
+        "Charles Perrault",
+        "Grand Siècle"
+      ]
+    },
+    {
+      "t": "Elie Chouraqui pour la sortie de son dernier film « Les héros du Louvre »",
+      "d": "2026-09-06",
+      "n": [
+        "Elie Chouraqui",
+        "Babi Maklouf Benhamou",
+        "Seconde Guerre",
+        "Jacques Jaujard",
+        "Babi Maklouf"
+      ]
+    },
+    {
+      "t": "Renaud Ego pour son livre « Peindre sa pensée dans les grottes »",
+      "d": "2026-07-19",
+      "n": [
+        "Renaud Ego",
+        "Bayard Pourquoi",
+        "Afrique du Sud",
+        "Adam Biro",
+        "Max Jacob"
+      ]
+    },
+    {
+      "t": "Stéphane Encel pour son livre « La Bible, Manuel de subversion »",
+      "d": "2026-07-05",
+      "n": [
+        "Stéphane Encel",
+        "Cerf La Bible"
+      ]
+    },
+    {
+      "t": "Ariel Toledano pour son livre “La vie qui vient après la vie”",
+      "d": "2026-06-21",
+      "n": [
+        "Ariel Toledano",
+        "Cerf Méditations",
+        "Université Paris Cité",
+        "Rav Kook"
+      ]
+    },
+    {
+      "t": "Sergueï Jirnov pour son livre « Les auxiliaires du mensonge »",
+      "d": "2026-06-07",
+      "n": [
+        "Sergueï Jirnov",
+        "Cie Editions",
+        "Cie Editions Le"
+      ]
+    },
+    {
+      "t": "Bernard Attali pour son livre « Un violent désir de paix »",
+      "d": "2026-05-24",
+      "n": [
+        "Bernard Attali",
+        "Rocher Ils",
+        "Air France"
+      ]
+    },
+    {
+      "t": "Thierry-Dominique Humbrecht pour son livre « Dieu ou comment s’en débarrasser »",
+      "d": "2026-05-17",
+      "n": [
+        "Thierry-Dominique Humbrecht",
+        "Inquisiteur Pièce"
+      ]
+    },
+    {
+      "t": "Luc Ferry, ancien Ministre de l’Éducation Nationale, pour son livre « Ne vous mariez jamais ! Vraiment ? Amour",
+      "d": "2026-05-10",
+      "n": [
+        "Luc Ferry",
+        "Éducation Nationale",
+        "Observatoire Depuis"
+      ]
+    },
+    {
+      "t": "Benjamin Crettenand pour son livre « France, urgence climat »",
+      "d": "2026-05-03",
+      "n": [
+        "Benjamin Crettenand",
+        "Tallandier Réalisé",
+        "Réseau Action Climat",
+        "Anne Bringault"
+      ]
+    },
+    {
+      "t": "Nicolas Hazard pour son livre « Je ne suis pas un algorithme » paru aux éditions Flammarion",
+      "d": "2026-04-26",
+      "n": [
+        "Nicolas Hazard",
+        "Flammarion Chaque"
+      ]
+    },
+    {
+      "t": "Frédéric Lenoir pour son livre « Les 5 piliers de la sagesse » aux éditions Albin Michel",
+      "d": "2026-04-19",
+      "n": [
+        "Frédéric Lenoir",
+        "Albin Michel",
+        "France Culture Les Racines"
+      ]
+    },
+    {
+      "t": "Claudine Le Tourneur d’Ison pour le livre « La Bibliothèque d’Alexandrie, première intelligence du monde »",
+      "d": "2026-03-29",
+      "n": [
+        "Claudine Le Tourneur",
+        "Cerf Alexandrie",
+        "Bibliotheca Alexandrina",
+        "Alexandre le Grand",
+        "Mohsen Zahran"
+      ]
+    },
+    {
+      "t": "Jean-Luc Marion pour son livre « La raison du sport – De l’Académie française » aux éditions Grasset",
+      "d": "2026-03-22",
+      "n": [
+        "Jean-Luc Marion"
+      ]
+    },
+    {
+      "t": "Dominique Méda pour son livre « Le travail – Pourquoi travaillons-nous ? »",
+      "d": "2026-03-15",
+      "n": [
+        "Dominique Méda",
+        "Autrement Qu'est-ce",
+        "Karl Marx",
+        "Hannah Arendt",
+        "Simone Weil"
+      ]
+    },
+    {
+      "t": "Mazarine Mitterrand Pingeot pour son livre « Inappropriable – Ce que l’IA fait à l’humain »",
+      "d": "2026-03-08",
+      "n": [
+        "Mazarine Mitterrand Pingeot"
+      ]
+    },
+    {
+      "t": "Sébastien Fath pour son livre « Le nouveau pouvoir évangélique »",
+      "d": "2026-03-01",
+      "n": [
+        "Sébastien Fath",
+        "Grasset Evangéliques",
+        "Donald Trump",
+        "Olivier Giroud",
+        "Kendji Girac"
+      ]
+    },
+    {
+      "t": "Etienne Klein pour son livre « Eloge du dépassement »",
+      "d": "2026-02-22",
+      "n": [
+        "Etienne Klein",
+        "Thomas Pesquet",
+        "Flammarion Qu'est-ce",
+        "Éditions Flammarion",
+        "Tactiques de Chronos"
+      ]
+    },
+    {
+      "t": "Vincent Lanata pour son livre « Les grandes batailles navales de l'Histoire, 1789-1945 » aux éditions Odile Ja",
+      "d": "2026-02-08",
+      "n": [
+        "Vincent Lanata",
+        "Odile Ja",
+        "Odile Jacob",
+        "Odile Jacob De"
+      ]
+    },
+    {
+      "t": "Michel Maffesoli pour son livre « Du nomadisme – Vagabondages initiatiques 2025 » Chez Lexio Editions",
+      "d": "2026-01-25",
+      "n": [
+        "Michel Maffesoli",
+        "Lexio Editions",
+        "Lexio Editions Les",
+        "Après Le Temps"
+      ]
+    },
+    {
+      "t": "Monique Dagnaud, pour son livre « Génération Reset : ils veulent tout changer » aux éditions Odile Jacob",
+      "d": "2026-01-11",
+      "n": [
+        "Monique Dagnaud",
+        "Génération Reset",
+        "Odile Jacob",
+        "Jean-Laurent Cassely"
+      ]
+    },
+    {
+      "t": "Astrid du Lau d’Allemans Pour son livre « Du chaos à l’unité » aux éditions Edisens",
+      "d": "2025-12-28",
+      "n": [
+        "Astrid du Lau",
+        "Allemans Pour",
+        "Edisens Et"
+      ]
+    },
+    {
+      "t": "Olivier Postel-Vinay pour son livre « Dix remèdes contre la connerie » aux Presses de la Cité",
+      "d": "2025-12-21",
+      "n": [
+        "Olivier Postel-Vinay",
+        "Cité La"
+      ]
+    },
+    {
+      "t": "Didier van Cauwelaert pour son livre « L’intelligence naturelle » aux éditions Fayard",
+      "d": "2025-12-14",
+      "n": [
+        "Didier van Cauwelaert",
+        "Fayard Dans",
+        "Prix Goncourt"
+      ]
+    },
+    {
+      "t": "Denis Olivennes pour son « Dictionnaire amoureux des juifs de France » aux éditions Plon",
+      "d": "2025-12-07",
+      "n": [
+        "Denis Olivennes",
+        "Plon Un",
+        "Juifs de France",
+        "Affaire Dreyfus",
+        "André Citroën"
+      ]
+    },
+    {
+      "t": "Hélène Vecchiali pour le livre « La déconstruction des hommes ; une fausse bonne idée » aux éditions Trédaniel",
+      "d": "2025-11-30",
+      "n": [
+        "Hélène Vecchiali",
+        "Trédaniel Et"
+      ]
+    },
+    {
+      "t": "Gilles Kepel pour son livre « Antiterrorisme : la traque des djihadistes » paru aux éditions Plon",
+      "d": "2025-11-02",
+      "n": [
+        "Gilles Kepel",
+        "Plon Deux",
+        "Professeur Dominique Bernard"
+      ]
+    },
+    {
+      "t": "Virginie Sassoon pour son livre « Faire la paix avec nos écrans » aux éditions Flammarion",
+      "d": "2025-10-26",
+      "n": [
+        "Virginie Sassoon",
+        "Flammarion Si"
+      ]
+    },
+    {
+      "t": "Christophe Bourseiller est l’invité de Marc Weilinski pour son livre « Une famille française : Les Le Pen »",
+      "d": "2025-10-05",
+      "n": [
+        "Christophe Bourseiller",
+        "Marc Weilinski",
+        "Perrin La",
+        "Front National",
+        "Rassemblement National"
+      ]
+    },
+    {
+      "t": "Christian-Georges Schwentzel est l’invité de Marc Weilinski pour son livre « Les Nabatéens »",
+      "d": "2025-09-28",
+      "n": [
+        "Christian-Georges Schwentzel",
+        "Marc Weilinski",
+        "Tallandier Si"
+      ]
+    },
+    {
+      "t": "Sophie Chauveau pour son livre « J’ai adoré mourir » aux éditions Télémaques",
+      "d": "2025-09-14",
+      "n": [
+        "Sophie Chauveau",
+        "Marceline Loridan-Ivens",
+        "Maurice Clavel",
+        "Philippe Sollers"
+      ]
+    },
+    {
+      "t": "Laure de Chantal pour son livre « Les neuf vies de Sappho » aux éditions Stock",
+      "d": "2025-09-07",
+      "n": [
+        "Laure de Chantal",
+        "Stock Il",
+        "Sappho de Mytilène"
+      ]
+    },
+    {
+      "t": "Olivier Rajchman pour son livre « L’aventure des films » aux éditions Perrin",
+      "d": "2025-06-15",
+      "n": [
+        "Olivier Rajchman",
+        "Perrin Les",
+        "Taxi Driver",
+        "Martin Scorsese",
+        "Stanley Kubrick"
+      ]
+    },
+    {
+      "t": "Christophe Bourseiller pour son livre « Ce monde me rend fou » paru aux éditions Rivages.",
+      "d": "2025-05-25",
+      "n": [
+        "Christophe Bourseiller",
+        "Rivages Stress"
+      ]
+    },
+    {
+      "t": "Pierre-Henri Tavoillot pour son livre « Voulons-nous encore vivre ensemble ? » aux éditions Odile Jacob – Part",
+      "d": "2025-05-18",
+      "n": [
+        "Pierre-Henri Tavoillot",
+        "Odile Jacob",
+        "Odile Jacob Voulons-nous",
+        "En Europe",
+        "Président du Collège"
+      ]
+    },
+    {
+      "t": "Pierre-Henri Tavoillot pour son livre « Voulons-nous encore vivre ensemble ? » aux éditions Odile Jacob – Part",
+      "d": "2025-05-11",
+      "n": [
+        "Pierre-Henri Tavoillot",
+        "Odile Jacob",
+        "Odile Jacob Voulons-nous",
+        "En Europe",
+        "Président du Collège"
+      ]
+    },
+    {
+      "t": "Patrice van Eersel pour son livre « Le Soleil est-il conscient ? » aux éditions Guy Trédaniel",
+      "d": "2025-05-04",
+      "n": [
+        "Patrice van Eersel",
+        "Guy Trédaniel",
+        "Guy Trédaniel Une",
+        "Source Noire",
+        "Peuples Racines"
+      ]
+    },
+    {
+      "t": "Boris Cyrulnik pour son livre « Quand on tombe amoureux, on se relève attaché » aux éditions Odile Jacob",
+      "d": "2025-04-27",
+      "n": [
+        "Boris Cyrulnik",
+        "Odile Jacob"
+      ]
+    },
+    {
+      "t": "Marc Schwarz pour son livre » La nouvelle guerre des monnaies » aux éditions Odile Jacob",
+      "d": "2025-03-30",
+      "n": [
+        "Marc Schwarz",
+        "Odile Jacob",
+        "Odile Jacob Avec",
+        "Christian de Boissieu",
+        "Université de Paris"
+      ]
+    },
+    {
+      "t": "Étienne Klein pour son livre « Transports Physiques »",
+      "d": "2025-03-23",
+      "n": [
+        "Étienne Klein",
+        "Transports Physiques",
+        "Gallimard Le",
+        "Éditions Flammarion",
+        "Tactiques de Chronos"
+      ]
+    },
+    {
+      "t": "Jacques Schecroun et Nicole Aknin pour leur livre « Petit traité de bientraitance »",
+      "d": "2025-01-26",
+      "n": [
+        "Jacques Schecroun",
+        "Nicole Aknin",
+        "Plon Chacun",
+        "André Comte-Sponville",
+        "Alexandre Jollien"
+      ]
+    },
+    {
+      "t": "Roger-Pol Droit pour son livre « Alice au pays des idées » aux éditions Albin Michel",
+      "d": "2025-01-19",
+      "n": [
+        "Roger-Pol Droit",
+        "Albin Michel",
+        "Albin Michel Un"
+      ]
+    }
+  ]
 }

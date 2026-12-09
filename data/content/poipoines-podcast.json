@@ -74,25 +74,29 @@
   "derniere_activite": "2026-07-22",
   "frequence_jours": 8,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-08",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mosthelpful",
+    "releve": "2026-12-09",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "Dorothee Dorege Family",
+        "titre": "Génial !",
+        "texte": "Famille extra rencontrée sur les routes de Grèce. Connaissance incroyable du voyage en camping car mais pas que, ils voyagent aussi de différentes façons ! À écouter sans modération pour conseils, anecdotes et bons plans mais aussi fou rire et détente."
+      },
+      {
+        "note": 5,
+        "auteur": "AymPC",
+        "titre": "Drôle et jolie rétrospective",
+        "texte": "J’ai bien aimé vous écouter. Et sentir cette joie de vivre dans les sourires vocaux de Virginie. Je vous revoit au bout du monde, dans vos yeux le bonheur d’explorer le monde. On s’évade grace à vous. Merci"
+      },
+      {
+        "note": 5,
+        "auteur": "Chante9",
+        "titre": "École",
+        "texte": "Merci encore pour ces partages d’expériences. Pour moi les Binavibes sont très inspirants et j’ai vu l’évolution des petites avec des méthodes qui ont l’air ludique et efficaces😉"
+      }
     ]
   },
   "passages": [

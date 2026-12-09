@@ -28,36 +28,471 @@
   "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
+      "titre": "79 - [Associations] L'association Wordpress France (WPFR)",
+      "date": "2026-11-30",
+      "noms": [
+        "Projets Libres",
+        "Jason Rouet",
+        "Bluesky Vidéos Agenda Email"
+      ],
+      "audio": "https://op3.dev/e,pg=e2796a73-b1c4-5dbd-8a5c-bf05949b10d0/podcast.projets-libres.org/audio/@projetslibres/79-association-lassociation-wordpress-france-wpfr.mp3",
+      "duree": 1837
+    },
+    {
       "titre": "78 - [Smartphone] La troisième vie de nos téléphones",
       "date": "2026-11-22",
+      "noms": [
+        "Lyon Café Vie Privée",
+        "L’association Electrocycle Lyon Café",
+        "Vie Privée En",
+        "Fairphone Louer",
+        "Commown Projets Libres",
+        "Bluesky Vidéos Agenda Email"
+      ],
       "audio": "https://op3.dev/e,pg=e2796a73-b1c4-5dbd-8a5c-bf05949b10d0/podcast.projets-libres.org/audio/@projetslibres/78-smartphone-la-troisieme-vie-de-nos-telephones.mp3",
       "duree": 4202
     },
     {
       "titre": "77 - [Conférences] Le Capitole du Libre : parler du libre à Toulouse depuis 2011",
       "date": "2026-10-26",
+      "noms": [
+        "Découvrez le Capitole du Libre",
+        "Lionel Porcheron",
+        "Guillaume Gasnier",
+        "Kernel Recipes",
+        "France State",
+        "Paris Projets Libres",
+        "Bluesky Vidéos Agenda Email"
+      ],
       "audio": "https://op3.dev/e,pg=e2796a73-b1c4-5dbd-8a5c-bf05949b10d0/podcast.projets-libres.org/audio/@projetslibres/77-conferences-le-capitole-du-libre-parler-du-libre-a-toulouse.mp3",
       "duree": 3718
     },
     {
       "titre": "76 - [Fediverse] WordPress, ta maison dans le web social décentralisé",
       "date": "2026-10-12",
+      "noms": [
+        "Jérémy Herve",
+        "Matthias Pfefferle",
+        "Jérémy Herve Projets Libres",
+        "Bluesky Vidéos Agenda Email"
+      ],
       "audio": "https://op3.dev/e,pg=e2796a73-b1c4-5dbd-8a5c-bf05949b10d0/podcast.projets-libres.org/audio/@projetslibres/76-fediverse-wordpress-ta-maison-dans-le-web-social.mp3",
       "duree": 1236
     },
     {
       "titre": "75 - [AI et Open Source] L'IA générative, opportunité ou menace pour l'Open Source ?",
       "date": "2026-09-28",
+      "noms": [
+        "Marie-Alice Blete",
+        "Projets Libres",
+        "Bluesky Vidéos Agenda Email"
+      ],
       "audio": "https://op3.dev/e,pg=e2796a73-b1c4-5dbd-8a5c-bf05949b10d0/podcast.projets-libres.org/audio/@projetslibres/75-ai-et-open-source-dialogues-ia-episode-1.mp3",
       "duree": 4645
-    },
-    {
-      "titre": "74 - [Associations] OSM-FR : L'association OpenStreetMap France",
-      "date": "2026-09-19",
-      "audio": "https://op3.dev/e,pg=e2796a73-b1c4-5dbd-8a5c-bf05949b10d0/podcast.projets-libres.org/audio/@projetslibres/associations-decouvrez-lassociation-osm-france.mp3",
-      "duree": 1060
     }
   ],
-  "derniere_activite": "2026-11-22",
-  "frequence_jours": 14
+  "derniere_activite": "2026-11-30",
+  "frequence_jours": 14,
+  "passages": [
+    {
+      "t": "79 - [Associations] L'association Wordpress France (WPFR)",
+      "d": "2026-11-30",
+      "n": [
+        "L'association Wordpress France",
+        "Jason Rouet"
+      ]
+    },
+    {
+      "t": "78 - [Smartphone] La troisième vie de nos téléphones",
+      "d": "2026-11-22",
+      "n": [
+        "Lyon Café Vie Privée",
+        "L’association Electrocycle Lyon Café",
+        "Vie Privée En",
+        "Fairphone Louer",
+        "Commown Projets Libres"
+      ]
+    },
+    {
+      "t": "77 - [Conférences] Le Capitole du Libre : parler du libre à Toulouse depuis 2011",
+      "d": "2026-10-26",
+      "n": [
+        "Capitole du Libre",
+        "Découvrez le Capitole du Libre",
+        "Lionel Porcheron",
+        "Guillaume Gasnier",
+        "Kernel Recipes"
+      ]
+    },
+    {
+      "t": "76 - [Fediverse] WordPress, ta maison dans le web social décentralisé",
+      "d": "2026-10-12",
+      "n": [
+        "Jérémy Herve",
+        "Matthias Pfefferle",
+        "Jérémy Herve Projets Libres"
+      ]
+    },
+    {
+      "t": "75 - [AI et Open Source] L'IA générative, opportunité ou menace pour l'Open Source ?",
+      "d": "2026-09-28",
+      "n": [
+        "Open Source",
+        "Marie-Alice Blete"
+      ]
+    },
+    {
+      "t": "74 - [Associations] OSM-FR : L'association OpenStreetMap France",
+      "d": "2026-09-19",
+      "n": [
+        "Paris Projets Libres"
+      ]
+    },
+    {
+      "t": "73 - [Conférences] Kernel Recipes : la conférence autour du noyau Linux en France",
+      "d": "2026-08-30",
+      "n": [
+        "Kernel Recipes",
+        "Anne Nicolas",
+        "Paris Projets Libres"
+      ]
+    },
+    {
+      "t": "72 - [Conférences] State of the MAP 2026 : les contributeurs OpenStreetMap à Paris !",
+      "d": "2026-08-10",
+      "n": [
+        "Benoît Peyon"
+      ]
+    },
+    {
+      "t": "71 - [Communs] LaSuite.coop : faire un commun autour de la suite de la DINUM",
+      "d": "2026-07-26",
+      "n": [
+        "Bertille Mazari",
+        "Timothée Gosselin",
+        "Commown Recours"
+      ]
+    },
+    {
+      "t": "70 - [Smartphone] postmarketOS : Linux pour faire durer votre smartphone pendant 10 ans !",
+      "d": "2026-07-15",
+      "n": [
+        "Smartphone Android",
+        "Commown Supporter",
+        "Murena Recours"
+      ]
+    },
+    {
+      "t": "69 - [Commus] Surveiller les plateformes grâce à Open Terms Archive !",
+      "d": "2026-06-29",
+      "n": [
+        "Open Terms Archive"
+      ]
+    },
+    {
+      "t": "68 - [Actualités] Réforme de la facturation électronique en France : le temps de l'implémentation",
+      "d": "2026-06-07",
+      "n": [
+        "Odoo Community Association",
+        "Laurent Destailleur",
+        "Dolibarr Histoire",
+        "Tryton Recours"
+      ]
+    },
+    {
+      "t": "67 - [Editeurs du libre] OCS Inventory NG : 25 ans d'inventaire de votre parc informatique",
+      "d": "2026-05-24",
+      "n": [
+        "Gendarmerie Nationale",
+        "Didier Liroulet",
+        "François-Xavier Guidet",
+        "Gilles Dubois",
+        "Teclib Projets Libres"
+      ]
+    },
+    {
+      "t": "66 - [Smartphone] Mobian : Debian au fond de ta poche !",
+      "d": "2026-05-11",
+      "n": [
+        "Découvrez Mobian",
+        "Arnaud Ferraris",
+        "Smartphone Android",
+        "Commown Supporter",
+        "Murena Projets Libres"
+      ]
+    },
+    {
+      "t": "65 - [Smartphone] Linux dans ton smartphone : où en est-on ?",
+      "d": "2026-04-30",
+      "n": [
+        "Arnaud Ferraris",
+        "Smartphone Android",
+        "Commown Supporter",
+        "Murena Projets Libres"
+      ]
+    },
+    {
+      "t": "64 - [Smartphone] Mets de la vie privée dans ton smartphone !",
+      "d": "2026-04-10",
+      "n": [
+        "Antoine Duparay",
+        "Commown Ecouter",
+        "Fairphone Ecouter",
+        "Murena Projets Libres"
+      ]
+    },
+    {
+      "t": "63 - [Open Data] FPOSM : la fédération des professionnels d'OpenStreetMap !",
+      "d": "2026-03-22",
+      "n": [
+        "Open Data",
+        "Marina Petkova",
+        "Florian Lainez"
+      ]
+    },
+    {
+      "t": "62 - [Editeurs du libre] Rudder : outil de cybersécurité autofinancé",
+      "d": "2026-03-08",
+      "n": [
+        "Découvrez Rudder",
+        "Alexandre Brianceau"
+      ]
+    },
+    {
+      "t": "59 - [Art libre] PVH Editions : une maison d'édition liberée et dans le Fediverse !",
+      "d": "2026-02-09",
+      "n": [
+        "Lionel Jeannerat"
+      ]
+    },
+    {
+      "t": "58 - [Fondamentaux] L'open source vu par une chercheuse",
+      "d": "2026-01-26",
+      "n": [
+        "Open Source",
+        "Amel Charleux"
+      ]
+    },
+    {
+      "t": "57 - [Open Data] Le référentiel national des bâtiments - un identifiant pour les relier tous",
+      "d": "2026-01-11",
+      "n": [
+        "Open Data"
+      ]
+    },
+    {
+      "t": "56 - [Conférence] De OpenAI à Opensource AI : entre propriété commerciale et ouverture collaborative",
+      "d": "2025-12-24",
+      "n": [
+        "Conférence de Raphaël Semeteys",
+        "Palais des Congrès",
+        "Porte Maillot",
+        "Devoxx France",
+        "Devoxx France Voir"
+      ]
+    },
+    {
+      "t": "55 - [Annonce] Projets Libres devient le podcast officiel de LinuxFr.org",
+      "d": "2025-12-13",
+      "n": [
+        "Open Source Experience"
+      ]
+    },
+    {
+      "t": "54 - [Conférences] Les rencontres hivernales du libre (RHL) 2026 : le libre en face des pistes de ski",
+      "d": "2025-12-05",
+      "n": [
+        "Emmanuelle Germond",
+        "Sébastien Piguet",
+        "Sébastien Tauxe"
+      ]
+    },
+    {
+      "t": "53 - [Transports] Le PAN : centraliser les données de transport pour décarboner nos déplacements",
+      "d": "2025-11-17",
+      "n": [
+        "Maxime Siret"
+      ]
+    },
+    {
+      "t": "52 - [Fediverse] Le futur sera fédéré et auto-hébergé - Elena Rossini",
+      "d": "2025-11-02",
+      "n": [
+        "Elena Rossini"
+      ]
+    },
+    {
+      "t": "51 - [Associations] Présenter l'April (2/3) : l'April aujourd'hui",
+      "d": "2025-10-05",
+      "n": [
+        "Openbar Microsoft"
+      ]
+    },
+    {
+      "t": "50 - [Editeurs du libre] Mobilizon : partager les évènements de ses communautés, dans le Fediverse",
+      "d": "2025-09-21",
+      "n": [
+        "Découvrez Mobilizon"
+      ]
+    },
+    {
+      "t": "49 - [Actualités] Facturation électronique en France et ERPs libres",
+      "d": "2025-09-03",
+      "n": [
+        "Alexis de Lattre",
+        "Odoo Community Association",
+        "Philippe Scoffoni",
+        "Easya Solutions",
+        "Dolibarr Alexandre Spangaro"
+      ]
+    },
+    {
+      "t": "48 - [JDLL 2025] Logiciels Libres, Souveraineté et Liberté - repenser l’indépendance numérique de nos villes",
+      "d": "2025-08-20",
+      "n": [
+        "Logiciels Libres",
+        "Walid Nouh",
+        "Benjamin Bellamy",
+        "Rien de Grave Patron",
+        "Nicolas Vivant"
+      ]
+    },
+    {
+      "t": "47 - [Editeurs du libre] Open Source Experts : conseiller et faire du support Open Source",
+      "d": "2025-07-21",
+      "n": [
+        "Open Source Experts",
+        "Open Source"
+      ]
+    },
+    {
+      "t": "45 - [Transports] Données ouvertes et régulation européenne dans les transports publics",
+      "d": "2025-06-10",
+      "n": [
+        "Tu-Tho Tai"
+      ]
+    },
+    {
+      "t": "44 - [Les fondamentaux] Gouvernance dans les projets et les entreprises",
+      "d": "2025-05-20",
+      "n": [
+        "Sébastien Dinot"
+      ]
+    },
+    {
+      "t": "43 - [Evaluer le libre] Dégooglisons l'évaluation : comment Framasoft choisit ses outils libres ?",
+      "d": "2025-04-25",
+      "n": [
+        "Thomas Citharel",
+        "Pierre-Yves Gosset"
+      ]
+    },
+    {
+      "t": "42 - [No-code et LL] Silex, créer des sites statiques et éco-conçus depuis 2002",
+      "d": "2025-04-08",
+      "n": [
+        "Alex Hoyau",
+        "Silex Alexis Kovalenko",
+        "No-code France En"
+      ]
+    },
+    {
+      "t": "41 - Offrir des services numériques libres aux citoyens : de Lutèce à Cité Libre - Paris.fr",
+      "d": "2025-03-07",
+      "n": [
+        "Cité Libre",
+        "Ville de Paris",
+        "Magali Lemaire",
+        "Philippe Bareille"
+      ]
+    },
+    {
+      "t": "40 - [Transports] Créer un logiciel métier ferroviaire et fédérer les acteurs en Europe : OSRD et Open Rail",
+      "d": "2025-01-30",
+      "n": [
+        "Open Rail",
+        "Open Source Railway Desinger",
+        "Céline Durupt",
+        "Yohan Durand",
+        "Loïc Hamelin"
+      ]
+    },
+    {
+      "t": "39 - [Transports] Transition : simuler et optimiser les transports en commun",
+      "d": "2025-01-16",
+      "n": [
+        "Yannick Brosseau",
+        "Pierre-Léo Bourbonnais",
+        "Polytechnique Montréal"
+      ]
+    },
+    {
+      "t": "36 - Mesurer le trafic web avec Matomo",
+      "d": "2025-01-01",
+      "n": [
+        "Matthieu Aubry",
+        "Laurent Destailleur"
+      ]
+    },
+    {
+      "t": "35 - Une introduction au projet OpenStreetMap",
+      "d": "2024-12-10",
+      "n": [
+        "Christian Quest"
+      ]
+    },
+    {
+      "t": "34 - Framasoft a 20 ans ! (2/2) : Dégooglisons Internet",
+      "d": "2024-11-23",
+      "n": [
+        "Dégooglisons Internet",
+        "Dégoogelisons Internet",
+        "Pierre-Yves Gosset",
+        "Christophe Masutti"
+      ]
+    },
+    {
+      "t": "33 - Framasoft a 20 ans ! (1/2) - Les dix premières années",
+      "d": "2024-11-08",
+      "n": [
+        "Framasoft Je",
+        "Alexis Kauffmann",
+        "Pierre-Yves Gosset"
+      ]
+    },
+    {
+      "t": "32 - La fondation Eclipse - pérennité logicielle et souveraineté européenne",
+      "d": "2024-10-25",
+      "n": [
+        "Open Source"
+      ]
+    },
+    {
+      "t": "31 - Stratégies pour Startups Open Source - Emily Omier",
+      "d": "2024-10-03",
+      "n": [
+        "Startups Open Source",
+        "Emily Omier",
+        "Open Source",
+        "Open Source Founders Summit"
+      ]
+    },
+    {
+      "t": "30 - Emmabuntüs, distribution Linux et réemploi",
+      "d": "2024-09-01",
+      "n": [
+        "Jerry Do It Together"
+      ]
+    },
+    {
+      "t": "03 [REDIFF] Le métier de Technical Writer - Fabrice Flore-Thébault - RED HAT",
+      "d": "2024-08-04",
+      "n": [
+        "Technical Writer",
+        "Fabrice Flore-Thébault",
+        "Red Hat",
+        "Art Libre"
+      ]
+    }
+  ]
 }

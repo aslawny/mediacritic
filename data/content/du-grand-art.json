@@ -87,25 +87,29 @@
   "derniere_activite": "2026-06-29",
   "frequence_jours": 7,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-06",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mosthelpful",
+    "releve": "2026-12-09",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "Mai Thao Martine Tran",
+        "titre": "Hyper instructif ;)",
+        "texte": "Le monde de l’art paraît tellement élitiste ! Les histoires sont super bien racontées et rendent l’art accessible à ceux qui n’y connaissent pas grand chose… les anecdotes sont vraiment bien choisies.…"
+      },
+      {
+        "note": 5,
+        "auteur": "Choucroute-du-06",
+        "titre": "Meilleur podcast sur l’art !",
+        "texte": "Des anecdotes passionnantes, des sujets originaux et créatifs. Merci pour ce podcast inspirant et ô combien instructif ! L’art n’a jamais semblé aussi merveilleux !"
+      },
+      {
+        "note": 5,
+        "auteur": "M’Art.O",
+        "titre": "Top !",
+        "texte": "Un podcast rafraîchissant, très plaisant à écouter. Hâte de découvrir les prochaines anecdotes croustillantes de « Du Grand Art » !"
+      }
     ]
   },
   "passages": [

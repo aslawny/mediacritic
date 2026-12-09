@@ -30,6 +30,12 @@
   "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
+      "titre": "Les secrets de la plasticité cérébrale : la grossesse prépare à la maternité",
+      "date": "2026-12-07",
+      "audio": "https://audio.ausha.co/zr4RrFRE8xGa.mp3?t=1796600879",
+      "duree": 2584
+    },
+    {
       "titre": "Fulgence BIENVENÜE, le père breton du métropolitain parisien",
       "date": "2026-11-09",
       "audio": "https://audio.ausha.co/WqAmqhGZGRG7.mp3?t=1794171208",
@@ -38,6 +44,9 @@
     {
       "titre": "Lady Pipette et la recherche pour de nouveaux antibiotiques contre la tuberculose",
       "date": "2026-10-12",
+      "noms": [
+        "Lady Pipette"
+      ],
       "audio": "https://audio.ausha.co/DeZzesPpL888.mp3?t=1791753987",
       "duree": 4931
     },
@@ -50,16 +59,90 @@
     {
       "titre": "De la physique à l’expédition polaire : au cœur des enjeux de la cryosphère",
       "date": "2026-08-03",
+      "noms": [
+        "Laboratoire de Physique",
+        "Génération Cryosphère"
+      ],
       "audio": "https://audio.ausha.co/pZRdZT65LzAR.mp3?t=1785707992",
       "duree": 4400
-    },
-    {
-      "titre": "De la cuisine à la découverte scientifique",
-      "date": "2026-07-06",
-      "audio": "https://audio.ausha.co/8PRLPUNgr74E.mp3?t=1783288483",
-      "duree": 6591
     }
   ],
-  "derniere_activite": "2026-11-09",
-  "frequence_jours": 28
+  "derniere_activite": "2026-12-07",
+  "frequence_jours": 28,
+  "passages": [
+    {
+      "t": "Lady Pipette et la recherche pour de nouveaux antibiotiques contre la tuberculose",
+      "d": "2026-10-12",
+      "n": [
+        "Lady Pipette"
+      ]
+    },
+    {
+      "t": "De la physique à l’expédition polaire : au cœur des enjeux de la cryosphère",
+      "d": "2026-08-03",
+      "n": [
+        "Laboratoire de Physique",
+        "Génération Cryosphère"
+      ]
+    },
+    {
+      "t": "Combattre l’inégalité contraceptive : vers la contraception masculine",
+      "d": "2026-05-04",
+      "n": [
+        "Cobalt Contraception"
+      ]
+    },
+    {
+      "t": "Hydrogéologie : quand la science révèle l’invisible",
+      "d": "2026-04-06",
+      "n": [
+        "Retrouvez Zoé"
+      ]
+    },
+    {
+      "t": "Lise MEITNER, ou comment une femme a révolutionné la physique",
+      "d": "2026-02-25",
+      "n": [
+        "Prix Nobel"
+      ]
+    },
+    {
+      "t": "Jean PURDY, la pionnière oubliée de la FIVETE",
+      "d": "2026-02-11",
+      "n": [
+        "Fécondation In Vitro"
+      ]
+    },
+    {
+      "t": "Cellules artificielles : un défi éthique et technologique",
+      "d": "2026-01-12",
+      "n": [
+        "Retrouvez Manuel"
+      ]
+    },
+    {
+      "t": "Voyage vers de nouveaux imaginaires avec We Slow Tech",
+      "d": "2025-12-01",
+      "n": [
+        "We Slow Tech",
+        "Rencontrez Antoine",
+        "Mines de Paris"
+      ]
+    },
+    {
+      "t": "Santé des femmes, innovation & équité",
+      "d": "2025-11-03",
+      "n": [
+        "Octobre Rose"
+      ]
+    },
+    {
+      "t": "La low-tech face aux défis agricoles : focus sur le projet Soroots",
+      "d": "2025-06-02",
+      "n": [
+        "Rencontrez Lisa",
+        "Mines de Paris"
+      ]
+    }
+  ]
 }

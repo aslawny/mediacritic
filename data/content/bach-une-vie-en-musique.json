@@ -36,18 +36,28 @@
     {
       "titre": "Bach, une vie en musique #5 - Leipzig",
       "date": "2025-05-07",
+      "noms": [
+        "Johann Sebastian",
+        "Johann Sebastian Bach"
+      ],
       "audio": "https://traffic.megaphone.fm/PPH1239945422.mp3?updated=1746612921",
       "duree": 732
     },
     {
       "titre": "Bach, une vie en musique #4 - Köthen",
       "date": "2024-03-26",
+      "noms": [
+        "Après Arnstadt"
+      ],
       "audio": "https://traffic.megaphone.fm/PPH9659448406.mp3?updated=1745492161",
       "duree": 621
     },
     {
       "titre": "Bach, une vie en musique #3 - Weimar",
       "date": "2023-04-26",
+      "noms": [
+        "Johann Sebastian Bach"
+      ],
       "audio": "https://traffic.megaphone.fm/PPH4573865890.mp3?updated=1745492148",
       "duree": 579
     },
@@ -59,5 +69,36 @@
     }
   ],
   "derniere_activite": "2026-04-14",
-  "frequence_jours": 342
+  "frequence_jours": 342,
+  "passages": [
+    {
+      "t": "Bach, une vie en musique #5 - Leipzig",
+      "d": "2025-05-07",
+      "n": [
+        "Johann Sebastian",
+        "Johann Sebastian Bach"
+      ]
+    },
+    {
+      "t": "Bach, une vie en musique #4 - Köthen",
+      "d": "2024-03-26",
+      "n": [
+        "Après Arnstadt"
+      ]
+    },
+    {
+      "t": "Bach, une vie en musique #3 - Weimar",
+      "d": "2023-04-26",
+      "n": [
+        "Johann Sebastian Bach"
+      ]
+    },
+    {
+      "t": "Bach, une vie en musique #1 - Eisenach, Ohrdruf, Arnstadt et le voyage à Lübeck",
+      "d": "2022-04-21",
+      "n": [
+        "Paul Agnew"
+      ]
+    }
+  ]
 }

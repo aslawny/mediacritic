@@ -28,36 +28,443 @@
   "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
-      "titre": "Sainte Catherine d'Alexandrie",
-      "date": "2026-11-24",
-      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/567eecba-b47b-44b8-9d41-d59014fe4b3c.mp3?_=1718429661",
-      "duree": 111
+      "titre": "Saint Pierre Fourier",
+      "date": "2026-12-08",
+      "noms": [
+        "Pierre Fourier",
+        "Bonne Nouvelle"
+      ],
+      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/d7c51b82-e48f-4b33-a1f5-c99063b9b220.mp3?_=1718429661",
+      "duree": 116
     },
     {
-      "titre": "Fête des saints martyrs du Vietnam",
-      "date": "2026-11-23",
-      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/67747712-a5de-4f89-9606-29eab84ce168.mp3?_=1718429661",
-      "duree": 111
+      "titre": "Fête de l'Immaculée Conception",
+      "date": "2026-12-07",
+      "noms": [
+        "Nativité de Marie",
+        "Immaculée Conception",
+        "Immaculée Conception de Marie",
+        "Bonne Nouvelle"
+      ],
+      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/f44a8410-dca4-4db5-8965-ab45ff3a4384.mp3?_=1718429661",
+      "duree": 146
     },
     {
-      "titre": "Saint Clément de Rome",
-      "date": "2026-11-22",
-      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/17287ede-91d1-4511-8396-db154c4a09ff.mp3?_=1718429661",
+      "titre": "Saint Ambroise de Milan",
+      "date": "2026-12-06",
+      "noms": [
+        "Saint Ambroise de Milan",
+        "Natif de Trèves",
+        "Bonne Nouvelle"
+      ],
+      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/48c721a8-094c-4f3b-815a-6d24040ef28a.mp3?_=1718429661",
+      "duree": 125
+    },
+    {
+      "titre": "Saint Nicolas de Myre",
+      "date": "2026-12-05",
+      "noms": [
+        "Saint Nicolas",
+        "Bonne Nouvelle"
+      ],
+      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/ae8177d7-5ce3-4af1-bb7c-099f6dc59833.mp3?_=1718429661",
+      "duree": 128
+    },
+    {
+      "titre": "Saint Sabas",
+      "date": "2026-12-04",
+      "noms": [
+        "Saint Sabas",
+        "Venu de Cappadoce",
+        "Grande Laure",
+        "Bonne Nouvelle"
+      ],
+      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/736af828-aeb5-4fb8-ae40-52e9b0b9d62c.mp3?_=1718429661",
       "duree": 113
-    },
-    {
-      "titre": "Sainte Cécile de Rome",
-      "date": "2026-11-21",
-      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/3c039ec2-4b7d-4739-938a-6f6c66af3fd2.mp3?_=1762947020",
-      "duree": 108
-    },
-    {
-      "titre": "Fête de la Présentation de Marie au Temple",
-      "date": "2026-11-20",
-      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/28160f6a-0d48-47b7-87d0-145e3ca2bb59.mp3?_=1718429661",
-      "duree": 111
     }
   ],
-  "derniere_activite": "2026-11-24",
-  "frequence_jours": 1
+  "derniere_activite": "2026-12-08",
+  "frequence_jours": 1,
+  "passages": [
+    {
+      "t": "Saint Pierre Fourier",
+      "d": "2026-12-08",
+      "n": [
+        "Saint Pierre Fourier",
+        "Pierre Fourier"
+      ]
+    },
+    {
+      "t": "Fête de l'Immaculée Conception",
+      "d": "2026-12-07",
+      "n": [
+        "Immaculée Conception",
+        "Nativité de Marie",
+        "Immaculée Conception de Marie"
+      ]
+    },
+    {
+      "t": "Saint Ambroise de Milan",
+      "d": "2026-12-06",
+      "n": [
+        "Saint Ambroise de Milan",
+        "Natif de Trèves"
+      ]
+    },
+    {
+      "t": "Saint Nicolas de Myre",
+      "d": "2026-12-05",
+      "n": [
+        "Saint Nicolas de Myre",
+        "Saint Nicolas"
+      ]
+    },
+    {
+      "t": "Saint Sabas",
+      "d": "2026-12-04",
+      "n": [
+        "Saint Sabas",
+        "Venu de Cappadoce",
+        "Grande Laure"
+      ]
+    },
+    {
+      "t": "Sainte Barbe",
+      "d": "2026-12-03",
+      "n": [
+        "Sainte Barbe"
+      ]
+    },
+    {
+      "t": "Saint François Xavier",
+      "d": "2026-12-02",
+      "n": [
+        "Saint François Xavier",
+        "François Xavier",
+        "Savoyard Pierre Fabre",
+        "Ignace de Loyola",
+        "Compagnie de Jésus"
+      ]
+    },
+    {
+      "t": "Bienheureux Jan Van Ruysbroeck",
+      "d": "2026-12-01",
+      "n": [
+        "Bienheureux Jan Van Ruysbroeck",
+        "Jan Van Ruysbroeck",
+        "Jean de Ruisbroeck",
+        "Maître Eckhart"
+      ]
+    },
+    {
+      "t": "Saint Eloi, Sainte Florence et Saint Charles de Foucauld",
+      "d": "2026-11-30",
+      "n": [
+        "Saint Eloi",
+        "Sainte Florence",
+        "Saint Charles de Foucauld"
+      ]
+    },
+    {
+      "t": "Saint André",
+      "d": "2026-11-29",
+      "n": [
+        "Saint André",
+        "Simon Pierre"
+      ]
+    },
+    {
+      "t": "Saint Saturnin de Toulouse",
+      "d": "2026-11-28",
+      "n": [
+        "Saint Saturnin de Toulouse",
+        "Saint Saturnin"
+      ]
+    },
+    {
+      "t": "Sainte Catherine Labouré",
+      "d": "2026-11-27",
+      "n": [
+        "Sainte Catherine Labouré",
+        "Catherine Labouré",
+        "Louise de Marillac",
+        "Vincent de Paul",
+        "Vierge Marie"
+      ]
+    },
+    {
+      "t": "Fête de la Vierge Marie en son icône du signe",
+      "d": "2026-11-26",
+      "n": [
+        "Vierge Marie",
+        "Catherine Labouré"
+      ]
+    },
+    {
+      "t": "Saint Innocent d'Irkoutsk",
+      "d": "2026-11-25",
+      "n": [
+        "Saint Innocent"
+      ]
+    },
+    {
+      "t": "Sainte Catherine d'Alexandrie",
+      "d": "2026-11-24",
+      "n": [
+        "Sainte Catherine"
+      ]
+    },
+    {
+      "t": "Fête des saints martyrs du Vietnam",
+      "d": "2026-11-23",
+      "n": [
+        "Au Vietnam"
+      ]
+    },
+    {
+      "t": "Saint Clément de Rome",
+      "d": "2026-11-22",
+      "n": [
+        "Saint Clément de Rome",
+        "Nouveau Testament"
+      ]
+    },
+    {
+      "t": "Sainte Cécile de Rome",
+      "d": "2026-11-21",
+      "n": [
+        "Sainte Cécile de Rome",
+        "Sainte Cécile"
+      ]
+    },
+    {
+      "t": "Fête de la Présentation de Marie au Temple",
+      "d": "2026-11-20",
+      "n": [
+        "Présentation de Marie",
+        "Protévangile de Jacques",
+        "Nativité de Marie",
+        "Révélation de Jacques"
+      ]
+    },
+    {
+      "t": "Saint Tanguy de Locmazhé",
+      "d": "2026-11-18",
+      "n": [
+        "Saint Tanguy de Locmazhé"
+      ]
+    },
+    {
+      "t": "Sainte Aude de Paris (Audette)",
+      "d": "2026-11-17",
+      "n": [
+        "Sainte Aude de Paris",
+        "Sainte Aude",
+        "Aude de Paris",
+        "Haude de Trémazan"
+      ]
+    },
+    {
+      "t": "Sainte Élisabeth de Hongrie",
+      "d": "2026-11-16",
+      "n": [
+        "Sainte Élisabeth de Hongrie"
+      ]
+    },
+    {
+      "t": "Sainte Gertrude de Helfta",
+      "d": "2026-11-15",
+      "n": [
+        "Sainte Gertrude de Helfta",
+        "Sainte Gertrude",
+        "Hildegarde de Bingen"
+      ]
+    },
+    {
+      "t": "Saint Albert le grand et Saint Malo",
+      "d": "2026-11-14",
+      "n": [
+        "Saint Albert",
+        "Saint Malo",
+        "Albert le Grand"
+      ]
+    },
+    {
+      "t": "Saint Laurent O’Toole",
+      "d": "2026-11-13",
+      "n": [
+        "Saint Laurent",
+        "Thomas Becket"
+      ]
+    },
+    {
+      "t": "Saint Stanislas Kostka",
+      "d": "2026-11-12",
+      "n": [
+        "Saint Stanislas Kostka",
+        "Stanislas Kostka"
+      ]
+    },
+    {
+      "t": "Saint Josaphat Kountsevitch",
+      "d": "2026-11-11",
+      "n": [
+        "Saint Josaphat Kountsevitch"
+      ]
+    },
+    {
+      "t": "Saint Martin de Tours",
+      "d": "2026-11-10",
+      "n": [
+        "Saint Martin de Tours"
+      ]
+    },
+    {
+      "t": "Saint Léon le Grand",
+      "d": "2026-11-09",
+      "n": [
+        "Saint Léon le Grand"
+      ]
+    },
+    {
+      "t": "Sainte Élisabeth de la Trinité",
+      "d": "2026-11-07",
+      "n": [
+        "Sainte Élisabeth",
+        "Thérèse de Lisieux",
+        "Élisabeth Catez"
+      ]
+    },
+    {
+      "t": "Saint Willibrord et Sainte Carine",
+      "d": "2026-11-06",
+      "n": [
+        "Saint Willibrord",
+        "Sainte Carine",
+        "Pépin le Bref"
+      ]
+    },
+    {
+      "t": "Saint Léonard de Noblat",
+      "d": "2026-11-05",
+      "n": [
+        "Saint Léonard de Noblat",
+        "Moyen Âge"
+      ]
+    },
+    {
+      "t": "Saints Zacharie et Élisabeth",
+      "d": "2026-11-04",
+      "n": [
+        "Saints Zacharie",
+        "Vierge Marie"
+      ]
+    },
+    {
+      "t": "Saint Charles Borromée",
+      "d": "2026-11-03",
+      "n": [
+        "Saint Charles Borromée",
+        "Karol Wojtyla"
+      ]
+    },
+    {
+      "t": "Saint Hubert de Liège",
+      "d": "2026-11-02",
+      "n": [
+        "Saint Hubert de Liège",
+        "Hubert de Liège"
+      ]
+    },
+    {
+      "t": "Saint Wolfgang de Ratisbonne",
+      "d": "2026-10-30",
+      "n": [
+        "Saint Wolfgang de Ratisbonne"
+      ]
+    },
+    {
+      "t": "Bienheureux Alexis Zaryckyi et les martyrs d'Ukraine",
+      "d": "2026-10-29",
+      "n": [
+        "Bienheureux Alexis Zaryckyi"
+      ]
+    },
+    {
+      "t": "Bienheureuse Chiara Luce",
+      "d": "2026-10-28",
+      "n": [
+        "Bienheureuse Chiara Luce",
+        "Chiara Badano",
+        "Chiara Luce"
+      ]
+    },
+    {
+      "t": "Saint Simon et Saint Jude",
+      "d": "2026-10-27",
+      "n": [
+        "Saint Simon",
+        "Saint Jude",
+        "Jacques le Mineur",
+        "Simon Pierre"
+      ]
+    },
+    {
+      "t": "Sainte Emeline et Saint Frumence d'Aksoum",
+      "d": "2026-10-26",
+      "n": [
+        "Sainte Emeline",
+        "Saint Frumence"
+      ]
+    },
+    {
+      "t": "Bienheureuse Bonne d'Armagnac",
+      "d": "2026-10-25",
+      "n": [
+        "Bienheureuse Bonne"
+      ]
+    },
+    {
+      "t": "Saint Enguerrand de Metz",
+      "d": "2026-10-24",
+      "n": [
+        "Saint Enguerrand de Metz",
+        "Proche de Charlemagne"
+      ]
+    },
+    {
+      "t": "Saint Florentin et Saint Antoine-Marie Claret",
+      "d": "2026-10-23",
+      "n": [
+        "Saint Florentin",
+        "Saint Antoine-Marie Claret",
+        "Antoine-Marie Claret"
+      ]
+    },
+    {
+      "t": "Saint Jean de Capistran",
+      "d": "2026-10-22",
+      "n": [
+        "Saint Jean de Capistran",
+        "Jean de Capistran"
+      ]
+    },
+    {
+      "t": "Saint Jean-Paul II",
+      "d": "2026-10-21",
+      "n": [
+        "Saint Jean-Paul"
+      ]
+    },
+    {
+      "t": "Bienheureux Charles de Habsbourg-Lorraine",
+      "d": "2026-10-20",
+      "n": [
+        "Bienheureux Charles de Habsbourg-Lorraine",
+        "Charles de Habsbourg-Lorraine",
+        "Zita de Bourbon-Parme",
+        "Charles Ier"
+      ]
+    }
+  ]
 }

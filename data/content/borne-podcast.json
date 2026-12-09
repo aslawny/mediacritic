@@ -82,25 +82,29 @@
   "derniere_activite": "2026-12-07",
   "frequence_jours": 3,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-08",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mosthelpful",
+    "releve": "2026-12-09",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "omar athle",
+        "titre": "Top podcast",
+        "texte": "Salut Pierre, je suis adepte de podcast depuis un petit moment, et depuis le premier Borne entendu , je les écoute tous ! Tellement bien que je suis déçu quand c’est fini ! Continue comme ça c’est un régal.…"
+      },
+      {
+        "note": 5,
+        "auteur": "FlorianPaul",
+        "titre": "Aussi efficace qu'un gel au 35ᵉ kilomètre !",
+        "texte": "Pas besoin de vous échauffer, l’animation démarre direct sur un rythme d’enfer, sans aucune baisse de régime. Le créateur gère son sujet comme un pro de l’endurance, tout en gardant un ton fluide et naturel. Une vraie pépite qui booste autant qu’un gel !"
+      },
+      {
+        "note": 5,
+        "auteur": "MelH30",
+        "titre": "Pour les passionnés de course à bien!",
+        "texte": "Un vrai bon podcast de course à pied avec des invités intéressants et des interviews bien menées et pertinentes."
+      }
     ]
   },
   "passages": [

@@ -92,25 +92,29 @@
   "derniere_activite": "2025-03-26",
   "frequence_jours": 40,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-07",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mosthelpful",
+    "releve": "2026-12-09",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "Mel-Greg",
+        "titre": "Alléchant et rassasiant :)",
+        "texte": "Un programme alléchant, des invités passionnés, un contenu rassasiant et encore on voudrait bien du rab. Merci pour ce podcast qui comme le bon vin se bonifie avec le temps :)"
+      },
+      {
+        "note": 5,
+        "auteur": "Mlle Reinette",
+        "titre": "Inspirant!",
+        "texte": "Un podcast inspirant tant par le ton que donne Stéphanie Bottreau à ses interviews que par les parcours des invitées. A écouter avec les oreilles et le coeur!"
+      },
+      {
+        "note": 5,
+        "auteur": "Laurence32",
+        "titre": "De belles parenthèses !",
+        "texte": "On part à la découverte de femmes inspirantes, créatives dans un domaine complexe et passionnant ! Merci pour ces jolies découvertes !"
+      }
     ]
   },
   "passages": [

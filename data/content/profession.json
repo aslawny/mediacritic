@@ -31,34 +31,238 @@
     {
       "titre": "Profession : écrivain.e",
       "date": "2019-12-19",
+      "noms": [
+        "Aurélien Bellanger",
+        "Frédéric Beigbeder",
+        "Tatiana de Rosnay",
+        "Joël Dicker",
+        "Philippe Jaenada",
+        "Amélie Nothomb",
+        "Leïla Slimani"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/5de4e22d6989751977cbb3d4/e/5dfb819ebdf007c3674e6f29/media.mp3",
       "duree": 3620
     },
     {
       "titre": "Profession : agent artistique",
       "date": "2019-12-19",
+      "noms": [
+        "Dominique Besnehard",
+        "Cécile Felsenberg",
+        "Jean-François Gabart",
+        "Fanny Minvielle",
+        "François Samuelson",
+        "Alexandra Schamis",
+        "Elisabeth Tanner Hébergé"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/5de4e22d6989751977cbb3d4/e/5dfb7f86ab5c3f6204bb960b/media.mp3",
       "duree": 3199
     },
     {
       "titre": "Profession : réalisateur.rice",
       "date": "2019-12-16",
+      "noms": [
+        "Lisa Azuelos",
+        "Emmanuelle Bercot",
+        "Alain Chabat",
+        "Michel Hazanavicius",
+        "Olivier Nakache",
+        "Eric Toledano"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/5de4e22d6989751977cbb3d4/e/5df770cc8a389e0f3fd8529a/media.mp3",
       "duree": 3276
     },
     {
       "titre": "Profession : ministre",
       "date": "2019-12-16",
+      "noms": [
+        "Mounir Mahjoubi",
+        "Jean-Pierre Raffarin",
+        "François Baroin",
+        "Najat Vallaud-Belkacem"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/5de4e22d6989751977cbb3d4/e/5df76c7dbdf007c3674e6e52/media.mp3",
       "duree": 3524
     },
     {
       "titre": "Profession : actrice",
       "date": "2019-12-16",
+      "noms": [
+        "Juliette Binoche",
+        "Zita Hanrot",
+        "Olga Kurylenko",
+        "Ludivine Sagnier",
+        "Elsa Zylberstein"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/5de4e22d6989751977cbb3d4/e/5df760046989751977cbb754/media.mp3",
       "duree": 2694
     }
   ],
   "derniere_activite": "2019-12-19",
-  "frequence_jours": 0
+  "frequence_jours": 0,
+  "passages": [
+    {
+      "t": "Profession : écrivain.e",
+      "d": "2019-12-19",
+      "n": [
+        "Aurélien Bellanger",
+        "Frédéric Beigbeder",
+        "Tatiana de Rosnay",
+        "Joël Dicker",
+        "Philippe Jaenada"
+      ]
+    },
+    {
+      "t": "Profession : agent artistique",
+      "d": "2019-12-19",
+      "n": [
+        "Dominique Besnehard",
+        "Cécile Felsenberg",
+        "Jean-François Gabart",
+        "Fanny Minvielle",
+        "François Samuelson"
+      ]
+    },
+    {
+      "t": "Profession : réalisateur.rice",
+      "d": "2019-12-16",
+      "n": [
+        "Lisa Azuelos",
+        "Emmanuelle Bercot",
+        "Alain Chabat",
+        "Michel Hazanavicius",
+        "Olivier Nakache"
+      ]
+    },
+    {
+      "t": "Profession : ministre",
+      "d": "2019-12-16",
+      "n": [
+        "Mounir Mahjoubi",
+        "Jean-Pierre Raffarin",
+        "François Baroin",
+        "Najat Vallaud-Belkacem"
+      ]
+    },
+    {
+      "t": "Profession : actrice",
+      "d": "2019-12-16",
+      "n": [
+        "Juliette Binoche",
+        "Zita Hanrot",
+        "Olga Kurylenko",
+        "Ludivine Sagnier",
+        "Elsa Zylberstein"
+      ]
+    },
+    {
+      "t": "Profession : scénariste",
+      "d": "2019-12-16",
+      "n": [
+        "Danièle Thompson",
+        "Alice Winocour",
+        "Julien Lambroschini",
+        "Benoît Graffin",
+        "Noé Debré"
+      ]
+    },
+    {
+      "t": "Profession : chanteur.euse",
+      "d": "2019-12-09",
+      "n": [
+        "Michel Denisot",
+        "Alain Chamfort",
+        "Matthieu Chedid",
+        "Benjamin Biolay",
+        "Oxmo Puccino"
+      ]
+    },
+    {
+      "t": "Profession : navigateur.rice",
+      "d": "2019-12-09",
+      "n": [
+        "Michel Denisot",
+        "Samantha Davies",
+        "Michel Desjoyeaux",
+        "François Gabart",
+        "Armel Le Cléac'h"
+      ]
+    },
+    {
+      "t": "Profession : cuisinier.ère",
+      "d": "2019-12-09",
+      "n": [
+        "Anne-Sophie Pic",
+        "Adeline Gattard",
+        "Guy Savoy",
+        "Pierre Gagnaire",
+        "Akrame Benallal"
+      ]
+    },
+    {
+      "t": "Profession : scénariste",
+      "d": "2019-12-09",
+      "n": [
+        "Danièle Thompson",
+        "Alice Winocour",
+        "Julien Lambroschini",
+        "Benoît Graffin",
+        "Noé Debré"
+      ]
+    },
+    {
+      "t": "Profession : flic",
+      "d": "2019-12-02",
+      "n": [
+        "Michel Denisot",
+        "Martine Monteil",
+        "Danielle Thiéry",
+        "Claude Cancès",
+        "Ange Mancini"
+      ]
+    },
+    {
+      "t": "Profession : philosophe",
+      "d": "2019-12-02",
+      "n": [
+        "Michel Denisot",
+        "Sylviane Agacinski",
+        "Raphaël Enthoven",
+        "Cynthia Fleury",
+        "Michaël Foessel"
+      ]
+    },
+    {
+      "t": "Profession : seul.e en scène",
+      "d": "2019-12-02",
+      "n": [
+        "Jamel Debbouze",
+        "Florence Foresti",
+        "Franck Dubosc",
+        "Patrick Timsit Hébergé"
+      ]
+    },
+    {
+      "t": "Profession : acteur",
+      "d": "2019-12-02",
+      "n": [
+        "Michel Denisot",
+        "Niels Arestrup",
+        "Reda Kateb",
+        "Laurent Lafitte",
+        "Kad Merad"
+      ]
+    },
+    {
+      "t": "Bande annonce Profession",
+      "d": "2019-12-02",
+      "n": [
+        "C’est Michel",
+        "Michel Denisot",
+        "Xavier Maingon",
+        "Noah Klein",
+        "Roger Films"
+      ]
+    }
+  ]
 }

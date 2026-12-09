@@ -28,14 +28,48 @@
   "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
+      "titre": "Dans le rétro : cryptographie post-quantique, Kubernetes et agents IA",
+      "date": "2026-12-04",
+      "noms": [
+        "Free Pro",
+        "Grand Rex",
+        "Open Source Experience",
+        "Discord Dev"
+      ],
+      "audio": "https://op3.dev/e/media.transistor.fm/eed76842/78eb79ae.mp3",
+      "duree": 4482
+    },
+    {
+      "titre": "Dans le rétro : Ladybird, Proxmox et les outils des agents IA",
+      "date": "2026-11-27",
+      "noms": [
+        "Discord Dev",
+        "Jensen Huang",
+        "Code Mode",
+        "Cloud Native",
+        "Open Source Experience"
+      ],
+      "audio": "https://op3.dev/e/media.transistor.fm/bf461357/6129c658.mp3",
+      "duree": 3851
+    },
+    {
       "titre": "Dans le rétro : agents IA, réseaux GPU et SLO",
       "date": "2026-11-20",
+      "noms": [
+        "Home Assistant",
+        "Discord Dev",
+        "Failles Java"
+      ],
       "audio": "https://op3.dev/e/media.transistor.fm/506e7b05/c6dfda93.mp3",
       "duree": 3992
     },
     {
       "titre": "Dev'Obs #34 / Dans ton rétro : NVIDIA et Kyverno",
       "date": "2026-11-15",
+      "noms": [
+        "Jensen Huang",
+        "Discord Dev"
+      ],
       "audio": "https://op3.dev/e/media.transistor.fm/eb80a05f/98589827.mp3",
       "duree": 2053
     },
@@ -44,20 +78,265 @@
       "date": "2024-10-28",
       "audio": "https://op3.dev/e/media.transistor.fm/8f540727/bd2360e3.mp3",
       "duree": 4734
-    },
-    {
-      "titre": "Dev'Obs #32 / Qovery",
-      "date": "2023-12-29",
-      "audio": "https://op3.dev/e/media.transistor.fm/0dce5ece/6a059adf.mp3",
-      "duree": 2659
-    },
-    {
-      "titre": "Dev'Obs #31 / OpenStack",
-      "date": "2023-10-13",
-      "audio": "https://op3.dev/e/media.transistor.fm/09e7551b/56209bb6.mp3",
-      "duree": 4145
     }
   ],
-  "derniere_activite": "2026-11-20",
-  "frequence_jours": 57
+  "derniere_activite": "2026-12-04",
+  "frequence_jours": 28,
+  "passages": [
+    {
+      "t": "Dans le rétro : cryptographie post-quantique, Kubernetes et agents IA",
+      "d": "2026-12-04",
+      "n": [
+        "Free Pro",
+        "Grand Rex",
+        "Open Source Experience",
+        "Discord Dev"
+      ]
+    },
+    {
+      "t": "Dans le rétro : Ladybird, Proxmox et les outils des agents IA",
+      "d": "2026-11-27",
+      "n": [
+        "Discord Dev",
+        "Jensen Huang",
+        "Code Mode",
+        "Cloud Native",
+        "Open Source Experience"
+      ]
+    },
+    {
+      "t": "Dans le rétro : agents IA, réseaux GPU et SLO",
+      "d": "2026-11-20",
+      "n": [
+        "Home Assistant",
+        "Discord Dev",
+        "Failles Java"
+      ]
+    },
+    {
+      "t": "Dev'Obs #34 / Dans ton rétro : NVIDIA et Kyverno",
+      "d": "2026-11-15",
+      "n": [
+        "Jensen Huang",
+        "Discord Dev"
+      ]
+    },
+    {
+      "t": "Dev'Obs #31 / OpenStack",
+      "d": "2023-10-13",
+      "n": [
+        "Guests Guilhem Lettron",
+        "Host Flint",
+        "Guest Julien Briault"
+      ]
+    },
+    {
+      "t": "Dev'Obs #30 / IAM @ Scaleway",
+      "d": "2023-01-12",
+      "n": [
+        "Blog de Damyr",
+        "Julien Brochet",
+        "Cyril Petel",
+        "Thomas Gerardin",
+        "Guilhem Lettron"
+      ]
+    },
+    {
+      "t": "Dev'Obs #29 / Table Ronde DevOps",
+      "d": "2022-12-20",
+      "n": [
+        "Table Ronde",
+        "Ludovic Piot",
+        "Cloud Français"
+      ]
+    },
+    {
+      "t": "Dev'Obs #28 / Sc(r)um REX",
+      "d": "2022-11-22",
+      "n": [
+        "Maxime Bajeux",
+        "Maxence Maireaux",
+        "Guilhem Lettron"
+      ]
+    },
+    {
+      "t": "DevObs #27 / Cloud Souverain et la Tech",
+      "d": "2022-09-26",
+      "n": [
+        "Cloud Souverain",
+        "Cécile Morange"
+      ]
+    },
+    {
+      "t": "Dev'Obs #26 / SRE SummerCamp 2022 (2)",
+      "d": "2022-09-08",
+      "n": [
+        "Sacha Bernheim",
+        "Benoit Goujon",
+        "Lightning Talks"
+      ]
+    },
+    {
+      "t": "Dev'Obs #25 / SRE SummerCamp 2022 (1)",
+      "d": "2022-09-07",
+      "n": [
+        "Arthur Busser",
+        "Guilhem Lettron",
+        "Mathieu Corbin"
+      ]
+    },
+    {
+      "t": "Dev'Obs #24 / Feature Flags",
+      "d": "2022-07-06",
+      "n": [
+        "Feature Flags",
+        "Henrik Rexed",
+        "Thomas Poignant",
+        "Guilhem Lettron Nous"
+      ]
+    },
+    {
+      "t": "Dev'Obs #23 / Cloud Souverain",
+      "d": "2022-06-10",
+      "n": [
+        "Cloud Souverain",
+        "Cécile Morange",
+        "Mickael Roger",
+        "Mathieu Corbin",
+        "Guilhem Lettron"
+      ]
+    },
+    {
+      "t": "Dev'Obs #22 / Bash(ing?)",
+      "d": "2022-05-06",
+      "n": [
+        "Discutons de Bash",
+        "Mathieu Corbin",
+        "Guilhem Lettron"
+      ]
+    },
+    {
+      "t": "Dev'Obs #21 / flatcar et FOSDEM 2022",
+      "d": "2022-02-18",
+      "n": [
+        "Mathieu Tortuyaux"
+      ]
+    },
+    {
+      "t": "Dev'Obs #18 / driftctl",
+      "d": "2021-03-16",
+      "n": [
+        "Stephane Jourdan"
+      ]
+    },
+    {
+      "t": "Dev'Obs #17 / La Dette Technique",
+      "d": "2021-02-02",
+      "n": [
+        "Dette Technique"
+      ]
+    },
+    {
+      "t": "Dev'Obs #16 / Environnements éphémères",
+      "d": "2021-01-26",
+      "n": [
+        "Yann Robin",
+        "Xavier Krantz",
+        "Guilhem Lettron"
+      ]
+    },
+    {
+      "t": "Dev'Obs #15 / Tests IaC",
+      "d": "2021-01-15",
+      "n": [
+        "Arnaud Tincelin"
+      ]
+    },
+    {
+      "t": "Dev'Obs Actu 20.05.2",
+      "d": "2020-05-26",
+      "n": [
+        "Obs Actu"
+      ]
+    },
+    {
+      "t": "Dev'Obs Actu 20.05.1",
+      "d": "2020-05-11",
+      "n": [
+        "Obs Actu"
+      ]
+    },
+    {
+      "t": "Dev'Obs #14 / Kubernetes, révolution ou buzz marketing ?",
+      "d": "2020-01-28",
+      "n": [
+        "Quentin Adam",
+        "Guilhem Lettron",
+        "Développement Agile",
+        "Gestion des Bibliothèques",
+        "Problèmes de Port"
+      ]
+    },
+    {
+      "t": "Dev'Obs #11 / Spécial Halloween",
+      "d": "2018-11-06",
+      "n": [
+        "Mechanical Turk Deployment"
+      ]
+    },
+    {
+      "t": "Dev'Obs #10 / Formation, Tests et Innovation",
+      "d": "2018-10-15",
+      "n": [
+        "Nicolas Steinmetz Romain"
+      ]
+    },
+    {
+      "t": "Dev'Obs Light #1 / Déploiement",
+      "d": "2018-08-01",
+      "n": [
+        "Obs Light"
+      ]
+    },
+    {
+      "t": "Dev'Obs #8 / Retour du dotScale",
+      "d": "2018-06-11",
+      "n": [
+        "Xavier Krantz Barthelemy Vessemont",
+        "Guilhem Lettron"
+      ]
+    },
+    {
+      "t": "Dev'Obs #7 / Spécial dotConferences",
+      "d": "2018-03-29",
+      "n": [
+        "Vincent Zimmer",
+        "Xavier Krantz Romain Soufflet",
+        "Guilhem Lettron"
+      ]
+    },
+    {
+      "t": "Dev'Obs #3 / SRE vs DevOps... fight!, CI dans tous ses états",
+      "d": "2017-11-21",
+      "n": [
+        "Lucas Di"
+      ]
+    },
+    {
+      "t": "HS - Meetup Criteo Labs Infrastructure",
+      "d": "2017-11-07",
+      "n": [
+        "Meetup Criteo Labs Infrastructure",
+        "Deploiement Bare Metal Pour"
+      ]
+    },
+    {
+      "t": "Dev'Obs #1 / Blue/Green, Fails, Automatisation",
+      "d": "2017-10-13",
+      "n": [
+        "Blue-Green Deployment",
+        "Canary Deployment"
+      ]
+    }
+  ]
 }

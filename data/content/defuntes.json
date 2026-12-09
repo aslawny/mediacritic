@@ -75,25 +75,29 @@
   "derniere_activite": "2026-12-01",
   "frequence_jours": 7,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-07",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mosthelpful",
+    "releve": "2026-12-09",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "Lily 🐤",
+        "titre": "Le cassoulet !!! I died !!😵😵😵",
+        "texte": "Alors je laisse jamais de commentaires mais là je suis en train d’écouter le recap du premier épisode et je suis en train de me taper une énorme barre dans le bus à cause du passage sur le cassoulet c’est iconique !! Mais du coup tout le monde me regarde trop mal 😂.…"
+      },
+      {
+        "note": 5,
+        "auteur": "Dub 013",
+        "titre": "Trop de love vraiment",
+        "texte": "Je vous découvre cette semaine très honnêtement et franchement quel bijou merci beaucoup pour ce podcast ! Je ne me lasse pas de vous écouter vous me faites trop rire et toujours dans une attitude de bienveillance c’est parfait en fait.…"
+      },
+      {
+        "note": 5,
+        "auteur": "Tahiti06100",
+        "titre": "Chockbar !!!!!",
+        "texte": "De vraies copines pas toujours polish, avec un humour grinçant mais jamais méchant. Des rires garantis"
+      }
     ]
   },
   "passages": [

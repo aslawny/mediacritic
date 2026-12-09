@@ -28,6 +28,12 @@
   "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
+      "titre": "La qualité, c'est l'affaire de tout le monde : qui décide vraiment ?",
+      "date": "2026-11-29",
+      "audio": "https://anchor.fm/s/f9d48cf4/podcast/play/129971024/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-23%2Fa2238983-74d6-154e-a4c0-699be2da3c0d.m4a",
+      "duree": 624
+    },
+    {
       "titre": "Stratégie de test défendable : risques, choix et limites",
       "date": "2026-11-22",
       "audio": "https://anchor.fm/s/f9d48cf4/podcast/play/129811538/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-20%2F6d96c914-bc3e-a008-ece8-32997f61f670.m4a",
@@ -42,22 +48,309 @@
     {
       "titre": "Maturité d’une équipe QA : l’audit express en 5 axes",
       "date": "2026-11-08",
+      "noms": [
+        "Test Leads",
+        "Test Managers"
+      ],
       "audio": "https://anchor.fm/s/f9d48cf4/podcast/play/129049087/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-8%2F77f2ede5-efcb-4715-78ed-a5e84696cb85.m4a",
       "duree": 552
     },
     {
       "titre": "La qualité coute cher",
       "date": "2026-11-01",
+      "noms": [
+        "Test Leads",
+        "Test Managers"
+      ],
       "audio": "https://anchor.fm/s/f9d48cf4/podcast/play/128012457/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-24%2F8b66c306-9d3a-201e-3dcd-154770d04028.m4a",
       "duree": 645
-    },
-    {
-      "titre": "Test premières semaines de Test Lead",
-      "date": "2026-10-25",
-      "audio": "https://anchor.fm/s/f9d48cf4/podcast/play/127958108/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-23%2Fe762eae6-0bff-69ef-dc93-beeafb3987aa.m4a",
-      "duree": 696
     }
   ],
-  "derniere_activite": "2026-11-22",
-  "frequence_jours": 5
+  "derniere_activite": "2026-11-29",
+  "frequence_jours": 5,
+  "passages": [
+    {
+      "t": "Maturité d’une équipe QA : l’audit express en 5 axes",
+      "d": "2026-11-08",
+      "n": [
+        "Test Leads",
+        "Test Managers"
+      ]
+    },
+    {
+      "t": "La qualité coute cher",
+      "d": "2026-11-01",
+      "n": [
+        "Test Leads",
+        "Test Managers"
+      ]
+    },
+    {
+      "t": "Test premières semaines de Test Lead",
+      "d": "2026-10-25",
+      "n": [
+        "Test Lead",
+        "Test Leads"
+      ]
+    },
+    {
+      "t": "5/5 - Faire vivre Playwright dans une équipe et progresser comme QA automaticien",
+      "d": "2026-10-23",
+      "n": [
+        "Mission Playwright Comment",
+        "Matthieu Bridoux",
+        "Test Leads"
+      ]
+    },
+    {
+      "t": "4/5 - Pourquoi les tests Playwright deviennent instables",
+      "d": "2026-10-22",
+      "n": [
+        "Matthieu Bridoux"
+      ]
+    },
+    {
+      "t": "3/5 - Structurer une suite Playwright sans fabriquer une usine à gaz",
+      "d": "2026-10-21",
+      "n": [
+        "Matthieu Bridoux",
+        "Page Object Model",
+        "Fixtures Playwright",
+        "Introduire Playwright",
+        "Test Leads"
+      ]
+    },
+    {
+      "t": "2/5 : Écrire un premier test Playwright qui résiste au changement",
+      "d": "2026-10-20",
+      "n": [
+        "Mission Playwright Comment",
+        "Matthieu Bridoux",
+        "Sélecteurs Playwright"
+      ]
+    },
+    {
+      "t": "1/5 : Quand faut-il automatiser avec Playwright ?",
+      "d": "2026-10-18",
+      "n": [
+        "Mission Playwright Quand",
+        "Matthieu Bridoux",
+        "Test Managers"
+      ]
+    },
+    {
+      "t": "Comment être légitime face aux développeurs, PO et managers",
+      "d": "2026-10-04",
+      "n": [
+        "Product Owner"
+      ]
+    },
+    {
+      "t": "Es-tu Test Lead sans le savoir ?",
+      "d": "2026-09-27",
+      "n": [
+        "Es-tu Test Lead",
+        "Test Lead",
+        "Test Manager",
+        "Bootcamp Leader"
+      ]
+    },
+    {
+      "t": "Tester sans spécifications",
+      "d": "2026-09-20",
+      "n": [
+        "Bootcamp Leader"
+      ]
+    },
+    {
+      "t": "Gérer les conflies entres les parties prenantes",
+      "d": "2026-09-06",
+      "n": [
+        "Test Lead",
+        "Bootcamp Leader"
+      ]
+    },
+    {
+      "t": "Défendre sa stratégie de test",
+      "d": "2026-09-04",
+      "n": [
+        "Rejoins le Bootcamp Leader"
+      ]
+    },
+    {
+      "t": "Accessibilité sans équipe dédiée",
+      "d": "2026-07-19",
+      "n": [
+        "Acte Européen",
+        "Quality Engineering"
+      ]
+    },
+    {
+      "t": "Onboarding qualité : les 30 premiers jours dans une nouvelle équipe",
+      "d": "2026-07-12",
+      "n": [
+        "Quality Engineering",
+        "Test Lead",
+        "Test Manager"
+      ]
+    },
+    {
+      "t": "1/5 - QA et conduite du changement",
+      "d": "2026-07-05",
+      "n": [
+        "Jerémie Hattat"
+      ]
+    },
+    {
+      "t": "QE dans une équipe sans QA",
+      "d": "2026-06-28",
+      "n": [
+        "Quality Engineering"
+      ]
+    },
+    {
+      "t": "KPIs qualité",
+      "d": "2026-06-21",
+      "n": [
+        "Test Lead",
+        "Test Manager",
+        "Engineering Manager"
+      ]
+    },
+    {
+      "t": "5/5 - L'audit QA : comprendre avant de transformer",
+      "d": "2026-06-12",
+      "n": [
+        "Guillaume Cousin"
+      ]
+    },
+    {
+      "t": "4/5 - Le conseil QA : faire évoluer les pratiques",
+      "d": "2026-06-11",
+      "n": [
+        "Guillaume Cousin",
+        "Test Leads"
+      ]
+    },
+    {
+      "t": "3/5 - La formation QA : faire progresser les compétences",
+      "d": "2026-06-10",
+      "n": [
+        "Guillaume Cousin"
+      ]
+    },
+    {
+      "t": "2/ 5 - QA et agilité : pourquoi le changement de cadre ne suffit pas",
+      "d": "2026-06-09",
+      "n": [
+        "Guillaume Cousin"
+      ]
+    },
+    {
+      "t": "1/5 - Défense et V&V : découvrir un autre visage de la QA",
+      "d": "2026-06-07",
+      "n": [
+        "Guillaume Cousin"
+      ]
+    },
+    {
+      "t": "Quality Assistance : quand le QA arrête de tester pour tout le monde",
+      "d": "2026-05-31",
+      "n": [
+        "Quality Assistance",
+        "Test Leads",
+        "Engineering Managers"
+      ]
+    },
+    {
+      "t": "IA et testing : ce qui change vraiment dans ton quotidien",
+      "d": "2026-05-24",
+      "n": [
+        "Test Lead"
+      ]
+    },
+    {
+      "t": "Devenir Test Manager",
+      "d": "2026-05-17",
+      "n": [
+        "Devenir Test Manager",
+        "Test Lead",
+        "Test Manager",
+        "Test Leads"
+      ]
+    },
+    {
+      "t": "5/5 - Comment bien se former à l'automatisation aujourd'hui",
+      "d": "2026-05-15",
+      "n": [
+        "Fode Cissé"
+      ]
+    },
+    {
+      "t": "4/5 - IA & agents, au-delà de l'automatisation classique",
+      "d": "2026-05-14",
+      "n": [
+        "Fode Cissé"
+      ]
+    },
+    {
+      "t": "3/5 - Les bonnes pratiques de l'automatisation",
+      "d": "2026-05-13",
+      "n": [
+        "Fode Cissé"
+      ]
+    },
+    {
+      "t": "2/5 - Les pièges à éviter dans l'automatisation des tests",
+      "d": "2026-05-12",
+      "n": [
+        "Fode Cissé"
+      ]
+    },
+    {
+      "t": "1/5 - Pourquoi automatiser les tests ?",
+      "d": "2026-05-10",
+      "n": [
+        "Fode Cissé"
+      ]
+    },
+    {
+      "t": "Pipeline de test",
+      "d": "2026-05-03",
+      "n": [
+        "Quality Gate",
+        "Quality Engineering"
+      ]
+    },
+    {
+      "t": "API Contract Testing",
+      "d": "2026-04-26",
+      "n": [
+        "Contract Testing",
+        "Consumer-Driven Contract Testing",
+        "Quality Engineering"
+      ]
+    },
+    {
+      "t": "QA au-delà des specs : communauté, recrutement et missions",
+      "d": "2026-04-17",
+      "n": [
+        "Christophe Popiol"
+      ]
+    },
+    {
+      "t": "QA au-delà des specs sur mobile : un autre terrain de jeu",
+      "d": "2026-04-16",
+      "n": [
+        "Christophe Popiol"
+      ]
+    },
+    {
+      "t": "Logs, métriques, signaux faibles : tester ce qui ne se voit pas",
+      "d": "2026-04-15",
+      "n": [
+        "Christophe Popiol"
+      ]
+    }
+  ]
 }

@@ -45,6 +45,10 @@
     {
       "titre": "Comment détecter et exploiter la faille critique React2Shell (CVE-2025-55182)",
       "date": "2025-12-14",
+      "noms": [
+        "Composants Server React",
+        "Burp Suite"
+      ],
       "video": "b624MAOSGdY"
     },
     {
@@ -130,6 +134,30 @@
       "titre": "L'attaque MiTM démontrée en direct | Ettercap expliqué",
       "date": "2025-08-22",
       "video": "qh0h8S5e7F4"
+    }
+  ],
+  "passages": [
+    {
+      "t": "Comment détecter et exploiter la faille critique React2Shell (CVE-2025-55182)",
+      "d": "2025-12-14",
+      "n": [
+        "Composants Server React",
+        "Burp Suite"
+      ]
+    },
+    {
+      "t": "Découvrez le pouvoir d'AuthMatrix pour tester les droits utilisateurs !",
+      "d": "2025-10-06",
+      "n": [
+        "Authmatrix de Burp Suite"
+      ]
+    },
+    {
+      "t": "L'attaque MiTM démontrée en direct | Ettercap expliqué",
+      "d": "2025-08-22",
+      "n": [
+        "Spoofing Wikipedia"
+      ]
     }
   ]
 }

@@ -90,25 +90,29 @@
   "derniere_activite": "2026-11-17",
   "frequence_jours": 22,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-07",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mosthelpful",
+    "releve": "2026-12-09",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "Somarwan",
+        "titre": "Super, mais…",
+        "texte": "Bonjour Super podcast, qui fait foisonner les projets ! Je suis un peu contrariée à la suite de l’écoute de l’épisode 23. Je me rends compte dans l’interview deviens génial, que le métier de Psychologue de l’Education Nationale et les CIO sont complètement absents des débats.…"
+      },
+      {
+        "note": 5,
+        "auteur": "Marie-Laure Deschamp",
+        "titre": "Tout simplement génial !",
+        "texte": "Ce podcast est à mettre entre toutes les oreilles des étudiants qui cherchent leur voie ou adultes qui pensent reconversion professionnelle mais doutent de leur valeur pour oser faire un pas de plus vers leur épanouissement professionnel.…"
+      },
+      {
+        "note": 5,
+        "auteur": "Fredow64",
+        "titre": "Génial",
+        "texte": "Avec ce podcast Jeremy ouvre les portes de l’environnement professionnel à tous les étudiants. Bravo à toi car il y a un trop grand fossé entre l’entreprise et les étudiants ⭐️⭐️⭐️⭐️⭐️"
+      }
     ]
   },
   "passages": [

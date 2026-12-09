@@ -32,6 +32,9 @@
     {
       "titre": "La source du renouveau",
       "date": "2020-02-23",
+      "noms": [
+        "Matthieu Perraud"
+      ],
       "audio": "https://eglisemomentum.com/wp-content/uploads/2020/02/podcast2302.mp3",
       "duree": 2906
     },
@@ -56,6 +59,9 @@
     {
       "titre": "Noël, c’est le cadeau d’amour par excellence",
       "date": "2019-12-22",
+      "noms": [
+        "Patrice Martorano"
+      ],
       "audio": "https://eglisemomentum.com/wp-content/uploads/2019/12/podcast231219.mp3",
       "duree": 5709
     }
@@ -83,5 +89,21 @@
       "apple:mc/mosthelpful",
       "apple:mc/mostrecent"
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "La source du renouveau",
+      "d": "2020-02-23",
+      "n": [
+        "Matthieu Perraud"
+      ]
+    },
+    {
+      "t": "Noël, c’est le cadeau d’amour par excellence",
+      "d": "2019-12-22",
+      "n": [
+        "Patrice Martorano"
+      ]
+    }
+  ]
 }

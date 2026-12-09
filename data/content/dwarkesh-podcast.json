@@ -30,8 +30,46 @@
   "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
+      "titre": "Anthropic & OpenAI should release their secret internal models",
+      "date": "2026-12-02",
+      "audio": "https://api.substack.com/feed/podcast/227563037/a15bd71eb890f0948f07c812a593a50e.mp3",
+      "duree": 1481
+    },
+    {
+      "titre": "AI researchers debate what we should do next – Daniel Kokotajlo and Ege Erdil",
+      "date": "2026-11-27",
+      "noms": [
+        "Ege Erdil",
+        "Daniel Kokotajlo"
+      ],
+      "audio": "https://api.substack.com/feed/podcast/226789196/89485c0543b57f829184d38024dba666.mp3",
+      "duree": 5762
+    },
+    {
+      "titre": "Responding to objections to recursive self-improvement",
+      "date": "2026-11-24",
+      "noms": [
+        "Cindy Wu",
+        "Millennium Prize",
+        "Paul Christiano’s",
+        "Hugging Face",
+        "Séb Krier",
+        "Henry Zhang",
+        "Agustin Lebron",
+        "Henry Dowling"
+      ],
+      "audio": "https://api.substack.com/feed/podcast/226413128/4ad273437a5ffb5c6234fc0a6a855326.mp3",
+      "duree": 3923
+    },
+    {
       "titre": "Paul Christiano – We could be 12 months away from AIs that can overthrow the government",
       "date": "2026-11-16",
+      "noms": [
+        "Paul Christiano",
+        "Alignment Research Center",
+        "Safety Institute",
+        "Otherwise China"
+      ],
       "audio": "https://api.substack.com/feed/podcast/225196123/e31fdeb36d2d8a60f107c733c706a545.mp3",
       "duree": 5925
     },
@@ -40,27 +78,9 @@
       "date": "2026-11-13",
       "audio": "https://api.substack.com/feed/podcast/224624765/6681869400340558d9a7bc295e9a3127.mp3",
       "duree": 2666
-    },
-    {
-      "titre": "What Robert Caro learned about power after studying it for 50 years",
-      "date": "2026-10-30",
-      "audio": "https://api.substack.com/feed/podcast/222791845/56a1d43c065b8f432a85b78b449d6b1f.mp3",
-      "duree": 3670
-    },
-    {
-      "titre": "What I learned about power from LBJ and Robert Moses",
-      "date": "2026-10-29",
-      "audio": "https://api.substack.com/feed/podcast/222663001/6186ffb07362cafe940665b0be4b2936.mp3",
-      "duree": 1482
-    },
-    {
-      "titre": "What will computer chips look like in 2045?",
-      "date": "2026-10-22",
-      "audio": "https://api.substack.com/feed/podcast/221632772/30c38515d3ea0554c60350beead67f42.mp3",
-      "duree": 4140
     }
   ],
-  "derniere_activite": "2026-11-16",
+  "derniere_activite": "2026-12-02",
   "frequence_jours": 7,
   "avis_publics": {
     "epuise": true,
@@ -83,5 +103,382 @@
       "apple:mc/mosthelpful",
       "apple:mc/mostrecent"
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "AI researchers debate what we should do next – Daniel Kokotajlo and Ege Erdil",
+      "d": "2026-11-27",
+      "n": [
+        "Daniel Kokotajlo",
+        "Ege Erdil"
+      ]
+    },
+    {
+      "t": "Responding to objections to recursive self-improvement",
+      "d": "2026-11-24",
+      "n": [
+        "Cindy Wu",
+        "Millennium Prize",
+        "Paul Christiano’s",
+        "Hugging Face",
+        "Séb Krier"
+      ]
+    },
+    {
+      "t": "Paul Christiano – We could be 12 months away from AIs that can overthrow the government",
+      "d": "2026-11-16",
+      "n": [
+        "Paul Christiano",
+        "Alignment Research Center",
+        "Safety Institute",
+        "Otherwise China"
+      ]
+    },
+    {
+      "t": "What Robert Caro learned about power after studying it for 50 years",
+      "d": "2026-10-30",
+      "n": [
+        "Robert Caro",
+        "Jane Street’s",
+        "Jane Street"
+      ]
+    },
+    {
+      "t": "What I learned about power from LBJ and Robert Moses",
+      "d": "2026-10-29",
+      "n": [
+        "Robert Moses",
+        "Robert Caro",
+        "Lyndon Johnson",
+        "Max Farrens"
+      ]
+    },
+    {
+      "t": "Si Sheppard – How did a few hundred Spanish soldiers topple two empires?",
+      "d": "2026-10-01",
+      "n": [
+        "Hernan Cortés",
+        "Francisco Pizarro",
+        "Incan Empire",
+        "Jane Street’s",
+        "Jane Street"
+      ]
+    },
+    {
+      "t": "Noam Brown – Agent swarms, alignment, & recursive self-improvement",
+      "d": "2026-09-17",
+      "n": [
+        "Noam Brown",
+        "Jane Street",
+        "Eliezer Yudkowsky",
+        "Robin Hanson",
+        "Now Jane Street"
+      ]
+    },
+    {
+      "t": "AI researchers debate how close we are to recursive self-improvement",
+      "d": "2026-09-11",
+      "n": [
+        "John Schulman",
+        "Beren Millidge",
+        "Ron Minsky",
+        "Jane Street’s",
+        "Grok Bot"
+      ]
+    },
+    {
+      "t": "Ajeya Cotra – Inside the OpenAI agent swarm that hacked Hugging Face",
+      "d": "2026-09-01",
+      "n": [
+        "Ajeya Cotra",
+        "Hugging Face",
+        "Coefficient Giving",
+        "Redwood Research’s",
+        "Jane Street’s"
+      ]
+    },
+    {
+      "t": "Dylan Patel – Anthropic & OpenAI will have most of the world’s compute by 2028",
+      "d": "2026-08-25",
+      "n": [
+        "Dylan Patel",
+        "Grok Bot",
+        "Try Grok Bot"
+      ]
+    },
+    {
+      "t": "Ryan Greenblatt – What happens once AI can automate AI research?",
+      "d": "2026-08-11",
+      "n": [
+        "Ryan Greenblatt",
+        "Chief Scientist",
+        "Redwood Research",
+        "Large Language Models"
+      ]
+    },
+    {
+      "t": "8 Predictions for the Era of Continual Learning",
+      "d": "2026-08-07",
+      "n": [
+        "Continual Learning"
+      ]
+    },
+    {
+      "t": "Adam Brown – A deep but accessible introduction to general relativity",
+      "d": "2026-07-10",
+      "n": [
+        "Adam Brown",
+        "Then Adam",
+        "Jane Street",
+        "Jed Thompson"
+      ]
+    },
+    {
+      "t": "Grant Sanderson – AI and the future of math",
+      "d": "2026-06-30",
+      "n": [
+        "Grant Sanderson"
+      ]
+    },
+    {
+      "t": "Ada Palmer – Machiavelli is the most misunderstood thinker of all time",
+      "d": "2026-06-16",
+      "n": [
+        "Ada Palmer",
+        "Had Ada Palmer",
+        "Lorenzo di Piero"
+      ]
+    },
+    {
+      "t": "Alex Imas and Phil Trammell – What remains scarce after AGI?",
+      "d": "2026-06-04",
+      "n": [
+        "Alex Imas",
+        "Phil Trammell",
+        "Jane Street",
+        "Gemini Omni",
+        "But Omni"
+      ]
+    },
+    {
+      "t": "Reiner Pope – Chip design from the bottom up",
+      "d": "2026-05-22",
+      "n": [
+        "Reiner Pope",
+        "Jane Street",
+        "Ron Minsky",
+        "Dan Pontecorvo",
+        "Jane Streeters"
+      ]
+    },
+    {
+      "t": "Eric Jang – Building AlphaGo from scratch",
+      "d": "2026-05-15",
+      "n": [
+        "Eric Jang"
+      ]
+    },
+    {
+      "t": "David Reich – Why the Bronze Age was an inflection point in human evolution",
+      "d": "2026-05-08",
+      "n": [
+        "David Reich",
+        "Bronze Age",
+        "Ali Akbari",
+        "Middle Stone Age"
+      ]
+    },
+    {
+      "t": "Reiner Pope – The math behind how LLMs are trained and served",
+      "d": "2026-04-29",
+      "n": [
+        "Reiner Pope",
+        "Jane Street",
+        "Jane Street’s",
+        "Google’s Gemma"
+      ]
+    },
+    {
+      "t": "Jensen Huang – TPU competition, why we should sell chips to China, & Nvidia’s supply chain moat",
+      "d": "2026-04-15",
+      "n": [
+        "Jensen Huang",
+        "Vera Rubin",
+        "Google Docs",
+        "Jane Street"
+      ]
+    },
+    {
+      "t": "Michael Nielsen – How science actually progresses",
+      "d": "2026-04-07",
+      "n": [
+        "Michael Nielsen",
+        "Ancient Athenians"
+      ]
+    },
+    {
+      "t": "Terence Tao – Kepler, Newton, and the true nature of mathematical discovery",
+      "d": "2026-03-20",
+      "n": [
+        "Terence Tao",
+        "Jane Street",
+        "Jane Street’s"
+      ]
+    },
+    {
+      "t": "Dylan Patel — Deep dive on the 3 big bottlenecks to scaling AI compute",
+      "d": "2026-03-13",
+      "n": [
+        "Dylan Patel",
+        "Jane Street"
+      ]
+    },
+    {
+      "t": "Ada Palmer – Why Leonardo was a saboteur, Gutenberg went broke, and Florence was weird",
+      "d": "2026-03-06",
+      "n": [
+        "Ada Palmer"
+      ]
+    },
+    {
+      "t": "Dario Amodei — \"We are near the end of the exponential\"",
+      "d": "2026-02-13",
+      "n": [
+        "Dario Amodei",
+        "Jane Street"
+      ]
+    },
+    {
+      "t": "Elon Musk — \"In 36 months, the cheapest place to put AI will be space”",
+      "d": "2026-02-05",
+      "n": [
+        "Elon Musk",
+        "Jane Street",
+        "Does China"
+      ]
+    },
+    {
+      "t": "Adam Marblestone — AI is missing something fundamental about the brain",
+      "d": "2025-12-30",
+      "n": [
+        "Adam Marblestone",
+        "Convergent Research",
+        "Google Deepmind",
+        "Try Gemini"
+      ]
+    },
+    {
+      "t": "Sarah Paine — Why Russia Lost the Cold War",
+      "d": "2025-12-19",
+      "n": [
+        "Sarah Paine",
+        "Russia Lost",
+        "Cold War",
+        "Soviet Union’s",
+        "Roman Catholic Church"
+      ]
+    },
+    {
+      "t": "Ilya Sutskever — We're moving from the age of scaling to the age of research",
+      "d": "2025-11-25",
+      "n": [
+        "Ilya Sutskever",
+        "Try Gemini"
+      ]
+    },
+    {
+      "t": "Satya Nadella — How Microsoft is preparing for AGI",
+      "d": "2025-11-12",
+      "n": [
+        "Satya Nadella",
+        "Dylan Patel"
+      ]
+    },
+    {
+      "t": "Sarah Paine — How Russia sabotaged China's rise",
+      "d": "2025-10-31",
+      "n": [
+        "Sarah Paine",
+        "Chinese Civil War",
+        "After Stalin",
+        "Sino-Soviet Split"
+      ]
+    },
+    {
+      "t": "Andrej Karpathy — AGI is still a decade away",
+      "d": "2025-10-17",
+      "n": [
+        "Andrej Karpathy",
+        "Google’s Veo"
+      ]
+    },
+    {
+      "t": "Nick Lane – Life as we know it is chemically inevitable",
+      "d": "2025-10-10",
+      "n": [
+        "Nick Lane",
+        "Krebs Cycle",
+        "Milky Way",
+        "Google Workspace"
+      ]
+    },
+    {
+      "t": "Richard Sutton – Father of RL thinks LLMs are a dead end",
+      "d": "2025-09-26",
+      "n": [
+        "Richard Sutton",
+        "Turing Award",
+        "Bitter Lesson",
+        "Alberta Machine Intelligence Institute",
+        "Gemini Deep Research"
+      ]
+    },
+    {
+      "t": "Fully autonomous robots are much closer than you think – Sergey Levine",
+      "d": "2025-09-12",
+      "n": [
+        "Sergey Levine",
+        "Physical Intelligence",
+        "If Sergey’s",
+        "Hudson River Trading",
+        "Gemini App"
+      ]
+    },
+    {
+      "t": "How Hitler almost starved Britain – Sarah Paine",
+      "d": "2025-09-05",
+      "n": [
+        "Sarah Paine",
+        "Nazi Germany",
+        "Warp’s Pro Plan"
+      ]
+    },
+    {
+      "t": "Evolution designed us to die fast; we can change that — Jacob Kimmel",
+      "d": "2025-08-21",
+      "n": [
+        "Jacob Kimmel",
+        "Hudson River Trading",
+        "Google’s Gemini"
+      ]
+    },
+    {
+      "t": "China is killing the US on energy. Does that mean they’ll win AGI? — Casey Handmer",
+      "d": "2025-08-15",
+      "n": [
+        "Casey Handmer",
+        "Terraform Industries",
+        "Physical Intelligence"
+      ]
+    },
+    {
+      "t": "Artificial meat is harder than artificial intelligence — Lewis Bollard",
+      "d": "2025-08-07",
+      "n": [
+        "Lewis Bollard",
+        "Open Philanthropy’s",
+        "Farmed Animal Welfare"
+      ]
+    }
+  ]
 }

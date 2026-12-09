@@ -29,30 +29,55 @@
     {
       "titre": "Le café",
       "date": "2024-05-11",
+      "noms": [
+        "Noa Berger",
+        "Eva Illouz",
+        "Camille Padet-Allély"
+      ],
       "audio": "https://audio.ausha.co/4AJ3eujj4Q3R.mp3?t=1715447064",
       "duree": 1755
     },
     {
       "titre": "Le pain",
       "date": "2024-05-11",
+      "noms": [
+        "Limor Yungman",
+        "Limor Yugman",
+        "Institut Européen",
+        "Jérusalem de Manahe Yehuda",
+        "Camille Padet-Allély"
+      ],
       "audio": "https://audio.ausha.co/rwWmpF9k8aJR.mp3?t=1715446966",
       "duree": 1655
     },
     {
       "titre": "Le vin",
       "date": "2024-05-11",
+      "noms": [
+        "Mireille Israel-Lang",
+        "Daniel Monterescu"
+      ],
       "audio": "https://audio.ausha.co/KwgN5FLWxlml.mp3?t=1715446887",
       "duree": 1924
     },
     {
       "titre": "La ville mixte, exemple de la ville de Lod",
       "date": "2024-05-11",
+      "noms": [
+        "L’anthropologue Yoann Morvan",
+        "Camille Padet-Allély"
+      ],
       "audio": "https://audio.ausha.co/yErL9VcKXrq2.mp3?t=1715446681",
       "duree": 1639
     },
     {
       "titre": "Balade sonore à la gare centrale de bus de Tel-Aviv",
       "date": "2024-03-27",
+      "noms": [
+        "Karen Akoka",
+        "Tel Aviv",
+        "Neve Sha’anan"
+      ],
       "audio": "https://audio.ausha.co/PAvZRuN8AwxD.mp3?t=1711539766",
       "duree": 1631
     }
@@ -80,5 +105,87 @@
       "apple:mc/mosthelpful",
       "apple:mc/mostrecent"
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Le café",
+      "d": "2024-05-11",
+      "n": [
+        "Noa Berger",
+        "Eva Illouz"
+      ]
+    },
+    {
+      "t": "Le pain",
+      "d": "2024-05-11",
+      "n": [
+        "Limor Yungman",
+        "Limor Yugman",
+        "Institut Européen",
+        "Jérusalem de Manahe Yehuda"
+      ]
+    },
+    {
+      "t": "Le vin",
+      "d": "2024-05-11",
+      "n": [
+        "Mireille Israel-Lang",
+        "Daniel Monterescu"
+      ]
+    },
+    {
+      "t": "La ville mixte, exemple de la ville de Lod",
+      "d": "2024-05-11",
+      "n": [
+        "L’anthropologue Yoann Morvan"
+      ]
+    },
+    {
+      "t": "Balade sonore à la gare centrale de bus de Tel-Aviv",
+      "d": "2024-03-27",
+      "n": [
+        "Karen Akoka",
+        "Tel Aviv",
+        "Neve Sha’anan"
+      ]
+    },
+    {
+      "t": "Le Kibboutz, trajectoire d’une utopie israélienne",
+      "d": "2024-03-27",
+      "n": [
+        "Yuvak Achouch",
+        "Clara Quintilla Pinôl"
+      ]
+    },
+    {
+      "t": "Israël, un pays russe",
+      "d": "2024-02-21",
+      "n": [
+        "William Berthomière"
+      ]
+    },
+    {
+      "t": "Les communautés éthiopiennes en Israël",
+      "d": "2024-02-21",
+      "n": [
+        "Beta Israël",
+        "Stéphane Ancel",
+        "Lisa Anteby-Yemini"
+      ]
+    },
+    {
+      "t": "Pourquoi partir ? Itinéraires des nouveaux migrants français en Israël",
+      "d": "2024-02-21",
+      "n": [
+        "Yann Scioldo-Zürcher-Levi"
+      ]
+    },
+    {
+      "t": "Prologue",
+      "d": "2024-02-21",
+      "n": [
+        "Camille Padet-Allély Retrouvez"
+      ]
+    }
+  ]
 }

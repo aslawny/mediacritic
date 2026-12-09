@@ -28,12 +28,32 @@
     {
       "titre": "S01E04 - Spéciale Stand-up - avec Kyan Khojandi, Yacine Belhousse, Adrien Ménielle et FloBer",
       "date": "2016-05-17",
+      "noms": [
+        "Kyan Khojandi",
+        "Yacine Belhousse",
+        "Adrien Ménielle",
+        "Vladimir Rodionov",
+        "Ricky Gervais",
+        "George Carlin",
+        "L'école Seinfeld",
+        "Eddie Murphy"
+      ],
       "audio": "https://feeds.soundcloud.com/stream/264476049-comedycornerfm-s01e04-speciale-stand-up-avec-kyan-khojandi-yacine-belhousse-adrien-menielle-et-flober.mp3",
       "duree": 4138
     },
     {
       "titre": "S01E03 - Nos comédies cultes - avec Navo, FloBer, Adrien Ménielle et Aurélien Préveaux",
       "date": "2016-02-01",
+      "noms": [
+        "Aurélien Préveaux",
+        "Adrien Ménielle",
+        "Vladimir Rodionov",
+        "Alain Chabat",
+        "Edgar Wright",
+        "Hot Fuzz",
+        "Dernier Pub",
+        "Grande Aventure Lego"
+      ],
       "audio": "https://feeds.soundcloud.com/stream/244882050-comedycornerfm-s01e03-nos-comedies-cultes-avec-navo-flober-adrien-menielle-et-aurelien-preveaux.mp3",
       "duree": 4270
     }
@@ -58,5 +78,35 @@
         "texte": "Moment rare : pouvoir se \"poser\" avec les stars de l'humour français de la génération YouTube. Une super façon de voir et comprendre les influences des auteurs et réals français. On repart avec beaucoup de nouveaux contenus à aller découvrir !"
       }
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "S01E04 - Spéciale Stand-up - avec Kyan Khojandi, Yacine Belhousse, Adrien Ménielle et FloBer",
+      "d": "2016-05-17",
+      "n": [
+        "Spéciale Stand-up",
+        "Kyan Khojandi",
+        "Yacine Belhousse",
+        "Adrien Ménielle",
+        "Vladimir Rodionov",
+        "Ricky Gervais",
+        "George Carlin",
+        "L'école Seinfeld"
+      ]
+    },
+    {
+      "t": "S01E03 - Nos comédies cultes - avec Navo, FloBer, Adrien Ménielle et Aurélien Préveaux",
+      "d": "2016-02-01",
+      "n": [
+        "Adrien Ménielle",
+        "Aurélien Préveaux",
+        "Vladimir Rodionov",
+        "Alain Chabat",
+        "Edgar Wright",
+        "Hot Fuzz",
+        "Dernier Pub",
+        "Grande Aventure Lego"
+      ]
+    }
+  ]
 }

@@ -42,6 +42,9 @@
     {
       "titre": "Episode 3 - Une piqûre de rappel",
       "date": "2026-09-11",
+      "noms": [
+        "Alors Élodie"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/2727223.mp3?origin=rss&slug=itunes.apple.com",
       "duree": 934
     },
@@ -59,5 +62,23 @@
     }
   ],
   "derniere_activite": "2026-09-11",
-  "frequence_jours": 0
+  "frequence_jours": 0,
+  "passages": [
+    {
+      "t": "Episode 3 - Une piqûre de rappel",
+      "d": "2026-09-11",
+      "n": [
+        "Alors Élodie"
+      ]
+    },
+    {
+      "t": "Notre assurance bébé ? - Bande annonce",
+      "d": "2026-09-03",
+      "n": [
+        "Élodie Rabé",
+        "Justine Pluchard",
+        "Voix du Nord"
+      ]
+    }
+  ]
 }

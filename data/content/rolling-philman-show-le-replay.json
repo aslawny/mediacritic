@@ -29,30 +29,80 @@
     {
       "titre": "Rolling Philman Show - Le replay - Episode 8 - Spécial Jimi Hendrix",
       "date": "2026-11-01",
+      "noms": [
+        "Jimi Hendrix",
+        "Philippe Manœuvre",
+        "Alma Rota",
+        "Yazid Manou",
+        "Nina Attal",
+        "Johnny Marr",
+        "Tony Iommi",
+        "Roxy Music"
+      ],
       "audio": "https://audio.ausha.co/WqX6XTZ6253Z.mp3?t=1793539196",
       "duree": 7829
     },
     {
       "titre": "Rolling Philman Show - Le replay - Episode 7 - Spécial Découvertes Rock",
       "date": "2026-09-23",
+      "noms": [
+        "Rolling Philman Show",
+        "Philippe Manœuvre",
+        "Alma Rota",
+        "Howlin’ Jaws",
+        "Sheryl Crow",
+        "David Bowie",
+        "Dolly Parton",
+        "Rolling Stones"
+      ],
       "audio": "https://audio.ausha.co/GgGPGHvjQx6v.mp3?t=1790008616",
       "duree": 7209
     },
     {
       "titre": "Rolling Philman Show - Le replay - Episode 6 - Spécial 50 ans du PUNK",
       "date": "2026-06-11",
+      "noms": [
+        "Philippe Manœuvre",
+        "Alma Rota",
+        "Kent de Starshooter",
+        "Patti Smith",
+        "Découvertes Une",
+        "Deep Purple",
+        "Neil Young",
+        "Paul Mc Cartney"
+      ],
       "audio": "https://audio.ausha.co/ykg8j8Hj8DJm.mp3?t=1780847253",
       "duree": 7203
     },
     {
       "titre": "Rolling Philman Show - Le replay - Episode 5 - Spécial Michael Jackson",
       "date": "2026-05-12",
+      "noms": [
+        "Michael Jackson",
+        "Philippe Manœuvre",
+        "Alma Rota",
+        "Thomas Kahn",
+        "Découvertes Une",
+        "Rolling Stones",
+        "Jack White",
+        "Nine Inch Noize"
+      ],
       "audio": "https://audio.ausha.co/3m2n2FJdMOj0.mp3?t=1778592288",
       "duree": 7641
     },
     {
       "titre": "Rolling Philman Show - Le replay - Episode 4 - Spécial Paul McCartney",
       "date": "2026-04-14",
+      "noms": [
+        "Philippe Manœuvre",
+        "Alma Rota",
+        "Hervé Bourhis",
+        "Xavier Bonnet",
+        "Rolling Stone France",
+        "Ted Nugent",
+        "Black Keys",
+        "Joe Jackson"
+      ],
       "audio": "https://audio.ausha.co/vV5E5IXpQLgn.mp3?t=1776190754",
       "duree": 9948
     }
@@ -84,5 +134,91 @@
         "texte": "Au top, les best journalistes ever qui nous font voyager à travers l’histoire du rock."
       }
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Rolling Philman Show - Le replay - Episode 8 - Spécial Jimi Hendrix",
+      "d": "2026-11-01",
+      "n": [
+        "Jimi Hendrix",
+        "Yazid Manou",
+        "Nina Attal",
+        "Johnny Marr",
+        "Tony Iommi"
+      ]
+    },
+    {
+      "t": "Rolling Philman Show - Le replay - Episode 7 - Spécial Découvertes Rock",
+      "d": "2026-09-23",
+      "n": [
+        "Découvertes Rock",
+        "Howlin’ Jaws",
+        "Sheryl Crow",
+        "David Bowie",
+        "Dolly Parton"
+      ]
+    },
+    {
+      "t": "Rolling Philman Show - Le replay - Episode 6 - Spécial 50 ans du PUNK",
+      "d": "2026-06-11",
+      "n": [
+        "Kent de Starshooter",
+        "Patti Smith",
+        "Deep Purple",
+        "Neil Young"
+      ]
+    },
+    {
+      "t": "Rolling Philman Show - Le replay - Episode 5 - Spécial Michael Jackson",
+      "d": "2026-05-12",
+      "n": [
+        "Michael Jackson",
+        "Thomas Kahn",
+        "Rolling Stones",
+        "Jack White"
+      ]
+    },
+    {
+      "t": "Rolling Philman Show - Le replay - Episode 4 - Spécial Paul McCartney",
+      "d": "2026-04-14",
+      "n": [
+        "Hervé Bourhis",
+        "Xavier Bonnet",
+        "Rolling Stone France",
+        "Ted Nugent",
+        "Black Keys"
+      ]
+    },
+    {
+      "t": "Rolling Philman Show - Le replay - Episode 3 - Spécial Ozzy Osbourne/Black Sabbath",
+      "d": "2026-03-10",
+      "n": [
+        "Ozzy Osbourne",
+        "Black Sabbath",
+        "Jean-Charles Desgroux",
+        "Zakk Wylde",
+        "Black Label Society"
+      ]
+    },
+    {
+      "t": "Rolling Philman Show - Le replay - Episode 2 - Spécial David Bowie",
+      "d": "2026-02-11",
+      "n": [
+        "David Bowie",
+        "Yves Bigot",
+        "Denis Roulleau de Rolling Stone",
+        "Claude Gassian"
+      ]
+    },
+    {
+      "t": "Rolling Philman Show - Le replay - Episode 1 - Spécial Pink Floyd avec Yves Bigot et Jessie Lee & The Alchemis",
+      "d": "2026-01-18",
+      "n": [
+        "Pink Floyd",
+        "Yves Bigot",
+        "Jessie Lee",
+        "Wish You Were Here"
+      ]
+    }
+  ]
 }

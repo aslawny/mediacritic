@@ -93,25 +93,29 @@
   "derniere_activite": "2026-05-01",
   "frequence_jours": 148,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-07",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "ca",
+    "tri": "mosthelpful",
+    "releve": "2026-12-09",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "LDLR82",
+        "titre": "Une bonne dose de matraque molle",
+        "texte": "Une bande d’amis qui vous parle de BD et Tintin n’est jamais très loin. L’ambiance est amicale et informelle, mais jamais sans nuire au contenu."
+      },
+      {
+        "note": 5,
+        "auteur": "Steve_Dee19",
+        "titre": "Cinq matraques molles sur cinq",
+        "texte": "Un joyeux cocktail mêlant bandes dessinés, humour loufoque et ambiance conviviale d’une émission de radio étudiante (sans les maladresses)."
+      },
+      {
+        "note": 5,
+        "auteur": "Olivier Moris7",
+        "titre": "Tintin, autrement!",
+        "texte": "Une belle gang de fous qui jettent un oeil humoristiques et décalé sur l'oeuvre de Tintin. Tu vas rire!"
+      }
     ]
   },
   "passages": [

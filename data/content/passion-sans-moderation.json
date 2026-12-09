@@ -30,36 +30,605 @@
   "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
-      "titre": "Hors-série #22 : Les Toques Françaises",
+      "titre": "091. Recrutement, vin, chocolat et cuisine : Julien Deyrat, Danaé Géraud, Maison Vertueux et Stéphane Lostette",
+      "date": "2026-12-01",
+      "noms": [
+        "Julien Deyrat",
+        "Ambassade Cabinet",
+        "Danaë Géraud",
+        "Domaine Les Filles",
+        "Leslie Ancelin",
+        "Morgan Quinonero"
+      ],
+      "audio": "https://audio.ausha.co/4P6KzTpjD8Zq.mp3?t=1795011484",
+      "duree": 3838
+    },
+    {
+      "titre": "Hors-série #23 : Les Toques Françaises",
       "date": "2026-11-20",
+      "noms": [
+        "Toques Françaises",
+        "Jean Delaveyne",
+        "Sophie Perrault",
+        "Jérémy Ambiehl",
+        "Senes Solutions",
+        "François Vignaud",
+        "Damien Bertrand",
+        "Paradisiac Terre"
+      ],
       "audio": "https://audio.ausha.co/x5NWLc4knqvV.mp3?t=1795023362",
       "duree": 3571
     },
     {
       "titre": "090. Ils font d’un produit une histoire : Marine, Laure, Alexis et Lorence à ma table",
       "date": "2026-11-15",
+      "noms": [
+        "Marine Benady",
+        "Laure Mannessier",
+        "Alexis Roux de Bézieux",
+        "Fédération des Épiciers",
+        "Lorence Roch",
+        "Café Noly",
+        "Torref’ Noly"
+      ],
       "audio": "https://audio.ausha.co/GZDXpig12VMr.mp3?t=1790466068",
       "duree": 3366
     },
     {
       "titre": "Hors-série #22 : l'Épicerie G. Detou",
       "date": "2026-11-10",
+      "noms": [
+        "Benoît Bourloton",
+        "Halles de Paris",
+        "Amandine Lucas",
+        "Maison Lucas",
+        "François de Charron",
+        "Claude Fra"
+      ],
       "audio": "https://audio.ausha.co/AGnLmixZ75WY.mp3?t=1794128289",
       "duree": 3461
     },
     {
       "titre": "089. Vin, histoire, porcelaine et charcuterie : Louis Boisset, Anne Inquimbert, Titaïna Bodin et Pascal Joly (",
       "date": "2026-11-01",
+      "noms": [
+        "Louis Boisset",
+        "Anne Inquimbert",
+        "George Sand",
+        "Titaïna Bodin"
+      ],
       "audio": "https://audio.ausha.co/e1mA5Uz1WAMN.mp3?t=1790466210",
       "duree": 3804
-    },
-    {
-      "titre": "088. Véronique Langlais, Romain Morvan & Anaïs Rivron : le geste, le corps et la transmission dans les métiers",
-      "date": "2026-10-15",
-      "audio": "https://audio.ausha.co/rj9L1cZwwa97.mp3?t=1785085331",
-      "duree": 3647
     }
   ],
-  "derniere_activite": "2026-11-20",
-  "frequence_jours": 9
+  "derniere_activite": "2026-12-01",
+  "frequence_jours": 9,
+  "passages": [
+    {
+      "t": "091. Recrutement, vin, chocolat et cuisine : Julien Deyrat, Danaé Géraud, Maison Vertueux et Stéphane Lostette",
+      "d": "2026-12-01",
+      "n": [
+        "Julien Deyrat",
+        "Danaé Géraud",
+        "Maison Vertueux",
+        "Stéphane Lostette",
+        "Ambassade Cabinet"
+      ]
+    },
+    {
+      "t": "Hors-série #23 : Les Toques Françaises",
+      "d": "2026-11-20",
+      "n": [
+        "Toques Françaises",
+        "Jean Delaveyne",
+        "Sophie Perrault",
+        "Jérémy Ambiehl",
+        "Senes Solutions"
+      ]
+    },
+    {
+      "t": "090. Ils font d’un produit une histoire : Marine, Laure, Alexis et Lorence à ma table",
+      "d": "2026-11-15",
+      "n": [
+        "Marine Benady",
+        "Laure Mannessier",
+        "Alexis Roux de Bézieux",
+        "Fédération des Épiciers",
+        "Lorence Roch"
+      ]
+    },
+    {
+      "t": "Hors-série #22 : l'Épicerie G. Detou",
+      "d": "2026-11-10",
+      "n": [
+        "Benoît Bourloton",
+        "Halles de Paris",
+        "Amandine Lucas",
+        "Maison Lucas",
+        "François de Charron"
+      ]
+    },
+    {
+      "t": "089. Vin, histoire, porcelaine et charcuterie : Louis Boisset, Anne Inquimbert, Titaïna Bodin et Pascal Joly (",
+      "d": "2026-11-01",
+      "n": [
+        "Louis Boisset",
+        "Anne Inquimbert",
+        "Titaïna Bodin",
+        "Pascal Joly",
+        "George Sand"
+      ]
+    },
+    {
+      "t": "088. Véronique Langlais, Romain Morvan & Anaïs Rivron : le geste, le corps et la transmission dans les métiers",
+      "d": "2026-10-15",
+      "n": [
+        "Véronique Langlais",
+        "Romain Morvan",
+        "Anaïs Rivron",
+        "Casa Leopoldo"
+      ]
+    },
+    {
+      "t": "087. Ce qu'on ne voit jamais dans l'assiette : quatre voix de la gastronomie racontent leurs coulisses",
+      "d": "2026-10-01",
+      "n": [
+        "Clara Dominguez-Lété",
+        "Champagne Lété",
+        "Morgane Martin-Bouyer",
+        "Jérémy Felkowski"
+      ]
+    },
+    {
+      "t": "Hors-série #21 : Carina Cheklit, la gastronomie est-elle devenue un média ?",
+      "d": "2026-09-20",
+      "n": [
+        "Carina Cheklit"
+      ]
+    },
+    {
+      "t": "086. Sucre, alcool, épices : quatre créateurs réinventent le goût avec Raphaëlla, Thierry, Marion et Stéphanie",
+      "d": "2026-09-15",
+      "n": [
+        "Raphaëlla Nolleau",
+        "Thierry Desceliers",
+        "Good Épices",
+        "Membre des Disciples",
+        "Marion Tesson"
+      ]
+    },
+    {
+      "t": "Hors-série #20 - Maison Bremond 1830 & Maison de la pistache",
+      "d": "2026-09-10",
+      "n": [
+        "Maison Bremond",
+        "Guillaume de Foucault",
+        "Jean-Louis Joseph",
+        "Nadia Sammut",
+        "Maison Brémont"
+      ]
+    },
+    {
+      "t": "085. Transmettre, c'est nourrir : les confidences de Marion Châtelain, Lorette Caprin, Coline Delmas et Axelle",
+      "d": "2026-09-01",
+      "n": [
+        "Marion Châtelain",
+        "Lorette Caprin",
+        "Coline Delmas",
+        "French Biscuit",
+        "Collège Culinaire de France"
+      ]
+    },
+    {
+      "t": "084. Sublimer les sens : Ru Zhou, Rodrigue Barcilon, Carine Baudry et Noémie Bourrié racontent l'émotion à tab",
+      "d": "2026-08-15",
+      "n": [
+        "Ru Zhou",
+        "Rodrigue Barcilon",
+        "Carine Baudry",
+        "Noémie Bourrié",
+        "Food Moods"
+      ]
+    },
+    {
+      "t": "Hors-série #19 - Maisons & Savoir-Faire d'Excellence",
+      "d": "2026-08-10",
+      "n": [
+        "Laurent Hagnere",
+        "Maison Barthouil",
+        "Raphaël Kiesele",
+        "Maison Alsacienne de Biscuiterie",
+        "Frédéric Zeimett"
+      ]
+    },
+    {
+      "t": "083. Cuisiner avec son cœur : 4 passionnés entre bistrot de cœur, monoproduit, terroirs italiens et image culi",
+      "d": "2026-08-01",
+      "n": [
+        "David Rathgeber",
+        "Alain Ducasse",
+        "Hugo Bassani",
+        "Fondateur de Pépite Cookie",
+        "Guillaume Vatin"
+      ]
+    },
+    {
+      "t": "082. Épicerie fine, cocktail, thé & plantes sauvages : 4 voix pour réenchanter le goût",
+      "d": "2026-07-15",
+      "n": [
+        "Halles du Marché",
+        "Baptiste Menthonnex",
+        "Ami Studio",
+        "Oxana Genel",
+        "Bénédicte Gory"
+      ]
+    },
+    {
+      "t": "Hors-série #18 - Académie de Leynes",
+      "d": "2026-07-10",
+      "n": [
+        "Académie de Leynes",
+        "Pauline Boussac",
+        "Constance Chabrières",
+        "Kenza Cochereau"
+      ]
+    },
+    {
+      "t": "081. Cacao péruvien, huile d'olive portugaise, gastronomie bretonne et photographie culinaire : 4 passionnés d",
+      "d": "2026-07-01",
+      "n": [
+        "Frédéric Lagacherie",
+        "Joana Oliveira",
+        "Derrière Madrinhas",
+        "Alicia Goron",
+        "Ty Louis"
+      ]
+    },
+    {
+      "t": "080. Sortir des cases : ces femmes qui font évoluer la gastronomie",
+      "d": "2026-06-15",
+      "n": [
+        "Jade Genin",
+        "Labo des Gourmets"
+      ]
+    },
+    {
+      "t": "079. Entreprendre avec passion : leadership, gastronomie et équilibre de vie",
+      "d": "2026-06-01",
+      "n": [
+        "Mickael Salinière",
+        "Fondateur de Maison Lajwa",
+        "Yoann Grégory",
+        "Meilleur Ouvrier de France",
+        "Restaurant Fogo"
+      ]
+    },
+    {
+      "t": "Hors-série #17 : Maxime Blot, l'excellence de l'accueil selon un Meilleur Ouvrier de France",
+      "d": "2026-05-20",
+      "n": [
+        "Maxime Blot",
+        "Meilleur Ouvrier de France",
+        "Meilleurs Ouvriers de France",
+        "Retrouvez Maxime"
+      ]
+    },
+    {
+      "t": "078. Gastronomie, émotions & audace : quand le goût devient une expérience sensorielle totale",
+      "d": "2026-05-15",
+      "n": [
+        "Frédéric Chanal",
+        "Rouge Cabosse",
+        "Hoxton Paris",
+        "Virginie Legrand"
+      ]
+    },
+    {
+      "t": "077.Une vision globale de l’expérience food : lieux, événements, sens et hospitalité",
+      "d": "2026-05-01",
+      "n": [
+        "Olivier Sibuet",
+        "Caroline Blancpain",
+        "Caroline Mignot",
+        "Jean-Eudes Bernard",
+        "Sacré Frenchy"
+      ]
+    },
+    {
+      "t": "076. Communication, engagement et artisanat : la passion en coulisses",
+      "d": "2026-04-15",
+      "n": [
+        "Pauline Mahon",
+        "Extreme Miaaam",
+        "Gabin Quaak",
+        "Jean-Christian Giroux",
+        "Paysanne des Mers"
+      ]
+    },
+    {
+      "t": "Hors-Série #16 – Bleu Blanc Cœur : et si bien manger devenait un choix de société ?",
+      "d": "2026-04-10",
+      "n": [
+        "Bleu Blanc Cœur",
+        "Victoire Ayrault",
+        "Célia Mores",
+        "Bleu Blanc Coeur",
+        "Alexandre Davezac"
+      ]
+    },
+    {
+      "t": "075. Féminin pluriel et gastronomie engagée",
+      "d": "2026-04-01",
+      "n": [
+        "Fanny Goldenberg",
+        "Catherine Mareuil",
+        "Emma Binois",
+        "Sophie Minotto"
+      ]
+    },
+    {
+      "t": "074. Transmettre sans trahir la tradition",
+      "d": "2026-03-15",
+      "n": [
+        "Tanguy Vercelot",
+        "Leili Azari",
+        "Alice Kamioka",
+        "Eric Fréchon Consulting",
+        "Nadège Gaultier"
+      ]
+    },
+    {
+      "t": "073. Une pour toutes et toutes pour la com de la food",
+      "d": "2026-03-01",
+      "n": [
+        "Mathilde Mouhé",
+        "Cynthia Pierini",
+        "Portraits de Goûts",
+        "Julie Drouard",
+        "Alice Lefèvre"
+      ]
+    },
+    {
+      "t": "Hors-Série #15 – Transmission, engagement et avenir des métiers de la table",
+      "d": "2026-02-20",
+      "n": [
+        "École de Paris des Métiers",
+        "Ismaël Menault",
+        "Nicolas Barincou",
+        "Virginie Legrand"
+      ]
+    },
+    {
+      "t": "072. Gastronomie : l’obsession du détail, de la presse à l’assiette",
+      "d": "2026-02-15",
+      "n": [
+        "Caroline Melkonian",
+        "Sarah Gerlicher",
+        "Paul Godard",
+        "Antoine Weyland",
+        "François Adamski"
+      ]
+    },
+    {
+      "t": "071. Liqueurs modernes, vin de transmission, huiles rares et sucre poétique : 4 femmes qui font vibrer le goût",
+      "d": "2026-02-01",
+      "n": [
+        "Charlotte Ancellin",
+        "Maison Bocquet",
+        "Marie-Louise Ticki-Etondé",
+        "Terre Afrique",
+        "Perles de Gascogne"
+      ]
+    },
+    {
+      "t": "Hors-Série #14 : Denny Imbroisi, exigence, passion et cuisine italienne vivante",
+      "d": "2026-01-20",
+      "n": [
+        "Denny Imbroisi",
+        "Virginie Legrand"
+      ]
+    },
+    {
+      "t": "070. Du champ à l’assiette, des métiers de bouche animés par le vivant",
+      "d": "2026-01-15",
+      "n": [
+        "Thomas Maurey",
+        "Françoise Besse",
+        "Yoni Cohen",
+        "Maison Emali",
+        "Chantal Ernoult"
+      ]
+    },
+    {
+      "t": "Hors-Série #13 : Bien manger pour mieux vivre avec Rony Jersier",
+      "d": "2026-01-10",
+      "n": [
+        "Rony Jersier",
+        "Virginie Legrand"
+      ]
+    },
+    {
+      "t": "069. Produits vivants et gestes sincères : la gastronomie du cœur",
+      "d": "2026-01-01",
+      "n": [
+        "Franck Vincent",
+        "Maison Reynaud",
+        "Élisabeth Pierre",
+        "Bryan Heldire",
+        "Athari Nejad"
+      ]
+    },
+    {
+      "t": "068. Glaces folles, macarons d’Afrique & cuisine du vivant : immersion gourmande",
+      "d": "2025-12-15",
+      "n": [
+        "Lionel Chauvin",
+        "Yvonne Cissé",
+        "Ethan Goode",
+        "Chef du Restaurant Oh",
+        "Stéphane Grangeot"
+      ]
+    },
+    {
+      "t": "Hors-série #12 : French Pie Community et Paul G. Valentin, bulles de culture et de partage à la française",
+      "d": "2025-12-12",
+      "n": [
+        "French Pie Community",
+        "Crémant de Limoux",
+        "French Pie",
+        "Virginie Legrand"
+      ]
+    },
+    {
+      "t": "067. Gastronomie engagée : entre solidarité, créativité et culture du goût",
+      "d": "2025-12-01",
+      "n": [
+        "Géraldine Martens",
+        "Candice Barkatz",
+        "Coup de Foodre",
+        "Marie Gérin-Jean",
+        "Laurent Couraudon"
+      ]
+    },
+    {
+      "t": "066. Femmes de goût et d’instinct : la cuisine comme art de vivre",
+      "d": "2025-11-15",
+      "n": [
+        "Isabelle Bouige",
+        "Canopée de Mareil",
+        "Samia Bouchareb",
+        "Astrid Fronteau",
+        "Annabelle Bellec-Saïdi"
+      ]
+    },
+    {
+      "t": "Hors-série #11 : Amandine Chaignot, la main dans la terre et le cœur en cuisine",
+      "d": "2025-11-10",
+      "n": [
+        "Amandine Chaignot",
+        "Café de Luce",
+        "Ordre National du Mérite",
+        "Véronique Louwagie",
+        "François Adamski"
+      ]
+    },
+    {
+      "t": "065. Gastronomie, audace et transmission : quatre voix qui font bouger les lignes",
+      "d": "2025-11-01",
+      "n": [
+        "Marie Sauce",
+        "Linda Heim",
+        "Côme de Barmon",
+        "Joan Murielle Yombo",
+        "Miam Show"
+      ]
+    },
+    {
+      "t": "Hors-série #10 - Manon Montessuit, créatrice de pâtés-(en)-croûte haut de gamme",
+      "d": "2025-10-21",
+      "n": [
+        "Manon Montessuit",
+        "Guy Savoie",
+        "Thierry Marx",
+        "Virginie Legrand"
+      ]
+    },
+    {
+      "t": "064. Thé chocolat art et émotions partagées autour de la table",
+      "d": "2025-10-15",
+      "n": [
+        "Studio Module",
+        "Jacques-Olivier Detrain",
+        "Maison Odin",
+        "Sylvie Malys",
+        "Sébastien Langlois"
+      ]
+    },
+    {
+      "t": "063. Instantanés de terroir créativité et convivialité",
+      "d": "2025-10-01",
+      "n": [
+        "Martial Longatte",
+        "Charline Bresse",
+        "Lavorel Hôtels",
+        "Clément Fréjafond",
+        "Maison Charles"
+      ]
+    },
+    {
+      "t": "062. Sensorialité hospitalité et bistronomie : la gastronomie en mouvement",
+      "d": "2025-09-15",
+      "n": [
+        "Sophie Roulé",
+        "Involuté Vins",
+        "Tristan Laffontas",
+        "Alex Karrette",
+        "Thomas Auger"
+      ]
+    },
+    {
+      "t": "Hors-série #9 - Champagne Lombard, cent ans de bulles et de terroir.",
+      "d": "2025-09-10",
+      "n": [
+        "Champagne Lombard",
+        "Thomas Lombard",
+        "Virginie Legrand"
+      ]
+    },
+    {
+      "t": "061. Poisson, pain et poches créatives : 4 voix pour une cuisine durable",
+      "d": "2025-09-01",
+      "n": [
+        "Sonia Bichet",
+        "Meilleure Ouvrière de France",
+        "Xavier Geoffroy",
+        "Centre Européen des Professions Culinaires",
+        "Grégoire Larenaudie"
+      ]
+    },
+    {
+      "t": "060. Respecter le produit, raconter l’histoire : 4 voix pour une même passion",
+      "d": "2025-08-15",
+      "n": [
+        "Émile Cotte",
+        "Pauline Raffaitin",
+        "Anaë Gin",
+        "Île de Ré",
+        "Ada Deschanel"
+      ]
+    },
+    {
+      "t": "059. « On peut faire de la cuisine populaire sans faire de la bouffe au rabais »",
+      "d": "2025-08-01",
+      "n": [
+        "Sonia Rigal",
+        "Fondatrice du Rigal",
+        "Virginie Troccy",
+        "Boulangerie-pâtisserie Racines Urbaines",
+        "Pur Sang"
+      ]
+    },
+    {
+      "t": "058. La cuisine de l’instinct, la cuisine de l’amour, la cuisine du moment.",
+      "d": "2025-07-15",
+      "n": [
+        "Sandra Salmandjee",
+        "Fondatrice de Bollywood Kitchen",
+        "Camille Duchesne",
+        "Instagram Good Food",
+        "Pauline Boussac"
+      ]
+    },
+    {
+      "t": "057. Transmettre l'artisanat culinaire : café, vin, savoir-faire et passion en héritage",
+      "d": "2025-07-01",
+      "n": [
+        "Akil Houssen",
+        "Brûlerie du Rendez-vous",
+        "Émilie Berquez",
+        "Vino Social Club",
+        "Brieuc Vaujour"
+      ]
+    }
+  ]
 }

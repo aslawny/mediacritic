@@ -31,34 +31,515 @@
     {
       "titre": "Les pires cadeaux de Noël",
       "date": "2024-12-16",
+      "noms": [
+        "Lolla Wesh",
+        "Happy Life"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/640641169ade87001198bb2d/e/675f0dae64b31a647947fb12/media.mp3",
       "duree": 4548
     },
     {
       "titre": "Des recommandations culturelles pour Noël",
       "date": "2024-12-01",
+      "noms": [
+        "L’album de Sébastien Delage",
+        "Lolla Wesh",
+        "Happy Life"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/640641169ade87001198bb2d/e/674b7043f6ece089eafb1c09/media.mp3",
       "duree": 4191
     },
     {
       "titre": "L'épisode de la rentrée !",
       "date": "2024-11-15",
+      "noms": [
+        "Steve Martin",
+        "L'histoire de Souleyman",
+        "Happy Life"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/640641169ade87001198bb2d/e/673533045b81168b13b2217d/media.mp3",
       "duree": 4689
     },
     {
       "titre": "Napoléon sous Kétamine, les sœurs Williams et un titre",
       "date": "2024-05-30",
+      "noms": [
+        "Ridley Scott Tom",
+        "Léa Domenach",
+        "Joann Sfar",
+        "Lolla Wesh",
+        "Happy Life"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/640641169ade87001198bb2d/e/6657167b5166a80012e40b9c/media.mp3",
       "duree": 4019
     },
     {
       "titre": "Un gros monsieur au dessus de la baignoire, une expérience méditative et le bukkake",
       "date": "2024-05-23",
+      "noms": [
+        "Aïla Navidi",
+        "Lolla Wesh",
+        "Happy Life"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/640641169ade87001198bb2d/e/664f10eb7372690012a32917/media.mp3",
       "duree": 3617
     }
   ],
   "derniere_activite": "2024-12-16",
-  "frequence_jours": 7
+  "frequence_jours": 7,
+  "passages": [
+    {
+      "t": "Des recommandations culturelles pour Noël",
+      "d": "2024-12-01",
+      "n": [
+        "L’album de Sébastien Delage"
+      ]
+    },
+    {
+      "t": "L'épisode de la rentrée !",
+      "d": "2024-11-15",
+      "n": [
+        "Steve Martin",
+        "L'histoire de Souleyman"
+      ]
+    },
+    {
+      "t": "Napoléon sous Kétamine, les sœurs Williams et un titre",
+      "d": "2024-05-30",
+      "n": [
+        "Ridley Scott Tom",
+        "Léa Domenach",
+        "Joann Sfar"
+      ]
+    },
+    {
+      "t": "Un gros monsieur au dessus de la baignoire, une expérience méditative et le bukkake",
+      "d": "2024-05-23",
+      "n": [
+        "Aïla Navidi"
+      ]
+    },
+    {
+      "t": "Salomé du sentier, Thierry Ardisson et un peep show chez Dior",
+      "d": "2024-05-16",
+      "n": [
+        "Thierry Ardisson",
+        "Lucas Guadaninio Larry",
+        "Petit Renne"
+      ]
+    },
+    {
+      "t": "Les enfants, la tokophobie et un chien roumain qui a grandit dans la street",
+      "d": "2024-05-09",
+      "n": [
+        "Rosemary’s Baby",
+        "Xavier Dolan",
+        "Constance Debré"
+      ]
+    },
+    {
+      "t": "des vieux riches sur Linkedin, le métaverse porno de Twitter et le 31 janvier 2010",
+      "d": "2024-05-02",
+      "n": [
+        "Social Network"
+      ]
+    },
+    {
+      "t": "Les musaraignes, le festival de Cannes et nos body Summer",
+      "d": "2024-04-11",
+      "n": [
+        "Axelle Lafond Marine",
+        "True Détective",
+        "Joséphine de Meaux",
+        "Charles Baudelaire"
+      ]
+    },
+    {
+      "t": "Le Sidaction, Line Renaud et un frottis de la gorge",
+      "d": "2024-04-04",
+      "n": [
+        "Line Renaud",
+        "Guillaume Dustan",
+        "Eric Rémès",
+        "Cyril Collard",
+        "Hervé Guibert"
+      ]
+    },
+    {
+      "t": "Les chiens-loups tchécoslovaques, les capotes mâchouillées et Chirac",
+      "d": "2024-03-28",
+      "n": [
+        "Cédric Sapin-Defour",
+        "Mylène Farmer"
+      ]
+    },
+    {
+      "t": "Les métiers artistiques, le Petit Prince et la précarité",
+      "d": "2024-03-14",
+      "n": [
+        "Petit Prince",
+        "Emile Zola",
+        "Charlie Chaplin",
+        "Mylène Farmer",
+        "Mia Hansen"
+      ]
+    },
+    {
+      "t": "La poésie, les dreads et les cahiers Diddle",
+      "d": "2024-03-07",
+      "n": [
+        "Mylène Farmer",
+        "Saint Exupéry",
+        "Richard Brautigan",
+        "Michel Houellebecq",
+        "Jim Jarmush"
+      ]
+    },
+    {
+      "t": "Les théories du complot, un Kamoulox et ba!ser Sophie",
+      "d": "2024-02-29",
+      "n": [
+        "Atomic Café",
+        "American Horror Story",
+        "Corneille Molière",
+        "Jean Paul Goujon",
+        "Jean Jacques Lefrère"
+      ]
+    },
+    {
+      "t": "Les Awards, les ligaments croisés et la FNAC de Nîmes en 1994",
+      "d": "2024-02-22",
+      "n": [
+        "Bernard Lavillier",
+        "Grabby Awards",
+        "Tony Silver",
+        "Fabio Stalionne",
+        "Jimmy Laporal-Trésor"
+      ]
+    },
+    {
+      "t": "La Saint Valentin, un coeur en sushi et des partouzes !",
+      "d": "2024-02-15",
+      "n": [
+        "Saint Valentin",
+        "Xavier Dolan",
+        "Andrew Haigh",
+        "Albert Cohen",
+        "Richard Linklater"
+      ]
+    },
+    {
+      "t": "Le Cercle des Neiges : ils vont à Courchevel et ça tourne mal !",
+      "d": "2024-02-08",
+      "n": [
+        "Cercle des Neiges",
+        "Juan Bayonna",
+        "Ruben Oslund Le"
+      ]
+    },
+    {
+      "t": "Le paranormal, les Soukounian et Michel Fourniret",
+      "d": "2024-02-01",
+      "n": [
+        "Michel Fourniret",
+        "Taylor Henri",
+        "Queen Mamie Watta",
+        "Dossier Bizarre",
+        "Jason Lévesque"
+      ]
+    },
+    {
+      "t": "Mean Girl, Hélène Ségara et les hanches en plastique de Harrison Ford",
+      "d": "2024-01-25",
+      "n": [
+        "Mean Girl",
+        "Hélène Ségara",
+        "Harrison Ford",
+        "Wet Hot American Summer",
+        "American Beauty"
+      ]
+    },
+    {
+      "t": "Les super-héros, la société capitaliste et le popper's",
+      "d": "2024-01-18",
+      "n": [
+        "Angela Robinson",
+        "Bruce Willis",
+        "Camille de Toledo",
+        "Captain Orgazmo",
+        "Trey Parker"
+      ]
+    },
+    {
+      "t": "La Cancel Culture, les wokes dans les bars à cnls et la meilleure imitation au monde de Gérard Darmon",
+      "d": "2024-01-11",
+      "n": [
+        "Cancel Culture",
+        "Gérard Darmon",
+        "Rupi Kaur",
+        "Britney Spears",
+        "Anne Sophie Jahn"
+      ]
+    },
+    {
+      "t": "Les fêtes de Noël, la phobie des cadeaux et un voyage à Londres",
+      "d": "2023-12-21",
+      "n": [
+        "Muriel Robin",
+        "Raymond Devos"
+      ]
+    },
+    {
+      "t": "Le sport, Al Pacino sous poppers et une pantoufle mordue par un supporter de l'OM",
+      "d": "2023-12-14",
+      "n": [
+        "Al Pacino",
+        "Ted Lasso",
+        "Buster Keaton Laura",
+        "Clint Eastwood",
+        "Matt Damon"
+      ]
+    },
+    {
+      "t": "La spiritualité, Maradona et Grindr",
+      "d": "2023-12-07",
+      "n": [
+        "Saint Sulpice",
+        "Oracle Belline",
+        "Monty Python’s"
+      ]
+    },
+    {
+      "t": "Les premiers émois sensuels, les livres dont vous êtes le héros et Koubiac de sauvé par le gong !",
+      "d": "2023-11-30",
+      "n": [
+        "Fou de Vincent",
+        "Hervé Guibert",
+        "L'humour de Alissa Milano",
+        "Hillary Banks"
+      ]
+    },
+    {
+      "t": "L'addiction, le chemsex, Tom Sawyer et la Corée du Nord",
+      "d": "2023-11-23",
+      "n": [
+        "Tom Sawyer",
+        "Corée du Nord"
+      ]
+    },
+    {
+      "t": "Le film \"Le Consentement\", Falbala et des steaks de poisson",
+      "d": "2023-11-16",
+      "n": [
+        "Molly Manning Walker"
+      ]
+    },
+    {
+      "t": "Le harcèlement scolaire, Buffy contre les vampires et un wonderbras !",
+      "d": "2023-11-09",
+      "n": [
+        "Jean-Jacques Zilbermann",
+        "Damien Jouillerot",
+        "Léa Clermont-Dion",
+        "Jasmin Roy Larry"
+      ]
+    },
+    {
+      "t": "Nos films et série doudous, Phoebe Waller Bridge et les sangsues infirmières",
+      "d": "2023-11-02",
+      "n": [
+        "Phoebe Waller Bridge",
+        "Jennifer Kaytin Robinson",
+        "Gina Rodriguez",
+        "Phoebe Waller",
+        "Amazon Prime"
+      ]
+    },
+    {
+      "t": "Les pires films d'horreur, Stephen King et une couette maudite",
+      "d": "2023-10-26",
+      "n": [
+        "Stephen King",
+        "Hocus Pocus",
+        "Kenny Ortega",
+        "Night Shyamalan",
+        "David Robert"
+      ]
+    },
+    {
+      "t": "Ep15 - C'est les VACANCES !!!",
+      "d": "2023-06-28",
+      "n": [
+        "Matthieu Penchinat",
+        "Marine Bohin",
+        "Laura Leoni",
+        "Larry Benzaken",
+        "Nick Karvounis"
+      ]
+    },
+    {
+      "t": "Ep14 - Être Fan !",
+      "d": "2023-06-21",
+      "n": [
+        "Être Fan",
+        "Matthieu Penchinat",
+        "Marine Bohin",
+        "Laura Leoni",
+        "Larry Benzaken"
+      ]
+    },
+    {
+      "t": "Ep13 - Les films à caractère p0rnographique !",
+      "d": "2023-06-14",
+      "n": [
+        "Matthieu Penchinat",
+        "Marine Bohin",
+        "Laura Leoni",
+        "Larry Benzaken",
+        "Nick Karvounis"
+      ]
+    },
+    {
+      "t": "Ep12 - Voyages, voyages !",
+      "d": "2023-06-08",
+      "n": [
+        "Matthieu Penchinat",
+        "Marine Bohin",
+        "Laura Leoni",
+        "Larry Benzaken",
+        "Nick Karvounis"
+      ]
+    },
+    {
+      "t": "Ep11 - Le Bac !",
+      "d": "2023-05-31",
+      "n": [
+        "Matthieu Penchinat",
+        "Marine Bohin",
+        "Laura Leoni",
+        "Larry Benzaken",
+        "Saint Yves"
+      ]
+    },
+    {
+      "t": "Ep10 - Les 10 ans du mariage pour tous !",
+      "d": "2023-05-24",
+      "n": [
+        "Matthieu Penchinat",
+        "Marine Bohin",
+        "Laura Leoni",
+        "Larry Benzaken",
+        "Nick Karvounis"
+      ]
+    },
+    {
+      "t": "EP9 - Tatouage, piercing, dents, muscu et vieillesse !",
+      "d": "2023-05-17",
+      "n": [
+        "Matthieu Penchinat",
+        "Marine Bohin",
+        "Laura Leoni",
+        "Larry Benzaken",
+        "Nick Karvounis"
+      ]
+    },
+    {
+      "t": "Ep8 - L'engagement politique !",
+      "d": "2023-05-10",
+      "n": [
+        "Matthieu Penchinat",
+        "Marine Bohin",
+        "Laura Leoni",
+        "Larry Benzaken",
+        "Emmanuel Macron"
+      ]
+    },
+    {
+      "t": "Ep7 - La famille royale d'Angleterre !",
+      "d": "2023-05-03",
+      "n": [
+        "Matthieu Penchinat",
+        "Marine Bohin",
+        "Laura Leoni",
+        "Lady Di",
+        "Nick Karvounis"
+      ]
+    },
+    {
+      "t": "Ep6 - L'alcool",
+      "d": "2023-04-26",
+      "n": [
+        "Matthieu Penchinat",
+        "Marine Bohin",
+        "Larry Benzaken",
+        "Laura Leoni",
+        "Féria de Nîmes"
+      ]
+    },
+    {
+      "t": "Ep5 - La Nature...",
+      "d": "2023-04-19",
+      "n": [
+        "Matthieu Penchinat",
+        "Marine Bohin",
+        "Larry Benzaken",
+        "Laura Leoni",
+        "Wakan Tanka"
+      ]
+    },
+    {
+      "t": "Ep4 - Le Sucre !",
+      "d": "2023-04-12",
+      "n": [
+        "Matthieu Penchinat",
+        "Marine Bohin",
+        "Larry Benzaken",
+        "Laura Leoni",
+        "Nick Karvounis"
+      ]
+    },
+    {
+      "t": "Ep3 - Faire l'humour",
+      "d": "2023-04-05",
+      "n": [
+        "Matthieu Penchinat",
+        "Marine Bohin",
+        "Larry Benzaken",
+        "Laura Leoni",
+        "Nick Karvounis"
+      ]
+    },
+    {
+      "t": "Ep2 - Nos origines à nous !",
+      "d": "2023-03-29",
+      "n": [
+        "Matthieu Penchinat",
+        "Marine Bohin",
+        "Larry Benzaken",
+        "Laura Leoni",
+        "Nick Karvounis"
+      ]
+    },
+    {
+      "t": "Ep1 - Les films Disney !",
+      "d": "2023-03-22",
+      "n": [
+        "Matthieu Penchinat",
+        "Marine Bohin",
+        "Larry Benzaken",
+        "Laura Leoni",
+        "Walt Disney"
+      ]
+    },
+    {
+      "t": "Bande annonce",
+      "d": "2023-03-15",
+      "n": [
+        "Laura Leoni",
+        "Larry Benzaken",
+        "Marine Bohin",
+        "Nick Karvounis"
+      ]
+    }
+  ]
 }

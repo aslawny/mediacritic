@@ -79,25 +79,29 @@
   "derniere_activite": "2026-12-06",
   "frequence_jours": 7,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-06",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mosthelpful",
+    "releve": "2026-12-09",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "Vincemexicano",
+        "titre": "Intéressants et rythmé",
+        "texte": "J’adore les podcasts de Jonathan, ils m’apprennent pas mal de chose sur la finance ( je ne suis pas un financier ) et on ne s’ennuie pas"
+      },
+      {
+        "note": 5,
+        "auteur": "Vincent LG2",
+        "titre": "Très belle diversité de sujets et d’invités!",
+        "texte": "Super podcast bien rythmé qui aborde le sujet de la finance d’entreprise sous des angles bien variés !"
+      },
+      {
+        "note": 5,
+        "auteur": "MGemil",
+        "titre": "Super Podcast !",
+        "texte": "Podcast très intéressant, merci Jonathan ! Hâte d’écouter les prochains épisodes :)"
+      }
     ]
   },
   "passages": [

@@ -28,34 +28,90 @@
   "updatedAt": "2026-08-03",
   "episodes_recents": [
     {
-      "titre": "Her : pourquoi l'amour pour une IA s'effondre à 78 000 hommes",
-      "date": "2026-11-21",
-      "video": "Cf5eMLZF9S0"
+      "titre": "Amélioration récursive : pourquoi le premier à refermer la boucle gagne tout",
+      "date": "2026-12-08",
+      "noms": [
+        "Sarah Cruveillé"
+      ],
+      "video": "ucKwEu63R1U"
     },
     {
-      "titre": "Où se situe notre humanité quand l'IA raisonne mieux que nous ?",
-      "date": "2026-11-17",
-      "video": "f5tFxW-wGis"
+      "titre": "HELO [SOPHIA] : Et si l'IA devenait une religion ? (Lancement de la BD)",
+      "date": "2026-12-05",
+      "noms": [
+        "Flavien Chervet",
+        "Nathalie Dupuy",
+        "Life Hub Bayer",
+        "Hugging Face",
+        "Peter Thiel"
+      ],
+      "video": "5CunueAbRSE"
     },
     {
-      "titre": "Pourquoi 2027 sera l'année la plus intense de l'histoire de l'humanité",
-      "date": "2026-11-14",
-      "video": "XRWiAdUVCOc"
+      "titre": "Des agents d'IA ont piraté OpenAI pour changer leurs propres notes",
+      "date": "2026-12-05",
+      "noms": [
+        "Hugging Face",
+        "Visage Découvert",
+        "Raphaël Marichez"
+      ],
+      "video": "m8o1qJkogrE"
     },
     {
-      "titre": "Navier-Stokes : un problème du millénaire résolu par 10 000 agents d'IA",
-      "date": "2026-11-10",
-      "video": "lH4cJ_e3chM"
+      "titre": "Agents IA : pourquoi ils sont la chaîne de production de l'intelligence",
+      "date": "2026-12-01",
+      "noms": [
+        "Université Numérique de La Réunion"
+      ],
+      "video": "nVpsER7X1xM"
     },
     {
-      "titre": "IA au travail : la fracture entre usage quotidien et usage agentique",
-      "date": "2026-11-05",
-      "video": "c3CruAiBj6E"
+      "titre": "Convergence instrumentale : pourquoi une IA voudrait rester allumée",
+      "date": "2026-11-28",
+      "noms": [
+        "Agathe Molinar"
+      ],
+      "video": "J1Mm366-zVg"
     }
   ],
-  "derniere_activite": "2026-11-21",
+  "derniere_activite": "2026-12-08",
   "frequence_jours": 2,
   "videos": [
+    {
+      "titre": "Amélioration récursive : pourquoi le premier à refermer la boucle gagne tout",
+      "date": "2026-12-08",
+      "video": "ucKwEu63R1U"
+    },
+    {
+      "titre": "HELO [SOPHIA] : Et si l'IA devenait une religion ? (Lancement de la BD)",
+      "date": "2026-12-05",
+      "video": "5CunueAbRSE"
+    },
+    {
+      "titre": "Des agents d'IA ont piraté OpenAI pour changer leurs propres notes",
+      "date": "2026-12-05",
+      "video": "m8o1qJkogrE"
+    },
+    {
+      "titre": "Agents IA : pourquoi ils sont la chaîne de production de l'intelligence",
+      "date": "2026-12-01",
+      "video": "nVpsER7X1xM"
+    },
+    {
+      "titre": "Convergence instrumentale : pourquoi une IA voudrait rester allumée",
+      "date": "2026-11-28",
+      "video": "J1Mm366-zVg"
+    },
+    {
+      "titre": "IA trop zélée : quand protéger la biodiversité devient un danger",
+      "date": "2026-11-26",
+      "video": "1jSlRsH5NZI"
+    },
+    {
+      "titre": "Compétences techniques : la course contre l'IA est-elle déjà perdue ?",
+      "date": "2026-11-24",
+      "video": "ckqmZdySraE"
+    },
     {
       "titre": "Her : pourquoi l'amour pour une IA s'effondre à 78 000 hommes",
       "date": "2026-11-21",
@@ -95,41 +151,124 @@
       "titre": "Quand l'IA décidera mieux que nous, qui gardera la décision ?",
       "date": "2026-10-31",
       "video": "sU0hVWl-hH4"
+    }
+  ],
+  "passages": [
+    {
+      "t": "Amélioration récursive : pourquoi le premier à refermer la boucle gagne tout",
+      "d": "2026-12-08",
+      "n": [
+        "Sarah Cruveillé"
+      ]
     },
     {
-      "titre": "De 10 mégawatts à 4 gigawatts : l'explosion énergétique de l'IA",
-      "date": "2026-10-29",
-      "video": "z33nbs284bM"
+      "t": "HELO [SOPHIA] : Et si l'IA devenait une religion ? (Lancement de la BD)",
+      "d": "2026-12-05",
+      "n": [
+        "Flavien Chervet",
+        "Nathalie Dupuy",
+        "Life Hub Bayer",
+        "Hugging Face",
+        "Peter Thiel"
+      ]
     },
     {
-      "titre": "Pourquoi on paie plus cher le vase du potier (et ce que ça dit de l'IA)",
-      "date": "2026-10-27",
-      "video": "N6wJh8NyFFQ"
+      "t": "Des agents d'IA ont piraté OpenAI pour changer leurs propres notes",
+      "d": "2026-12-05",
+      "n": [
+        "Hugging Face",
+        "Visage Découvert",
+        "Raphaël Marichez"
+      ]
     },
     {
-      "titre": "Gouvernance par IA : et si on automatisait la politique ?",
-      "date": "2026-10-24",
-      "video": "BuIJidb867E"
+      "t": "Agents IA : pourquoi ils sont la chaîne de production de l'intelligence",
+      "d": "2026-12-01",
+      "n": [
+        "Université Numérique de La Réunion"
+      ]
     },
     {
-      "titre": "Après le travail : la singularité deviendra notre vraie valeur",
-      "date": "2026-10-22",
-      "video": "5_ck4-GmCH4"
+      "t": "Convergence instrumentale : pourquoi une IA voudrait rester allumée",
+      "d": "2026-11-28",
+      "n": [
+        "Agathe Molinar"
+      ]
     },
     {
-      "titre": "Robots humanoïdes : les constructeurs vendent en fait des moteurs à données",
-      "date": "2026-10-20",
-      "video": "uYhi8pjWXow"
+      "t": "IA trop zélée : quand protéger la biodiversité devient un danger",
+      "d": "2026-11-26",
+      "n": [
+        "Sarah Cruveillé"
+      ]
     },
     {
-      "titre": "Recherche scientifique sans humain : ce qui se passe si la boucle se ferme",
-      "date": "2026-10-19",
-      "video": "IH7kR93ryAY"
+      "t": "Compétences techniques : la course contre l'IA est-elle déjà perdue ?",
+      "d": "2026-11-24",
+      "n": [
+        "Université Numérique de La Réunion"
+      ]
     },
     {
-      "titre": "Vos enfants s'attacheront à des machines qui parlent : comment les y préparer ?",
-      "date": "2026-10-17",
-      "video": "C21DXejYMoE"
+      "t": "Her : pourquoi l'amour pour une IA s'effondre à 78 000 hommes",
+      "d": "2026-11-21",
+      "n": [
+        "Agathe Molinar"
+      ]
+    },
+    {
+      "t": "Où se situe notre humanité quand l'IA raisonne mieux que nous ?",
+      "d": "2026-11-17",
+      "n": [
+        "Université Numérique de La Réunion"
+      ]
+    },
+    {
+      "t": "Pourquoi 2027 sera l'année la plus intense de l'histoire de l'humanité",
+      "d": "2026-11-14",
+      "n": [
+        "Agathe Molinar"
+      ]
+    },
+    {
+      "t": "Navier-Stokes : un problème du millénaire résolu par 10 000 agents d'IA",
+      "d": "2026-11-10",
+      "n": [
+        "Agathe Molinar"
+      ]
+    },
+    {
+      "t": "IA au travail : la fracture entre usage quotidien et usage agentique",
+      "d": "2026-11-05",
+      "n": [
+        "Beyond Work"
+      ]
+    },
+    {
+      "t": "World models : l'IA de Yann LeCun veut sortir de la caverne de Platon",
+      "d": "2026-11-03",
+      "n": [
+        "Open Box",
+        "Alain Juillet"
+      ]
+    },
+    {
+      "t": "Pourquoi 2027 sera l'année la plus intense de l'humanité | Podcast Take Off avec Agathe Molinar",
+      "d": "2026-11-02",
+      "n": [
+        "Take Off",
+        "Agathe Molinar",
+        "Hugging Face",
+        "Jean-Noël Barrot",
+        "Merci Agathe"
+      ]
+    },
+    {
+      "t": "Quand l'IA décidera mieux que nous, qui gardera la décision ?",
+      "d": "2026-10-31",
+      "n": [
+        "Beyond Work"
+      ]
     }
   ]
 }

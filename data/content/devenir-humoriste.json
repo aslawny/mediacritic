@@ -84,25 +84,29 @@
   "derniere_activite": "2022-12-21",
   "frequence_jours": 0,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-07",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mosthelpful",
+    "releve": "2026-12-09",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "poscastaddict",
+        "titre": "Super hôte !",
+        "texte": "Pauline Grisoni porte vraiment le podcast grâce à sa passion pour le monde de l’humour ! Les sujets abordés sont variés et tres intéressants, je recommande !"
+      },
+      {
+        "note": 3,
+        "auteur": "Carophilos",
+        "titre": "Déçu",
+        "texte": "Excellents invités mais je reste hermétique à l’animatrice. Il est permis de douter qu’elle souhaite « secrètement » faire de l’humour ou alors elle dissimule son jeu avec talent."
+      },
+      {
+        "note": 5,
+        "auteur": "vicodu49",
+        "titre": "J’adore",
+        "texte": "Très bon conseil et c’est cool de connaître les coulisses du métier d’humoriste"
+      }
     ]
   },
   "passages": [

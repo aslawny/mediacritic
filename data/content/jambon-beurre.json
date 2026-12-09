@@ -30,30 +30,56 @@
     {
       "titre": "Santiago Cucci - CEO of Dockers chez Levi's Strauss",
       "date": "2022-05-10",
+      "noms": [
+        "Santiago Cucci",
+        "Baie de San Francisco"
+      ],
       "audio": "https://audio.ausha.co/bPnnRU5A0J12.mp3?t=1652198431",
       "duree": 2040
     },
     {
       "titre": "Romain Pirracchio - Médecin chef du Service Réanimation à UCSF",
       "date": "2022-03-11",
+      "noms": [
+        "Professeur Romain Pirracchio",
+        "Zuckerberg Hospital de San Francisco",
+        "Jambon Beurre"
+      ],
       "audio": "https://audio.ausha.co/om44pUDYnDgW.mp3?t=1651765893",
       "duree": 2358
     },
     {
       "titre": "Nicolas Delaroque - Chef étoilé à San Francisco",
       "date": "2022-01-31",
+      "noms": [
+        "Nicolas Delaroque",
+        "Maison Nico"
+      ],
       "audio": "https://audio.ausha.co/bYZZ4Uj0gx2X.mp3?t=1651697011",
       "duree": 2277
     },
     {
       "titre": "Tanguy de Lamotte - Navigateur à Sausalito",
       "date": "2021-12-29",
+      "noms": [
+        "Jambon Beurre",
+        "Tanguy de Lamotte",
+        "Vendée Globe",
+        "Golden Gate Bridge"
+      ],
       "audio": "https://audio.ausha.co/BD77wUl4JGDL.mp3?t=1651641207",
       "duree": 3827
     },
     {
       "titre": "Océane Sorel - The French Virologist à San Diego",
       "date": "2021-11-21",
+      "noms": [
+        "Jack London",
+        "Jambon Beurre",
+        "Océane Sorel",
+        "San Diego",
+        "Instagram The French Virologist"
+      ],
       "audio": "https://audio.ausha.co/yg44DUDZRw6V.mp3?t=1651692533",
       "duree": 2677
     }
@@ -81,5 +107,137 @@
       "apple:mc/mosthelpful",
       "apple:mc/mostrecent"
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Santiago Cucci - CEO of Dockers chez Levi's Strauss",
+      "d": "2022-05-10",
+      "n": [
+        "Santiago Cucci",
+        "Levi's Strauss",
+        "Baie de San Francisco"
+      ]
+    },
+    {
+      "t": "Romain Pirracchio - Médecin chef du Service Réanimation à UCSF",
+      "d": "2022-03-11",
+      "n": [
+        "Romain Pirracchio",
+        "Service Réanimation",
+        "Professeur Romain Pirracchio",
+        "Zuckerberg Hospital de San Francisco",
+        "Jambon Beurre"
+      ]
+    },
+    {
+      "t": "Nicolas Delaroque - Chef étoilé à San Francisco",
+      "d": "2022-01-31",
+      "n": [
+        "Nicolas Delaroque",
+        "Maison Nico"
+      ]
+    },
+    {
+      "t": "Tanguy de Lamotte - Navigateur à Sausalito",
+      "d": "2021-12-29",
+      "n": [
+        "Tanguy de Lamotte",
+        "Jambon Beurre",
+        "Vendée Globe",
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "t": "Océane Sorel - The French Virologist à San Diego",
+      "d": "2021-11-21",
+      "n": [
+        "Océane Sorel",
+        "French Virologist",
+        "San Diego",
+        "Jack London",
+        "Jambon Beurre"
+      ]
+    },
+    {
+      "t": "Amanda Sthers - Auteure & réalisatrice à Hollywood",
+      "d": "2021-10-22",
+      "n": [
+        "Amanda Sthers"
+      ]
+    },
+    {
+      "t": "Barbara Romanowicz - Sismologue à Berkeley",
+      "d": "2021-09-28",
+      "n": [
+        "Barbara Romanowicz",
+        "Jambon Beurre",
+        "Collège de France"
+      ]
+    },
+    {
+      "t": "Maxime Pouvreau - Fondateur de Petit Pot à Emeryville",
+      "d": "2021-08-24",
+      "n": [
+        "Maxime Pouvreau",
+        "Fondateur de Petit Pot",
+        "Baie de San Francisco",
+        "Petit Pot"
+      ]
+    },
+    {
+      "t": "Mathilde Froustey - Danseuse étoile au San Francisco Ballet",
+      "d": "2021-08-02",
+      "n": [
+        "Mathilde Froustey",
+        "San Francisco Ballet",
+        "Opéra de Paris",
+        "Pina Bausch"
+      ]
+    },
+    {
+      "t": "Luc Julia - Créateur de Siri à Palo Alto",
+      "d": "2021-06-30",
+      "n": [
+        "Luc Julia",
+        "Créateur de Siri",
+        "Palo Alto",
+        "Adam Scheyer"
+      ]
+    },
+    {
+      "t": "Jean-Marie Apostolidès - Universitaire à Stanford",
+      "d": "2021-05-11",
+      "n": [
+        "Jean-Marie Apostolidès",
+        "Silicon Valley",
+        "Spécialiste de Guy Debord"
+      ]
+    },
+    {
+      "t": "Julien Fayard - Winemaker dans la Napa Valley",
+      "d": "2021-04-01",
+      "n": [
+        "Julien Fayard",
+        "Napa Valley",
+        "Covert Estate",
+        "Antonio Galloni"
+      ]
+    },
+    {
+      "t": "Eloïse Pariset - Chercheuse à la NASA",
+      "d": "2021-02-08",
+      "n": [
+        "Eloïse Pariset",
+        "Silicon Valley"
+      ]
+    },
+    {
+      "t": "Teaser Jambon Beurre",
+      "d": "2021-01-25",
+      "n": [
+        "Jambon Beurre",
+        "Etre Français"
+      ]
+    }
+  ]
 }

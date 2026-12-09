@@ -32,30 +32,79 @@
     {
       "titre": "Claire : Le manuscrit",
       "date": "2026-02-25",
+      "noms": [
+        "Musée des Arts Décoratifs de Paris",
+        "Petit Prince",
+        "Air France",
+        "Louie Creative",
+        "Louie Media",
+        "Kenza Helal-Hocke",
+        "Andréa Gawlikowski",
+        "Alice Kerviel"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/66ffaecad52a01b909b7fbee/e/6970d696cc73d80ec50a110e/media.mp3",
       "duree": 995
     },
     {
       "titre": "Frédéric : L'engagement",
       "date": "2026-02-18",
+      "noms": [
+        "Doctors On Board",
+        "Air France",
+        "Louie Creative",
+        "Louie Media",
+        "Kenza Helal-Hocke",
+        "Andréa Gawlikowski",
+        "Alice Kerviel",
+        "Michael Liot"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/66ffaecad52a01b909b7fbee/e/6970d6642ab571f71a45f47d/media.mp3",
       "duree": 880
     },
     {
       "titre": "Valériane Ayayi : La Capitaine",
       "date": "2026-02-11",
+      "noms": [
+        "Jeux Olympiques",
+        "France de Basket",
+        "Air France",
+        "Louie Creative",
+        "Louie Media",
+        "Kenza Helal-Hocke",
+        "Andréa Gawlikowski",
+        "Alice Kerviel"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/66ffaecad52a01b909b7fbee/e/6970d5a39448a95f22561046/media.mp3",
       "duree": 1221
     },
     {
       "titre": "Édouard : Le partage",
       "date": "2026-02-04",
+      "noms": [
+        "Au Château du Moulin-à-Vent",
+        "Air France",
+        "Louie Creative",
+        "Louie Media",
+        "Kenza Helal-Hocke",
+        "Andréa Gawlikowski",
+        "Alice Kerviel",
+        "Michael Liot"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/66ffaecad52a01b909b7fbee/e/6970d55d4ed4c50b0327ee34/media.mp3",
       "duree": 973
     },
     {
       "titre": "Valérie : Le destin",
       "date": "2026-01-28",
+      "noms": [
+        "Air France",
+        "Louie Creative",
+        "Louie Media",
+        "Kenza Helal-Hocke",
+        "Andréa Gawlikowski",
+        "Alice Kerviel",
+        "Michael Liot"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/66ffaecad52a01b909b7fbee/e/6970d4c62ab571f71a456c91/media.mp3",
       "duree": 928
     }
@@ -87,5 +136,52 @@
         "texte": "J’ai écouté 2 épisodes de suite et j’ai hâte que les suivants sortent 🤩"
       }
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Claire : Le manuscrit",
+      "d": "2026-02-25",
+      "n": [
+        "Musée des Arts Décoratifs de Paris",
+        "Petit Prince"
+      ]
+    },
+    {
+      "t": "Frédéric : L'engagement",
+      "d": "2026-02-18",
+      "n": [
+        "Doctors On Board"
+      ]
+    },
+    {
+      "t": "Valériane Ayayi : La Capitaine",
+      "d": "2026-02-11",
+      "n": [
+        "Valériane Ayayi",
+        "Jeux Olympiques",
+        "France de Basket"
+      ]
+    },
+    {
+      "t": "Édouard : Le partage",
+      "d": "2026-02-04",
+      "n": [
+        "Au Château du Moulin-à-Vent"
+      ]
+    },
+    {
+      "t": "Retrouvez Passagers dès le 29 janvier !",
+      "d": "2026-01-21",
+      "n": [
+        "Retrouvez Passagers"
+      ]
+    },
+    {
+      "t": "Guillaume : L'envol",
+      "d": "2024-10-17",
+      "n": [
+        "Guillaume Lebreton"
+      ]
+    }
+  ]
 }

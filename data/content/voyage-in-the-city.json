@@ -30,6 +30,10 @@
     {
       "titre": "#3 Berlin m'appelle",
       "date": "2021-06-20",
+      "noms": [
+        "Checkpoint Charlie",
+        "Mur de Berlin"
+      ],
       "audio": "https://audio.ausha.co/b2zeWFnArv2q.mp3?t=1651682912",
       "duree": 2183
     },
@@ -42,6 +46,9 @@
     {
       "titre": "#1 Marseille, mon Amour",
       "date": "2021-04-04",
+      "noms": [
+        "Vieux-Port de Marseille"
+      ],
       "audio": "https://audio.ausha.co/b3z0GFR0qw8d.mp3?t=1651671883",
       "duree": 1262
     },
@@ -73,5 +80,22 @@
         "texte": "je viens tout juste de découvrir et j'ai adoré l'épisode de Berlin. Le montage et la réalisation est top, le ton est super agréable et le contenu est très intéressant. Bravo"
       }
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "#3 Berlin m'appelle",
+      "d": "2021-06-20",
+      "n": [
+        "Checkpoint Charlie",
+        "Mur de Berlin"
+      ]
+    },
+    {
+      "t": "#1 Marseille, mon Amour",
+      "d": "2021-04-04",
+      "n": [
+        "Vieux-Port de Marseille"
+      ]
+    }
+  ]
 }

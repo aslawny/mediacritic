@@ -31,12 +31,20 @@
     {
       "titre": "Cap-Vert",
       "date": "2026-07-23",
+      "noms": [
+        "Café des Voyageurs"
+      ],
       "audio": "https://anchor.fm/s/101b13c38/podcast/play/123063025/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-20%2F61151de8-f428-82c8-ed50-169b8509e258.mp3",
       "duree": 1390
     },
     {
       "titre": "Rencontre : Les Rapa Nui",
       "date": "2026-05-28",
+      "noms": [
+        "Café des Voyageurs",
+        "Rapa Nui",
+        "Île de Pâques"
+      ],
       "audio": "https://anchor.fm/s/101b13c38/podcast/play/120657319/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-28%2F5511aa2d-f6fb-7500-9b34-bd2ae7b4e671.mp3",
       "duree": 250
     },
@@ -49,16 +57,133 @@
     {
       "titre": "Tanzanie",
       "date": "2026-05-05",
+      "noms": [
+        "Après le Maroc",
+        "Voyageuse Atalante"
+      ],
       "audio": "https://anchor.fm/s/101b13c38/podcast/play/119502897/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-5%2Fc2974010-e150-9d55-a5a2-853afd1540fc.mp3",
       "duree": 1508
     },
     {
       "titre": "Histoire : l'Ouzbékistan",
       "date": "2026-04-30",
+      "noms": [
+        "Café des Voyageurs"
+      ],
       "audio": "https://anchor.fm/s/101b13c38/podcast/play/119270019/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-3-30%2Fd06f0a47-2a6d-f1d7-9f5b-a66bbd5099b1.mp3",
       "duree": 325
     }
   ],
   "derniere_activite": "2026-07-23",
-  "frequence_jours": 7
+  "frequence_jours": 7,
+  "passages": [
+    {
+      "t": "Rencontre : Les Rapa Nui",
+      "d": "2026-05-28",
+      "n": [
+        "Rapa Nui",
+        "Île de Pâques"
+      ]
+    },
+    {
+      "t": "Tanzanie",
+      "d": "2026-05-05",
+      "n": [
+        "Après le Maroc",
+        "Voyageuse Atalante"
+      ]
+    },
+    {
+      "t": "Maroc",
+      "d": "2026-04-23",
+      "n": [
+        "Mohamed Zbair",
+        "Nasima Moujoud",
+        "Université Grenoble Alpes"
+      ]
+    },
+    {
+      "t": "Rencontre : Les Sherpas au Népal",
+      "d": "2026-04-17",
+      "n": [
+        "Toit du Monde"
+      ]
+    },
+    {
+      "t": "Histoire : Le Machu Picchu",
+      "d": "2026-04-09",
+      "n": [
+        "Machu Picchu"
+      ]
+    },
+    {
+      "t": "Histoire : Le Viêt Nam",
+      "d": "2026-03-12",
+      "n": [
+        "Viêt Nam",
+        "Asie du Sud-Est"
+      ]
+    },
+    {
+      "t": "Histoire : La Pura Vida au Costa Rica",
+      "d": "2026-02-26",
+      "n": [
+        "Pura Vida",
+        "Costa Rica"
+      ]
+    },
+    {
+      "t": "Histoire : Le Carnaval de Mindelo",
+      "d": "2026-02-05",
+      "n": [
+        "Carnaval de Mindelo"
+      ]
+    },
+    {
+      "t": "Conseil : Le système 3 couches",
+      "d": "2026-01-08",
+      "n": [
+        "Aujourd'hui Pénélope"
+      ]
+    },
+    {
+      "t": "Histoire : la Coca, la feuille sacrée des Andes",
+      "d": "2025-12-25",
+      "n": [
+        "Pablo Escobar",
+        "Evo Morales"
+      ]
+    },
+    {
+      "t": "Le Café des Voyageurs #4 – Le Trek en Terre Inconnue",
+      "d": "2025-07-09",
+      "n": [
+        "Terre Inconnue",
+        "Christophe Leservoisier"
+      ]
+    },
+    {
+      "t": "Le Café des Voyageurs #3 - L’Ouzbékistan",
+      "d": "2025-06-18",
+      "n": [
+        "Sophie Jovillard",
+        "Échappées Belles"
+      ]
+    },
+    {
+      "t": "Le Café des Voyageurs #2 - Le Viêt Nam",
+      "d": "2025-04-30",
+      "n": [
+        "Viêt Nam"
+      ]
+    },
+    {
+      "t": "Le Café des Voyageurs #1 - Le Népal",
+      "d": "2025-04-03",
+      "n": [
+        "Sonia Popoff",
+        "Mathis Dumas"
+      ]
+    }
+  ]
 }

@@ -30,12 +30,18 @@
     {
       "titre": "La Naissance d’un Bijou",
       "date": "2026-11-05",
+      "noms": [
+        "Laurence Deschamps"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/6abca9ebe1bd8d0f19ce42a4/e/6aeb9a70024b9dcc827f85fc/media.mp3",
       "duree": 1982
     },
     {
       "titre": "Le Diamant à l'état brut",
       "date": "2026-10-15",
+      "noms": [
+        "Elias Saghbini"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/6abca9ebe1bd8d0f19ce42a4/e/6ace8ff8eea51f2aa3a7963c/media.mp3",
       "duree": 2183
     },
@@ -53,5 +59,21 @@
     }
   ],
   "derniere_activite": "2026-11-05",
-  "frequence_jours": 14
+  "frequence_jours": 14,
+  "passages": [
+    {
+      "t": "La Naissance d’un Bijou",
+      "d": "2026-11-05",
+      "n": [
+        "Laurence Deschamps"
+      ]
+    },
+    {
+      "t": "Le Diamant à l'état brut",
+      "d": "2026-10-15",
+      "n": [
+        "Elias Saghbini"
+      ]
+    }
+  ]
 }

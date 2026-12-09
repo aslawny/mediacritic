@@ -30,36 +30,397 @@
   "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
-      "titre": "Anthropic casse tout, Gemini Néon est dingue, OpenAI floppe, Genie est bluffant",
-      "date": "2026-11-23",
-      "audio": "https://audio.ausha.co/bPAJD8CR4Q9E.mp3?t=1795444334",
-      "duree": 2362
+      "titre": "La mémoire de votre IA : RAG, second cerveau, qu'est-ce qui marche ?",
+      "date": "2026-12-08",
+      "audio": "https://audio.ausha.co/gdJO2CGmnvAd.mp3?t=1796736495",
+      "duree": 1905
     },
     {
-      "titre": "Jensen Huang tombe, Chatgpt et Anthropic se lachent",
-      "date": "2026-11-13",
-      "audio": "https://audio.ausha.co/AjmEdcZD1XPe.mp3?t=1794579660",
-      "duree": 2814
+      "titre": "Google fixe une DATE, même la NSA a peur de l'IA !",
+      "date": "2026-12-07",
+      "audio": "https://audio.ausha.co/gdJO2Clv2nZL.mp3?t=1796655632",
+      "duree": 2936
     },
     {
-      "titre": "Starship, Starlink, la Lune : un streamer spatial nous explique tout",
-      "date": "2026-11-12",
-      "audio": "https://audio.ausha.co/b3PzxnIVvre8.mp3?t=1794498904",
-      "duree": 4314
+      "titre": "Les Dots d'OpenAI sont là... et c'est loin d'être le plus dingue",
+      "date": "2026-12-04",
+      "audio": "https://audio.ausha.co/qrNO1CqPPYAk.mp3?t=1796396011",
+      "duree": 2721
     },
     {
-      "titre": "Fable 5.2 surpuissant, Carbon dans l'ombre, Jensen Huang dans le pétrin",
-      "date": "2026-11-11",
-      "audio": "https://audio.ausha.co/jeRO9T8GZW7n.mp3?t=1794407145",
-      "duree": 2482
+      "titre": "Surcotée ou vraie chance : Les coulisses de la French Tech",
+      "date": "2026-12-03",
+      "noms": [
+        "French Tech",
+        "Julie Huguet",
+        "Mission French Tech",
+        "French Tech Alpes"
+      ],
+      "audio": "https://audio.ausha.co/M3EVPUZpvOnJ.mp3?t=1796304946",
+      "duree": 4057
     },
     {
-      "titre": "L'IA nous rend plus intelligents ou plus crétins ?",
-      "date": "2026-11-10",
-      "audio": "https://audio.ausha.co/rw1ADF39kpLY.mp3?t=1794317627",
-      "duree": 1470
+      "titre": "Ca y est, l'IA se met en Pause ! Le moment est fou",
+      "date": "2026-12-02",
+      "noms": [
+        "Dario Amodei",
+        "Nuance Labs"
+      ],
+      "audio": "https://audio.ausha.co/jeRO9TQ522OY.mp3?t=1796221553",
+      "duree": 2392
     }
   ],
-  "derniere_activite": "2026-11-23",
-  "frequence_jours": 1
+  "derniere_activite": "2026-12-08",
+  "frequence_jours": 1,
+  "passages": [
+    {
+      "t": "Surcotée ou vraie chance : Les coulisses de la French Tech",
+      "d": "2026-12-03",
+      "n": [
+        "French Tech",
+        "Julie Huguet",
+        "Mission French Tech",
+        "French Tech Alpes"
+      ]
+    },
+    {
+      "t": "Ca y est, l'IA se met en Pause ! Le moment est fou",
+      "d": "2026-12-02",
+      "n": [
+        "Dario Amodei",
+        "Nuance Labs"
+      ]
+    },
+    {
+      "t": "Comprendre les Orchestrateurs IA : qui décide quelle IA travaille pour vous ?",
+      "d": "2026-12-01",
+      "n": [
+        "Claude Code",
+        "Hermes Agent"
+      ]
+    },
+    {
+      "t": "Le remplacement par l'IA est-il encore un choix ?",
+      "d": "2026-11-30",
+      "n": [
+        "Geoffrey Hinton"
+      ]
+    },
+    {
+      "t": "On arrive déjà à la fin du game de l'IA ! Qui gagne ?",
+      "d": "2026-11-27",
+      "n": [
+        "Selon Axios"
+      ]
+    },
+    {
+      "t": "Robots et IA : ce qu'ils savent vraiment faire, vu du fond des mers",
+      "d": "2026-11-26",
+      "n": [
+        "Claire Dune",
+        "Université de Rennes",
+        "Université de Toulon",
+        "Université Laval"
+      ]
+    },
+    {
+      "t": "Jensen is back, la Super-Intelligence aussi ! L'actu IA est dingue",
+      "d": "2026-11-25",
+      "n": [
+        "Jensen Huang",
+        "Silicon Valley",
+        "Donald Trump",
+        "Claude Ship",
+        "Thinking Machines"
+      ]
+    },
+    {
+      "t": "IA : Comprendre la puissance du Harnais",
+      "d": "2026-11-24",
+      "n": [
+        "Claude Code",
+        "Claude Cowork"
+      ]
+    },
+    {
+      "t": "Anthropic casse tout, Gemini Néon est dingue, OpenAI floppe, Genie est bluffant",
+      "d": "2026-11-23",
+      "n": [
+        "Gemini Néon",
+        "Claude Code",
+        "Project Genie"
+      ]
+    },
+    {
+      "t": "Jensen Huang tombe, Chatgpt et Anthropic se lachent",
+      "d": "2026-11-13",
+      "n": [
+        "Jensen Huang",
+        "Colette Kress"
+      ]
+    },
+    {
+      "t": "Starship, Starlink, la Lune : un streamer spatial nous explique tout",
+      "d": "2026-11-12",
+      "n": [
+        "Elon Musk"
+      ]
+    },
+    {
+      "t": "Fable 5.2 surpuissant, Carbon dans l'ombre, Jensen Huang dans le pétrin",
+      "d": "2026-11-11",
+      "n": [
+        "Jensen Huang",
+        "Claude Fable",
+        "L’affaire Jensen Huang",
+        "Appel de Paris"
+      ]
+    },
+    {
+      "t": "L'IA nous rend plus intelligents ou plus crétins ?",
+      "d": "2026-11-10",
+      "n": [
+        "Cédric Villani"
+      ]
+    },
+    {
+      "t": "GPT-6 Cyber attaque, nouvelle IA vidéo, agent autonome et robots",
+      "d": "2026-11-09",
+      "n": [
+        "Gemini Omni",
+        "Perplexity Teammates"
+      ]
+    },
+    {
+      "t": "Images 2.6, Musk perd le Texas, IA en physique, et robot géant",
+      "d": "2026-11-06",
+      "n": [
+        "Elon Musk"
+      ]
+    },
+    {
+      "t": "Si l'IA devient récursive, c'est la fin du game ?!",
+      "d": "2026-11-04",
+      "n": [
+        "Claude Code",
+        "Agility Robotics",
+        "Andrej Karpathy",
+        "Hacker News"
+      ]
+    },
+    {
+      "t": "Gemini 4, Genie 4, Mistral 4, et la bulle de l'IA éclate en Chine. Comme par hasard...",
+      "d": "2026-10-30",
+      "n": [
+        "Mistral Large"
+      ]
+    },
+    {
+      "t": "Musique et IA : que restera-t-il aux artistes ? Avec Céline Magnano",
+      "d": "2026-10-29",
+      "n": [
+        "Céline Magnano",
+        "Renaud Dékode",
+        "Universal Music"
+      ]
+    },
+    {
+      "t": "Claude Duet, panique PHP, Voxtral, Deepseek, Robots : on vit dans Black Mirror ?",
+      "d": "2026-10-23",
+      "n": [
+        "Claude Duet",
+        "Black Mirror"
+      ]
+    },
+    {
+      "t": "Starlink, IA de guerre, Nvidia en France, chatbot et robots : la totale",
+      "d": "2026-10-16",
+      "n": [
+        "Elon Musk"
+      ]
+    },
+    {
+      "t": "Un monde sans Google est-il possible ? Le patron de l'IGN répond",
+      "d": "2026-10-15",
+      "n": [
+        "Renaud Dékode",
+        "Sébastien Soriano",
+        "Google Maps",
+        "French Tech",
+        "Street View"
+      ]
+    },
+    {
+      "t": "Meta Wonder, Frigos piratés et Bots russes cramés, coup de chaud sur l'IA !",
+      "d": "2026-10-14",
+      "n": [
+        "Meta Wonder",
+        "Muse Wonder",
+        "Muse Wonder Full",
+        "Active Memory",
+        "Active Focus"
+      ]
+    },
+    {
+      "t": "Un dev qui fait trembler Adobe, Gemini 4 et une usine d'armes Skynet",
+      "d": "2026-10-12",
+      "n": [
+        "Brandon Thomas",
+        "Elon Musk"
+      ]
+    },
+    {
+      "t": "L'IA qui lit vos émotions, la fausse bonne idée ? Débat avec une philosophe de l'IA",
+      "d": "2026-10-08",
+      "n": [
+        "Alexandra Prégent",
+        "Université Laval",
+        "Université de Leiden",
+        "Alexeï Grinbaum"
+      ]
+    },
+    {
+      "t": "Grok guide Trump et c'est pas le pire : les États-Unis deviennent fous avec l'IA !",
+      "d": "2026-10-05",
+      "n": [
+        "Donald Trump",
+        "Elon Musk",
+        "Palmer Luckey",
+        "Newt Gingrich",
+        "Meta Muse"
+      ]
+    },
+    {
+      "t": "Avec Argon, Google is back ! Mistral aussi... et Schwarzy aussi !",
+      "d": "2026-10-02",
+      "n": [
+        "Donald Trump",
+        "Maison Blanche"
+      ]
+    },
+    {
+      "t": "Faut-il laisser l'IA décider à notre place ? Un ex-McKinsey répond",
+      "d": "2026-10-01",
+      "n": [
+        "Éric Hazan",
+        "Senior Partner",
+        "Ardabelle Capital",
+        "Olivier Sibony"
+      ]
+    },
+    {
+      "t": "Les annonces d'OpenAI (dont Dots !) et celles d'Anthropic : ça chauffe !",
+      "d": "2026-09-30",
+      "n": [
+        "World Labs",
+        "Fei-Fei Li"
+      ]
+    },
+    {
+      "t": "Débat IA de la présidentielle : Pourquoi ils sont tous aux fraises ?",
+      "d": "2026-09-29",
+      "n": [
+        "Vélodrome de Marseille"
+      ]
+    },
+    {
+      "t": "MS Copilot enfin, ChatGPT débloque et l'école IA à 2h par jour",
+      "d": "2026-09-28",
+      "n": [
+        "Fidji Simo",
+        "Alpha School"
+      ]
+    },
+    {
+      "t": "Faut-il freiner l'IA pour sauver le climat ? Le Shift Project répond",
+      "d": "2026-09-26",
+      "n": [
+        "Shift Project",
+        "Pauline Denis",
+        "Sciences Po"
+      ]
+    },
+    {
+      "t": "L'IA de Trump, le bidule de Zuck, la voix de Google et les robots de l'Europe",
+      "d": "2026-09-25",
+      "n": [
+        "Donald Trump",
+        "Volodymyr Zelensky",
+        "Black Forest Labs"
+      ]
+    },
+    {
+      "t": "Opus 5.5, GPT 6 Sol, Mimo 2.6, ça c'est du ralentissement !",
+      "d": "2026-09-23",
+      "n": [
+        "Claude Opus",
+        "Claude Fable"
+      ]
+    },
+    {
+      "t": "OpenAI hacké par Claude, nouvelle IA Jev, Kids Act et Labo secret.",
+      "d": "2026-09-21",
+      "n": [
+        "Kids Act",
+        "Claude Opus"
+      ]
+    },
+    {
+      "t": "L'IA est en train de tout résoudre ! 5 dingueries au parfum d'AGI",
+      "d": "2026-09-18",
+      "n": [
+        "Clay Mathematics Institute",
+        "World Labs"
+      ]
+    },
+    {
+      "t": "Les profs corrigent les copies avec l'IA !",
+      "d": "2026-09-17",
+      "n": [
+        "Jonathan Banon"
+      ]
+    },
+    {
+      "t": "L'IA US explose de l'intérieur, la Chine a le sourire du vainqueur",
+      "d": "2026-09-16",
+      "n": [
+        "Glass Imaging",
+        "Golden Dome"
+      ]
+    },
+    {
+      "t": "C'est LE moment de bascule mondiale de l'IA !",
+      "d": "2026-09-14",
+      "n": [
+        "Dario Amodei",
+        "Sam Altman",
+        "Elon Musk",
+        "Demis Hassabis",
+        "Aux États-Unis"
+      ]
+    },
+    {
+      "t": "L'IA joue avec nos vies et Apple, Meta et Google deviennent dingues",
+      "d": "2026-09-11",
+      "n": [
+        "Jacob Coxon",
+        "Apple Watch"
+      ]
+    },
+    {
+      "t": "Le SEO est mort",
+      "d": "2026-09-10",
+      "n": [
+        "Aux États-Unis",
+        "Generative Engine Optimization"
+      ]
+    },
+    {
+      "t": "Mistral lève 3 milliards et la souveraineté se dispute partout",
+      "d": "2026-09-09",
+      "n": [
+        "Duane Arnold"
+      ]
+    }
+  ]
 }

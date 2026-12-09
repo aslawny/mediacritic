@@ -28,36 +28,473 @@
   "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
+      "titre": "Tech Sama Show #374 : GTA VI bientot sur PC? Jensen de Retour",
+      "date": "2026-11-24",
+      "noms": [
+        "Jensen Huang",
+        "Moore Threads"
+      ],
+      "audio": "https://anchor.fm/s/10b82e7d4/podcast/play/129988198/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-24%2F437468595-44100-2-86265582bad8b.mp3",
+      "duree": 2563
+    },
+    {
       "titre": "Tech Sama Show #373 : Scandal Nvidia et Pénurie Organisée",
       "date": "2026-11-17",
+      "noms": [
+        "Vidéo Sponsorisée",
+        "Scandal Nvidia",
+        "Jensen Huang",
+        "Xbox Series",
+        "Steam Deck",
+        "Task Manager"
+      ],
       "audio": "https://anchor.fm/s/10b82e7d4/podcast/play/129630085/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-17%2F436983367-44100-2-7effd4cad88d98.mp3",
       "duree": 3403
     },
     {
       "titre": "Tech Sama Show #372 : Discord Enfin Optimisé? Windows 11 Plus Rapide",
       "date": "2026-11-09",
+      "noms": [
+        "Vidéo Sponsorisée",
+        "Epic Games Store",
+        "L'app Xbox",
+        "App Nvidia"
+      ],
       "audio": "https://anchor.fm/s/10b82e7d4/podcast/play/129070506/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-8%2F436245206-44100-2-b7a1ca4f459498.mp3",
       "duree": 1987
     },
     {
       "titre": "Tech Sama Show #371 : Bulle de l'IA va Eclater ?",
       "date": "2026-11-02",
+      "noms": [
+        "Tandem Oled",
+        "Vidéo Sponsorisée",
+        "Mac Studio",
+        "Jeux Switch",
+        "Nova Lake",
+        "Benchmarks Zen",
+        "Sam Altman"
+      ],
       "audio": "https://anchor.fm/s/10b82e7d4/podcast/play/128623378/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-2%2F435674957-44100-2-9f8e2386896ca.mp3",
       "duree": 3638
     },
     {
       "titre": "Tech Sama Show #370 : Internet en PLS, FSR 4 sur RX 6000 et Tests RTX Sparks",
       "date": "2026-10-25",
+      "noms": [
+        "Vidéo Sponsorisée",
+        "Xbox Project Helix",
+        "Xbox Series",
+        "Gran Turismo",
+        "Xbox Labs",
+        "Ray Reconstruction",
+        "Frame Generation"
+      ],
       "audio": "https://anchor.fm/s/10b82e7d4/podcast/play/128054635/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-25%2F434951849-44100-2-e1b46d4b8a63d.mp3",
       "duree": 2479
-    },
-    {
-      "titre": "Tech Sama Show #369 : RIP la RTX 5090? GTA 6 PC début 2027?",
-      "date": "2026-10-14",
-      "audio": "https://anchor.fm/s/10b82e7d4/podcast/play/127469143/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-14%2F434162106-44100-2-471d3015d5545.mp3",
-      "duree": 2387
     }
   ],
-  "derniere_activite": "2026-11-17",
-  "frequence_jours": 9
+  "derniere_activite": "2026-11-24",
+  "frequence_jours": 8,
+  "passages": [
+    {
+      "t": "Tech Sama Show #374 : GTA VI bientot sur PC? Jensen de Retour",
+      "d": "2026-11-24",
+      "n": [
+        "Jensen de Retour",
+        "Jensen Huang",
+        "Moore Threads"
+      ]
+    },
+    {
+      "t": "Tech Sama Show #373 : Scandal Nvidia et Pénurie Organisée",
+      "d": "2026-11-17",
+      "n": [
+        "Scandal Nvidia",
+        "Pénurie Organisée",
+        "Jensen Huang",
+        "Xbox Series",
+        "Steam Deck"
+      ]
+    },
+    {
+      "t": "Tech Sama Show #372 : Discord Enfin Optimisé? Windows 11 Plus Rapide",
+      "d": "2026-11-09",
+      "n": [
+        "Discord Enfin Optimisé",
+        "Epic Games Store",
+        "L'app Xbox",
+        "App Nvidia"
+      ]
+    },
+    {
+      "t": "Tech Sama Show #371 : Bulle de l'IA va Eclater ?",
+      "d": "2026-11-02",
+      "n": [
+        "Tandem Oled",
+        "Mac Studio",
+        "Jeux Switch",
+        "Nova Lake",
+        "Benchmarks Zen"
+      ]
+    },
+    {
+      "t": "Tech Sama Show #370 : Internet en PLS, FSR 4 sur RX 6000 et Tests RTX Sparks",
+      "d": "2026-10-25",
+      "n": [
+        "Xbox Project Helix",
+        "Xbox Series",
+        "Gran Turismo",
+        "Xbox Labs",
+        "Ray Reconstruction"
+      ]
+    },
+    {
+      "t": "Tech Sama Show #369 : RIP la RTX 5090? GTA 6 PC début 2027?",
+      "d": "2026-10-14",
+      "n": [
+        "Droid Deck",
+        "Steam Big Picture"
+      ]
+    },
+    {
+      "t": "Tech Sama Show #368 : Intel 4970K BFC, AMD Z3",
+      "d": "2026-10-06",
+      "n": [
+        "Marvel's Wolverine",
+        "Borderless Gaming",
+        "Intel Core Ultra",
+        "Elite Gen"
+      ]
+    },
+    {
+      "t": "Tech Sama Show #367 : Windows va Ralentir votre PC? Sony continue leurs Bêtises",
+      "d": "2026-09-21",
+      "n": [
+        "Google Book",
+        "Steam Deck",
+        "Steam Frame de Valve",
+        "Hideo Kojima",
+        "Predator Atlas"
+      ]
+    },
+    {
+      "t": "Tech Sama Show #366 : DLSS 5 Partout? Iphone Duo",
+      "d": "2026-09-12",
+      "n": [
+        "Iphone Duo",
+        "Découvrez le Tryx Halo",
+        "Pro Max",
+        "Apple Watch Series",
+        "Apple Intelligence"
+      ]
+    },
+    {
+      "t": "Tech Sama Show #365 : DLSS 5 Leaké, Apple M6, Windows 26 H2",
+      "d": "2026-09-01",
+      "n": [
+        "Nexode Air Chargeur",
+        "Air Batterie Externe Magnétique"
+      ]
+    },
+    {
+      "t": "Tech Sama Show #364 : Epic sur Linux?! Leaks GTA 6 et Ban Réseaux",
+      "d": "2026-08-24",
+      "n": [
+        "Ban Réseaux",
+        "Ecran Oled",
+        "Framework Laptop"
+      ]
+    },
+    {
+      "t": "Tech Sama Show #363 : Sony Répond, Leak RTX Spark et Ram Chinoise",
+      "d": "2026-08-12",
+      "n": [
+        "Sony Répond",
+        "Ram Chinoise",
+        "Game Pass"
+      ]
+    },
+    {
+      "t": "Tech Sama Show #362 : Enfin un GPU Abordable? Apple Upgrade",
+      "d": "2026-07-30",
+      "n": [
+        "Apple Upgrade",
+        "Macbook Neo",
+        "Jeux Xbox",
+        "Minecraft Java"
+      ]
+    },
+    {
+      "t": "Tech Sama Show #361 : Fin des Disques? Zen 6 Arrive",
+      "d": "2026-07-15",
+      "n": [
+        "Fin des Disques",
+        "Fin du Playstation"
+      ]
+    },
+    {
+      "t": "Tech Sama Show #360 : Windows 10 prolongé à 2027, Steam Machine à 1039€",
+      "d": "2026-06-30",
+      "n": [
+        "Steam Machine",
+        "Nova Lake",
+        "L'app Nvidia",
+        "Ordis Asus"
+      ]
+    },
+    {
+      "t": "Tech_Sama Show #359 : AIO Noctua, GTA VI, RIP GoPro?",
+      "d": "2026-06-19",
+      "n": [
+        "Mac Ultra",
+        "Macbook Neo"
+      ]
+    },
+    {
+      "t": "Tech_Sama Show #358 : RTX Spark, Intel G3 Extreme Testé, Computex 2026",
+      "d": "2026-06-09",
+      "n": [
+        "Extreme Testé"
+      ]
+    },
+    {
+      "t": "Tech_Sama Show #357 : Google Book, RX 9050 et FSR 4.1 sur RX 7000",
+      "d": "2026-05-19",
+      "n": [
+        "Google Book"
+      ]
+    },
+    {
+      "t": "Tech_Sama Show #356 : Fin GPU Intel?! Chrome Pollue votre SSD !",
+      "d": "2026-05-10",
+      "n": [
+        "Chrome Pollue"
+      ]
+    },
+    {
+      "t": "Tech_Sama Show #355 : Windows K2 , DRM PS5 ?! GPU Chinois",
+      "d": "2026-05-02",
+      "n": [
+        "Icue Link"
+      ]
+    },
+    {
+      "t": "Tech_Sama Show #354 : Batterie Remplaçable, Ram en 12Go x2, Framework 13 Pro",
+      "d": "2026-04-23",
+      "n": [
+        "Batterie Remplaçable",
+        "Icue Link",
+        "Baisse Prix",
+        "Loi Européenne",
+        "Framework Laptop"
+      ]
+    },
+    {
+      "t": "Tech_Sama Show #353 : RIP Denuvo et Metaverse? Tests Snapdragon X2",
+      "d": "2026-04-14",
+      "n": [
+        "Tests Snapdragon"
+      ]
+    },
+    {
+      "t": "Tech_Sama Show #352 : Fin Sora, Fin Compte Microsoft?! Ultra 200 Plus Testé !",
+      "d": "2026-03-28",
+      "n": [
+        "Fin Sora",
+        "Fin Compte Microsoft",
+        "Découvrez la Gigabyte Gaming",
+        "Go de Ram",
+        "Core Ultra"
+      ]
+    },
+    {
+      "t": "Tech_Sama Show #351 : DLSS 5, Copilot Xbox et Ultra 200 Plus",
+      "d": "2026-03-17",
+      "n": [
+        "Copilot Xbox",
+        "Core Ultra"
+      ]
+    },
+    {
+      "t": "Tech_Sama Show #350 : Wndows 12? Macbook NEO, RTX 5050 9Go",
+      "d": "2026-03-09",
+      "n": [
+        "Macbook Pro",
+        "Pilotes Nvidia"
+      ]
+    },
+    {
+      "t": "Tech_Sama Show #349 : Prix Ram en Baisse?! Macbook à 599$",
+      "d": "2026-02-24",
+      "n": [
+        "Prix Ram"
+      ]
+    },
+    {
+      "t": "Tech_Sama Show #348 : Vérification Age Discord, PS6 en 2029?!",
+      "d": "2026-02-17",
+      "n": [
+        "Vérification Age Discord"
+      ]
+    },
+    {
+      "t": "Tech_Sama Show #347 : Steam Machine Retardé? RTX 6000 en 2028?!",
+      "d": "2026-02-08",
+      "n": [
+        "Steam Machine Retardé",
+        "Google Genie"
+      ]
+    },
+    {
+      "t": "Tech_Sama Show #346 : Le Retour d'Intel?! ChatGPT avec pub, Tiktok Racheté",
+      "d": "2026-02-01",
+      "n": [
+        "Tiktok Racheté",
+        "Arc Pro",
+        "Intel Nova"
+      ]
+    },
+    {
+      "t": "Tech_Sama Show #344 : RAM Asus?! -40% de GPU Nvidia, Ban DJI",
+      "d": "2025-12-29",
+      "n": [
+        "Description Découvrez la Seasonic Prime",
+        "Ecran Portable"
+      ]
+    },
+    {
+      "t": "Tech_Sama Show #343 : RIP Crucial, Fini le Cast Netflix et Leak CES",
+      "d": "2025-12-11",
+      "n": [
+        "Fini le Cast Netflix",
+        "Description Découvrez la Seasonic Prime",
+        "Moore Threads",
+        "Discord Publique",
+        "Production Music"
+      ]
+    },
+    {
+      "t": "Tech_Sama Show #342 : Ryzen 9850X3D Confirmé, DDR5 Continue son Augmentation",
+      "d": "2025-12-01",
+      "n": [
+        "Potable Gaming",
+        "Xbox Ally"
+      ]
+    },
+    {
+      "t": "Tech Sama Show #341 : Bientôt des GPU Plus Chères? RX 9060 Testé, Future Processeurs",
+      "d": "2025-11-24",
+      "n": [
+        "Future Processeurs",
+        "Portable Gaming",
+        "Bug Windows"
+      ]
+    },
+    {
+      "t": "Tech Sama Show #340 : DDR5 explose en Prix, RTX 50 Super Retardé?",
+      "d": "2025-11-18",
+      "n": [
+        "Super Retardé",
+        "Portable Gaming",
+        "Cooler Master",
+        "Discord Publiqu"
+      ]
+    },
+    {
+      "t": "Tech Sama Show #339 : RX 6000 Obsolètes?! Radeon Pro 9700 et La Fin de Chat Control?",
+      "d": "2025-11-01",
+      "n": [
+        "Radeon Pro",
+        "Fin de Chat Control",
+        "Chat Control"
+      ]
+    },
+    {
+      "t": "Tech Sama Show #338 : RIP Windows 10, Apple M5 et Intel Panther Lake !",
+      "d": "2025-10-22",
+      "n": [
+        "Intel Panther Lake",
+        "Dell Pro Max"
+      ]
+    },
+    {
+      "t": "Tech Sama Show #337 : 3 Ans de Laptop Asus Buggé?! Snapdragon X2 Elite",
+      "d": "2025-10-08",
+      "n": [
+        "Ans de Laptop Asus Buggé",
+        "Laptop Asus",
+        "Xbox Ally"
+      ]
+    },
+    {
+      "t": "Tech Sama Show #336 : SOC Nvidia et Intel, Iphone 17 Rayé et RX 7700?!",
+      "d": "2025-09-23",
+      "n": [
+        "Doc de Ventes"
+      ]
+    },
+    {
+      "t": "Tech Sama Show #335 : Iphone 17 Air, Pro ! Victoire pour Google",
+      "d": "2025-09-10",
+      "n": [
+        "Batterie Externe",
+        "Câble Rétractable",
+        "Iphone Air"
+      ]
+    },
+    {
+      "t": "Tech Sama Show #334 : Framework Laptop 16 a Jour, RTX 50 en Baisse, Pixel 10",
+      "d": "2025-08-30",
+      "n": [
+        "Framework Laptop",
+        "Google Pixel"
+      ]
+    },
+    {
+      "t": "Tech Sama Show #333 : RX 9060, Intel va Mal ! PCIE 8.0",
+      "d": "2025-08-12",
+      "n": [
+        "Google Genis",
+        "Radeon Pro",
+        "Framework Desktop"
+      ]
+    },
+    {
+      "t": "Tech Sama Show #332 : Intel Ultra X3D ?! GPU Chinois, Nvidia N1X en 2026",
+      "d": "2025-07-29",
+      "n": [
+        "Intel Ultra",
+        "Doc de Ventes",
+        "Sandisk Ultra",
+        "Core Ultra"
+      ]
+    },
+    {
+      "t": "Tech Sama Show #331 : LPDDR6, Stop Killing Games, la Fin des GTX?",
+      "d": "2025-07-20",
+      "n": [
+        "Stop Killing Games"
+      ]
+    },
+    {
+      "t": "Tech Sama Show #330 : RTX 50 Super? RIP DDR4, HDMI 2.2",
+      "d": "2025-07-02",
+      "n": [
+        "Project Indigo",
+        "L'app Xbox",
+        "Core Ultra"
+      ]
+    },
+    {
+      "t": "Tech Sama Show #329 : Xbox Portable, RX 9060 XT en Stock? Apple Liquid Glass",
+      "d": "2025-06-12",
+      "n": [
+        "Xbox Portable",
+        "Apple Liquid Glass",
+        "Apple Liquid",
+        "Microsoft Store"
+      ]
+    }
+  ]
 }

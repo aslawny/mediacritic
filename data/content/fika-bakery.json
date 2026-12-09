@@ -30,36 +30,387 @@
   "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
+      "titre": "Antonin Racinet : viennoiserie et plaisir du métier chez PleinCœur",
+      "date": "2026-12-02",
+      "noms": [
+        "Fika Bakery",
+        "Antonin Racinet",
+        "Maxime Frédéric",
+        "Meilleur Jeune Boulanger de France",
+        "Damien Dedun",
+        "Cheval Blanc"
+      ],
+      "audio": "https://audio.ausha.co/pZw0PTGv6XX7.mp3?t=1796116057",
+      "duree": 3423
+    },
+    {
+      "titre": "Iñaki Tissier : formateur viennoiserie, du geste à la gestion",
+      "date": "2026-11-25",
+      "noms": [
+        "Fika Bakery"
+      ],
+      "audio": "https://audio.ausha.co/wN70PCPG711z.mp3?t=1795595671",
+      "duree": 3866
+    },
+    {
       "titre": "Eric Ortuño : viennoiserie créative, panettone et transmission à Barcelone",
       "date": "2026-11-18",
+      "noms": [
+        "Fika Bakery"
+      ],
       "audio": "https://audio.ausha.co/6wGrMUPdm3NK.mp3?t=1794909619",
       "duree": 3182
     },
     {
       "titre": "Matthieu Atzenhoffer : Morreig le meilleur croissant d’Espagne - Barcelone",
       "date": "2026-11-11",
+      "noms": [
+        "Fika Bakery",
+        "Matthieu Atzenhoffer",
+        "Meilleur Ouvrier de France",
+        "Matt Valette",
+        "Thomas Subrin"
+      ],
       "audio": "https://audio.ausha.co/LjYnGCg8123m.mp3?t=1794319273",
       "duree": 3325
     },
     {
       "titre": "Clément Higgins : la viennoiserie rustique, simple et nomade",
       "date": "2026-11-04",
+      "noms": [
+        "Clément Higgins",
+        "Bricoleurs de Douceurs"
+      ],
       "audio": "https://audio.ausha.co/kgdkvuEwd9mp.mp3?t=1793639336",
       "duree": 3456
-    },
-    {
-      "titre": "Mickaël Martinez & Nathanaël Bonneville : les coulisses de L'Art de la Viennoiserie",
-      "date": "2026-10-28",
-      "audio": "https://audio.ausha.co/zrzYPCKDV3mm.mp3?t=1793110791",
-      "duree": 1936
-    },
-    {
-      "titre": "Nathanaël Bonneville : l'excellence au quotidien chez Mickaël Martinez, l'Art de la Viennoiserie",
-      "date": "2026-10-21",
-      "audio": "https://audio.ausha.co/ggedPuq6x7Q6.mp3?t=1792509453",
-      "duree": 3192
     }
   ],
-  "derniere_activite": "2026-11-18",
-  "frequence_jours": 7
+  "derniere_activite": "2026-12-02",
+  "frequence_jours": 7,
+  "passages": [
+    {
+      "t": "Antonin Racinet : viennoiserie et plaisir du métier chez PleinCœur",
+      "d": "2026-12-02",
+      "n": [
+        "Antonin Racinet",
+        "Maxime Frédéric",
+        "Meilleur Jeune Boulanger de France",
+        "Damien Dedun",
+        "Cheval Blanc"
+      ]
+    },
+    {
+      "t": "Matthieu Atzenhoffer : Morreig le meilleur croissant d’Espagne - Barcelone",
+      "d": "2026-11-11",
+      "n": [
+        "Matthieu Atzenhoffer",
+        "Meilleur Ouvrier de France",
+        "Matt Valette",
+        "Thomas Subrin"
+      ]
+    },
+    {
+      "t": "Clément Higgins : la viennoiserie rustique, simple et nomade",
+      "d": "2026-11-04",
+      "n": [
+        "Clément Higgins",
+        "Bricoleurs de Douceurs"
+      ]
+    },
+    {
+      "t": "Mickaël Martinez & Nathanaël Bonneville : les coulisses de L'Art de la Viennoiserie",
+      "d": "2026-10-28",
+      "n": [
+        "Mickaël Martinez",
+        "Nathanaël Bonneville",
+        "Pointe Rouge"
+      ]
+    },
+    {
+      "t": "Nathanaël Bonneville : l'excellence au quotidien chez Mickaël Martinez, l'Art de la Viennoiserie",
+      "d": "2026-10-21",
+      "n": [
+        "Nathanaël Bonneville",
+        "Mickaël Martinez",
+        "Pointe Rouge",
+        "Christophe Louie"
+      ]
+    },
+    {
+      "t": "Thomas Subrin : l'art de s'adapter, de Monaco à Séoul",
+      "d": "2026-10-14",
+      "n": [
+        "Thomas Subrin",
+        "Meilleur Ouvrier de France",
+        "Société des Bains de Mer",
+        "Corée du Sud",
+        "Coupe de France"
+      ]
+    },
+    {
+      "t": "Fabien Menudier : créer, surprendre et rationaliser.",
+      "d": "2026-09-30",
+      "n": [
+        "Fabien Menudier",
+        "Maison Pic"
+      ]
+    },
+    {
+      "t": "Joël Schwalbach : Passion panettone et transmission",
+      "d": "2026-09-09",
+      "n": [
+        "Joël Schwalbach",
+        "Jérôme Schwalbach"
+      ]
+    },
+    {
+      "t": "Jérôme Schwalbach : Faire mieux, pas plus",
+      "d": "2026-09-02",
+      "n": [
+        "Jérôme Schwalbach",
+        "Meilleur Ouvrier de France",
+        "Mine de Pain"
+      ]
+    },
+    {
+      "t": "Peyo Nobre : Le snacking, jusqu’où ?",
+      "d": "2026-08-26",
+      "n": [
+        "Peyo Nobre"
+      ]
+    },
+    {
+      "t": "Mathieu Zimmermann : Réinventer le point de vente",
+      "d": "2026-08-19",
+      "n": [
+        "Mathieu Zimmermann"
+      ]
+    },
+    {
+      "t": "Rémy Grandjean : Tester, adapter, recommencer",
+      "d": "2026-08-09",
+      "n": [
+        "Rémy Grandjean",
+        "Meilleure Boulangerie de France"
+      ]
+    },
+    {
+      "t": "Nicolas Petit : Les défis du boulanger tourier",
+      "d": "2026-08-05",
+      "n": [
+        "Nicolas Petit",
+        "Art du Blé",
+        "Coupe de France du Pain",
+        "Coupe de France"
+      ]
+    },
+    {
+      "t": "Sébastien Zozaya, réinventer la charcuterie",
+      "d": "2026-07-29",
+      "n": [
+        "Sébastien Zozaya",
+        "Meilleur Ouvrier de France Charcutier"
+      ]
+    },
+    {
+      "t": "Sébastien Zozaya, de la charcuterie au MOF",
+      "d": "2026-07-22",
+      "n": [
+        "Sébastien Zozaya",
+        "Meilleur Ouvrier de France",
+        "Pays Basque"
+      ]
+    },
+    {
+      "t": "Maxence Lelait : la viennoiserie signature, entre technique, voyage et goût",
+      "d": "2026-07-09",
+      "n": [
+        "Maxence Lelait"
+      ]
+    },
+    {
+      "t": "Maxence Lelait : un tourier pas comme les autres",
+      "d": "2026-07-01",
+      "n": [
+        "Maxence Lelait",
+        "Amour le Burger"
+      ]
+    },
+    {
+      "t": "Agence imprononçable, 100%food : démystifier l’agence de com’, créer du sur‑mesure et une communication au ser",
+      "d": "2026-06-25",
+      "n": [
+        "Catherine Mattéi",
+        "Guillaume Czerw"
+      ]
+    },
+    {
+      "t": "Guillaume Czerw, photographe et réalisateur culinaire",
+      "d": "2026-06-18",
+      "n": [
+        "Guillaume Czerw"
+      ]
+    },
+    {
+      "t": "Quentin Billeau, Alvéole, concept viennoiserie à Nantes",
+      "d": "2026-06-04",
+      "n": [
+        "Quentin Billeau",
+        "Nicolas Noël"
+      ]
+    },
+    {
+      "t": "Alvéole, Nantes : le concept store viennoiserie de Quentin Billeau et Nicolas Noël",
+      "d": "2026-05-22",
+      "n": [
+        "Quentin Billeau",
+        "Nicolas Noël"
+      ]
+    },
+    {
+      "t": "Corentin Molina, 25 ans, chef boulanger du Bristol, passion, travail et compétition !",
+      "d": "2026-05-05",
+      "n": [
+        "Corentin Molina",
+        "Bakery Club",
+        "Équipe de France",
+        "Vice-champion de France",
+        "Prix Valrhona"
+      ]
+    },
+    {
+      "t": "Géraldine Porcher : de l’artisan au chef d’entreprise, apprendre à vendre en boulangerie.",
+      "d": "2026-04-16",
+      "n": [
+        "Géraldine Porcher",
+        "Mets Conseils"
+      ]
+    },
+    {
+      "t": "Damien Dedun, boulanger-tourier, champion de France de boulangerie 2017, double champion d'Europe 2017 et 2019",
+      "d": "2026-04-02",
+      "n": [
+        "Damien Dedun",
+        "Coupe de France"
+      ]
+    },
+    {
+      "t": "Simon Buguet : pâtissier, tourier et Normand assumé",
+      "d": "2026-03-26",
+      "n": [
+        "Simon Buguet",
+        "Valrhona Sélection",
+        "Maison du Chocolat",
+        "Alban Guilmet",
+        "Bakery Club"
+      ]
+    },
+    {
+      "t": "Du labo à la vitrine, l'offre de Sébastien Curtalin, \"Pas de fraise en hiver\"",
+      "d": "2026-03-09",
+      "n": [
+        "Sébastien Curtalin",
+        "Jean Jaurès"
+      ]
+    },
+    {
+      "t": "De pianiste professionnel à artisan boulanger-pâtissier - Sébastien Curtalin, “Pas de fraise en hiver”",
+      "d": "2026-03-09",
+      "n": [
+        "Sébastien Curtalin",
+        "Opéra de Lyon",
+        "École Gourmet",
+        "Jean Jaurès"
+      ]
+    },
+    {
+      "t": "En direct de Sirha Bake & Snack, immersion sur le stand Valrhona Sélection",
+      "d": "2026-02-13",
+      "n": [
+        "Sirha Bake",
+        "Valrhona Sélection"
+      ]
+    },
+    {
+      "t": "Comment la texture transforme-t-elle la création en boulangerie pâtisserie ?",
+      "d": "2026-02-05",
+      "n": [
+        "Sosa Ingredients",
+        "L'héritage de Ferran Adrià",
+        "Valrhona Sélection"
+      ]
+    },
+    {
+      "t": "Direction Marseille, chez Bricoleurs de Douceurs",
+      "d": "2026-01-31",
+      "n": [
+        "Direction Marseille",
+        "Bricoleurs de Douceurs",
+        "Clément Higgins"
+      ]
+    },
+    {
+      "t": "Pour les pros, la recette du Fikaflow Chocolat Valrhona, par Manu, Simon et Julie",
+      "d": "2026-01-30",
+      "n": [
+        "Fikaflow Chocolat Valrhona",
+        "Valrhona Sélection"
+      ]
+    },
+    {
+      "t": "Pour les pros, la recette du Fikabun Pistache Pariani par Manu, Simon et Julie",
+      "d": "2026-01-30",
+      "n": [
+        "Fikabun Pistache Pariani",
+        "Fikabun Pistache",
+        "Valrhona Sélection"
+      ]
+    },
+    {
+      "t": "Pour les pro, la recette du Fikafinger Framboise Adamance par Manu, Simon et Julie",
+      "d": "2026-01-30",
+      "n": [
+        "Fikafinger Framboise Adamance",
+        "Fikafinger Framboise",
+        "Valrhona Sélection"
+      ]
+    },
+    {
+      "t": "Le crémeux aux fruits en boulangerie-pâtisserie",
+      "d": "2026-01-14",
+      "n": [
+        "José Manuel Augusto",
+        "Valrhona Sélection"
+      ]
+    },
+    {
+      "t": "Les tendances sur les réseaux sociaux en boulangerie pâtisserie, à suivre ou à fuir ?",
+      "d": "2026-01-14",
+      "n": [
+        "Social Media Manager",
+        "Dubai Chocolate",
+        "New York Roll",
+        "Valrhona Sélection"
+      ]
+    },
+    {
+      "t": "IA, Snacking & Hybridation : Le nouveau visage de la Boulangerie-Pâtisserie 🤖🥐",
+      "d": "2026-01-04",
+      "n": [
+        "Intelligence Artificielle",
+        "Fika Flow",
+        "Food Cost",
+        "Valrhona Sélection"
+      ]
+    },
+    {
+      "t": "La précuisson et la congélation : entretien avec José Manuel Augusto, chef pâtissier R&D",
+      "d": "2025-11-26",
+      "n": [
+        "José Manuel Augusto",
+        "José Manuel",
+        "Valrhona Sélection"
+      ]
+    }
+  ]
 }

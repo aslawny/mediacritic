@@ -36,6 +36,10 @@
     {
       "titre": "IFSI : Institut de Formation en Soins Infirmiers",
       "date": "2026-05-29",
+      "noms": [
+        "Institut de Formation",
+        "Soins Infirmiers"
+      ],
       "audio": "https://api.radioeducation.saooti.org/podcast/download/741537.mp3?origin=rss",
       "duree": 1902
     },
@@ -59,5 +63,93 @@
     }
   ],
   "derniere_activite": "2026-06-05",
-  "frequence_jours": 26
+  "frequence_jours": 26,
+  "passages": [
+    {
+      "t": "IFSI : Institut de Formation en Soins Infirmiers",
+      "d": "2026-05-29",
+      "n": [
+        "Institut de Formation",
+        "Soins Infirmiers"
+      ]
+    },
+    {
+      "t": "La Licence Histoire et au-delà !",
+      "d": "2025-11-14",
+      "n": [
+        "Licence Histoire"
+      ]
+    },
+    {
+      "t": "La prépa droit",
+      "d": "2025-09-29",
+      "n": [
+        "Lola Moreau"
+      ]
+    },
+    {
+      "t": "L'option Histoire des arts",
+      "d": "2024-03-07",
+      "n": [
+        "L'option Histoire"
+      ]
+    },
+    {
+      "t": "Option DGEMC",
+      "d": "2024-02-01",
+      "n": [
+        "Cour Européenne des Droits"
+      ]
+    },
+    {
+      "t": "EDS LLCE",
+      "d": "2024-01-17",
+      "n": [
+        "Anglais Monde Contemporain"
+      ]
+    },
+    {
+      "t": "L'EDS AMC",
+      "d": "2024-01-16",
+      "n": [
+        "Monde Contemporain"
+      ]
+    },
+    {
+      "t": "L'EDS SES",
+      "d": "2024-01-11",
+      "n": [
+        "Sciences Économique"
+      ]
+    },
+    {
+      "t": "La prépa BL",
+      "d": "2023-12-08",
+      "n": [
+        "Outre Platon",
+        "Lila Kivrak-Plouraboué"
+      ]
+    },
+    {
+      "t": "La licence SciencesPo Paris Sorbonne",
+      "d": "2023-11-28",
+      "n": [
+        "Paris Sorbonne"
+      ]
+    },
+    {
+      "t": "La licence Cinéma Sorbonne nouvelle Paris 3",
+      "d": "2023-11-24",
+      "n": [
+        "Cinéma Sorbonne"
+      ]
+    },
+    {
+      "t": "La licence psycho",
+      "d": "2023-10-09",
+      "n": [
+        "Paul Valéry"
+      ]
+    }
+  ]
 }

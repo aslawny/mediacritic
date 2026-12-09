@@ -30,34 +30,156 @@
     {
       "titre": "La case de l'oncle Tom E7/7 - La Mort de l'oncle Tom",
       "date": "2025-04-30",
+      "noms": [
+        "Simon Legree",
+        "Harriet Beecher Stowe",
+        "Roger Pillaudin",
+        "Henri Soubeyran",
+        "Nathalie Nerval",
+        "Guy Bousquet",
+        "Daniel Ivernel",
+        "Théo Légitimus"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/2080993.mp3?origin=rss&slug=itunes.apple.com",
       "duree": 2164
     },
     {
       "titre": "La case de l'oncle Tom E6/7 - La Tragique histoire de Cassy",
       "date": "2025-04-23",
+      "noms": [
+        "Augustin Saint Clare",
+        "Madame Saint Clare",
+        "Simon Legree",
+        "Harriet Beecher Stowe",
+        "Roger Pillaudin",
+        "Henri Soubeyran",
+        "Nathalie Nerval",
+        "Monique Mélinand"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/2080995.mp3?origin=rss&slug=itunes.apple.com",
       "duree": 2404
     },
     {
       "titre": "La case de l'oncle Tom E5/7 - Evangéline Saint Clare",
       "date": "2025-04-16",
+      "noms": [
+        "Madame Shelby",
+        "Saint Clare",
+        "Nouvelle Orléans",
+        "Harriet Beecher Stowe",
+        "Roger Pillaudin",
+        "Henri Soubeyran",
+        "Nathalie Nerval",
+        "Jacques Berthier"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/2081004.mp3?origin=rss&slug=itunes.apple.com",
       "duree": 2444
     },
     {
       "titre": "La case de l'oncle Tom E4/7 - Marie et Augustin Saint Clare",
       "date": "2025-04-09",
+      "noms": [
+        "L’oncle Tom",
+        "Saint Clare",
+        "Nouvelle Orléans",
+        "Harriet Beecher Stowe",
+        "Roger Pillaudin",
+        "Henri Soubeyran",
+        "Nathalie Nerval",
+        "Renaud Mary"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/2081008.mp3?origin=rss&slug=itunes.apple.com",
       "duree": 2397
     },
     {
       "titre": "La case de l'oncle Tom E3/7 - Jim et les chasseurs d'esclaves",
       "date": "2025-04-02",
+      "noms": [
+        "Harriet Beecher Stowe",
+        "Roger Pillaudin",
+        "Henri Soubeyran",
+        "Nathalie Nerval",
+        "Maurice Gautier",
+        "Marcel André",
+        "Pierre Palau",
+        "Jean Péméja"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/2081011.mp3?origin=rss&slug=itunes.apple.com",
       "duree": 2289
     }
   ],
   "derniere_activite": "2025-04-30",
-  "frequence_jours": 7
+  "frequence_jours": 7,
+  "passages": [
+    {
+      "t": "La case de l'oncle Tom E7/7 - La Mort de l'oncle Tom",
+      "d": "2025-04-30",
+      "n": [
+        "Simon Legree",
+        "Guy Bousquet",
+        "Daniel Ivernel",
+        "Théo Légitimus"
+      ]
+    },
+    {
+      "t": "La case de l'oncle Tom E6/7 - La Tragique histoire de Cassy",
+      "d": "2025-04-23",
+      "n": [
+        "Augustin Saint Clare",
+        "Madame Saint Clare",
+        "Simon Legree",
+        "Monique Mélinand"
+      ]
+    },
+    {
+      "t": "La case de l'oncle Tom E5/7 - Evangéline Saint Clare",
+      "d": "2025-04-16",
+      "n": [
+        "Evangéline Saint Clare",
+        "Madame Shelby",
+        "Saint Clare",
+        "Nouvelle Orléans"
+      ]
+    },
+    {
+      "t": "La case de l'oncle Tom E4/7 - Marie et Augustin Saint Clare",
+      "d": "2025-04-09",
+      "n": [
+        "Augustin Saint Clare",
+        "L’oncle Tom",
+        "Saint Clare",
+        "Nouvelle Orléans"
+      ]
+    },
+    {
+      "t": "La case de l'oncle Tom E3/7 - Jim et les chasseurs d'esclaves",
+      "d": "2025-04-02",
+      "n": [
+        "Maurice Gautier",
+        "Marcel André",
+        "Pierre Palau",
+        "Jean Péméja"
+      ]
+    },
+    {
+      "t": "La case de l'oncle Tom E2/7 - Fuite d'Élisa et livraison de Tom",
+      "d": "2025-03-26",
+      "n": [
+        "Tom Loker",
+        "François Darbon",
+        "Théo Légitimus",
+        "Georges Hilarion"
+      ]
+    },
+    {
+      "t": "La case de l'oncle Tom E1/7 - Changement de propriétaire",
+      "d": "2025-03-19",
+      "n": [
+        "Madame Shelby",
+        "Jacques Berthier",
+        "François Darbon",
+        "Jacqueline Morane"
+      ]
+    }
+  ]
 }

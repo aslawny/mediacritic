@@ -31,6 +31,10 @@
     {
       "titre": "LIVE au Hackfest 2026 : PHP, IA et fraudes (0x303)",
       "date": "2026-11-10",
+      "noms": [
+        "Air Canada",
+        "Black October"
+      ],
       "audio": "https://securite.fm/episodes/FrenchConnectionPodcast-Episode0x303.mp3",
       "duree": 5204
     },
@@ -43,12 +47,19 @@
     {
       "titre": "Santé Québec branche ChatGPT sur vos dossiers médicaux (0x300)",
       "date": "2026-09-13",
+      "noms": [
+        "Santé Québec",
+        "Steve Waterhouse"
+      ],
       "audio": "https://securite.fm/episodes/FrenchConnectionPodcast-Episode0x300.mp3",
       "duree": 3440
     },
     {
       "titre": "L'IA a cassé le recrutement en cybersécurité (0x299)",
       "date": "2026-09-04",
+      "noms": [
+        "Karolynn Boulet"
+      ],
       "audio": "https://securite.fm/episodes/FrenchConnectionPodcast-Episode0x299.mp3",
       "duree": 4683
     },
@@ -60,5 +71,228 @@
     }
   ],
   "derniere_activite": "2026-11-10",
-  "frequence_jours": 11
+  "frequence_jours": 11,
+  "passages": [
+    {
+      "t": "LIVE au Hackfest 2026 : PHP, IA et fraudes (0x303)",
+      "d": "2026-11-10",
+      "n": [
+        "Air Canada",
+        "Black October"
+      ]
+    },
+    {
+      "t": "Santé Québec branche ChatGPT sur vos dossiers médicaux (0x300)",
+      "d": "2026-09-13",
+      "n": [
+        "Santé Québec",
+        "Steve Waterhouse"
+      ]
+    },
+    {
+      "t": "L'IA a cassé le recrutement en cybersécurité (0x299)",
+      "d": "2026-09-04",
+      "n": [
+        "Karolynn Boulet"
+      ]
+    },
+    {
+      "t": "La Russie pirate l'eau du Québec, les bornes Flo et l'imputabilité (0x297)",
+      "d": "2026-08-02",
+      "n": [
+        "Flo du Circuit"
+      ]
+    },
+    {
+      "t": "La French Connection en direct à ITSec 2026 (0x293)",
+      "d": "2026-07-28",
+      "n": [
+        "French Connection"
+      ]
+    },
+    {
+      "t": "Pourquoi GitGuardian voit exploser les fuites de secrets (0x295)",
+      "d": "2026-05-19",
+      "n": [
+        "Eric Fourrier",
+        "Secrets Sprawl"
+      ]
+    },
+    {
+      "t": "Cybersécurité au cégep : 1 tech VS 1200 étudiants (0x294)",
+      "d": "2026-05-09",
+      "n": [
+        "Jonathan Bastille",
+        "Cégep de Rivière-du-Loup"
+      ]
+    },
+    {
+      "t": "Souveraineté numérique : Québec n'est pas maître de ses données (0x292)",
+      "d": "2026-04-17",
+      "n": [
+        "Jean-François Courteau"
+      ]
+    },
+    {
+      "t": "Souveraineté numérique : le Québec dépend à 70% des Américains (0x291)",
+      "d": "2026-04-06",
+      "n": [
+        "Blue Hammer",
+        "Microsoft Copilot"
+      ]
+    },
+    {
+      "t": "Strava trahit un porte-avions, TELUS perd 1 pétaoctet (0x290)",
+      "d": "2026-03-29",
+      "n": [
+        "Charles de Gaulle",
+        "Shiny Hunters",
+        "Microsoft Copilot",
+        "Bravo Disnat"
+      ]
+    },
+    {
+      "t": "1er épisode de 2026 🎉 (0x284)",
+      "d": "2026-01-21",
+      "n": [
+        "Open Banking",
+        "Black Axe"
+      ]
+    },
+    {
+      "t": "Patch Tuesday ou Patch Everyday! (0x282)",
+      "d": "2025-12-15",
+      "n": [
+        "Patch Tuesday",
+        "Patch Everyday"
+      ]
+    },
+    {
+      "t": "Neige vs Infrastructures Critiques : la bataille des services critiques (0x281b)",
+      "d": "2025-11-30",
+      "n": [
+        "Infrastructures Critiques",
+        "Gouvernement du Québec"
+      ]
+    },
+    {
+      "t": "Vinaigre d'Espagne (0x281)",
+      "d": "2025-11-22",
+      "n": [
+        "Santé Québec"
+      ]
+    },
+    {
+      "t": "Discussion avec Julien Turcot de GoSecure (0x280)",
+      "d": "2025-11-10",
+      "n": [
+        "Julien Turcot"
+      ]
+    },
+    {
+      "t": "SWAT Team du numérique... 12 comités, zéro livrable (0x279)",
+      "d": "2025-11-06",
+      "n": [
+        "Team du Québec"
+      ]
+    },
+    {
+      "t": "Combat de Roomba (0x274)",
+      "d": "2025-07-24",
+      "n": [
+        "Combat de Roomba"
+      ]
+    },
+    {
+      "t": "La Friends Connection avec Narcomed (0x273)",
+      "d": "2025-06-19",
+      "n": [
+        "Friends Connection",
+        "Jacques Sauvé"
+      ]
+    },
+    {
+      "t": "iHack 2025 - Comment améliorer la sécurité de nos organisations à bas prix! (0x272)",
+      "d": "2025-06-18",
+      "n": [
+        "Francis Coats",
+        "Steve Waterhouse"
+      ]
+    },
+    {
+      "t": "Illettrisme Numérique, Du Spam c’est de la viande, right? (0x271)",
+      "d": "2025-05-20",
+      "n": [
+        "Illettrisme Numérique"
+      ]
+    },
+    {
+      "t": "Les salaires et le marché du travail - Mise à jour 2025 (0x270)",
+      "d": "2025-05-06",
+      "n": [
+        "Francis Coats",
+        "Karolynn Boulet"
+      ]
+    },
+    {
+      "t": "L'Intime Connection (0x268)",
+      "d": "2025-03-29",
+      "n": [
+        "Intime Connection",
+        "Steve Waterhouse",
+        "Francis Coats"
+      ]
+    },
+    {
+      "t": "La Vinaigre Connection (0x267)",
+      "d": "2025-03-23",
+      "n": [
+        "Vinaigre Connection"
+      ]
+    },
+    {
+      "t": "Santé Québec n'est pas en bonne santé (0x261)",
+      "d": "2024-12-21",
+      "n": [
+        "Santé Québec"
+      ]
+    },
+    {
+      "t": "Le côté lumineux de l'enseignement de la cybersécurité à l'université (0x255)",
+      "d": "2024-10-02",
+      "n": [
+        "Gabrielle Joni Verreault",
+        "Guillaume Morissette"
+      ]
+    },
+    {
+      "t": "Le côté sombre de l'enseignement de la cybersécurité à l'université (0x251)",
+      "d": "2024-09-08",
+      "n": [
+        "Jacques Sauvé",
+        "Francis Coats"
+      ]
+    },
+    {
+      "t": "Sécurité des concessionnaires automobiles (0x253)",
+      "d": "2024-08-31",
+      "n": [
+        "Jacques Sauvé"
+      ]
+    },
+    {
+      "t": "On jase! (0x252)",
+      "d": "2024-08-22",
+      "n": [
+        "Gabrielle Joni Verreault"
+      ]
+    },
+    {
+      "t": "Un système de santé à 1 pouce et 3/4! (0x250)",
+      "d": "2024-07-22",
+      "n": [
+        "Richer Dinelle"
+      ]
+    }
+  ]
 }

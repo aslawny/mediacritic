@@ -30,34 +30,621 @@
     {
       "titre": "INVITÉS 65 (spécial) Amélie Guesnet, créatrice Maison Maelie et Nicolas Fafiotte, créateur et président du VD",
       "date": "2022-10-11",
+      "noms": [
+        "Nicolas Fafiotte Pour",
+        "Rencontrez Amélie Guesnet",
+        "Maison Maelie",
+        "Passage Thiaffait",
+        "Rue René Laynaud",
+        "Nicolas Fafiotte",
+        "Rue du Plat",
+        "Lyon Nicolas Fafiotte"
+      ],
       "audio": "https://audio.ausha.co/Bqlz3Tv0WOAG.mp3?t=1664556855",
       "duree": 4166
     },
     {
       "titre": "INVITÉS 64 Benjamin Malatrait cofondateur d'Ictyos / Eva Enrico fondatrice de Maison Édèle",
       "date": "2022-08-09",
+      "noms": [
+        "Benjamin Malatrait Façonner",
+        "Lyon Centre",
+        "Groupe Fédération Française",
+        "Navi Radjou",
+        "Jaideep Prabhu",
+        "Rue Charles Antoine Martin"
+      ],
       "audio": "https://audio.ausha.co/bW5LXfxPz8eo.mp3?t=1659984828",
       "duree": 4148
     },
     {
       "titre": "INVITÉS 63 Virginie et Philibert Varenne de la Maison des Canuts / Marie Veyron fondatrice de Nilau",
       "date": "2022-07-30",
+      "noms": [
+        "Philibert Varenne",
+        "Maison des Canuts",
+        "Philibert Varenne Ils",
+        "Prelle Tassinari",
+        "Philibert Varenne Et"
+      ],
       "audio": "https://audio.ausha.co/yEOxQf6RkaaK.mp3?t=1659170499",
       "duree": 4592
     },
     {
       "titre": "INVITÉES 62 Marthe Duval styliste-modéliste, fondatrice de sa marque éponyme / Zoé Pignolet artiste brodeuse e",
       "date": "2022-07-12",
+      "noms": [
+        "Merci Marthe",
+        "Marthe Duval Fondatrice",
+        "Marthe Duval",
+        "Haute Couture"
+      ],
       "audio": "https://audio.ausha.co/bYJx9C1Oqa7V.mp3?t=1657560644",
       "duree": 3173
     },
     {
       "titre": "INVITÉS 61 Chrystelle Desmurger et Sacha Lopes de The Black Alchemy / Alexandre Deloffre de feldoerf.",
       "date": "2022-07-04",
+      "noms": [
+        "Sacha Lopes",
+        "Black Alchemy",
+        "Alexandre Delof"
+      ],
       "audio": "https://audio.ausha.co/oZ2qviNjG61E.mp3?t=1656947340",
       "duree": 4536
     }
   ],
   "derniere_activite": "2022-10-11",
-  "frequence_jours": 9
+  "frequence_jours": 7,
+  "passages": [
+    {
+      "t": "INVITÉS 65 (spécial) Amélie Guesnet, créatrice Maison Maelie et Nicolas Fafiotte, créateur et président du VD",
+      "d": "2022-10-11",
+      "n": [
+        "Maison Maelie",
+        "Nicolas Fafiotte",
+        "Nicolas Fafiotte Pour",
+        "Rencontrez Amélie Guesnet",
+        "Passage Thiaffait"
+      ]
+    },
+    {
+      "t": "INVITÉS 64 Benjamin Malatrait cofondateur d'Ictyos / Eva Enrico fondatrice de Maison Édèle",
+      "d": "2022-08-09",
+      "n": [
+        "Benjamin Malatrait",
+        "Eva Enrico",
+        "Maison Édèle",
+        "Benjamin Malatrait Façonner",
+        "Lyon Centre"
+      ]
+    },
+    {
+      "t": "INVITÉS 63 Virginie et Philibert Varenne de la Maison des Canuts / Marie Veyron fondatrice de Nilau",
+      "d": "2022-07-30",
+      "n": [
+        "Philibert Varenne",
+        "Maison des Canuts",
+        "Marie Veyron",
+        "Philibert Varenne Ils",
+        "Prelle Tassinari"
+      ]
+    },
+    {
+      "t": "INVITÉES 62 Marthe Duval styliste-modéliste, fondatrice de sa marque éponyme / Zoé Pignolet artiste brodeuse e",
+      "d": "2022-07-12",
+      "n": [
+        "Marthe Duval",
+        "Zoé Pignolet",
+        "Merci Marthe",
+        "Marthe Duval Fondatrice",
+        "Haute Couture"
+      ]
+    },
+    {
+      "t": "INVITÉS 61 Chrystelle Desmurger et Sacha Lopes de The Black Alchemy / Alexandre Deloffre de feldoerf.",
+      "d": "2022-07-04",
+      "n": [
+        "Chrystelle Desmurger",
+        "Sacha Lopes de The Black",
+        "Alexandre Deloffre",
+        "Sacha Lopes",
+        "Black Alchemy"
+      ]
+    },
+    {
+      "t": "[hors série] INVITÉE 60 Catherine Dauriac, \"Fashion, fake or not ?\" - le livre",
+      "d": "2022-06-22",
+      "n": [
+        "Catherine Dauriac",
+        "Fashion Revolution France",
+        "Isabelle Brockman",
+        "Sarah Fouquet",
+        "Fashion Transparency Index"
+      ]
+    },
+    {
+      "t": "INVITÉS 59 Ylan Dahan co-fondateur et designer chez Le Feuillet / Nicolas David céramiste et créateur de Tygre",
+      "d": "2022-06-20",
+      "n": [
+        "Ylan Dahan",
+        "Nicolas David",
+        "Ylan Dahan Confectionner",
+        "Dieter Rams",
+        "Jean Prouvé"
+      ]
+    },
+    {
+      "t": "INVITÉS 58 Sarah Da Silva Gomes fondatrice de Constant & Zoé / Valentin et Kevin du Regard Français",
+      "d": "2022-06-13",
+      "n": [
+        "Sarah Da Silva Gomes",
+        "Kevin du Regard Français",
+        "Clara Dupont-Monod",
+        "Kevin Robert",
+        "Valentin Duthion"
+      ]
+    },
+    {
+      "t": "PENSÉE / INVITÉE 57 Le beau avec Pauline Sabattier, fondatrice de Maline bodywear",
+      "d": "2022-05-16",
+      "n": [
+        "Pauline Sabattier",
+        "Georges Vigarello Histoire",
+        "Georges Vigarello",
+        "Albin Michel",
+        "François Cheng"
+      ]
+    },
+    {
+      "t": "(rediffusion 21/09/2020) CULTURE 15 La montre",
+      "d": "2022-05-09",
+      "n": [
+        "Audrey Millet",
+        "Ah Young",
+        "Floriane Deletre",
+        "Germaine Pomier Elsa",
+        "Christel Ngnambi"
+      ]
+    },
+    {
+      "t": "PENSÉE 05 Soie, avec Anita Klaiber créatrice de Things with Souls",
+      "d": "2022-05-02",
+      "n": [
+        "Anita Klaiber",
+        "Anita Klaiber Anita",
+        "Alessandro Baricco",
+        "Hervé Joncour",
+        "Hara Kei"
+      ]
+    },
+    {
+      "t": "INVITÉS 56 Cécile Demoncept, responsable au sein du Musée des Tissus & Arts Décoratifs / Sabine et Clara Desco",
+      "d": "2022-04-25",
+      "n": [
+        "Cécile Demoncept",
+        "Musée des Tissus",
+        "Arts Décoratifs",
+        "Clara Desco",
+        "Cécile Demoncept Responsable"
+      ]
+    },
+    {
+      "t": "(rediffusion) INVITÉE 38 Catherine Dauriac, coordinatrice nationale de Fashion Revolution France",
+      "d": "2022-04-20",
+      "n": [
+        "Catherine Dauriac",
+        "Fashion Revolution France",
+        "Fashion Revolution On",
+        "Sebatien Bohler Où"
+      ]
+    },
+    {
+      "t": "INVITÉS 55 Françoise Hoffmann, feutrière, Maître d'art / Dorian Cayol, designer chez Mains d'œuvre",
+      "d": "2022-04-11",
+      "n": [
+        "Françoise Hoffmann",
+        "Dorian Cayol",
+        "Françoise Hoffmann Savoir-faire",
+        "Céline Shen",
+        "Elsie Pomier"
+      ]
+    },
+    {
+      "t": "(Bande annonce) INVITÉE 54 Nathalie Albregue, directrice du Village des Créateurs",
+      "d": "2022-04-04",
+      "n": [
+        "Nathalie Albregue",
+        "Village des Créateurs",
+        "Elsie Pomier Durant",
+        "Découvrez le Village des Créateurs",
+        "Au Passage Thiaffait"
+      ]
+    },
+    {
+      "t": "(live IMPACT 2022) À la découverte de 6 créateurs et de leur démarche vers une mode responsable",
+      "d": "2022-02-02",
+      "n": [
+        "Odella Haddad Elsie Pomier",
+        "Cécile-Jeanne Gayrard",
+        "Impact Who’s Next",
+        "Cour Paris",
+        "Louise Marcaud"
+      ]
+    },
+    {
+      "t": "(live IMPACT 2022) INVITÉ Arnaud Perrier Gustin, Fondateur de la plateforme de communication et d’accompagneme",
+      "d": "2022-02-01",
+      "n": [
+        "Arnaud Perrier Gustin",
+        "Elsie Pomier",
+        "Cécile-Jeanne Gayrard",
+        "Impact Who’s Next",
+        "Cour Paris"
+      ]
+    },
+    {
+      "t": "(live IMPACT 2022) INVITÉE Léa Martineau, Créatrice de 7 Milliards",
+      "d": "2022-01-31",
+      "n": [
+        "Léa Martineau",
+        "Milliards Elsie Pomier",
+        "Cécile-Jeanne Gayrard",
+        "Impact Who’s Next",
+        "Cour Paris"
+      ]
+    },
+    {
+      "t": "(live IMPACT 2022) INVITÉE Adélaïde Renault, Fondatrice de la marque R/ upcycling",
+      "d": "2022-01-30",
+      "n": [
+        "Adélaïde Renault",
+        "Elsie Pomier",
+        "Cécile-Jeanne Gayrard",
+        "Impact Who’s Next",
+        "Cour Paris"
+      ]
+    },
+    {
+      "t": "(live IMPACT 2022) INVITÉ Jean-Luc François, Président de l’association & atelier coopératif Jean-Luc François",
+      "d": "2022-01-29",
+      "n": [
+        "Jean-Luc François",
+        "Elsie Pomier",
+        "Cécile-Jeanne Gayrard",
+        "Impact Who’s Next",
+        "Cour Paris"
+      ]
+    },
+    {
+      "t": "(live IMPACT 2022) INVITÉE Muriel Robine, fondatrice de Bien-à-Porter",
+      "d": "2022-01-28",
+      "n": [
+        "Muriel Robine",
+        "Elsie Pomier",
+        "Cécile-Jeanne Gayrard",
+        "Impact Who’s Next",
+        "Cour Paris"
+      ]
+    },
+    {
+      "t": "(live IMPACT 2022) INVITÉS Arielle Lévy et Lionel Buchman du collectif Une Autre Mode Est Possible",
+      "d": "2022-01-27",
+      "n": [
+        "Arielle Lévy",
+        "Lionel Buchman",
+        "Autre Mode Est",
+        "Elsie Pomier",
+        "Cécile-Jeanne Gayrard"
+      ]
+    },
+    {
+      "t": "(live IMPACT 2022) INVITÉE Annick Jehanne, Présidente de Fashion Green Hub",
+      "d": "2022-01-26",
+      "n": [
+        "Annick Jehanne",
+        "Présidente de Fashion Green Hub",
+        "Elsie Pomier",
+        "Cécile-Jeanne Gayrard",
+        "Impact Who’s Next"
+      ]
+    },
+    {
+      "t": "(live IMPACT 2022) INVITÉ Florentin Letissier, Adjoint à la Maire de Paris en charge de l’ESS et de l’économie",
+      "d": "2022-01-25",
+      "n": [
+        "Florentin Letissier",
+        "Maire de Paris",
+        "Elsie Pomier",
+        "Cécile-Jeanne Gayrard",
+        "Impact Who’s Next"
+      ]
+    },
+    {
+      "t": "(live IMPACT 2022) INVITÉE Sylvie Pourrat, Directrice de l’offre du groupe WSN",
+      "d": "2022-01-24",
+      "n": [
+        "Sylvie Pourrat",
+        "Elsie Pomier",
+        "Cécile-Jeanne Gayrard",
+        "Impact Who’s Next",
+        "Cour Paris"
+      ]
+    },
+    {
+      "t": "(rediffusion du 29/09/2020) CULTURE 16 Fashion Week",
+      "d": "2022-01-17",
+      "n": [
+        "Fashion Week",
+        "Audrey Millet",
+        "Oslo Entre",
+        "Bonnes Fashion Week",
+        "Ah Young"
+      ]
+    },
+    {
+      "t": "CULTURE 45 Le mannequinat avec Hélène Leduc mannequin fondatrice de SEAMS",
+      "d": "2022-01-10",
+      "n": [
+        "Hélène Leduc",
+        "Vidok Avocat",
+        "Concours Elite",
+        "Ah Young",
+        "Floriane Deletre"
+      ]
+    },
+    {
+      "t": "Bonne année !",
+      "d": "2021-12-27",
+      "n": [
+        "Ah Young",
+        "Floriane Deletre",
+        "Germaine Pomier Elsa",
+        "Christel Ngnambi",
+        "Florine Desforges Hiba Zielinski"
+      ]
+    },
+    {
+      "t": "CULTURE 44 La mode et la diplomatie française avec Vincent Dubé-Sénécal, chercheur",
+      "d": "2021-12-20",
+      "n": [
+        "Vincent Dubé-Sénécal",
+        "Vincent Dubé-Senécal",
+        "Aujourd'hui Vincent Dubé-Sénécal",
+        "Découvrez Le",
+        "Vincent Dubé-Sénécal La"
+      ]
+    },
+    {
+      "t": "INVITÉ 53 Adrien Garcia, co-fondateur de Réuni et fondateur de EDLM",
+      "d": "2021-12-13",
+      "n": [
+        "Adrien Garcia",
+        "Adrien Garcia La",
+        "Découvrez Réuni",
+        "Adrien Entreprendre",
+        "Ah Young"
+      ]
+    },
+    {
+      "t": "PENSÉE 04 Les habits neufs de l'empereur",
+      "d": "2021-12-06",
+      "n": [
+        "Découvrez Les",
+        "Hans Christian Andersen Source",
+        "Erasme de Rotterdam",
+        "Ah Young",
+        "Floriane Deletre"
+      ]
+    },
+    {
+      "t": "(rediffusion) CULTURE 27 Les soldes",
+      "d": "2021-11-29",
+      "n": [
+        "Post Black Friday",
+        "Descartes De Crédit",
+        "Loly Clerc",
+        "Audrey Millet",
+        "Sébastien Bohler"
+      ]
+    },
+    {
+      "t": "INVITÉ 52 Romain Lenfant, artisan chapelier et fondateur de La Caboche",
+      "d": "2021-11-22",
+      "n": [
+        "Romain Lenfant",
+        "Romain Lenfant De",
+        "Découvrez La Caboche",
+        "Paris Le",
+        "Elsie Pomier Designer"
+      ]
+    },
+    {
+      "t": "CULTURE 43 Le journalisme avec Renaud Petit",
+      "d": "2021-11-15",
+      "n": [
+        "Renaud Petit",
+        "Ah Young",
+        "Floriane Deletre",
+        "Germaine Pomier Elsa",
+        "Christel Ngnambi"
+      ]
+    },
+    {
+      "t": "INVITÉ 52 Maugan Péniguel, co-fondateur de Nosc",
+      "d": "2021-11-08",
+      "n": [
+        "Maugan Péniguel",
+        "Découvrez Le",
+        "Maugan Insoutenable",
+        "Gregory Pouy",
+        "Vlan Il"
+      ]
+    },
+    {
+      "t": "CULTURE 42 La mode (im)mortelle avec Denis Bouquin, archéologue",
+      "d": "2021-11-01",
+      "n": [
+        "Denis Bouquin",
+        "Malinowski La",
+        "Jean-Paul Gaultier La",
+        "Denis Bouquin Pia Interlandi",
+        "Little Black"
+      ]
+    },
+    {
+      "t": "PENSÉE 03 Les couleurs",
+      "d": "2021-10-25",
+      "n": [
+        "Michel Pastoureau",
+        "Johann Wolfgang Goethe",
+        "Michel Pastoureau Dominique Simonnet",
+        "Ah Young",
+        "Floriane Deletre"
+      ]
+    },
+    {
+      "t": "CULTURE 41 Le conseil en image avec Isabelle Thomas et Loren Fascianel",
+      "d": "2021-10-18",
+      "n": [
+        "Isabelle Thomas",
+        "Loren Fascianel",
+        "Découvrez Isabelle Thomas Son",
+        "Loren Fascianel Son",
+        "Ah Young"
+      ]
+    },
+    {
+      "t": "INVITÉE 51 Carline Parois, styliste",
+      "d": "2021-10-11",
+      "n": [
+        "Carline Parois",
+        "Carlinae Apologie",
+        "Ah Young",
+        "Floriane Deletre",
+        "Germaine Pomier Elsa"
+      ]
+    },
+    {
+      "t": "PENSÉES 02 Le pull d’automne",
+      "d": "2021-10-04",
+      "n": [
+        "Philippe Delerm",
+        "Ah Young",
+        "Floriane Deletre",
+        "Germaine Pomier Elsa",
+        "Christel Ngnambi"
+      ]
+    },
+    {
+      "t": "INVITÉE 50 Cindy Babin, Mannequin",
+      "d": "2021-09-27",
+      "n": [
+        "Cindy Babin",
+        "Yves Saint Laurent",
+        "Rebecca Ayoko",
+        "Ah Young",
+        "Floriane Deletre"
+      ]
+    },
+    {
+      "t": "CULTURE 40 Le lin avec Catherine Dauriac",
+      "d": "2021-09-20",
+      "n": [
+        "Catherine Dauriac",
+        "Catherine Dauriac On",
+        "Claude Faugue",
+        "Moyen Âge de Georges Vigarello",
+        "Actes Sud"
+      ]
+    },
+    {
+      "t": "INVITÉE 49 Elisa Palmer Consultante en communication et relation presse",
+      "d": "2021-09-13",
+      "n": [
+        "Elisa Palmer Consultante",
+        "Elisa Palmer",
+        "Muriel Nisse",
+        "Ah Young",
+        "Floriane Deletre"
+      ]
+    },
+    {
+      "t": "PENSÉES 01 Mouiller ses espadrilles",
+      "d": "2021-09-06",
+      "n": [
+        "Philippe Delerm",
+        "Ah Young",
+        "Floriane Deletre",
+        "Germaine Pomier Elsa",
+        "Christel Ngnambi"
+      ]
+    },
+    {
+      "t": "CULTURE 39 Les droits humains dans l'industrie textile 2/2",
+      "d": "2021-07-05",
+      "n": [
+        "Catherine Dauriac Seconde",
+        "Catherine Dauriac",
+        "Fashion Revolution France Audrey",
+        "Marie Watier",
+        "Amérique du Nord de Justice"
+      ]
+    },
+    {
+      "t": "CULTURE 38 Les droits humains dans l'industrie textile 1/2",
+      "d": "2021-06-28",
+      "n": [
+        "Marie Watier",
+        "Amérique du Nord de Justice In",
+        "Fashion Pour",
+        "Catherine Dauriac",
+        "Fashion Revolution France Audrey"
+      ]
+    },
+    {
+      "t": "INVITÉE 48 Céline Shen, créatrice",
+      "d": "2021-06-21",
+      "n": [
+        "Céline Shen",
+        "Céline Shen Elle",
+        "Paris Site",
+        "Villa Noailles Hyères Maison",
+        "Azzedine Alaïa Pour"
+      ]
+    },
+    {
+      "t": "INVITÉE 47 Hiba Zielinski , Docteur et consultante en marketing, référente RSE à l’IAE Nice",
+      "d": "2021-06-15",
+      "n": [
+        "Hiba Zielinski",
+        "Hiba Zielinski Docteur",
+        "Nice Quand",
+        "Ah Young",
+        "Floriane Deletre"
+      ]
+    },
+    {
+      "t": "CULTURE 37 Un héritage qui traverse les âges de la Chine avec Catherine Ho",
+      "d": "2021-06-07",
+      "n": [
+        "Catherine Ho",
+        "Histoire On",
+        "Chine Brigitte Baptandier",
+        "Ah Young",
+        "Floriane Deletre"
+      ]
+    },
+    {
+      "t": "CULTURE 36 La RSE dans l'industrie textile avec Nathalie Albregue, Anna Dechoux, Camille Costantini - 2/2",
+      "d": "2021-05-31",
+      "n": [
+        "Nathalie Albregue",
+        "Anna Dechoux",
+        "Camille Costantini",
+        "Nathalie Albrègue",
+        "Greener Good"
+      ]
+    }
+  ]
 }

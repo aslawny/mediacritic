@@ -27,36 +27,495 @@
   "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
+      "titre": "Mathilda, chanteuse, nous parle de danse : Flamenco, Heels, déséquilibres...",
+      "date": "2026-12-05",
+      "noms": [
+        "Boule Noire"
+      ],
+      "audio": "https://mcdn.podbean.com/mf/web/rtz3ztc7jtr8w7hx/MATHILDA_-_AUDIO8id95.mp3",
+      "duree": 3232
+    },
+    {
+      "titre": "Stargirl, Drag Queen : La mode, Wigstock et Pierre Bénichou !",
+      "date": "2026-11-28",
+      "noms": [
+        "Spotlight Festival",
+        "Drag Queen",
+        "Arnaud Wazo"
+      ],
+      "audio": "https://mcdn.podbean.com/mf/web/v2v269n5vhhxy9ad/STARGIRL_-_AUDIO6l35k.mp3",
+      "duree": 1063
+    },
+    {
+      "titre": "Nade, chanteuse : Bad Guys 2, improvisation et littérature !",
+      "date": "2026-11-25",
+      "noms": [
+        "Boule Noire",
+        "Studio Rossa Luna"
+      ],
+      "audio": "https://mcdn.podbean.com/mf/web/69t8rxwq5tm6eqvt/NADE_-_AUDIO9ggwr.mp3",
+      "duree": 1020
+    },
+    {
       "titre": "Amouë, chanteuse, parle de littérature ! (Anne Berest, L'heure bleue, Patti Smith, Line Papin...)",
       "date": "2026-11-21",
+      "noms": [
+        "Kazy Lambist"
+      ],
       "audio": "https://mcdn.podbean.com/mf/web/unuekysc9grcgeg2/AMOUE_-_AUDIObjojt.mp3",
       "duree": 3053
     },
     {
       "titre": "Vanyda, autrice de BD : Seigneur des Anneaux, jeux vidéos et Miyazaki !",
       "date": "2026-11-07",
+      "noms": [
+        "Cabaret Vert",
+        "Seigneur des Anneaux",
+        "Arnaud Wazo"
+      ],
       "audio": "https://mcdn.podbean.com/mf/web/cj5htuefb9ezkh9k/VANYDA_-_AUDIO8ej97.mp3",
       "duree": 686
-    },
-    {
-      "titre": "Nooriyah, DJ londonienne : Hell's Kitchen, The Last Dance, Hassan Phills...",
-      "date": "2026-10-29",
-      "audio": "https://mcdn.podbean.com/mf/web/u9b6uqj4pvis6gmg/nooriyah_audio94hud.mp3",
-      "duree": 364
-    },
-    {
-      "titre": "Félix Delep, auteur de BD : Kiki la sorcière, JS Sargent, La Quiche...",
-      "date": "2026-10-28",
-      "audio": "https://mcdn.podbean.com/mf/web/patjpw33kh28agvh/FELIX_DELEP_-_AUDIO9p1gm.mp3",
-      "duree": 810
-    },
-    {
-      "titre": "Manon Debaye, autrice de BD : Coppola, mélancolie et Lana Del Rey !",
-      "date": "2026-10-27",
-      "audio": "https://mcdn.podbean.com/mf/web/esp2mjpd7sqpf3az/MANON_DEBAYE_-_AUDIO8ta06.mp3",
-      "duree": 860
     }
   ],
-  "derniere_activite": "2026-11-21",
-  "frequence_jours": 4
+  "derniere_activite": "2026-12-05",
+  "frequence_jours": 4,
+  "passages": [
+    {
+      "t": "Mathilda, chanteuse, nous parle de danse : Flamenco, Heels, déséquilibres...",
+      "d": "2026-12-05",
+      "n": [
+        "Boule Noire"
+      ]
+    },
+    {
+      "t": "Stargirl, Drag Queen : La mode, Wigstock et Pierre Bénichou !",
+      "d": "2026-11-28",
+      "n": [
+        "Drag Queen",
+        "Pierre Bénichou",
+        "Spotlight Festival"
+      ]
+    },
+    {
+      "t": "Nade, chanteuse : Bad Guys 2, improvisation et littérature !",
+      "d": "2026-11-25",
+      "n": [
+        "Bad Guys",
+        "Boule Noire",
+        "Studio Rossa Luna"
+      ]
+    },
+    {
+      "t": "Amouë, chanteuse, parle de littérature ! (Anne Berest, L'heure bleue, Patti Smith, Line Papin...)",
+      "d": "2026-11-21",
+      "n": [
+        "Anne Berest",
+        "Patti Smith",
+        "Line Papin",
+        "Kazy Lambist"
+      ]
+    },
+    {
+      "t": "Vanyda, autrice de BD : Seigneur des Anneaux, jeux vidéos et Miyazaki !",
+      "d": "2026-11-07",
+      "n": [
+        "Seigneur des Anneaux",
+        "Cabaret Vert"
+      ]
+    },
+    {
+      "t": "Nooriyah, DJ londonienne : Hell's Kitchen, The Last Dance, Hassan Phills...",
+      "d": "2026-10-29",
+      "n": [
+        "Hell's Kitchen",
+        "Last Dance",
+        "Hassan Phills",
+        "Cabaret Vert",
+        "Boiler Room"
+      ]
+    },
+    {
+      "t": "Félix Delep, auteur de BD : Kiki la sorcière, JS Sargent, La Quiche...",
+      "d": "2026-10-28",
+      "n": [
+        "Félix Delep",
+        "Cabaret Vert",
+        "Château des Animaux"
+      ]
+    },
+    {
+      "t": "Manon Debaye, autrice de BD : Coppola, mélancolie et Lana Del Rey !",
+      "d": "2026-10-27",
+      "n": [
+        "Manon Debaye",
+        "Lana Del Rey",
+        "Cabaret Vert",
+        "Filles Normales",
+        "Sofia Coppola"
+      ]
+    },
+    {
+      "t": "Marc Dubuisson, auteur de BD : The Office, Alexandre Astier, Friends...",
+      "d": "2026-10-23",
+      "n": [
+        "Marc Dubuisson",
+        "Alexandre Astier",
+        "Cabaret Vert",
+        "Nostalgie de Dieu",
+        "Peu Presque"
+      ]
+    },
+    {
+      "t": "Yannick Corboz, auteur de BD : Sergio Leone, Radiohead, Zelda...",
+      "d": "2026-10-21",
+      "n": [
+        "Yannick Corboz",
+        "Sergio Leone",
+        "Cabaret Vert",
+        "Brigade Verhoeven",
+        "Célestin Gobe-la-Lune"
+      ]
+    },
+    {
+      "t": "Arthur de Pins, auteur de BD : Edmond Kiraz, Les fosses carolines et Mulan !",
+      "d": "2026-10-16",
+      "n": [
+        "Arthur de Pins",
+        "Edmond Kiraz",
+        "Cabaret Vert",
+        "Knight Club"
+      ]
+    },
+    {
+      "t": "Yoann Chivard, auteur de BD : Nick Cave, peinture et SF !",
+      "d": "2026-10-10",
+      "n": [
+        "Yoann Chivard",
+        "Nick Cave",
+        "Cabaret Vert",
+        "Donjon Monster"
+      ]
+    },
+    {
+      "t": "Eve La Marka, rappeuse : Klimt, la mode et les figures féminines !",
+      "d": "2026-10-08",
+      "n": [
+        "Eve La Marka",
+        "Nouvelle École",
+        "Cabaret Vert",
+        "Shutter Island",
+        "Blanche Neige"
+      ]
+    },
+    {
+      "t": "Jade Khoo, autrice de BD : Parasite, la photographie animalière et Explosion in the Sky !",
+      "d": "2026-10-06",
+      "n": [
+        "Jade Khoo",
+        "Cabaret Vert",
+        "Vincent Munier",
+        "Didier Bracard",
+        "Jeremy Ben Ammar"
+      ]
+    },
+    {
+      "t": "NavyBlu, rappeur : La Fontaine, reportages animaliers et livres d'histoire !",
+      "d": "2026-10-02",
+      "n": [
+        "Cabaret Vert",
+        "Navyblurealg Ne"
+      ]
+    },
+    {
+      "t": "Isabelle Maroger, autrice : Paris, Texas, Annie Ernaux et la photographie !",
+      "d": "2026-09-29",
+      "n": [
+        "Isabelle Maroger",
+        "Annie Ernaux",
+        "Cabaret Vert"
+      ]
+    },
+    {
+      "t": "Louise Laborie, autrice, nous donne ses trois refs !",
+      "d": "2026-09-09",
+      "n": [
+        "Louise Laborie",
+        "Cabaret Vert",
+        "Nick Cave",
+        "Rock'n'roll Suicide"
+      ]
+    },
+    {
+      "t": "Todiefor, producteur, nous donne ses trois refs ! (Forrest Gump, Dofus...)",
+      "d": "2026-09-04",
+      "n": [
+        "Forrest Gump",
+        "Cabaret Vert"
+      ]
+    },
+    {
+      "t": "Sixtine Dano, autrice, nous donne ses trois refs ! (Miyazaki, Mustang...)",
+      "d": "2026-09-01",
+      "n": [
+        "Sixtine Dano",
+        "Cabaret Vert"
+      ]
+    },
+    {
+      "t": "Rémy Golo, humoriste, nous donne ses trois refs !",
+      "d": "2026-07-27",
+      "n": [
+        "Rémy Golo",
+        "Spotlight de Lille"
+      ]
+    },
+    {
+      "t": "Stand High Patrol, groupe mythique, nous donnent leur 3 refs !",
+      "d": "2026-07-25",
+      "n": [
+        "Stand High Patrol",
+        "Bonne Aventure"
+      ]
+    },
+    {
+      "t": "Ascendant Vierge nous donne leur 3 refs !",
+      "d": "2026-07-23",
+      "n": [
+        "Ascendant Vierge",
+        "Mathilde Fernandez",
+        "Paul Seul",
+        "Nuits Secrètes"
+      ]
+    },
+    {
+      "t": "Doc Pixel, DJ, nous donne ses 3 refs !",
+      "d": "2026-07-21",
+      "n": [
+        "Doc Pixel",
+        "Bonne Aventure"
+      ]
+    },
+    {
+      "t": "KIMIA, chanteuse, nous donne ses 3 refs !",
+      "d": "2026-07-19",
+      "n": [
+        "Bonne Aventure"
+      ]
+    },
+    {
+      "t": "MA$$IKO, DJ, nous donne ses 3 refs !",
+      "d": "2026-07-17",
+      "n": [
+        "Bonne Aventure"
+      ]
+    },
+    {
+      "t": "Eesah Yasuke, rappeuse, nous donne ses 3 refs !",
+      "d": "2026-07-08",
+      "n": [
+        "Eesah Yasuke",
+        "Grand Place de Roubaix"
+      ]
+    },
+    {
+      "t": "Reemshot nous donne ses trois refs !",
+      "d": "2026-07-05",
+      "n": [
+        "Bonne Aventure",
+        "Alicia Guiguen"
+      ]
+    },
+    {
+      "t": "VAAGUE nous donne ses trois refs !",
+      "d": "2026-07-03",
+      "n": [
+        "Bonne Aventure"
+      ]
+    },
+    {
+      "t": "Tchina Ndjidda nous donne ses trois refs !",
+      "d": "2026-06-30",
+      "n": [
+        "Tchina Ndjidda"
+      ]
+    },
+    {
+      "t": "Stéphane Henon nous donne ses trois refs !",
+      "d": "2026-06-28",
+      "n": [
+        "Stéphane Henon",
+        "Belle la Vie",
+        "Séries Mania",
+        "Alicia Guiguen"
+      ]
+    },
+    {
+      "t": "Jungeli nous donne ses trois refs !",
+      "d": "2026-06-26",
+      "n": [
+        "Grand Place de Roubaix"
+      ]
+    },
+    {
+      "t": "Anne Décis nous donne ses trois refs !",
+      "d": "2026-06-24",
+      "n": [
+        "Anne Décis",
+        "Belle la Vie",
+        "Séries Mania",
+        "Alicia Guiguen"
+      ]
+    },
+    {
+      "t": "Chris Macari nous donne ses 3 refs !",
+      "d": "2026-06-22",
+      "n": [
+        "Chris Macari",
+        "Alex Vanha"
+      ]
+    },
+    {
+      "t": "Eesah Yasuke nous donne ses 3 refs !",
+      "d": "2026-06-17",
+      "n": [
+        "Eesah Yasuke",
+        "Condition Publique de Roubaix",
+        "Célia Tabti"
+      ]
+    },
+    {
+      "t": "Antoine Delie, chanteur, nous parle de mode",
+      "d": "2026-06-14",
+      "n": [
+        "Antoine Delie",
+        "Incroyable Talent",
+        "Magnifiquement Beau"
+      ]
+    },
+    {
+      "t": "Anaïs MVA nous donne ses trois refs !",
+      "d": "2026-06-12",
+      "n": [
+        "Pop Factory",
+        "Grand Mix",
+        "Coralie Gremez"
+      ]
+    },
+    {
+      "t": "David Sun nous donne ses trois refs !",
+      "d": "2026-06-10",
+      "n": [
+        "David Sun"
+      ]
+    },
+    {
+      "t": "Coline Rio nous donne ses 3 refs !",
+      "d": "2026-06-02",
+      "n": [
+        "Coline Rio",
+        "Arnaud Petit",
+        "Mylène Levas"
+      ]
+    },
+    {
+      "t": "Robin Gomez nous donne ses trois refs !",
+      "d": "2026-05-28",
+      "n": [
+        "Robin Gomez"
+      ]
+    },
+    {
+      "t": "Rowjay nous donne ses trois refs !",
+      "d": "2026-05-20",
+      "n": [
+        "Mehdi Maïzi",
+        "Arnaud Petit",
+        "Célia Tabti",
+        "Clear Water Production"
+      ]
+    },
+    {
+      "t": "Jérémy Charvet nous donne ses trois refs !",
+      "d": "2026-05-16",
+      "n": [
+        "Jérémy Charvet",
+        "Belle la Vie",
+        "Séries Mania",
+        "Alicia Guiguen"
+      ]
+    },
+    {
+      "t": "Orlane nous donne ses trois refs !",
+      "d": "2026-05-13",
+      "n": [
+        "Pop Factory",
+        "Grand Mix",
+        "Coralie Gremez"
+      ]
+    },
+    {
+      "t": "Bleu Mode, photographe, nous parle de musique",
+      "d": "2026-05-08",
+      "n": [
+        "Bleu Mode",
+        "Julien Boudet"
+      ]
+    },
+    {
+      "t": "Jonathan O'Donnell, humoriste, nous donne ses 3 refs !",
+      "d": "2026-05-05",
+      "n": [
+        "Spotlight de Lille"
+      ]
+    },
+    {
+      "t": "Jennifer Heylen et Adil El Arbi nous donne leurs trois refs !",
+      "d": "2026-04-30",
+      "n": [
+        "Jennifer Heylen",
+        "Adil El Arbi",
+        "Séries Mania",
+        "Alicia Guiguen"
+      ]
+    },
+    {
+      "t": "Ellie Genvo nous donne ses trois refs !",
+      "d": "2026-04-24",
+      "n": [
+        "Ellie Genvo",
+        "Séries Mania",
+        "Coralie Gremez"
+      ]
+    },
+    {
+      "t": "Pénélope Bagieu nous donne ses trois refs !",
+      "d": "2026-04-17",
+      "n": [
+        "Pénélope Bagieu",
+        "Séries Mania",
+        "Lola Lafon",
+        "Penelope-Bagieu-La-nuit-retrouvee Ne",
+        "Alicia Guiguen"
+      ]
+    },
+    {
+      "t": "Eloïz, chanteuse, nous parle de dessin",
+      "d": "2026-04-14",
+      "n": [
+        "Song For You",
+        "Hey Bro",
+        "Incroyable Talent",
+        "Grands Espaces"
+      ]
+    },
+    {
+      "t": "Les trois refs d'Emile Londonien !",
+      "d": "2026-04-08",
+      "n": [
+        "Emile Londonien",
+        "Winter Jazz Festival du Touquet",
+        "Alicia Guiguen"
+      ]
+    }
+  ]
 }

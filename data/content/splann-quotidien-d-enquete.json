@@ -32,36 +32,551 @@
   "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
+      "titre": "Bagadoù : des agresseurs protégés par le silence, Solenne Durox sur France 3 Bretagne",
+      "date": "2026-12-06",
+      "noms": [
+        "Solenne Durox",
+        "Anna Quéré"
+      ],
+      "audio": "https://op3.dev/e,pg=c130f00b-b153-54f8-8129-773089e7c6d7/podcast.splann.org/audio/@splannenstudio/france-3-bretagne-solenne-durox-violences-sexuelles-bagadou.mp3",
+      "duree": 221
+    },
+    {
+      "titre": "Les salariés d'Eureden Glomel échappent à un pesticide anti-corvidés I Notre recap' de novembre 2026",
+      "date": "2026-12-02",
+      "noms": [
+        "Juliette Cabaço Roger",
+        "Nicolas Milice",
+        "Bagad de Vannes"
+      ],
+      "audio": "https://op3.dev/e,pg=c130f00b-b153-54f8-8129-773089e7c6d7/podcast.splann.org/audio/@splannenstudio/recap-novembre-2026.mp3",
+      "duree": 728
+    },
+    {
       "titre": "Comment mettre l'écologie au cœur de la présidentielle, avec Sylvain Ernault sur Radio Activ'",
       "date": "2026-11-20",
+      "noms": [
+        "Sylvain Ernault",
+        "Marc Mithouard",
+        "Charlotte Kerglonou",
+        "Margot Dinahet",
+        "Ferme de Trofalher",
+        "Léandre Mandard"
+      ],
       "audio": "https://op3.dev/e,pg=c130f00b-b153-54f8-8129-773089e7c6d7/podcast.splann.org/audio/@splannenstudio/radio-activ-reporterre-saint-brieuc-sylvain-ernault.mp3",
       "duree": 1130
     },
     {
       "titre": "L'investigation locale a le vent en poupe, avec Faustine Sternberg et Violette Artaud à Brest",
       "date": "2026-11-07",
+      "noms": [
+        "Violette Artaud",
+        "Gilles Triolier",
+        "Faustine Sternberg",
+        "Pierre-Yves Bulteau",
+        "Sébastien Durand"
+      ],
       "audio": "https://op3.dev/e,pg=c130f00b-b153-54f8-8129-773089e7c6d7/podcast.splann.org/audio/@splannenstudio/longueur-dondes-brest-investigation-locale-faustine-sternberg.mp3",
       "duree": 4400
     },
     {
       "titre": "Des rues de Saint-Malo polluées au cadmium | Notre récap' d'octobre 2026",
       "date": "2026-11-04",
+      "noms": [
+        "Juliette Cabaço Roger",
+        "Nicolas Milice",
+        "Focus La",
+        "Zad de Notre-Dame-Des-Landes"
+      ],
       "audio": "https://op3.dev/e,pg=c130f00b-b153-54f8-8129-773089e7c6d7/podcast.splann.org/audio/@splannenstudio/recap-octobre-2026.mp3",
       "duree": 660
-    },
-    {
-      "titre": "En Bretagne, l'union fait la force, avec Nicole Le Garrec | Cinq ans de « Splann ! »",
-      "date": "2026-11-01",
-      "audio": "https://op3.dev/e,pg=c130f00b-b153-54f8-8129-773089e7c6d7/podcast.splann.org/audio/@splannenstudio/cinq-ans-force-collectif.mp3",
-      "duree": 4161
-    },
-    {
-      "titre": "Grand entretien #5 : Histoire du turbo-poulet avec Axelle Playoust-Braure, journaliste",
-      "date": "2026-10-11",
-      "audio": "https://op3.dev/e,pg=c130f00b-b153-54f8-8129-773089e7c6d7/podcast.splann.org/audio/@splannenstudio/grand-entretien-turbo-poulets-axelle-playoust-braure.mp3",
-      "duree": 3466
     }
   ],
-  "derniere_activite": "2026-11-20",
-  "frequence_jours": 11
+  "derniere_activite": "2026-12-06",
+  "frequence_jours": 11,
+  "passages": [
+    {
+      "t": "Bagadoù : des agresseurs protégés par le silence, Solenne Durox sur France 3 Bretagne",
+      "d": "2026-12-06",
+      "n": [
+        "Solenne Durox",
+        "Anna Quéré"
+      ]
+    },
+    {
+      "t": "Les salariés d'Eureden Glomel échappent à un pesticide anti-corvidés I Notre recap' de novembre 2026",
+      "d": "2026-12-02",
+      "n": [
+        "Eureden Glomel",
+        "Juliette Cabaço Roger",
+        "Nicolas Milice",
+        "Bagad de Vannes"
+      ]
+    },
+    {
+      "t": "Comment mettre l'écologie au cœur de la présidentielle, avec Sylvain Ernault sur Radio Activ'",
+      "d": "2026-11-20",
+      "n": [
+        "Sylvain Ernault",
+        "Marc Mithouard",
+        "Charlotte Kerglonou",
+        "Margot Dinahet",
+        "Ferme de Trofalher"
+      ]
+    },
+    {
+      "t": "L'investigation locale a le vent en poupe, avec Faustine Sternberg et Violette Artaud à Brest",
+      "d": "2026-11-07",
+      "n": [
+        "Faustine Sternberg",
+        "Violette Artaud",
+        "Gilles Triolier",
+        "Sébastien Durand"
+      ]
+    },
+    {
+      "t": "Des rues de Saint-Malo polluées au cadmium | Notre récap' d'octobre 2026",
+      "d": "2026-11-04",
+      "n": [
+        "Juliette Cabaço Roger",
+        "Nicolas Milice",
+        "Focus La",
+        "Zad de Notre-Dame-Des-Landes"
+      ]
+    },
+    {
+      "t": "En Bretagne, l'union fait la force, avec Nicole Le Garrec | Cinq ans de « Splann ! »",
+      "d": "2026-11-01",
+      "n": [
+        "En Bretagne",
+        "Nicole Le Garrec",
+        "Violette Voldoire",
+        "Sylvain Ernault"
+      ]
+    },
+    {
+      "t": "Grand entretien #5 : Histoire du turbo-poulet avec Axelle Playoust-Braure, journaliste",
+      "d": "2026-10-11",
+      "n": [
+        "Axelle Playoust-Braure",
+        "Tomorrow Contest"
+      ]
+    },
+    {
+      "t": "Les fuites d'un méthaniseur « modèle » à Derval | Notre récap' de septembre 2026",
+      "d": "2026-10-10",
+      "n": [
+        "Juliette Cabaço Roger",
+        "Nicolas Milice",
+        "Focus Nouvelle",
+        "Clémence Morinière",
+        "Mathilde Hignet"
+      ]
+    },
+    {
+      "t": "La Région Bretagne sacrifie Kerliver, centre de formation à l'agro-écologie | Notre récap' d'août 2026",
+      "d": "2026-09-06",
+      "n": [
+        "Région Bretagne",
+        "Clément Samson",
+        "Focus Le",
+        "Christophe Sauvé"
+      ]
+    },
+    {
+      "t": "Des stades aux églises, connaître et contrer l'extrême droite radicale avec Streetpress",
+      "d": "2026-08-30",
+      "n": [
+        "Christophe-Cécil Garnier",
+        "Extrême Danger",
+        "Celtic People Against Racism"
+      ]
+    },
+    {
+      "t": "Les enquêtes qui nous ont marqués | Cinq ans de « Splann ! »",
+      "d": "2026-08-16",
+      "n": [
+        "Raphaël Baldos",
+        "Faustine Sternberg",
+        "Caroline Trouillet",
+        "Kristen Falc’hon"
+      ]
+    },
+    {
+      "t": "Au pays de l'agroindustrie, la loi d'urgence agricole fait un flop | Notre récap' de juillet 2026",
+      "d": "2026-08-04",
+      "n": [
+        "Nicolas Milice",
+        "Focus Loi",
+        "Région Bretagne"
+      ]
+    },
+    {
+      "t": "Enquêter sur l'extrême droite en Bretagne | Cinq ans de « Splann ! »",
+      "d": "2026-07-26",
+      "n": [
+        "Sylvain Ernault",
+        "Chloé Richard",
+        "Manon Boquen",
+        "Violette Voldoire"
+      ]
+    },
+    {
+      "t": "Grand entretien #4 : Pesticides et écocide avec Philippe Grandcolas, écologue auteur de « Loi Duplomb, le déba",
+      "d": "2026-07-14",
+      "n": [
+        "Philippe Grandcolas",
+        "Loi Duplomb",
+        "Annie Genevard",
+        "Laurent Duplomb"
+      ]
+    },
+    {
+      "t": "Révélation sur une nouvelle pollution minière en centre Bretagne | Notre récap' de juin 2026",
+      "d": "2026-07-13",
+      "n": [
+        "Clément Samson",
+        "Focus Imerys Glomel",
+        "Bénédicte Bonzi",
+        "Maël de Calan",
+        "Inspiré du Puy du Fou"
+      ]
+    },
+    {
+      "t": "Les « tisseuses de rêves », une arnaque enrobée d'ésotérisme | Notre récap' de mai 2026",
+      "d": "2026-06-13",
+      "n": [
+        "Nicolas Milice",
+        "Focus Accident",
+        "Erik Tegnér",
+        "Morbihan Yves Bleunven"
+      ]
+    },
+    {
+      "t": "« Les pêcheurs-artisans s’estiment lésés », Catherine Le Gall sur Prun'",
+      "d": "2026-05-25",
+      "n": [
+        "Catherine Le Gall",
+        "Robin Bouctot",
+        "Annelies Ilena",
+        "Annie Hillina",
+        "Selon Catherine Le Gall"
+      ]
+    },
+    {
+      "t": "Le parc marin d'Iroise continue d'approuver des dérogations d'épandage | Notre récap' d'avril 2026",
+      "d": "2026-05-17",
+      "n": [
+        "Nicolas Milice",
+        "Focus Nicolas Legendre",
+        "Imerys Glomel",
+        "Rapport Alloncle",
+        "Près de Nantes"
+      ]
+    },
+    {
+      "t": "Mettre les témoins au cœur de l'enquête, avec Samy Archimède et Isabelle Ellis à Brest",
+      "d": "2026-05-07",
+      "n": [
+        "Samy Archimède",
+        "Isabelle Ellis",
+        "Méridienne du Quartz",
+        "Élodie Nace",
+        "Stéphanie Gallet"
+      ]
+    },
+    {
+      "t": "Affaire Imerys Glomel : ce que révèle notre enquête, avec Celia Izoard sur la radio SUN",
+      "d": "2026-04-07",
+      "n": [
+        "Affaire Imerys Glomel",
+        "Celia Izoard",
+        "Imerys Glomel",
+        "Imerys de Glomel",
+        "Julia Vastel"
+      ]
+    },
+    {
+      "t": "Pourquoi la loi littoral n'empêche pas l'artificalisation des sols, avec Jérémie Szpirglas sur Radio Balises",
+      "d": "2026-04-07",
+      "n": [
+        "Jérémie Szpirglas",
+        "Port Mélite"
+      ]
+    },
+    {
+      "t": "Municipales en Bretagne, nos leçons en trois temps | Notre récap' de mars 2026",
+      "d": "2026-04-05",
+      "n": [
+        "Nicolas Milice",
+        "Luminiscence Rennes",
+        "Gaspard Koenig"
+      ]
+    },
+    {
+      "t": "Quand le climat se dérègle : s'adapter ou construire, il faut choisir | Le récap' de « Splann ! » de février 2",
+      "d": "2026-03-14",
+      "n": [
+        "Nicolas Milice",
+        "Bon Pote",
+        "Villes Futures"
+      ]
+    },
+    {
+      "t": "« L'enseignement privé agricole est un terrain privilégié pour l'agro-industrie », Faustine Sternberg sur SUN ",
+      "d": "2026-02-21",
+      "n": [
+        "Faustine Sternberg",
+        "En Bretagne",
+        "Julia Vastel"
+      ]
+    },
+    {
+      "t": "« La crise hospitalière est le résultat de choix politiques », Isabelle Jarjaille sur C-Lab",
+      "d": "2026-02-15",
+      "n": [
+        "Isabelle Jarjaille",
+        "Caroline Trouillet"
+      ]
+    },
+    {
+      "t": "Saint-Brieuc cède à la technopolice au nom de la propreté urbaine | Le récap' de « Splann ! » de janvier 2026",
+      "d": "2026-02-04",
+      "n": [
+        "Nicolas Milice",
+        "Polyclinique du Trégor"
+      ]
+    },
+    {
+      "t": "Littoral : comment stopper la bétonisation, avec Denis Vannier et Jérémie Szpirglas",
+      "d": "2026-01-25",
+      "n": [
+        "Denis Vannier",
+        "Jérémie Szpirglas",
+        "Ronan Le Delezir",
+        "Golfe du Morbihan",
+        "Arnaud Le Montagner"
+      ]
+    },
+    {
+      "t": "Embauches, projets, idées d'enquêtes... Notre FAQ de janvier 2026 avec Caroline Trouillet, Marianne Kerfriden ",
+      "d": "2026-01-21",
+      "n": [
+        "Caroline Trouillet",
+        "Marianne Kerfriden",
+        "Sylvain Ernault"
+      ]
+    },
+    {
+      "t": "Luttes, doutes et victoires avec Fleur Breteau, Inès Léraud, Rosy Auffray et Amélie Mougey",
+      "d": "2026-01-18",
+      "n": [
+        "Fleur Breteau",
+        "Inès Léraud",
+        "Rosy Auffray",
+        "Amélie Mougey",
+        "Cancer Colère"
+      ]
+    },
+    {
+      "t": "Nazim Yenier, le « berger » préféré de la fachosphère candidat à Brest | Le récap' de « Splann ! » de décembre",
+      "d": "2026-01-10",
+      "n": [
+        "Nazim Yenier",
+        "Nicolas Milice",
+        "Focus Municipales",
+        "Porcherie Avel",
+        "Talion Brest"
+      ]
+    },
+    {
+      "t": "« Soigner mieux avec moins, ces injonctions contradictoires qui cassent l'hôpital », Caroline Trouillet sur RK",
+      "d": "2025-12-28",
+      "n": [
+        "Caroline Trouillet",
+        "Morgan Large",
+        "Petite Lanterne",
+        "Isabelle Jarjaille"
+      ]
+    },
+    {
+      "t": "Enquêter au féminin : terrains, obstacles et stratégies, avec Inès Léraud et Morgan Large | Cinq ans de « Spla",
+      "d": "2025-12-24",
+      "n": [
+        "Inès Léraud",
+        "Morgan Large",
+        "Nathalie Barbe",
+        "Marianne Kerfriden",
+        "Catherine Le Gall"
+      ]
+    },
+    {
+      "t": "La politique RSA de Maël de Calan décortiquée par Kristen Falc'hon et ceux qui la vivent chez Pat Blabla sur T",
+      "d": "2025-12-20",
+      "n": [
+        "Maël de Calan",
+        "Kristen Falc'hon",
+        "Pat Blabla",
+        "Patrice Salaün",
+        "Kristen Falc’hon"
+      ]
+    },
+    {
+      "t": "« Maël de Calan s'attaque au messager », se désole Kristen Falc'hon sur Radio U",
+      "d": "2025-12-13",
+      "n": [
+        "Maël de Calan",
+        "Kristen Falc'hon",
+        "Kristen Falc’hon",
+        "Chloé Richard",
+        "Ici Breizh Izel"
+      ]
+    },
+    {
+      "t": "« Splann ! » refoulé du bilan RSA de Maël de Calan devant le patronat finistérien, Sylvain Ernault réagit sur ",
+      "d": "2025-12-10",
+      "n": [
+        "Maël de Calan",
+        "Sylvain Ernault",
+        "Chloé Richard"
+      ]
+    },
+    {
+      "t": "Immobilier, politique et liberté d'expression, la vie municipale sous pression à Crozon | Le récap' de « Splan",
+      "d": "2025-12-06",
+      "n": [
+        "Nicolas Milice",
+        "Anti-Tech Resistance",
+        "L’agenda de Splann"
+      ]
+    },
+    {
+      "t": "« Il faudrait un plan Marshall pour la santé et l'hôpital public », Isabelle Jarjaille sur CanalB",
+      "d": "2025-11-29",
+      "n": [
+        "Isabelle Jarjaille",
+        "Caroline Trouillet",
+        "France Santé"
+      ]
+    },
+    {
+      "t": "« L'enquête au long cours est une pratique très artisanale », Morgan Large sur Radio Vassivière",
+      "d": "2025-11-01",
+      "n": [
+        "Morgan Large",
+        "Hélène Servel",
+        "Grand Reporterre",
+        "Aurélie Van Den Daele",
+        "Angélique Clairand"
+      ]
+    },
+    {
+      "t": "Avec Atlantic’eau, un front transpartisan contre les pesticides | Le récap' de « Splann ! » d'octobre 2025",
+      "d": "2025-10-31",
+      "n": [
+        "Nicolas Milice",
+        "Focus Atlantic’eau",
+        "L’agenda de Splann"
+      ]
+    },
+    {
+      "t": "« L'hôpital subit les injonctions contradictoires du gouvernement », Caroline Trouillet sur SUN FM",
+      "d": "2025-10-26",
+      "n": [
+        "Caroline Trouillet",
+        "Isabelle Jarjaille"
+      ]
+    },
+    {
+      "t": "Le Finistère recrute un proche de Philippe de Villiers | Le récap' de « Splann ! » de septembre 2025",
+      "d": "2025-10-23",
+      "n": [
+        "Philippe de Villiers",
+        "Nicolas Milice",
+        "Focus Portrait",
+        "L’agenda de Splann"
+      ]
+    },
+    {
+      "t": "Du Relecq-Kerhuon à Vitré, blocage à tous les étages | Le récap' de « Splann ! » d'août 2025",
+      "d": "2025-09-20",
+      "n": [
+        "Nicolas Milice",
+        "Focus Au Relecq-Kerhuon",
+        "Brittany Ferries"
+      ]
+    },
+    {
+      "t": "Enquêter sur l'agriculture malgré l'adversité, avec Julie Lallouët-Geffroy et Nolwenn Weiler pour Bretagne cul",
+      "d": "2025-08-18",
+      "n": [
+        "Julie Lallouët-Geffroy",
+        "Nolwenn Weiler",
+        "Arnaud Wassmer",
+        "Yann Malo-Kerbrat"
+      ]
+    },
+    {
+      "t": "Nouvelles destructions du bocage dans le Trégor | Le récap' de « Splann ! » de juillet 2025",
+      "d": "2025-08-14",
+      "n": [
+        "Nicolas Milice",
+        "En Bretagne",
+        "L’agenda de Splann"
+      ]
+    },
+    {
+      "t": "« Pour enquêter, il faut passer à travers les ronces », Morgan Large sur RCF Bretagne Sud",
+      "d": "2025-08-06",
+      "n": [
+        "Morgan Large",
+        "Bretagne Sud",
+        "Claire Le Parc"
+      ]
+    },
+    {
+      "t": "Algues vertes : l'État condamné dans l'affaire Auffray | Le récap' de « Splann ! » de juin 2025",
+      "d": "2025-07-14",
+      "n": [
+        "Nicolas Milice",
+        "Jean-René Auffray",
+        "Notre-Dame du Kreisker",
+        "Phillipe Bizien",
+        "L’agenda de Splann"
+      ]
+    },
+    {
+      "t": "« Nous voulons être en contact direct avec le public », Julie Lallouët-Geffroy sur RCF Bretagne",
+      "d": "2025-07-02",
+      "n": [
+        "Julie Lallouët-Geffroy",
+        "Julie Rolland",
+        "Charte de Marseille"
+      ]
+    },
+    {
+      "t": "« Certains maires savent exploiter les failles de la loi littoral », Jérémie Szpirglas sur Canal B",
+      "d": "2025-06-20",
+      "n": [
+        "Jérémie Szpirglas",
+        "Lucie Louâpre",
+        "Denis Vannier"
+      ]
+    },
+    {
+      "t": "« Le terrain est la meilleure réponse à la désinformation », Pierre-Yves Bulteau sur Radio Trégor Goëlo",
+      "d": "2025-06-18",
+      "n": [
+        "Morgan Large"
+      ]
+    },
+    {
+      "t": "La procédure bâillon du président d'Evel'Up finit à la corbeille | Le récap' de « Splann ! » de mai 2025",
+      "d": "2025-06-15",
+      "n": [
+        "Aber Wrac’h",
+        "L’agenda de Splann"
+      ]
+    }
+  ]
 }

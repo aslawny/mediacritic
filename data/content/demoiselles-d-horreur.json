@@ -71,25 +71,29 @@
   "derniere_activite": "2022-12-05",
   "frequence_jours": 18,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-06",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mosthelpful",
+    "releve": "2026-12-09",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "Roger75003",
+        "titre": "Un podcast original et nécessaire",
+        "texte": "Enfin un podcast cinéma qui offre un angle neuf avec des références de qualité et une analyse fine. Je bois vos paroles et attends avec impatience le reste !"
+      },
+      {
+        "note": 5,
+        "auteur": "ArnaultMart",
+        "titre": "😎",
+        "texte": "Le format du podcast convient très bien à votre contenu, super complément à la chaîne YouTube ✌️💪"
+      },
+      {
+        "note": 5,
+        "auteur": "Alexandre Amouriq",
+        "titre": "A écouter dans le noir",
+        "texte": "Très chouette complément a ta video sur YouTube ! Vivement les autres épisodes :)"
+      }
     ]
   },
   "passages": [

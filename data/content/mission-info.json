@@ -28,6 +28,15 @@
   "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
+      "titre": "Comment améliorer sa lecture ?",
+      "date": "2026-12-02",
+      "noms": [
+        "Mission Info"
+      ],
+      "audio": "https://api.octopus.saooti.com/podcast/download/3168778.mp3?origin=rss",
+      "duree": 706
+    },
+    {
       "titre": "Comment se protéger des cyberattaques ?",
       "date": "2026-11-25",
       "audio": "https://api.octopus.saooti.com/podcast/download/3086389.mp3?origin=rss",
@@ -50,14 +59,55 @@
       "date": "2026-11-04",
       "audio": "https://api.octopus.saooti.com/podcast/download/2920335.mp3?origin=rss",
       "duree": 677
-    },
-    {
-      "titre": "Pourquoi les traces de dinosaures nous fascinent-elles autant ?",
-      "date": "2026-10-28",
-      "audio": "https://api.octopus.saooti.com/podcast/download/2848912.mp3?origin=rss",
-      "duree": 693
     }
   ],
-  "derniere_activite": "2026-11-25",
-  "frequence_jours": 7
+  "derniere_activite": "2026-12-02",
+  "frequence_jours": 7,
+  "passages": [
+    {
+      "t": "Comment améliorer sa lecture ?",
+      "d": "2026-12-02",
+      "n": [
+        "Mission Info"
+      ]
+    },
+    {
+      "t": "Pourquoi les traces de dinosaures nous fascinent-elles autant ?",
+      "d": "2026-10-28",
+      "n": [
+        "Elise Lambert"
+      ]
+    },
+    {
+      "t": "Fort Boyard : Comment protéger notre patrimoine ?",
+      "d": "2026-09-23",
+      "n": [
+        "Fort Boyard"
+      ]
+    },
+    {
+      "t": "Canicule et école : comment faire ?",
+      "d": "2026-09-02",
+      "n": [
+        "Myriam Bounafaa",
+        "Elise Lambert",
+        "Raphäl Yem",
+        "Jules Fougère"
+      ]
+    },
+    {
+      "t": "Que fait Sophie Adenot dans l'espace ?",
+      "d": "2026-09-02",
+      "n": [
+        "Sophie Adenot"
+      ]
+    },
+    {
+      "t": "Mondial 2026 : la Coupe de tous les records !",
+      "d": "2026-09-02",
+      "n": [
+        "Caraïbes le Curaçao"
+      ]
+    }
+  ]
 }

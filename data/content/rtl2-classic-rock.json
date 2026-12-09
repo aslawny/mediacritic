@@ -28,36 +28,638 @@
   "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
+      "titre": "100% DIGITAL - Dolly Parton, Blue Öyster Cult, KC & The Sunshine Band dans RTL2 Classic Rock (04/12/26)",
+      "date": "2026-12-04",
+      "noms": [
+        "Carole Vega",
+        "Classic Rock",
+        "Nashville Dolly Parton",
+        "Status Quo",
+        "Material World",
+        "Norman Greenbaum",
+        "Hot Chocolate",
+        "Isaac Hayes"
+      ],
+      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/9e565726-c2c3-419d-9c80-9736bea76383.mp3?_=1795619583",
+      "duree": 3832
+    },
+    {
+      "titre": "100% DIGITAL - Simon & Garfunkel, Eric Clapton, Bob Dylan dans RTL2 Classic Rock (27/11/26)",
+      "date": "2026-11-27",
+      "noms": [
+        "Carole Vega",
+        "Street Bridge Song",
+        "Nancy Sinatra",
+        "L'utopie de Stevie Wonder",
+        "Magnificent Seven",
+        "Chris Isaak",
+        "Roy Orbison",
+        "Won't Get Fooled Again"
+      ],
+      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/aec70f74-a755-48dd-8fad-08d6a3cd04eb.mp3?_=1795022283",
+      "duree": 4260
+    },
+    {
       "titre": "100% DIGITAL - The Mamas & the Papas, The Beautiful South, Blondie dans RTL2 Classic Rock (20/11/26)",
       "date": "2026-11-20",
+      "noms": [
+        "Carole Vega",
+        "Classic Rock",
+        "Love Is All",
+        "Roger Glover",
+        "Far Far Away",
+        "Tom Petty",
+        "David Bowie",
+        "Boomtown Rats"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/440913dd-c0f5-4b13-90fe-79071c52f0a2.mp3?_=1794470883",
       "duree": 3703
     },
     {
       "titre": "100% DIGITAL - Pink Floyd, The Motels, Kim Wilde dans RTL2 Classic Rock (13/11/26)",
       "date": "2026-11-13",
+      "noms": [
+        "Carole Vega",
+        "Classic Rock",
+        "Pink Floyd",
+        "Pat Benatar",
+        "L'énergie de Bryan Adams",
+        "Dire Straits",
+        "Midnight Oil",
+        "Dead Heart"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/fcb2cca1-526e-477e-983f-2e182ff47b24.mp3?_=1794239883",
       "duree": 3555
     },
     {
       "titre": "100% DIGITAL - The Beatles, Kiss, Chris Rea dans RTL2 Classic Rock (06/11/26)",
       "date": "2026-11-06",
+      "noms": [
+        "Carole Vega",
+        "While My Guitar Gently",
+        "Eric Clapton",
+        "Led Zeppelin",
+        "Immigrant Song",
+        "Bruce Springsteen",
+        "Nina Simone",
+        "Joe Cocker"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/1c21675d-e4c8-41ed-91e5-5f1ca1e31bf7.mp3?_=1793110983",
       "duree": 3496
-    },
-    {
-      "titre": "100% DIGITAL - Paul McCartney & Wings, Talking Heads, Pet Shop Boys dans RTL2 Classic Rock (30/10/26)",
-      "date": "2026-10-30",
-      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/1386b069-0ee7-43ef-8bad-7647c913b5fe.mp3?_=1793029685",
-      "duree": 3645
-    },
-    {
-      "titre": "100% DIGITAL - Supertramp, Aerosmith, Steppenwolf dans RTL2 Classic Rock (23/10/26)",
-      "date": "2026-10-23",
-      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/50802b73-ec93-46b5-b316-1225964460c1.mp3?_=1791376383",
-      "duree": 3871
     }
   ],
-  "derniere_activite": "2026-11-20",
-  "frequence_jours": 7
+  "derniere_activite": "2026-12-04",
+  "frequence_jours": 7,
+  "passages": [
+    {
+      "t": "100% DIGITAL - Dolly Parton, Blue Öyster Cult, KC & The Sunshine Band dans RTL2 Classic Rock (04/12/26)",
+      "d": "2026-12-04",
+      "n": [
+        "Dolly Parton",
+        "Blue Öyster Cult",
+        "Sunshine Band",
+        "Nashville Dolly Parton",
+        "Status Quo"
+      ]
+    },
+    {
+      "t": "100% DIGITAL - Simon & Garfunkel, Eric Clapton, Bob Dylan dans RTL2 Classic Rock (27/11/26)",
+      "d": "2026-11-27",
+      "n": [
+        "Eric Clapton",
+        "Bob Dylan",
+        "Street Bridge Song",
+        "Nancy Sinatra",
+        "L'utopie de Stevie Wonder"
+      ]
+    },
+    {
+      "t": "100% DIGITAL - The Mamas & the Papas, The Beautiful South, Blondie dans RTL2 Classic Rock (20/11/26)",
+      "d": "2026-11-20",
+      "n": [
+        "Beautiful South",
+        "Love Is All",
+        "Roger Glover",
+        "Far Far Away",
+        "Tom Petty"
+      ]
+    },
+    {
+      "t": "100% DIGITAL - Pink Floyd, The Motels, Kim Wilde dans RTL2 Classic Rock (13/11/26)",
+      "d": "2026-11-13",
+      "n": [
+        "Pink Floyd",
+        "Kim Wilde",
+        "Pat Benatar",
+        "L'énergie de Bryan Adams",
+        "Dire Straits"
+      ]
+    },
+    {
+      "t": "100% DIGITAL - The Beatles, Kiss, Chris Rea dans RTL2 Classic Rock (06/11/26)",
+      "d": "2026-11-06",
+      "n": [
+        "Chris Rea",
+        "While My Guitar Gently",
+        "Eric Clapton",
+        "Led Zeppelin",
+        "Immigrant Song"
+      ]
+    },
+    {
+      "t": "100% DIGITAL - Paul McCartney & Wings, Talking Heads, Pet Shop Boys dans RTL2 Classic Rock (30/10/26)",
+      "d": "2026-10-30",
+      "n": [
+        "Talking Heads",
+        "Pet Shop Boys",
+        "Silly Love Songs",
+        "Love Her Madly",
+        "Jim Morrison"
+      ]
+    },
+    {
+      "t": "100% DIGITAL - Supertramp, Aerosmith, Steppenwolf dans RTL2 Classic Rock (23/10/26)",
+      "d": "2026-10-23",
+      "n": [
+        "Rolling Stones",
+        "Roger Daltrey",
+        "Status Quo",
+        "Army Now",
+        "Tammy Wynette"
+      ]
+    },
+    {
+      "t": "100% DIGITAL - Lou Reed, Rod Stewart, Nancy Sinatra dans RTL2 Classic Rock (16/10/26)",
+      "d": "2026-10-16",
+      "n": [
+        "Lou Reed",
+        "Rod Stewart",
+        "Nancy Sinatra",
+        "Wild Side",
+        "Andy Warhol"
+      ]
+    },
+    {
+      "t": "100% DIGITAL - Linda Ronstadt, John Lennon, T. Rex dans RTL2 Classic Rock (09/10/26)",
+      "d": "2026-10-09",
+      "n": [
+        "Linda Ronstadt",
+        "John Lennon",
+        "It's So Easy",
+        "Buddy Holly",
+        "Georgy Porgy"
+      ]
+    },
+    {
+      "t": "100% DIGITAL - Kansas, Kate Bush, Jackson Browne dans RTL2 Classic Rock (02/10/26)",
+      "d": "2026-10-02",
+      "n": [
+        "Kate Bush",
+        "Jackson Browne",
+        "Neil Young",
+        "Dolly Parton",
+        "Will Always Love You"
+      ]
+    },
+    {
+      "t": "100% DIGITAL - AC/DC, Billy Idol, ZZ Top dans RTL2 Classic Rock (25/09/26)",
+      "d": "2026-09-25",
+      "n": [
+        "Billy Idol",
+        "Bruce Springsteen",
+        "Manfred Mann's Earth Band",
+        "Steve Miller Band",
+        "Electric Light Orchestra"
+      ]
+    },
+    {
+      "t": "100% DIGITAL - The Beatles, Joe Cocker, The Knack dans RTL2 Classic Rock (18/09/26)",
+      "d": "2026-09-18",
+      "n": [
+        "Joe Cocker",
+        "John Lennon",
+        "All Right Now",
+        "Since You Been Gone",
+        "Beach Boys"
+      ]
+    },
+    {
+      "t": "100% DIGITAL - Led Zeppelin, Creedence Clearwater Revival, XTC dans RTL2 Classic Rock (12/09/26)",
+      "d": "2026-09-11",
+      "n": [
+        "Led Zeppelin",
+        "Creedence Clearwater Revival",
+        "Jefferson Airplane",
+        "Peanut Butter",
+        "Buffalo Springfield"
+      ]
+    },
+    {
+      "t": "100% DIGITAL - The Rolling Stones, Fleetwood Mac, Bruce Springsteen dans RTL2 Classic Rock (04/09/26)",
+      "d": "2026-09-04",
+      "n": [
+        "Rolling Stones",
+        "Fleetwood Mac",
+        "Bruce Springsteen",
+        "Emotional Rescue",
+        "Blue Oyster Cult"
+      ]
+    },
+    {
+      "t": "L'intégrale - ZZ Top, Queen, Janis Joplin dans RTL2 Classic Rock (04/07/26)",
+      "d": "2026-07-04",
+      "n": [
+        "Janis Joplin",
+        "Creedence Clearwater Revival",
+        "American Pie",
+        "Eric Clapton",
+        "Bicycle Race"
+      ]
+    },
+    {
+      "t": "L'intégrale - The Rolling Stones, Dire Straits, Supertramp dans RTL2 Classic Rock (27/06/26)",
+      "d": "2026-06-27",
+      "n": [
+        "Rolling Stones",
+        "Dire Straits",
+        "Devil Santana",
+        "Oye Como Va The",
+        "I'll Be Around Dire"
+      ]
+    },
+    {
+      "t": "L'intégrale - Wanda Jackson, Marvin Gaye, Bruce Springsteen dans RTL2 Classic Rock (20/06/26)",
+      "d": "2026-06-20",
+      "n": [
+        "Wanda Jackson",
+        "Marvin Gaye",
+        "Bruce Springsteen",
+        "Let's Have",
+        "Dick Dale"
+      ]
+    },
+    {
+      "t": "L'intégrale - The Cramps, Patti LaBelle, Etta James dans RTL2 Classic Rock (13/06/26)",
+      "d": "2026-06-13",
+      "n": [
+        "Etta James",
+        "Goo Goo Muck",
+        "Dave Davies",
+        "All Day",
+        "Hot Chocolate"
+      ]
+    },
+    {
+      "t": "L'intégrale - Crosby, Stills & Nash, Kate Bush, Fleetwood Mac dans RTL2 Classic Rock (06/06/26)",
+      "d": "2026-06-06",
+      "n": [
+        "Kate Bush",
+        "Fleetwood Mac",
+        "Song Before",
+        "Happy Together",
+        "Grateful Dead"
+      ]
+    },
+    {
+      "t": "L'intégrale - Chuck Berry, Billy Joel, The Police dans RTL2 Classic Rock (30/05/26)",
+      "d": "2026-05-30",
+      "n": [
+        "Chuck Berry",
+        "Billy Joel",
+        "Beach Boys",
+        "Sweet Little Sixteen",
+        "John Lee Hooker"
+      ]
+    },
+    {
+      "t": "L'intégrale - Arrows, The Jam, The Rolling Stones dans RTL2 Classic Rock (23/05/26)",
+      "d": "2026-05-23",
+      "n": [
+        "Rolling Stones",
+        "Love Rock",
+        "N' Roll",
+        "Total Control",
+        "Cheap Trick"
+      ]
+    },
+    {
+      "t": "L'intégrale - Eagles, Joan Jett, The Clash dans RTL2 Classic Rock (16/05/26)",
+      "d": "2026-05-16",
+      "n": [
+        "Joan Jett",
+        "New Kid",
+        "Sharp Dressed Man",
+        "Alice Cooper",
+        "Magnificent Seven"
+      ]
+    },
+    {
+      "t": "L'intégrale - Harry Nilsson, The Smiths, Lovin' Spoonful dans RTL2 Classic Rock (09/05/26)",
+      "d": "2026-05-09",
+      "n": [
+        "Harry Nilsson",
+        "Lovin' Spoonful",
+        "Everybody's Talkin",
+        "Pink Floyd",
+        "Roy Harper"
+      ]
+    },
+    {
+      "t": "L'intégrale - AC/DC, The Who, The Cars dans RTL2 Classic Rock (02/05/26)",
+      "d": "2026-05-02",
+      "n": [
+        "Classic Rock Carole Vega",
+        "Angus Young",
+        "Mister Speed",
+        "Tom Jones",
+        "It's Not Unusual"
+      ]
+    },
+    {
+      "t": "L'intégrale - Iggy Pop, Van Morrison, Led Zeppelin dans RTL2 Classic Rock (24/04/26)",
+      "d": "2026-04-25",
+      "n": [
+        "Iggy Pop",
+        "Led Zeppelin",
+        "Roxy Music",
+        "Love Is The Drug",
+        "Always The Sun"
+      ]
+    },
+    {
+      "t": "L'intégrale - David Bowie, XTC, The Cure dans RTL2 Classic Rock (18/04/26)",
+      "d": "2026-04-18",
+      "n": [
+        "David Bowie",
+        "Talking Heads",
+        "Psycho Killer",
+        "Robert Palmer",
+        "Georgy Porgy"
+      ]
+    },
+    {
+      "t": "L'intégrale - Christopher Cross, Carly Simon, Joe Cocker dans RTL2 Classic Rock (11/04/26)",
+      "d": "2026-04-11",
+      "n": [
+        "Christopher Cross",
+        "Carly Simon",
+        "Joe Cocker",
+        "Andrew Gold",
+        "Lonely Boy"
+      ]
+    },
+    {
+      "t": "L'intégrale - Wilson Picket, The Doors, The Housemartins dans RTL2 Classic Rock (04/04/26)",
+      "d": "2026-04-04",
+      "n": [
+        "Wilson Picket",
+        "Classic Rock Carole Vega",
+        "Wilson Pickett",
+        "James Brown",
+        "Jimi Hendrix"
+      ]
+    },
+    {
+      "t": "L'intégrale - Canned Heat, Wings, The Clash dans RTL2 Classic Rock (28/03/26)",
+      "d": "2026-03-28",
+      "n": [
+        "Canned Heat",
+        "Classic Rock Carole Vega",
+        "Road Again",
+        "Blue Öyster Cult",
+        "Suzi Quatro"
+      ]
+    },
+    {
+      "t": "L'intégrale - Simon & Garfunkel, Roxy Music, Cat Stevens dans RTL2 Classic Rock (21/03/26)",
+      "d": "2026-03-21",
+      "n": [
+        "Roxy Music",
+        "Cat Stevens",
+        "Bee Gees",
+        "Whiter Shade",
+        "Procol Harum"
+      ]
+    },
+    {
+      "t": "L'intégrale - The Rolling Stones, The Kinks, Supertramp dans RTL2 Classic Rock (14/03/26)",
+      "d": "2026-03-14",
+      "n": [
+        "Rolling Stones",
+        "Can't Get No",
+        "Satisfaction des Rolling Stones",
+        "Keith Richards",
+        "Rising Sun"
+      ]
+    },
+    {
+      "t": "L'intégrale - Dusty Springfield, Kate Bush, Jefferson Airplane dans RTL2 Classic Rock (07/03/26)",
+      "d": "2026-03-07",
+      "n": [
+        "Dusty Springfield",
+        "Kate Bush",
+        "Jefferson Airplane",
+        "Preacher Man",
+        "Janis Joplin"
+      ]
+    },
+    {
+      "t": "L'intégrale - Dire Straits, T. Rex, Electric Light Orchestra dans RTL2 Classic Rock (28/02/26)",
+      "d": "2026-02-28",
+      "n": [
+        "Dire Straits",
+        "Electric Light Orchestra",
+        "Bruce Springsteen",
+        "Manfred Mann's Earth Band",
+        "Stevie Nicks"
+      ]
+    },
+    {
+      "t": "L'intégrale - Lynyrd Skynyrd, Bob Dylan, Prince dans RTL2 Classic Rock (21/02/26)",
+      "d": "2026-02-21",
+      "n": [
+        "Lynyrd Skynyrd",
+        "Bob Dylan",
+        "Sweet Home Alabama",
+        "Neil Young",
+        "Stealers Wheel"
+      ]
+    },
+    {
+      "t": "L'intégrale - The Beach Boys, Paul McCartney, Scorpions dans RTL2 Classic Rock (14/02/26)",
+      "d": "2026-02-14",
+      "n": [
+        "Beach Boys",
+        "God Only Knows",
+        "Pete Townshend",
+        "Maybe I'm Amazed",
+        "Joe Cocker"
+      ]
+    },
+    {
+      "t": "L'intégrale - Elton John, Pink Floyd, Tina Turner dans RTL2 Classic Rock (07/02/26)",
+      "d": "2026-02-07",
+      "n": [
+        "Elton John",
+        "Pink Floyd",
+        "Tina Turner",
+        "Saturday Night's Alright",
+        "George Harrison"
+      ]
+    },
+    {
+      "t": "L'intégrale - The Band, The Clash, The Rolling Stones dans RTL2 Classic Rock (31/01/25)",
+      "d": "2026-01-31",
+      "n": [
+        "Rolling Stones",
+        "Hot Chocolate",
+        "Roger Glover",
+        "Love Is All",
+        "Steely Dan"
+      ]
+    },
+    {
+      "t": "L'intégrale - Kiss, Supertramp, Led Zeppelin dans RTL2 Classic Rock (24/01/26)",
+      "d": "2026-01-24",
+      "n": [
+        "Led Zeppelin",
+        "Crazy Crazy Nights",
+        "Bon Jovi",
+        "Black Velvet",
+        "Alannah Myles"
+      ]
+    },
+    {
+      "t": "L'intégrale - Little Richard, Fleetwood Mac, Buffalo Springfield dans RTL2 Classic Rock (17/01/26)",
+      "d": "2026-01-17",
+      "n": [
+        "Little Richard",
+        "Fleetwood Mac",
+        "Buffalo Springfield",
+        "Classic Rock Carole Vega",
+        "Jackie Brenston"
+      ]
+    },
+    {
+      "t": "L'intégrale - Elton John, Van Halen, Blue Öyster Cult dans RTL2 Classic Rock (10/01/26)",
+      "d": "2026-01-10",
+      "n": [
+        "Elton John",
+        "Blue Öyster Cult",
+        "Honky Cat",
+        "Christopher Cross",
+        "Chris de Burgh"
+      ]
+    },
+    {
+      "t": "L'intégrale - Bob Dylan, ZZ Top, David Bowie dans RTL2 Classic Rock (03/01/26)",
+      "d": "2026-01-03",
+      "n": [
+        "Bob Dylan",
+        "David Bowie",
+        "Joan Baez",
+        "Joni Mitchell",
+        "Patti Smith"
+      ]
+    },
+    {
+      "t": "L'intégrale - James Brown, JJ Cale, Deep Purple dans RTL2 Classic Rock (27/12/25)",
+      "d": "2025-12-27",
+      "n": [
+        "James Brown",
+        "Deep Purple",
+        "Here Comes",
+        "Tom Petty",
+        "Ram Jam"
+      ]
+    },
+    {
+      "t": "L'intégrale - The Ronettes, Queen, John Lennon dans RTL2 Classic Rock (20/12/25)",
+      "d": "2025-12-20",
+      "n": [
+        "John Lennon",
+        "Jingle Bell Rock",
+        "Bobby Helms",
+        "Sleigh Ride",
+        "Motown de Stevie Wonder"
+      ]
+    },
+    {
+      "t": "L'intégrale - The Knack, Velvet Underground, The Rolling Stones dans RTL2 Classic Rock (13/12/25)",
+      "d": "2025-12-15",
+      "n": [
+        "Velvet Underground",
+        "Rolling Stones",
+        "Bob Dylan",
+        "It's All Over Now",
+        "Baby Blue"
+      ]
+    },
+    {
+      "t": "L'intégrale - David Bowie, Electric Light Orchestra, Toto dans RTL2 Classic Rock (06/12/25)",
+      "d": "2025-12-06",
+      "n": [
+        "David Bowie",
+        "Electric Light Orchestra",
+        "Ziggy Stardust",
+        "Frank Zappa",
+        "John Lennon"
+      ]
+    },
+    {
+      "t": "L'intégrale - Supertramp, Led Zeppelin, Fleetwood Mac dans RTL2 Classic Rock (29/11/25)",
+      "d": "2025-11-29",
+      "n": [
+        "Led Zeppelin",
+        "Fleetwood Mac",
+        "Doobie Brothers",
+        "Robert Palmer",
+        "Rare Earth"
+      ]
+    },
+    {
+      "t": "L'intégrale - Queen, Joe Cocker, Small Faces dans RTL2 Classic Rock (22/11/25)",
+      "d": "2025-11-22",
+      "n": [
+        "Joe Cocker",
+        "Small Faces",
+        "Status Quo",
+        "Bill Withers",
+        "Papa Was"
+      ]
+    },
+    {
+      "t": "L'intégrale - Lou Reed, Aerosmith, Iggy Pop dans RTL2 Classic Rock (15/11/25)",
+      "d": "2025-11-15",
+      "n": [
+        "Lou Reed",
+        "Iggy Pop",
+        "Carole King",
+        "Al Stewart",
+        "Fast Lane"
+      ]
+    },
+    {
+      "t": "L'intégrale - The Beatles, Paul Simon, The Kinks dans RTL2 Classic Rock (08/11/25)",
+      "d": "2025-11-08",
+      "n": [
+        "Paul Simon",
+        "Cat Stevens",
+        "Bob Dylan",
+        "Elton John",
+        "Pinball Wizard"
+      ]
+    },
+    {
+      "t": "L'intégrale - Alice Cooper, Neil Young, The Doors dans RTL2 Classic Rock (01/11/25)",
+      "d": "2025-11-01",
+      "n": [
+        "Alice Cooper",
+        "Neil Young",
+        "Steve Miller Band",
+        "George Thorogood",
+        "Rolling Stones"
+      ]
+    }
+  ]
 }

@@ -26,6 +26,14 @@
   "updatedAt": "2026-07-31",
   "episodes_recents": [
     {
+      "titre": "Bienvenue à la Oissel Academy !",
+      "date": "2026-12-07",
+      "noms": [
+        "Oissel Academy"
+      ],
+      "video": "LWClcNiO1YQ"
+    },
+    {
       "titre": "Merci Roncherolles !",
       "date": "2025-06-29",
       "video": "zmcDvtqGe0Q"
@@ -33,6 +41,9 @@
     {
       "titre": "masse et volume (5ème)",
       "date": "2022-04-27",
+      "noms": [
+        "Conclusion Voici"
+      ],
       "video": "xXJ8Kd6bXDQ"
     },
     {
@@ -43,17 +54,20 @@
     {
       "titre": "La tension électrique (4ème) - nouvelle version",
       "date": "2022-01-11",
+      "noms": [
+        "Outro Me"
+      ],
       "video": "svSIYd_qH14"
-    },
-    {
-      "titre": "LA DISSOLUTION (5ème)",
-      "date": "2021-05-25",
-      "video": "0TOZUsXdzAE"
     }
   ],
-  "derniere_activite": "2025-06-29",
-  "frequence_jours": 34,
+  "derniere_activite": "2026-12-07",
+  "frequence_jours": 50,
   "videos": [
+    {
+      "titre": "Bienvenue à la Oissel Academy !",
+      "date": "2026-12-07",
+      "video": "LWClcNiO1YQ"
+    },
     {
       "titre": "Merci Roncherolles !",
       "date": "2025-06-29",
@@ -123,11 +137,29 @@
       "titre": "LES CONSTITUANTS DES BOISSONS GAZEUSES (5ème)",
       "date": "2020-12-02",
       "video": "o0IPmwGv25k"
+    }
+  ],
+  "passages": [
+    {
+      "t": "Bienvenue à la Oissel Academy !",
+      "d": "2026-12-07",
+      "n": [
+        "Oissel Academy"
+      ]
     },
     {
-      "titre": "LES SOLUTIONS ACIDES ET BASIQUES - version 2020 (3ème)",
-      "date": "2020-11-24",
-      "video": "pqv4z05lRRw"
+      "t": "masse et volume (5ème)",
+      "d": "2022-04-27",
+      "n": [
+        "Conclusion Voici"
+      ]
+    },
+    {
+      "t": "La tension électrique (4ème) - nouvelle version",
+      "d": "2022-01-11",
+      "n": [
+        "Outro Me"
+      ]
     }
   ]
 }
