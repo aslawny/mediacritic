@@ -28,34 +28,541 @@
     {
       "titre": "064/365 - 13 août - Mario Cuck Double Dash",
       "date": "2026-08-13",
+      "noms": [
+        "Alfred Hitchcock",
+        "Manuel Valls",
+        "Super Nintendo",
+        "Sebastian Stan",
+        "Gibson Les Paul"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/641a64789ba70b00118bbd9c/e/6a7d20be51319a521dcf5b24/media.mp3",
       "duree": 5874
     },
     {
       "titre": "063/365 - 9 juil. - Monsieur Tasty Crousty",
       "date": "2026-07-09",
+      "noms": [
+        "Soudan du Sud"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/641a64789ba70b00118bbd9c/e/6a4ea608fe878dc8e243cbbd/media.mp3",
       "duree": 4909
     },
     {
       "titre": "062/365 - 15 juin - Ma France, mon Lidl, mon PQ",
       "date": "2026-06-15",
+      "noms": [
+        "Claude Brasseur",
+        "Johnny Hallyday",
+        "Among Us"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/641a64789ba70b00118bbd9c/e/6a2f56cc252d86e8461a59f3/media.mp3",
       "duree": 4622
     },
     {
       "titre": "061/365 - 19 mai - Belles demeures",
       "date": "2026-05-19",
+      "noms": [
+        "Belva Ann Bennett Lockwood",
+        "Sophia Loren",
+        "Thomas Vinterberg",
+        "Wii Fit"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/641a64789ba70b00118bbd9c/e/6a0b691ecdab12b21ca91755/media.mp3",
       "duree": 5568
     },
     {
       "titre": "060/365 - 5 févr. - Mon pompiste, sa bataille",
       "date": "2026-02-05",
+      "noms": [
+        "Lou Andreas Salomé",
+        "Michael Mann",
+        "Daniel Balavoine",
+        "Mia Hansen"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/641a64789ba70b00118bbd9c/e/6983a8a937d752e9a35c454d/media.mp3",
       "duree": 5223
     }
   ],
   "derniere_activite": "2026-08-13",
-  "frequence_jours": 27
+  "frequence_jours": 27,
+  "passages": [
+    {
+      "t": "064/365 - 13 août - Mario Cuck Double Dash",
+      "d": "2026-08-13",
+      "n": [
+        "Mario Cuck Double Dash",
+        "Alfred Hitchcock",
+        "Manuel Valls",
+        "Super Nintendo",
+        "Sebastian Stan"
+      ]
+    },
+    {
+      "t": "063/365 - 9 juil. - Monsieur Tasty Crousty",
+      "d": "2026-07-09",
+      "n": [
+        "Monsieur Tasty Crousty",
+        "Soudan du Sud"
+      ]
+    },
+    {
+      "t": "062/365 - 15 juin - Ma France, mon Lidl, mon PQ",
+      "d": "2026-06-15",
+      "n": [
+        "Claude Brasseur",
+        "Johnny Hallyday",
+        "Among Us"
+      ]
+    },
+    {
+      "t": "061/365 - 19 mai - Belles demeures",
+      "d": "2026-05-19",
+      "n": [
+        "Belva Ann Bennett Lockwood",
+        "Sophia Loren",
+        "Thomas Vinterberg",
+        "Wii Fit"
+      ]
+    },
+    {
+      "t": "060/365 - 5 févr. - Mon pompiste, sa bataille",
+      "d": "2026-02-05",
+      "n": [
+        "Lou Andreas Salomé",
+        "Michael Mann",
+        "Daniel Balavoine",
+        "Mia Hansen"
+      ]
+    },
+    {
+      "t": "059/365 - 1er janv. - Le roi du Dary Cowl",
+      "d": "2026-01-01",
+      "n": [
+        "Dary Cowl",
+        "Frankenstein de Mary Shelley",
+        "Ellis Island",
+        "Attrape-cœurs de Salinger",
+        "Maurice Chevalier"
+      ]
+    },
+    {
+      "t": "058/365 - 5 déc. - Enterrement de fer",
+      "d": "2025-12-05",
+      "n": [
+        "Walter Elias Disney",
+        "Johnny Hallyday"
+      ]
+    },
+    {
+      "t": "057/365 - 17 avr. - Dr. Kawazaki - Entraîne ta moto",
+      "d": "2025-04-17",
+      "n": [
+        "Grosses Têtes"
+      ]
+    },
+    {
+      "t": "056/365 - 3 avr. - Pink Pony Pony Roan Roan Express Club",
+      "d": "2025-04-03",
+      "n": [
+        "Pink Pony Pony Roan",
+        "Roan Express Club",
+        "Pony Express",
+        "Jesse James"
+      ]
+    },
+    {
+      "t": "055/365 - 20 mars - Tricycle à quatre roues",
+      "d": "2025-03-20",
+      "n": [
+        "Isaac Newton",
+        "Henrik Ibsen",
+        "Andrée Chedid",
+        "Spike Lee"
+      ]
+    },
+    {
+      "t": "054/365 - 6 mars - Pink Floyd et Oli",
+      "d": "2025-03-06",
+      "n": [
+        "Pink Floyd",
+        "Cyrano de Bergerac",
+        "Clémentine Delait",
+        "David Gilmour",
+        "Leïla Bekhti"
+      ]
+    },
+    {
+      "t": "053/365 - 20 févr. - Smells Like Skyrim Spirit",
+      "d": "2025-02-20",
+      "n": [
+        "Smells Like Skyrim Spirit",
+        "Jules Durand",
+        "Sydney Poitier",
+        "Kurt Cobain"
+      ]
+    },
+    {
+      "t": "052/365 - 6 févr. - La chance la PWOUTSSSSINE",
+      "d": "2025-02-06",
+      "n": [
+        "François Truffaut",
+        "Christine Boutin",
+        "Bob Marley"
+      ]
+    },
+    {
+      "t": "051/365 - 16 nov. - Gérard Changevin",
+      "d": "2024-11-16",
+      "n": [
+        "Gérard Changevin",
+        "Sœur Emmanuelle",
+        "Shigeru Miyamoto",
+        "Clark Gable",
+        "Maggie Gyllenhaal"
+      ]
+    },
+    {
+      "t": "050/365 -14 nov. - Bruit de suspect dans Fall Guys",
+      "d": "2024-11-14",
+      "n": [
+        "Fall Guys",
+        "Flora Tristan",
+        "Marguerite Thibert",
+        "Patrick Sébastien",
+        "Stéphane Bern"
+      ]
+    },
+    {
+      "t": "049/365 - 10 oct. - Chanteur, acteur, réalisateur, zombie, Rob",
+      "d": "2024-10-11",
+      "n": [
+        "Ed Wood",
+        "Jonathan Littell",
+        "Orson Welles"
+      ]
+    },
+    {
+      "t": "048/365 - 26 sept. - Elle mange Pink Floyd",
+      "d": "2024-09-30",
+      "n": [
+        "Pink Floyd",
+        "Serena Williams",
+        "Jacques Chirac"
+      ]
+    },
+    {
+      "t": "047/365 - 12 sept. - Johnny Cache-cache dans une tombe",
+      "d": "2024-09-16",
+      "n": [
+        "Johnny Cache-cache",
+        "Guillaume Le Gentil",
+        "Mylène Farmer",
+        "Michel Drucker",
+        "Hans Zimmer"
+      ]
+    },
+    {
+      "t": "046/365 - 29 août - Geoffrey qui vient de Paris",
+      "d": "2024-08-29",
+      "n": [
+        "Michael Faraday",
+        "Ingrid Bergman",
+        "Michael Jackson"
+      ]
+    },
+    {
+      "t": "045/365 -15 août - Fais-moi le zglurx, pas le zburb",
+      "d": "2024-08-15",
+      "n": [
+        "Louise Colet",
+        "Pierre Dac",
+        "Marie Besnard"
+      ]
+    },
+    {
+      "t": "044/365 - 1er août - Délicieuse chronique sauce Bourdieu",
+      "d": "2024-08-01",
+      "n": [
+        "Pierre Bourdieu",
+        "Mac Lesggy",
+        "Damien Saez",
+        "Suzi Gardner",
+        "Sara Giraudeau"
+      ]
+    },
+    {
+      "t": "043/365 - 18 juil. - Tatouage PictoChat (Les Gargarismes du Suceur)",
+      "d": "2024-07-18",
+      "n": [
+        "Gargarismes du Suceur",
+        "Jane Austen",
+        "Madame Soleil",
+        "Nelson Mandela",
+        "Paul Verhoeven"
+      ]
+    },
+    {
+      "t": "042/365 - 4 juil. - Good Morning USA",
+      "d": "2024-07-04",
+      "n": [
+        "Good Morning",
+        "Lewis Caroll",
+        "Marie Curie",
+        "Tah Rahim"
+      ]
+    },
+    {
+      "t": "041/365 - 20 juin - OXYDE DE FER emmerde le Front National",
+      "d": "2024-06-21",
+      "n": [
+        "Front National",
+        "Jean Moulin",
+        "Jean-Marie Le Pen",
+        "Nicole Kidman"
+      ]
+    },
+    {
+      "t": "040/365 - 28 mars - La France a un incroyable bourreau",
+      "d": "2024-06-13",
+      "n": [
+        "Jeudi Saint",
+        "Aristide Briand",
+        "Lady Gaga",
+        "Cyrano de Bergerac"
+      ]
+    },
+    {
+      "t": "039/365 - 14 mars - Podcast de gauche",
+      "d": "2024-03-14",
+      "n": [
+        "Albert Einstein",
+        "Karl Marx",
+        "Jacques Antoine",
+        "Michael Caine",
+        "Quincy Jones"
+      ]
+    },
+    {
+      "t": "038/365 - 7 mars - Pierre De Palma",
+      "d": "2024-03-07",
+      "n": [
+        "Pierre De Palma",
+        "Burgraves de Victor Hugo",
+        "Alexander Graham Bell",
+        "Bryan Cranston",
+        "Martin Luther King"
+      ]
+    },
+    {
+      "t": "037/365 - 21 févr. - Francis Holster (ft. Sosie de Robert de Niro dans Heat)",
+      "d": "2024-02-21",
+      "n": [
+        "Francis Holster",
+        "Sosie de Robert de Niro",
+        "Jeanne Calment",
+        "Sacha Guitry",
+        "Sam Peckinpah"
+      ]
+    },
+    {
+      "t": "036/365 - 15 févr. - Dans le cul",
+      "d": "2024-02-15",
+      "n": [
+        "Cesar Romero",
+        "Matt Groening",
+        "Axelle Red"
+      ]
+    },
+    {
+      "t": "034/365 - 1er févr. - Nico chante Mike Brant",
+      "d": "2024-02-01",
+      "n": [
+        "Mike Brant",
+        "Tartuffe de Molière",
+        "Thomas Edison",
+        "Claude François"
+      ]
+    },
+    {
+      "t": "033/365 - 25 janv. - Jean-Marie Rowling",
+      "d": "2024-01-25",
+      "n": [
+        "Jean-Marie Rowling",
+        "Al Capone",
+        "Irina Dovgan",
+        "Volodymyr Zelensky",
+        "Alicia Keys"
+      ]
+    },
+    {
+      "t": "032/365 - 18 janv. - The Dark Side of Marc-Emmanuel",
+      "d": "2024-01-18",
+      "n": [
+        "Dark Side",
+        "Sylvain Maréchal",
+        "Takeshi Kitano",
+        "Valérie Damidot",
+        "Simonne Monet-Chartrand"
+      ]
+    },
+    {
+      "t": "031/365 - 11 janv. - Les poubelles du Premium",
+      "d": "2024-01-11",
+      "n": [
+        "Jules César",
+        "Petit Chaperon Rouge",
+        "Alice Paul",
+        "Bernard Blier",
+        "Albert Dupontel"
+      ]
+    },
+    {
+      "t": "030/365 - 4 janv. - Deurms Khalifa",
+      "d": "2024-01-04",
+      "n": [
+        "Deurms Khalifa",
+        "Vivant Denon",
+        "James Bond"
+      ]
+    },
+    {
+      "t": "029/365 - 9 nov. - La chute des Whomps de Berlin",
+      "d": "2023-11-09",
+      "n": [
+        "Whomps de Berlin",
+        "Mabel Normand",
+        "Raymond Devos",
+        "Juan Luis",
+        "Chris Jericho"
+      ]
+    },
+    {
+      "t": "028/365 - 2 nov. - Le courrier des lecteur-ice-s",
+      "d": "2023-11-02",
+      "n": [
+        "Daniel Boone",
+        "Jean-Luc Reichmann",
+        "Jacques Mesrine",
+        "Michael Jackson",
+        "Eva Cassidy"
+      ]
+    },
+    {
+      "t": "027/365 - 26 oct. - Nés sous Carmouze (ft. Batiste De Oliveira)",
+      "d": "2023-10-26",
+      "n": [
+        "Batiste De Oliveira",
+        "François Mitterrand",
+        "Hillary Clinton",
+        "Patrice Carmouze",
+        "Mike Godwin"
+      ]
+    },
+    {
+      "t": "026/365 - 19 oct. - Mo-mo-motus !",
+      "d": "2023-10-19",
+      "n": [
+        "Robert Hue",
+        "Thierry Beccaro",
+        "Agnès Jaoui",
+        "Jon Favreau",
+        "Star Wars"
+      ]
+    },
+    {
+      "t": "025/365 - 12 oct. - 10 heures de bruits d'obus",
+      "d": "2023-10-12",
+      "n": [
+        "Jeanne Labrosse",
+        "Luciano Pavarotti",
+        "Clémentine Célarié",
+        "Patrick Bosso",
+        "Hugh Jackman"
+      ]
+    },
+    {
+      "t": "024/365 - 5 oct. - Pastille anti-vomitive",
+      "d": "2023-10-05",
+      "n": [
+        "Denis Diderot",
+        "Louis Lumière",
+        "Ray Kroc",
+        "Marie Laforêt",
+        "Philippe Corti"
+      ]
+    },
+    {
+      "t": "023/365 - 28 sept. - Joyeux anniversaire Florian !",
+      "d": "2023-09-28",
+      "n": [
+        "Marcello Mastroianni",
+        "Brigitte Bardot",
+        "William Edward Boeing",
+        "Naomi Watts",
+        "Miles Davis"
+      ]
+    },
+    {
+      "t": "022/365 - 21 sept. - Comme d'habitude (ALL STARS)",
+      "d": "2023-09-21",
+      "n": [
+        "L'incendie du Reichstag",
+        "Leonard Cohen",
+        "Stephen King",
+        "Ethan Coen"
+      ]
+    },
+    {
+      "t": "021/365 - 14 sept. - Sheeeeeesh Ivan Pavlov",
+      "d": "2023-09-14",
+      "n": [
+        "Sheeeeeesh Ivan Pavlov",
+        "Olympe de Gouges",
+        "Ivan Pavlov",
+        "Olivier Bouygues",
+        "Bong Joon-ho"
+      ]
+    },
+    {
+      "t": "020/365 - 7 sept. - Mac Miller ou McDonald's ?",
+      "d": "2023-09-07",
+      "n": [
+        "Mac Miller",
+        "Tristan Bernard",
+        "Buddy Holly",
+        "Dario Argento"
+      ]
+    },
+    {
+      "t": "019/365 - 31 août - Ave Maria Montessori (ft. Jeanne Chartier)",
+      "d": "2023-08-31",
+      "n": [
+        "Ave Maria Montessori",
+        "Jeanne Chartier",
+        "Richard Gere",
+        "Edwy Plenel",
+        "Maria Montessori"
+      ]
+    },
+    {
+      "t": "018/365 - 24 août - Le p'Titanic dans la Vologne",
+      "d": "2023-08-24",
+      "n": [
+        "Saint Barthélémy",
+        "Jean-Michel Jarre",
+        "Pierre Palmade",
+        "Air Transat",
+        "Hideo Kojima"
+      ]
+    },
+    {
+      "t": "017/365 - 17 août - Shirley de Tazmanie",
+      "d": "2023-08-17",
+      "n": [
+        "Shirley de Tazmanie",
+        "Robert de Niro",
+        "Sean Penn"
+      ]
+    }
+  ]
 }

@@ -31,34 +31,527 @@
     {
       "titre": "105 - YAIGBTTAC (Yet Another Incremental Game But This Time About Coding)",
       "date": "2026-02-23",
+      "noms": [
+        "Tristan Debroise",
+        "Page Steam",
+        "Hollywood Racers",
+        "Anton Monjon"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/693c23c79278bf5c1c398c0e/e/699c75a3e58ea9113824ddf5/media.mp3",
       "duree": 4519
     },
     {
       "titre": "104 - Fire Hero : plongez dans les coulisses d'un jeu tout feu tout flamme",
       "date": "2025-12-19",
+      "noms": [
+        "Cédric Roux",
+        "Florian Estour",
+        "Page Steam Fire Hero",
+        "Anton Monjon"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/693c23c79278bf5c1c398c0e/e/6945ddd8921dd3db0b98a65c/media.mp3",
       "duree": 4535
     },
     {
       "titre": "103 - Wordatro! : Jouez avec les mots de Ralph !",
       "date": "2025-03-10",
+      "noms": [
+        "Ralph Nicolas",
+        "Page Steam Wordatro",
+        "Anton Monjon"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/693c23c79278bf5c1c398c0e/e/f32ccfee-7eee-4ac7-abb7-19931f2434d9/media.mp3",
       "duree": 4850
     },
     {
       "titre": "102 - Post-mortem Dawnmaker avec Adrian Gaudebert",
       "date": "2024-09-26",
+      "noms": [
+        "Adrian Gaudebert",
+        "Page Steam Dawnmaker",
+        "Video Making Successful Indie",
+        "Problem Changes Your",
+        "Shape Up",
+        "Livres Children",
+        "Anton Monjon"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/693c23c79278bf5c1c398c0e/e/c4b20e4b-796d-48e5-bce8-24f0c27202b4/media.mp3",
       "duree": 6541
     },
     {
       "titre": "101 - Dev Playdate avec Ludovic",
       "date": "2023-11-18",
+      "noms": [
+        "Ludovic Bas",
+        "Doc Playdate",
+        "Tuto Playdate",
+        "Anton Monjon"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/693c23c79278bf5c1c398c0e/e/a4a6bf2b-d335-4ad0-b10d-25e9e3d24564/media.mp3",
       "duree": 2276
     }
   ],
   "derniere_activite": "2026-02-23",
-  "frequence_jours": 7
+  "frequence_jours": 7,
+  "passages": [
+    {
+      "t": "105 - YAIGBTTAC (Yet Another Incremental Game But This Time About Coding)",
+      "d": "2026-02-23",
+      "n": [
+        "Yet Another Incremental Game",
+        "But This Time About",
+        "Tristan Debroise",
+        "Page Steam",
+        "Hollywood Racers"
+      ]
+    },
+    {
+      "t": "104 - Fire Hero : plongez dans les coulisses d'un jeu tout feu tout flamme",
+      "d": "2025-12-19",
+      "n": [
+        "Fire Hero",
+        "Cédric Roux",
+        "Florian Estour",
+        "Page Steam Fire Hero"
+      ]
+    },
+    {
+      "t": "103 - Wordatro! : Jouez avec les mots de Ralph !",
+      "d": "2025-03-10",
+      "n": [
+        "Ralph Nicolas",
+        "Page Steam Wordatro"
+      ]
+    },
+    {
+      "t": "102 - Post-mortem Dawnmaker avec Adrian Gaudebert",
+      "d": "2024-09-26",
+      "n": [
+        "Post-mortem Dawnmaker",
+        "Adrian Gaudebert",
+        "Page Steam Dawnmaker",
+        "Video Making Successful Indie",
+        "Problem Changes Your"
+      ]
+    },
+    {
+      "t": "101 - Dev Playdate avec Ludovic",
+      "d": "2023-11-18",
+      "n": [
+        "Dev Playdate",
+        "Ludovic Bas",
+        "Doc Playdate",
+        "Tuto Playdate"
+      ]
+    },
+    {
+      "t": "100 - Episode spécial avant une petite pause",
+      "d": "2023-11-12",
+      "n": [
+        "Let's Go",
+        "Benjamin Consol",
+        "Inu Loas Fate",
+        "Robin Gorny Animé",
+        "Alexandre Kadri"
+      ]
+    },
+    {
+      "t": "99 - Transition d’un produit unique à un studio multi-produits, La recherche UX, Comment faire un brief artist",
+      "d": "2023-11-05",
+      "n": [
+        "Benjamin Consol",
+        "Inu Loas Fate"
+      ]
+    },
+    {
+      "t": "98 - Roll7 et le remote, 5ème colloque Programmer un jeu vidéo, Sentry et le Steam Next Fest, et des cascades ",
+      "d": "2023-10-29",
+      "n": [
+        "Steam Next Fest",
+        "Benjamin Consol",
+        "Inu Loas Fate"
+      ]
+    },
+    {
+      "t": "97 - Epic Games Store lance Now On Epic, Retour au bureau pour Roblox, Le retour de Peter Molyneux",
+      "d": "2023-10-22",
+      "n": [
+        "Epic Games Store",
+        "Now On Epic",
+        "Peter Molyneux"
+      ]
+    },
+    {
+      "t": "96 - Suite et fin de la saga Taxe Unity, Unreal Engine for Fortnite pour les indés, Atari demande aux indés de",
+      "d": "2023-10-15",
+      "n": [
+        "Taxe Unity",
+        "Unreal Engine",
+        "Taxe Unity Le",
+        "Activision Blizzard King",
+        "Benjamin Consol"
+      ]
+    },
+    {
+      "t": "95 - Unreal Engine: changement tarifaire à venir, Le manque de jeux intermédiaires, Les récents licenciements ",
+      "d": "2023-10-07",
+      "n": [
+        "Unreal Engine",
+        "Benjamin Consol",
+        "Inu Loas Fate"
+      ]
+    },
+    {
+      "t": "94 - Licenciements chez Epic Games et Blizzard, Retour sur le succès de BattleBit Remastered, et Qui est le mo",
+      "d": "2023-09-29",
+      "n": [
+        "Epic Games",
+        "Blizzard Suite",
+        "Benjamin Consol",
+        "Inu Loas Fate"
+      ]
+    },
+    {
+      "t": "93 - Encore des licenciements, Taxe Unity (la suite), Valve partage son planning des soldes",
+      "d": "2023-09-22",
+      "n": [
+        "Taxe Unity",
+        "Ubisoft Suite",
+        "Benjamin Consol",
+        "Inu Loas Fate"
+      ]
+    },
+    {
+      "t": "92 - AAA sur iPhone, Innovation de rupture chez Unity sur le prix (et de sa communauté)",
+      "d": "2023-09-16",
+      "n": [
+        "Alex Frêne",
+        "Otter Tech"
+      ]
+    },
+    {
+      "t": "91 - L'algorithme de visibilité de Steam démystifié, Soumettez votre jeu pour le Next Days of the Devs, Extens",
+      "d": "2023-09-08",
+      "n": [
+        "Next Days",
+        "Play Sorbonne Festival",
+        "Extension Unity",
+        "Visual Studio Code",
+        "Dev Kit"
+      ]
+    },
+    {
+      "t": "90 - Nouveau Chroniqueur ! Arrêt de Visual Studio Mac, La propriété intellectuelle dans le JV par Gabriel Este",
+      "d": "2023-08-31",
+      "n": [
+        "Nouveau Chroniqueur",
+        "Arrêt de Visual Studio Mac",
+        "Gabriel Este",
+        "Minecraft Legends",
+        "Ronimo Games"
+      ]
+    },
+    {
+      "t": "89 - Comment gérer les retours des joueurs, 100% des revenus chez Epic Game Store",
+      "d": "2023-08-27",
+      "n": [
+        "Epic Game Store",
+        "Bioware Les"
+      ]
+    },
+    {
+      "t": "87 - Conseils pour optimiser la visibilité d'un jeu sur Steam, Solo GameDev bundle, Talk GDC: One Pager Design",
+      "d": "2023-08-10",
+      "n": [
+        "One Pager Design",
+        "Campfire Cabal Résultats",
+        "En Garde"
+      ]
+    },
+    {
+      "t": "86 - Tuto Shader Graph par Unity, Comment fonctionne la section \"New & Trending\" de Steam, Exemple de projet R",
+      "d": "2023-08-03",
+      "n": [
+        "Tuto Shader Graph",
+        "Striking Distance Studios",
+        "Callisto Protocol",
+        "Unreal Engine",
+        "Station To Station"
+      ]
+    },
+    {
+      "t": "85 - Nouveau Projet d'exemple Unity pour le multijoueur Megacity, Comment contacter les influenceurs, Construi",
+      "d": "2023-07-29",
+      "n": [
+        "Nouveau Projet",
+        "Projekt Red",
+        "Press Start",
+        "Unreal Engine",
+        "Unity Megacity"
+      ]
+    },
+    {
+      "t": "83 - Postmortem Strayed Lights à 9 avec Unreal Engine, Conseils pour créer des mondes ouverts captivants, Nouv",
+      "d": "2023-07-14",
+      "n": [
+        "Postmortem Strayed Lights",
+        "Unreal Engine",
+        "Behaviour Interactive",
+        "People Can Fly Conseils",
+        "Unity Happy Harvest"
+      ]
+    },
+    {
+      "t": "82 - Les inscriptions pour l'Indie Game Contest sont ouvertes, Ebook gratuit pour des effets visuels populaire",
+      "d": "2023-07-07",
+      "n": [
+        "Indie Game Contest",
+        "Mooncat Games",
+        "Universal Render Pipeline"
+      ]
+    },
+    {
+      "t": "81 - YouTube et jeux instantanés, Unity IA: Muse et Sentis, Plugin Aseprite pour Godot",
+      "d": "2023-06-30",
+      "n": [
+        "Plugin Aseprite",
+        "Los Angeles Dinosaur Polo",
+        "Utiliser Aseprite"
+      ]
+    },
+    {
+      "t": "80 - Dota 2 arrête les Battle Pass, Outils gratuits pour les jeux narratifs, Defold prend en charge la PS4, Ti",
+      "d": "2023-06-23",
+      "n": [
+        "Battle Pass"
+      ]
+    },
+    {
+      "t": "79 - Comment bien faire son pitch de jeu, Nouveaux labels de publishing de Quantic Dream: Spotlight et Playdig",
+      "d": "2023-06-16",
+      "n": [
+        "Quantic Dream",
+        "Studio Danois Kiloo Games",
+        "Dan Houser",
+        "Absurd Ventures Lancement",
+        "Playdigious Originals Comment"
+      ]
+    },
+    {
+      "t": "78 - Alex nous parle de son parcours et de sa Vision Pro des technologies immersives",
+      "d": "2023-06-07",
+      "n": [
+        "Vision Pro",
+        "Alex Frêne",
+        "Otter Tech",
+        "Techno Immersives"
+      ]
+    },
+    {
+      "t": "77 - Des conseils pour votre prochain jeu indé, Des outils gratuits pour faire des assets 2D et 3D, Unity 2022",
+      "d": "2023-06-01",
+      "n": [
+        "Maksim Makovsky",
+        "John Cooney"
+      ]
+    },
+    {
+      "t": "76 - Ca Sclash sévère avec Eloïse, Bastien et Victor et leur jeu de baston fait avec Unity",
+      "d": "2023-05-26",
+      "n": [
+        "Ca Sclash"
+      ]
+    },
+    {
+      "t": "75 - Seedlers Interactive, une SCOP qui vise à repousser les limites de votre mémoire",
+      "d": "2023-05-21",
+      "n": [
+        "Seedlers Interactive",
+        "Beyond Memoria"
+      ]
+    },
+    {
+      "t": "74 - Kevin nous parle de liens à faire avec son projet Linkito",
+      "d": "2023-05-14",
+      "n": [
+        "Page Steam"
+      ]
+    },
+    {
+      "t": "73 - Falko et Marek nous parlent de Liam_99 et du retour d'expérience de leur Kickstarter",
+      "d": "2023-05-06",
+      "n": [
+        "Page Kickstarter",
+        "Page Steam",
+        "Tuto Unreal",
+        "Unreal Engine"
+      ]
+    },
+    {
+      "t": "72 - 4ème édition de la Game Cup, Retour sur la création de Teslagrad 2, Unity explique leur nouveau service d",
+      "d": "2023-04-28",
+      "n": [
+        "Game Cup",
+        "Cosmic Lounge",
+        "Stardew Valley",
+        "Bleak Sword",
+        "Lancement du Kickstarter"
+      ]
+    },
+    {
+      "t": "71 - Plask.ai un outil pour l’animation 3D alimenté par l’IA, Sega rachète Rovio, 10ème anniversaire de Phaser",
+      "d": "2023-04-19",
+      "n": [
+        "Humble Bundle",
+        "Rovio Panic",
+        "Mega Man Maker"
+      ]
+    },
+    {
+      "t": "70 - La fin de Mario sur Mobile ? Nouvelle émission JV sur la chaine Tech&Co, Amazon licencie près de 100 empl",
+      "d": "2023-04-14",
+      "n": [
+        "Shigeru Miyamoto",
+        "Humble Bundle"
+      ]
+    },
+    {
+      "t": "69 - Quentin nous parle de liberté en tant que dev de jeux avec Godot",
+      "d": "2023-04-05",
+      "n": [
+        "Quentin Franchi",
+        "Développeur de Jeux Vidéo Freelance",
+        "Mastodon de Quentin Franchi",
+        "Epic Games Store"
+      ]
+    },
+    {
+      "t": "68 - Comment bien rédiger un bon Game Design Document, Une base de données massive de modèles 3D gratuits, E3 ",
+      "d": "2023-03-31",
+      "n": [
+        "Game Design Document"
+      ]
+    },
+    {
+      "t": "67 - Conseils pour signer avec un éditeur, pleins de news Epic (fab.com, UEFN), Unity (Learn AR, Friends and L",
+      "d": "2023-03-24",
+      "n": [
+        "Epic Games",
+        "Unity Learn",
+        "Services Friends",
+        "Unity Gaming Services"
+      ]
+    },
+    {
+      "t": "66 - Auto-édition sur l'Epic Games Store, Template email pour contacter les créateurs de contenu, Synchronisat",
+      "d": "2023-03-16",
+      "n": [
+        "Epic Games Store",
+        "Stray Fawn Studio",
+        "Ex-dirigeants de Blizzard",
+        "Magic Soup Games Synchronisation",
+        "Epic Games"
+      ]
+    },
+    {
+      "t": "65 - Prenez le Temp Zero avec Alex et Paul",
+      "d": "2023-03-10",
+      "n": [
+        "Prenez le Temp Zero",
+        "Temp Zero Twitter",
+        "Alexandre Kadri",
+        "Twitter Paul Hebbinckuys",
+        "Page Steam"
+      ]
+    },
+    {
+      "t": "64 - Godot 4 disponible, Comment bien utiliser les Addressables dans Unity, Retour d'expérience de Sokpop Coll",
+      "d": "2023-03-02",
+      "n": [
+        "Sokpop Coll",
+        "Humble Bundle",
+        "Sokpop Collective",
+        "Anton Monjon Suivez-nous"
+      ]
+    },
+    {
+      "t": "63 - Un moteur de recherche d'assets 3D avec de l'IA, un nouveau fond pour financer les jeux premiums, Un livr",
+      "d": "2023-02-23",
+      "n": [
+        "Supernova Capital",
+        "Little Red Dog Games",
+        "Game Designer",
+        "Anton Monjon Suivez-nous"
+      ]
+    },
+    {
+      "t": "62 - Les coulisses de Psychonauts 2, Conseils pour lancer son Early Access, La Scientific Game Jam 2023, Asset",
+      "d": "2023-02-15",
+      "n": [
+        "Early Access",
+        "Scientific Game Jam",
+        "Assets Gratuits Old West",
+        "Unreal Engine",
+        "Suivre Le Professional"
+      ]
+    },
+    {
+      "t": "61 - Nintendo augmente les salaires, Avenir en Jeu : formation QA, Un studio de jeu passe aux 6H par jour, God",
+      "d": "2023-02-10",
+      "n": [
+        "Nintendo Avenir",
+        "Sortie de Godot",
+        "Unreal Engine",
+        "Anton Monjon Suivez-nous"
+      ]
+    },
+    {
+      "t": "60 - Conseils pour porter votre jeu sur mobile, Le succès Dwarf Fortress, Challenge VFX Unreal Engine, Memory ",
+      "d": "2023-02-03",
+      "n": [
+        "Dwarf Fortress",
+        "Unreal Engine",
+        "Memory Profiler",
+        "Null Games",
+        "Suède Le"
+      ]
+    },
+    {
+      "t": "59 - Nouveau moteur RPG Paper Maker, Un logiciel de RIG automatique, Nouveau salon indé à Londres, Google x Un",
+      "d": "2023-01-26",
+      "n": [
+        "Paper Maker",
+        "Unity Nouveau",
+        "Anton Monjon Suivez-nous"
+      ]
+    },
+    {
+      "t": "58 - Les licenciements continuent dans l'industrie du jeu vidéo, jeu entièrement fait avec Chat GPT et Dall-E,",
+      "d": "2023-01-20",
+      "n": [
+        "Riot Grève",
+        "Ubisoft Paris Voodoo",
+        "Fan Festival",
+        "Indie Game Lyon",
+        "Anton Monjon Suivez-nous"
+      ]
+    },
+    {
+      "t": "57 - Code source de Duelyst Open Source, L'IA est de partout, moteur de jeu avec Kotlin KorGE, L’intérêt des “",
+      "d": "2023-01-12",
+      "n": [
+        "Duelyst Open Source",
+        "Anton Monjon Suivez-nous"
+      ]
+    },
+    {
+      "t": "56 - Faites le pleins d'assets avec Humble Bundle, 2022 best Unity Tips, Appel à projet Video games and immers",
+      "d": "2023-01-04",
+      "n": [
+        "Humble Bundle",
+        "Unity Tips",
+        "Anton Monjon Suivez-nous"
+      ]
+    }
+  ]
 }

@@ -28,36 +28,300 @@
   "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
+      "titre": "Charpentier, Louis XIV et l’Affaire des Poisons : musique et contre-pouvoir",
+      "date": "2026-12-02",
+      "noms": [
+        "Marc-Antoine Charpentier",
+        "Affaire des Poisons",
+        "Madame de Montespan",
+        "Roi Soleil",
+        "Jean-Louis Lahaye",
+        "Mini Heure"
+      ],
+      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/37ad979e-3664-4a9d-9795-198134dbb237.mp3?_=1784498903",
+      "duree": 2318
+    },
+    {
+      "titre": "Lully et Versailles : la musique au service du Roi Soleil",
+      "date": "2026-11-25",
+      "noms": [
+        "Jean-Baptiste Lully",
+        "Roi Soleil",
+        "Te Deum",
+        "Jean-Louis Lahaye",
+        "Mini Heure"
+      ],
+      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/89290165-3a48-44fb-97c3-eec2825affdd.mp3?_=1784498903",
+      "duree": 2242
+    },
+    {
       "titre": "Hugo Wolf et le drame de Mayerling : le crépuscule de l’Autriche-Hongrie",
       "date": "2026-11-18",
+      "noms": [
+        "Marie Vetsera",
+        "Hugo Wolf",
+        "Der Feuerreiter",
+        "Gustav Mahler",
+        "Première Guerre",
+        "Jean-Louis Lahaye",
+        "Mini Heure"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/2a1221b2-5bde-4bec-8d87-0c1e85f64c2f.mp3?_=1784498903",
       "duree": 2307
     },
     {
       "titre": "Chostakovitch et Staline : composer sous la dictature soviétique",
       "date": "2026-11-10",
+      "noms": [
+        "Dmitri Chostakovitch",
+        "Lady Macbeth",
+        "Joseph Staline",
+        "Grande Terreur",
+        "Seconde Guerre",
+        "Jean-Louis Lahaye",
+        "Mini Heure",
+        "Scotland Yard"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/30936b95-870d-4967-bf75-c9ebfc91a6eb.mp3?_=1782492730",
       "duree": 2305
     },
     {
       "titre": "Béla Bartók et l’Europe des années 1930 : la marche vers la Seconde Guerre mondiale",
       "date": "2026-11-03",
+      "noms": [
+        "Seconde Guerre",
+        "Paul Sacher",
+        "L’œuvre de Béla"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/9399ae65-da5b-4b37-92c2-35e66ebcd82c.mp3?_=1782857232",
       "duree": 2267
-    },
-    {
-      "titre": "Kurt Weill face à Hitler : musique, exil et montée du nazisme",
-      "date": "2026-10-27",
-      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/c0cad930-024c-495c-9f3c-dd68da1631c8.mp3?_=1782425302",
-      "duree": 2261
-    },
-    {
-      "titre": "Hindemith et l’Europe de l’entre-deux-guerres : la paix impossible",
-      "date": "2026-10-20",
-      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/bff7d6b8-7d9e-48cd-a28b-cd7f613da9f3.mp3?_=1782425302",
-      "duree": 2200
     }
   ],
-  "derniere_activite": "2026-11-18",
-  "frequence_jours": 7
+  "derniere_activite": "2026-12-02",
+  "frequence_jours": 7,
+  "passages": [
+    {
+      "t": "Charpentier, Louis XIV et l’Affaire des Poisons : musique et contre-pouvoir",
+      "d": "2026-12-02",
+      "n": [
+        "Affaire des Poisons",
+        "Marc-Antoine Charpentier",
+        "Madame de Montespan",
+        "Roi Soleil"
+      ]
+    },
+    {
+      "t": "Lully et Versailles : la musique au service du Roi Soleil",
+      "d": "2026-11-25",
+      "n": [
+        "Roi Soleil",
+        "Jean-Baptiste Lully",
+        "Te Deum"
+      ]
+    },
+    {
+      "t": "Hugo Wolf et le drame de Mayerling : le crépuscule de l’Autriche-Hongrie",
+      "d": "2026-11-18",
+      "n": [
+        "Hugo Wolf",
+        "Marie Vetsera",
+        "Der Feuerreiter",
+        "Gustav Mahler",
+        "Première Guerre"
+      ]
+    },
+    {
+      "t": "Chostakovitch et Staline : composer sous la dictature soviétique",
+      "d": "2026-11-10",
+      "n": [
+        "Dmitri Chostakovitch",
+        "Lady Macbeth",
+        "Joseph Staline",
+        "Grande Terreur",
+        "Seconde Guerre"
+      ]
+    },
+    {
+      "t": "Béla Bartók et l’Europe des années 1930 : la marche vers la Seconde Guerre mondiale",
+      "d": "2026-11-03",
+      "n": [
+        "Seconde Guerre",
+        "Paul Sacher",
+        "L’œuvre de Béla"
+      ]
+    },
+    {
+      "t": "Kurt Weill face à Hitler : musique, exil et montée du nazisme",
+      "d": "2026-10-27",
+      "n": [
+        "Kurt Weill",
+        "République de Weimar",
+        "Bertolt Brecht",
+        "Lotte Lenya",
+        "Adolf Hitler"
+      ]
+    },
+    {
+      "t": "Hindemith et l’Europe de l’entre-deux-guerres : la paix impossible",
+      "d": "2026-10-20",
+      "n": [
+        "Galerie des Glaces du Château",
+        "Traité de Versailles",
+        "Première Guerre",
+        "Allemagne de Weimar",
+        "Paul Hindemith"
+      ]
+    },
+    {
+      "t": "C.P.E. Bach, Frédéric II de Prusse et la Guerre de Sept Ans",
+      "d": "2026-10-13",
+      "n": [
+        "Guerre de Sept Ans",
+        "Carl Philipp Emanuel Bach",
+        "Entre Sanssouci",
+        "Empfindsamer Stil",
+        "Fils de Johann Sebastian Bach"
+      ]
+    },
+    {
+      "t": "Ravel et la Première Guerre mondiale : la musique face à la guerre industrielle",
+      "d": "2026-10-07",
+      "n": [
+        "Première Guerre",
+        "François Ferdinand",
+        "Gavrilo Princip",
+        "Maurice Ravel",
+        "Tombeau de Couperin"
+      ]
+    },
+    {
+      "t": "L’Affaire Dreyfus et Albéric Magnard : une France divisée",
+      "d": "2026-09-30",
+      "n": [
+        "Affaire Dreyfus",
+        "Albéric Magnard"
+      ]
+    },
+    {
+      "t": "Tchaïkovski et les derniers Tsars : la fin de l’Empire russe",
+      "d": "2026-09-23",
+      "n": [
+        "Pyotr Ilyich Tchaikovsky",
+        "Eugène Onéguine",
+        "Sous Alexandre",
+        "Sofia Perovskaïa",
+        "Nadejda von Meck"
+      ]
+    },
+    {
+      "t": "Offenbach sous Napoléon III : gloire, Empire et guerre franco-prussienne",
+      "d": "2026-09-16",
+      "n": [
+        "Second Empire de Napoléon",
+        "Jacques Offenbach",
+        "Grande-Duchesse de Gérolstein",
+        "Princesse de Trébizonde",
+        "Otto von Bismarck"
+      ]
+    },
+    {
+      "t": "La musique dans la Shoah : les musiciens face à l’inhumanité nazie",
+      "d": "2026-09-08",
+      "n": [
+        "Viktor Ullmann",
+        "Ela Stein-Weisberger",
+        "Chant de Buchenwald de Hermann Leopoldi",
+        "Chant des Marais",
+        "Enfers de Germaine Tillion"
+      ]
+    },
+    {
+      "t": "Verdi et le Risorgimento : comment la musique a accompagné l’unité italienne",
+      "d": "2026-09-02",
+      "n": [
+        "Giuseppe Verdi",
+        "Battaglia di Legnano"
+      ]
+    },
+    {
+      "t": "Chopin et l’insurrection polonaise : exil, patriotisme et création",
+      "d": "2026-08-26",
+      "n": [
+        "Frédéric Chopin"
+      ]
+    },
+    {
+      "t": "Berlioz et les Trois Glorieuses : musique et révolution à Paris",
+      "d": "2026-08-19",
+      "n": [
+        "Trois Glorieuses",
+        "Hector Berlioz",
+        "Harriet Smithson",
+        "Franz Liszt",
+        "Révolution des Trois Glorieuses"
+      ]
+    },
+    {
+      "t": "Carnegie Hall : l’histoire du temple de la musique américaine",
+      "d": "2026-08-12",
+      "n": [
+        "Carnegie Hall",
+        "Nouveau Monde"
+      ]
+    },
+    {
+      "t": "Mozart, Da Ponte et Beaumarchais : l’opéra face à la Révolution",
+      "d": "2026-08-05",
+      "n": [
+        "Noces de Figaro de Beaumarchais"
+      ]
+    },
+    {
+      "t": "Vivaldi à Venise : l’Église, la chute et l’oubli du Prêtre roux",
+      "d": "2026-07-29",
+      "n": [
+        "Antonio Vivaldi",
+        "Quatre Saisons"
+      ]
+    },
+    {
+      "t": "Le chevalier d’Éon en Angleterre : diplomatie, espionnage et musique sous George III",
+      "d": "2026-07-22",
+      "n": [
+        "Éon de Beaumont",
+        "Secret du Roi",
+        "Sept Ans",
+        "Jean-Philippe Rameau",
+        "Carl Friedrich Abel"
+      ]
+    },
+    {
+      "t": "Fats Waller, Al Capone et le jazz de Chicago pendant la Prohibition",
+      "d": "2026-07-15",
+      "n": [
+        "Fats Waller",
+        "Al Capone",
+        "Sherman Hotel"
+      ]
+    },
+    {
+      "t": "Debussy, la Tour Eiffel et l’Exposition universelle de 1889",
+      "d": "2026-07-15",
+      "n": [
+        "Tour Eiffel",
+        "Claude Debussy",
+        "Champ de Mars"
+      ]
+    },
+    {
+      "t": "Beethoven contre Napoléon : l’histoire de la Symphonie Héroïque",
+      "d": "2026-07-15",
+      "n": [
+        "Symphonie Héroïque",
+        "Ludwig van Beethoven",
+        "Napoléon Bonaparte",
+        "Troisième Symphonie"
+      ]
+    }
+  ]
 }

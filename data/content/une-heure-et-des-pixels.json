@@ -27,36 +27,638 @@
   "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
+      "titre": "Une heure et des pixels 8.03 — Avec Florence Rivières",
+      "date": "2026-11-28",
+      "noms": [
+        "Florence Rivières",
+        "Studiopolis Act",
+        "Tee Lopes",
+        "Sonic Mania",
+        "Gerudo Valley",
+        "Night Time",
+        "Koji Kondo",
+        "Masato Ohashi"
+      ],
+      "audio": "https://stats.podcloud.fr/uhedp/une-heure-et-des-pixels-8-point-03-avec-florence-rivieres/enclosure.725e3920eb433d2a9b7965ec01241557299381a3b981fc95f8d542b52cebe6a1.mp3?p=f",
+      "duree": 5280
+    },
+    {
       "titre": "Une heure et des pixels 8.02 — Avec Jordane Colin",
       "date": "2026-10-31",
+      "noms": [
+        "Jordane Colin",
+        "Killing Moon",
+        "Hideki Okugawa",
+        "Street Fighter",
+        "Wretched Shades",
+        "Darren Korb",
+        "Flying Waters",
+        "Lorien Testard"
+      ],
       "audio": "https://stats.podcloud.fr/uhedp/une-heure-et-des-pixels-8-point-02-avec-jordane-colin/enclosure.d8343c56fd9ecc6a19563dd3cc8f9a9b0fbf05d6a9372bf5faaa8b197a78d1c3.mp3?p=f",
       "duree": 5280
     },
     {
       "titre": "Une heure et des pixels 8.01 — Avec Alexis Garcia",
       "date": "2026-10-03",
+      "noms": [
+        "Alexis Garcia",
+        "Lemegeton Bop",
+        "Paradise Killer",
+        "Yasunori Mitsuda",
+        "Chrono Trigger",
+        "Arabie Saoudite",
+        "Lena Raine",
+        "Calypso Meszaros"
+      ],
       "audio": "https://stats.podcloud.fr/uhedp/une-heure-et-des-pixels-8-point-01-avec-alexis-garcia/enclosure.ff7ca693412aaf4f49f2a416ca4b02f3fbeb7e6b7cd275c3abbeb7b41bceec22.mp3?p=f",
       "duree": 5280
     },
     {
-      "titre": "Une heure et des pixels 7.10 — Spéciale Recos Estivales",
+      "titre": "Une heure et des pixels 7.09 — Spéciale Recos Estivales",
       "date": "2026-06-14",
-      "audio": "https://stats.podcloud.fr/uhedp/une-heure-et-des-pixels-7-point-10-speciale-recos-estivales/enclosure.d1811cc87a286c02f3c3858f6adc8509cd865ca202b8d8a45063c27c0189d76d.mp3?p=f",
+      "noms": [
+        "Train Dreams",
+        "Battlestar Galactica",
+        "Tomo Otawa",
+        "Gotta Corner",
+        "Hideki Okugawa",
+        "Apollo Justice",
+        "Ace Attorney",
+        "Final Fantasy"
+      ],
+      "audio": "https://stats.podcloud.fr/uhedp/une-heure-et-des-pixels-7-point-09-speciale-recos-estivales/enclosure.d1811cc87a286c02f3c3858f6adc8509cd865ca202b8d8a45063c27c0189d76d.mp3?p=f",
       "duree": 5280
     },
     {
       "titre": "Une heure et des pixels — Florilège Vol. 4",
       "date": "2026-05-17",
+      "noms": [
+        "Worldwalker Games",
+        "Dead Department",
+        "Cassie Limozin",
+        "Austin Wintory",
+        "Mary Elizabeth",
+        "Laura Bailey",
+        "Straight Gods",
+        "Kumi Tanioka"
+      ],
       "audio": "https://stats.podcloud.fr/uhedp/une-heure-et-des-pixels-florilege-vol-4/enclosure.22f359df2866a94c94100fb25555734c1e7bfd974e9135137d781b0d18f2af27.mp3?p=f",
-      "duree": 5280
-    },
-    {
-      "titre": "Une heure et des pixels 7.08 — Avec Raquel de Miranda",
-      "date": "2026-04-19",
-      "audio": "https://stats.podcloud.fr/uhedp/une-heure-et-des-pixels-7-point-08-avec-raquel-de-miranda/enclosure.f27af5c351f7946581b0508b7d79f5040358e00a87808249f8129845f0a51d6d.mp3?p=f",
       "duree": 5280
     }
   ],
-  "derniere_activite": "2026-10-31",
-  "frequence_jours": 28
+  "derniere_activite": "2026-11-28",
+  "frequence_jours": 28,
+  "passages": [
+    {
+      "t": "Une heure et des pixels 8.03 — Avec Florence Rivières",
+      "d": "2026-11-28",
+      "n": [
+        "Florence Rivières",
+        "Studiopolis Act",
+        "Tee Lopes",
+        "Sonic Mania",
+        "Gerudo Valley"
+      ]
+    },
+    {
+      "t": "Une heure et des pixels 8.02 — Avec Jordane Colin",
+      "d": "2026-10-31",
+      "n": [
+        "Jordane Colin",
+        "Killing Moon",
+        "Hideki Okugawa",
+        "Street Fighter",
+        "Wretched Shades"
+      ]
+    },
+    {
+      "t": "Une heure et des pixels 8.01 — Avec Alexis Garcia",
+      "d": "2026-10-03",
+      "n": [
+        "Alexis Garcia",
+        "Lemegeton Bop",
+        "Paradise Killer",
+        "Yasunori Mitsuda",
+        "Chrono Trigger"
+      ]
+    },
+    {
+      "t": "Une heure et des pixels 7.09 — Spéciale Recos Estivales",
+      "d": "2026-06-14",
+      "n": [
+        "Spéciale Recos Estivales",
+        "Train Dreams",
+        "Battlestar Galactica",
+        "Tomo Otawa",
+        "Gotta Corner"
+      ]
+    },
+    {
+      "t": "Une heure et des pixels — Florilège Vol. 4",
+      "d": "2026-05-17",
+      "n": [
+        "Worldwalker Games",
+        "Dead Department",
+        "Cassie Limozin",
+        "Austin Wintory",
+        "Mary Elizabeth"
+      ]
+    },
+    {
+      "t": "Une heure et des pixels 7.08 — Avec Raquel de Miranda",
+      "d": "2026-04-19",
+      "n": [
+        "Raquel de Miranda",
+        "Ape Out",
+        "Paradigm Shift",
+        "Naoshi Mizuta",
+        "Final Fantasy"
+      ]
+    },
+    {
+      "t": "Une heure et des pixels 7.07 — Avec Olivia Levet",
+      "d": "2026-03-21",
+      "n": [
+        "Olivia Levet",
+        "Ivory Tower",
+        "Last Guardian",
+        "Yu Miyake",
+        "Funky Dealer"
+      ]
+    },
+    {
+      "t": "Une heure et des pixels 7.06 — Avec Neha Patel",
+      "d": "2026-02-21",
+      "n": [
+        "Neha Patel",
+        "Cornia's Theme",
+        "Yoshimi Kudo",
+        "Unicorn Overlord",
+        "What’s Your Thirstona"
+      ]
+    },
+    {
+      "t": "Une heure et des pixels 7.05 — Avec Jérémie Kermarrec",
+      "d": "2026-01-24",
+      "n": [
+        "Jérémie Kermarrec",
+        "Final Fantasy World",
+        "Final Fantasy",
+        "Terra Nil",
+        "Free Lives"
+      ]
+    },
+    {
+      "t": "Une heure et des pixels 7.04 — Spéciale Fêtes",
+      "d": "2025-12-28",
+      "n": [
+        "Spéciale Fêtes",
+        "Aggro Crab",
+        "News Tower",
+        "Sparrow Night",
+        "Erik Skog"
+      ]
+    },
+    {
+      "t": "Une heure et des pixels 7.03 — Avec Maurine Micol",
+      "d": "2025-11-29",
+      "n": [
+        "Maurine Micol",
+        "Larian Studio",
+        "Oil Ocean Zone",
+        "Masato Nakamura",
+        "Andrew Prahlow"
+      ]
+    },
+    {
+      "t": "Une heure et des pixels 7.02 — Avec Jean Jouberton",
+      "d": "2025-11-01",
+      "n": [
+        "Jean Jouberton",
+        "Homo Ludens",
+        "Every Game",
+        "Red Stage Entertainment",
+        "Pearl Blue Soul"
+      ]
+    },
+    {
+      "t": "Une heure et des pixels 7.01 — Avec Marion Schneider",
+      "d": "2025-10-04",
+      "n": [
+        "Marion Schneider",
+        "Blue Ramen Studios",
+        "Lagoon Layer",
+        "Naoto Kubo",
+        "Donkey Kong Bananza"
+      ]
+    },
+    {
+      "t": "Une heure et des pixels 6.07 — Spéciale Recos Estivales",
+      "d": "2025-07-06",
+      "n": [
+        "Spéciale Recos Estivales",
+        "Knut Avenstroup Haugen",
+        "Schala’s Theme",
+        "Mitsuda Yasunori",
+        "Chrono Trigger"
+      ]
+    },
+    {
+      "t": "Une heure et des pixels 6.06 — Avec Alvin Haddadène",
+      "d": "2025-05-17",
+      "n": [
+        "Alvin Haddadène",
+        "Mall Rat",
+        "Jerry Martin",
+        "Toward Mt",
+        "Nobuo Uematsu"
+      ]
+    },
+    {
+      "t": "Une heure et des pixels 6.05 — Avec Anna-Maria Trefois",
+      "d": "2025-04-19",
+      "n": [
+        "Anna-Maria Trefois",
+        "Liège Game Lab",
+        "Université de Liège",
+        "Hidenori Shoji",
+        "Kass’ Theme"
+      ]
+    },
+    {
+      "t": "Une heure et des pixels 6.04 — Avec Gomeisa",
+      "d": "2025-03-22",
+      "n": [
+        "Quartz Quadrant",
+        "Masafumi Ogata",
+        "Retro Family",
+        "Adam Hagstrand",
+        "Sogno di Volare"
+      ]
+    },
+    {
+      "t": "Une heure et des pixels 6.03 — Avec Thomas Méreur",
+      "d": "2025-02-22",
+      "n": [
+        "Thomas Méreur",
+        "Jeux Vidéo Magazine",
+        "Assassin’s Creed",
+        "Slitterhead de Bokeh Games Studio",
+        "Bamboo Island"
+      ]
+    },
+    {
+      "t": "Une heure et des pixels 6.02 — Avec Cassie Limozin",
+      "d": "2025-01-25",
+      "n": [
+        "Cassie Limozin",
+        "Technical Narrative Designer",
+        "Rebel Pixel",
+        "Quest Designer",
+        "Caravan Sandwitch"
+      ]
+    },
+    {
+      "t": "Une heure et des pixels 6.01 — Spéciale Fêtes",
+      "d": "2024-12-28",
+      "n": [
+        "Spéciale Fêtes",
+        "Worlds de League",
+        "Guillaume Ferran",
+        "Laser Eyes",
+        "Bad News"
+      ]
+    },
+    {
+      "t": "Une heure et des pixels — Florilège Vol. 3",
+      "d": "2024-11-30",
+      "n": [
+        "Pixel Up",
+        "Video Game's Music",
+        "Tim Summers",
+        "Dale North",
+        "Astral Ascent"
+      ]
+    },
+    {
+      "t": "Une heure et des pixels — Florilège Vol. 2",
+      "d": "2024-11-17",
+      "n": [
+        "Pixel Up",
+        "Extatic Vibrations",
+        "Totally Transcendant",
+        "Sea Power",
+        "Disco Elysium"
+      ]
+    },
+    {
+      "t": "Une heure et des pixels — Florilège Vol. 1",
+      "d": "2024-10-05",
+      "n": [
+        "Pixel Up",
+        "Youtube de Polygon",
+        "Red Dead Redemption",
+        "Moon’s Reaching",
+        "Atsushi Kitajo"
+      ]
+    },
+    {
+      "t": "Une heure et des pixels 5.10 — Spéciale Recos Estivales",
+      "d": "2024-06-08",
+      "n": [
+        "Spéciale Recos Estivales",
+        "Innocent Grey",
+        "No Seed",
+        "Stronghold Town",
+        "Paul Anthony Romero"
+      ]
+    },
+    {
+      "t": "Une heure et des pixels 5.09 — Avec Ulysse Mathieu",
+      "d": "2024-05-22",
+      "n": [
+        "Ulysse Mathieu",
+        "Masayoshi Soken",
+        "Final Fantasy",
+        "Thick Smell",
+        "Full Throttle"
+      ]
+    },
+    {
+      "t": "Une heure et des pixels 5.08 — Avec Lya",
+      "d": "2024-04-29",
+      "n": [
+        "Calvary de Joe Richardson",
+        "Monty Python",
+        "Rainbow Overload",
+        "Keiichi Hirokawa",
+        "Any Last Words"
+      ]
+    },
+    {
+      "t": "Une heure et des pixels 5.07 — Avec Kim Lefebvre",
+      "d": "2024-03-17",
+      "n": [
+        "Kim Lefebvre",
+        "Santa Ragione",
+        "Midnight Rendezvous",
+        "Mitsuto Suzuki",
+        "Final Fantasy"
+      ]
+    },
+    {
+      "t": "Une heure et des pixels 5.06 — Avec Alexis Blanchet",
+      "d": "2024-02-17",
+      "n": [
+        "Alexis Blanchet",
+        "Sorbonne Nouvelle",
+        "Ultra Deluxe de The Stanley",
+        "Mat Clark",
+        "Little Big Planet"
+      ]
+    },
+    {
+      "t": "Une heure et des pixels 5.05 — Avec Torré",
+      "d": "2024-01-20",
+      "n": [
+        "Giant Squid",
+        "Big Blue",
+        "Yumiko Kanki",
+        "Naoto Ishida",
+        "Bit Big Band"
+      ]
+    },
+    {
+      "t": "Une heure et des pixels 5.04 — Spéciale Fêtes",
+      "d": "2023-12-31",
+      "n": [
+        "Spéciale Fêtes",
+        "En Garde",
+        "Summer Dawn",
+        "Kazuki Yanagawa",
+        "Atelier Ryza"
+      ]
+    },
+    {
+      "t": "Une heure et des pixels 5.03 — Avec Flopine",
+      "d": "2023-11-25",
+      "n": [
+        "Vasily Shakalov",
+        "Jurij Tichomirov",
+        "Heavy Rain",
+        "Guillaume Pladys",
+        "Final Hours"
+      ]
+    },
+    {
+      "t": "Une heure et des pixels 5.02 — Avec Mylène Lourdel",
+      "d": "2023-11-17",
+      "n": [
+        "Mylène Lourdel",
+        "Raccoon Business",
+        "Video Game's Music",
+        "Tim Summers",
+        "Heaven's Vault"
+      ]
+    },
+    {
+      "t": "Une heure et des pixels 5.01 — Avec Azura",
+      "d": "2023-09-30",
+      "n": [
+        "Prisoner's Awakening",
+        "Yoann Laulan",
+        "Dead Cells",
+        "Wiping All Out",
+        "Shoji Meguro"
+      ]
+    },
+    {
+      "t": "Une heure et des pixels 4.10 — Spéciale Recommandations Estivales",
+      "d": "2023-06-14",
+      "n": [
+        "Spéciale Recommandations Estivales",
+        "Obsidian Entertainment",
+        "Umberto Eco",
+        "Tell Me Why",
+        "Shrine Theme"
+      ]
+    },
+    {
+      "t": "Une heure et des pixels 4.09 — Avec Julien Eveillé",
+      "d": "2023-05-15",
+      "n": [
+        "Julien Eveillé",
+        "Arkane Lyon",
+        "Storyteller de Daniel Benmergui",
+        "Stray de Blue Twelve Studio",
+        "Shooting Star Summit"
+      ]
+    },
+    {
+      "t": "Une heure et des pixels 4.08 — Avec Sweetberry",
+      "d": "2023-04-17",
+      "n": [
+        "Elden Ring",
+        "Resident Evil",
+        "Susumu Hirasawa",
+        "Millennium Falcon Hen Seima",
+        "Vagrant Song"
+      ]
+    },
+    {
+      "t": "Une heure et des pixels 4.07 — Avec Sacha Bernard",
+      "d": "2023-03-20",
+      "n": [
+        "Sacha Bernard",
+        "Wanderer Frankenstein's Creature",
+        "Cordova Town",
+        "Michiru Yamane",
+        "Castlevania Curse"
+      ]
+    },
+    {
+      "t": "Une heure et des pixels 4.06 — Avec Olivier Penot",
+      "d": "2023-02-20",
+      "n": [
+        "Olivier Penot",
+        "Seaven Studio",
+        "Agatha Christie",
+        "Artefacts Studio",
+        "First Class Trouble"
+      ]
+    },
+    {
+      "t": "Une heure et des pixels 4.05 - Avec Rosane Lebreton",
+      "d": "2023-01-25",
+      "n": [
+        "Rosane Lebreton",
+        "Game Studio",
+        "Satoshi Igarashi",
+        "Astral Chain",
+        "Red Rock Riviera"
+      ]
+    },
+    {
+      "t": "Une heure et des pixels 4.04 - Spéciale Fêtes",
+      "d": "2022-12-25",
+      "n": [
+        "Spéciale Fêtes",
+        "Golden Idol",
+        "Color Gray Games",
+        "Team Star Grunt Battle",
+        "Toby Fox"
+      ]
+    },
+    {
+      "t": "Une heure et des pixels 4.03 - Avec Chloé Lebas",
+      "d": "2022-11-30",
+      "n": [
+        "Chloé Lebas",
+        "Sciences Politiques",
+        "Univeristé de Lille",
+        "Disco Elysium",
+        "Sonic Frontiers"
+      ]
+    },
+    {
+      "t": "Une heure et des pixels 4.02 - Avec Lucie Chariot",
+      "d": "2022-10-31",
+      "n": [
+        "Lucie Chariot",
+        "Narrative Designer",
+        "Art Plastique",
+        "Bit Golem",
+        "Oeuvre de Lovecraft"
+      ]
+    },
+    {
+      "t": "Une heure et des pixels 4.01 - Avec Romain Vincent",
+      "d": "2022-10-09",
+      "n": [
+        "Romain Vincent",
+        "Jeux Vidéo",
+        "Card Shark",
+        "Game Pass",
+        "Sam Barlow"
+      ]
+    },
+    {
+      "t": "Une heure et des pixels 3.10 - Avec Velvet",
+      "d": "2022-06-26",
+      "n": [
+        "Game Developper",
+        "Pang Pang Club",
+        "Ravenous Devils",
+        "Bad Vices Games",
+        "Sweeney Todd"
+      ]
+    },
+    {
+      "t": "Une heure et des pixels 3.09 - Avec Clémentine Plissonnier",
+      "d": "2022-05-17",
+      "n": [
+        "Clémentine Plissonnier",
+        "Mauvaises Herbes",
+        "Animal Crossing",
+        "You've Come Far",
+        "Keiichi Suzuki"
+      ]
+    },
+    {
+      "t": "Une heure et des pixels 3.08 - Avec Guillaume Baychelier",
+      "d": "2022-04-18",
+      "n": [
+        "Guillaume Baychelier",
+        "Wolf Among Us",
+        "Telltale Games",
+        "Elden Ring",
+        "Main Theme"
+      ]
+    },
+    {
+      "t": "Une heure et des pixels 3.07 - Avec Emeline Guedes",
+      "d": "2022-03-22",
+      "n": [
+        "Emeline Guedes",
+        "George Orwell",
+        "Onto New Voyages",
+        "Michiko Naruke",
+        "Wild Arms"
+      ]
+    },
+    {
+      "t": "Une heure et des pixels 3.06 - Avec Nicolas Lopez",
+      "d": "2022-03-22",
+      "n": [
+        "Nicolas Lopez",
+        "Projekt Red",
+        "Meridian Child",
+        "Hiroki Kikuta",
+        "Seiken Densetsu"
+      ]
+    },
+    {
+      "t": "Une heure et des pixels 3.05 - Avec Ugo Trelis",
+      "d": "2022-03-22",
+      "n": [
+        "Ugo Trelis",
+        "Editorial Game Designer",
+        "Winter's Night",
+        "Four Travelers",
+        "Italo Calvino"
+      ]
+    },
+    {
+      "t": "Une heure et des pixels 3.04 - Spéciale Fêtes",
+      "d": "2022-03-22",
+      "n": [
+        "Spéciale Fêtes",
+        "Crown Shrine",
+        "Minako Adachi",
+        "Pokémon Epée",
+        "Frappe Snowland"
+      ]
+    }
+  ]
 }

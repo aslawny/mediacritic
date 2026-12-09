@@ -27,31 +27,415 @@
   "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
+      "titre": "Antoine Guerrero",
+      "date": "2026-12-06",
+      "noms": [
+        "Frédéric Hutman"
+      ],
+      "audio": "http://audio-rcj.s3.eu-west-1.amazonaws.com/00-2026-12/2026_12_06_AU_DIAPASON_FH_ANTOINE_GUERRERO.mp3"
+    },
+    {
+      "titre": "Valérie Aimard, violoncelliste et Cédric Lorel, pianiste",
+      "date": "2026-11-29",
+      "noms": [
+        "Frédéric Hutman",
+        "Valérie Aimard",
+        "Cédric Lorel"
+      ],
+      "audio": "http://audio-rcj.s3.eu-west-1.amazonaws.com/00-2026-11/2026_11_29_AU_DIAPASON_FH_VALERIE_AIMARD_ET_CEDRIC_LOREL.mp3"
+    },
+    {
       "titre": "Fanny Vicens, pianiste et accordéoniste française",
       "date": "2026-11-22",
+      "noms": [
+        "Frédéric Hutman",
+        "Fanny Vicens"
+      ],
       "audio": "http://audio-rcj.s3.eu-west-1.amazonaws.com/00-2026-11/2026_11_22_AU_DIAPASON_FH_FANNY_VICENS.mp3"
     },
     {
       "titre": "Lola Descours – Partie 2",
       "date": "2026-11-08",
+      "noms": [
+        "Frédéric Hutman",
+        "Lola Descours"
+      ],
       "audio": "http://audio-rcj.s3.eu-west-1.amazonaws.com/00-2026-11/2026_11_08_AU_DIAPASON_FH_LOLA_DESCOURS_PART_2.mp3"
     },
     {
       "titre": "Lola Descours – Partie 1",
       "date": "2026-11-01",
+      "noms": [
+        "Frédéric Hutman",
+        "Lola Descours"
+      ],
       "audio": "http://audio-rcj.s3.eu-west-1.amazonaws.com/00-2026-11/2026_11_01_AU_DIAPASON_FH_LOLA_DESCOURS_PART_1.mp3"
-    },
-    {
-      "titre": "Agathe Peyrat, soprano, et Pierre Cussac, accordéoniste",
-      "date": "2026-10-25",
-      "audio": "http://audio-rcj.s3.eu-west-1.amazonaws.com/00-2026-10/2026_10_25_AU_DIAPASON_FH_AGATHE_PEYRAT_SOPRANO_ET_PIERRE_CUSSAC_ACORDEONISTE.mp3"
-    },
-    {
-      "titre": "Anaëlle Tourret, harpiste – Partie 2",
-      "date": "2026-10-18",
-      "audio": "http://audio-rcj.s3.eu-west-1.amazonaws.com/00-2026-10/2026_10_18_AU_DIAPASON_FH_ANAELLE_TOURRET_HARPISTE_PART2.mp3"
     }
   ],
-  "derniere_activite": "2026-11-22",
-  "frequence_jours": 7
+  "derniere_activite": "2026-12-06",
+  "frequence_jours": 7,
+  "passages": [
+    {
+      "t": "Antoine Guerrero",
+      "d": "2026-12-06",
+      "n": [
+        "Antoine Guerrero"
+      ]
+    },
+    {
+      "t": "Valérie Aimard, violoncelliste et Cédric Lorel, pianiste",
+      "d": "2026-11-29",
+      "n": [
+        "Valérie Aimard",
+        "Cédric Lorel"
+      ]
+    },
+    {
+      "t": "Fanny Vicens, pianiste et accordéoniste française",
+      "d": "2026-11-22",
+      "n": [
+        "Fanny Vicens"
+      ]
+    },
+    {
+      "t": "Lola Descours – Partie 2",
+      "d": "2026-11-08",
+      "n": [
+        "Lola Descours"
+      ]
+    },
+    {
+      "t": "Lola Descours – Partie 1",
+      "d": "2026-11-01",
+      "n": [
+        "Lola Descours"
+      ]
+    },
+    {
+      "t": "Agathe Peyrat, soprano, et Pierre Cussac, accordéoniste",
+      "d": "2026-10-25",
+      "n": [
+        "Agathe Peyrat",
+        "Pierre Cussac"
+      ]
+    },
+    {
+      "t": "Anaëlle Tourret, harpiste – Partie 2",
+      "d": "2026-10-18",
+      "n": [
+        "Anaëlle Tourret"
+      ]
+    },
+    {
+      "t": "Anaëlle Tourret, harpiste – Partie 1",
+      "d": "2026-10-11",
+      "n": [
+        "Anaëlle Tourret"
+      ]
+    },
+    {
+      "t": "Chiara et Fiona Alaimo, pianistes.",
+      "d": "2026-10-04",
+      "n": [
+        "Fiona Alaimo"
+      ]
+    },
+    {
+      "t": "Chloé Sévère, claveciniste et compositrice.",
+      "d": "2026-09-27",
+      "n": [
+        "Chloé Sévère"
+      ]
+    },
+    {
+      "t": "Jean-Michel Bernard, musicien et compositeur français",
+      "d": "2026-09-06",
+      "n": [
+        "Jean-Michel Bernard"
+      ]
+    },
+    {
+      "t": "Fabien Armengaud, claveciniste et chef d’orchestre",
+      "d": "2026-07-12",
+      "n": [
+        "Fabien Armengaud"
+      ]
+    },
+    {
+      "t": "Coline Dutilleul, Mezzo – Soprano",
+      "d": "2026-07-05",
+      "n": [
+        "Coline Dutilleul"
+      ]
+    },
+    {
+      "t": "Chloé de Guillebon, soliste",
+      "d": "2026-06-28",
+      "n": [
+        "Chloé de Guillebon"
+      ]
+    },
+    {
+      "t": "Nathalia Milstein, pianiste française",
+      "d": "2026-06-14",
+      "n": [
+        "Nathalia Milstein"
+      ]
+    },
+    {
+      "t": "Yoann Moulin, concertiste",
+      "d": "2026-06-07",
+      "n": [
+        "Yoann Moulin"
+      ]
+    },
+    {
+      "t": "Muriel Mayette, Comédienne française",
+      "d": "2026-05-31",
+      "n": [
+        "Muriel Mayette"
+      ]
+    },
+    {
+      "t": "L’Orchestre Quatuor Tchalik",
+      "d": "2026-05-17",
+      "n": [
+        "Orchestre Quatuor Tchalik",
+        "Quatuor Tchalik"
+      ]
+    },
+    {
+      "t": "Arcadi Volodos, Pianiste",
+      "d": "2026-05-10",
+      "n": [
+        "Arcadi Volodos"
+      ]
+    },
+    {
+      "t": "Dana Ciocarlie, pianiste",
+      "d": "2026-05-03",
+      "n": [
+        "Dana Ciocarlie"
+      ]
+    },
+    {
+      "t": "Mathilde Caldérini, Flûtiste",
+      "d": "2026-04-26",
+      "n": [
+        "Mathilde Caldérini"
+      ]
+    },
+    {
+      "t": "Hélène Fouquart, pianiste",
+      "d": "2026-04-19",
+      "n": [
+        "Hélène Fouquart"
+      ]
+    },
+    {
+      "t": "Marie Vermeulin, Pianiste française",
+      "d": "2026-04-12",
+      "n": [
+        "Marie Vermeulin"
+      ]
+    },
+    {
+      "t": "Mathieu Romano, Musicien et chef de chœur",
+      "d": "2026-04-05",
+      "n": [
+        "Mathieu Romano"
+      ]
+    },
+    {
+      "t": "Nour Ayadi, Pianiste marocaine",
+      "d": "2026-03-29",
+      "n": [
+        "Nour Ayadi"
+      ]
+    },
+    {
+      "t": "Aline Piboule, pianiste",
+      "d": "2026-03-22",
+      "n": [
+        "Aline Piboule"
+      ]
+    },
+    {
+      "t": "Anastasia Krobekina, Violoncelliste russe",
+      "d": "2026-03-15",
+      "n": [
+        "Anastasia Krobekina"
+      ]
+    },
+    {
+      "t": "Elodie Brzustowski, guitariste, luthiste, théorbiste",
+      "d": "2026-03-01",
+      "n": [
+        "Elodie Brzustowski"
+      ]
+    },
+    {
+      "t": "Gwendoline Blondeel, chanteuse",
+      "d": "2026-02-22",
+      "n": [
+        "Gwendoline Blondeel"
+      ]
+    },
+    {
+      "t": "Lilian Gordis, claveciniste",
+      "d": "2026-02-15",
+      "n": [
+        "Lilian Gordis"
+      ]
+    },
+    {
+      "t": "Anaïk Morel, Mezzo-soprano",
+      "d": "2026-02-08",
+      "n": [
+        "Anaïk Morel",
+        "Mezzo Soprano Anaïk Morel"
+      ]
+    },
+    {
+      "t": "Emmanuelle Dauvin, violoniste organiste",
+      "d": "2026-02-01",
+      "n": [
+        "Emmanuelle Dauvin"
+      ]
+    },
+    {
+      "t": "L’Orchestre Quatuor Arod",
+      "d": "2026-01-25",
+      "n": [
+        "Orchestre Quatuor Arod",
+        "Quatuor Arod"
+      ]
+    },
+    {
+      "t": "Josephine Ambroselli, pianiste",
+      "d": "2026-01-18",
+      "n": [
+        "Josephine Ambroselli"
+      ]
+    },
+    {
+      "t": "Jodyline Gallavardin, pianiste",
+      "d": "2026-01-11",
+      "n": [
+        "Jodyline Gallavardin"
+      ]
+    },
+    {
+      "t": "Arielle Beck, pianiste",
+      "d": "2026-01-04",
+      "n": [
+        "Arielle Beck"
+      ]
+    },
+    {
+      "t": "Debora Waldman, Cheffe d’orchestre",
+      "d": "2025-12-28",
+      "n": [
+        "Debora Waldman"
+      ]
+    },
+    {
+      "t": "Suzana Bartal, pianiste",
+      "d": "2025-12-21",
+      "n": [
+        "Suzana Bartal"
+      ]
+    },
+    {
+      "t": "Elisabeth Leonskaja, Pianiste",
+      "d": "2025-12-14",
+      "n": [
+        "Elisabeth Leonskaja"
+      ]
+    },
+    {
+      "t": "Olivier Lalanne, directeur de communication et professeur",
+      "d": "2025-12-07",
+      "n": [
+        "Olivier Lalanne"
+      ]
+    },
+    {
+      "t": "Marie-Josèphe Jude et Michel Beroff, pianistes",
+      "d": "2025-11-30",
+      "n": [
+        "Marie-Josèphe Jude",
+        "Michel Beroff"
+      ]
+    },
+    {
+      "t": "Macha Matalaev, pianiste",
+      "d": "2025-11-23",
+      "n": [
+        "Macha Matalaev"
+      ]
+    },
+    {
+      "t": "Nicolas Stavy, Pianiste",
+      "d": "2025-11-16",
+      "n": [
+        "Nicolas Stavy"
+      ]
+    },
+    {
+      "t": "Vittorio Forte",
+      "d": "2025-11-09",
+      "n": [
+        "Vittorio Forte",
+        "Frédéric Hutman Sur"
+      ]
+    },
+    {
+      "t": "Benjamin Alard, organiste et claveciniste",
+      "d": "2025-11-02",
+      "n": [
+        "Benjamin Alard",
+        "Frédéric Hutman Sur"
+      ]
+    },
+    {
+      "t": "Pauline Chenais, pianiste",
+      "d": "2025-10-26",
+      "n": [
+        "Pauline Chenais",
+        "Frédéric Hutman Sur"
+      ]
+    },
+    {
+      "t": "Paul Serri, violoniste",
+      "d": "2025-10-12",
+      "n": [
+        "Paul Serri"
+      ]
+    },
+    {
+      "t": "Kenneth Weiss, sur le claveciniste, chef d’orchestre et pédagogue de renommée international",
+      "d": "2025-10-05",
+      "n": [
+        "Kenneth Weiss",
+        "Frédéric Hutman Sur"
+      ]
+    },
+    {
+      "t": "David Kadouch",
+      "d": "2025-09-28",
+      "n": [
+        "David Kadouch",
+        "Musique Frédéric Hutman"
+      ]
+    },
+    {
+      "t": "Iris Scialom & Antonin Bonnet",
+      "d": "2025-09-14",
+      "n": [
+        "Iris Scialom",
+        "Antonin Bonnet"
+      ]
+    }
+  ]
 }

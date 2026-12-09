@@ -30,36 +30,563 @@
   "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
-      "titre": "Témoignage d'Asira - Episode 5 - Du traitement de la dépression au diagnostic du TSA",
-      "date": "2026-07-18",
-      "audio": "https://audio.ausha.co/bzYxnAt3mr9A.mp3?t=1783959165",
+      "titre": "Madame Ferreira : l’approche béhavioriste | Delémont · Groupe 2",
+      "date": "2026-12-01",
+      "noms": [
+        "Madame Ferreira",
+        "Aurore Grossert",
+        "Mehmet Galip Nergiz",
+        "Laura Pepe",
+        "Alicia Quiquerez",
+        "Olivier Morenon"
+      ],
+      "audio": "https://audio.ausha.co/kk2AJIkDkvvM.mp3?t=1796040592",
+      "duree": 375
+    },
+    {
+      "titre": "Madame Ferreira : l’approche cognitiviste | Delémont · Groupe 4",
+      "date": "2026-12-01",
+      "noms": [
+        "Madame Ferreira",
+        "Julie Dufant",
+        "Miliane Marchand",
+        "Eléonore Piel",
+        "Anastasia Schwarb",
+        "Olivier Morenon",
+        "Psychological Association",
+        "Guilford Press"
+      ],
+      "audio": "https://audio.ausha.co/YP735hArAXdd.mp3?t=1796040665",
+      "duree": 263
+    },
+    {
+      "titre": "Madame Ferreira : l’approche écosystémique | Delémont · Groupe 5",
+      "date": "2026-12-01",
+      "noms": [
+        "Madame Ferreira",
+        "Gaelle Kaffo Douanla",
+        "Larissa Lugon-Moulin",
+        "Léo Metz",
+        "Gaétan Wüthrich",
+        "Olivier Morenon",
+        "Harvard University Press"
+      ],
+      "audio": "https://audio.ausha.co/XZgKEhVpjwnm.mp3?t=1796040810",
       "duree": 301
     },
     {
-      "titre": "Témoignage d'Asira - Episode 4 - Les TSA sont-ils synonymes de maladie mentale ?",
-      "date": "2026-07-17",
-      "audio": "https://audio.ausha.co/YP735h8OQ8YX.mp3?t=1783942644",
-      "duree": 196
+      "titre": "Madame Ferreira : l’approche éthologique | Delémont · Groupe 6",
+      "date": "2026-12-01",
+      "noms": [
+        "Madame Ferreira",
+        "Yvette Antoinette Abondo Minkoulou",
+        "Raphael Crétin",
+        "Sergele Larissa Nzepa Feumbo",
+        "Olivier Morenon"
+      ],
+      "audio": "https://audio.ausha.co/w0rRAhKJwRJ1.mp3?t=1796040873",
+      "duree": 237
     },
     {
-      "titre": "Témoignage d'Asira - Episode 3 - Définir les TSA",
-      "date": "2026-07-15",
-      "audio": "https://audio.ausha.co/drOqlf7xvANw.mp3?t=1783839760",
-      "duree": 174
-    },
-    {
-      "titre": "Témoignage d'Asira - Episode 2 - L'autisme au féminin",
-      "date": "2026-07-14",
-      "audio": "https://audio.ausha.co/GAnKJHMZjRKP.mp3?t=1783836955",
-      "duree": 98
-    },
-    {
-      "titre": "Témoignage d'Asira - Episode 1 - Je suis autiste",
-      "date": "2026-07-13",
-      "audio": "https://audio.ausha.co/Qdxw6hgO2Ed6.mp3?t=1783834423",
-      "duree": 106
+      "titre": "Madame Ferreira : l’approche ethnopsychopathologique | Delémont · Groupe 7",
+      "date": "2026-12-01",
+      "noms": [
+        "Madame Ferreira",
+        "Aymeline Baillif",
+        "Basile De Santo",
+        "Emma Queloz",
+        "Olivier Morenon"
+      ],
+      "audio": "https://audio.ausha.co/Wx8KghVk5lQD.mp3?t=1796040967",
+      "duree": 314
     }
   ],
-  "derniere_activite": "2026-07-18",
-  "frequence_jours": 0
+  "derniere_activite": "2026-12-01",
+  "frequence_jours": 0,
+  "passages": [
+    {
+      "t": "Madame Ferreira : l’approche béhavioriste | Delémont · Groupe 2",
+      "d": "2026-12-01",
+      "n": [
+        "Madame Ferreira",
+        "Aurore Grossert",
+        "Mehmet Galip Nergiz",
+        "Laura Pepe",
+        "Alicia Quiquerez"
+      ]
+    },
+    {
+      "t": "Madame Ferreira : l’approche cognitiviste | Delémont · Groupe 4",
+      "d": "2026-12-01",
+      "n": [
+        "Madame Ferreira",
+        "Julie Dufant",
+        "Miliane Marchand",
+        "Eléonore Piel",
+        "Anastasia Schwarb"
+      ]
+    },
+    {
+      "t": "Madame Ferreira : l’approche écosystémique | Delémont · Groupe 5",
+      "d": "2026-12-01",
+      "n": [
+        "Madame Ferreira",
+        "Gaelle Kaffo Douanla",
+        "Larissa Lugon-Moulin",
+        "Léo Metz",
+        "Gaétan Wüthrich"
+      ]
+    },
+    {
+      "t": "Madame Ferreira : l’approche éthologique | Delémont · Groupe 6",
+      "d": "2026-12-01",
+      "n": [
+        "Madame Ferreira",
+        "Yvette Antoinette Abondo Minkoulou",
+        "Raphael Crétin",
+        "Sergele Larissa Nzepa Feumbo",
+        "Olivier Morenon"
+      ]
+    },
+    {
+      "t": "Madame Ferreira : l’approche ethnopsychopathologique | Delémont · Groupe 7",
+      "d": "2026-12-01",
+      "n": [
+        "Madame Ferreira",
+        "Aymeline Baillif",
+        "Basile De Santo",
+        "Emma Queloz",
+        "Olivier Morenon"
+      ]
+    },
+    {
+      "t": "Madame Ferreira : l’approche psychanalytique | Delémont · Groupe 8",
+      "d": "2026-12-01",
+      "n": [
+        "Madame Ferreira",
+        "Anais Aeschbacher",
+        "Lucile Eggenschwiler",
+        "Lenya Guillemette",
+        "Olivier Morenon"
+      ]
+    },
+    {
+      "t": "Madame Ferreira : l’approche athéorique | Neuchâtel · Groupe 1",
+      "d": "2026-12-01",
+      "n": [
+        "Madame Ferreira",
+        "Alexia Blanc",
+        "Lalaicha Dioum",
+        "Alicia Haven",
+        "Amélie Jaccard"
+      ]
+    },
+    {
+      "t": "Madame Ferreira : l’approche béhavioriste | Neuchâtel · Groupe 2",
+      "d": "2026-12-01",
+      "n": [
+        "Madame Ferreira",
+        "Sophie Bellaton",
+        "Sydney Bessire",
+        "Noa Canosa",
+        "Keyla Chabloz Santos"
+      ]
+    },
+    {
+      "t": "Madame Ferreira : l’approche biologique | Neuchâtel · Groupe 3",
+      "d": "2026-12-01",
+      "n": [
+        "Madame Ferreira",
+        "Elodie Annen",
+        "Adrijon Bislimi",
+        "Charlotte Cosandier",
+        "Danaé Cuche"
+      ]
+    },
+    {
+      "t": "Madame Ferreira : l’approche cognitiviste | Neuchâtel · Groupe 4",
+      "d": "2026-12-01",
+      "n": [
+        "Madame Ferreira",
+        "Maria Bialecka",
+        "Yann Jequier",
+        "Cassandre Liberek",
+        "Beatriz Lopes Saraiva"
+      ]
+    },
+    {
+      "t": "Madame Ferreira : l’approche écosystémique | Neuchâtel · Groupe 5",
+      "d": "2026-12-01",
+      "n": [
+        "Madame Ferreira",
+        "Joao Pedro Azevedo Oliveira",
+        "Tessa Calderon",
+        "Zainab Hammadi",
+        "Corto Juvet"
+      ]
+    },
+    {
+      "t": "Madame Ferreira : l’approche éthologique | Neuchâtel · Groupe 6",
+      "d": "2026-12-01",
+      "n": [
+        "Madame Ferreira",
+        "Marisa Dinis Bento",
+        "Rosa Laura Da Conceiçao",
+        "Marysol Da Silva Gomes",
+        "Macedo Ferreira"
+      ]
+    },
+    {
+      "t": "Madame Ferreira : l’approche ethnopsychopathologique | Neuchâtel · Groupe 7",
+      "d": "2026-12-01",
+      "n": [
+        "Madame Ferreira",
+        "Jade Bouhanna",
+        "Floriane Diakhaby",
+        "Sandy Makuka",
+        "Emilie Mehmetaj"
+      ]
+    },
+    {
+      "t": "Madame Ferreira : l’approche athéorique | Delémont · Groupe 1",
+      "d": "2026-12-01",
+      "n": [
+        "Madame Ferreira",
+        "Iliana Baadache",
+        "Soukaina Bennouna",
+        "Yali Bucher",
+        "Lara Chelinho"
+      ]
+    },
+    {
+      "t": "Madame Ferreira : l’approche psychanalytique | Neuchâtel · Groupe 8",
+      "d": "2026-12-01",
+      "n": [
+        "Madame Ferreira",
+        "Jessica Aubry",
+        "Cassandre Daverat",
+        "Amalia Marc",
+        "Edita Muhaxheri"
+      ]
+    },
+    {
+      "t": "Madame Ferreira : l’approche biologique | Delémont · Groupe 3",
+      "d": "2026-12-01",
+      "n": [
+        "Madame Ferreira",
+        "Jessica Hofmann",
+        "Dana Muster",
+        "Laurine Touchais",
+        "Olivier Morenon"
+      ]
+    },
+    {
+      "t": "Épisode 10 – Approche éthologique – Situation clinique de M. Benali (DE)",
+      "d": "2025-11-24",
+      "n": [
+        "Noémie Jeanbourquin",
+        "Ines Bouille",
+        "Mircey Arzu Eldeniz",
+        "Monsieur Benali"
+      ]
+    },
+    {
+      "t": "Épisode 14 – Approche athéorique – Situation clinique de M. Benali (NE)",
+      "d": "2025-11-23",
+      "n": [
+        "Chloé Chantre",
+        "Marigona Quni",
+        "Estelle Bélaz",
+        "Marta Yacob",
+        "Léa Cina"
+      ]
+    },
+    {
+      "t": "Épisode 13 – Approche psychanalytique – Situation clinique de M. Benali (NE)",
+      "d": "2025-11-23",
+      "n": [
+        "Amélie Messerli",
+        "Valentine Boillat",
+        "Alexia Schneider",
+        "Aloïs Kummer",
+        "Luna Garavaldi"
+      ]
+    },
+    {
+      "t": "Épisode 12 – Approche ethnopsychopathologique – Situation clinique de M. Benali (DE)",
+      "d": "2025-11-23",
+      "n": [
+        "Axel Mona",
+        "Arony Kazi",
+        "Sara Gerber",
+        "Monsieur Benali"
+      ]
+    },
+    {
+      "t": "Épisode 11 – Approche ethnopsychopathologique – Situation clinique de M. Benali (NE)",
+      "d": "2025-11-23",
+      "n": [
+        "Chady Racine",
+        "Rojin Askan",
+        "Laura Salvi",
+        "Eva Hennet",
+        "Ornella Yannis Chabin"
+      ]
+    },
+    {
+      "t": "Épisode 9 – Approche éthologique – Situation clinique de M. Benali (NE)",
+      "d": "2025-11-23",
+      "n": [
+        "Simone Parameswaran",
+        "Berfin Bozay",
+        "Charlotte Oberson",
+        "Lucie Ramos",
+        "Romain Müller"
+      ]
+    },
+    {
+      "t": "Épisode 7 – Approche écosystémique – Situation clinique de M. Benali (NE)",
+      "d": "2025-11-23",
+      "n": [
+        "Eva Lehmann",
+        "Cinthia Kelly Gomes Da",
+        "Gama Guye",
+        "Manuella Maliedje",
+        "Zora Nater"
+      ]
+    },
+    {
+      "t": "Épisode 8 – Approche écosystémique – Situation clinique de M. Benali (DE)",
+      "d": "2025-11-23",
+      "n": [
+        "Émilie Delobel",
+        "Océane Grosjean",
+        "Justine Rose Hélène Guélat",
+        "Monsieur Benali"
+      ]
+    },
+    {
+      "t": "Épisode 6 – Approche cognitiviste – Situation clinique de M. Benali (DE)",
+      "d": "2025-11-23",
+      "n": [
+        "Jessica Gogniat",
+        "Cassandre Reber",
+        "Margaux Pfister",
+        "Larissa Nzepa Feumbo Sserge",
+        "Monsieur Benali"
+      ]
+    },
+    {
+      "t": "Épisode 5 – Approche cognitiviste – Situation clinique de M. Benali (NE)",
+      "d": "2025-11-23",
+      "n": [
+        "Elyne Boffy",
+        "Chloé Duplessis",
+        "Ines Boukhatem",
+        "Chloé Pochon",
+        "Estelle Bélaz"
+      ]
+    },
+    {
+      "t": "Épisode 4 – Approche behavioriste – Situation clinique de M. Benali (DE)",
+      "d": "2025-11-23",
+      "n": [
+        "Patricia Mei",
+        "Leonela Deskaj",
+        "Monsieur Benali"
+      ]
+    },
+    {
+      "t": "Épisode 3 – Approche behavioriste – Situation clinique de M. Benali (NE)",
+      "d": "2025-11-23",
+      "n": [
+        "Aline Sidler",
+        "Luigi Piazzoni",
+        "Carolina Vieira Da Silva",
+        "Cloé Mäder",
+        "Burcu Saraç"
+      ]
+    },
+    {
+      "t": "Épisode 2 – Approche biologique – Situation clinique de M. Benali (DE)",
+      "d": "2025-11-23",
+      "n": [
+        "Linda Williamson",
+        "Ludmilla Frésard",
+        "Alexia Hirschi",
+        "Monsieur Benali"
+      ]
+    },
+    {
+      "t": "Épisode 1 – Approche biologique – Situation clinique de M. Benali (NE)",
+      "d": "2025-11-23",
+      "n": [
+        "Mailine Muller",
+        "Melisa Koci",
+        "Carlos Noukpo Comlan Précieux",
+        "Anaïs Furrer",
+        "Maya Baer"
+      ]
+    },
+    {
+      "t": "Psychogériatrie - Épisode 2 – Adapter la psychothérapie aux ressources du sujet âgé",
+      "d": "2025-03-30",
+      "n": [
+        "Olivier Morenon",
+        "Madame Léa",
+        "Lefebvre Des Noettes"
+      ]
+    },
+    {
+      "t": "Psychogériatrie - Épisode 1 – Pourquoi accompagner les troubles psychiques chez les personnes âgées",
+      "d": "2025-03-29",
+      "n": [
+        "Olivier Morenon",
+        "Monsieur Georges"
+      ]
+    },
+    {
+      "t": "Les différentes approches de la psychopathologie - Épisode 14 : Approche athéorique",
+      "d": "2024-11-23",
+      "n": [
+        "Emilie Krieg",
+        "Victorine Millois",
+        "Olivia Keller",
+        "Eliott Krügel",
+        "Braut Loye"
+      ]
+    },
+    {
+      "t": "Les différentes approches de la psychopathologie - Épisode 13 : Approche ethnopsychopathologique (Neuchâtel)",
+      "d": "2024-11-23",
+      "n": [
+        "Erika Camilliti",
+        "Enola Michel",
+        "Hélène Laubscher",
+        "Leslie Gomes Ferreira",
+        "Lola Teixeira Klauser"
+      ]
+    },
+    {
+      "t": "Les différentes approches de la psychopathologie - Épisode 12 : Approche ethnopsychopathologique (Delémont)",
+      "d": "2024-11-23",
+      "n": [
+        "Hiba Bey",
+        "Ivo Macquat",
+        "Naomi Terville",
+        "Marthe Medom",
+        "Mme Martin"
+      ]
+    },
+    {
+      "t": "Les différentes approches de la psychopathologie - Épisode 11 : Approche écosystémique (Neuchâtel)",
+      "d": "2024-11-23",
+      "n": [
+        "Daniel Slaughter",
+        "Mia Tabasso",
+        "Athina Kummli",
+        "Zoé Graf",
+        "Océane Meylan"
+      ]
+    },
+    {
+      "t": "Les différentes approches de la psychopathologie - Épisode 10 : Approche écosystémique (Delémont)",
+      "d": "2024-11-23",
+      "n": [
+        "Marie Filisetti",
+        "Solange Pedro Mbiyavanga",
+        "Eline Ruhoff",
+        "Océane Schneider",
+        "Mme Martin"
+      ]
+    },
+    {
+      "t": "Les différentes approches de la psychopathologie - Épisode 9 : Approche behavioriste (Neuchâtel)",
+      "d": "2024-11-23",
+      "n": [
+        "Matteo Lattuada",
+        "Fjolla Imeri",
+        "Coraima Heredia Fernandez",
+        "Alizée Cividino",
+        "Shannia Ighele"
+      ]
+    },
+    {
+      "t": "Les différentes approches de la psychopathologie - Épisode 8 : Approche behavioriste (Delémont)",
+      "d": "2024-11-23",
+      "n": [
+        "Aria Bieri",
+        "Corinne Bernadette Joss",
+        "Merveille Mbombo",
+        "Cassandra Urrutia",
+        "Mme Martin"
+      ]
+    },
+    {
+      "t": "Les différentes approches de la psychopathologie - Épisode 7 : Approche cognitiviste (Neuchâtel)",
+      "d": "2024-11-23",
+      "n": [
+        "Olivia Coulot",
+        "Thibault Favre-Bulle",
+        "Salomé Da Costa Pereira",
+        "Kimi Harriet",
+        "Jessica Giglio"
+      ]
+    },
+    {
+      "t": "Les différentes approches de la psychopathologie - Épisode 6 : Approche cognitiviste (Delémont)",
+      "d": "2024-11-23",
+      "n": [
+        "Luis Daniel Bellido de Luna",
+        "Elina Burkhalter",
+        "Julie Jolissaint",
+        "Auréa Wery",
+        "Mme Martin"
+      ]
+    },
+    {
+      "t": "Les différentes approches de la psychopathologie - Épisode 5 : Approche biologique (Neuchâtel)",
+      "d": "2024-11-23",
+      "n": [
+        "Aline Buhler",
+        "Walaa Najm Abdullah",
+        "Caroline Ferreira Santos",
+        "Anais Schleppi",
+        "Lorie Degoumois"
+      ]
+    },
+    {
+      "t": "Les différentes approches de la psychopathologie - Épisode 4 : Approche biologique (Delémont)",
+      "d": "2024-11-23",
+      "n": [
+        "Léna Baumeler",
+        "Sara Marchand",
+        "Juliette Pape",
+        "Justine Gunzinger",
+        "Mme Martin"
+      ]
+    },
+    {
+      "t": "Les différentes approches de la psychopathologie - Épisode 3 : Approche psychanalytique",
+      "d": "2024-11-23",
+      "n": [
+        "Sara Dias Calçada",
+        "Jamile Dacach Fernandez Marchi",
+        "Charlène Gigandet",
+        "Loane Pellaton",
+        "Marie Arbona"
+      ]
+    },
+    {
+      "t": "Les différentes approches de la psychopathologie - Épisode 2 : Approche éthologique (Delémont)",
+      "d": "2024-11-23",
+      "n": [
+        "Mercedes Ambrona Espinosa",
+        "Margot Dobler",
+        "Sandra Jovanovic",
+        "Callie Micheli",
+        "Mme Martin"
+      ]
+    }
+  ]
 }

@@ -32,24 +32,39 @@
     {
       "titre": "L'hacktivisme, la liberté au bout du clavier",
       "date": "2026-05-11",
+      "noms": [
+        "Aaron Swartz",
+        "Chaos Computer Club",
+        "Human Echoes"
+      ],
       "audio": "https://audio.ausha.co/Pd5mvsk6eQk2.mp3?t=1778506562",
       "duree": 905
     },
     {
       "titre": "L'art du chaos, entre émotion et manipulation",
       "date": "2025-02-07",
+      "noms": [
+        "Human Echoes"
+      ],
       "audio": "https://audio.ausha.co/8zNY9HZZ9q7A.mp3?t=1738921325",
       "duree": 573
     },
     {
       "titre": "La mémoire numérique",
       "date": "2025-01-19",
+      "noms": [
+        "Human Echoes"
+      ],
       "audio": "https://audio.ausha.co/q9q6QfPn72XY.mp3?t=1737320871",
       "duree": 762
     },
     {
       "titre": "L'émotion comme arme numérique",
       "date": "2025-01-06",
+      "noms": [
+        "Human Echoes",
+        "Internet Water Army"
+      ],
       "audio": "https://audio.ausha.co/dzY3nHGjK521.mp3?t=1736123312",
       "duree": 817
     },
@@ -61,5 +76,22 @@
     }
   ],
   "derniere_activite": "2026-05-11",
-  "frequence_jours": 15
+  "frequence_jours": 15,
+  "passages": [
+    {
+      "t": "L'hacktivisme, la liberté au bout du clavier",
+      "d": "2026-05-11",
+      "n": [
+        "Aaron Swartz",
+        "Chaos Computer Club"
+      ]
+    },
+    {
+      "t": "L'émotion comme arme numérique",
+      "d": "2025-01-06",
+      "n": [
+        "Internet Water Army"
+      ]
+    }
+  ]
 }

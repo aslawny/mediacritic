@@ -28,36 +28,134 @@
   "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
-      "titre": "le cloud lâche la domotique, reprenez la main",
+      "titre": "Home Assistant 2026.12 : Décryptage express de la MAJ du mois de Décembre",
+      "date": "2026-12-02",
+      "noms": [
+        "Home Assistant"
+      ],
+      "audio": "https://www.buzzsprout.com/2616525/episodes/20201921-home-assistant-2026-12-decryptage-express-de-la-maj-du-mois-de-decembre.mp3",
+      "duree": 362
+    },
+    {
+      "titre": "Le cloud lâche la domotique, reprenez la main",
       "date": "2026-11-24",
+      "noms": [
+        "Airzone Cloud",
+        "Open Airzone Gateway"
+      ],
       "audio": "https://www.buzzsprout.com/2616525/episodes/20166661-le-cloud-lache-la-domotique-reprenez-la-main.mp3",
       "duree": 362
     },
     {
       "titre": "La HA Domotique : Rendez Home Assistant increvable !",
       "date": "2026-11-19",
+      "noms": [
+        "Single Point"
+      ],
       "audio": "https://www.buzzsprout.com/2616525/episodes/20131098-la-ha-domotique-rendez-home-assistant-increvable.mp3",
       "duree": 316
     },
     {
       "titre": "Découverte de HA Connect AUX-2 : Le multiroom open bar par Nabu Casa",
       "date": "2026-11-12",
+      "noms": [
+        "Home Assistant Connect",
+        "Nabu Casa",
+        "Home Assistant"
+      ],
       "audio": "https://www.buzzsprout.com/2616525/episodes/20097692-decouverte-de-ha-connect-aux-2-le-multiroom-open-bar-par-nabu-casa.mp3",
       "duree": 483
     },
     {
       "titre": "Home Assistant 2026.11 : Décryptage express de la MAJ du mois de Novembre",
       "date": "2026-11-04",
+      "noms": [
+        "Home Assistant"
+      ],
       "audio": "https://www.buzzsprout.com/2616525/episodes/20064856-home-assistant-2026-11-decryptage-express-de-la-maj-du-mois-de-novembre.mp3",
       "duree": 387
-    },
-    {
-      "titre": "Le mystère du \"Fil Pilote\" : domotiser son chauffage sans se ruiner",
-      "date": "2026-10-22",
-      "audio": "https://www.buzzsprout.com/2616525/episodes/19989725-le-mystere-du-fil-pilote-domotiser-son-chauffage-sans-se-ruiner.mp3",
-      "duree": 307
     }
   ],
-  "derniere_activite": "2026-11-24",
-  "frequence_jours": 7
+  "derniere_activite": "2026-12-02",
+  "frequence_jours": 7,
+  "passages": [
+    {
+      "t": "Le cloud lâche la domotique, reprenez la main",
+      "d": "2026-11-24",
+      "n": [
+        "Airzone Cloud",
+        "Open Airzone Gateway"
+      ]
+    },
+    {
+      "t": "La HA Domotique : Rendez Home Assistant increvable !",
+      "d": "2026-11-19",
+      "n": [
+        "Rendez Home Assistant",
+        "Single Point"
+      ]
+    },
+    {
+      "t": "Découverte de HA Connect AUX-2 : Le multiroom open bar par Nabu Casa",
+      "d": "2026-11-12",
+      "n": [
+        "Nabu Casa",
+        "Home Assistant Connect"
+      ]
+    },
+    {
+      "t": "Le mystère du \"Fil Pilote\" : domotiser son chauffage sans se ruiner",
+      "d": "2026-10-22",
+      "n": [
+        "Fil Pilote"
+      ]
+    },
+    {
+      "t": "⚡ Compteur Linky & Domotique : Exploiter la TIC dans Home Assistant",
+      "d": "2026-10-15",
+      "n": [
+        "Compteur Linky",
+        "Télé-Information Client",
+        "Min Domo"
+      ]
+    },
+    {
+      "t": "Home Assistant 2026.10 : Décryptage express de la MAJ du mois d'octobre",
+      "d": "2026-10-07",
+      "n": [
+        "Minutes Chrono"
+      ]
+    },
+    {
+      "t": "Votre domotique est un Empire : Apprenez à le diriger et l'organiser avec mon retour d'experience",
+      "d": "2026-09-23",
+      "n": [
+        "Home Lab"
+      ]
+    },
+    {
+      "t": "Home Assistant 2026.9 : Décryptage express de la MAJ du mois de septembre 2026",
+      "d": "2026-09-02",
+      "n": [
+        "Minutes Chrono"
+      ]
+    },
+    {
+      "t": "Home Assistant Green, RPi 5 ou Proxmox pour votre domotique ? La réponse est dans ce podcast",
+      "d": "2026-08-13",
+      "n": [
+        "Home Assistant Green",
+        "Raspberry Pi",
+        "Bare Metal"
+      ]
+    },
+    {
+      "t": "Le Sonoff Basic passe au tableau (et à Matter !) ⚡️",
+      "d": "2026-06-18",
+      "n": [
+        "Sonoff Basic",
+        "Sonoff Basic Rail"
+      ]
+    }
+  ]
 }

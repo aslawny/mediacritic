@@ -27,36 +27,493 @@
   "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
+      "titre": "Nova Danse : Lyss et Mira Ló à l'AOP Festival",
+      "date": "2026-11-26",
+      "noms": [
+        "Nova Danse",
+        "C’est Lyss"
+      ],
+      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/f1330130-ff19-41da-bdc8-9d814667d0fe.mp3?_=1795702650",
+      "duree": 7158
+    },
+    {
       "titre": "Nova Danse : 1tbsp X Miki",
       "date": "2026-11-13",
+      "noms": [
+        "Nova Danse",
+        "Maxwell Byrne",
+        "Golden Vessel",
+        "Mosquito Love",
+        "Big Soap"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/e5729cc2-f059-41cb-8552-01c3802cb973.mp3?_=1794836884",
       "duree": 3705
     },
     {
       "titre": "Nova Danse : Kid Francescoli",
       "date": "2026-10-09",
+      "noms": [
+        "Nova Danse",
+        "Kid Francescoli",
+        "Mathieu Hocine",
+        "And It Went Like",
+        "French Touch"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/e6a197a9-8850-4801-b9ab-91bd301ec4e1.mp3?_=1791894855",
       "duree": 3444
     },
     {
       "titre": "Nova Danse : Pont Neuf Records fête ses 10 ans",
       "date": "2026-09-25",
+      "noms": [
+        "Nova Danse",
+        "Pont Neuf Records",
+        "Maison Blanche",
+        "In House We Trust"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/db99031e-78e7-43ae-9d76-9d311e5e7b51.mp3?_=1790676377",
       "duree": 7455
     },
     {
       "titre": "Nova Danse : Oda Haliti à la Biennale d’Art contemporain de Lyon",
       "date": "2026-09-11",
+      "noms": [
+        "Nova Danse",
+        "Originaire du Kosovo",
+        "Oda Haliti"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/496d8041-c3b8-4dbd-b24b-47d9096f9e4c.mp3?_=1790764597",
       "duree": 6879
-    },
-    {
-      "titre": "Nova Danse : u.r.trax x Monkey Shoulder à Rock en Seine",
-      "date": "2026-08-28",
-      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/a6e6a2dc-8fa6-47d6-94df-9b5373dd4b4c.mp3?_=1787925558",
-      "duree": 3431
     }
   ],
-  "derniere_activite": "2026-11-13",
-  "frequence_jours": 13
+  "derniere_activite": "2026-11-26",
+  "frequence_jours": 13,
+  "passages": [
+    {
+      "t": "Nova Danse : Lyss et Mira Ló à l'AOP Festival",
+      "d": "2026-11-26",
+      "n": [
+        "C’est Lyss"
+      ]
+    },
+    {
+      "t": "Nova Danse : 1tbsp X Miki",
+      "d": "2026-11-13",
+      "n": [
+        "Maxwell Byrne",
+        "Golden Vessel",
+        "Mosquito Love",
+        "Big Soap"
+      ]
+    },
+    {
+      "t": "Nova Danse : Kid Francescoli",
+      "d": "2026-10-09",
+      "n": [
+        "Kid Francescoli",
+        "Mathieu Hocine",
+        "And It Went Like",
+        "French Touch"
+      ]
+    },
+    {
+      "t": "Nova Danse : Pont Neuf Records fête ses 10 ans",
+      "d": "2026-09-25",
+      "n": [
+        "Pont Neuf Records",
+        "Maison Blanche",
+        "In House We Trust"
+      ]
+    },
+    {
+      "t": "Nova Danse : Oda Haliti à la Biennale d’Art contemporain de Lyon",
+      "d": "2026-09-11",
+      "n": [
+        "Oda Haliti",
+        "Originaire du Kosovo"
+      ]
+    },
+    {
+      "t": "Nova Danse : u.r.trax x Monkey Shoulder à Rock en Seine",
+      "d": "2026-08-28",
+      "n": [
+        "Monkey Shoulder"
+      ]
+    },
+    {
+      "t": "Nova Danse au Hangar Y avec Marina Trench et Antoine Bourachot",
+      "d": "2026-07-20",
+      "n": [
+        "Marina Trench",
+        "Antoine Bourachot"
+      ]
+    },
+    {
+      "t": "Nova Danse : Leon Bridges à la Fête de la musique",
+      "d": "2026-06-30",
+      "n": [
+        "Leon Bridges",
+        "Maison Superbock",
+        "Paloma Colombe"
+      ]
+    },
+    {
+      "t": "Nova Danse : Paloma Colombe à la Fête de la musique",
+      "d": "2026-06-30",
+      "n": [
+        "Paloma Colombe",
+        "Maison Superbock",
+        "Leon Bridges"
+      ]
+    },
+    {
+      "t": "Nova Danse : Tatyana Jane x We Love Green",
+      "d": "2026-06-22",
+      "n": [
+        "Tatyana Jane",
+        "We Love Green",
+        "Ed Banger",
+        "French Touch"
+      ]
+    },
+    {
+      "t": "Nova Danse : LB aka LABAT x We Love Green",
+      "d": "2026-06-22",
+      "n": [
+        "We Love Green"
+      ]
+    },
+    {
+      "t": "Nova Danse : Louise Pétrouchka x La Residencia",
+      "d": "2026-06-20",
+      "n": [
+        "Louise Pétrouchka",
+        "Double Tap",
+        "Rinse France"
+      ]
+    },
+    {
+      "t": "Nova Danse : Tom Macfarland (Jungle)",
+      "d": "2026-06-19",
+      "n": [
+        "Tom Macfarland",
+        "Tom Macfarland de Jungle",
+        "Josh Lloyd-Watson"
+      ]
+    },
+    {
+      "t": "Nova Danse : RONI x SONAR",
+      "d": "2026-06-16",
+      "n": [
+        "Sonar Festival",
+        "Nehza Records"
+      ]
+    },
+    {
+      "t": "Nova Danse : Blu Samu",
+      "d": "2026-06-01",
+      "n": [
+        "Blu Samu"
+      ]
+    },
+    {
+      "t": "Nova Danse : Melvin",
+      "d": "2026-05-15",
+      "n": [
+        "Antoine Bourachot",
+        "Yoko Ûno",
+        "Melvin Schlemer",
+        "Carole Fe"
+      ]
+    },
+    {
+      "t": "Nova Danse : Yoko Ûno",
+      "d": "2026-05-15",
+      "n": [
+        "Yoko Ûno",
+        "Antoine Bourachot",
+        "Melvin Schlemer",
+        "Carole Fe"
+      ]
+    },
+    {
+      "t": "Nova Danse : Carole Fe",
+      "d": "2026-05-15",
+      "n": [
+        "Carole Fe",
+        "Antoine Bourachot",
+        "Yoko Ûno",
+        "Melvin Schlemer"
+      ]
+    },
+    {
+      "t": "Nova Danse : Antoine Bourachot",
+      "d": "2026-05-15",
+      "n": [
+        "Antoine Bourachot",
+        "Yoko Ûno",
+        "Melvin Schlemer",
+        "Carole Fe"
+      ]
+    },
+    {
+      "t": "Nova Danse : Nightchou",
+      "d": "2026-05-07",
+      "n": [
+        "Detroit Love",
+        "Originaire de Paris",
+        "New-Yorkais Studio"
+      ]
+    },
+    {
+      "t": "Nova Danse : C.LYYA",
+      "d": "2026-05-07",
+      "n": [
+        "Detroit Love",
+        "Originaire de Toulouse",
+        "Pamela Club"
+      ]
+    },
+    {
+      "t": "Nova Danse : Technoconsulting",
+      "d": "2026-05-01",
+      "n": [
+        "Fête du Travail",
+        "Techno Consulting"
+      ]
+    },
+    {
+      "t": "Nova Danse : PPJ",
+      "d": "2026-04-27",
+      "n": [
+        "Jules Rosset"
+      ]
+    },
+    {
+      "t": "Nova Danse : Malo Williams",
+      "d": "2026-04-21",
+      "n": [
+        "Malo Williams"
+      ]
+    },
+    {
+      "t": "Nova Danse : Maïcee",
+      "d": "2026-04-21",
+      "n": [
+        "Ed Banger"
+      ]
+    },
+    {
+      "t": "Nova Danse : Stand with Lebanon",
+      "d": "2026-04-10",
+      "n": [
+        "Jaad Nour",
+        "Teki Latex",
+        "Acid Arab",
+        "Kabylie Minogue",
+        "Rinse France"
+      ]
+    },
+    {
+      "t": "Nova Danse : Clark",
+      "d": "2026-04-03",
+      "n": [
+        "Playground In",
+        "Steep Stims"
+      ]
+    },
+    {
+      "t": "Nova Danse : Leo Pol & Poté",
+      "d": "2026-03-27",
+      "n": [
+        "Leo Pol"
+      ]
+    },
+    {
+      "t": "Nova Danse : Bleu Soleil",
+      "d": "2026-03-20",
+      "n": [
+        "Bleu Soleil",
+        "Panda Dub",
+        "Soleil Bleu"
+      ]
+    },
+    {
+      "t": "Nova Danse : Antoine Bourachot invite Myd",
+      "d": "2026-03-13",
+      "n": [
+        "Antoine Bourachot",
+        "Club Cheval",
+        "Ed Banger Records",
+        "Quentin Lepoutre",
+        "French Touch"
+      ]
+    },
+    {
+      "t": "Nova Danse : Antoine Bourachot invite Breakbot & Irfane",
+      "d": "2026-03-06",
+      "n": [
+        "Antoine Bourachot",
+        "Ed Banger",
+        "Baby I’m Yours"
+      ]
+    },
+    {
+      "t": "Nova Danse : LUCASV",
+      "d": "2026-03-02",
+      "n": [
+        "Paris Saint-Germain",
+        "Parc des Princes",
+        "Isaac Delusion"
+      ]
+    },
+    {
+      "t": "Nova Danse : Crayon",
+      "d": "2026-03-02",
+      "n": [
+        "Paris Saint-Germain",
+        "Parc des Princes"
+      ]
+    },
+    {
+      "t": "Nova Danse : Flore Benguigui B2B Nicky Green",
+      "d": "2026-02-27",
+      "n": [
+        "Flore Benguigui",
+        "Nicky Green",
+        "Sophie Newman",
+        "Petite Halle",
+        "New Morning"
+      ]
+    },
+    {
+      "t": "Nova Danse : LB aka Labat",
+      "d": "2026-02-20",
+      "n": [
+        "Feel So Good Around",
+        "Sam Alfred",
+        "Skin On Skin"
+      ]
+    },
+    {
+      "t": "Nova Danse : Nathan Fake",
+      "d": "2026-02-13",
+      "n": [
+        "Nathan Fake",
+        "Aphex Twin"
+      ]
+    },
+    {
+      "t": "Nova Danse : Malo Williams",
+      "d": "2026-02-13",
+      "n": [
+        "Malo Williams"
+      ]
+    },
+    {
+      "t": "Nova Danse : Swoush B2B DJ ADHD",
+      "d": "2026-02-06",
+      "n": [
+        "Sammy Virji",
+        "Halfpipe Records",
+        "Chicago House",
+        "Detroit Techno"
+      ]
+    },
+    {
+      "t": "Nova Danse : Vickie Cherie B2B TTristana",
+      "d": "2026-01-30",
+      "n": [
+        "Vickie Cherie",
+        "Oh Honey",
+        "Pan European Recording"
+      ]
+    },
+    {
+      "t": "Nova Danse : Antoine Bourachot invite DAM SWINDLE",
+      "d": "2026-01-23",
+      "n": [
+        "Antoine Bourachot",
+        "Dam Swindle",
+        "Lars Dales",
+        "Maarten Smeets",
+        "Wrap Around"
+      ]
+    },
+    {
+      "t": "Nova Danse avec POVOA",
+      "d": "2026-01-16",
+      "n": [
+        "From Earth",
+        "Four Tet",
+        "Shut Me Down"
+      ]
+    },
+    {
+      "t": "Nova Danse avec MIEL DE MONTAGNE",
+      "d": "2026-01-09",
+      "n": [
+        "Miel de Montagne",
+        "Ouin Ouin",
+        "Ouin Ouin Ouin",
+        "Kazy Lambist",
+        "Girl Ultra"
+      ]
+    },
+    {
+      "t": "Nova Danse avec CLARA",
+      "d": "2025-12-19",
+      "n": [
+        "Panic Room",
+        "Station Gare des Mines",
+        "Cosmo Connection",
+        "Applause Music",
+        "Hör Berlin"
+      ]
+    },
+    {
+      "t": "Nova Danse avec MAJOR LAZER",
+      "d": "2025-12-12",
+      "n": [
+        "Major Lazer",
+        "Walshy Fire",
+        "Ape Drums",
+        "Guns Don’t Kill People",
+        "Lazers Do"
+      ]
+    },
+    {
+      "t": "Nova danse avec MIRA LÓ",
+      "d": "2025-12-05",
+      "n": [
+        "Anna Lopez",
+        "Sammy Virji",
+        "Peacock Society",
+        "Marvellous Island",
+        "Women In Electronic"
+      ]
+    },
+    {
+      "t": "Nova Danse avec BLASÉ & FRIENDS",
+      "d": "2025-11-28",
+      "n": [
+        "Romain Hainaut",
+        "Records Makers",
+        "Quincy Jones",
+        "Boys Don’t Cry",
+        "Sylvan Dekens"
+      ]
+    },
+    {
+      "t": "Nova Danse avec GOLDIE B",
+      "d": "2025-11-21",
+      "n": [
+        "Peacock Society",
+        "Fiesta des Suds",
+        "Plages Électroniques",
+        "Nu Jazz",
+        "Omakase Recordings"
+      ]
+    }
+  ]
 }

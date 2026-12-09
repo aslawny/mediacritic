@@ -30,18 +30,41 @@
     {
       "titre": "#superpacked | Épisode #30",
       "date": "2021-02-20",
+      "noms": [
+        "Twitter Pas",
+        "Inside Bill’s Brain"
+      ],
       "audio": "https://anchor.fm/s/1620fbf0/podcast/play/26998321/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-1-20%2Fcfe3d819-2562-014f-b6f8-d311051580f3.mp3",
       "duree": 4209
     },
     {
       "titre": "#diemanticovid | Épisode #29",
       "date": "2020-12-09",
+      "noms": [
+        "House Financial Service Committee",
+        "Bruno le Maire",
+        "Libra Association",
+        "Mercado Pago",
+        "Calibra le Wallet",
+        "Diem Nouvelle",
+        "Exposure Notifications System"
+      ],
       "audio": "https://anchor.fm/s/1620fbf0/podcast/play/23718854/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-11-9%2F136248720-44100-2-257ff8cac4a8b.m4a",
       "duree": 3414
     },
     {
       "titre": "#SpecialPodcast | Épisode Hors-Série",
       "date": "2020-11-16",
+      "noms": [
+        "Rachat de Gimlet",
+        "Rachat de Paracast",
+        "Podcasts des Obama",
+        "Kim Kardashian",
+        "Joe Rogan Experience",
+        "Rachat de Anchor",
+        "Rachat de Megaphone",
+        "Amazon Audible"
+      ],
       "audio": "https://anchor.fm/s/1620fbf0/podcast/play/22671743/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-10-16%2F129143678-44100-2-588bee7fd6e43.m4a",
       "duree": 3834
     },
@@ -59,5 +82,42 @@
     }
   ],
   "derniere_activite": "2021-02-20",
-  "frequence_jours": 22
+  "frequence_jours": 22,
+  "passages": [
+    {
+      "t": "#superpacked | Épisode #30",
+      "d": "2021-02-20",
+      "n": [
+        "Twitter Pas",
+        "Inside Bill’s Brain"
+      ]
+    },
+    {
+      "t": "#diemanticovid | Épisode #29",
+      "d": "2020-12-09",
+      "n": [
+        "House Financial Service Committee",
+        "Bruno le Maire",
+        "Libra Association",
+        "Mercado Pago",
+        "Calibra le Wallet",
+        "Diem Nouvelle",
+        "Exposure Notifications System"
+      ]
+    },
+    {
+      "t": "#SpecialPodcast | Épisode Hors-Série",
+      "d": "2020-11-16",
+      "n": [
+        "Rachat de Gimlet",
+        "Rachat de Paracast",
+        "Podcasts des Obama",
+        "Kim Kardashian",
+        "Joe Rogan Experience",
+        "Rachat de Anchor",
+        "Rachat de Megaphone",
+        "Amazon Audible"
+      ]
+    }
+  ]
 }

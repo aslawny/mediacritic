@@ -27,36 +27,432 @@
   "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
+      "titre": "L'exposition Afémuse",
+      "date": "2026-12-08",
+      "noms": [
+        "Planning Familial",
+        "Lucile Devulder",
+        "Pierre Bodan",
+        "Gaëlann Foucher"
+      ],
+      "audio": "https://anchor.fm/s/47713db4/podcast/play/130918126/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-8%2F2829291e-a193-3107-f8ad-1bf7f04b464c.mp3",
+      "duree": 3471
+    },
+    {
       "titre": "Enfance et handicap, les biais de domination sur le consentement",
       "date": "2026-11-03",
+      "noms": [
+        "Laetitia Rebord",
+        "Sophie Bouvet",
+        "Collectif Enfantiste",
+        "Tatami Talks",
+        "Babes Voices"
+      ],
       "audio": "https://anchor.fm/s/47713db4/podcast/play/128691140/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-3%2F8feb8fea-f258-e8c1-472b-0db144bd92fa.mp3",
       "duree": 3528
     },
     {
       "titre": "\"Vieillir : une affaire de femmes !\" avec Florence Fortin-Braud",
       "date": "2026-05-11",
+      "noms": [
+        "Florence Fortin-Braud"
+      ],
       "audio": "https://anchor.fm/s/47713db4/podcast/play/119810187/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-11%2Ff1522820-1b7e-ab3d-cc4a-063398ec7f1d.mp3",
       "duree": 3569
     },
     {
       "titre": "Devenir des bricoleuses avec Mélissa Cabo",
       "date": "2025-12-21",
+      "noms": [
+        "Mélissa Cabo",
+        "Poussettes de Tours"
+      ],
       "audio": "https://anchor.fm/s/47713db4/podcast/play/112933050/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-11-21%2Fcdb08e3a-d7d6-545e-92ef-7b07774c3e8c.mp3",
       "duree": 3651
     },
     {
       "titre": "Prostitution des mineur·es, lutter contre le tabou",
       "date": "2025-12-02",
+      "noms": [
+        "Institut Municipal",
+        "Mission Égalité",
+        "Claudine Roy",
+        "Louise-Marie Giacomuzzo",
+        "Mouvement du Nid",
+        "Hélène Pohu"
+      ],
       "audio": "https://anchor.fm/s/47713db4/podcast/play/112010267/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-11-2%2F00893f31-44b2-637b-7849-e1924e28382d.mp3",
       "duree": 4055
-    },
-    {
-      "titre": "La musique comme ressource contre les discriminations avec Coline Linder et CJ Beth",
-      "date": "2025-08-05",
-      "audio": "https://anchor.fm/s/47713db4/podcast/play/106419350/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-7-4%2F6e5f7da3-ef37-6958-5d3e-ce480d406501.mp3",
-      "duree": 3605
     }
   ],
-  "derniere_activite": "2026-11-03",
-  "frequence_jours": 40
+  "derniere_activite": "2026-12-08",
+  "frequence_jours": 40,
+  "passages": [
+    {
+      "t": "L'exposition Afémuse",
+      "d": "2026-12-08",
+      "n": [
+        "L'exposition Afémuse",
+        "Planning Familial",
+        "Lucile Devulder",
+        "Pierre Bodan",
+        "Gaëlann Foucher"
+      ]
+    },
+    {
+      "t": "Enfance et handicap, les biais de domination sur le consentement",
+      "d": "2026-11-03",
+      "n": [
+        "Laetitia Rebord",
+        "Sophie Bouvet",
+        "Collectif Enfantiste",
+        "Tatami Talks",
+        "Babes Voices"
+      ]
+    },
+    {
+      "t": "\"Vieillir : une affaire de femmes !\" avec Florence Fortin-Braud",
+      "d": "2026-05-11",
+      "n": [
+        "Florence Fortin-Braud"
+      ]
+    },
+    {
+      "t": "Devenir des bricoleuses avec Mélissa Cabo",
+      "d": "2025-12-21",
+      "n": [
+        "Mélissa Cabo",
+        "Poussettes de Tours"
+      ]
+    },
+    {
+      "t": "Prostitution des mineur·es, lutter contre le tabou",
+      "d": "2025-12-02",
+      "n": [
+        "Institut Municipal",
+        "Mission Égalité",
+        "Claudine Roy",
+        "Louise-Marie Giacomuzzo",
+        "Mouvement du Nid"
+      ]
+    },
+    {
+      "t": "La musique comme ressource contre les discriminations avec Coline Linder et CJ Beth",
+      "d": "2025-08-05",
+      "n": [
+        "Coline Linder",
+        "Tempo Rives"
+      ]
+    },
+    {
+      "t": "Julia Kerninon, l'écrivaine dont les héroïnes font bouger nos imaginaires",
+      "d": "2025-07-26",
+      "n": [
+        "Julia Kerninon",
+        "Liv Maria"
+      ]
+    },
+    {
+      "t": "Endométriose, le défi d'un meilleur accompagnement",
+      "d": "2025-05-19",
+      "n": [
+        "Marine Couhé",
+        "Floriane Bonnin"
+      ]
+    },
+    {
+      "t": "À Angers, Les femmes sont dans la rue : première expo du futur musée des féminismes",
+      "d": "2025-04-09",
+      "n": [
+        "Christine Bard",
+        "Lucile Devulder"
+      ]
+    },
+    {
+      "t": "L'éducation sexuelle pour toustes avec Maud Taron",
+      "d": "2025-03-13",
+      "n": [
+        "Maud Taron"
+      ]
+    },
+    {
+      "t": "Anne Bouillon, avocate et militante pour les droits des femmes",
+      "d": "2025-01-15",
+      "n": [
+        "Anne Bouillon"
+      ]
+    },
+    {
+      "t": "Témoigner pour lutter contre les VSS dans le sport • Sarah Abitbol & Katia Palla",
+      "d": "2024-12-12",
+      "n": [
+        "Sarah Abitbol",
+        "Katia Palla",
+        "Gilles Beyer",
+        "Accompagnée de Katia Palla"
+      ]
+    },
+    {
+      "t": "Et si les hommes se contraceptaient ?!",
+      "d": "2024-11-22",
+      "n": [
+        "Loup Dupin",
+        "Baptiste Pagny",
+        "Juliette Cottin",
+        "Au Planning Familial"
+      ]
+    },
+    {
+      "t": "Les Catherinettes en lutte contre les VSS en milieu festif",
+      "d": "2024-10-17",
+      "n": [
+        "Mélanie Gourvès"
+      ]
+    },
+    {
+      "t": "Le CIDFF et la lutte contre les violences faites aux femmes",
+      "d": "2024-09-15",
+      "n": [
+        "Maëva Neethling"
+      ]
+    },
+    {
+      "t": "À Tours, la libraire Manon Ribis donne à lire et à entendre les voix féministes !",
+      "d": "2024-05-16",
+      "n": [
+        "Manon Ribis"
+      ]
+    },
+    {
+      "t": "Nidia Santiago, l'expérience d'une productrice de cinéma",
+      "d": "2024-03-11",
+      "n": [
+        "Nidia Santiago",
+        "Ikki Films",
+        "Judith Godrèche"
+      ]
+    },
+    {
+      "t": "Pratique de la musique en mixité choisie",
+      "d": "2024-02-15",
+      "n": [
+        "Célia Berthet",
+        "Tostaky du Chabada",
+        "Clémence Dausque"
+      ]
+    },
+    {
+      "t": "Représentations des corps féminins, regards croisés deux artistes",
+      "d": "2023-12-05",
+      "n": [
+        "Elsa Sahal",
+        "Elsa Massol"
+      ]
+    },
+    {
+      "t": "Femmes à abattre, l'enquête internationale sur les féminicides politiques",
+      "d": "2023-09-07",
+      "n": [
+        "Hélène Molinari",
+        "Vanessa Campos",
+        "Joe Cox",
+        "Karina Garcia"
+      ]
+    },
+    {
+      "t": "Egalité et génération post #MeToo [PARTIE 2/2]",
+      "d": "2023-07-04",
+      "n": [
+        "Angers Dans",
+        "Mission Égalité Diversité",
+        "Haut Conseil",
+        "Christine Bard",
+        "Alexandra Benhamou"
+      ]
+    },
+    {
+      "t": "Egalité et génération post #MeToo [PARTIE 1/2]",
+      "d": "2023-07-04",
+      "n": [
+        "Angers Dans",
+        "Mission Égalité Diversité",
+        "Haut Conseil",
+        "Christine Bard",
+        "Alexandra Benhamou"
+      ]
+    },
+    {
+      "t": "Regard d'une philosophe sur les écoféminismes",
+      "d": "2023-05-17",
+      "n": [
+        "Jeanne Burgart-Goutal",
+        "Aurore Chapon"
+      ]
+    },
+    {
+      "t": "Dégenrer l’éducation, c’est possible • au festival Babes Day",
+      "d": "2023-02-28",
+      "n": [
+        "Babes Day",
+        "Babes Voices",
+        "Doriane Meurant",
+        "Nawel Jaï",
+        "Léo Blanc"
+      ]
+    },
+    {
+      "t": "Droits LGBTQIA+ et fatigue militante",
+      "d": "2023-01-04",
+      "n": [
+        "Dimitri Riant-Marsac",
+        "Stéphane Corbin",
+        "Collectif Lucioles"
+      ]
+    },
+    {
+      "t": "Juliet Drouar au festival Babes Day",
+      "d": "2022-12-01",
+      "n": [
+        "Juliet Drouar",
+        "Babes Day",
+        "Babes Day En",
+        "Babes Voices"
+      ]
+    },
+    {
+      "t": "Barbara Réthoré, biologiste et exploratrice",
+      "d": "2022-10-28",
+      "n": [
+        "Barbara Réthoré",
+        "Julien Chapuis",
+        "Loire Sentinelle"
+      ]
+    },
+    {
+      "t": "Étonnantes, la revue féministe du Grand Ouest",
+      "d": "2022-05-23",
+      "n": [
+        "Grand Ouest",
+        "Solenn Cosotti"
+      ]
+    },
+    {
+      "t": "Médias et genre au Mois du genre",
+      "d": "2022-04-17",
+      "n": [
+        "Lénaïg Bredoux",
+        "Clémentine Labrosse",
+        "Paola Serafin"
+      ]
+    },
+    {
+      "t": "L'intersectionnalité au Mois du genre | Festival propulsé par l'Université d'Angers",
+      "d": "2022-03-06",
+      "n": [
+        "David Niget"
+      ]
+    },
+    {
+      "t": "F* Club x Elles Festival | Être techniciennes dans le monde de la musique",
+      "d": "2022-02-25",
+      "n": [
+        "Lors du Elles Festival",
+        "Océane Rémy",
+        "Candy Beauchet",
+        "Charlotte Nivert"
+      ]
+    },
+    {
+      "t": "Wi-Filles, pour des filles dans le numérique",
+      "d": "2022-01-28",
+      "n": [
+        "Fondation Agir Contre",
+        "Bettie Dupuis"
+      ]
+    },
+    {
+      "t": "F* Club x Babes Day | Lusted Men, le pouvoir de l’image",
+      "d": "2022-01-15",
+      "n": [
+        "Babes Day",
+        "Lusted Men",
+        "Calvin Klein",
+        "Laura Lafon",
+        "Lucie Brugier"
+      ]
+    },
+    {
+      "t": "Les femmes dans l'espace urbain",
+      "d": "2021-12-15",
+      "n": [
+        "Anne Labroille"
+      ]
+    },
+    {
+      "t": "F* Club x Babes Day | Le corps, la grossophobie et nous",
+      "d": "2021-12-07",
+      "n": [
+        "Babes Day",
+        "Mademoiselle Caroline"
+      ]
+    },
+    {
+      "t": "Les autrices féministes invisibilisées",
+      "d": "2021-11-15",
+      "n": [
+        "Julie Amand",
+        "Jean-Baptiste Breton"
+      ]
+    },
+    {
+      "t": "F* Club X Babes Day 2021 | \"Mais c'est de la bière de gonzesse ça !\"",
+      "d": "2021-10-27",
+      "n": [
+        "Babes Day"
+      ]
+    },
+    {
+      "t": "Les règles sans tabou",
+      "d": "2021-10-10",
+      "n": [
+        "Lisa Masse",
+        "Sophie Larivière",
+        "Kiwi Parce"
+      ]
+    },
+    {
+      "t": "The F* Club | Pilule, équilibrer risques et bénéfices",
+      "d": "2021-05-31",
+      "n": [
+        "Éléonore Tournier",
+        "Caroline Martin"
+      ]
+    },
+    {
+      "t": "The F* Club | Nos Voix",
+      "d": "2021-04-25",
+      "n": [
+        "Black Lives Matter",
+        "George Floyd"
+      ]
+    },
+    {
+      "t": "The F* Club | Clovis Maillet",
+      "d": "2021-03-08",
+      "n": [
+        "Clovis Maillet"
+      ]
+    },
+    {
+      "t": "The F* Club | Martin Page",
+      "d": "2021-01-11",
+      "n": [
+        "Martin Page",
+        "Juliette Cottin",
+        "Babes Day",
+        "Babes Voices",
+        "Mona de Mauvaise Graine"
+      ]
+    }
+  ]
 }

@@ -27,36 +27,634 @@
   "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
+      "titre": "OFF : Caroline Anglade",
+      "date": "2026-12-06",
+      "noms": [
+        "Caroline Anglade",
+        "Ophélie Meunier",
+        "Tina Turner",
+        "Bruce Springsteen",
+        "Michel Berger"
+      ],
+      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/5f1f5753-6449-4705-b9dc-84a6b277c520.mp3?_=1796560385",
+      "duree": 2929
+    },
+    {
+      "titre": "OFF : Michèle Bernier",
+      "date": "2026-11-29",
+      "noms": [
+        "Michèle Bernier",
+        "Ophélie Meunier",
+        "Liza Minnelli",
+        "Claude François",
+        "Rita Mitsouko",
+        "Rolling Stones",
+        "Under My Thumb",
+        "Mamma Mia"
+      ],
+      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/0a866d72-4e95-45fe-adcd-38f6d39e210b.mp3?_=1795954682",
+      "duree": 2924
+    },
+    {
       "titre": "OFF : Stéphane Guillon",
       "date": "2026-11-22",
+      "noms": [
+        "Ophélie Meunier",
+        "Stéphane Guillon",
+        "Robert Badinter",
+        "Aaron Neville",
+        "Help But Love You",
+        "Julien Clerc",
+        "Alain Bashung",
+        "Osez Joséphine"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/e763fc8e-a32a-4a10-aa8e-b37b99e2376a.mp3?_=1795350785",
       "duree": 2920
     },
     {
       "titre": "OFF : Anne Marivin (15/11/26)",
       "date": "2026-11-15",
+      "noms": [
+        "Ophélie Meunier",
+        "Anne Marivin",
+        "Five Minutes",
+        "Never Tear Us Apart",
+        "Massive Drum",
+        "Little Bit",
+        "Gangnam Style",
+        "Barbara Streisand"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/5856140c-bdc7-439c-b319-03339de8899e.mp3?_=1794827287",
       "duree": 2924
     },
     {
       "titre": "OFF : Guillaume de Tonquédec",
       "date": "2026-11-08",
+      "noms": [
+        "Ophélie Meunier",
+        "Guillaume de Tonquédec",
+        "David Bowie",
+        "Wolfgang Amadeus Mozart",
+        "Sidney Bechet",
+        "Petite Fleur",
+        "Georges Brassens",
+        "Petit Cheval"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/237c0617-459e-4949-b97b-75dfbc6950ea.mp3?_=1794140282",
       "duree": 2944
-    },
-    {
-      "titre": "OFF : Samuel Le Bihan",
-      "date": "2026-11-01",
-      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/3f21fe02-4511-4587-9a67-9d47c14f62ac.mp3?_=1793535783",
-      "duree": 3022
-    },
-    {
-      "titre": "OFF : Marine Léonardi",
-      "date": "2026-10-25",
-      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/5f13e20b-5d26-494a-b0fc-6e661822acc5.mp3?_=1792930982",
-      "duree": 3061
     }
   ],
-  "derniere_activite": "2026-11-22",
-  "frequence_jours": 6
+  "derniere_activite": "2026-12-06",
+  "frequence_jours": 6,
+  "passages": [
+    {
+      "t": "OFF : Caroline Anglade",
+      "d": "2026-12-06",
+      "n": [
+        "Caroline Anglade",
+        "Tina Turner",
+        "Bruce Springsteen",
+        "Michel Berger"
+      ]
+    },
+    {
+      "t": "OFF : Michèle Bernier",
+      "d": "2026-11-29",
+      "n": [
+        "Michèle Bernier",
+        "Liza Minnelli",
+        "Claude François",
+        "Rita Mitsouko",
+        "Rolling Stones"
+      ]
+    },
+    {
+      "t": "OFF : Stéphane Guillon",
+      "d": "2026-11-22",
+      "n": [
+        "Stéphane Guillon",
+        "Robert Badinter",
+        "Aaron Neville",
+        "Help But Love You",
+        "Julien Clerc"
+      ]
+    },
+    {
+      "t": "OFF : Anne Marivin (15/11/26)",
+      "d": "2026-11-15",
+      "n": [
+        "Anne Marivin",
+        "Five Minutes",
+        "Never Tear Us Apart",
+        "Massive Drum",
+        "Little Bit"
+      ]
+    },
+    {
+      "t": "OFF : Guillaume de Tonquédec",
+      "d": "2026-11-08",
+      "n": [
+        "Guillaume de Tonquédec",
+        "David Bowie",
+        "Wolfgang Amadeus Mozart",
+        "Sidney Bechet",
+        "Petite Fleur"
+      ]
+    },
+    {
+      "t": "OFF : Samuel Le Bihan",
+      "d": "2026-11-01",
+      "n": [
+        "Samuel Le Bihan",
+        "Rolling Stones",
+        "Alex Hugo",
+        "Tina Turner",
+        "Whole Lotta Love"
+      ]
+    },
+    {
+      "t": "OFF : Marine Léonardi",
+      "d": "2026-10-25",
+      "n": [
+        "Marine Léonardi",
+        "Mariah Carey",
+        "Aretha Franklin",
+        "Losing My Religion",
+        "Edward Sharpe"
+      ]
+    },
+    {
+      "t": "OFF : Nawell Madani",
+      "d": "2026-10-18",
+      "n": [
+        "Nawell Madani",
+        "Michael Jackson",
+        "Liberian Girl",
+        "Pat Benatar",
+        "Love Is"
+      ]
+    },
+    {
+      "t": "OFF : Victor Belmondo",
+      "d": "2026-10-11",
+      "n": [
+        "Victor Belmondo",
+        "Rolling Stones",
+        "Rita Mitsouko",
+        "Marcia Baïla",
+        "Gangsta's Paradise"
+      ]
+    },
+    {
+      "t": "OFF: Kev Adams",
+      "d": "2026-10-04",
+      "n": [
+        "Kev Adams",
+        "Céline Dion",
+        "Michael Jackson",
+        "Joe Dassin",
+        "Losing My Religion"
+      ]
+    },
+    {
+      "t": "OFF : Jérôme Niel",
+      "d": "2026-09-27",
+      "n": [
+        "Jérôme Niel",
+        "Mariah Carey",
+        "Freddie Mercury",
+        "Great Pretender",
+        "Always Be My Baby"
+      ]
+    },
+    {
+      "t": "OFF: Tomer Sisley",
+      "d": "2026-09-20",
+      "n": [
+        "Tomer Sisley",
+        "Lee Moses",
+        "Bad Girl",
+        "Seu Jorge",
+        "Pink Floyd"
+      ]
+    },
+    {
+      "t": "OFF : Titoff",
+      "d": "2026-09-13",
+      "n": [
+        "Lenny Kravitz",
+        "Bill Withers",
+        "Julien Clerc",
+        "Elvis Presley",
+        "Georgy Porgy"
+      ]
+    },
+    {
+      "t": "OFF : Arié Elmaleh",
+      "d": "2026-09-06",
+      "n": [
+        "Arié Elmaleh",
+        "George Michael",
+        "Théâtre Antoine",
+        "Careless Whisper",
+        "One Track Mind"
+      ]
+    },
+    {
+      "t": "OFF : François-Xavier Demaison",
+      "d": "2026-08-30",
+      "n": [
+        "François-Xavier Demaison",
+        "Joe Jackson",
+        "Stepping Out",
+        "Punky Brewster",
+        "Stephanie Mills"
+      ]
+    },
+    {
+      "t": "OFF : Bruno Guillon",
+      "d": "2026-07-05",
+      "n": [
+        "Bruno Guillon",
+        "Streets Have No Name",
+        "Phil Collins",
+        "Air Tonight",
+        "Against All Odds"
+      ]
+    },
+    {
+      "t": "OFF : Bertrand Usclat",
+      "d": "2026-06-28",
+      "n": [
+        "Bertrand Usclat",
+        "Supermassive Black Hole",
+        "Its Right Place",
+        "K's Choice",
+        "Cure For Me"
+      ]
+    },
+    {
+      "t": "OFF : Antoine de Caunes",
+      "d": "2026-06-21",
+      "n": [
+        "Antoine de Caunes",
+        "Love Me Do",
+        "Now Now",
+        "Let Die",
+        "Bruce Springsteen"
+      ]
+    },
+    {
+      "t": "OFF : Jérémie Renier",
+      "d": "2026-06-14",
+      "n": [
+        "Jérémie Renier",
+        "Grand Nord",
+        "Serge Gainsbourg",
+        "No Surprises",
+        "Kylie Minogue"
+      ]
+    },
+    {
+      "t": "OFF : Frank Lebœuf",
+      "d": "2026-06-07",
+      "n": [
+        "Frank Lebœuf",
+        "Robbie Williams",
+        "Michel Berger",
+        "Alain Souchon",
+        "George Michael"
+      ]
+    },
+    {
+      "t": "OFF : Philippe Vandel",
+      "d": "2026-05-31",
+      "n": [
+        "Philippe Vandel",
+        "Arcade Fire",
+        "No Cars Go",
+        "Good Times",
+        "Creedence Clearwater Revival"
+      ]
+    },
+    {
+      "t": "OFF : Alice Taglioni",
+      "d": "2026-05-24",
+      "n": [
+        "Alice Taglioni",
+        "Mathieu Boogaerts",
+        "Grace Jones",
+        "I've Seen That Face",
+        "Every Breath You Take"
+      ]
+    },
+    {
+      "t": "OFF : Grégory Ascher et Justine Salmon",
+      "d": "2026-05-17",
+      "n": [
+        "Grégory Ascher",
+        "Justine Salmon",
+        "Double Expresso",
+        "Lenny Kravitz",
+        "It Ain't Over"
+      ]
+    },
+    {
+      "t": "OFF : Reem Kherici",
+      "d": "2026-05-10",
+      "n": [
+        "Reem Kherici",
+        "Heaven's Door",
+        "Try Again",
+        "Loïc Nottet",
+        "Monsieur Madame"
+      ]
+    },
+    {
+      "t": "OFF : Jonathan Lambert",
+      "d": "2026-05-03",
+      "n": [
+        "Jonathan Lambert",
+        "Lou Reed",
+        "Perfect Day",
+        "Rolling Stones",
+        "Rocks Off"
+      ]
+    },
+    {
+      "t": "OFF : David Foenkinos",
+      "d": "2026-04-26",
+      "n": [
+        "David Foenkinos",
+        "Michael Jackson",
+        "Rock With You",
+        "France Gall",
+        "Hong Kong Star"
+      ]
+    },
+    {
+      "t": "OFF : Olivier Nakache et Éric Toledano",
+      "d": "2026-04-19",
+      "n": [
+        "Olivier Nakache",
+        "Éric Toledano",
+        "Logical Song",
+        "Dire Straits",
+        "Michael Jackson"
+      ]
+    },
+    {
+      "t": "OFF : Philippe Manœuvre",
+      "d": "2026-04-12",
+      "n": [
+        "Philippe Manœuvre",
+        "Rolling Stones",
+        "Johnny Montreuil",
+        "Yarol Poupaud",
+        "Jeff Beck"
+      ]
+    },
+    {
+      "t": "OFF : Alex Lutz",
+      "d": "2026-04-05",
+      "n": [
+        "Alex Lutz",
+        "Stevie Wonder",
+        "Master Blaster",
+        "Juliette Armanet",
+        "Mad About You"
+      ]
+    },
+    {
+      "t": "OFF : Gérard Jugnot",
+      "d": "2026-03-29",
+      "n": [
+        "Gérard Jugnot",
+        "Mauvaise Pioche",
+        "Bob Dylan",
+        "Jean-Jacques Goldman",
+        "Joe Cocker"
+      ]
+    },
+    {
+      "t": "OFF : Thomas Ngijol",
+      "d": "2026-03-22",
+      "n": [
+        "Thomas Ngijol",
+        "Michael Jackson",
+        "Human Nature",
+        "Fashion Designer",
+        "Sam Sauvage"
+      ]
+    },
+    {
+      "t": "OFF : Philippe Etchebest",
+      "d": "2026-03-15",
+      "n": [
+        "Philippe Etchebest",
+        "Top Chef",
+        "Pretty Fly",
+        "White Guy",
+        "Personal Jesus"
+      ]
+    },
+    {
+      "t": "OFF : Jérémy Ferrari",
+      "d": "2026-03-08",
+      "n": [
+        "Jérémy Ferrari",
+        "Tinder Date",
+        "Lola Young",
+        "Gon' Give It To",
+        "Chris Isaak"
+      ]
+    },
+    {
+      "t": "OFF : Arnaud Ducret",
+      "d": "2026-03-01",
+      "n": [
+        "Arnaud Ducret",
+        "Luther Vandross",
+        "Never Too Much",
+        "Eric Serra",
+        "Grand Bleu"
+      ]
+    },
+    {
+      "t": "OFF : Caroline Vigneaux",
+      "d": "2026-02-22",
+      "n": [
+        "Caroline Vigneaux",
+        "George Michael",
+        "Jean-Jacques Goldman",
+        "Aretha Franklin",
+        "Smells Like Teen Spirit"
+      ]
+    },
+    {
+      "t": "OFF : Laurent Baffie",
+      "d": "2026-02-15",
+      "n": [
+        "Laurent Baffie",
+        "Rolling Stones",
+        "Miss You",
+        "Charles Aznavour",
+        "Pierre Lapointe"
+      ]
+    },
+    {
+      "t": "L'intégrale - Ahmed Sylla en OFF (08/02/26)",
+      "d": "2026-02-08",
+      "n": [
+        "Ahmed Sylla",
+        "Charlotte Cardin",
+        "Feel Good",
+        "Dean Lewis",
+        "Say Goodbye"
+      ]
+    },
+    {
+      "t": "L'intégrale - Philippe Lacheau en OFF (01/02/26)",
+      "d": "2026-02-01",
+      "n": [
+        "Philippe Lacheau",
+        "Nicky Larson",
+        "Nothing Compares",
+        "Robbie Williams",
+        "Bang Bang"
+      ]
+    },
+    {
+      "t": "L'intégrale - Élie Semoun en OFF (25/01/26)",
+      "d": "2026-01-25",
+      "n": [
+        "Élie Semoun",
+        "Georgia Smith",
+        "Be Honest",
+        "Benjamin Biolay",
+        "George Michael"
+      ]
+    },
+    {
+      "t": "L'intégrale - Adil Rami en OFF (18/01/26)",
+      "d": "2026-01-18",
+      "n": [
+        "Adil Rami",
+        "Michael Jackson",
+        "Hakuna Matata",
+        "Lady Gaga",
+        "Bradley Cooper"
+      ]
+    },
+    {
+      "t": "L'intégrale - Arthur en OFF (11/01/26)",
+      "d": "2026-01-11",
+      "n": [
+        "Was Made",
+        "Lovin' You",
+        "Lenny Kravitz",
+        "Fly Away",
+        "Rolling Stones"
+      ]
+    },
+    {
+      "t": "L'intégrale - Malik Bentalha en OFF (21/12/25)",
+      "d": "2025-12-21",
+      "n": [
+        "Malik Bentalha",
+        "Nouveau Monde",
+        "Cat Stevens",
+        "Michael Jackson",
+        "Way You Make"
+      ]
+    },
+    {
+      "t": "L'intégrale - Dany Boon en OFF (14/12/25)",
+      "d": "2025-12-15",
+      "n": [
+        "Dany Boon",
+        "Nat King Cole",
+        "Cigarettes After Sex",
+        "Gregory Porter",
+        "Water Under Bridges"
+      ]
+    },
+    {
+      "t": "L'intégrale - Claudia Tagbo en OFF (07/12/25)",
+      "d": "2025-12-07",
+      "n": [
+        "Claudia Tagbo",
+        "Sugar Hill Gang",
+        "Rappers Delight",
+        "Just Like Heaven",
+        "Lou Reed"
+      ]
+    },
+    {
+      "t": "L'intégrale - Pauline Lefèvre en OFF (30/11/25)",
+      "d": "2025-11-30",
+      "n": [
+        "Pauline Lefèvre",
+        "Benjamin Biolay",
+        "Jours Roses",
+        "Julio Iglesias",
+        "John Lennon"
+      ]
+    },
+    {
+      "t": "L'intégrale - Nikola Karabatić en OFF (23/11/25)",
+      "d": "2025-11-23",
+      "n": [
+        "Imagine Dragons",
+        "Jean-Michel Jarre",
+        "Counting Crows",
+        "Cool Cat",
+        "Daft Punk"
+      ]
+    },
+    {
+      "t": "L'intégrale - Manu Payet en OFF (16/11/25)",
+      "d": "2025-11-16",
+      "n": [
+        "Manu Payet",
+        "Smells Like Teen Spirit",
+        "Where Is My Mind",
+        "Arcade Fire",
+        "Everything Now"
+      ]
+    },
+    {
+      "t": "L'intégrale - Pascal Elbé en OFF (09/11/25)",
+      "d": "2025-11-09",
+      "n": [
+        "Pascal Elbé",
+        "Bonne Étoile",
+        "Juliette Armanet",
+        "Leonard Cohen",
+        "Happy Together"
+      ]
+    },
+    {
+      "t": "L'intégrale - Sylvie Testud en OFF (02/11/25)",
+      "d": "2025-11-02",
+      "n": [
+        "Sylvie Testud",
+        "Duran Duran",
+        "Ordinary World",
+        "Nicolas Sirkis",
+        "Lady Gaga"
+      ]
+    },
+    {
+      "t": "L'intégrale - Cédric Pioline en OFF (26/10/25)",
+      "d": "2025-10-26",
+      "n": [
+        "Cédric Pioline",
+        "Sunday Bloody Sunday",
+        "Imagine Dragons",
+        "Dua Lipa",
+        "These Walls"
+      ]
+    }
+  ]
 }

@@ -28,8 +28,21 @@
   "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
+      "titre": "My wife made me build this (Interview)",
+      "date": "2026-12-03",
+      "noms": [
+        "John Nunemaker's"
+      ],
+      "audio": "https://op3.dev/e/https://pscrb.fm/rss/p/https://cdn.changelog.com/uploads/podcast/694/the-changelog-694.mp3",
+      "duree": 8379
+    },
+    {
       "titre": "Warp bets on the software factory (Interview)",
       "date": "2026-11-24",
+      "noms": [
+        "Zach Lloyd",
+        "Warp Factories"
+      ],
       "audio": "https://op3.dev/e/https://pscrb.fm/rss/p/https://cdn.changelog.com/uploads/podcast/693/the-changelog-693.mp3",
       "duree": 6481
     },
@@ -42,22 +55,379 @@
     {
       "titre": "Orbin' with Amp (Interview)",
       "date": "2026-11-18",
+      "noms": [
+        "Quinn Slack"
+      ],
       "audio": "https://op3.dev/e/https://pscrb.fm/rss/p/https://cdn.changelog.com/uploads/podcast/691/the-changelog-691.mp3",
       "duree": 5062
     },
     {
       "titre": "All your packages are belong to us (Interview)",
       "date": "2026-11-13",
+      "noms": [
+        "Ahmad Nassri"
+      ],
       "audio": "https://op3.dev/e/https://pscrb.fm/rss/p/https://cdn.changelog.com/uploads/podcast/690/the-changelog-690.mp3",
       "duree": 8381
-    },
-    {
-      "titre": "We now have Kerr’s Law (Interview)",
-      "date": "2026-11-04",
-      "audio": "https://op3.dev/e/https://pscrb.fm/rss/p/https://cdn.changelog.com/uploads/podcast/689/the-changelog-689.mp3",
-      "duree": 8824
     }
   ],
-  "derniere_activite": "2026-11-24",
-  "frequence_jours": 8
+  "derniere_activite": "2026-12-03",
+  "frequence_jours": 8,
+  "passages": [
+    {
+      "t": "My wife made me build this (Interview)",
+      "d": "2026-12-03",
+      "n": [
+        "John Nunemaker's"
+      ]
+    },
+    {
+      "t": "Warp bets on the software factory (Interview)",
+      "d": "2026-11-24",
+      "n": [
+        "Zach Lloyd",
+        "Warp Factories"
+      ]
+    },
+    {
+      "t": "Orbin' with Amp (Interview)",
+      "d": "2026-11-18",
+      "n": [
+        "Quinn Slack"
+      ]
+    },
+    {
+      "t": "All your packages are belong to us (Interview)",
+      "d": "2026-11-13",
+      "n": [
+        "Ahmad Nassri"
+      ]
+    },
+    {
+      "t": "We now have Kerr’s Law (Interview)",
+      "d": "2026-11-04",
+      "n": [
+        "Kerr’s Law",
+        "Dave Kerr"
+      ]
+    },
+    {
+      "t": "The future is Postgres (Interview)",
+      "d": "2026-10-28",
+      "n": [
+        "Craig Kerstiens"
+      ]
+    },
+    {
+      "t": "Building what's next (Interview)",
+      "d": "2026-10-22",
+      "n": [
+        "Zeno Rocha"
+      ]
+    },
+    {
+      "t": "From zero to NanoClaw (Interview)",
+      "d": "2026-10-09",
+      "n": [
+        "Gavriel Cohen",
+        "Agent Flow"
+      ]
+    },
+    {
+      "t": "Forking Cal.com to closed source (Interview)",
+      "d": "2026-09-03",
+      "n": [
+        "Forking Cal",
+        "Peer Richelsen"
+      ]
+    },
+    {
+      "t": "Postgres at PlanetScale (Interview)",
+      "d": "2026-08-25",
+      "n": [
+        "Sam Lambert"
+      ]
+    },
+    {
+      "t": "Canary tokens and digital tripwires (Interview)",
+      "d": "2026-07-21",
+      "n": [
+        "Haroon Meer"
+      ]
+    },
+    {
+      "t": "From open source hits to OpenAI (Interview)",
+      "d": "2026-06-05",
+      "n": [
+        "Max Stoiber"
+      ]
+    },
+    {
+      "t": "MCP on Code Mode (Interview)",
+      "d": "2026-05-15",
+      "n": [
+        "Code Mode",
+        "Matt Carey"
+      ]
+    },
+    {
+      "t": "Automation at the speed of Swamp (Friends)",
+      "d": "2026-05-13",
+      "n": [
+        "Adam Jacob",
+        "System Initiative",
+        "User Acceptance Testing"
+      ]
+    },
+    {
+      "t": "Exploring with agents (Interview)",
+      "d": "2026-04-24",
+      "n": [
+        "Amelia Wattenberger",
+        "Augment Code"
+      ]
+    },
+    {
+      "t": "Astral has been acquired by OpenAI (News)",
+      "d": "2026-03-27",
+      "n": [
+        "Ryan Lizza"
+      ]
+    },
+    {
+      "t": "From Tailnet to platform (Interview)",
+      "d": "2026-03-11",
+      "n": [
+        "From Tailnet",
+        "Chief Strategy Officer David"
+      ]
+    },
+    {
+      "t": "Opus 4.5 changed everything (Interview)",
+      "d": "2026-02-27",
+      "n": [
+        "Burke Holland",
+        "Early January"
+      ]
+    },
+    {
+      "t": "The mythical agent-month (News)",
+      "d": "2026-02-23",
+      "n": [
+        "Peon Ping",
+        "Andreas Kling",
+        "Elliot Bonneville"
+      ]
+    },
+    {
+      "t": "Selling SDKs in the era of many Claudes (Interview)",
+      "d": "2026-02-19",
+      "n": [
+        "Steve Ruiz"
+      ]
+    },
+    {
+      "t": "All the Claw things (News)",
+      "d": "2026-02-16",
+      "n": [
+        "Peter Steinberger",
+        "Steve Yegge"
+      ]
+    },
+    {
+      "t": "Han shot first (Friends)",
+      "d": "2026-02-13",
+      "n": [
+        "Brett Cannon",
+        "Star Wars",
+        "Machete Order",
+        "Ted Lasso",
+        "Project Hail Mary"
+      ]
+    },
+    {
+      "t": "Building the machine that builds the machine (Interview)",
+      "d": "2026-02-11",
+      "n": [
+        "Paul Dix"
+      ]
+    },
+    {
+      "t": "Vouch for an open source web of trust (News)",
+      "d": "2026-02-09",
+      "n": [
+        "Mitchell Hashimoto's",
+        "Nicholas Carlini",
+        "Stephan Schwab",
+        "Sophie Koonin"
+      ]
+    },
+    {
+      "t": "It's a renaissance woman's world (Friends)",
+      "d": "2026-02-06",
+      "n": [
+        "Amal Hussein"
+      ]
+    },
+    {
+      "t": "Setting Docker Hardened Images free (Interview)",
+      "d": "2026-02-04",
+      "n": [
+        "Setting Docker Hardened Images",
+        "Hardened Images",
+        "In December",
+        "Tushar Jain"
+      ]
+    },
+    {
+      "t": "The tech monoculture is finally breaking (News)",
+      "d": "2026-02-02",
+      "n": [
+        "Jason Willems",
+        "Tailscale's Avery Pennarun",
+        "Addy Osmani"
+      ]
+    },
+    {
+      "t": "Natural born SaaS killers (Friends)",
+      "d": "2026-01-30",
+      "n": [
+        "Wall Street"
+      ]
+    },
+    {
+      "t": "Securing npm is table stakes (Interview)",
+      "d": "2026-01-29",
+      "n": [
+        "Nicholas Zakas"
+      ]
+    },
+    {
+      "t": "Clawdbot triggers a run on Mac Minis (News)",
+      "d": "2026-01-26",
+      "n": [
+        "Mac Minis",
+        "Mac Mini",
+        "Swizec Teller",
+        "Daniel Stenberg",
+        "Phil Eaton"
+      ]
+    },
+    {
+      "t": "The state of homelab tech (2026) (Friends)",
+      "d": "2026-01-24",
+      "n": [
+        "Techno Tim",
+        "Self-Hosted Software"
+      ]
+    },
+    {
+      "t": "The era of the Small Giant (Interview)",
+      "d": "2026-01-22",
+      "n": [
+        "Small Giant",
+        "Damien Tanner"
+      ]
+    },
+    {
+      "t": "Agent psychosis: are we going insane? (News)",
+      "d": "2026-01-19",
+      "n": [
+        "Armin Ronacher",
+        "Dan Abramov",
+        "Lea Verou"
+      ]
+    },
+    {
+      "t": "The GitHub problem (and other predictions) (Friends)",
+      "d": "2026-01-14",
+      "n": [
+        "Mat Ryer",
+        "Rob Pike",
+        "Tom Tunguz"
+      ]
+    },
+    {
+      "t": "Linus Torvalds gets the AI coding bug (News)",
+      "d": "2026-01-12",
+      "n": [
+        "Linus Torvalds",
+        "Jordan Fulghum",
+        "Scott Werner",
+        "Sean Goedecke"
+      ]
+    },
+    {
+      "t": "From GitLab to Kilo Code (Interview)",
+      "d": "2026-01-07",
+      "n": [
+        "Kilo Code",
+        "Sid Sijbrandij"
+      ]
+    },
+    {
+      "t": "The move faster manifesto (News)",
+      "d": "2026-01-05",
+      "n": [
+        "Brian Guthrie",
+        "Claude Code",
+        "Gas Town",
+        "Steve Yegge's",
+        "Paul Dix"
+      ]
+    },
+    {
+      "t": "State of the \"log\" 2025 (Friends)",
+      "d": "2025-12-19",
+      "n": [
+        "Breakmaster Cylinder"
+      ]
+    },
+    {
+      "t": "Agents in the database (Interview)",
+      "d": "2025-12-18",
+      "n": [
+        "Ajay Kulkarni",
+        "Tiger Data"
+      ]
+    },
+    {
+      "t": "Down the Linux rabbit hole (Friends)",
+      "d": "2025-12-12",
+      "n": [
+        "Alex Kretzschmar"
+      ]
+    },
+    {
+      "t": "Autonomous drone delivery in a Zip (Interview)",
+      "d": "2025-12-10",
+      "n": [
+        "Keenan Wyrobek"
+      ]
+    },
+    {
+      "t": "The \"confident idiot\" problem (News)",
+      "d": "2025-12-08",
+      "n": [
+        "Jonah Glover",
+        "Space Jam's"
+      ]
+    },
+    {
+      "t": "Very important agents (Friends)",
+      "d": "2025-12-05",
+      "n": [
+        "Nick Nisi",
+        "Vision Pro",
+        "Home Assistant"
+      ]
+    },
+    {
+      "t": "Werner Vogels predicts the future (Interview)",
+      "d": "2025-12-04",
+      "n": [
+        "Werner Vogels"
+      ]
+    }
+  ]
 }

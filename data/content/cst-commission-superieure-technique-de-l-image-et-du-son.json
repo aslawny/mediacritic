@@ -30,36 +30,532 @@
   "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
+      "titre": "[ConversationS Techniques] Mariage au goût d’orange - Clotilde Martin - Directrice de production",
+      "date": "2026-12-04",
+      "noms": [
+        "Festival de Cannes",
+        "Clotilde Martin",
+        "Christophe Honoré",
+        "Cannes Première"
+      ],
+      "audio": "https://sphinx.acast.com/p/open/s/62a9eb68bb5fb1001203ca01/e/6b0d8ec900fb56c58340b1ff/media.mp3",
+      "duree": 985
+    },
+    {
+      "titre": "[CST Première] Astérix : Le Royaume de Nubie – Alexandre Henri – Directeur de l’animation",
+      "date": "2026-11-30",
+      "noms": [
+        "Ciné Cité La Défense",
+        "Alexandre Henri",
+        "Royaume de Nubie",
+        "Alexandre Heboyan"
+      ],
+      "audio": "https://sphinx.acast.com/p/open/s/62a9eb68bb5fb1001203ca01/e/6b0846f06f4fe95e2df6232c/media.mp3",
+      "duree": 1308
+    },
+    {
+      "titre": "[Ciné-Club 50/50 - Focus Technicienne] Rencontre autour du film Mémoire de fille de Judith Godrèche avec la di",
+      "date": "2026-11-27",
+      "noms": [
+        "Irène Gérardin",
+        "Juliette Moncuit",
+        "Sophie Lainé Diodovic",
+        "Judith Godrèche",
+        "Tess Barthélémy"
+      ],
+      "audio": "https://sphinx.acast.com/p/open/s/62a9eb68bb5fb1001203ca01/e/6b097e4abecb6df492dc9fdb/media.mp3",
+      "duree": 3297
+    },
+    {
+      "titre": "[ConversationS Techniques] Antoine Cabot, directeur du cinéma Les Capucins à Coulommiers",
+      "date": "2026-11-26",
+      "noms": [
+        "Antoine Cabot"
+      ],
+      "audio": "https://sphinx.acast.com/p/open/s/62a9eb68bb5fb1001203ca01/e/6b083d4d37fa8fa0c4151b7e/media.mp3",
+      "duree": 1478
+    },
+    {
       "titre": "[ConversationS Techniques] Un bon petit soldat - Antoine Héberlé - Directeur de la photographie",
       "date": "2026-11-20",
+      "noms": [
+        "Antoine Héberlé",
+        "Stéphane Brizé"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/62a9eb68bb5fb1001203ca01/e/6afdb799a057dc83f036faf0/media.mp3",
       "duree": 817
-    },
-    {
-      "titre": "[ConversationS Techniques] L’Âge d’or - Bérenger Thouin - Réalisateur",
-      "date": "2026-11-09",
-      "audio": "https://sphinx.acast.com/p/open/s/62a9eb68bb5fb1001203ca01/e/6ae863e5c89efe5866187aa4/media.mp3",
-      "duree": 859
-    },
-    {
-      "titre": "[Journée CST] HDR dynamique et NGA en direct : promesses, défis et retours d’expérience",
-      "date": "2026-11-06",
-      "audio": "https://sphinx.acast.com/p/open/s/62a9eb68bb5fb1001203ca01/e/6aecade63be80be7f3ad0140/media.mp3",
-      "duree": 3679
-    },
-    {
-      "titre": "[Journée CST] L’IP dans la production live : Update IPMX et notion de secours / redondance",
-      "date": "2026-11-06",
-      "audio": "https://sphinx.acast.com/p/open/s/62a9eb68bb5fb1001203ca01/e/6aecad943be80be7f3acd438/media.mp3",
-      "duree": 3951
-    },
-    {
-      "titre": "[Journée CST] Sous-titrage accessible en temps réel par IA éco-souverain et protocole IP 2110-43",
-      "date": "2026-11-06",
-      "audio": "https://sphinx.acast.com/p/open/s/62a9eb68bb5fb1001203ca01/e/6aecad3b4cac7bbabb118ca2/media.mp3",
-      "duree": 2838
     }
   ],
-  "derniere_activite": "2026-11-20",
-  "frequence_jours": 3
+  "derniere_activite": "2026-12-04",
+  "frequence_jours": 2,
+  "passages": [
+    {
+      "t": "[ConversationS Techniques] Mariage au goût d’orange - Clotilde Martin - Directrice de production",
+      "d": "2026-12-04",
+      "n": [
+        "Clotilde Martin",
+        "Festival de Cannes",
+        "Christophe Honoré",
+        "Cannes Première"
+      ]
+    },
+    {
+      "t": "[CST Première] Astérix : Le Royaume de Nubie – Alexandre Henri – Directeur de l’animation",
+      "d": "2026-11-30",
+      "n": [
+        "Royaume de Nubie",
+        "Alexandre Henri",
+        "Ciné Cité La Défense",
+        "Alexandre Heboyan"
+      ]
+    },
+    {
+      "t": "[Ciné-Club 50/50 - Focus Technicienne] Rencontre autour du film Mémoire de fille de Judith Godrèche avec la di",
+      "d": "2026-11-27",
+      "n": [
+        "Focus Technicienne",
+        "Judith Godrèche",
+        "Irène Gérardin",
+        "Juliette Moncuit",
+        "Sophie Lainé Diodovic"
+      ]
+    },
+    {
+      "t": "[ConversationS Techniques] Antoine Cabot, directeur du cinéma Les Capucins à Coulommiers",
+      "d": "2026-11-26",
+      "n": [
+        "Antoine Cabot"
+      ]
+    },
+    {
+      "t": "[ConversationS Techniques] Un bon petit soldat - Antoine Héberlé - Directeur de la photographie",
+      "d": "2026-11-20",
+      "n": [
+        "Antoine Héberlé",
+        "Stéphane Brizé"
+      ]
+    },
+    {
+      "t": "[ConversationS Techniques] L’Âge d’or - Bérenger Thouin - Réalisateur",
+      "d": "2026-11-09",
+      "n": [
+        "Bérenger Thouin",
+        "Festival de Cannes",
+        "Cannes Classics"
+      ]
+    },
+    {
+      "t": "[Journée CST] HDR dynamique et NGA en direct : promesses, défis et retours d’expérience",
+      "d": "2026-11-06",
+      "n": [
+        "Dolby Vision",
+        "Dolby Atmos",
+        "Tania Pouli",
+        "Technology Consultant",
+        "Vivid Manta"
+      ]
+    },
+    {
+      "t": "[Journée CST] L’IP dans la production live : Update IPMX et notion de secours / redondance",
+      "d": "2026-11-06",
+      "n": [
+        "Groupe de Travail",
+        "Christophe Almeras",
+        "Business Development Manager",
+        "Consultant Media",
+        "Aski-Da Hébergé"
+      ]
+    },
+    {
+      "t": "[Journée CST] Sous-titrage accessible en temps réel par IA éco-souverain et protocole IP 2110-43",
+      "d": "2026-11-06",
+      "n": [
+        "Jean-Luc Wackermann",
+        "Managing Director"
+      ]
+    },
+    {
+      "t": "[Journée CST] \"Le département Broadcast de la CST fête ses 3 ans\" suivi de \"Supervision et contrôle de la 211",
+      "d": "2026-11-06",
+      "n": [
+        "Tania Pouli",
+        "Technology Consultant",
+        "Vivid Manta",
+        "Pascal Souclier",
+        "Directeur Général"
+      ]
+    },
+    {
+      "t": "[ConversationS Techniques] Jérôme Eltabet - Chef monteur - Sanguine",
+      "d": "2026-11-03",
+      "n": [
+        "Jérôme Eltabet",
+        "Festival de Cannes",
+        "Marion Le Corroller"
+      ]
+    },
+    {
+      "t": "[Journée CST] Cas d’usages des outils d’IA en fiction cinématographique",
+      "d": "2026-10-26",
+      "n": [
+        "Stéphane Chung",
+        "Adrien Toupet",
+        "Stéphane Donikian",
+        "Directeur de Recherche",
+        "Benoit Maujean"
+      ]
+    },
+    {
+      "t": "[Journée CST] Cas d’usages du temps-réel en fiction cinématographique",
+      "d": "2026-10-26",
+      "n": [
+        "Kévin Bertelli",
+        "Unreal Engine",
+        "Gaussian Splatting",
+        "Jérôme Battistelli",
+        "Co-fondateur de Armada Studios"
+      ]
+    },
+    {
+      "t": "[ConversationS Techniques] Le Fantôme de l’Opéra - Natasha Gomes De Almeida - Scripte",
+      "d": "2026-10-21",
+      "n": [
+        "Natasha Gomes De Almeida",
+        "Lors du Paris Images",
+        "Alexandre Castagnetti"
+      ]
+    },
+    {
+      "t": "[ConversationS Techniques] Les Misérables - Pierre Quefféléan - Chef décorateur",
+      "d": "2026-10-12",
+      "n": [
+        "Pierre Quefféléan",
+        "Pierre Quéfféléan",
+        "Fred Cavayé"
+      ]
+    },
+    {
+      "t": "[PRIX CST] Cérémonie des PRIX CST du 79e Festival de Cannes",
+      "d": "2026-10-04",
+      "n": [
+        "Festival de Cannes",
+        "Au Festival de Cannes",
+        "Nicolas Rumpl",
+        "Léa Mysius",
+        "André Labbouz"
+      ]
+    },
+    {
+      "t": "[CST Première] Notre Salut - Nicolas Rumpl, Chef monteur - Lauréat du PRIX CST de l'Artiste-Technicien",
+      "d": "2026-10-01",
+      "n": [
+        "Nicolas Rumpl",
+        "Emmanuel Marre",
+        "Festival de Cannes",
+        "Condor Distribution"
+      ]
+    },
+    {
+      "t": "[CST Première] Histoires de la nuit - Esther Mysius, Cheffe décoratrice - Lauréate du PRIX CST de la Jeune Tec",
+      "d": "2026-09-17",
+      "n": [
+        "Esther Mysius",
+        "Jeune Tec",
+        "Léa Mysius",
+        "Jeune Technicienne"
+      ]
+    },
+    {
+      "t": "[ConversationS Techniques] Si tu penses bien - Sylvestre Vannoorenberghe - Directeur de la photographie",
+      "d": "2026-09-15",
+      "n": [
+        "Sylvestre Vannoorenberghe",
+        "Festival de Cannes",
+        "Géraldine Nakache"
+      ]
+    },
+    {
+      "t": "[ConversationS Techniques] Le Triangle d'or - Suzana Pedro - Cheffe monteuse",
+      "d": "2026-07-28",
+      "n": [
+        "Suzana Pedro",
+        "Festival de Cannes",
+        "Hélène Rosselet-Ruiz"
+      ]
+    },
+    {
+      "t": "[Cinémathèque française] Production et tournage : l'écologie va-t-elle tout changer ?",
+      "d": "2026-07-07",
+      "n": [
+        "Baptiste Heynemann"
+      ]
+    },
+    {
+      "t": "[Ciné-Club 50/50 - Focus Technicienne] Rencontre autour du film L’espèce Explosive de Sarah Arnold avec Auréli",
+      "d": "2026-07-06",
+      "n": [
+        "Focus Technicienne",
+        "L’espèce Explosive de Sarah Arnold",
+        "Yasmina Jaafri",
+        "Aurélie Bidault",
+        "Florencia Di Concilio"
+      ]
+    },
+    {
+      "t": "[Cinema Preservation Package] Cas d’usage du BFI et modèle de données lié au business / démonstration",
+      "d": "2026-07-01",
+      "n": [
+        "Cinema Preservation Package",
+        "Dan Tatut",
+        "Business Strategy",
+        "Marquise Technologies",
+        "British Film Institute"
+      ]
+    },
+    {
+      "t": "[Cinema Preservation Package] Défis et solutions : la transformation numérique des archives cinématographiques",
+      "d": "2026-07-01",
+      "n": [
+        "Cinema Preservation Package",
+        "Université de Télévision",
+        "Cinéma de Munich",
+        "Muhammad Ali Shafi"
+      ]
+    },
+    {
+      "t": "[Cinema Preservation Package] Outils pour faciliter la production d’un CPP",
+      "d": "2026-07-01",
+      "n": [
+        "Cinema Preservation Package",
+        "Hans-Nikolas Locher"
+      ]
+    },
+    {
+      "t": "[CST Première] La Bataille de Gaulle – Partie 2 : J’écris ton nom – Kevin Stragliati, étalonneur, et Cyril Hol",
+      "d": "2026-06-29",
+      "n": [
+        "Bataille de Gaulle",
+        "Kevin Stragliati",
+        "Cyril Hol",
+        "Cyril Holtz",
+        "Antonin Baudry"
+      ]
+    },
+    {
+      "t": "[CNC - Cannes 2026] Le financement du cinéma en Europe à l’heure de la \"tech\"",
+      "d": "2026-06-25",
+      "n": [
+        "Martin Ajdari",
+        "Arcom Yohann Benard",
+        "Amazon Giorgio Carlo Brugnoni",
+        "Tarik Saleh",
+        "Carole Scotta"
+      ]
+    },
+    {
+      "t": "[CNC - Cannes 2026] Le CNC et le Festival de Cannes, 80 ans d’histoire commune",
+      "d": "2026-06-25",
+      "n": [
+        "Festival de Cannes",
+        "Tanguy Perron",
+        "Dimitri Vezyroglou",
+        "Université de Lorraine Hébergé"
+      ]
+    },
+    {
+      "t": "[CNC - Cannes 2026] La nouvelle donne du cinéma aux États-Unis",
+      "d": "2026-06-25",
+      "n": [
+        "Tom Bernard",
+        "Sony Pictures Classics Eugene",
+        "Sundance Film Festival",
+        "Sundance Institute Scott Schooman",
+        "Entertainment Group Modération"
+      ]
+    },
+    {
+      "t": "[CNC - Cannes 2026] Exploitation : Quelles tendances à l'international ?",
+      "d": "2026-06-25",
+      "n": [
+        "Julien Marcel",
+        "Cinegroup Cécile Lacoue",
+        "Florence Leborgne",
+        "Hexacom Hébergé"
+      ]
+    },
+    {
+      "t": "[CNC - Cannes 2026] Entre regard et geste : quel apport de la pratique dans l’éducation au cinéma et à l’image",
+      "d": "2026-06-25",
+      "n": [
+        "William Benedetto",
+        "Marseille Marie-Hélène Giannoni",
+        "Pablo Tréhin-Marçot",
+        "Cécile Jodlowski-Perra",
+        "Normandie Images Hébergé"
+      ]
+    },
+    {
+      "t": "[CNC - Cannes 2026] De Malraux écrivain à Malraux cinéaste, d’Espoir à Sierra de Terruel",
+      "d": "2026-06-25",
+      "n": [
+        "Sierra de Terruel",
+        "Jacques Peskine",
+        "Boris Peskine",
+        "Jean-Fabrice Janaudy",
+        "Acacias Distribution Modération"
+      ]
+    },
+    {
+      "t": "[CNC - Cannes 2026] 80 ans du CNC - Le cinéma français, un fleuron industriel au service de la diversité cultu",
+      "d": "2026-06-25",
+      "n": [
+        "Michel Leclerc",
+        "Pauline Loques",
+        "Isabelle Madelaine",
+        "Studios de Bry Dimitri Rassam",
+        "Olivia Gesbert"
+      ]
+    },
+    {
+      "t": "[ConversationS Techniques] Jim Queen - Matthieu Saghezchi - Chef décorateur",
+      "d": "2026-06-15",
+      "n": [
+        "Jim Queen",
+        "Matthieu Saghezchi",
+        "Festival de Cannes",
+        "Marco Nguyen"
+      ]
+    },
+    {
+      "t": "[Soirée pIzzA] L’IA générative : entre possibilités créatives et encadrement légal",
+      "d": "2026-05-29",
+      "n": [
+        "Lucie Walker",
+        "Etienne Mineur"
+      ]
+    },
+    {
+      "t": "[ConversationS Techniques] L’Abandon - Renaud Chassaing, Chef opérateur image",
+      "d": "2026-05-29",
+      "n": [
+        "Renaud Chassaing",
+        "Festival de Cannes",
+        "Vincent Garenq"
+      ]
+    },
+    {
+      "t": "[CanneS prime Time] 79e Festival de Cannes - Samedi 23 mai 2026",
+      "d": "2026-05-23",
+      "n": [
+        "Festival de Cannes",
+        "Alexia de Mari",
+        "Mathieu Guetta",
+        "Jeune Technicienne",
+        "Sylvie Landra"
+      ]
+    },
+    {
+      "t": "[CanneS prime Time] 79e Festival de Cannes - Vendredi 22 mai 2026",
+      "d": "2026-05-22",
+      "n": [
+        "Festival de Cannes",
+        "Alexia de Mari",
+        "Mathieu Guetta",
+        "Esther Mysius",
+        "Léa Mysius"
+      ]
+    },
+    {
+      "t": "[CanneS prime Time] 79e Festival de Cannes - Jeudi 21 mai 2026",
+      "d": "2026-05-21",
+      "n": [
+        "Festival de Cannes",
+        "Alexia de Mari",
+        "Mathieu Guetta",
+        "Eve Martin",
+        "Coward de Lukas Dhont"
+      ]
+    },
+    {
+      "t": "[CanneS Technique] Les outils HAL Picture à travers les sélections du Festival de Cannes 2026",
+      "d": "2026-05-21",
+      "n": [
+        "Festival de Cannes",
+        "Bataille De Gaulle",
+        "Antonin Baudry",
+        "Gabin de Maxence Voiseux",
+        "Hal Picture"
+      ]
+    },
+    {
+      "t": "[CanneS prime Time] 79e Festival de Cannes - Mercredi 20 mai 2026",
+      "d": "2026-05-20",
+      "n": [
+        "Festival de Cannes",
+        "Alexia de Mari",
+        "Hélène de Roux",
+        "Andreï Dergatchev",
+        "Sound Designer"
+      ]
+    },
+    {
+      "t": "[CanneS Technique] VFX et narration : l’art de la supervision",
+      "d": "2026-05-20",
+      "n": [
+        "Hugues Namur",
+        "Or de Bérenger Thouin",
+        "Cannes Classics"
+      ]
+    },
+    {
+      "t": "[Patrimoine] Cinéma de patrimoine : quels enjeux pour demain ?",
+      "d": "2026-05-20",
+      "n": [
+        "Agnès Chauveau",
+        "Présidente du Syndicat des Catalogues de Films",
+        "André Labbouz",
+        "Responsable Media de Relais Culture",
+        "Europe Modération"
+      ]
+    },
+    {
+      "t": "[CanneS prime Time] 79e Festival de Cannes - Mardi 19 mai 2026",
+      "d": "2026-05-19",
+      "n": [
+        "Festival de Cannes",
+        "Alexia de Mari",
+        "Mathieu Guetta",
+        "Laurent Sénéchal",
+        "L’inconnue de Arthur Harari"
+      ]
+    },
+    {
+      "t": "[Evolution] Que va devenir la salle de cinéma ? IA, immersion et nouveaux modèles économiques",
+      "d": "2026-05-18",
+      "n": [
+        "Festival de Cannes",
+        "Nathalie Louis"
+      ]
+    },
+    {
+      "t": "[CanneS Technique] Comment mettre les nouvelles optiques ZEISS Aatma au service d’une histoire ?",
+      "d": "2026-05-18",
+      "n": [
+        "Welcoming Grace",
+        "Hélène de Roux",
+        "Pascale Marin"
+      ]
+    },
+    {
+      "t": "[CanneS prime Time] 79e Festival de Cannes - Lundi 18 mai 2026",
+      "d": "2026-05-18",
+      "n": [
+        "Festival de Cannes",
+        "Alexia de Mari",
+        "Mathieu Guetta",
+        "Quentin Bitran",
+        "Jean-Baptiste Hennion"
+      ]
+    }
+  ]
 }

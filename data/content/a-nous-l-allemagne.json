@@ -31,6 +31,9 @@
     {
       "titre": "Escapades dans les îles du Nord",
       "date": "2022-06-14",
+      "noms": [
+        "Bérénice Debras"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/625401e31f5d5800125c7bb4/e/62a1cce05a87b00012fb6923/media.mp3",
       "duree": 783
     },
@@ -43,6 +46,9 @@
     {
       "titre": "Cyclo rando en duo",
       "date": "2022-04-12",
+      "noms": [
+        "Amérique du Sud"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/625401e31f5d5800125c7bb4/e/62554842102ab000169c8fed/media.mp3",
       "duree": 830
     },
@@ -55,10 +61,36 @@
     {
       "titre": "C'est parti en combi !",
       "date": "2022-02-02",
+      "noms": [
+        "Rhénanie Palatinat"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/625401e31f5d5800125c7bb4/e/120122/media.mp3",
       "duree": 865
     }
   ],
   "derniere_activite": "2022-06-14",
-  "frequence_jours": 34
+  "frequence_jours": 34,
+  "passages": [
+    {
+      "t": "Escapades dans les îles du Nord",
+      "d": "2022-06-14",
+      "n": [
+        "Bérénice Debras"
+      ]
+    },
+    {
+      "t": "Cyclo rando en duo",
+      "d": "2022-04-12",
+      "n": [
+        "Amérique du Sud"
+      ]
+    },
+    {
+      "t": "C'est parti en combi !",
+      "d": "2022-02-02",
+      "n": [
+        "Rhénanie Palatinat"
+      ]
+    }
+  ]
 }

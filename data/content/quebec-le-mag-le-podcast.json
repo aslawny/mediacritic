@@ -30,34 +30,496 @@
     {
       "titre": "Terroir & Saveurs du Québec | Catherine Rochon et Philippe Tessier - Les Grands Bois",
       "date": "2026-11-04",
+      "noms": [
+        "Grands Bois",
+        "Catherine Rochon",
+        "Philippe Tessier"
+      ],
       "audio": "https://audio.ausha.co/yJKDAtgAYlpa.mp3?t=1793783959",
       "duree": 772
     },
     {
       "titre": "L’hiver dans Lanaudière et en Mauricie | Prendre le Large",
       "date": "2026-10-30",
+      "noms": [
+        "Québec Le Mag",
+        "Québec Authentique",
+        "David Lang"
+      ],
       "audio": "https://audio.ausha.co/odqgxh07K92M.mp3?t=1793345260",
       "duree": 2319
     },
     {
       "titre": "Terroir & Saveurs du Québec | Anne et Julie Lachance - Le Relais des Pins",
       "date": "2026-10-17",
+      "noms": [
+        "Relais des Pins",
+        "Julie Lachance"
+      ],
       "audio": "https://audio.ausha.co/BMKkztzDzD1y.mp3?t=1792084291",
       "duree": 637
     },
     {
       "titre": "Terroir & Saveurs du Québec | Alexandre Vachon - Le Hatley (Manoir Hovey)",
       "date": "2026-10-15",
+      "noms": [
+        "Québec Le Mag",
+        "North Hatley",
+        "Alexandre Vachon"
+      ],
       "audio": "https://audio.ausha.co/BqE2luPRDR2A.mp3?t=1791986884",
       "duree": 494
     },
     {
       "titre": "Terroir & Saveurs du Québec | Amélie et Marc-André - Labonté de la Pomme",
       "date": "2026-10-14",
+      "noms": [
+        "Amélie Vadeboncoeur",
+        "Marc-André Therrien"
+      ],
       "audio": "https://audio.ausha.co/br5glIqnpPGQ.mp3?t=1791971839",
       "duree": 890
     }
   ],
   "derniere_activite": "2026-11-04",
-  "frequence_jours": 2
+  "frequence_jours": 2,
+  "passages": [
+    {
+      "t": "Terroir & Saveurs du Québec | Catherine Rochon et Philippe Tessier - Les Grands Bois",
+      "d": "2026-11-04",
+      "n": [
+        "Catherine Rochon",
+        "Philippe Tessier",
+        "Grands Bois"
+      ]
+    },
+    {
+      "t": "L’hiver dans Lanaudière et en Mauricie | Prendre le Large",
+      "d": "2026-10-30",
+      "n": [
+        "Prendre le Large",
+        "Québec Le Mag",
+        "Québec Authentique",
+        "David Lang"
+      ]
+    },
+    {
+      "t": "Terroir & Saveurs du Québec | Anne et Julie Lachance - Le Relais des Pins",
+      "d": "2026-10-17",
+      "n": [
+        "Julie Lachance",
+        "Relais des Pins"
+      ]
+    },
+    {
+      "t": "Terroir & Saveurs du Québec | Alexandre Vachon - Le Hatley (Manoir Hovey)",
+      "d": "2026-10-15",
+      "n": [
+        "Alexandre Vachon",
+        "Manoir Hovey",
+        "Québec Le Mag",
+        "North Hatley"
+      ]
+    },
+    {
+      "t": "Terroir & Saveurs du Québec | Amélie et Marc-André - Labonté de la Pomme",
+      "d": "2026-10-14",
+      "n": [
+        "Amélie Vadeboncoeur",
+        "Marc-André Therrien"
+      ]
+    },
+    {
+      "t": "Terroir & Saveurs du Québec | Jonathan Boutin - Produit de l’Érable St-Ferdinand B",
+      "d": "2026-10-12",
+      "n": [
+        "Jonathan Boutin",
+        "Érable St-Ferdinand"
+      ]
+    },
+    {
+      "t": "Terroir & Saveurs du Québec | Jérôme Voyer - Casse-Croûte du Roy",
+      "d": "2026-10-05",
+      "n": [
+        "Jérôme Voyer",
+        "Casse-Croûte du Roy",
+        "Au Casse-Croûte du Roy",
+        "Chemin du Roy"
+      ]
+    },
+    {
+      "t": "Terroir & Saveurs du Québec | Matthiew Quinn - Capsule Temporelle",
+      "d": "2026-10-02",
+      "n": [
+        "Matthiew Quinn",
+        "Capsule Temporelle",
+        "Queen Rock"
+      ]
+    },
+    {
+      "t": "Terroir & Saveurs du Québec | Nadine Gelly - Ferme du Mihouli",
+      "d": "2026-10-02",
+      "n": [
+        "Nadine Gelly",
+        "Ferme du Mihouli",
+        "Claude Gagnon"
+      ]
+    },
+    {
+      "t": "Terroir & Saveurs du Québec | Tom Rand - Domaine Héritage",
+      "d": "2026-10-01",
+      "n": [
+        "Tom Rand",
+        "Domaine Héritage",
+        "Québec Le Mag"
+      ]
+    },
+    {
+      "t": "Terroir & Saveurs du Québec | Nathalie McIsaac - Le Ricaneux",
+      "d": "2026-09-30",
+      "n": [
+        "Madeleine Roy"
+      ]
+    },
+    {
+      "t": "Terroir & Saveurs du Québec | Mélissa Corbeil - Les Fous-Braques",
+      "d": "2026-09-23",
+      "n": [
+        "Mélissa Corbeil"
+      ]
+    },
+    {
+      "t": "Terroir & Saveurs du Québec | Andréanne et Nathaniel - Microbrasserie Moulin 7",
+      "d": "2026-09-22",
+      "n": [
+        "Microbrasserie Moulin",
+        "Québec le Mag",
+        "Nathaniel du Moulin"
+      ]
+    },
+    {
+      "t": "Terroir & Saveurs du Québec | Martin Guilbault - Du Champ à la Meule",
+      "d": "2026-09-14",
+      "n": [
+        "Martin Guilbault"
+      ]
+    },
+    {
+      "t": "Terroir & Saveurs du Québec | Jean-Martin Fortier - Espace Old Mill",
+      "d": "2026-09-09",
+      "n": [
+        "Jean-Martin Fortier",
+        "Espace Old Mill",
+        "Québec le Mag",
+        "Stanbridge East"
+      ]
+    },
+    {
+      "t": "Terroir & Saveurs du Québec | Anick Joanisse - Verger de Hudson Bio",
+      "d": "2026-09-03",
+      "n": [
+        "Anick Joanisse",
+        "Verger de Hudson Bio",
+        "Québec le Mac"
+      ]
+    },
+    {
+      "t": "Terroir & Saveurs du Québec | Liudmila Terzi - Vignoble & Domaine Beauchemin",
+      "d": "2026-09-02",
+      "n": [
+        "Liudmila Terzi",
+        "Domaine Beauchemin"
+      ]
+    },
+    {
+      "t": "Terroir & Saveurs du Québec | Stéphanie Hinton - Les Cocagnes",
+      "d": "2026-09-01",
+      "n": [
+        "Stéphanie Hinton",
+        "Québec le Mag"
+      ]
+    },
+    {
+      "t": "Terroir & Saveurs du Québec | Joseph St-Denis - Distillerie des Marigots",
+      "d": "2026-08-31",
+      "n": [
+        "Joseph St-Denis",
+        "Distillerie des Marigots",
+        "Joseph Saint-Denis Boulanger",
+        "Québec Le Mag",
+        "Baie des Chaleurs"
+      ]
+    },
+    {
+      "t": "Les Laurentides en mode Slow Travel | Prendre le Large",
+      "d": "2026-07-20",
+      "n": [
+        "Slow Travel",
+        "Prendre le Large",
+        "Fabienne Hervé"
+      ]
+    },
+    {
+      "t": "Boréalis | Essentiel",
+      "d": "2026-07-19",
+      "n": [
+        "Québec Le Mag",
+        "Romain Nombré"
+      ]
+    },
+    {
+      "t": "Terroir & Saveurs du Québec | Catherine Frenette - Bon Vivant",
+      "d": "2026-07-15",
+      "n": [
+        "Catherine Frenette",
+        "Bon Vivant",
+        "Québec Le Mag"
+      ]
+    },
+    {
+      "t": "Terroir & Saveurs du Québec | Mélanie Marcoux - Verger Gros Pierre",
+      "d": "2026-07-09",
+      "n": [
+        "Mélanie Marcoux",
+        "Verger Gros Pierre",
+        "Québec Le Mag",
+        "Gros Pierre"
+      ]
+    },
+    {
+      "t": "Terroir & Saveurs du Québec | Anne Monna-Lamarre - Cassis Monna",
+      "d": "2026-06-29",
+      "n": [
+        "Anne Monna-Lamarre",
+        "Cassis Monna",
+        "Louis Monna",
+        "Anne Monna"
+      ]
+    },
+    {
+      "t": "Terroir & Saveurs du Québec | Judy Ouellet - Les Délices du Lac-Saint-Jean",
+      "d": "2026-06-23",
+      "n": [
+        "Judy Ouellet",
+        "Délices du Lac-Saint-Jean"
+      ]
+    },
+    {
+      "t": "Terroir & Saveurs du Québec | Simon Bilodeau - Ferme TournevenT",
+      "d": "2026-06-18",
+      "n": [
+        "Simon Bilodeau",
+        "Économusée des Huilliers"
+      ]
+    },
+    {
+      "t": "Terroir & Saveurs du Québec | René Bougie - Miellerie King",
+      "d": "2026-06-17",
+      "n": [
+        "René Bougie",
+        "Miellerie King",
+        "Kingsey Falls",
+        "Centre du Québec"
+      ]
+    },
+    {
+      "t": "Terroir & Saveurs du Québec | Claude Dufour - Douceurs des Appalaches",
+      "d": "2026-06-13",
+      "n": [
+        "Claude Dufour",
+        "Douceurs des Appalaches",
+        "Lac Etchemin",
+        "Douceur des Appalaches"
+      ]
+    },
+    {
+      "t": "Terroir & Saveurs du Québec | Sandra Paradis - L'Arc-en-Ciel Paradis",
+      "d": "2026-06-13",
+      "n": [
+        "Sandra Paradis",
+        "Arc-en-Ciel Paradis",
+        "Québec Le Mag"
+      ]
+    },
+    {
+      "t": "Terroir & Saveurs du Québec | Christine Rivest - Ferme Guy Rivest",
+      "d": "2026-06-08",
+      "n": [
+        "Christine Rivest",
+        "Ferme Guy Rivest",
+        "Québec Le Mag",
+        "Guy Rivest"
+      ]
+    },
+    {
+      "t": "Terroir & Saveurs du Québec | Valeria Landivar - L'Auberge des 21",
+      "d": "2026-06-04",
+      "n": [
+        "Valeria Landivar",
+        "Québec Le Mag",
+        "Valérie Landivar"
+      ]
+    },
+    {
+      "t": "Terroir & Saveurs du Québec | Jérémy Pilon - La Rabouillère",
+      "d": "2026-06-01",
+      "n": [
+        "Jérémy Pilon",
+        "C'est Jérémy Pilon"
+      ]
+    },
+    {
+      "t": "Terroir & Saveurs du Québec | Éric Bélanger - Ferme Les Petites Écores",
+      "d": "2026-05-18",
+      "n": [
+        "Éric Bélanger",
+        "Ferme Les Petites Écores"
+      ]
+    },
+    {
+      "t": "Terroir & Saveurs du Québec | Damien Girard - Les Viandes Bio de Charlevoix",
+      "d": "2026-05-11",
+      "n": [
+        "Damien Girard",
+        "Viandes Bio de Charlevoix",
+        "Québec Le Mag"
+      ]
+    },
+    {
+      "t": "Terroir & Saveurs du Québec | Sophie Roy - La Miellerie de Sophie",
+      "d": "2026-05-07",
+      "n": [
+        "Sophie Roy",
+        "Miellerie de Sophie"
+      ]
+    },
+    {
+      "t": "Terroir & Saveurs du Québec | Safia Barrou - Au Gîte des Oies",
+      "d": "2026-04-15",
+      "n": [
+        "Safia Barrou",
+        "Au Gîte des Oies",
+        "Québec le Mag"
+      ]
+    },
+    {
+      "t": "Terroir & Saveurs du Québec | Gabrielle Trigaux - Projet La Ruche",
+      "d": "2026-04-09",
+      "n": [
+        "Gabrielle Trigaux",
+        "Projet La Ruche",
+        "Québec le Mag"
+      ]
+    },
+    {
+      "t": "Terroir & Saveurs du Québec | Jessica Grégoire - Le Huit 100 Vingt",
+      "d": "2026-04-08",
+      "n": [
+        "Jessica Grégoire",
+        "Québec Le Mag"
+      ]
+    },
+    {
+      "t": "Terroir & Saveurs du Québec | Aleck Vitam et Alexis Tanguet - Ferme Ambrosia",
+      "d": "2026-04-07",
+      "n": [
+        "Aleck Vitam",
+        "Alexis Tanguet",
+        "Ferme Ambrosia"
+      ]
+    },
+    {
+      "t": "L'Isle-aux-Coudres : là où les traditions se vivent | Prendre le Large",
+      "d": "2026-04-01",
+      "n": [
+        "Prendre le Large",
+        "Nicolas Harvey",
+        "Emilie Lajoie",
+        "Office du Tourisme"
+      ]
+    },
+    {
+      "t": "Terroir & Saveurs du Québec | Roxanne Marineau - Ferme Marineau",
+      "d": "2026-04-01",
+      "n": [
+        "Roxanne Marineau",
+        "Ferme Marineau"
+      ]
+    },
+    {
+      "t": "Terroir & Saveurs du Québec | Nathalie Masse - Un Goût de Miel",
+      "d": "2026-03-25",
+      "n": [
+        "Nathalie Masse",
+        "Goût de Miel"
+      ]
+    },
+    {
+      "t": "Terroir & Saveurs du Québec | Thanh Nguyen - Domaine Jolivent",
+      "d": "2026-03-18",
+      "n": [
+        "Thanh Nguyen",
+        "Domaine Jolivent",
+        "Lac Brome"
+      ]
+    },
+    {
+      "t": "Terroir & Saveurs du Québec | Marie Daudelin - Le Mangeoir",
+      "d": "2026-03-16",
+      "n": [
+        "Marie Daudelin"
+      ]
+    },
+    {
+      "t": "Terroir & Saveurs du Québec | Isabelle Dupuis - Le Presbytère",
+      "d": "2026-03-06",
+      "n": [
+        "Isabelle Dupuis",
+        "Québec Le Mag"
+      ]
+    },
+    {
+      "t": "Bienvenue en Lanaudière-Mauricie | EP. #3 : Trois-Rivières et Shawinigan",
+      "d": "2026-02-23",
+      "n": [
+        "David Lang",
+        "Québec Le Mag",
+        "D'ailleurs David"
+      ]
+    },
+    {
+      "t": "Bienvenue en Lanaudière-Mauricie | EP. #2 : escapade en nature",
+      "d": "2025-10-29",
+      "n": [
+        "David Lang"
+      ]
+    },
+    {
+      "t": "Bienvenue en Lanaudière-Mauricie | EP. #1 : agrotourisme, saveurs et bien-être",
+      "d": "2025-10-15",
+      "n": [
+        "Québec Authentique",
+        "David Lang",
+        "Québec Le Mag"
+      ]
+    },
+    {
+      "t": "Visiter l'Isle-aux-Coudres | Prendre le Large",
+      "d": "2025-02-12",
+      "n": [
+        "Prendre le Large",
+        "Amérique du Nord",
+        "Jacques Cartier",
+        "Karim Binon",
+        "David Lang"
+      ]
+    },
+    {
+      "t": "Bienvenue dans les Laurentides | EP. #6 : Expériences Hivernales",
+      "d": "2024-11-08",
+      "n": [
+        "Expériences Hivernales"
+      ]
+    }
+  ]
 }

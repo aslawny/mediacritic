@@ -28,34 +28,154 @@
     {
       "titre": "La coupe du monde 2019",
       "date": "2023-10-02",
+      "noms": [
+        "Afrique du Sud",
+        "Pierre-Michel Bonnot",
+        "Antoine Dupont",
+        "Ronan Coquelin-Lion",
+        "Universal Music"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/363005.mp3?origin=rss",
       "duree": 1375
     },
     {
       "titre": "La coupe du monde 2015",
       "date": "2023-09-25",
+      "noms": [
+        "All Blacks",
+        "Pierre-Michel Bonnot",
+        "Mathilde Guilbaud",
+        "Universal Music Production"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/356772.mp3?origin=rss",
       "duree": 632
     },
     {
       "titre": "La coupe du monde 2011",
       "date": "2023-09-21",
+      "noms": [
+        "All Blacks",
+        "Pierre-Michel Bonnot"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/353590.mp3?origin=rss",
       "duree": 1124
     },
     {
       "titre": "La coupe du monde de rugby 2007",
       "date": "2023-09-18",
+      "noms": [
+        "Pays de Galles",
+        "Bernard Laporte",
+        "Pierre-Michel Bonnot",
+        "Marius Sort",
+        "Pierre Fossé",
+        "Yannis Angles",
+        "Céline Fonteneau"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/350259.mp3?origin=rss",
       "duree": 850
     },
     {
       "titre": "La coupe du monde 2003",
       "date": "2023-09-14",
+      "noms": [
+        "Pierre-Michel Bonnot",
+        "Bernard Laporte",
+        "Bernie le Dingue",
+        "Marius Sort",
+        "Pierre Fossé",
+        "Yannis Angles",
+        "Céline Fonteneau"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/343280.mp3?origin=rss",
       "duree": 710
     }
   ],
   "derniere_activite": "2023-10-02",
-  "frequence_jours": 4
+  "frequence_jours": 4,
+  "passages": [
+    {
+      "t": "La coupe du monde 2019",
+      "d": "2023-10-02",
+      "n": [
+        "Afrique du Sud",
+        "Antoine Dupont",
+        "Ronan Coquelin-Lion",
+        "Universal Music"
+      ]
+    },
+    {
+      "t": "La coupe du monde 2015",
+      "d": "2023-09-25",
+      "n": [
+        "All Blacks",
+        "Mathilde Guilbaud",
+        "Universal Music Production"
+      ]
+    },
+    {
+      "t": "La coupe du monde 2011",
+      "d": "2023-09-21",
+      "n": [
+        "All Blacks"
+      ]
+    },
+    {
+      "t": "La coupe du monde de rugby 2007",
+      "d": "2023-09-18",
+      "n": [
+        "Pays de Galles",
+        "Bernard Laporte",
+        "Marius Sort",
+        "Pierre Fossé",
+        "Yannis Angles"
+      ]
+    },
+    {
+      "t": "La coupe du monde 2003",
+      "d": "2023-09-14",
+      "n": [
+        "Bernard Laporte",
+        "Bernie le Dingue",
+        "Marius Sort",
+        "Pierre Fossé",
+        "Yannis Angles"
+      ]
+    },
+    {
+      "t": "La coupe du monde 1999",
+      "d": "2023-09-11",
+      "n": [
+        "En Coupe",
+        "Bête Bleue"
+      ]
+    },
+    {
+      "t": "La coupe du monde 1995",
+      "d": "2023-09-07",
+      "n": [
+        "Afrique du Sud",
+        "Nelson Mandela",
+        "France-Afrique du Sud",
+        "Marius Sort",
+        "Pierre Fossé"
+      ]
+    },
+    {
+      "t": "Souvenirs d'Ovalie : la coupe du monde 1991",
+      "d": "2023-09-05",
+      "n": [
+        "Marius Sort",
+        "Pierre Fossé",
+        "Yannis Angles"
+      ]
+    },
+    {
+      "t": "PROLOGUE",
+      "d": "2023-08-25",
+      "n": [
+        "Philippe Joubin"
+      ]
+    }
+  ]
 }

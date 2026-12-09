@@ -27,36 +27,297 @@
   "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
+      "titre": "[BLS] Identité de l'agent : au nom de qui votre IA agit-elle ?",
+      "date": "2026-12-07",
+      "noms": [
+        "Alain Garnier",
+        "Google Workspace",
+        "Digital Resilience Europe"
+      ],
+      "audio": "https://anchor.fm/s/d5d6d8c/podcast/play/130681997/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-4%2F438410427-44100-2-768815cafdc658.m4a",
+      "duree": 528
+    },
+    {
+      "titre": "[BLS] Dépendance numérique : que répondez-vous ?",
+      "date": "2026-12-01",
+      "noms": [
+        "Alain Garnier"
+      ],
+      "audio": "https://anchor.fm/s/d5d6d8c/podcast/play/130438437/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-1%2F438076510-44100-2-e04a51e1d4758.m4a",
+      "duree": 580
+    },
+    {
+      "titre": "[ADDL] N°65 | Sortir de Microsoft d'ici 2031 : mission impossible ?",
+      "date": "2026-11-27",
+      "audio": "https://anchor.fm/s/d5d6d8c/podcast/play/130168153/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-26%2F437709135-44100-2-384b38e3c87c8.m4a",
+      "duree": 2210
+    },
+    {
       "titre": "[BLS] Anthropic : retour sur la plus grosse introduction en bourse de l'histoire",
       "date": "2026-11-24",
+      "noms": [
+        "Alain Garnier"
+      ],
       "audio": "https://anchor.fm/s/d5d6d8c/podcast/play/129943725/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-23%2F437406781-44100-2-bf272083febe4.m4a",
       "duree": 611
     },
     {
       "titre": "[BLS] Démission de Jensen Huang, panne d’Outlook : peut-on encore ne rien changer ?",
       "date": "2026-11-17",
+      "noms": [
+        "Jensen Huang",
+        "Alain Garnier"
+      ],
       "audio": "https://anchor.fm/s/d5d6d8c/podcast/play/129530030/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-16%2F436848547-44100-2-f7c048cbd8cb4.m4a",
       "duree": 532
-    },
-    {
-      "titre": "[BLS] RenaiSaaS : les éditeurs sont-ils sauvés ?",
-      "date": "2026-11-10",
-      "audio": "https://anchor.fm/s/d5d6d8c/podcast/play/129103398/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-9%2F436285819-44100-2-226367de1d0f6.m4a",
-      "duree": 727
-    },
-    {
-      "titre": "[BLS] IA et bourse : Mille milliards de dollars évaporés ?",
-      "date": "2026-11-03",
-      "audio": "https://anchor.fm/s/d5d6d8c/podcast/play/128604901/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-2%2F435650872-44100-2-3b1f2712cf7e8.m4a",
-      "duree": 621
-    },
-    {
-      "titre": "[ADDL] N°64 | IA : La « troisième voie » européenne, une vraie stratégie industrielle ?",
-      "date": "2026-10-30",
-      "audio": "https://anchor.fm/s/d5d6d8c/podcast/play/128364449/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-29%2F435346556-44100-2-99abf27e1f583.m4a",
-      "duree": 3145
     }
   ],
-  "derniere_activite": "2026-11-24",
-  "frequence_jours": 7
+  "derniere_activite": "2026-12-07",
+  "frequence_jours": 5,
+  "passages": [
+    {
+      "t": "[BLS] Identité de l'agent : au nom de qui votre IA agit-elle ?",
+      "d": "2026-12-07",
+      "n": [
+        "Google Workspace",
+        "Digital Resilience Europe"
+      ]
+    },
+    {
+      "t": "[ADDL] N°65 | Sortir de Microsoft d'ici 2031 : mission impossible ?",
+      "d": "2026-11-27",
+      "n": [
+        "Sortir de Microsoft"
+      ]
+    },
+    {
+      "t": "[BLS] Démission de Jensen Huang, panne d’Outlook : peut-on encore ne rien changer ?",
+      "d": "2026-11-17",
+      "n": [
+        "Démission de Jensen Huang",
+        "Jensen Huang"
+      ]
+    },
+    {
+      "t": "[ADDL] N°64 | IA : La « troisième voie » européenne, une vraie stratégie industrielle ?",
+      "d": "2026-10-30",
+      "n": [
+        "Souveraineté Numérique"
+      ]
+    },
+    {
+      "t": "[BLS] Faille PHP : comment le web public s’est-il retrouvé à l’arrêt ?",
+      "d": "2026-10-27",
+      "n": [
+        "Banque de France"
+      ]
+    },
+    {
+      "t": "[BLS] Semaine de la Souveraineté Numérique : Bilan d'une première édition record",
+      "d": "2026-10-13",
+      "n": [
+        "Souveraineté Numérique"
+      ]
+    },
+    {
+      "t": "[ADDL] N°63 : Souveraineté numérique : l'État est-il prêt à se passer des Big Tech américaines ?",
+      "d": "2026-10-02",
+      "n": [
+        "Big Tech",
+        "Donald Trump"
+      ]
+    },
+    {
+      "t": "[BLS] Dépendance juridique : pourquoi a-t-il fallu attendre 20 ans ?",
+      "d": "2026-09-29",
+      "n": [
+        "Public Procurement Act"
+      ]
+    },
+    {
+      "t": "[BLS] L'IA va-t-elle (vraiment) détruire le monde ?",
+      "d": "2026-09-21",
+      "n": [
+        "Dario Amodei",
+        "Donald Trump",
+        "Maison Blanche"
+      ]
+    },
+    {
+      "t": "[BLS] Pacte Numérique et IA : une base industrielle à la française ?",
+      "d": "2026-09-18",
+      "n": [
+        "Pacte Numérique"
+      ]
+    },
+    {
+      "t": "[BLS] Kill Switch : qui a vraiment la main sur votre IA ?",
+      "d": "2026-06-29",
+      "n": [
+        "Kill Switch"
+      ]
+    },
+    {
+      "t": "[ADDL] N°62 : Shadow IA : le prix caché des outils collaboratifs inefficaces ?",
+      "d": "2026-06-26",
+      "n": [
+        "Vanson Bourne"
+      ]
+    },
+    {
+      "t": "[BLS] Souveraineté numérique : Nous ne sommes pas des chauffeurs Deliveroo",
+      "d": "2026-06-08",
+      "n": [
+        "Henri Verdier",
+        "Health Data Hub"
+      ]
+    },
+    {
+      "t": "[BLS] 140 millions d'euros de surcoût : comment l'Europe paye un impôt qu'elle n'a jamais voté",
+      "d": "2026-06-01",
+      "n": [
+        "Nicolas Bouzou"
+      ]
+    },
+    {
+      "t": "[Collectif Numérique] N°4 : L'histoire de Pierre Leroux et de Lemon Learning",
+      "d": "2026-05-27",
+      "n": [
+        "Collectif Numérique",
+        "L'histoire de Pierre Leroux",
+        "Lemon Learning",
+        "Pierre Leroux"
+      ]
+    },
+    {
+      "t": "[ADDL] N°61 | Souveraineté numérique : le réveil tant attendu de l'Europe ?",
+      "d": "2026-05-20",
+      "n": [
+        "Post Telecom",
+        "Clever Cloud"
+      ]
+    },
+    {
+      "t": "[BLS] Licornes Européennes : 128 milliards d'euros évaporés",
+      "d": "2026-05-11",
+      "n": [
+        "Licornes Européennes",
+        "L'étude Mighty Nine",
+        "Emmanuel Macron"
+      ]
+    },
+    {
+      "t": "[BLS] Health Data Hub X Scaleway : le tournant souverain que l'on disait impossible",
+      "d": "2026-04-27",
+      "n": [
+        "Health Data Hub",
+        "Microsoft Azure"
+      ]
+    },
+    {
+      "t": "[BLS] Souveraineté numérique : fin des discours, place à l'exécution.",
+      "d": "2026-04-20",
+      "n": [
+        "Rencontres Numériques de Strasbourg"
+      ]
+    },
+    {
+      "t": "[ADDL] N°60 | RGPD : l'Europe de nouveau sous pression américaine",
+      "d": "2026-04-16",
+      "n": [
+        "Sopra Steria"
+      ]
+    },
+    {
+      "t": "[BLS] La souveraineté numérique : le grand réveil ?",
+      "d": "2026-04-13",
+      "n": [
+        "Salon Digital Workplace"
+      ]
+    },
+    {
+      "t": "[BLS] Souveraineté numérique : La commande publique peut-elle sortir de la dépendance ?",
+      "d": "2026-03-30",
+      "n": [
+        "Open Interop"
+      ]
+    },
+    {
+      "t": "[ADDL] N°59 | Microsoft toujours Roi : la souveraineté numérique en échec ?",
+      "d": "2026-03-26",
+      "n": [
+        "Guerre Numérique"
+      ]
+    },
+    {
+      "t": "[BLS] Souveraineté numérique : Mesure-t-on encore quelque chose",
+      "d": "2026-03-23",
+      "n": [
+        "Indice de Résilience Numérique",
+        "Numérique France Garanti"
+      ]
+    },
+    {
+      "t": "[ADDL] N°58 / Souveraineté numérique : 2026, l'année de bascule pour l'Europe ?",
+      "d": "2026-02-25",
+      "n": [
+        "Google Cloud"
+      ]
+    },
+    {
+      "t": "[BLS] Pressions étrangères : quand un député français devient persona non grata aux USA",
+      "d": "2026-02-17",
+      "n": [
+        "Eric Bothorel",
+        "Eric Borothel",
+        "Union Européenne"
+      ]
+    },
+    {
+      "t": "[BLS] EUCS : un soulagement pour la tech américaine, un revers pour la France",
+      "d": "2026-01-27",
+      "n": [
+        "Cybersecurity Act",
+        "Cloud Act"
+      ]
+    },
+    {
+      "t": "[BLS] L'European Sovereign Cloud d'AWS : un cloud vraiment souverain... ou juste rassurant ?",
+      "d": "2026-01-20",
+      "n": [
+        "European Sovereign Cloud"
+      ]
+    },
+    {
+      "t": "[BLS] Bilan Numérique 2025 : Que faut-il (vraiment) retenir de cette année ?",
+      "d": "2025-12-23",
+      "n": [
+        "Bilan Numérique",
+        "Voix du Digital"
+      ]
+    },
+    {
+      "t": "[ADDL] N°56 : IA, souveraineté numérique, cybersécurité / le bilan numérique de 2025",
+      "d": "2025-12-19",
+      "n": [
+        "Découvrir Jamespot"
+      ]
+    },
+    {
+      "t": "[BLS] Souveraineté numérique : quand vos réseaux sociaux se retournent contre vous",
+      "d": "2025-12-16",
+      "n": [
+        "Donald Trump"
+      ]
+    },
+    {
+      "t": "[BLS] IA souveraine : et si l'Europe reprenait enfin la main ?",
+      "d": "2025-12-09",
+      "n": [
+        "Global Partners",
+        "Xavier Niel",
+        "Découvrir Jamespot"
+      ]
+    }
+  ]
 }

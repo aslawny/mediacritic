@@ -27,6 +27,12 @@
   "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
+      "titre": "LES COMPLÉMENTS ALIMENTAIRES",
+      "date": "2026-11-30",
+      "audio": "https://audio.ausha.co/VLZlJSDMdxA1.mp3?t=1796075748",
+      "duree": 953
+    },
+    {
       "titre": "ENDOMÉTRIOSE : QUAND LA DOULEUR N'EST PLUS \"NORMALE\"",
       "date": "2026-08-19",
       "audio": "https://audio.ausha.co/40GgNsm41Qk3.mp3?t=1787165302",
@@ -35,6 +41,9 @@
     {
       "titre": "AMM : Comment un médicament est autorisé ?",
       "date": "2026-08-17",
+      "noms": [
+        "Autorisation de Mise"
+      ],
       "audio": "https://audio.ausha.co/2rN7mH0l464e.mp3?t=1786989337",
       "duree": 409
     },
@@ -49,14 +58,24 @@
       "date": "2026-08-14",
       "audio": "https://audio.ausha.co/aOEl1UwEvm4r.mp3?t=1786717482",
       "duree": 316
-    },
-    {
-      "titre": "LE SOPK",
-      "date": "2026-02-16",
-      "audio": "https://audio.ausha.co/MnWNrtNkM9Q4.mp3?t=1771271356",
-      "duree": 917
     }
   ],
-  "derniere_activite": "2026-08-19",
-  "frequence_jours": 13
+  "derniere_activite": "2026-11-30",
+  "frequence_jours": 13,
+  "passages": [
+    {
+      "t": "AMM : Comment un médicament est autorisé ?",
+      "d": "2026-08-17",
+      "n": [
+        "Autorisation de Mise"
+      ]
+    },
+    {
+      "t": "SYNDROME PRÉ-MENSTRUEL",
+      "d": "2025-12-01",
+      "n": [
+        "Syndrome Prémenstruel"
+      ]
+    }
+  ]
 }

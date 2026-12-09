@@ -31,34 +31,111 @@
     {
       "titre": "En Balade : Entre musique et fête (Episode 4)",
       "date": "2022-06-17",
+      "noms": [
+        "Pyrénées Orientales",
+        "Pays Catalan",
+        "Nord-Est des Pyrénées Orientales",
+        "Train Jaune",
+        "Pyrénées-Orientales Torreilles"
+      ],
       "audio": "https://audio.ausha.co/y8L3rujj1je4.mp3?t=1655487432",
       "duree": 1762
     },
     {
       "titre": "En Balade : Entre faune et flore (Episode 3)",
       "date": "2022-06-03",
+      "noms": [
+        "Pyrénées Orientales",
+        "Pays Catalan",
+        "Massif des Albères",
+        "Mas des Capellans"
+      ],
       "audio": "https://audio.ausha.co/yvM2QtkER6V4.mp3?t=1654690178",
       "duree": 1645
     },
     {
       "titre": "En Balade : Entre patrimoine et gastronomie (Episode 2)",
       "date": "2022-05-20",
+      "noms": [
+        "Pyrénées Orientales",
+        "Pays Catalan",
+        "Cap Béar",
+        "Dames Jeanne"
+      ],
       "audio": "https://audio.ausha.co/y0VxKhk22PpE.mp3?t=1654609299",
       "duree": 1856
     },
     {
       "titre": "En Balade : Entre montagnes et Méditerranée (Episode 1)",
       "date": "2022-05-06",
+      "noms": [
+        "Pyrénées Orientales",
+        "Pays Catalan",
+        "Massif des Albères",
+        "Tour de Madeloc",
+        "Dame de Salette",
+        "Aristide Maillol"
+      ],
       "audio": "https://audio.ausha.co/b2v8qSwklmN2.mp3?t=1651830385",
       "duree": 2279
     },
     {
       "titre": "En Balade : Teaser",
       "date": "2022-05-01",
+      "noms": [
+        "Pyrénées Orientales",
+        "Pyrénées-Orientales Tourisme Destination Pyrénées",
+        "Activ Médias"
+      ],
       "audio": "https://audio.ausha.co/yEKqGcjZgAEB.mp3?t=1652277067",
       "duree": 55
     }
   ],
   "derniere_activite": "2022-06-17",
-  "frequence_jours": 14
+  "frequence_jours": 14,
+  "passages": [
+    {
+      "t": "En Balade : Entre musique et fête (Episode 4)",
+      "d": "2022-06-17",
+      "n": [
+        "Nord-Est des Pyrénées Orientales",
+        "Train Jaune",
+        "Pyrénées-Orientales Torreilles"
+      ]
+    },
+    {
+      "t": "En Balade : Entre faune et flore (Episode 3)",
+      "d": "2022-06-03",
+      "n": [
+        "Massif des Albères",
+        "Mas des Capellans"
+      ]
+    },
+    {
+      "t": "En Balade : Entre patrimoine et gastronomie (Episode 2)",
+      "d": "2022-05-20",
+      "n": [
+        "Cap Béar",
+        "Dames Jeanne"
+      ]
+    },
+    {
+      "t": "En Balade : Entre montagnes et Méditerranée (Episode 1)",
+      "d": "2022-05-06",
+      "n": [
+        "Massif des Albères",
+        "Tour de Madeloc",
+        "Dame de Salette",
+        "Aristide Maillol"
+      ]
+    },
+    {
+      "t": "En Balade : Teaser",
+      "d": "2022-05-01",
+      "n": [
+        "Pyrénées-Orientales Tourisme Destination Pyrénées",
+        "Activ Médias"
+      ]
+    }
+  ]
 }

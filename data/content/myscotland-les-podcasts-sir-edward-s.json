@@ -31,6 +31,9 @@
     {
       "titre": "La légende de Nessie",
       "date": "2022-04-07",
+      "noms": [
+        "Loch Ness"
+      ],
       "audio": "https://audio.ausha.co/y8vEOH8PNK3N.mp3?t=1651573658",
       "duree": 161
     },
@@ -43,12 +46,19 @@
     {
       "titre": "Le brownie de Clochfoldich Farm",
       "date": "2022-04-07",
+      "noms": [
+        "En Écosse",
+        "Clochfoldich Farm"
+      ],
       "audio": "https://audio.ausha.co/yvxmnu6eqrWJ.mp3?t=1651573659",
       "duree": 175
     },
     {
       "titre": "La légende du Loch enchanté",
       "date": "2022-04-07",
+      "noms": [
+        "Loch Katrine"
+      ],
       "audio": "https://audio.ausha.co/yEXNwfEE1E52.mp3?t=1651573690",
       "duree": 195
     },
@@ -60,5 +70,94 @@
     }
   ],
   "derniere_activite": "2022-04-07",
-  "frequence_jours": 0
+  "frequence_jours": 0,
+  "passages": [
+    {
+      "t": "La légende de Nessie",
+      "d": "2022-04-07",
+      "n": [
+        "Loch Ness"
+      ]
+    },
+    {
+      "t": "Le brownie de Clochfoldich Farm",
+      "d": "2022-04-07",
+      "n": [
+        "Clochfoldich Farm",
+        "En Écosse"
+      ]
+    },
+    {
+      "t": "La légende du Loch enchanté",
+      "d": "2022-04-07",
+      "n": [
+        "Loch Katrine"
+      ]
+    },
+    {
+      "t": "Le cavalier sans tête",
+      "d": "2022-04-07",
+      "n": [
+        "Aucun des Maclaines"
+      ]
+    },
+    {
+      "t": "Le siège du roi Arthur et les 17 cercueils",
+      "d": "2022-04-07",
+      "n": [
+        "Arthur’s Seat",
+        "Roi Arthur"
+      ]
+    },
+    {
+      "t": "La légende du dragon Master Stoorworm",
+      "d": "2022-04-07",
+      "n": [
+        "Master Stoorworm"
+      ]
+    },
+    {
+      "t": "Esprit d'Ecosse - Acte 2",
+      "d": "2021-10-29",
+      "n": [
+        "Machrie Moor",
+        "Glen Rosa"
+      ]
+    },
+    {
+      "t": "Esprit d'Ecosse - Acte 1",
+      "d": "2021-04-20",
+      "n": [
+        "Finnich Glen"
+      ]
+    },
+    {
+      "t": "Épisode 10 - Fairy Pools, une balade féerique",
+      "d": "2021-01-22",
+      "n": [
+        "Fairy Pools"
+      ]
+    },
+    {
+      "t": "Épisode 9 - Dans les méandres de Dunnottar Castle",
+      "d": "2021-01-15",
+      "n": [
+        "Dunnottar Castle"
+      ]
+    },
+    {
+      "t": "Épisode 4 - Finnich Glen, une visite chez le diable",
+      "d": "2020-12-17",
+      "n": [
+        "Finnich Glen"
+      ]
+    },
+    {
+      "t": "Épisode 2 - Arthur's Seat, le volcan assoupi",
+      "d": "2020-12-08",
+      "n": [
+        "Arthur's Seat"
+      ]
+    }
+  ]
 }

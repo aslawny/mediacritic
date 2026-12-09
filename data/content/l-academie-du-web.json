@@ -28,32 +28,51 @@
   "updatedAt": "2026-11-25",
   "episodes_recents": [
     {
+      "titre": "Transformez une simple photo en poisson 3D animé (Blender 5)",
+      "date": "2026-12-03",
+      "video": "t4qKmGzZXNw"
+    },
+    {
+      "titre": "DAVINCI RESOLVE FUSION : UNE EXPLICATION SIMPLE.",
+      "date": "2026-11-25",
+      "video": "Mj0LDgBHRNQ"
+    },
+    {
+      "titre": "Animer un poisson avec les contraintes Blender",
+      "date": "2026-11-25",
+      "video": "8k19844eObk"
+    },
+    {
       "titre": "BLENDER : LA CONTRAINTE DAMPED TRACK",
       "date": "2026-11-23",
+      "noms": [
+        "Piste Amortie",
+        "Damped Track"
+      ],
       "video": "f6epEMoGfm8"
     },
     {
       "titre": "BLENDER : ARMATURES, CONTRAINTES ET DRIVERS. CA CHANGE TOUT !",
       "date": "2026-11-09",
       "video": "coNlDN0BaCM"
-    },
-    {
-      "titre": "Créer un Agent IA GMAIL de A à Z avec Make (Tuto Complet)",
-      "date": "2026-11-05",
-      "video": "T1NLQfFnG3E"
-    },
-    {
-      "titre": "Le Guide Ultime des Vertex Groups dans Blender (Modifiers, Geo & Shader Nodes)",
-      "date": "2026-10-03",
-      "video": "w7rmvtsTke4"
-    },
-    {
-      "titre": "WordPress & Bricksforge : Créer un Webhook Météo avec Make.com",
-      "date": "2026-09-28",
-      "video": "rUA8mwoZakQ"
     }
   ],
   "videos": [
+    {
+      "titre": "Transformez une simple photo en poisson 3D animé (Blender 5)",
+      "date": "2026-12-03",
+      "video": "t4qKmGzZXNw"
+    },
+    {
+      "titre": "DAVINCI RESOLVE FUSION : UNE EXPLICATION SIMPLE.",
+      "date": "2026-11-25",
+      "video": "Mj0LDgBHRNQ"
+    },
+    {
+      "titre": "Animer un poisson avec les contraintes Blender",
+      "date": "2026-11-25",
+      "video": "8k19844eObk"
+    },
     {
       "titre": "BLENDER : LA CONTRAINTE DAMPED TRACK",
       "date": "2026-11-23",
@@ -113,23 +132,68 @@
       "titre": "Un bracelet coloré avec Blender - tuto. #tutorial #blender #b3d #geonodes #shading",
       "date": "2026-08-15",
       "video": "Mds1TD0Jnho"
-    },
-    {
-      "titre": "MODÉLISER UN BRACELET PROCÉDURAL DANS BLENDER 3D",
-      "date": "2026-08-14",
-      "video": "7L1fgB48axA"
-    },
-    {
-      "titre": "Crocobuilder : Le nouveau builder WordPress conçu nativement pour l'IA.",
-      "date": "2026-07-15",
-      "video": "cum5Jlx0_NA"
-    },
-    {
-      "titre": "VOXEL THEME WORDPRESS : utilisable en français et prêt pour la traduction ?",
-      "date": "2026-06-30",
-      "video": "nQdU6l6awy8"
     }
   ],
-  "derniere_activite": "2026-11-23",
-  "frequence_jours": 6
+  "derniere_activite": "2026-12-03",
+  "frequence_jours": 5,
+  "passages": [
+    {
+      "t": "BLENDER : LA CONTRAINTE DAMPED TRACK",
+      "d": "2026-11-23",
+      "n": [
+        "Piste Amortie",
+        "Damped Track"
+      ]
+    },
+    {
+      "t": "Créer un Agent IA GMAIL de A à Z avec Make (Tuto Complet)",
+      "d": "2026-11-05",
+      "n": [
+        "Google Gmail"
+      ]
+    },
+    {
+      "t": "Le Guide Ultime des Vertex Groups dans Blender (Modifiers, Geo & Shader Nodes)",
+      "d": "2026-10-03",
+      "n": [
+        "Vertex Groups",
+        "Geometry Nodes",
+        "Shader Nodes",
+        "Vertex Weight"
+      ]
+    },
+    {
+      "t": "WordPress & Bricksforge : Créer un Webhook Météo avec Make.com",
+      "d": "2026-09-28",
+      "n": [
+        "Bricks Builder"
+      ]
+    },
+    {
+      "t": "bricksforge 4 est enfin là !",
+      "d": "2026-09-22",
+      "n": [
+        "Bricks Builder",
+        "Tester Bricks Builder"
+      ]
+    },
+    {
+      "t": "comment creer des proxies dans blender a l aide des noeuds geometriques",
+      "d": "2026-09-21",
+      "n": [
+        "Low Res",
+        "High Res",
+        "Geometry Nodes",
+        "Rig Géométrique",
+        "Geometry Inputs"
+      ]
+    },
+    {
+      "t": "Crash Course API : Make.com + Star Wars ⚔️",
+      "d": "2026-09-13",
+      "n": [
+        "Star Wars"
+      ]
+    }
+  ]
 }

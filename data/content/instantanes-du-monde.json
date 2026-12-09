@@ -30,36 +30,614 @@
   "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
+      "titre": "Instantanés du monde à Petite Butte ( Île Rodrigues )",
+      "date": "2026-12-06",
+      "noms": [
+        "Nana Polimon",
+        "Petite Butte",
+        "Daniel Arachtingi",
+        "Anne Bonneau",
+        "Ho Anareo",
+        "Gizavo Mhlanga Mirando",
+        "Samai Lammi"
+      ],
+      "audio": "https://api.octopus.saooti.com/podcast/download/2241662.mp3?origin=rss",
+      "duree": 1200
+    },
+    {
+      "titre": "Instantanés du monde à Petite Butte ( Île Rodrigues )",
+      "date": "2026-12-06",
+      "noms": [
+        "Morne Brabant",
+        "Tristan Bréville",
+        "Denis Deygout",
+        "Corinne Valarino",
+        "Anne Bonneau",
+        "Hugues de Courson",
+        "Pierre Akedengue",
+        "Mansour Seck"
+      ],
+      "audio": "https://api.octopus.saooti.com/podcast/download/2241643.mp3?origin=rss",
+      "duree": 1200
+    },
+    {
+      "titre": "Instatanés du monde à Al Ruwayaah ( Emirats Arabes Unis )",
+      "date": "2026-11-29",
+      "noms": [
+        "Scheik Mohammed",
+        "Mohammed Bin Zaal",
+        "Anne Bonneau",
+        "Majid Bekkas",
+        "Kadda Cherif Hadria",
+        "Al Hadj"
+      ],
+      "audio": "https://api.octopus.saooti.com/podcast/download/1953793.mp3?origin=rss",
+      "duree": 1203
+    },
+    {
       "titre": "Instantanés du monde à Durban ( Afrique du Sud )",
       "date": "2026-11-21",
+      "noms": [
+        "Ruth Benghu",
+        "Julian Kruger",
+        "Anne Bonneau",
+        "Mahotella Queens",
+        "Ray Lema"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/1953834.mp3?origin=rss",
       "duree": 1211
     },
     {
       "titre": "Instantanés du monde à Moerai ( Archipel des Australes, Polynésie )",
       "date": "2026-11-15",
+      "noms": [
+        "Christian David",
+        "Gisèle Tavita",
+        "Daniel Arachtingi",
+        "Anne Bonneau",
+        "Ragdoll Riches",
+        "Tabbo Tu",
+        "Arthur Lyman",
+        "Aku Aku"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/2241548.mp3?origin=rss",
       "duree": 1200
-    },
-    {
-      "titre": "Instantanés du monde à Taukua ( Archipel des Marquises, Polynésie )",
-      "date": "2026-11-08",
-      "audio": "https://api.octopus.saooti.com/podcast/download/2241509.mp3?origin=rss",
-      "duree": 1200
-    },
-    {
-      "titre": "Instantanés du monde sur les terres Bishnoi ( Rajasthan, Inde )",
-      "date": "2026-11-01",
-      "audio": "https://api.octopus.saooti.com/podcast/download/2241264.mp3?origin=rss",
-      "duree": 1199
-    },
-    {
-      "titre": "Instantanés du monde à Guruvayoor ( Kerala, Inde )",
-      "date": "2026-10-25",
-      "audio": "https://api.octopus.saooti.com/podcast/download/2241221.mp3?origin=rss",
-      "duree": 1199
     }
   ],
-  "derniere_activite": "2026-11-21",
-  "frequence_jours": 7
+  "derniere_activite": "2026-12-06",
+  "frequence_jours": 7,
+  "passages": [
+    {
+      "t": "Instantanés du monde à Petite Butte ( Île Rodrigues )",
+      "d": "2026-12-06",
+      "n": [
+        "Petite Butte",
+        "Île Rodrigues",
+        "Nana Polimon",
+        "Daniel Arachtingi",
+        "Ho Anareo"
+      ]
+    },
+    {
+      "t": "Instantanés du monde à Petite Butte ( Île Rodrigues )",
+      "d": "2026-12-06",
+      "n": [
+        "Petite Butte",
+        "Île Rodrigues",
+        "Morne Brabant",
+        "Tristan Bréville",
+        "Denis Deygout"
+      ]
+    },
+    {
+      "t": "Instatanés du monde à Al Ruwayaah ( Emirats Arabes Unis )",
+      "d": "2026-11-29",
+      "n": [
+        "Al Ruwayaah",
+        "Emirats Arabes Unis",
+        "Scheik Mohammed",
+        "Mohammed Bin Zaal",
+        "Majid Bekkas"
+      ]
+    },
+    {
+      "t": "Instantanés du monde à Durban ( Afrique du Sud )",
+      "d": "2026-11-21",
+      "n": [
+        "Afrique du Sud",
+        "Ruth Benghu",
+        "Julian Kruger",
+        "Mahotella Queens",
+        "Ray Lema"
+      ]
+    },
+    {
+      "t": "Instantanés du monde à Moerai ( Archipel des Australes, Polynésie )",
+      "d": "2026-11-15",
+      "n": [
+        "Archipel des Australes",
+        "Christian David",
+        "Gisèle Tavita",
+        "Daniel Arachtingi",
+        "Ragdoll Riches"
+      ]
+    },
+    {
+      "t": "Instantanés du monde à Taukua ( Archipel des Marquises, Polynésie )",
+      "d": "2026-11-08",
+      "n": [
+        "Archipel des Marquises",
+        "Nuku Hiva",
+        "Debora Kimitete",
+        "Maryse Bonno",
+        "Denis Deygout"
+      ]
+    },
+    {
+      "t": "Instantanés du monde sur les terres Bishnoi ( Rajasthan, Inde )",
+      "d": "2026-11-01",
+      "n": [
+        "Khamu Ram",
+        "Khamu Ram Bishnoï",
+        "Cyriaque Sommier",
+        "Johnson Marigiri",
+        "Diane Koné"
+      ]
+    },
+    {
+      "t": "Instantanés du monde à Guruvayoor ( Kerala, Inde )",
+      "d": "2026-10-25",
+      "n": [
+        "Jean-Marie Chazeau",
+        "Pierre Martin",
+        "Johnson Marigiri",
+        "Denis Deygout",
+        "Pandit Tarun Bhattacharya"
+      ]
+    },
+    {
+      "t": "Instantanés du monde à Dhaneti ( Kutch, Gujarat, Inde )",
+      "d": "2026-10-18",
+      "n": [
+        "Corinne Valarino",
+        "Sarah Gomez",
+        "Gladys Say",
+        "Eléonore Abouez",
+        "Laïla Saïdi"
+      ]
+    },
+    {
+      "t": "Instantanés du monde dans les bois sacrés ( Chettinad, Tamil Nadu, Inde )",
+      "d": "2026-10-11",
+      "n": [
+        "Tamil Nadu",
+        "Swami Soubramanien",
+        "Daniel Arachtingi",
+        "Louis-Gérard Salcède",
+        "Johnson Marigiri"
+      ]
+    },
+    {
+      "t": "Instantanés du monde à Tuanshan ( Yunnan, Chine )",
+      "d": "2026-10-04",
+      "n": [
+        "Madame Petits Pieds",
+        "Madame Zhang",
+        "Gladys Say",
+        "Gérard Lemoal",
+        "Delphine Wangxiawou"
+      ]
+    },
+    {
+      "t": "Instantanés du monde à Norbulingka ( Himachal Pradesh, Inde )",
+      "d": "2026-09-27",
+      "n": [
+        "Himachal Pradesh",
+        "Soring Kanso",
+        "Tenzin Norbu",
+        "Kalsang Ladhon",
+        "Jean Marie Chazeau"
+      ]
+    },
+    {
+      "t": "Instantanés du monde à Moira ( Goa, Inde )",
+      "d": "2026-09-20",
+      "n": [
+        "Tanya Mendonsa",
+        "Etat de Goa",
+        "Fred Soundourayen",
+        "Olivier Canneval",
+        "Nicolas Palcossian"
+      ]
+    },
+    {
+      "t": "Instantanés du monde à Hurumzi ( Zanzibar )",
+      "d": "2026-09-13",
+      "n": [
+        "Abdul Sheriff",
+        "Pierre Martin",
+        "Yann Bureller",
+        "Julie Straboni",
+        "Tiziana Marone"
+      ]
+    },
+    {
+      "t": "Instantanés du monde à Pondichéry ( Inde )",
+      "d": "2026-09-06",
+      "n": [
+        "Baratha Nathyam",
+        "Inde du Sud",
+        "Olivier Canneval",
+        "Nicolas Poueith",
+        "Cécile Baquey"
+      ]
+    },
+    {
+      "t": "Instantanés du monde à Nariman Point ( Bombay, Inde )",
+      "d": "2026-08-30",
+      "n": [
+        "Nariman Point",
+        "Malini Agarwala",
+        "Shilpa Chavan",
+        "Pierre Martin",
+        "Corinne Valarino"
+      ]
+    },
+    {
+      "t": "Instantanés du monde, dans la vallée de mai ( Île de Praslin, archipel des Seychelles )",
+      "d": "2026-08-23",
+      "n": [
+        "Île de Praslin",
+        "Victorin Laboudallon",
+        "Daniel Arachtingi",
+        "Lindy Servina"
+      ]
+    },
+    {
+      "t": "Instantanés du monde à Saint-Gabriel ( Île Rodrigues )",
+      "d": "2026-08-16",
+      "n": [
+        "Île Rodrigues",
+        "Corinne Valarino",
+        "Meirav Ben David-Harel",
+        "Yaïr Harel",
+        "Nima Ben David"
+      ]
+    },
+    {
+      "t": "Instantanés du monde à Tamarin ( Île Maurice )",
+      "d": "2026-08-09",
+      "n": [
+        "Île Maurice",
+        "Francis Maurel"
+      ]
+    },
+    {
+      "t": "Instantanés du monde sur les rivages mahorais ( Mayotte )",
+      "d": "2026-08-02",
+      "n": [
+        "Virunga de Ray Lema"
+      ]
+    },
+    {
+      "t": "Instantanés du monde sur la côte de Konkan ( Inde )",
+      "d": "2026-07-26",
+      "n": [
+        "Sheila Chandra",
+        "No Blues"
+      ]
+    },
+    {
+      "t": "Instantanés du monde à Hatta ( Emirats Arabes Unis )",
+      "d": "2026-07-19",
+      "n": [
+        "Emirats Arabes Unis",
+        "Emirat de Dubai",
+        "Abdul Zaman",
+        "Dr Loulou Skidmore",
+        "Lobi Traore"
+      ]
+    },
+    {
+      "t": "Instantanés du monde à Kommetjie ( Afrique du Sud )",
+      "d": "2026-07-12",
+      "n": [
+        "Afrique du Sud",
+        "Gardien du Sud",
+        "Eric Bibb",
+        "Abdoulaye Diabate",
+        "Moussa Diawara"
+      ]
+    },
+    {
+      "t": "Instantanés du monde à Rurutu ( Archipel des Australes, Polynésie )",
+      "d": "2026-07-05",
+      "n": [
+        "Archipel des Australes",
+        "Mamie Paré",
+        "Gisèle Tavita",
+        "François Desbrosses",
+        "Martin Denny"
+      ]
+    },
+    {
+      "t": "Instantanés du monde dans les églises marquisiennes ( Archipels des Marquises, Polynésie )",
+      "d": "2026-06-28",
+      "n": [
+        "Archipels des Marquises",
+        "Père Emile",
+        "Monseigneur Guy Chevalier",
+        "Père Emile Buchin",
+        "Dominique Otto"
+      ]
+    },
+    {
+      "t": "Instantanés du monde chez les tribus de l'Inde ( Inde )",
+      "d": "2026-06-21",
+      "n": [
+        "C’est le Dr Robin Tribhuvan",
+        "Robin Tribhuvan",
+        "Dr Robin",
+        "Jean-Marie Chazeau",
+        "Johnson Marigiri"
+      ]
+    },
+    {
+      "t": "Instantanés du monde à Bujra ( Rajasthan, Inde )",
+      "d": "2026-06-14",
+      "n": [
+        "Dr Tribhuvan",
+        "Dr Robin Tribhuvan",
+        "Daniel Arachtingi",
+        "Timothy Mirthil",
+        "Thierry Belmont"
+      ]
+    },
+    {
+      "t": "Instantanés du monde à Sabarimala ( Kerala, Inde )",
+      "d": "2026-06-07",
+      "n": [
+        "Dieu Ayapa",
+        "Dr Sujatha",
+        "Christian Tortel",
+        "Leïa Santacroce",
+        "Gladys Say"
+      ]
+    },
+    {
+      "t": "Instantanés du monde à Nirona ( Kutch, Gujarat, Inde )",
+      "d": "2026-05-31",
+      "n": [
+        "Abdulgafoor Khatri",
+        "Jean-Marie Chazeau",
+        "Mélanie Klein",
+        "Viral Thakker",
+        "François Desbrosses"
+      ]
+    },
+    {
+      "t": "Instantanés du monde à Kothamangalam ( Chettinad, Tamil Nadu, Inde )",
+      "d": "2026-05-24",
+      "n": [
+        "Tamil Nadu",
+        "Deux Français",
+        "Silvia Talevi",
+        "Bernard Dragon",
+        "Michel Adment"
+      ]
+    },
+    {
+      "t": "Instantanés du monde à Dharamkot ( Dharamsala, Inde )",
+      "d": "2026-05-17",
+      "n": [
+        "Geshe Tashi Palded",
+        "Lobsang Gyaltsen",
+        "Kalsang Ladhon",
+        "Jean Marie Chazeau",
+        "Xavier Robert"
+      ]
+    },
+    {
+      "t": "Instantanés du monde chez Bao Gu ( Canton, Chine )",
+      "d": "2026-05-10",
+      "n": [
+        "Dr Kong",
+        "Denis Deygout",
+        "Juliette Quidet-Marty",
+        "Yungchen Lhamo",
+        "Om Mani Padme Hong"
+      ]
+    },
+    {
+      "t": "Instantanés du monde à Margao ( Goa, Inde )",
+      "d": "2026-05-03",
+      "n": [
+        "Nicolas Palcossian",
+        "Corinne Valarino",
+        "Célia Clery",
+        "Axelle Mésinèle",
+        "Laura Sautron"
+      ]
+    },
+    {
+      "t": "Instantanés du monde à Nadukuppam ( Tamil Nadu, Inde )",
+      "d": "2026-04-26",
+      "n": [
+        "Tamil Nadu",
+        "Alexis Ponin-Coulin",
+        "Alain Mardaye",
+        "Freddy Kader",
+        "Gilbert Mardaye"
+      ]
+    },
+    {
+      "t": "Instantanés du monde à Shangani ( Zanzibar )",
+      "d": "2026-04-19",
+      "n": [
+        "Grande Histoire",
+        "Tippu Tip",
+        "L’historien Salim Rachid",
+        "Diane Koné",
+        "Pierre Martin"
+      ]
+    },
+    {
+      "t": "Instantanés du monde à Chotaudepur ( Gujarat, Inde )",
+      "d": "2026-04-12",
+      "n": [
+        "Est de Gujarat",
+        "His Highness",
+        "Diane Koné",
+        "Yann Bureller",
+        "Corinne Valarino"
+      ]
+    },
+    {
+      "t": "Instantanés du monde à Bandra Station ( Bombay, Inde )",
+      "d": "2026-04-05",
+      "n": [
+        "Bandra Station",
+        "Pierre Martin",
+        "Gladys Say",
+        "Caroline Pelé",
+        "Eléonore Abou-ez"
+      ]
+    },
+    {
+      "t": "Instantanés du monde au Rocher ( Mahé, Archipel des Seychelles )",
+      "d": "2026-03-29",
+      "n": [
+        "Archipel des Seychelles",
+        "Seychellois George Camille",
+        "George Camille",
+        "Pierre Martin",
+        "Ensemble Paris Istambul Shangai"
+      ]
+    },
+    {
+      "t": "Instantanés du monde à Rose Belle ( Île Maurice )",
+      "d": "2026-03-22",
+      "n": [
+        "Rose Belle",
+        "Île Maurice",
+        "Goorooduth Chattoo",
+        "Etat du Bihâr",
+        "Diane Koné"
+      ]
+    },
+    {
+      "t": "Instantanés du monde à M'zouazia ( Mayotte )",
+      "d": "2026-03-15",
+      "n": [
+        "Grande Terre"
+      ]
+    },
+    {
+      "t": "Instantanés du monde à Bandrélé ( Mayotte )",
+      "d": "2026-03-08",
+      "n": [
+        "Grande Terre",
+        "Mariama Soihili",
+        "Youssou N’dour",
+        "Zein Labdin",
+        "Soliman Gamil"
+      ]
+    },
+    {
+      "t": "Instantanés du monde à Dubaï ( Emirats Arabes Unis )",
+      "d": "2026-03-01",
+      "n": [
+        "Emirats Arabes Unis",
+        "Ibrahim Al Zubi"
+      ]
+    },
+    {
+      "t": "Instantanés du monde au Cap ( Afrique du Sud )",
+      "d": "2026-02-22",
+      "n": [
+        "Afrique du Sud",
+        "Laurence Estève",
+        "Zip Zap",
+        "Zip Zap Circus",
+        "Yann Bureller"
+      ]
+    },
+    {
+      "t": "Instantanés du monde à Vitaria ( Archipel des Australes, Polynésie )",
+      "d": "2026-02-14",
+      "n": [
+        "Archipel des Australes",
+        "Gisèle Tavita",
+        "Patia Vahiné",
+        "Tiphaine Vittet",
+        "Omar Faruk Tekbilek"
+      ]
+    },
+    {
+      "t": "Instantanés du monde sur le Tohua Kamuihei ( Archipel des Marquises, Polynésie )",
+      "d": "2026-02-07",
+      "n": [
+        "Tohua Kamuihei",
+        "Archipel des Marquises",
+        "Suivez Alphonse",
+        "Alphonse Tioka Puhetini",
+        "Tiphaine Vittet"
+      ]
+    },
+    {
+      "t": "Instantanés du monde à Ganeshpura ( Gujarat, Inde )",
+      "d": "2026-02-01",
+      "n": [
+        "Asger Shaperwala",
+        "Aden de Sidhpur",
+        "Tessa Grauman",
+        "Nicolas Palcossian",
+        "Johnson Marigiri"
+      ]
+    },
+    {
+      "t": "Instantanés du monde à Jajiwal ( Rajasthan, Inde )",
+      "d": "2026-01-25",
+      "n": [
+        "Swami Vishuda Nand",
+        "Khamu Ram Bishnoï",
+        "Olivier Canneval",
+        "Martin Baumer",
+        "Thierry Belmont"
+      ]
+    },
+    {
+      "t": "Instantanés du monde à Thekkady ( Kerala, Inde )",
+      "d": "2026-01-18",
+      "n": [
+        "Kiran Vyas",
+        "Siby Varghese",
+        "Thierry Belmont",
+        "Johnson Marigiri",
+        "Daniel Arachtingi"
+      ]
+    },
+    {
+      "t": "Instantanés du monde à Zura ( Kutch, Gujarat, Inde )",
+      "d": "2026-01-11",
+      "n": [
+        "Hadji Ali Maman Souleiman",
+        "Hadji Ali Maman",
+        "Fatima Bahan",
+        "Alain Rosalie",
+        "Martin Baumer"
+      ]
+    },
+    {
+      "t": "Instantanés du monde à Aranthangi ( Chettinad, Tamil Nadu, Inde )",
+      "d": "2026-01-04",
+      "n": [
+        "Tamil Nadu",
+        "Koudrai du Chettinad",
+        "Maya Krishnan",
+        "Alexandre le Quéré",
+        "Alain Rosalie"
+      ]
+    }
+  ]
 }

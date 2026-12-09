@@ -29,6 +29,9 @@
     {
       "titre": "Épisode 8 - Ma Plus Grande Erreur (et La Leçon Que J'en Ai Tirée)",
       "date": "2020-02-24",
+      "noms": [
+        "Groupe Facebook"
+      ],
       "audio": "https://feeds.soundcloud.com/stream/765270748-margaux-lifestyle-episode-8-ma-plus-grande-erreur-et-la-lecon-que-jen-ai-tiree.mp3",
       "duree": 1502
     },
@@ -47,6 +50,9 @@
     {
       "titre": "Épisode 5 - Je cultive un état d'esprit positif",
       "date": "2020-02-03",
+      "noms": [
+        "Margaux Lifestyle"
+      ],
       "audio": "https://feeds.soundcloud.com/stream/754378534-margaux-lifestyle-e-pisode-5-je-cultive-un-e-tat.m4a",
       "duree": 1458
     },
@@ -58,5 +64,39 @@
     }
   ],
   "derniere_activite": "2020-02-24",
-  "frequence_jours": 7
+  "frequence_jours": 7,
+  "passages": [
+    {
+      "t": "Épisode 8 - Ma Plus Grande Erreur (et La Leçon Que J'en Ai Tirée)",
+      "d": "2020-02-24",
+      "n": [
+        "Grande Erreur",
+        "J'en Ai Tire",
+        "Groupe Facebook"
+      ]
+    },
+    {
+      "t": "Épisode 7 - Mes 5 Dernières Lectures Business Et Développement Personnel",
+      "d": "2020-02-17",
+      "n": [
+        "Lectures Business Et De"
+      ]
+    },
+    {
+      "t": "Épisode 4 - Surtout Ne Lâche Rien ! Tu Finiras Par Y Arriver !",
+      "d": "2020-01-27",
+      "n": [
+        "Surtout Ne La",
+        "Finiras Par"
+      ]
+    },
+    {
+      "t": "Épisode 2 - Comment Marie Kondo A Changé Ma Vie (et Va Changer La Tienne !)",
+      "d": "2020-01-15",
+      "n": [
+        "Marie Kondo",
+        "Va Changer La Tienne"
+      ]
+    }
+  ]
 }

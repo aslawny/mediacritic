@@ -30,36 +30,547 @@
   "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
+      "titre": "Salers and the Cantal: Volcanoes, Farm Stays and Real Salers Cheese",
+      "date": "2026-12-06",
+      "noms": [
+        "Elyse Rivin",
+        "Annie Sargent",
+        "Puy Mary",
+        "Cantal Support",
+        "Trip Report Cantal Volcanoes",
+        "August Holiday Surprise Staying",
+        "Salers Farm Stay Experience",
+        "Visit Where"
+      ],
+      "audio": "https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/traffic.libsyn.com/secure/joinusinfrance/627_Salers_and_the_Cantal_with_Elyse.mp3?dest-id=177531",
+      "duree": 3919
+    },
+    {
+      "titre": "Chasing Lavender in Provence: A Photographer's Two-Week Group Trip",
+      "date": "2026-11-29",
+      "noms": [
+        "Denise Decloux",
+        "Annie Sargent",
+        "Verdon Gorge",
+        "Join Us"
+      ],
+      "audio": "https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/traffic.libsyn.com/secure/joinusinfrance/626_Chasing_Lavender_in_Provence__A_Photographers_Two-Week_Trip_Report_with_Denise_Decloux_Nov_29.mp3?dest-id=177531",
+      "duree": 3432
+    },
+    {
       "titre": "François I: The King Who Brought the Renaissance to France",
       "date": "2026-11-22",
+      "noms": [
+        "Mona Lisa",
+        "Annie Sargent",
+        "Elyse Rivin",
+        "Leonardo da Vinci",
+        "Join Us"
+      ],
       "audio": "https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/traffic.libsyn.com/secure/joinusinfrance/625_Franois_1er_and_the_Renaissance_with_Elyse.mp3?dest-id=177531",
       "duree": 3714
     },
     {
       "titre": "East Paris Walk: Ménilmontant, Belleville and the Buttes-Chaumont",
       "date": "2026-11-15",
+      "noms": [
+        "Père Lachaise",
+        "Annie Sargent",
+        "Yann Darmon",
+        "Louis Vuitton",
+        "Gare du Nord"
+      ],
       "audio": "https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/traffic.libsyn.com/secure/joinusinfrance/624_Belleville_Mnilmontant_etc_with_Yann_Darmon.mp3?dest-id=177531",
       "duree": 3117
     },
     {
       "titre": "Visiting Verdun and the WWI Battlefields of Eastern France",
       "date": "2026-11-08",
+      "noms": [
+        "Annie Sargent",
+        "Elyse Rivin",
+        "World War",
+        "Meuse-Argonne American Cemetery",
+        "Douaumont Ossuary",
+        "Verdun Memorial",
+        "Gueules Cassées",
+        "Join Us"
+      ],
       "audio": "https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/traffic.libsyn.com/secure/joinusinfrance/623_WW1_Sites_in_the_Grand_Est_with_Elyse.mp3?dest-id=177531",
       "duree": 3161
-    },
-    {
-      "titre": "How to Handle Protests in France: Lessons From October 17",
-      "date": "2026-11-01",
-      "audio": "https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/traffic.libsyn.com/secure/joinusinfrance/622_Is_It_Safe_to_Travel_to_France_During_Protests.mp3?dest-id=177531",
-      "duree": 4019
-    },
-    {
-      "titre": "Northeast France Itinerary: Lille, Metz, Nancy and Alsace, Episode 621",
-      "date": "2026-10-25",
-      "audio": "https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/traffic.libsyn.com/secure/joinusinfrance/621_Northwest_of_France_with_Jennifer_Hanniman.mp3?dest-id=177531",
-      "duree": 3550
     }
   ],
-  "derniere_activite": "2026-11-22",
-  "frequence_jours": 7
+  "derniere_activite": "2026-12-06",
+  "frequence_jours": 7,
+  "passages": [
+    {
+      "t": "Salers and the Cantal: Volcanoes, Farm Stays and Real Salers Cheese",
+      "d": "2026-12-06",
+      "n": [
+        "Farm Stays",
+        "Real Salers Cheese",
+        "Puy Mary",
+        "Cantal Support",
+        "Trip Report Cantal Volcanoes"
+      ]
+    },
+    {
+      "t": "Chasing Lavender in Provence: A Photographer's Two-Week Group Trip",
+      "d": "2026-11-29",
+      "n": [
+        "Chasing Lavender",
+        "Photographer's Two-Week Group Trip",
+        "Denise Decloux",
+        "Verdon Gorge",
+        "Join Us"
+      ]
+    },
+    {
+      "t": "François I: The King Who Brought the Renaissance to France",
+      "d": "2026-11-22",
+      "n": [
+        "King Who Brought",
+        "Mona Lisa",
+        "Leonardo da Vinci",
+        "Join Us"
+      ]
+    },
+    {
+      "t": "East Paris Walk: Ménilmontant, Belleville and the Buttes-Chaumont",
+      "d": "2026-11-15",
+      "n": [
+        "East Paris Walk",
+        "Père Lachaise",
+        "Yann Darmon",
+        "Louis Vuitton",
+        "Gare du Nord"
+      ]
+    },
+    {
+      "t": "Visiting Verdun and the WWI Battlefields of Eastern France",
+      "d": "2026-11-08",
+      "n": [
+        "Visiting Verdun",
+        "Eastern France",
+        "World War",
+        "Meuse-Argonne American Cemetery",
+        "Douaumont Ossuary"
+      ]
+    },
+    {
+      "t": "How to Handle Protests in France: Lessons From October 17",
+      "d": "2026-11-01",
+      "n": [
+        "Handle Protests",
+        "Lessons From October",
+        "Patricia Howard",
+        "Tom Blank",
+        "Lachlan Cook"
+      ]
+    },
+    {
+      "t": "Northeast France Itinerary: Lille, Metz, Nancy and Alsace, Episode 621",
+      "d": "2026-10-25",
+      "n": [
+        "Northeast France Itinerary",
+        "Jennifer Hanniman",
+        "Vimy Ridge",
+        "Menin Gate",
+        "New Year's Eve"
+      ]
+    },
+    {
+      "t": "Gustave Courbet: The Rebel Painter from Ornans, Episode 620",
+      "d": "2026-10-18",
+      "n": [
+        "Gustave Courbet",
+        "Rebel Painter",
+        "Meet Gustave Courbet",
+        "Paris Commune",
+        "Courbet Museum"
+      ]
+    },
+    {
+      "t": "Marseille Travel Guide: What Locals Want You to Know",
+      "d": "2026-10-11",
+      "n": [
+        "Marseille Travel Guide",
+        "Locals Want You",
+        "Emilie Bonnel",
+        "Marseille Tourist Office",
+        "Alexis Steinman"
+      ]
+    },
+    {
+      "t": "Baccarat Crystal: Visiting the Town and Museum in the Grand Est",
+      "d": "2026-10-04",
+      "n": [
+        "Baccarat Crystal"
+      ]
+    },
+    {
+      "t": "Brittany Coastal Camping Guide: GR34 from Saint-Brieuc to Saint-Malo, Episode 617",
+      "d": "2026-09-27",
+      "n": [
+        "Brittany Coastal Camping Guide",
+        "Jennifer Gruenke",
+        "Welcome Back Jennifer Why",
+        "Hike Brittany",
+        "Timing Around Heatwaves Route"
+      ]
+    },
+    {
+      "t": "Women in the Panthéon episode: Geneviève de Gaulle-Anthonioz and Germaine Tillion, Episode 616",
+      "d": "2026-09-20",
+      "n": [
+        "Geneviève de Gaulle-Anthonioz",
+        "Germaine Tillion",
+        "French Resistance",
+        "Algerian War",
+        "Join Us"
+      ]
+    },
+    {
+      "t": "Loire Valley Chateaux (Plus a Month of French Lessons in Tours), Episode 615",
+      "d": "2026-09-13",
+      "n": [
+        "Loire Valley Chateaux",
+        "French Lessons",
+        "Rowena Sjovall",
+        "Loire Valley"
+      ]
+    },
+    {
+      "t": "Jean-François de Galaup, Comte de Lapérouse: France's Greatest Explorer You've Never Heard Of",
+      "d": "2026-09-06",
+      "n": [
+        "Jean-François de Galaup",
+        "Comte de Lapérouse",
+        "France's Greatest Explorer You've",
+        "Captain Cook",
+        "Solomon Islands"
+      ]
+    },
+    {
+      "t": "Learning French Later in Life: A Couple's Avignon Immersion",
+      "d": "2026-08-30",
+      "n": [
+        "Learning French Later",
+        "Couple's Avignon Immersion",
+        "Marty Deniston",
+        "Join Us",
+        "Meet Nan"
+      ]
+    },
+    {
+      "t": "Louis Braille: The Blind French Teen Who Changed Reading Forever",
+      "d": "2026-08-23",
+      "n": [
+        "Louis Braille",
+        "Blind French Teen",
+        "Changed Reading Forever",
+        "Join Us"
+      ]
+    },
+    {
+      "t": "Lyon Travel Guide: Secret Passageways and Food Specialties",
+      "d": "2026-08-16",
+      "n": [
+        "Lyon Travel Guide",
+        "Secret Passageways",
+        "Food Specialties",
+        "Mikayla Sibner",
+        "Fourvière Basilica"
+      ]
+    },
+    {
+      "t": "Camille Claudel: Betrayed by Family, Locked Away for 30 Years",
+      "d": "2026-08-09",
+      "n": [
+        "Camille Claudel",
+        "Locked Away",
+        "Auguste Rodin",
+        "Camille Claudel's",
+        "Join Us"
+      ]
+    },
+    {
+      "t": "How We Moved to Paris: Visa, Housing, and Healthcare",
+      "d": "2026-08-02",
+      "n": [
+        "We Moved",
+        "Sacha Cohen",
+        "Meet Sacha Cohen Why",
+        "Move In Winter Scouting",
+        "France First Choosing Paris"
+      ]
+    },
+    {
+      "t": "Catherine and Marie De Medici: Queen Mothers and Kingmakers",
+      "d": "2026-07-26",
+      "n": [
+        "Marie De Medici",
+        "Queen Mothers",
+        "Two Italian",
+        "Introduction Today",
+        "Marie De Medici Support"
+      ]
+    },
+    {
+      "t": "An Art Retreat in a Medieval Burgundy Village, Episode 607",
+      "d": "2026-07-19",
+      "n": [
+        "Art Retreat",
+        "Medieval Burgundy Village",
+        "Julie Lynch",
+        "Join Us",
+        "France Video"
+      ]
+    },
+    {
+      "t": "Eugène Delacroix: The Painter Critics Loved to Hate, Episode 606",
+      "d": "2026-07-12",
+      "n": [
+        "Eugène Delacroix",
+        "Painter Critics Loved",
+        "Liberty Leading",
+        "Join Us",
+        "Brief Biography"
+      ]
+    },
+    {
+      "t": "Five Weeks Solo in Paris: 20 Museums and Hidden Gems, Episode 605",
+      "d": "2026-07-05",
+      "n": [
+        "Five Weeks Solo",
+        "Hidden Gems",
+        "Larry Rosenblum",
+        "French Senate",
+        "Heritage Days"
+      ]
+    },
+    {
+      "t": "Alexandre Dumas: Adventure, Scandal, and 100,000 Pages",
+      "d": "2026-06-28",
+      "n": [
+        "Alexandre Dumas",
+        "Alexandre Dumas Père",
+        "Meet Dumas",
+        "Larger Than Life Figure",
+        "His Father"
+      ]
+    },
+    {
+      "t": "Puy du Fou, Arles Bullfighting, and Getting Pickpocketed in Paris",
+      "d": "2026-06-21",
+      "n": [
+        "Puy du Fou",
+        "Arles Bullfighting",
+        "Getting Pickpocketed",
+        "Paris Support",
+        "Welcome Cas"
+      ]
+    },
+    {
+      "t": "Vichy's Story and the Best of the Allier Department",
+      "d": "2026-06-14",
+      "n": [
+        "Vichy's Story",
+        "Allier Department",
+        "Art Deco",
+        "World War",
+        "Join Us"
+      ]
+    },
+    {
+      "t": "What Your Paris Photos Are Missing (And How to Fix It)",
+      "d": "2026-06-07",
+      "n": [
+        "Paris Photos",
+        "And How",
+        "Bob Soltys",
+        "Gare du Nord"
+      ]
+    },
+    {
+      "t": "Who Was Coco Chanel Really? Her Life Story, Unvarnished",
+      "d": "2026-05-31",
+      "n": [
+        "Was Coco Chanel",
+        "Her Life Story",
+        "Join Us",
+        "Coco Chanel",
+        "Born Gabrielle Chanel"
+      ]
+    },
+    {
+      "t": "Getting a French Mortgage as Americans and Buying an Apartment in Nice Sight Unseen",
+      "d": "2026-05-24",
+      "n": [
+        "French Mortgage",
+        "Nice Sight Unseen",
+        "Annie Ksadzhikyan",
+        "Americans Magazine",
+        "Meet Antoine"
+      ]
+    },
+    {
+      "t": "Joan of Arc: The Real Woman Behind 20,000 Statues",
+      "d": "2026-05-17",
+      "n": [
+        "Real Woman Behind",
+        "Toulouse Guided Walks",
+        "Paris Airbnb",
+        "Intro Today",
+        "Arc Statues"
+      ]
+    },
+    {
+      "t": "Road Tripping in Northern France: From Flander's Fields to Agincourt",
+      "d": "2026-05-10",
+      "n": [
+        "Road Tripping",
+        "Northern France",
+        "From Flander's Fields",
+        "Craig Anderson",
+        "Amiens Cathedral"
+      ]
+    },
+    {
+      "t": "Viollet-le-Duc: The Self-Taught Architect Who Shaped France's Medieval Landmarks",
+      "d": "2026-05-03",
+      "n": [
+        "Self-Taught Architect Who",
+        "Shaped France's Medieval Landmarks",
+        "Eugène Emmanuel Viollet-le-Duc",
+        "Paris Catacombs",
+        "Meet Viollet-le-Duc Fame"
+      ]
+    },
+    {
+      "t": "23 Nights in Southern France Without a Car",
+      "d": "2026-04-26",
+      "n": [
+        "Southern France Without",
+        "Sally Schokman",
+        "Car Today",
+        "Meet Annie",
+        "Sally Trip Timing"
+      ]
+    },
+    {
+      "t": "Home Exchange Experience: The Good, the Bad, and the Moldy",
+      "d": "2026-04-19",
+      "n": [
+        "Home Exchange Experience",
+        "Melanie Dixon",
+        "Bad Home Exchange Experience",
+        "Home Exchange Reality Check",
+        "Annie's Paris Stays When"
+      ]
+    },
+    {
+      "t": "France's Most Stunning Destinations: What's Worth the Hype (and What Isn't)",
+      "d": "2026-04-12",
+      "n": [
+        "France's Most Stunning Destinations",
+        "What's Worth",
+        "Join Us",
+        "Wow France What Makes",
+        "Wow Ugly France Reality"
+      ]
+    },
+    {
+      "t": "First Trip to France? Here's What You Really Need to Know from 50 Years of Visits",
+      "d": "2026-04-05",
+      "n": [
+        "First Trip",
+        "Here's What You Really",
+        "Michael Armstrong",
+        "Canal du Midi"
+      ]
+    },
+    {
+      "t": "Buying a Home in France: Lessons from a Real-Life House Hunt in the South of France",
+      "d": "2026-03-29",
+      "n": [
+        "Real-Life House Hunt",
+        "Join Us",
+        "Juliana Linssen",
+        "France Trave"
+      ]
+    },
+    {
+      "t": "What People Get Wrong About French Food",
+      "d": "2026-03-22",
+      "n": [
+        "People Get Wrong",
+        "About French Food",
+        "Join Us"
+      ]
+    },
+    {
+      "t": "The Guédelon Project: A Modern Take on Medieval Construction",
+      "d": "2026-03-08",
+      "n": [
+        "Guédelon Project",
+        "Modern Take",
+        "Medieval Construction",
+        "Michel Guyot"
+      ]
+    },
+    {
+      "t": "Taste of Gascony: Life, Food, and Tours in France's Hidden Gers Region",
+      "d": "2026-03-01",
+      "n": [
+        "France's Hidden Gers Region",
+        "Jenine Lurie",
+        "New Yorker"
+      ]
+    },
+    {
+      "t": "The Insider's Guide to Fractional Ownership in Paris: Is It Right for You?",
+      "d": "2026-02-22",
+      "n": [
+        "Insider's Guide",
+        "Fractional Ownership",
+        "It Right",
+        "Marie Tartar",
+        "For Marie"
+      ]
+    },
+    {
+      "t": "From Cajun Country to the French Riviera: Louisiana Meets France",
+      "d": "2026-02-15",
+      "n": [
+        "From Cajun Country",
+        "French Riviera",
+        "Louisiana Meets France",
+        "Renee Poche",
+        "Dixie Poche"
+      ]
+    },
+    {
+      "t": "Louise Michel: The Fearless Revolutionary of the Paris Commune",
+      "d": "2026-02-08",
+      "n": [
+        "Louise Michel",
+        "Fearless Revolutionary",
+        "Paris Commune",
+        "Join Us",
+        "Host Annie Sargent"
+      ]
+    },
+    {
+      "t": "One Day in Paris: How to See the Best of the City in 24 Hours, Episode 583",
+      "d": "2026-02-01",
+      "n": [
+        "One Day",
+        "Join Us",
+        "Luxembourg Gardens",
+        "Saint-Sulpice Church",
+        "Eiffel Tower"
+      ]
+    }
+  ]
 }

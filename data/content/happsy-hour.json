@@ -31,22 +31,76 @@
     {
       "titre": "Episode 2 – Epuisement des DRH : bientôt le bout du tunnel ?",
       "date": "2026-06-22",
+      "noms": [
+        "Albert Camus",
+        "Happsy Hour",
+        "Adrien Chignard"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/2580392.mp3?origin=rss&slug=itunes.apple.com",
       "duree": 2108
     },
     {
       "titre": "Episode 1 - Vouloir être heureux, est-ce bien sérieux ?",
       "date": "2026-03-20",
+      "noms": [
+        "Happsy Hour",
+        "Fabienne Broucaret",
+        "Courrier Cadres",
+        "Happy Job",
+        "Adrien Chignard",
+        "Jacques Prévert"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/2395922.mp3?origin=rss&slug=itunes.apple.com",
       "duree": 2030
     },
     {
       "titre": "Episode 0 - Présentation",
       "date": "2026-03-12",
+      "noms": [
+        "Happsy Hour",
+        "Adrien Chignard",
+        "Fabienne Broucaret",
+        "Courrier Cadres",
+        "Happy Job"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/2383924.mp3?origin=rss&slug=itunes.apple.com",
       "duree": 47
     }
   ],
   "derniere_activite": "2026-06-22",
-  "frequence_jours": 93
+  "frequence_jours": 93,
+  "passages": [
+    {
+      "t": "Episode 2 – Epuisement des DRH : bientôt le bout du tunnel ?",
+      "d": "2026-06-22",
+      "n": [
+        "Albert Camus",
+        "Happsy Hour",
+        "Adrien Chignard"
+      ]
+    },
+    {
+      "t": "Episode 1 - Vouloir être heureux, est-ce bien sérieux ?",
+      "d": "2026-03-20",
+      "n": [
+        "Happsy Hour",
+        "Fabienne Broucaret",
+        "Courrier Cadres",
+        "Happy Job",
+        "Adrien Chignard",
+        "Jacques Prévert"
+      ]
+    },
+    {
+      "t": "Episode 0 - Présentation",
+      "d": "2026-03-12",
+      "n": [
+        "Happsy Hour",
+        "Adrien Chignard",
+        "Fabienne Broucaret",
+        "Courrier Cadres",
+        "Happy Job"
+      ]
+    }
+  ]
 }

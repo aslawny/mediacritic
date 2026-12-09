@@ -30,18 +30,33 @@
     {
       "titre": "The Divine Comedy et la France #5 - Neil, Serge et Édith",
       "date": "2022-09-08",
+      "noms": [
+        "Serge Gainsbourg",
+        "Édith Piaf"
+      ],
       "audio": "https://traffic.megaphone.fm/PPH6476603388.mp3?updated=1661436125",
       "duree": 643
     },
     {
       "titre": "The Divine Comedy et la France #4 - Une dame d'un certain âge",
       "date": "2022-09-08",
+      "noms": [
+        "Neil Hannon",
+        "Serge Gainsbourg",
+        "Certain Age",
+        "Jane Birkin",
+        "Michel Legrand"
+      ],
       "audio": "https://traffic.megaphone.fm/PPH9887641853.mp3?updated=1661436023",
       "duree": 701
     },
     {
       "titre": "The Divine Comedy et la France #3 - Un homme d'un autre siècle",
       "date": "2022-09-07",
+      "noms": [
+        "Divine Comedy",
+        "Maurice Ravel"
+      ],
       "audio": "https://traffic.megaphone.fm/PPH8131551192.mp3?updated=1661435703",
       "duree": 527
     },
@@ -54,10 +69,50 @@
     {
       "titre": "The Divine Comedy et la France #1 - Promenade à Paris",
       "date": "2022-08-30",
+      "noms": [
+        "Neil Hannon",
+        "Nouvelle Vague"
+      ],
       "audio": "https://traffic.megaphone.fm/PPH4525635974.mp3?updated=1661434851",
       "duree": 663
     }
   ],
   "derniere_activite": "2022-09-08",
-  "frequence_jours": 1
+  "frequence_jours": 1,
+  "passages": [
+    {
+      "t": "The Divine Comedy et la France #5 - Neil, Serge et Édith",
+      "d": "2022-09-08",
+      "n": [
+        "Serge Gainsbourg",
+        "Édith Piaf"
+      ]
+    },
+    {
+      "t": "The Divine Comedy et la France #4 - Une dame d'un certain âge",
+      "d": "2022-09-08",
+      "n": [
+        "Neil Hannon",
+        "Serge Gainsbourg",
+        "Certain Age",
+        "Jane Birkin",
+        "Michel Legrand"
+      ]
+    },
+    {
+      "t": "The Divine Comedy et la France #3 - Un homme d'un autre siècle",
+      "d": "2022-09-07",
+      "n": [
+        "Maurice Ravel"
+      ]
+    },
+    {
+      "t": "The Divine Comedy et la France #1 - Promenade à Paris",
+      "d": "2022-08-30",
+      "n": [
+        "Neil Hannon",
+        "Nouvelle Vague"
+      ]
+    }
+  ]
 }

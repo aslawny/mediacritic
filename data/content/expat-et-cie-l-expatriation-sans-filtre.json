@@ -77,25 +77,29 @@
   "derniere_activite": "2025-12-31",
   "frequence_jours": 14,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-08",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mosthelpful",
+    "releve": "2026-12-09",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "Maya6778",
+        "titre": "Alice Canada",
+        "texte": "C’est vraiment dommage de s’expatrier au Canada dans un pays aussi riche et de rester en contact qu’avec des Français sur place ça je comprendrai jamais et en plus mettre en avant que c’est parce qu’on a la même culture.…"
+      },
+      {
+        "note": 5,
+        "auteur": "AnneSo de Je fais de mon Mieux",
+        "titre": "Le podcast qui te donne envie de partir !",
+        "texte": "Merci Clothilde pour ces témoignages authentiques ! J'adore découvrir un peu de l'histoire de la personne, une autre vision du pays en dehors de ce qu'on nous montre à la télé. La vie est plus intéressante en nuances …"
+      },
+      {
+        "note": 5,
+        "auteur": "Roselivres",
+        "titre": "Un podcast qui fait voyager !",
+        "texte": "J’adore ce podcast. Clothilde est une super intervieweuse qui sait mettre en avant ses invité.e.s, qu’elle choisit d’ailleurs toujours avec soin ! On sent qu’elle est passionnée et en écoutant son podcast on ne peut que voyager ! Passionnant. Merci pour ce travail de pro !"
+      }
     ]
   },
   "passages": [

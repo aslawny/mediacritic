@@ -28,6 +28,12 @@
   "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
+      "titre": "Ma cafetière de rêve",
+      "date": "2026-11-30",
+      "audio": "https://audio.ausha.co/Bq89qspkvXkW.mp3?t=1796033686",
+      "duree": 950
+    },
+    {
       "titre": "Data center, quel avenir ?",
       "date": "2026-11-24",
       "audio": "https://audio.ausha.co/B1kPRi17MJM7.mp3?t=1795543731",
@@ -50,14 +56,31 @@
       "date": "2026-10-26",
       "audio": "https://audio.ausha.co/B1kPRirDjR5z.mp3?t=1793037675",
       "duree": 1239
-    },
-    {
-      "titre": "Et si on parlait de fibre ! Avec Charles",
-      "date": "2026-10-20",
-      "audio": "https://audio.ausha.co/B6D0mun4MpEv.mp3?t=1792479283",
-      "duree": 1568
     }
   ],
-  "derniere_activite": "2026-11-24",
-  "frequence_jours": 8
+  "derniere_activite": "2026-11-30",
+  "frequence_jours": 6,
+  "passages": [
+    {
+      "t": "Vignette Tech avec Franck",
+      "d": "2026-11-06",
+      "n": [
+        "Vignette Tech"
+      ]
+    },
+    {
+      "t": "France et Data Center",
+      "d": "2026-04-03",
+      "n": [
+        "Data Center"
+      ]
+    },
+    {
+      "t": "A propos des Frigos de Paris",
+      "d": "2026-03-08",
+      "n": [
+        "Frigos de Paris"
+      ]
+    }
+  ]
 }

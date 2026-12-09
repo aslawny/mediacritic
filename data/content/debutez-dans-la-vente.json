@@ -79,25 +79,29 @@
   "derniere_activite": "2022-12-19",
   "frequence_jours": 13,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-08",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mosthelpful",
+    "releve": "2026-12-09",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "CharlyDP",
+        "titre": "Contenu très pertinent et enrichissant",
+        "texte": "Moi qui débute dans le closing, j’étais à la recherche d’un contenu pour en apprendre davantage sur la vente et je suis tombé sur ce podcast. Le contenu est très pertinent, les intervenants sont hyper intéressants et les sujets sont très bien traités. Merci pour ce partage !"
+      },
+      {
+        "note": 5,
+        "auteur": "Fmarien",
+        "titre": "CEO DisaGo Consulting",
+        "texte": "J'adore, c'est fluide, pragmatique et les conseils sont exprimés de manière sincère. Bravo Valère et Igor pour cette magnifique interview!"
+      },
+      {
+        "note": 5,
+        "auteur": "fanou__",
+        "titre": "pragmatique",
+        "texte": "Excellent podcast avec un contenu pragmatique et riche en astuces qui s’adresse à ceux qui débutent mais pas seulement..."
+      }
     ]
   },
   "passages": [

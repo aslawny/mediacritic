@@ -28,36 +28,513 @@
   "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
+      "titre": "Série : Bérénice Bejo incarne la pionnière oubliée Alice Guy dans une nouvelle série en six épisodes sur HBO M",
+      "date": "2026-12-04",
+      "noms": [
+        "Alice Guy",
+        "Bérénice Bejo"
+      ],
+      "audio": "https://podcasts.nrjaudio.fm/podcasts/fr/1/2180/d6b8a699-01c3-485f-9316-fc95386ad072.mp3?awCollectionId=2180&awEpisodeId=1391830",
+      "duree": 99
+    },
+    {
+      "titre": "Hunter Schafer et Michelle Yeoh plongent dans l'univers futuriste de Blade Runner 2099 sur Prime Video",
+      "date": "2026-11-27",
+      "noms": [
+        "Blade Runner"
+      ],
+      "audio": "https://podcasts.nrjaudio.fm/podcasts/fr/1/2180/b6a0a69e-b669-42da-8526-aaf0a3b83c46.mp3?awCollectionId=2180&awEpisodeId=1387630",
+      "duree": 109
+    },
+    {
       "titre": "Yellowjackets saison 4 et Percy Jackson saison 3 : les deux séries à ne pas manquer ce vendredi.",
       "date": "2026-11-20",
+      "noms": [
+        "Série News",
+        "Percy Jackson",
+        "Sort du Titan",
+        "Annabeth de Kronos"
+      ],
       "audio": "https://podcasts.nrjaudio.fm/podcasts/fr/1/2180/d6fd5a19-819b-4991-b9b0-0dee01a361da.mp3?awCollectionId=2180&awEpisodeId=1385937",
       "duree": 94
     },
     {
       "titre": "Découvrez la relecture audacieuse et féminine du classique d'Alexandre Dumas avec La Comtesse de Monte-Cristo,",
       "date": "2026-11-13",
+      "noms": [
+        "Audrey Fleurot",
+        "Kill Bill",
+        "Zabou Breitman",
+        "Kad Merad"
+      ],
       "audio": "https://podcasts.nrjaudio.fm/podcasts/fr/1/2180/44f67974-2041-4e46-b594-065c7323ddec.mp3?awCollectionId=2180&awEpisodeId=1382501",
       "duree": 110
     },
     {
       "titre": "Découvrez le lancement de la saison 3 des Anneaux de Pouvoir sur Prime Video ainsi que les retours très attend",
       "date": "2026-11-06",
+      "noms": [
+        "Anneau Unique",
+        "Jamie Campbell Bower",
+        "Eddie Marsan"
+      ],
       "audio": "https://podcasts.nrjaudio.fm/podcasts/fr/1/2180/f7130039-be9e-4616-901b-96ae4b95987b.mp3?awCollectionId=2180&awEpisodeId=1374873",
       "duree": 127
-    },
-    {
-      "titre": "Plongée au cœur de la communauté française de Singapour avec Singapura, une nouvelle série policière haletante",
-      "date": "2026-10-30",
-      "audio": "https://podcasts.nrjaudio.fm/podcasts/fr/1/2180/9d2831a7-3fb4-4bfc-85d9-5af0f1688aad.mp3?awCollectionId=2180&awEpisodeId=1370510",
-      "duree": 87
-    },
-    {
-      "titre": "Le grand retour d'Omar Sy dans la partie 4 de Lupin sur Netflix ! Entre évasion, prison et mystérieux copycat,",
-      "date": "2026-10-23",
-      "audio": "https://podcasts.nrjaudio.fm/podcasts/fr/1/2180/6ce0daa6-6918-4d8b-8716-0ab6070cbee7.mp3?awCollectionId=2180&awEpisodeId=1366543",
-      "duree": 84
     }
   ],
-  "derniere_activite": "2026-11-20",
-  "frequence_jours": 7
+  "derniere_activite": "2026-12-04",
+  "frequence_jours": 7,
+  "passages": [
+    {
+      "t": "Série : Bérénice Bejo incarne la pionnière oubliée Alice Guy dans une nouvelle série en six épisodes sur HBO M",
+      "d": "2026-12-04",
+      "n": [
+        "Bérénice Bejo",
+        "Alice Guy"
+      ]
+    },
+    {
+      "t": "Hunter Schafer et Michelle Yeoh plongent dans l'univers futuriste de Blade Runner 2099 sur Prime Video",
+      "d": "2026-11-27",
+      "n": [
+        "Hunter Schafer",
+        "Michelle Yeoh",
+        "Blade Runner",
+        "Prime Video"
+      ]
+    },
+    {
+      "t": "Yellowjackets saison 4 et Percy Jackson saison 3 : les deux séries à ne pas manquer ce vendredi.",
+      "d": "2026-11-20",
+      "n": [
+        "Percy Jackson",
+        "Série News",
+        "Sort du Titan",
+        "Annabeth de Kronos"
+      ]
+    },
+    {
+      "t": "Découvrez la relecture audacieuse et féminine du classique d'Alexandre Dumas avec La Comtesse de Monte-Cristo,",
+      "d": "2026-11-13",
+      "n": [
+        "Alexandre Dumas",
+        "Comtesse de Monte-Cristo",
+        "Audrey Fleurot",
+        "Kill Bill",
+        "Zabou Breitman"
+      ]
+    },
+    {
+      "t": "Découvrez le lancement de la saison 3 des Anneaux de Pouvoir sur Prime Video ainsi que les retours très attend",
+      "d": "2026-11-06",
+      "n": [
+        "Anneaux de Pouvoir",
+        "Prime Video",
+        "Anneau Unique",
+        "Jamie Campbell Bower",
+        "Eddie Marsan"
+      ]
+    },
+    {
+      "t": "Plongée au cœur de la communauté française de Singapour avec Singapura, une nouvelle série policière haletante",
+      "d": "2026-10-30",
+      "n": [
+        "Nailia Harzoune",
+        "White Lotus"
+      ]
+    },
+    {
+      "t": "Le grand retour d'Omar Sy dans la partie 4 de Lupin sur Netflix ! Entre évasion, prison et mystérieux copycat,",
+      "d": "2026-10-23",
+      "n": [
+        "Omar Sy",
+        "Assane Diop"
+      ]
+    },
+    {
+      "t": "Plongez au cœur du porte-avions Charles de Gaulle avec la nouvelle série policière Le Charles sur Prime Video.",
+      "d": "2026-10-16",
+      "n": [
+        "Charles de Gaulle",
+        "Prime Video",
+        "Constance Labbé",
+        "Élodie Yung",
+        "Alban Lenoir"
+      ]
+    },
+    {
+      "t": "Woody Harrelson et Matthew McConaughey se retrouvent dans la comédie méta Brothers sur Apple TV+.",
+      "d": "2026-10-09",
+      "n": [
+        "Woody Harrelson",
+        "True Detective"
+      ]
+    },
+    {
+      "t": "Paul Mirabel débarque sur Prime Video avec sa toute nouvelle série humoristique intitulée Paul.",
+      "d": "2026-10-02",
+      "n": [
+        "Paul Mirabel",
+        "Prime Video"
+      ]
+    },
+    {
+      "t": "Découvrez le thriller haletant Paolo avec Jérôme Niel sur HBO Max et l'immersion culinaire japonaise de Mory S",
+      "d": "2026-09-25",
+      "n": [
+        "Jérôme Niel",
+        "Food Samouraï",
+        "Mory Sacko"
+      ]
+    },
+    {
+      "t": "Prison, rires et casting XXL : Jean-Pascal Zadi et Audrey Lamy débarquent sur Disney+ avec Surveillant !",
+      "d": "2026-09-18",
+      "n": [
+        "Jean-Pascal Zadi",
+        "Audrey Lamy",
+        "Après Tout",
+        "John Wax",
+        "François Damiens"
+      ]
+    },
+    {
+      "t": "Fauda Saison 5 : Escale explosive à Marseille et spirale de vengeance",
+      "d": "2026-09-11",
+      "n": [
+        "Mélanie Laurent",
+        "Hakim Djaziri"
+      ]
+    },
+    {
+      "t": "Apollo Has Fallen : Le duo de choc reprend du service dans une saison 2 explosive",
+      "d": "2026-09-11",
+      "n": [
+        "Apollo Has Fallen",
+        "Après Paris Has Fallen",
+        "Vincent Taleb",
+        "Zara Taylor"
+      ]
+    },
+    {
+      "t": "\"Portée disparue\" : Le nouveau thriller australien sous haute tension qui arrive sur Apple TV",
+      "d": "2026-09-04",
+      "n": [
+        "Last Seen",
+        "Patrick Brammall"
+      ]
+    },
+    {
+      "t": "Le Rouge et le Noir : Victor Belmondo incarne Julien Sorel dans la nouvelle mini-série événement de France TV.",
+      "d": "2026-08-28",
+      "n": [
+        "Victor Belmondo",
+        "Julien Sorel",
+        "Virginie Ledoyen",
+        "Patrick Timsit"
+      ]
+    },
+    {
+      "t": "Les sorties séries de la semaine : \"Gomorra : les origines et The Agency\" (Saison 2)",
+      "d": "2026-08-21",
+      "n": [
+        "Don Pietro"
+      ]
+    },
+    {
+      "t": "HBO Max lance la nouvelle série DC \" Lanterns \"",
+      "d": "2026-08-14",
+      "n": [
+        "Green Lantern",
+        "Ryan Reynolds",
+        "Hal Jordan",
+        "Kyle Chandler",
+        "John Stewart"
+      ]
+    },
+    {
+      "t": "Bienvenue au Magasin !",
+      "d": "2026-08-07",
+      "n": [
+        "Ted Lasso"
+      ]
+    },
+    {
+      "t": "Choc des cultures entre l'action brute de Lioness et les secrets d'ados de Sterling Point !",
+      "d": "2026-07-31",
+      "n": [
+        "Sterling Point",
+        "Zoé Saldana",
+        "Nicole Kidman"
+      ]
+    },
+    {
+      "t": "Star City : le KGB s'empare de la conquête spatiale dans la nouvelle pépite d'Apple TV !",
+      "d": "2026-07-24",
+      "n": [
+        "Star City"
+      ]
+    },
+    {
+      "t": "Choc des cultures sur Disney+ : Tom Hiddleston face au Vésuve et la traque infernale de Furious. Les séries év",
+      "d": "2026-07-17",
+      "n": [
+        "Tom Hiddleston"
+      ]
+    },
+    {
+      "t": "Tahar Rahim en mode survie dans la série choc Prisoner.",
+      "d": "2026-07-10",
+      "n": [
+        "Tahar Rahim"
+      ]
+    },
+    {
+      "t": "Le grand retour de la science-fiction avec Silo saison 3 et l'humour cash de Chamouxland.",
+      "d": "2026-07-03",
+      "n": [
+        "Rebecca Ferguson",
+        "Camille Chamoux"
+      ]
+    },
+    {
+      "t": "Alban Lenoir embarque à bord du \" Charles \" sur Prime Vidéo",
+      "d": "2026-06-25",
+      "n": [
+        "Alban Lenoir",
+        "Prime Vidéo",
+        "Charles de Gaulle"
+      ]
+    },
+    {
+      "t": "Elle Woods est de retour dans un préquel rose bonbon sur Prime Vidéo !",
+      "d": "2026-06-19",
+      "n": [
+        "Prime Vidéo",
+        "Reese Witherspoon",
+        "Lexi Minetree"
+      ]
+    },
+    {
+      "t": "Javier Bardem se confie sur le thriller événement \"Cape Fear\", et la nouvelle série d'espionnage spatial \"Star",
+      "d": "2026-06-12",
+      "n": [
+        "Javier Bardem",
+        "Cape Fear",
+        "Max Cady",
+        "Star City",
+        "For All Mankind"
+      ]
+    },
+    {
+      "t": "\"Every Year After\", la nouvelle série romance événement de Prime Video prête à faire vibrer votre été.",
+      "d": "2026-06-05",
+      "n": [
+        "Every Year After",
+        "Prime Video"
+      ]
+    },
+    {
+      "t": "Tahar Rahim à l'affiche de \"Prisoner\" : entre thriller carcéral intense et confidences exclusives.",
+      "d": "2026-05-29",
+      "n": [
+        "Tahar Rahim",
+        "Pont des Espions",
+        "Michael Jackson"
+      ]
+    },
+    {
+      "t": "\"Cape Fear\" : Javier Bardem et Amy Adams réunis dans une série événement sur Apple TV !",
+      "d": "2026-05-22",
+      "n": [
+        "Cape Fear",
+        "Javier Bardem",
+        "Amy Adams",
+        "Steven Spielberg",
+        "Martin Scorsese"
+      ]
+    },
+    {
+      "t": "Découvrez Legends, la nouvelle mini-série Netflix qui plonge des douaniers britanniques sous couverture au cœu",
+      "d": "2026-05-15",
+      "n": [
+        "Découvrez Legends",
+        "Bureau des Légendes",
+        "So British"
+      ]
+    },
+    {
+      "t": "Le phénomène BookTok \" Off Campus \" et le grand retour de Berlin !",
+      "d": "2026-05-08",
+      "n": [
+        "Off Campus",
+        "Prime Video"
+      ]
+    },
+    {
+      "t": "Paris Police 1910 : l'affaire Steinheil ou quand la presse s'empare d'un fait divers scandaleux.",
+      "d": "2026-05-01",
+      "n": [
+        "Paris Police",
+        "Belle Époque"
+      ]
+    },
+    {
+      "t": "Entre l'arrivée de \"The White Lotus\" en France, le retour de \"LOL : Qui rit, sort !\" et la nouvelle pépite Net",
+      "d": "2026-04-24",
+      "n": [
+        "White Lotus",
+        "French Riviera",
+        "Vincent Cassel",
+        "Helena Bonham Carter",
+        "Prime Video"
+      ]
+    },
+    {
+      "t": "Plongeon chaotique avec Florent Manaudou et le retour sensoriel d'Euphoria au Mexique.",
+      "d": "2026-04-17",
+      "n": [
+        "Florent Manaudou",
+        "Sharon Stone"
+      ]
+    },
+    {
+      "t": "The Testaments : Le nouveau phénomène Disney+ à découvrir d'urgence !",
+      "d": "2026-04-10",
+      "n": [
+        "Servante Écarlate",
+        "Bruce Miller"
+      ]
+    },
+    {
+      "t": "Du suspense de voisinage avec Jon Hamm à l'humour absurde du \"Protocole Dava\".",
+      "d": "2026-04-03",
+      "n": [
+        "Jon Hamm",
+        "Protocole Dava",
+        "Vrais Amis",
+        "Faux Voisins",
+        "Sacha Béhar"
+      ]
+    },
+    {
+      "t": "Guerre d'indépendance sur Mars et thriller chic avec Melvil Poupaud.",
+      "d": "2026-03-27",
+      "n": [
+        "Melvil Poupaud",
+        "For All Mankind",
+        "Planète Rouge"
+      ]
+    },
+    {
+      "t": "Le retour explosif de Tommy Shelby et l’énigme glaçante de France 2.",
+      "d": "2026-03-20",
+      "n": [
+        "Tommy Shelby",
+        "Peaky Blinders",
+        "Seconde Guerre",
+        "France Télévisions"
+      ]
+    },
+    {
+      "t": "Entre l'enquête hollywoodienne \" Scarpetta \" et la quête de soi parisienne, découvrez les nouvelles séries de ",
+      "d": "2026-03-13",
+      "n": [
+        "Série News",
+        "Prime Vidéo",
+        "Patricia Cornwell",
+        "Nicole Kidman",
+        "Jamie Lee Curtis"
+      ]
+    },
+    {
+      "t": "Erica (TF1) : Mariage sous haute tension pour Julie de Bona et Grégory Fitoussi et \" Un prophète \" sur Canal+",
+      "d": "2026-03-06",
+      "n": [
+        "Julie de Bona",
+        "Grégory Fitoussi"
+      ]
+    },
+    {
+      "t": "Découvrez la série prank \"Tout simplement fan\" avec Eric & Ramzy sur Prime Vidéo",
+      "d": "2026-02-27",
+      "n": [
+        "Prime Vidéo",
+        "Prime Video"
+      ]
+    },
+    {
+      "t": "Urgence absolue à Pittsburgh : découvrez pourquoi la saison 2 de \"The Pitt\" est le nouveau choc médical qui fa",
+      "d": "2026-02-20",
+      "n": [
+        "Noah Wyle",
+        "Emmy Awards"
+      ]
+    },
+    {
+      "t": "Kings & Conqueror : le nouveau choc épique sur Canal+ avec Nikolaj Coster-Waldau.",
+      "d": "2026-02-13",
+      "n": [
+        "Nikolaj Coster-Waldau",
+        "Harold de Wessex",
+        "Guillaume le Conquérant",
+        "James Norton"
+      ]
+    },
+    {
+      "t": "Les Lionnes sur Netflix : le braquage au féminin qui bouscule les codes.",
+      "d": "2026-02-06",
+      "n": [
+        "Rebecca Marder",
+        "Zoe Marchal",
+        "François Damiens",
+        "Jonathan Cohen"
+      ]
+    },
+    {
+      "t": "Le mysticisme d’\" Anaon \", le faste de \" Bridgerton \" et le duel électrique de \" Heated Rivalry \"",
+      "d": "2026-01-30",
+      "n": [
+        "Heated Rivalry",
+        "Bertrand Lesguillons"
+      ]
+    },
+    {
+      "t": "L’esthétique mortelle de \" The Beauty \", le nouveau spin-off de \" Game of Thrones \" et les débuts d’Amir sur T",
+      "d": "2026-01-23",
+      "n": [
+        "Bertrand Lesguillons",
+        "Seven Kingdoms",
+        "Rom Com",
+        "Notting Hill"
+      ]
+    },
+    {
+      "t": "De l’action, du suspense et du grand vin : \" Cœurs Noirs \", \" Hijack \" et le retour très attendu de \" Drops of",
+      "d": "2026-01-16",
+      "n": [
+        "Cœurs Noirs",
+        "Bertrand Lesguillons",
+        "Idris Elba",
+        "Fleur Geffrier"
+      ]
+    },
+    {
+      "t": "Sofian Khammes et Ophélie Bau plongent dans une saison 2 sous très haute tension de \" B.R.I. \"",
+      "d": "2026-01-09",
+      "n": [
+        "Sofian Khammes",
+        "Ophélie Bau",
+        "Bertrand Lesguillons"
+      ]
+    },
+    {
+      "t": "Camille Cottin fait des révélations sur le film Netflix 10% adapté de la série culte de FranceTV.",
+      "d": "2026-01-02",
+      "n": [
+        "Camille Cottin",
+        "Bertrand Lesguillons"
+      ]
+    }
+  ]
 }

@@ -32,28 +32,92 @@
     {
       "titre": "De Bonnes Ondes accompagné de l'IME Les Bords de Marne",
       "date": "2026-11-20",
+      "noms": [
+        "Isabelle Mabillotte",
+        "Bords de Marne",
+        "Bonnes Ondes",
+        "Train Sim World",
+        "Robert Lamoureux",
+        "Fondation des Hôpitaux",
+        "Pièces Jaunes"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/3059921.mp3?origin=rss&slug=podcasts.apple.com",
       "duree": 1590
     },
     {
       "titre": "Bonheur, rire et échanges avec le CRD Robert Doisneau Paris 18",
       "date": "2026-11-12",
+      "noms": [
+        "L'équipe Vivre Fm",
+        "Robert Doisneau Paris"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/2990063.mp3?origin=rss&slug=podcasts.apple.com",
       "duree": 2739
     },
     {
       "titre": "En compagnie des Jeunes de la MDA de Gonesse",
       "date": "2026-10-27",
+      "noms": [
+        "Isabelle Mabillotte",
+        "Fondation des Hôpitaux",
+        "Pièces Jaunes"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/2990522.mp3?origin=rss&slug=podcasts.apple.com",
       "duree": 2260
     },
     {
       "titre": "Avec l'IME les bords de Marne",
       "date": "2026-10-23",
+      "noms": [
+        "Bords de Marne",
+        "Fondation des Hôpitaux",
+        "Pièces Jaunes"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/2990521.mp3?origin=rss&slug=podcasts.apple.com",
       "duree": 1856
     }
   ],
   "derniere_activite": "2026-11-20",
-  "frequence_jours": 8
+  "frequence_jours": 8,
+  "passages": [
+    {
+      "t": "De Bonnes Ondes accompagné de l'IME Les Bords de Marne",
+      "d": "2026-11-20",
+      "n": [
+        "Bonnes Ondes",
+        "Bords de Marne",
+        "Isabelle Mabillotte",
+        "Train Sim World",
+        "Robert Lamoureux",
+        "Fondation des Hôpitaux",
+        "Pièces Jaunes"
+      ]
+    },
+    {
+      "t": "Bonheur, rire et échanges avec le CRD Robert Doisneau Paris 18",
+      "d": "2026-11-12",
+      "n": [
+        "Robert Doisneau Paris",
+        "L'équipe Vivre Fm"
+      ]
+    },
+    {
+      "t": "En compagnie des Jeunes de la MDA de Gonesse",
+      "d": "2026-10-27",
+      "n": [
+        "Isabelle Mabillotte",
+        "Fondation des Hôpitaux",
+        "Pièces Jaunes"
+      ]
+    },
+    {
+      "t": "Avec l'IME les bords de Marne",
+      "d": "2026-10-23",
+      "n": [
+        "Bords de Marne",
+        "Fondation des Hôpitaux",
+        "Pièces Jaunes"
+      ]
+    }
+  ]
 }

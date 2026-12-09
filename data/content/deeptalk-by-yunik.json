@@ -29,36 +29,514 @@
   "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
+      "titre": "L’interface est morte ? Salesforce mise tout sur l’agentique | Paul Medevielle, Dreamforce 2026",
+      "date": "2026-12-06",
+      "noms": [
+        "Rémi Tibi",
+        "Paul Medevielle",
+        "Agentforce France",
+        "Flex Credits",
+        "Bouygues Telecom",
+        "Agentforce Coworker",
+        "Selon Paul"
+      ],
+      "audio": "https://audio.ausha.co/lDkDKH4JzL2P.mp3?t=1796579226",
+      "duree": 1169
+    },
+    {
+      "titre": "Le SaaS est-il mort ? La réponse de Salesforce à Dreamforce 2026",
+      "date": "2026-12-06",
+      "noms": [
+        "Rémi Tibi",
+        "Bruno Katz",
+        "Directeur Général Adjoint de Salesforce",
+        "Marc Benioff",
+        "Dario Amodei",
+        "Agentforce Coworker"
+      ],
+      "audio": "https://audio.ausha.co/GAmA8CaDMYeG.mp3?t=1796579314",
+      "duree": 537
+    },
+    {
+      "titre": "BNP PARIBAS (Catherine Mathon - COO): Une banque de 7 millions de clients industrialise l’IA…",
+      "date": "2026-12-06",
+      "noms": [
+        "Catherine Mathon",
+        "Banque Commerciale",
+        "L’adoption de Mistral",
+        "Rémi Tibi"
+      ],
+      "audio": "https://audio.ausha.co/QdYdnfWG9WLj.mp3?t=1796578609",
+      "duree": 3432
+    },
+    {
       "titre": "Du POC à la prod, de l'open source au quantique : la vérité technique de Xavier Vasques, IBM",
       "date": "2026-09-23",
+      "noms": [
+        "Xavier Vasques",
+        "Distinguished Data Scientist",
+        "Faculté de Médecine de Montpellier",
+        "Blue Brain Project",
+        "Human Brain Project",
+        "Laboratoire de Recherche",
+        "Neurosciences Cliniques",
+        "Machine Learning Theory"
+      ],
       "audio": "https://audio.ausha.co/Jd1dMfjq1PAQ.mp3?t=1790195065",
       "duree": 2089
     },
     {
       "titre": "Marcelo Goes CIO Data & IA de L'Oreal Group : Les coulisses de la transformation IA",
       "date": "2026-09-10",
+      "noms": [
+        "Marcelo Goes",
+        "Air Liquide",
+        "Master Data",
+        "Consumer Loop"
+      ],
       "audio": "https://audio.ausha.co/M3p3XfNaAWEA.mp3?t=1789047868",
       "duree": 2219
-    },
-    {
-      "titre": "500 M€, une entreprise IA : le plan du @CreditAgricoleOfficiel #DeepTalk @VivaTechnology",
-      "date": "2026-09-07",
-      "audio": "https://audio.ausha.co/NjZjRhwzwQpN.mp3?t=1788771320",
-      "duree": 1984
-    },
-    {
-      "titre": "Nicolas Maynard (SVP Data Science and AI @accor ) : Comment l'IA agentique impactent le travail ?",
-      "date": "2026-06-02",
-      "audio": "https://audio.ausha.co/bjejeKfjx7dq.mp3?t=1780405189",
-      "duree": 3994
-    },
-    {
-      "titre": "Florian Caringi (Deputy Head of Data @Groupe BPCE) : DeepDive, enjeux tech et souverainete",
-      "date": "2026-04-22",
-      "audio": "https://audio.ausha.co/p010AtZ4Wk72.mp3?t=1776883352",
-      "duree": 3706
     }
   ],
-  "derniere_activite": "2026-09-23",
-  "frequence_jours": 29
+  "derniere_activite": "2026-12-06",
+  "frequence_jours": 21,
+  "passages": [
+    {
+      "t": "L’interface est morte ? Salesforce mise tout sur l’agentique | Paul Medevielle, Dreamforce 2026",
+      "d": "2026-12-06",
+      "n": [
+        "Paul Medevielle",
+        "Rémi Tibi",
+        "Agentforce France",
+        "Flex Credits",
+        "Bouygues Telecom"
+      ]
+    },
+    {
+      "t": "Le SaaS est-il mort ? La réponse de Salesforce à Dreamforce 2026",
+      "d": "2026-12-06",
+      "n": [
+        "Rémi Tibi",
+        "Bruno Katz",
+        "Directeur Général Adjoint de Salesforce",
+        "Marc Benioff",
+        "Dario Amodei"
+      ]
+    },
+    {
+      "t": "BNP PARIBAS (Catherine Mathon - COO): Une banque de 7 millions de clients industrialise l’IA…",
+      "d": "2026-12-06",
+      "n": [
+        "Catherine Mathon",
+        "Banque Commerciale",
+        "L’adoption de Mistral",
+        "Rémi Tibi"
+      ]
+    },
+    {
+      "t": "Du POC à la prod, de l'open source au quantique : la vérité technique de Xavier Vasques, IBM",
+      "d": "2026-09-23",
+      "n": [
+        "Xavier Vasques",
+        "Distinguished Data Scientist",
+        "Faculté de Médecine de Montpellier",
+        "Blue Brain Project",
+        "Human Brain Project"
+      ]
+    },
+    {
+      "t": "Marcelo Goes CIO Data & IA de L'Oreal Group : Les coulisses de la transformation IA",
+      "d": "2026-09-10",
+      "n": [
+        "Marcelo Goes",
+        "Oreal Group",
+        "Air Liquide",
+        "Master Data",
+        "Consumer Loop"
+      ]
+    },
+    {
+      "t": "500 M€, une entreprise IA : le plan du @CreditAgricoleOfficiel #DeepTalk @VivaTechnology",
+      "d": "2026-09-07",
+      "n": [
+        "Data Gouvernance",
+        "Crédit Agricole",
+        "Suivre Aldrick"
+      ]
+    },
+    {
+      "t": "Nicolas Maynard (SVP Data Science and AI @accor ) : Comment l'IA agentique impactent le travail ?",
+      "d": "2026-06-02",
+      "n": [
+        "Nicolas Maynard",
+        "Data Science",
+        "Orient Express",
+        "Ingénieur Centrale Supélec",
+        "Capgemini Consulting"
+      ]
+    },
+    {
+      "t": "Florian Caringi (Deputy Head of Data @Groupe BPCE) : DeepDive, enjeux tech et souverainete",
+      "d": "2026-04-22",
+      "n": [
+        "Florian Caringi",
+        "Deputy Head",
+        "Open Source",
+        "Payment Services"
+      ]
+    },
+    {
+      "t": "Anthony Vouillon (Directeur CoE IA@Renault Group) : De la performance IA à l' agentique de demain",
+      "d": "2026-04-01",
+      "n": [
+        "Anthony Vouillon",
+        "Renault Group",
+        "Directeur du Centre",
+        "Renault Digital",
+        "Ask Renault"
+      ]
+    },
+    {
+      "t": "Pourquoi H Company est en avance sur l’IA agentique | DeepTalk avec Gautier Cloix",
+      "d": "2026-01-20",
+      "n": [
+        "Gautier Cloix"
+      ]
+    },
+    {
+      "t": "David Giblas (Directeur général délégué @Malakoff Humanis) : IA Ethique et Responsable pour l'Humain",
+      "d": "2026-01-16",
+      "n": [
+        "David Giblas",
+        "Malakoff Humanis",
+        "Capgemini Consulting",
+        "Oliver Wyman"
+      ]
+    },
+    {
+      "t": "AdCP : des agents IA vont automatiser et révolutionner l'achat programmatique chez @TF1",
+      "d": "2025-12-18",
+      "n": [
+        "Deep Talk",
+        "Grand Palais",
+        "François-Xavier Pirel",
+        "Chief Data",
+        "Tech Officer"
+      ]
+    },
+    {
+      "t": "Magalie Cordier-Jubet ( Chief Data officer chez Oney) : Transformer pour mieux servir : la stratégie Data et I",
+      "d": "2025-12-09",
+      "n": [
+        "Magalie Cordier-Jubet",
+        "Chief Data",
+        "Golden Customer Data Foundation"
+      ]
+    },
+    {
+      "t": "Julie Huguet (Directrice de la Mission French Tech) : La course à l'IA est une course aux Talents",
+      "d": "2025-11-03",
+      "n": [
+        "Julie Huguet",
+        "Mission French Tech",
+        "Directrice de La Mission French",
+        "Café Freelance",
+        "Clara Chappaz"
+      ]
+    },
+    {
+      "t": "DeepTalk à La Melee Numérique : Mounir Mahjoubi secrétaire d’État au Numérique (2017-2019)",
+      "d": "2025-09-30",
+      "n": [
+        "Melee Numérique",
+        "Mounir Mahjoubi"
+      ]
+    },
+    {
+      "t": "Paul Saffers ( Head of IA @ Veolia - DB&T Eau France ) : l’IA au cœur du service de l’eau",
+      "d": "2025-09-05",
+      "n": [
+        "Paul Saffers",
+        "Eau France",
+        "Veolia Eau France"
+      ]
+    },
+    {
+      "t": "VIVATECH 2025 : AXA France : Vivatech 2025 : Data Platform et GenAI",
+      "d": "2025-07-25",
+      "n": [
+        "Data Platform",
+        "Ahmed Bezbes",
+        "Data Factory",
+        "France De la Data Factory",
+        "Data Mesh"
+      ]
+    },
+    {
+      "t": "VIVATECH 2025 : Credit Agricole : Vivatech 2025 : Des Cas Concrets d’IA qui changent la donne",
+      "d": "2025-07-10",
+      "n": [
+        "Credit Agricole",
+        "Cas Concrets"
+      ]
+    },
+    {
+      "t": "VIVATECH 2025 : Bouygues Telecom x Prisme.ai : Agentic AI une revolution des processus !",
+      "d": "2025-06-29",
+      "n": [
+        "Bouygues Telecom",
+        "Stéphane Allaire",
+        "Wafa Amal"
+      ]
+    },
+    {
+      "t": "Brice Miranda (Group CDIO ‪@ServierGroup‬ ) : Pharma & IA : duo qui soigne plus vite, mieux, pour tous",
+      "d": "2025-06-19",
+      "n": [
+        "Brice Miranda",
+        "Suivre Brice"
+      ]
+    },
+    {
+      "t": "Aurelien Barthe (Chief Data Officer chez @MGEN ) : Quand l'IA transforme la relation adhérent",
+      "d": "2025-05-21",
+      "n": [
+        "Aurelien Barthe",
+        "Chief Data Officer",
+        "Aurélien Barthe",
+        "Data Office",
+        "Académie Data"
+      ]
+    },
+    {
+      "t": "Stephanie Delestre frappe fort avec son IA Vocale #Volubile",
+      "d": "2025-04-10",
+      "n": [
+        "Stephanie Delestre"
+      ]
+    },
+    {
+      "t": "Caroline Connan (Group Chief Data Officer @ Forvia) IA & Industrie : Revolution chez Forvia",
+      "d": "2025-03-20",
+      "n": [
+        "Caroline Connan",
+        "Group Chief Data Officer",
+        "Chief Data Officer",
+        "Data Office",
+        "Bloomberg Television"
+      ]
+    },
+    {
+      "t": "Luc Barnaud (Group Chief Data and IA Officer ‪@GroupeBPCE‬) : Quelle stratégie IA pour la BPCE",
+      "d": "2025-03-03",
+      "n": [
+        "Luc Barnaud",
+        "Group Chief Data",
+        "École Polytechnique",
+        "Télécom Paris",
+        "Chief Data Officer"
+      ]
+    },
+    {
+      "t": "Aurelie Le Cain( Global Director Data & AI ‪@l.acoustics.official‬ ) : L'IA dans l'industrie du Son !",
+      "d": "2025-02-21",
+      "n": [
+        "Aurelie Le Cain",
+        "Global Director Data",
+        "Aurélie Le Cain",
+        "Université de Bordeaux",
+        "Big Data"
+      ]
+    },
+    {
+      "t": "Maxence Jeunesse ( Directeur Scientifique de l'Intelligence Artificielle @Covéa)",
+      "d": "2025-01-06",
+      "n": [
+        "Maxence Jeunesse",
+        "Directeur Scientifique",
+        "Intelligence Artificielle",
+        "Maxence Jeuness",
+        "École Polytechnique"
+      ]
+    },
+    {
+      "t": "Alix de Goldschmidt (Directrice Innovation @M6) : Une transformation IA qui inspire toute l'industrie",
+      "d": "2024-12-04",
+      "n": [
+        "Alix de Goldschmidt",
+        "Directrice Innovation",
+        "Université Paris-Dauphine",
+        "Madeleine Films",
+        "Data du Groupe"
+      ]
+    },
+    {
+      "t": "Adrien Vesteghem (AI Program Director @BNPParibas ) : Il lance son programme d'acceleration IA",
+      "d": "2024-11-06",
+      "n": [
+        "Adrien Vesteghem",
+        "Program Director",
+        "Responsable du Centre",
+        "Intelligence Artificielle",
+        "Singulier Tech"
+      ]
+    },
+    {
+      "t": "Morgane Dawant (Directrice Data & IA @Engie solutions) : L'IA au service de l'Industrie",
+      "d": "2024-10-22",
+      "n": [
+        "Morgane Dawant",
+        "Directrice Data",
+        "Chief Data Officer",
+        "École des Mines de Saint-Étienne"
+      ]
+    },
+    {
+      "t": "Paul-Mehdy M'Rabet (Head of Data & AI @Moët Hennessy) : L'IA au service de l'innovation !",
+      "d": "2024-09-25",
+      "n": [
+        "Moët Hennessy",
+        "Living Soils Living Together"
+      ]
+    },
+    {
+      "t": "Juliette Bechdolff (Head of Data & AI Strategy @AXA GIE) : L'acculturation au coeur de la strategie",
+      "d": "2024-09-04",
+      "n": [
+        "Juliette Bechdolff",
+        "Intérêt Economique"
+      ]
+    },
+    {
+      "t": "Aldrick Zappellini (CDO Group @CreditAgricoleOfficiel ) : L'IA Gen une approche équilibrée ?",
+      "d": "2024-07-18",
+      "n": [
+        "Aldrick Zappellini",
+        "Data Gouvernance",
+        "Crédit Agricole"
+      ]
+    },
+    {
+      "t": "François-Xavier Pierrel (Group CDO @ Groupe TF1) : La GenAI au service de l'experience utilisateur",
+      "d": "2024-07-04",
+      "n": [
+        "François-Xavier Pierrel",
+        "François Xavier",
+        "Chief Data",
+        "Ad Tech Officer du Groupe",
+        "Newen Studios"
+      ]
+    },
+    {
+      "t": "Siddhartha Chatterjee ( Global CDO ‪@ClubMed‬ ) : L'IA un pilier de la tranformation du Club Med",
+      "d": "2024-06-18",
+      "n": [
+        "Siddhartha Chatterjee",
+        "Club Med",
+        "Chalets de Luxe"
+      ]
+    },
+    {
+      "t": "Julie Pozzi & Sebastien Rozanes : Les Uses Cases expliqués chez Air France et Carrefour",
+      "d": "2024-06-10",
+      "n": [
+        "Julie Pozzi",
+        "Sebastien Rozanes",
+        "Uses Cases",
+        "Air France",
+        "Operations Research"
+      ]
+    },
+    {
+      "t": "Luc Julia - Vivatech 2024 - L'IA utiile pour les \"vrais gens\"",
+      "d": "2024-05-29",
+      "n": [
+        "Luc Julia",
+        "Aujourd’hui Chief Scientific Officer"
+      ]
+    },
+    {
+      "t": "Arnaud Grojean @CDO de @Carrefour : L'IA générative : un accélérateur pour la productivité",
+      "d": "2024-05-21",
+      "n": [
+        "Arnaud Grojean",
+        "Chief Data",
+        "Analytics Officer",
+        "Carrefour Carrefour"
+      ]
+    },
+    {
+      "t": "Angelique Bidault-Verliac Chief Data & Performance @SNCFConnect : La GenAI et les voyageurs",
+      "d": "2024-05-05",
+      "n": [
+        "Angelique Bidault-Verliac Chief Data",
+        "Angelique Bidault-Verliac",
+        "Chief Data"
+      ]
+    },
+    {
+      "t": "Maxime Havez(Chief Data Officer @Credit Mutuel Arkea) : Pas d'IA pérenne sans IA maitrisée !",
+      "d": "2024-04-11",
+      "n": [
+        "Maxime Havez",
+        "Chief Data Officer",
+        "Credit Mutuel Arkea",
+        "Chief Data Officier du Credit",
+        "Mutuelle Arkea"
+      ]
+    },
+    {
+      "t": "Christophe Vaudable (Chief Data Officer de Pierre et Vancances Center Parcs) Deployer une stratégie IA",
+      "d": "2024-04-02",
+      "n": [
+        "Christophe Vaudable",
+        "Chief Data Officer de Pierre",
+        "Vancances Center Parcs",
+        "Chief Data Officer",
+        "Vacances Center Parcs Leader"
+      ]
+    },
+    {
+      "t": "Pierre Fisz (Head of DATA AI @societegenerale ) : La révolution IA en banque",
+      "d": "2024-03-19",
+      "n": [
+        "Pierre Fisz",
+        "Société Générale"
+      ]
+    },
+    {
+      "t": "Théo Leblanc : 17 ans il t'explique IA avant qu'elle te maitrise !",
+      "d": "2024-03-06",
+      "n": [
+        "Théo Leblanc"
+      ]
+    },
+    {
+      "t": "David-Stephane Fala (Chief Data Officer @Allianz ) : Pas d'IA sans des données de qualité",
+      "d": "2024-02-20",
+      "n": [
+        "David-Stephane Fala",
+        "Chief Data Officer"
+      ]
+    },
+    {
+      "t": "Benoit Rigaut (Directeur Digital Innovation @CHANEL) : L'IA au coeur de la stratégie",
+      "d": "2024-01-31",
+      "n": [
+        "Benoit Rigaut",
+        "Directeur Digital Innovation",
+        "Gabrielle Chanel"
+      ]
+    },
+    {
+      "t": "Anne-Claire Baschet (CDO @Aramis group) : IA générative et produits chez Aramis Group",
+      "d": "2024-01-15",
+      "n": [
+        "Anne-Claire Baschet",
+        "Aramis Group",
+        "Chief Product",
+        "Aramis Goup"
+      ]
+    }
+  ]
 }

@@ -29,6 +29,12 @@
   "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
+      "titre": "Une ferme dans un garage",
+      "date": "2026-12-05",
+      "audio": "https://sphinx.acast.com/p/open/s/665b27d9f09faa0012a356c3/e/6b1410fcff179819d7410104/media.mp3",
+      "duree": 4019
+    },
+    {
       "titre": "LA POUSSINIÈRE (première partie) - Une cave troglodyte à Saumur",
       "date": "2026-07-10",
       "audio": "https://sphinx.acast.com/p/open/s/665b27d9f09faa0012a356c3/e/6a4188d5f045c2057f1cc0f7/media.mp3",
@@ -49,16 +55,51 @@
     {
       "titre": "E7 - MISSION MYCELIUM",
       "date": "2025-03-31",
+      "noms": [
+        "Révolution Mycologique",
+        "Mission Mycélium"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/665b27d9f09faa0012a356c3/e/67ea44d17828ca699c1c5ab9/media.mp3",
       "duree": 2142
-    },
-    {
-      "titre": "E6 - CHAMPIGNON DE LA MORTAGNE",
-      "date": "2025-03-02",
-      "audio": "https://sphinx.acast.com/p/open/s/665b27d9f09faa0012a356c3/e/67c2f6a615abd9ea5fd1f813/media.mp3",
-      "duree": 4158
     }
   ],
-  "derniere_activite": "2026-07-10",
-  "frequence_jours": 45
+  "derniere_activite": "2026-12-05",
+  "frequence_jours": 70,
+  "passages": [
+    {
+      "t": "E7 - MISSION MYCELIUM",
+      "d": "2025-03-31",
+      "n": [
+        "Mission Mycélium"
+      ]
+    },
+    {
+      "t": "E6 - CHAMPIGNON DE LA MORTAGNE",
+      "d": "2025-03-02",
+      "n": [
+        "Puit de Dôme"
+      ]
+    },
+    {
+      "t": "E4 - CUEILLETTE DES GONES",
+      "d": "2024-09-29",
+      "n": [
+        "Cueillette des Gones"
+      ]
+    },
+    {
+      "t": "E3 - MYCOTOPIA",
+      "d": "2024-08-28",
+      "n": [
+        "Cour Julien"
+      ]
+    },
+    {
+      "t": "E2 - TOUT SE TRANSFORME",
+      "d": "2024-07-17",
+      "n": [
+        "Se Transforme"
+      ]
+    }
+  ]
 }

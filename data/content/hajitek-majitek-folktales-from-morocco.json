@@ -30,34 +30,94 @@
     {
       "titre": "Episode 4 - Lalla Yacout, la paysanne",
       "date": "2026-06-18",
+      "noms": [
+        "Hajitek Majitek",
+        "Lalla Yacout"
+      ],
       "audio": "https://anchor.fm/s/10ca3eb54/podcast/play/121655634/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-5-18%2F53d6cd07-48e1-6a9a-7f9d-ce7128fc44e0.mp3",
       "duree": 905
     },
     {
       "titre": "Episode 3 - Le bûcheron et le afrit de la forêt",
       "date": "2026-04-20",
+      "noms": [
+        "Hajitek Majitek"
+      ],
       "audio": "https://anchor.fm/s/10ca3eb54/podcast/play/118760765/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-3-20%2Fcdfad343-eaff-a921-c9a6-e28d31c32317.mp3",
       "duree": 702
     },
     {
       "titre": "Episode 2 - Aza, Maazouza & Khnifisset Rmad",
       "date": "2026-03-02",
+      "noms": [
+        "Hajitek Majitek",
+        "Khnifissit Rmad",
+        "Haut Atlas",
+        "Al Rahma"
+      ],
       "audio": "https://anchor.fm/s/10ca3eb54/podcast/play/116295500/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-2%2Fea3081e5-07a5-1ebe-caf0-771079c6f5e3.mp3",
       "duree": 779
     },
     {
       "titre": "Episode 1 - Le garçon qui parlait la langue des oiseaux",
       "date": "2026-01-21",
+      "noms": [
+        "Hajitek Majitek"
+      ],
       "audio": "https://anchor.fm/s/10ca3eb54/podcast/play/114365392/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-0-21%2F27658766-031e-ba7c-cee7-6d8fd44cc8e3.mp3",
       "duree": 923
     },
     {
       "titre": "Marhba Bikoum - Welcome!",
       "date": "2025-12-12",
+      "noms": [
+        "Hajitek Majitek",
+        "Sara Faqir",
+        "Dar Lilei",
+        "Moroccan Darija"
+      ],
       "audio": "https://anchor.fm/s/10ca3eb54/podcast/play/112562771/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-11-12%2F5559c918-b089-1b06-b453-1241c93c76c3.mp3",
       "duree": 246
     }
   ],
   "derniere_activite": "2026-06-18",
-  "frequence_jours": 40
+  "frequence_jours": 40,
+  "passages": [
+    {
+      "t": "Episode 4 - Lalla Yacout, la paysanne",
+      "d": "2026-06-18",
+      "n": [
+        "Lalla Yacout"
+      ]
+    },
+    {
+      "t": "Episode 2 - Aza, Maazouza & Khnifisset Rmad",
+      "d": "2026-03-02",
+      "n": [
+        "Khnifisset Rmad",
+        "Khnifissit Rmad",
+        "Haut Atlas",
+        "Al Rahma"
+      ]
+    },
+    {
+      "t": "Marhba Bikoum - Welcome!",
+      "d": "2025-12-12",
+      "n": [
+        "Marhba Bikoum",
+        "Sara Faqir",
+        "Dar Lilei",
+        "Moroccan Darija"
+      ]
+    },
+    {
+      "t": "Marhba Bikoum - Bienvenus!",
+      "d": "2025-12-09",
+      "n": [
+        "Marhba Bikoum",
+        "Sara Faqir",
+        "Dar Lilei"
+      ]
+    }
+  ]
 }

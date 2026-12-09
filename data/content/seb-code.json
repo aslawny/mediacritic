@@ -28,6 +28,15 @@
   "updatedAt": "2026-08-06",
   "episodes_recents": [
     {
+      "titre": "Livre HTML et CSS par la pratique",
+      "date": "2026-12-03",
+      "noms": [
+        "Box Model",
+        "Responsive Design"
+      ],
+      "video": "GdBzQuo_7xI"
+    },
+    {
       "titre": "Se lancer comme agence web : créez facilement un site web en HTML et Bootstrap avec MonsterONE",
       "date": "2025-05-27",
       "video": "avo5ABgVLtQ"
@@ -46,16 +55,16 @@
       "titre": "Template Tailwind CSS sur le thème médical, téléchargement gratuit des fichiers",
       "date": "2024-12-04",
       "video": "s1XUEi406lQ"
-    },
-    {
-      "titre": "30 exercices HTML CSS avec corrigés pour booster votre apprentissage",
-      "date": "2024-11-06",
-      "video": "s1Zk4ELvt80"
     }
   ],
-  "derniere_activite": "2025-05-27",
-  "frequence_jours": 17,
+  "derniere_activite": "2026-12-03",
+  "frequence_jours": 27,
   "videos": [
+    {
+      "titre": "Livre HTML et CSS par la pratique",
+      "date": "2026-12-03",
+      "video": "GdBzQuo_7xI"
+    },
     {
       "titre": "Se lancer comme agence web : créez facilement un site web en HTML et Bootstrap avec MonsterONE",
       "date": "2025-05-27",
@@ -125,11 +134,16 @@
       "titre": "Formation PHP pour débutant - 08 - Quelques fonctions natives",
       "date": "2024-01-22",
       "video": "u9P4g2SoYCQ"
-    },
+    }
+  ],
+  "passages": [
     {
-      "titre": "Formation PHP pour débutant - 07 - Les tableaux",
-      "date": "2024-01-11",
-      "video": "cPtVd0MpImg"
+      "t": "Livre HTML et CSS par la pratique",
+      "d": "2026-12-03",
+      "n": [
+        "Box Model",
+        "Responsive Design"
+      ]
     }
   ]
 }

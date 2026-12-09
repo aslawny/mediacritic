@@ -32,18 +32,33 @@
     {
       "titre": "Lissit, un restaurant qui marche et la fin d'un modèle - Epluchures #04",
       "date": "2026-10-07",
+      "noms": [
+        "Claire Grumellon",
+        "Alexis Lissitsky",
+        "Folie Méricourt"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/6a20a3e644a383b494e8b3c8/e/6ac64a337ce338e8cd89367f/media.mp3",
       "duree": 1888
     },
     {
       "titre": "Fort de Café : Tactile - Epluchures #03",
       "date": "2026-07-02",
+      "noms": [
+        "Pierre de Chanterac",
+        "Clément Bougon",
+        "Irish Coffee",
+        "Avenue Ledru-Rollin"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/6a20a3e644a383b494e8b3c8/e/6a4662363734a82b35fde592/media.mp3",
       "duree": 1997
     },
     {
       "titre": "Le vrai Bistrot : Que Du Bon - Epluchures #02",
       "date": "2026-06-18",
+      "noms": [
+        "Marc Antoine",
+        "Rue du Plateau"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/6a20a3e644a383b494e8b3c8/e/6a342d37db494ef85c4ab4c0/media.mp3",
       "duree": 1957
     },
@@ -55,5 +70,42 @@
     }
   ],
   "derniere_activite": "2026-10-07",
-  "frequence_jours": 14
+  "frequence_jours": 14,
+  "passages": [
+    {
+      "t": "Lissit, un restaurant qui marche et la fin d'un modèle - Epluchures #04",
+      "d": "2026-10-07",
+      "n": [
+        "Claire Grumellon",
+        "Alexis Lissitsky",
+        "Folie Méricourt"
+      ]
+    },
+    {
+      "t": "Fort de Café : Tactile - Epluchures #03",
+      "d": "2026-07-02",
+      "n": [
+        "Fort de Café",
+        "Pierre de Chanterac",
+        "Clément Bougon",
+        "Irish Coffee",
+        "Avenue Ledru-Rollin"
+      ]
+    },
+    {
+      "t": "Le vrai Bistrot : Que Du Bon - Epluchures #02",
+      "d": "2026-06-18",
+      "n": [
+        "Marc Antoine",
+        "Rue du Plateau"
+      ]
+    },
+    {
+      "t": "Cuisine Libanaise et Authenticité avec Mouné - Epluchures #01",
+      "d": "2026-06-04",
+      "n": [
+        "Cuisine Libanaise"
+      ]
+    }
+  ]
 }

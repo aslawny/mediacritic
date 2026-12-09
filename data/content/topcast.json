@@ -31,6 +31,10 @@
     {
       "titre": "Antoine et le Professeur Perdu vous racontent Noël dans le Boulonnais",
       "date": "2024-12-13",
+      "noms": [
+        "Noël Boulonnais",
+        "Professeur Perdu"
+      ],
       "audio": "https://audio.ausha.co/oag1Whzq3NK1.mp3?t=1734082246",
       "duree": 803
     },
@@ -43,22 +47,104 @@
     {
       "titre": "Nausicaá, le centre National de la Mer a 30 ans !",
       "date": "2021-05-21",
+      "noms": [
+        "Michel Redolfi"
+      ],
       "audio": "https://audio.ausha.co/ypN8gf6OAQnp.mp3?t=1651616309",
       "duree": 383
     },
     {
       "titre": "Les Aventuriers de la Manche",
       "date": "2021-04-16",
+      "noms": [
+        "Pilâtre de Rozier",
+        "Louis Blériot",
+        "Stève Stievenart",
+        "Office de Tourisme du Boulonnais Côte",
+        "Sound Fishing",
+        "Uplifting Blockbuster",
+        "Rafael Krux",
+        "Black Knight"
+      ],
       "audio": "https://audio.ausha.co/B4kNWuD8dZpl.mp3?t=1651613462",
       "duree": 1053
     },
     {
       "titre": "L'heure du bain",
       "date": "2021-04-06",
+      "noms": [
+        "Office de Tourisme du Boulonnais Côte",
+        "Joseph Sardin",
+        "Esther's Waltz",
+        "Esther Abrami",
+        "Bibliothèque Audio Youtube",
+        "Papillon Auteur",
+        "Jacques Offenbach",
+        "Richard Bonynge"
+      ],
       "audio": "https://audio.ausha.co/bz28etY7jdDK.mp3?t=1651612433",
       "duree": 509
     }
   ],
   "derniere_activite": "2024-12-13",
-  "frequence_jours": 35
+  "frequence_jours": 35,
+  "passages": [
+    {
+      "t": "Antoine et le Professeur Perdu vous racontent Noël dans le Boulonnais",
+      "d": "2024-12-13",
+      "n": [
+        "Professeur Perdu",
+        "Noël Boulonnais"
+      ]
+    },
+    {
+      "t": "Nausicaá, le centre National de la Mer a 30 ans !",
+      "d": "2021-05-21",
+      "n": [
+        "Michel Redolfi"
+      ]
+    },
+    {
+      "t": "Les Aventuriers de la Manche",
+      "d": "2021-04-16",
+      "n": [
+        "Pilâtre de Rozier",
+        "Louis Blériot",
+        "Stève Stievenart",
+        "Sound Fishing",
+        "Uplifting Blockbuster"
+      ]
+    },
+    {
+      "t": "L'heure du bain",
+      "d": "2021-04-06",
+      "n": [
+        "Joseph Sardin",
+        "Esther's Waltz",
+        "Esther Abrami",
+        "Bibliothèque Audio Youtube",
+        "Papillon Auteur"
+      ]
+    },
+    {
+      "t": "I love you moi non plus",
+      "d": "2021-02-19",
+      "n": [
+        "James Thompson",
+        "Thomas Augustine Arne",
+        "Albert Farrington",
+        "We Wish You",
+        "Merry Xmas"
+      ]
+    },
+    {
+      "t": "Tôpcast, c'est quoi ?",
+      "d": "2021-01-13",
+      "n": [
+        "Yonder Hill",
+        "Aaron Kenny",
+        "Joseph Sardin"
+      ]
+    }
+  ]
 }

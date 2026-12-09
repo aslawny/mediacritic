@@ -29,36 +29,462 @@
   "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
+      "titre": "Critique livre - Camille Zabka, Les agitées",
+      "date": "2026-12-01",
+      "noms": [
+        "Camille Zabka",
+        "Camille Claudel",
+        "Elodie Pinel",
+        "Robert Laffont"
+      ],
+      "audio": "https://anchor.fm/s/56210ca4/podcast/play/130436334/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-1%2F49d33e8d-e60b-b5fb-471e-49380bf911c4.mp3",
+      "duree": 723
+    },
+    {
       "titre": "Interview - Sarah Barukh sur la place des hommes dans le féminisme",
       "date": "2026-11-17",
+      "noms": [
+        "Sarah Barukh",
+        "Harper Collins"
+      ],
       "audio": "https://anchor.fm/s/56210ca4/podcast/play/129604118/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-17%2F29ee2a1a-5151-d8d8-79a6-dcad91206cc6.mp3",
       "duree": 1872
     },
     {
       "titre": "Interview - Audrey Coudevylle : Quand les chansons racontent le sexisme",
       "date": "2026-10-22",
+      "noms": [
+        "Audrey Coudevylle",
+        "Université Polytechnique Hauts-de-France",
+        "Yvonne George",
+        "Anne Sylvestre"
+      ],
       "audio": "https://anchor.fm/s/56210ca4/podcast/play/127897598/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-22%2F17d7f6d9-3ca9-17c5-77e9-0d1757d970bc.mp3",
       "duree": 2176
     },
     {
       "titre": "Interview - Les femmes sur Wikipedia grâce au collectif les sans pagEs",
       "date": "2026-09-07",
+      "noms": [
+        "Céline Assemat",
+        "Natacha Rault"
+      ],
       "audio": "https://anchor.fm/s/56210ca4/podcast/play/125318796/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-7%2Fba46a036-6eaa-cce0-dc3f-669366fe969f.mp3",
       "duree": 1690
     },
     {
       "titre": "Interview - Héloïse Pérès-Boulet sur le design textile",
       "date": "2026-07-21",
+      "noms": [
+        "Héloïse Pérès-Boulet",
+        "Textile Recherche",
+        "École Duperré",
+        "Charlotte David"
+      ],
       "audio": "https://anchor.fm/s/56210ca4/podcast/play/123127769/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-21%2F9cf5a43d-e089-2e50-8866-ed79b34a8138.mp3",
       "duree": 1164
-    },
-    {
-      "titre": "Interview - Nathalie Freidel, Sévigné dans le cercle des femmes",
-      "date": "2026-07-18",
-      "audio": "https://anchor.fm/s/56210ca4/podcast/play/122992331/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-18%2F3eff46de-d40a-70e0-4b56-265495ee4528.mp3",
-      "duree": 1698
     }
   ],
-  "derniere_activite": "2026-11-17",
-  "frequence_jours": 25
+  "derniere_activite": "2026-12-01",
+  "frequence_jours": 25,
+  "passages": [
+    {
+      "t": "Critique livre - Camille Zabka, Les agitées",
+      "d": "2026-12-01",
+      "n": [
+        "Camille Zabka",
+        "Camille Claudel",
+        "Elodie Pinel",
+        "Robert Laffont"
+      ]
+    },
+    {
+      "t": "Interview - Sarah Barukh sur la place des hommes dans le féminisme",
+      "d": "2026-11-17",
+      "n": [
+        "Sarah Barukh",
+        "Harper Collins"
+      ]
+    },
+    {
+      "t": "Interview - Audrey Coudevylle : Quand les chansons racontent le sexisme",
+      "d": "2026-10-22",
+      "n": [
+        "Audrey Coudevylle",
+        "Université Polytechnique Hauts-de-France",
+        "Yvonne George",
+        "Anne Sylvestre"
+      ]
+    },
+    {
+      "t": "Interview - Les femmes sur Wikipedia grâce au collectif les sans pagEs",
+      "d": "2026-09-07",
+      "n": [
+        "Céline Assemat",
+        "Natacha Rault"
+      ]
+    },
+    {
+      "t": "Interview - Héloïse Pérès-Boulet sur le design textile",
+      "d": "2026-07-21",
+      "n": [
+        "Héloïse Pérès-Boulet",
+        "Textile Recherche",
+        "École Duperré",
+        "Charlotte David"
+      ]
+    },
+    {
+      "t": "Interview - Nathalie Freidel, Sévigné dans le cercle des femmes",
+      "d": "2026-07-18",
+      "n": [
+        "Nathalie Freidel",
+        "Université Wilfrid Laurier",
+        "Madame de Sévigné",
+        "Ancien Régime"
+      ]
+    },
+    {
+      "t": "Critique Spectacle - Soeurs Jumelles co-fondé par Julie Gayet, un festival féministe",
+      "d": "2026-06-29",
+      "n": [
+        "Critique Spectacle",
+        "Soeurs Jumelles",
+        "Julie Gayet"
+      ]
+    },
+    {
+      "t": "Interview - Delphine Elisa Roux : L'art de survivre aux filles",
+      "d": "2026-05-23",
+      "n": [
+        "Delphine Elisa Roux",
+        "Delphine-Elisa Roux"
+      ]
+    },
+    {
+      "t": "Interview - Violaine de Filippis-Abate sur le backlash",
+      "d": "2026-02-02",
+      "n": [
+        "Violaine de Filippis-Abate"
+      ]
+    },
+    {
+      "t": "Critique films - The Holiday et Hantés par ses ex, films de Noël !",
+      "d": "2025-12-21",
+      "n": [
+        "Chant de Noël de Dickens"
+      ]
+    },
+    {
+      "t": "Interview - Lucia Sillig, Game ovaire",
+      "d": "2025-11-29",
+      "n": [
+        "Lucia Sillig",
+        "Game Ovaire"
+      ]
+    },
+    {
+      "t": "Critique livre - Margaret Atwood, Le livre des vies",
+      "d": "2025-11-19",
+      "n": [
+        "Margaret Atwood",
+        "Robert Laffont",
+        "Handmaid’s Tale",
+        "Bruce Miller"
+      ]
+    },
+    {
+      "t": "Interview - Sophie Bénard sur les groupies",
+      "d": "2025-10-19",
+      "n": [
+        "Sophie Bénard",
+        "Ed Sheeran"
+      ]
+    },
+    {
+      "t": "Interview - Bernard Cabanier, le labyrinthe et Garcia Lorca",
+      "d": "2025-09-30",
+      "n": [
+        "Bernard Cabanier",
+        "Garcia Lorca",
+        "Frederico Garcia Lorca",
+        "Bernarda Alba"
+      ]
+    },
+    {
+      "t": "Critique série - Miss Austen (BBC)",
+      "d": "2025-09-19",
+      "n": [
+        "Miss Austen",
+        "Jane Austen"
+      ]
+    },
+    {
+      "t": "Critique livre - Maud Ventura, Célèbre",
+      "d": "2025-08-16",
+      "n": [
+        "Maud Ventura"
+      ]
+    },
+    {
+      "t": "Interview - Aurore Evain à propos de William Shakespeare et Mary Sidney",
+      "d": "2025-07-09",
+      "n": [
+        "Aurore Evain",
+        "William Shakespeare",
+        "Mary Sidney",
+        "Talents Hauts",
+        "Perry Gethner"
+      ]
+    },
+    {
+      "t": "Interview - Tonie Behar, romancière",
+      "d": "2025-05-24",
+      "n": [
+        "Tonie Behar"
+      ]
+    },
+    {
+      "t": "Interview - Mémoire de la déportation avec Dominique Ancelet-Netter et Sandrine Weil",
+      "d": "2025-05-08",
+      "n": [
+        "Dominique Ancelet-Netter",
+        "Sandrine Weil"
+      ]
+    },
+    {
+      "t": "Critique séries - Adolescence & The White Lotus 3",
+      "d": "2025-04-23",
+      "n": [
+        "White Lotus"
+      ]
+    },
+    {
+      "t": "Critique docu - De rockstar à tueur : le cas Cantat",
+      "d": "2025-04-10",
+      "n": [
+        "Bertrand Cantat"
+      ]
+    },
+    {
+      "t": "Interview - Lorena Medina sur les femmes dans le tango (en espagnol)",
+      "d": "2025-02-02",
+      "n": [
+        "Lorena Medina",
+        "Piropo Tango",
+        "Buenos Aires"
+      ]
+    },
+    {
+      "t": "Interview - Maëlys Beulque sur les femmes dans la tech",
+      "d": "2025-01-19",
+      "n": [
+        "Maëlys Beulque",
+        "Gender Scan",
+        "Tech Entrepreneure",
+        "International Management School de Genève"
+      ]
+    },
+    {
+      "t": "Interview - Lauren Malka pour Mangeuses",
+      "d": "2024-11-24",
+      "n": [
+        "Lauren Malka",
+        "Livres Hebdo"
+      ]
+    },
+    {
+      "t": "Critique série - Veronica Mars",
+      "d": "2024-11-02",
+      "n": [
+        "Veronica Mars",
+        "Kate Harding",
+        "Alarming Rise",
+        "Rape Culture",
+        "We Can Do"
+      ]
+    },
+    {
+      "t": "Critique livres - Tiffany Tavernier, En vérité, Alice",
+      "d": "2024-10-30",
+      "n": [
+        "Tiffany Tavernier"
+      ]
+    },
+    {
+      "t": "Portrait - Daphne du Maurier",
+      "d": "2024-10-19",
+      "n": [
+        "Daphne du Maurier",
+        "Tatiana de Rosnay",
+        "Parisien Notre"
+      ]
+    },
+    {
+      "t": "Interview - Enseigner la poésie avec Claire Tastet",
+      "d": "2024-10-12",
+      "n": [
+        "Claire Tastet",
+        "Claire Claire Tastet",
+        "Kukum de Michel Jean",
+        "Prix Maya",
+        "Savoir Animal Prix Maya"
+      ]
+    },
+    {
+      "t": "Interview - Octobre rose avec Sandrine Weil",
+      "d": "2024-10-08",
+      "n": [
+        "Sandrine Weil",
+        "Lettres Modernes",
+        "Amant de Duras",
+        "Estournelles de Constant de La Flèche",
+        "Nouvelle Chance"
+      ]
+    },
+    {
+      "t": "Vocal - Johanna Cincinatis Abramowicz, Elles vécurent heureuses",
+      "d": "2024-10-02",
+      "n": [
+        "Johanna Cincinatis Abramowicz"
+      ]
+    },
+    {
+      "t": "Interview - Anne Clotilde Ziégler, Qu'est-ce que l'emprise ?",
+      "d": "2024-09-27",
+      "n": [
+        "Anne Clotilde Ziégler",
+        "Marc Joly"
+      ]
+    },
+    {
+      "t": "Critique roman - Anne-Sophie Brasme, Ce qu'on devient",
+      "d": "2024-09-25",
+      "n": [
+        "Anne-Sophie Brasme",
+        "Emmanuelle Lambert"
+      ]
+    },
+    {
+      "t": "Critique roman - Emmanuelle Lambert, Aucun respect",
+      "d": "2024-09-16",
+      "n": [
+        "Emmanuelle Lambert",
+        "Alain Robbe-Grillet",
+        "Nouveau Roman"
+      ]
+    },
+    {
+      "t": "Interview - Catherine Le Magueresse - Les pièges du consentement",
+      "d": "2024-09-07",
+      "n": [
+        "Catherine Le Magueresse"
+      ]
+    },
+    {
+      "t": "Critique roman - Rebecca",
+      "d": "2024-08-31",
+      "n": [
+        "Rebecca de Daphne du Maurier",
+        "Matriochka Living",
+        "Guardian On",
+        "Daphne Du Maurier’s Rebecca",
+        "Transfictions Les"
+      ]
+    },
+    {
+      "t": "Critique ciné - Hommage à Gena Rowlands",
+      "d": "2024-08-17",
+      "n": [
+        "Gena Rowlands",
+        "Opening Night de John Cassavetes"
+      ]
+    },
+    {
+      "t": "Analyse - Adelita, Valentina, Cucaracha",
+      "d": "2024-07-19",
+      "n": [
+        "Julien Clerc",
+        "Monique Wittig",
+        "Révolution Mexicaine"
+      ]
+    },
+    {
+      "t": "Critique série - Jessica Jones et la culture du viol",
+      "d": "2024-07-12",
+      "n": [
+        "Jessica Jones",
+        "Krysten Ritter",
+        "Verge Jessica Jones",
+        "Universidad de Ciencias Empresariales y Sociales",
+        "Verba Volant"
+      ]
+    },
+    {
+      "t": "Interview - Christophe Furon : Les femmes pendant la Guerre de Cent ans",
+      "d": "2024-06-24",
+      "n": [
+        "Christophe Furon",
+        "Guerre de Cent",
+        "Poton de Xantrailles",
+        "Moyen Âge",
+        "Jeanne Hachette"
+      ]
+    },
+    {
+      "t": "Critique roman- En cas de malheur, le continuum féminicidaire",
+      "d": "2024-06-22",
+      "n": [
+        "Claude Autant-Lara",
+        "Brigitte Bardot"
+      ]
+    },
+    {
+      "t": "Interview - Nina Menkes : Femmes réalisatrices et male gaze",
+      "d": "2024-05-26",
+      "n": [
+        "Nina Menkes",
+        "Sofia Coppola",
+        "Magdalena Viraga de Nina Menkes",
+        "Saint Omer",
+        "Alice Diop"
+      ]
+    },
+    {
+      "t": "Interview - Manuel Alduy (Francetv) : Cannes et #MeToo",
+      "d": "2024-05-21",
+      "n": [
+        "Manuel Alduy",
+        "Judith Godrèche",
+        "Vincent Lindon",
+        "France Télévisions"
+      ]
+    },
+    {
+      "t": "Interview - Catherine Missonnier sur l'emprise maternelle",
+      "d": "2024-05-01",
+      "n": [
+        "Catherine Missonnier"
+      ]
+    },
+    {
+      "t": "Critique roman - Les Boucanières d'Edith Wharton",
+      "d": "2024-03-29",
+      "n": [
+        "Edith Wharton",
+        "Annabelle Saint Georges",
+        "Buccaneers Pour"
+      ]
+    },
+    {
+      "t": "Interview - Fanny Joly, itinéraire d'une autrice jeunesse",
+      "d": "2024-03-24",
+      "n": [
+        "Fanny Joly",
+        "Sylvie Joly",
+        "Eva Joly",
+        "Aime Lire"
+      ]
+    }
+  ]
 }

@@ -30,36 +30,474 @@
   "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
+      "titre": "Ils ont tout quitté pour vivre leur rêve en Normandie | La Roquerie –",
+      "date": "2026-12-04",
+      "noms": [
+        "Bastien de Changy",
+        "Aurélie Debiève",
+        "Roquerie Farmhouse"
+      ],
+      "audio": "https://sphinx.acast.com/p/open/s/681b66d85acb8b715fc2da38/e/6b11a188c67dfb838010e927/media.mp3",
+      "duree": 3526
+    },
+    {
+      "titre": "Wagyu, côte de bœuf, maturation : les secrets de METZGER FRÈRES à Rungis",
+      "date": "2026-11-27",
+      "noms": [
+        "Direction Rungis",
+        "Paul Dubost",
+        "Metzger Frères"
+      ],
+      "audio": "https://sphinx.acast.com/p/open/s/681b66d85acb8b715fc2da38/e/6b083a60ae6c02a868921faf/media.mp3",
+      "duree": 3124
+    },
+    {
       "titre": "LES CHEFS SE METTENT A TABLE : 🇨🇳 DE L'USINE À 13 ANS AUX CUISINES D'UN RESTAURANT ÉTOILÉ MICHELIN !",
       "date": "2026-11-20",
+      "noms": [
+        "Imperial Treasure",
+        "Guide Michelin",
+        "Gao Xiaosheng",
+        "Chef Gao Xiaosheng"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/681b66d85acb8b715fc2da38/e/6b004a0d357d3a43ad1e1d90/media.mp3",
       "duree": 2817
     },
     {
       "titre": "LES CHEFS SE METTENT A TABLE : 🇨🇳 DE L'USINE À 13 ANS AUX CUISINES D'UN RESTAURANT ÉTOILÉ MICHELIN !",
       "date": "2026-11-13",
+      "noms": [
+        "Imperial Treasure",
+        "Guide Michelin",
+        "Gao Xiaosheng",
+        "Chef Gao Xiaosheng"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/681b66d85acb8b715fc2da38/e/6af6e5a379bddcbf53cc015a/media.mp3",
       "duree": 2787
     },
     {
       "titre": "LES CHEFS SE METTENT A TABLE : Géraldine Lacourte & Richard Desvignes, l'aventure passionnée d'une vie de vign",
       "date": "2026-11-06",
+      "noms": [
+        "Petite Montagne de Reims",
+        "Géraldine Lacourte",
+        "Richard Desvignes",
+        "Domaine Lacourte-Godbillon",
+        "Premier Cru"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/681b66d85acb8b715fc2da38/e/6aeb1c49f502e64dc4667869/media.mp3",
       "duree": 3350
-    },
-    {
-      "titre": "LES CHEFS SE METTENT A TABLE : Virginie Giboire, cuisine passion étoilée & racines bretonnes",
-      "date": "2026-10-30",
-      "audio": "https://sphinx.acast.com/p/open/s/681b66d85acb8b715fc2da38/e/6ae2045c5a3cc3c4c44ae712/media.mp3",
-      "duree": 3328
-    },
-    {
-      "titre": "LES CHEFS SE METTENT A TABLE : Virginie Giboire, cuisine passion étoilée & racines bretonnes",
-      "date": "2026-10-23",
-      "audio": "https://sphinx.acast.com/p/open/s/681b66d85acb8b715fc2da38/e/6ad9069b85adacac7de5992c/media.mp3",
-      "duree": 2977
     }
   ],
-  "derniere_activite": "2026-11-20",
-  "frequence_jours": 7
+  "derniere_activite": "2026-12-04",
+  "frequence_jours": 7,
+  "passages": [
+    {
+      "t": "Ils ont tout quitté pour vivre leur rêve en Normandie | La Roquerie –",
+      "d": "2026-12-04",
+      "n": [
+        "Bastien de Changy",
+        "Aurélie Debiève",
+        "Roquerie Farmhouse"
+      ]
+    },
+    {
+      "t": "Wagyu, côte de bœuf, maturation : les secrets de METZGER FRÈRES à Rungis",
+      "d": "2026-11-27",
+      "n": [
+        "Direction Rungis",
+        "Paul Dubost",
+        "Metzger Frères"
+      ]
+    },
+    {
+      "t": "LES CHEFS SE METTENT A TABLE : 🇨🇳 DE L'USINE À 13 ANS AUX CUISINES D'UN RESTAURANT ÉTOILÉ MICHELIN !",
+      "d": "2026-11-20",
+      "n": [
+        "Imperial Treasure",
+        "Guide Michelin",
+        "Gao Xiaosheng",
+        "Chef Gao Xiaosheng"
+      ]
+    },
+    {
+      "t": "LES CHEFS SE METTENT A TABLE : 🇨🇳 DE L'USINE À 13 ANS AUX CUISINES D'UN RESTAURANT ÉTOILÉ MICHELIN !",
+      "d": "2026-11-13",
+      "n": [
+        "Imperial Treasure",
+        "Guide Michelin",
+        "Gao Xiaosheng",
+        "Chef Gao Xiaosheng"
+      ]
+    },
+    {
+      "t": "LES CHEFS SE METTENT A TABLE : Géraldine Lacourte & Richard Desvignes, l'aventure passionnée d'une vie de vign",
+      "d": "2026-11-06",
+      "n": [
+        "Géraldine Lacourte",
+        "Richard Desvignes",
+        "Petite Montagne de Reims",
+        "Domaine Lacourte-Godbillon",
+        "Premier Cru"
+      ]
+    },
+    {
+      "t": "LES CHEFS SE METTENT A TABLE : Virginie Giboire, cuisine passion étoilée & racines bretonnes",
+      "d": "2026-10-30",
+      "n": [
+        "Virginie Giboire",
+        "Guide Michelin"
+      ]
+    },
+    {
+      "t": "LES CHEFS SE METTENT A TABLE : Virginie Giboire, cuisine passion étoilée & racines bretonnes",
+      "d": "2026-10-23",
+      "n": [
+        "Virginie Giboire",
+        "Guide Michelin"
+      ]
+    },
+    {
+      "t": "LES CHEFS SE METTENT A TABLE : Virginie Basselot, l'audace de la cheffe étoilée dans la haute gastronomie",
+      "d": "2026-10-16",
+      "n": [
+        "Virginie Basselot",
+        "Meilleur Ouvrier de France"
+      ]
+    },
+    {
+      "t": "LES CHEFS SE METTENT A TABLE : Masaki Nagao, l'élégance japonaise au service de l'étoilé",
+      "d": "2026-10-09",
+      "n": [
+        "Masaki Nagao",
+        "Originaire du Japon"
+      ]
+    },
+    {
+      "t": "LES CHEFS SE METTENT A TABLE : Masaki Nagao, l'élégance japonaise au service de l'étoilé",
+      "d": "2026-10-02",
+      "n": [
+        "Masaki Nagao",
+        "Originaire du Japon"
+      ]
+    },
+    {
+      "t": "LES CHEFS SE METTENT A TABLE : Étienne Dupont, la générosité d'une grande maison familiale",
+      "d": "2026-09-25",
+      "n": [
+        "Étienne Dupont",
+        "Domaine Dupont",
+        "Merci Étienne"
+      ]
+    },
+    {
+      "t": "LES CHEFS SE METTENT A TABLE : Bruno Doucet, immersion au cœur de la bistronomie contemporaine",
+      "d": "2026-09-18",
+      "n": [
+        "Bruno Doucet",
+        "Comptoir du Relais",
+        "Grand Véfour"
+      ]
+    },
+    {
+      "t": "LES CHEFS SE METTENT A TABLE : Alan Geaam, la destinée étoilée du chef autodidacte",
+      "d": "2026-09-11",
+      "n": [
+        "Alan Geaam",
+        "Auberge Nicolas Flamel"
+      ]
+    },
+    {
+      "t": "LES CHEFS SE METTENT A TABLE : Ilane Tinchant, le fabuleux destin du jeune chef étoilé",
+      "d": "2026-09-04",
+      "n": [
+        "Ilane Tinchant"
+      ]
+    },
+    {
+      "t": "LES CHEFS SE METTENT A TABLE : Christophe Bacquié, passion méditerranéenne & haute gastronomie",
+      "d": "2026-08-28",
+      "n": [
+        "Christophe Bacquié",
+        "Hôtel du Castellet"
+      ]
+    },
+    {
+      "t": "LES CHEFS SE METTENT A TABLE : Hors-Série Jura, balade conviviale & gourmande avec Fabien Pairon",
+      "d": "2026-07-31",
+      "n": [
+        "Hors-Série Jura",
+        "Fabien Pairon",
+        "Domaine Novice",
+        "Yves Roy",
+        "Maison du Comté"
+      ]
+    },
+    {
+      "t": "LES CHEFS SE METTENT A TABLE : Maxime Aliano, la passion de la viande maturée d'exception",
+      "d": "2026-07-24",
+      "n": [
+        "Maxime Aliano"
+      ]
+    },
+    {
+      "t": "LES CHEFS SE METTENT A TABLE : Akané Monavon, la cuisine du monde comme lien universel",
+      "d": "2026-07-17",
+      "n": [
+        "Akané Monavon",
+        "Merci Akané"
+      ]
+    },
+    {
+      "t": "LES CHEFS SE METTENT A TABLE : Olivier Valade, l'inspiration étoilée d'une cuisine terre-mer",
+      "d": "2026-07-10",
+      "n": [
+        "Olivier Valade",
+        "Château Saint-Jean"
+      ]
+    },
+    {
+      "t": "LES CHEFS SE METTENT A TABLE : Christelle Lorho, l'art d'aimer le fromage et de le faire aimer en famille",
+      "d": "2026-07-03",
+      "n": [
+        "Christelle Lorho",
+        "Meilleure Ouvrière de France Fromagère",
+        "Maison Lorho"
+      ]
+    },
+    {
+      "t": "LES CHEFS SE METTENT A TABLE : Jean-Michel Carrette, une histoire de famille, de passion & de créativité",
+      "d": "2026-06-26",
+      "n": [
+        "Jean-Michel Carrette",
+        "Terrasses de Tournus"
+      ]
+    },
+    {
+      "t": "LES CHEFS SE METTENT A TABLE : Julien Guénée, le goût de l'excellence & la passion des concours",
+      "d": "2026-06-19",
+      "n": [
+        "Julien Guénée",
+        "Automobile Club de France"
+      ]
+    },
+    {
+      "t": "LES CHEFS SE METTENT A TABLE : Jeffrey Cagnes - une pâtisserie libre, généreuse & décomplexée (partie 2/2)",
+      "d": "2026-06-12",
+      "n": [
+        "Jeffrey Cagnes"
+      ]
+    },
+    {
+      "t": "LES CHEFS SE METTENT A TABLE : Jeffrey Cagnes - une pâtisserie libre, généreuse & décomplexée (partie 1/2)",
+      "d": "2026-06-05",
+      "n": [
+        "Jeffrey Cagnes"
+      ]
+    },
+    {
+      "t": "LES CHEFS SE METTENT A TABLE : William Frachot, à la recherche de l'émotion ultime",
+      "d": "2026-05-29",
+      "n": [
+        "William Frachot",
+        "Chapeau Rouge"
+      ]
+    },
+    {
+      "t": "LES CHEFS SE METTENT A TABLE : Christophe Dufossé, l'exigence étoilée au service du terroir",
+      "d": "2026-05-22",
+      "n": [
+        "Christophe Dufossé",
+        "Domaine de Beaulieu"
+      ]
+    },
+    {
+      "t": "LES CHEFS SE METTENT A TABLE : Priscilla Trâm, une cheffe autodidacte pour une bistronomie métissée",
+      "d": "2026-05-15",
+      "n": [
+        "Priscilla Trâm"
+      ]
+    },
+    {
+      "t": "LES CHEFS SE METTENT A TABLE : Jacky Ribault, les 1001 vies gastronomiques du chef étoilé",
+      "d": "2026-05-08",
+      "n": [
+        "Jacky Ribault"
+      ]
+    },
+    {
+      "t": "LES CHEFS SE METTENT A TABLE : Adriano Farano, la panification engagée",
+      "d": "2026-05-01",
+      "n": [
+        "Adriano Farano",
+        "Pane Vivo"
+      ]
+    },
+    {
+      "t": "LES CHEFS SE METTENT A TABLE : Andres Ramirez, la fusion nippo-colombienne",
+      "d": "2026-04-24",
+      "n": [
+        "Andres Ramirez",
+        "Tropical Izakaya"
+      ]
+    },
+    {
+      "t": "LES CHEFS SE METTENT A TABLE : Thomas Boullault, l'art de recevoir",
+      "d": "2026-04-17",
+      "n": [
+        "Thomas Boullault"
+      ]
+    },
+    {
+      "t": "LES CHEFS SE METTENT A TABLE : Hugo Riboulet, réconcilier gastronomie & street food",
+      "d": "2026-04-10",
+      "n": [
+        "Hugo Riboulet",
+        "Vainqueur de Top Chef"
+      ]
+    },
+    {
+      "t": "LES CHEFS SE METTENT A TABLE : Jade Genin, le chocolat dans la peau",
+      "d": "2026-04-03",
+      "n": [
+        "Jade Genin",
+        "Jacques Genin"
+      ]
+    },
+    {
+      "t": "LES CHEFS SE METTENT A TABLE : L'incroyable reconversion du chef italien",
+      "d": "2026-03-27",
+      "n": [
+        "Francesco Garzone"
+      ]
+    },
+    {
+      "t": "LES CHEFS SE METTENT A TABLE : Caleigh Megless, l'âme d'une cuisine végétale engagée",
+      "d": "2026-03-20",
+      "n": [
+        "Caleigh Megless"
+      ]
+    },
+    {
+      "t": "LES CHEFS SE METTENT A TABLE : Concours Général Agricole 2026 x Gregory Cohen",
+      "d": "2026-03-13",
+      "n": [
+        "Concours Général Agricole",
+        "Gregory Cohen"
+      ]
+    },
+    {
+      "t": "LES CHEFS SE METTENT A TABLE : Mateo Latorre, une passion franco-colombienne",
+      "d": "2026-03-06",
+      "n": [
+        "Mateo Latorre"
+      ]
+    },
+    {
+      "t": "LES CHEFS SE METTENT A TABLE : Emmanuelle Papin, à la découverte des secrets de l'huître d'excellence",
+      "d": "2026-02-27",
+      "n": [
+        "Emmanuelle Papin",
+        "Direction La Tremblade",
+        "Huîtres Yves Papin",
+        "Concours Général Agricole de Paris"
+      ]
+    },
+    {
+      "t": "LES CHEFS SE METTENT A TABLE : Olivier Jean, dans la tête d'un chef 2 étoiles",
+      "d": "2026-02-20",
+      "n": [
+        "Olivier Jean"
+      ]
+    },
+    {
+      "t": "LES CHEFS SE METTENT A TABLE : Fabien Pairon, un parcours hors norme",
+      "d": "2026-02-13",
+      "n": [
+        "Fabien Pairon",
+        "Auberge Communale"
+      ]
+    },
+    {
+      "t": "LES CHEFS SE METTENT A TABLE : Lucas Felzine, la sincérité dans l'assiette",
+      "d": "2026-02-06",
+      "n": [
+        "Lucas Felzine",
+        "Petits Parisiens"
+      ]
+    },
+    {
+      "t": "LES CHEFS SE METTENT À TABLE – Épisode : Fabrice Langlois (Sommelier, Ducasse – Le Baccara, Paris)",
+      "d": "2026-01-30",
+      "n": [
+        "Fabrice Langlois"
+      ]
+    },
+    {
+      "t": "LES CHEFS SE METTENT À TABLE – Épisode : Fabrice Langlois (Sommelier, Ducasse – Le Baccara, Paris)",
+      "d": "2026-01-23",
+      "n": [
+        "Fabrice Langlois"
+      ]
+    },
+    {
+      "t": "Les Chefs se mettent à table avec Anthony Pautrat champion de France du Burger 2024",
+      "d": "2026-01-16",
+      "n": [
+        "Anthony Pautrat",
+        "France du Burger",
+        "Champion de France du Burger"
+      ]
+    },
+    {
+      "t": "Les Chefs se mettent à table avec Anthony Potrat, champion de france du Burger 2024",
+      "d": "2026-01-09",
+      "n": [
+        "Anthony Potrat",
+        "Champion de France du Burger"
+      ]
+    },
+    {
+      "t": "Les Chefs se mettent à table : Sébastien Sanjou : exigence, vérité et respect du produit",
+      "d": "2026-01-02",
+      "n": [
+        "Sébastien Sanjou"
+      ]
+    },
+    {
+      "t": "Les Chefs se mettent à table avec Guillaume BESSON, 1 étoile Michelin",
+      "d": "2025-12-12",
+      "n": [
+        "Guillaume Besson",
+        "Aux Funambules"
+      ]
+    },
+    {
+      "t": "Les Chefs se mettent à table, hors série, sur le championnat du monde de tourte de gibier",
+      "d": "2025-12-05",
+      "n": [
+        "Championnat du Monde",
+        "Tourte de Gibier",
+        "Bruno Doucet",
+        "Olivier Nasti",
+        "Romuald Fassenet"
+      ]
+    },
+    {
+      "t": "Les Chefs se mettent à table avec Eric Guérin, chef de la mare aux oiseaux",
+      "d": "2025-11-28",
+      "n": [
+        "Eric Guérin",
+        "Parc Naturel Régional de Brière",
+        "Éric Guérin"
+      ]
+    },
+    {
+      "t": "Les Chefs se mettent à table avec Rachid Djillali",
+      "d": "2025-11-21",
+      "n": [
+        "Rachid Djillali"
+      ]
+    }
+  ]
 }

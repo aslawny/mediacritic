@@ -28,36 +28,341 @@
   "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
+      "titre": "Morvan, terre de sapins",
+      "date": "2026-12-06",
+      "noms": [
+        "Codirigeant des Pépinières Naudet",
+        "Noël du Morvan",
+        "Maud Domingues",
+        "L'échappée Morvan",
+        "Sophie Jovillard"
+      ],
+      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/cd128919-a14a-421b-8fac-d76623f1dd57.mp3?_=1796483881",
+      "duree": 1347
+    },
+    {
+      "titre": "Week-end à Prague",
+      "date": "2026-12-06",
+      "noms": [
+        "Prague Accueil",
+        "Café Slavia",
+        "Sophie Jovillard"
+      ],
+      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/1bf80411-3fff-40d8-b449-021b7ea78c38.mp3?_=1796483281",
+      "duree": 1581
+    },
+    {
+      "titre": "Savoie, 20.000 lieues sous les glaces",
+      "date": "2026-11-29",
+      "noms": [
+        "Persillé de Tignes"
+      ],
+      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/17f6d7dd-e7f4-4280-bbed-7aff4b202218.mp3?_=1796025781",
+      "duree": 1383
+    },
+    {
+      "titre": "Islande, terre de feu",
+      "date": "2026-11-29",
+      "noms": [
+        "Sophie Jovillard"
+      ],
+      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/647e9079-ef47-4695-a325-aba58534c9c8.mp3?_=1795827181",
+      "duree": 1380
+    },
+    {
       "titre": "Mexique et mariachis",
       "date": "2026-11-22",
+      "noms": [
+        "Alicia Leos",
+        "Arriera Somos",
+        "Indra Carrillo",
+        "Écoutez Destination",
+        "Sophie Jovillard"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/e64c87f9-a5f7-448e-9341-6bad91a7be87.mp3?_=1795424883",
       "duree": 1352
-    },
-    {
-      "titre": "Barcelonette, le Mexique français",
-      "date": "2026-11-22",
-      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/51fb7084-0694-41d1-bb54-e76e17207426.mp3?_=1795424881",
-      "duree": 1410
-    },
-    {
-      "titre": "Beaune, Capitale gourmande",
-      "date": "2026-11-15",
-      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/31af7f2c-d213-457b-8ed1-92aa3849ca0f.mp3?_=1794573191",
-      "duree": 1400
-    },
-    {
-      "titre": "Vertigineuse Tokyo",
-      "date": "2026-11-15",
-      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/c9e3c40b-9374-403e-a626-da789dd5d514.mp3?_=1794572582",
-      "duree": 1421
-    },
-    {
-      "titre": "In love de la Côte d'Amour",
-      "date": "2026-11-08",
-      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/bf4ab53d-e468-40dc-b8be-c4a92a8f3377.mp3?_=1794067982",
-      "duree": 1259
     }
   ],
-  "derniere_activite": "2026-11-22",
-  "frequence_jours": 0
+  "derniere_activite": "2026-12-06",
+  "frequence_jours": 0,
+  "passages": [
+    {
+      "t": "Morvan, terre de sapins",
+      "d": "2026-12-06",
+      "n": [
+        "Codirigeant des Pépinières Naudet",
+        "Noël du Morvan",
+        "Maud Domingues",
+        "L'échappée Morvan"
+      ]
+    },
+    {
+      "t": "Week-end à Prague",
+      "d": "2026-12-06",
+      "n": [
+        "Prague Accueil",
+        "Café Slavia"
+      ]
+    },
+    {
+      "t": "Savoie, 20.000 lieues sous les glaces",
+      "d": "2026-11-29",
+      "n": [
+        "Persillé de Tignes"
+      ]
+    },
+    {
+      "t": "Mexique et mariachis",
+      "d": "2026-11-22",
+      "n": [
+        "Alicia Leos",
+        "Arriera Somos",
+        "Indra Carrillo",
+        "Écoutez Destination"
+      ]
+    },
+    {
+      "t": "Barcelonette, le Mexique français",
+      "d": "2026-11-22",
+      "n": [
+        "Hélène Homps",
+        "Alpes du Sud",
+        "Villa La Sapinière",
+        "Celui de Sophie",
+        "Laurent Marais"
+      ]
+    },
+    {
+      "t": "Beaune, Capitale gourmande",
+      "d": "2026-11-15",
+      "n": [
+        "Jordan Billan",
+        "Clos du Cèdre",
+        "Hospices de Beaune",
+        "Route des Grands Crus",
+        "Côte de Nuits"
+      ]
+    },
+    {
+      "t": "Vertigineuse Tokyo",
+      "d": "2026-11-15",
+      "n": [
+        "Vertigineuse Tokyo",
+        "Ludovic Torreton",
+        "Tokyo Art",
+        "Adrien Albou",
+        "Écoutez Destination"
+      ]
+    },
+    {
+      "t": "In love de la Côte d'Amour",
+      "d": "2026-11-08",
+      "n": [
+        "Marie Pédron",
+        "Valérie Les Jardins",
+        "Nicolas Guérin",
+        "Bois Joubert"
+      ]
+    },
+    {
+      "t": "Costa Rica, la Pura Vida",
+      "d": "2026-11-08",
+      "n": [
+        "Costa Rica",
+        "Pura Vida",
+        "Jaguar Rescue Center",
+        "Puerto Viejo",
+        "Playa Cocles"
+      ]
+    },
+    {
+      "t": "Bretagne enchantée",
+      "d": "2026-11-01",
+      "n": [
+        "Yeun Elez",
+        "Malo Kervern",
+        "Bagad de Lann-Bihoué",
+        "Bagad Kemper"
+      ]
+    },
+    {
+      "t": "Édimbourg hantée",
+      "d": "2026-11-01",
+      "n": [
+        "South Bridge",
+        "Walter Scott",
+        "Robert Burns",
+        "Robert Louis Stevenson",
+        "Jonathan Billot"
+      ]
+    },
+    {
+      "t": "Castelnaudary, l'escale gourmande",
+      "d": "2026-10-25",
+      "n": [
+        "Grande Confrérie",
+        "Association des Amis",
+        "Cité de Carcassonne",
+        "Grand Bassin",
+        "Moyen Âge"
+      ]
+    },
+    {
+      "t": "Piquante Thaïlande",
+      "d": "2026-10-25",
+      "n": [
+        "Piquante Thaïlande",
+        "Chiang Rai",
+        "Phang Nga Elephant Park",
+        "Michel Blanc"
+      ]
+    },
+    {
+      "t": "Une histoire du Pays Toy",
+      "d": "2026-10-18",
+      "n": [
+        "Pays Toy",
+        "Henry Russell",
+        "Régis Latapie",
+        "Hôtel du Cirque",
+        "Cascade de Gavarnie"
+      ]
+    },
+    {
+      "t": "4 saisons à New York",
+      "d": "2026-10-18",
+      "n": [
+        "Upper East Side",
+        "World Trade Center",
+        "Liberty Island",
+        "Ellis Island",
+        "Governors Island"
+      ]
+    },
+    {
+      "t": "Lyon, sur les traces des Soyeux",
+      "d": "2026-10-11",
+      "n": [
+        "Meilleur Ouvrier de France",
+        "Ecoutez Destination"
+      ]
+    },
+    {
+      "t": "L'Ouzbékistan, sur la route de la soie",
+      "d": "2026-10-11",
+      "n": [
+        "Grand Rex"
+      ]
+    },
+    {
+      "t": "La Côte d'émeraude, perle de la Bretagne",
+      "d": "2026-10-04",
+      "n": [
+        "Atlas des Mondes",
+        "Marie Détrée"
+      ]
+    },
+    {
+      "t": "Le Pérou, entre Machu Picchu, montagnes sacrées et saveurs andines",
+      "d": "2026-10-04",
+      "n": [
+        "Machu Picchu"
+      ]
+    },
+    {
+      "t": "Le Périgord, passion châteaux en famille",
+      "d": "2026-09-27",
+      "n": [
+        "Ambassadrice Catherine Guyot",
+        "Roland Manouvrier"
+      ]
+    },
+    {
+      "t": "Sénégal, bienvenue en Casamance",
+      "d": "2026-09-27",
+      "n": [
+        "Ambassadeur Le",
+        "Raoul Coly",
+        "Sophie Raoul",
+        "Adama Ndiaye",
+        "Black Fashion Week"
+      ]
+    },
+    {
+      "t": "Les quatre couleurs du Beaujolais",
+      "d": "2026-09-20",
+      "n": [
+        "Ambassadrice Amélie Parret",
+        "Pierres Dorées",
+        "Sophie Amélie",
+        "Guillaume Mithieux",
+        "Maître Sommelier"
+      ]
+    },
+    {
+      "t": "Madère, la perle de l'Atlantique",
+      "d": "2026-09-20",
+      "n": [
+        "Ambassadeur Le",
+        "Benoît Sinthon",
+        "Sophie Benoît",
+        "Marie-Josée Lima",
+        "Lavradores de Funchal"
+      ]
+    },
+    {
+      "t": "Marseille secrète",
+      "d": "2026-09-13",
+      "n": [
+        "Judith Aziza",
+        "Histoire de Marseille",
+        "Anne-Christine Renard",
+        "Villa Santa Lucia"
+      ]
+    },
+    {
+      "t": "La Norvège et ses Fjords",
+      "d": "2026-09-13",
+      "n": [
+        "Anne-Sophie Drouet",
+        "Nathalie Thivot"
+      ]
+    },
+    {
+      "t": "Les Baux de Provence éveillent vos sens",
+      "d": "2026-09-06",
+      "n": [
+        "Baux de Provence",
+        "Ambassadrice Elsa Lenthal",
+        "Émilie Hugues",
+        "Moulin Castelas",
+        "Ecoutez Destination"
+      ]
+    },
+    {
+      "t": "La Californie, le \"golden state\" tourné vers l'océan",
+      "d": "2026-09-06",
+      "n": [
+        "Ambassadrice Laurie Gounelle",
+        "Golden State",
+        "San Diego",
+        "Joshua Tree",
+        "Élodie Introia"
+      ]
+    },
+    {
+      "t": "Le Berry, un patrimoine exceptionnel au cœur de la France",
+      "d": "2026-08-30",
+      "n": [
+        "George Sand"
+      ]
+    },
+    {
+      "t": "Lisbonne, une des plus belles capitales d'Europe",
+      "d": "2026-08-30",
+      "n": [
+        "Mario de Castro"
+      ]
+    }
+  ]
 }

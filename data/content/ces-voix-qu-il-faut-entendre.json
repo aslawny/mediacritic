@@ -89,25 +89,29 @@
   "derniere_activite": "2024-06-12",
   "frequence_jours": 22,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-08",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mosthelpful",
+    "releve": "2026-12-09",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "vcruvellier",
+        "titre": "Un podcast pour se questionner et apprendre",
+        "texte": "Un super podcast, avec de très bons invités et un très bon intervieweur, Simon, qui arrivent souvent à m’intéresser à des sujets sur lesquels je ne serai pas forcément allé me renseigner."
+      },
+      {
+        "note": 5,
+        "auteur": "Pierre Stephane",
+        "titre": "Voix",
+        "texte": "🙏 Merci de permettre avec ce podcast de laisser le temps de comprendre grâce au temps accordé à vos invités !"
+      },
+      {
+        "note": 5,
+        "auteur": "La Muse en parle",
+        "titre": "Merci",
+        "texte": "Un grand merci pour ces voix. Et en effet, il faut les entendre. Merci de leur donner la parole, Simon"
+      }
     ]
   },
   "passages": [

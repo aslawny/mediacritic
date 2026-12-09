@@ -28,36 +28,607 @@
   "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
+      "titre": "AI Can Prove It. Does It Understand It? — Jeremy Avigad",
+      "date": "2026-12-07",
+      "noms": [
+        "Jeremy Avigad",
+        "Carnegie Mellon University",
+        "Leonardo de Moura",
+        "Microsoft Research",
+        "Kevin Buzzard's",
+        "Thomas Hales",
+        "Matthew Ballard"
+      ],
+      "audio": "https://traffic.megaphone.fm/APO4687334330.mp3",
+      "duree": 2851
+    },
+    {
       "titre": "What It Would Actually Take for a Machine to Have Agency (Michael Tomasello)",
       "date": "2026-11-19",
+      "noms": [
+        "Michael Tomasello",
+        "Max Planck Institute",
+        "Duke University",
+        "Cyber Fund"
+      ],
       "audio": "https://traffic.megaphone.fm/APO6444677352.mp3",
       "duree": 3993
     },
     {
       "titre": "Why Leibniz Couldn't Find the Mind Inside the Mill (Joscha Bach)",
       "date": "2026-11-02",
+      "noms": [
+        "Joscha Bach",
+        "California Institute",
+        "Machine Consciousness",
+        "Machine Consciousness Hypothesis",
+        "John Searle",
+        "Thomas Nagel",
+        "Anil Seth's",
+        "Mike Levin's"
+      ],
       "audio": "https://traffic.megaphone.fm/APO2351435168.mp3",
       "duree": 5827
     },
     {
       "titre": "Mathematics Just Changed Forever — Kevin Hartnett",
       "date": "2026-10-26",
+      "noms": [
+        "Kevin Hartnett",
+        "Cyber Fund",
+        "Thomas Hales",
+        "Kevin Hartnett's",
+        "Microsoft Research",
+        "Leonardo de Moura",
+        "Jeremy Avigad",
+        "Kevin Buzzard"
+      ],
       "audio": "https://traffic.megaphone.fm/APO6346747125.mp3",
       "duree": 5613
     },
     {
       "titre": "What Most People Get Wrong About Evolution | Akarsh Kumar",
       "date": "2026-10-10",
+      "noms": [
+        "Akarsh Kumar",
+        "Phillip Isola",
+        "Fractured Entangled Representation",
+        "Kenneth Stanley",
+        "Jeff Clune",
+        "Joel Lehman",
+        "Tim Scarfe",
+        "Bert Chan"
+      ],
       "audio": "https://traffic.megaphone.fm/APO3123732451.mp3",
       "duree": 2874
-    },
-    {
-      "titre": "How a Voice Agent Learns the Rhythm of Conversation — Shawn Wen",
-      "date": "2026-10-01",
-      "audio": "https://traffic.megaphone.fm/APO4192826989.mp3",
-      "duree": 4209
     }
   ],
-  "derniere_activite": "2026-11-19",
-  "frequence_jours": 3
+  "derniere_activite": "2026-12-07",
+  "frequence_jours": 5,
+  "passages": [
+    {
+      "t": "AI Can Prove It. Does It Understand It? — Jeremy Avigad",
+      "d": "2026-12-07",
+      "n": [
+        "Can Prove It",
+        "Does It Understand It",
+        "Jeremy Avigad",
+        "Carnegie Mellon University",
+        "Leonardo de Moura"
+      ]
+    },
+    {
+      "t": "What It Would Actually Take for a Machine to Have Agency (Michael Tomasello)",
+      "d": "2026-11-19",
+      "n": [
+        "It Would Actually",
+        "Have Agency",
+        "Michael Tomasello",
+        "Max Planck Institute",
+        "Duke University"
+      ]
+    },
+    {
+      "t": "Why Leibniz Couldn't Find the Mind Inside the Mill (Joscha Bach)",
+      "d": "2026-11-02",
+      "n": [
+        "Leibniz Couldn't Find",
+        "Mind Inside",
+        "Joscha Bach",
+        "California Institute",
+        "Machine Consciousness"
+      ]
+    },
+    {
+      "t": "Mathematics Just Changed Forever — Kevin Hartnett",
+      "d": "2026-10-26",
+      "n": [
+        "Mathematics Just Changed Forever",
+        "Kevin Hartnett",
+        "Cyber Fund",
+        "Thomas Hales",
+        "Kevin Hartnett's"
+      ]
+    },
+    {
+      "t": "What Most People Get Wrong About Evolution | Akarsh Kumar",
+      "d": "2026-10-10",
+      "n": [
+        "Most People Get",
+        "Wrong About Evolution",
+        "Akarsh Kumar",
+        "Phillip Isola",
+        "Fractured Entangled Representation"
+      ]
+    },
+    {
+      "t": "How a Voice Agent Learns the Rhythm of Conversation — Shawn Wen",
+      "d": "2026-10-01",
+      "n": [
+        "Voice Agent Learns",
+        "Shawn Wen",
+        "Tim Scarfe",
+        "Wispr Flow"
+      ]
+    },
+    {
+      "t": "Who Checks a Proof No Human Can Read? — Leo de Moura",
+      "d": "2026-09-30",
+      "n": [
+        "Proof No Human Can",
+        "Leo de Moura",
+        "Leonardo de Moura",
+        "Tim Scarfe",
+        "Kim Morrison"
+      ]
+    },
+    {
+      "t": "When AI Research Starts Moving Faster Than Human Research - Zhengyao Jiang",
+      "d": "2026-09-26",
+      "n": [
+        "Research Starts Moving Faster",
+        "Than Human Research",
+        "Zhengyao Jiang",
+        "Tim Scarfe",
+        "Darwin Gödel Machine"
+      ]
+    },
+    {
+      "t": "How Deep Learning Finally Cracked Messy Tables - Frank Hutter",
+      "d": "2026-09-23",
+      "n": [
+        "Deep Learning Finally",
+        "Cracked Messy Tables",
+        "Frank Hutter",
+        "Prior Labs"
+      ]
+    },
+    {
+      "t": "Why Scaling Prediction Cannot Create Intelligence - Alexander Mattick",
+      "d": "2026-09-21",
+      "n": [
+        "Scaling Prediction Cannot",
+        "Create Intelligence",
+        "Alexander Mattick",
+        "Technology Nuremberg",
+        "Yannic Kilcher's Discord"
+      ]
+    },
+    {
+      "t": "How Physical AI Learns Across Language, Video and Action — Ming-Yu Liu",
+      "d": "2026-09-15",
+      "n": [
+        "Learns Across Language",
+        "Ming-Yu Liu",
+        "Cosmos Dreams",
+        "Jetson Thor"
+      ]
+    },
+    {
+      "t": "Speech Recognition Is Not a Solved Problem — Pavan Kumar Reddy",
+      "d": "2026-09-14",
+      "n": [
+        "Speech Recognition Is Not",
+        "Solved Problem",
+        "Pavan Kumar Reddy",
+        "Tim Scarfe",
+        "Voxtral Chat"
+      ]
+    },
+    {
+      "t": "How Replication Could Teach Machines What Good Science Looks Like — Edward Hughes",
+      "d": "2026-09-11",
+      "n": [
+        "Replication Could Teach",
+        "Machines What Good Science",
+        "Looks Like",
+        "Edward Hughes",
+        "Chief Scientist"
+      ]
+    },
+    {
+      "t": "AI 2040: Plan A report - Daniel Kokotajlo & Thomas Larsen",
+      "d": "2026-09-08",
+      "n": [
+        "Daniel Kokotajlo",
+        "Thomas Larsen",
+        "Futures Project",
+        "Tim Scarfe",
+        "Cyber Fund"
+      ]
+    },
+    {
+      "t": "Designing How AI Grows — Tom McGrath",
+      "d": "2026-09-02",
+      "n": [
+        "Designing How",
+        "Chief Scientist",
+        "Tim Scarfe"
+      ]
+    },
+    {
+      "t": "Stealing Reasoning Traces from Proprietary LLM APIs — Ilia Shumailov & Alexander Panfilov",
+      "d": "2026-08-22",
+      "n": [
+        "Stealing Reasoning Traces",
+        "Ilia Shumailov",
+        "Alexander Panfilov",
+        "Tim Scarfe",
+        "Ross Anderson"
+      ]
+    },
+    {
+      "t": "Every Exponential Ends — Silicon Valley Forgot — Adam Becker",
+      "d": "2026-08-20",
+      "n": [
+        "Every Exponential Ends",
+        "Silicon Valley Forgot",
+        "Adam Becker",
+        "Astrophysicist Adam Becker",
+        "Tim Scarfe"
+      ]
+    },
+    {
+      "t": "AI Is Learning at the Wrong Level of Abstraction — Matthieu Wyart",
+      "d": "2026-08-10",
+      "n": [
+        "Wrong Level",
+        "Matthieu Wyart",
+        "Notion's Developer Platform",
+        "Tim Scarfe",
+        "From Carnot"
+      ]
+    },
+    {
+      "t": "How Researchers Test AI for Hidden Goals — Apollo Research",
+      "d": "2026-07-31",
+      "n": [
+        "Researchers Test",
+        "Hidden Goals",
+        "Apollo Research",
+        "Tim Scarfe",
+        "Apollo Research’s Alexander Meinke"
+      ]
+    },
+    {
+      "t": "Why a Nation Can't Outsource Its Frontier AI - Alistair Pullen (Cosine AI)",
+      "d": "2026-07-13",
+      "n": [
+        "Nation Can't Outsource Its",
+        "Alistair Pullen",
+        "Notion's Developer Platform",
+        "Tim Scarfe"
+      ]
+    },
+    {
+      "t": "The Benchmark With No Instructions — ARC-AGI-3 (winning team!)",
+      "d": "2026-07-01",
+      "n": [
+        "Benchmark With No",
+        "Tim Scarfe",
+        "Tufa Labs",
+        "Benjamin Crouzier",
+        "Jeroen Cottaar"
+      ]
+    },
+    {
+      "t": "The Thermodynamic AI Computing Chip - Thomas Ahle",
+      "d": "2026-06-28",
+      "n": [
+        "Computing Chip",
+        "Thomas Ahle",
+        "Normal Computing",
+        "Erik Curiel's",
+        "Normal Computing's"
+      ]
+    },
+    {
+      "t": "He won a Nobel here for AlphaFold. Then he left. - John Jumper",
+      "d": "2026-06-22",
+      "n": [
+        "John Jumper",
+        "Notion's Developer Platform",
+        "Nobel Prize",
+        "Tim Scarfe",
+        "Isomorphic Labs"
+      ]
+    },
+    {
+      "t": "When AI Decides You're a Threat — Brad Carson",
+      "d": "2026-05-31",
+      "n": [
+        "Decides You're",
+        "Brad Carson",
+        "Army's General Counsel",
+        "Acting Under Secretary",
+        "Responsible Innovation"
+      ]
+    },
+    {
+      "t": "Intelligence is collective, not artificial — Prof. Michael I. Jordan (UC Berkeley / Inria)",
+      "d": "2026-05-21",
+      "n": [
+        "Cyber Fund"
+      ]
+    },
+    {
+      "t": "The AI Models Smart Enough to Know They're Cheating — Beth Barnes & David Rein [METR]",
+      "d": "2026-05-04",
+      "n": [
+        "Models Smart Enough",
+        "Know They're Cheating",
+        "Beth Barnes",
+        "David Rein",
+        "Time Horizons"
+      ]
+    },
+    {
+      "t": "When AI Discovers The Next Transformer - Robert Lange (Sakana)",
+      "d": "2026-03-13",
+      "n": [
+        "Discovers The Next Transformer",
+        "Robert Lange",
+        "Shinka Evolve"
+      ]
+    },
+    {
+      "t": "\"Vibe Coding is a Slot Machine\" - Jeremy Howard",
+      "d": "2026-03-03",
+      "n": [
+        "Vibe Coding",
+        "Slot Machine",
+        "Jeremy Howard",
+        "Key Topics",
+        "Main Insights Discussed"
+      ]
+    },
+    {
+      "t": "Evolution \"Doesn't Need\" Mutation - Blaise Agüera y Arcas",
+      "d": "2026-02-16",
+      "n": [
+        "Doesn't Need",
+        "Blaise Agüera y Arcas"
+      ]
+    },
+    {
+      "t": "VAEs Are Energy-Based Models? [Dr. Jeff Beck]",
+      "d": "2026-01-25",
+      "n": [
+        "Energy-Based Models",
+        "Jeff Beck",
+        "Black Box Problem",
+        "Energy-Based Models Explained",
+        "Brain Might"
+      ]
+    },
+    {
+      "t": "Abstraction & Idealization: AI's Plato Problem [Mazviita Chirimuuta]",
+      "d": "2026-01-23",
+      "n": [
+        "Plato Problem",
+        "Mazviita Chirimuuta",
+        "Professor Mazviita Chirimuuta",
+        "Brain Abstracted"
+      ]
+    },
+    {
+      "t": "Why Every Brain Metaphor in History Has Been Wrong [SPECIAL EDITION]",
+      "d": "2026-01-23",
+      "n": [
+        "Every Brain Metaphor",
+        "History Has Been Wrong",
+        "Karl Friston",
+        "Professor Mazviita Chirimuuta",
+        "Francois Chollet"
+      ]
+    },
+    {
+      "t": "Bayesian Brain, Scientific Method, and Models [Dr. Jeff Beck]",
+      "d": "2025-12-31",
+      "n": [
+        "Bayesian Brain",
+        "Scientific Method",
+        "Jeff Beck",
+        "Changed Everything"
+      ]
+    },
+    {
+      "t": "Your Brain is Running a Simulation Right Now [Max Bennett]",
+      "d": "2025-12-30",
+      "n": [
+        "Simulation Right Now",
+        "Max Bennett",
+        "Brain Is",
+        "Guessing Machine",
+        "Rats Have Regrets"
+      ]
+    },
+    {
+      "t": "The 3 Laws of Knowledge [César Hidalgo]",
+      "d": "2025-12-27",
+      "n": [
+        "César Hidalgo",
+        "But César",
+        "Knowledge Follows Laws",
+        "Like Physics",
+        "You Can't Download"
+      ]
+    },
+    {
+      "t": "\"I Desperately Want To Live In The Matrix\" - Dr. Mike Israetel",
+      "d": "2025-12-24",
+      "n": [
+        "In The Matrix",
+        "Mike Israetel",
+        "Jared Feather",
+        "Big Questions",
+        "Simulation Debate"
+      ]
+    },
+    {
+      "t": "Making deep learning perform real algorithms with Category Theory (Andrew Dudzik, Petar Velichkovich, Taco Coh",
+      "d": "2025-12-22",
+      "n": [
+        "Category Theory",
+        "Andrew Dudzik",
+        "Petar Velichkovich",
+        "Taco Coh",
+        "Large Language Models"
+      ]
+    },
+    {
+      "t": "Are AI Benchmarks Telling The Full Story? [SPONSORED] (Andrew Gordon and Nora Petrova - Prolific)",
+      "d": "2025-12-20",
+      "n": [
+        "Benchmarks Telling The Full",
+        "Andrew Gordon",
+        "Nora Petrova",
+        "Artificial Intelligence",
+        "High Benchmark Scores"
+      ]
+    },
+    {
+      "t": "The Mathematical Foundations of Intelligence [Professor Yi Ma]",
+      "d": "2025-12-13",
+      "n": [
+        "Mathematical Foundations",
+        "Professor Yi Ma",
+        "Learning Deep Representations",
+        "Data Distributions",
+        "Professor Ma"
+      ]
+    },
+    {
+      "t": "Pedro Domingos: Tensor Logic Unifies AI Paradigms",
+      "d": "2025-12-08",
+      "n": [
+        "Pedro Domingos",
+        "Tensor Logic Unifies",
+        "Master Algorithm",
+        "Tensor Logic",
+        "Deep Learning"
+      ]
+    },
+    {
+      "t": "He Co-Invented the Transformer. Now: Continuous Thought Machines - Llion Jones and Luke Darlow [Sakana AI]",
+      "d": "2025-11-23",
+      "n": [
+        "He Co-Invented",
+        "Continuous Thought Machines",
+        "Llion Jones",
+        "Luke Darlow",
+        "Research Engineers"
+      ]
+    },
+    {
+      "t": "Why Humans Are Still Powering AI [Sponsored]",
+      "d": "2025-11-03",
+      "n": [
+        "Humans Are Still",
+        "Silicon Valley",
+        "Phelim Bradley"
+      ]
+    },
+    {
+      "t": "The Universal Hierarchy of Life - Prof. Chris Kempes [SFI]",
+      "d": "2025-10-25",
+      "n": [
+        "Universal Hierarchy",
+        "Chris Kempes",
+        "Santa Fe Institute"
+      ]
+    },
+    {
+      "t": "Google Researcher Shows Life \"Emerges From Code\" - Blaise Agüera y Arcas",
+      "d": "2025-10-21",
+      "n": [
+        "Google Researcher Shows Life",
+        "Emerges From Code",
+        "Blaise Agüera y Arcas",
+        "Joscha Bach"
+      ]
+    },
+    {
+      "t": "The Secret Engine of AI - Prolific [Sponsored] (Sara Saab, Enzo Blindow)",
+      "d": "2025-10-18",
+      "n": [
+        "Secret Engine",
+        "Sara Saab",
+        "Enzo Blindow",
+        "Joscha Bach"
+      ]
+    },
+    {
+      "t": "AI Agents Can Code 10,000 Lines of Hacking Tools In Seconds - Dr. Ilia Shumailov (ex-GDM)",
+      "d": "2025-10-04",
+      "n": [
+        "Agents Can Code",
+        "Hacking Tools In Seconds",
+        "Ilia Shumailov",
+        "Security Researcher",
+        "Joscha Bach"
+      ]
+    },
+    {
+      "t": "New top score on ARC-AGI-2-pub (29.4%) - Jeremy Berman",
+      "d": "2025-09-27",
+      "n": [
+        "Jeremy Berman",
+        "Joscha Bach"
+      ]
+    },
+    {
+      "t": "Deep Learning is Not So Mysterious or Different - Prof. Andrew Gordon Wilson (NYU)",
+      "d": "2025-09-19",
+      "n": [
+        "Deep Learning",
+        "Not So Mysterious",
+        "Andrew Gordon Wilson",
+        "Professor Andrew Wilson",
+        "Benjamin Crouzier"
+      ]
+    },
+    {
+      "t": "Karl Friston - Why Intelligence Can't Get Too Large (Goldilocks principle)",
+      "d": "2025-09-10",
+      "n": [
+        "Karl Friston",
+        "Intelligence Can't Get",
+        "Too Large",
+        "Professor Karl Friston",
+        "Professor Friston's"
+      ]
+    },
+    {
+      "t": "The Day AI Solves My Puzzles Is The Day I Worry (Prof. Cristopher Moore)",
+      "d": "2025-09-04",
+      "n": [
+        "Solves My Puzzles Is",
+        "Cristopher Moore",
+        "Santa Fe Institute",
+        "Joscha Bach",
+        "Meet Christopher Moore"
+      ]
+    }
+  ]
 }

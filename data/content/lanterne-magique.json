@@ -30,36 +30,234 @@
   "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
+      "titre": "La Dame de Shanghai : le vertige d’Orson Welles",
+      "date": "2026-12-04",
+      "noms": [
+        "Dame de Shanghai",
+        "Orson Welles",
+        "Rita Hayworth",
+        "Histoires de Lanterne Magique",
+        "Antoine Jullien",
+        "Lanterne Magique"
+      ],
+      "audio": "https://sphinx.acast.com/p/open/s/69273a3244d46fbcb28d835e/e/6b118b5856671461a19f3a4b/media.mp3",
+      "duree": 693
+    },
+    {
       "titre": "De Cannes Classics aux Diables de Ken Russell : entre classiques et redécouvertes",
       "date": "2026-11-19",
+      "noms": [
+        "Lanterne Magique",
+        "Gérald Duchaussoy",
+        "Cannes Classics du Festival de Cannes",
+        "Festival Lumière",
+        "Labyrinthe de Pan de Guillermo",
+        "Michelangelo Antonioni",
+        "Blu-ray de La Chambre",
+        "Dino Risi"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/69273a3244d46fbcb28d835e/e/6afebefc2c093095d7a084e6/media.mp3",
       "duree": 4018
     },
     {
       "titre": "Le Silence des agneaux : histoire d'un thriller culte",
       "date": "2026-11-06",
+      "noms": [
+        "Silence des Agneaux",
+        "Jonathan Demme",
+        "Histoires de Lanterne Magique",
+        "Antoine Jullien",
+        "Lanterne Magique"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/69273a3244d46fbcb28d835e/e/6aecbbcc74a96cc5a4be07d6/media.mp3",
       "duree": 599
     },
     {
       "titre": "Lanterne Magique au festival Lumière : Laurent Heynemann, les frères Coen et nos coups de coeur",
       "date": "2026-10-21",
+      "noms": [
+        "Lanterne Magique",
+        "Laurent Heynemann",
+        "Bertrand Tavernier",
+        "Ettore Scola",
+        "Norman Jewison",
+        "Prix Lumière",
+        "Fritz Lang",
+        "Antoine Jullien"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/69273a3244d46fbcb28d835e/e/6ad7dcdaa25058b22a0b1b48/media.mp3",
       "duree": 3211
     },
     {
       "titre": "Warner Bros : l'histoire d'un géant d'Hollywood",
       "date": "2026-10-09",
+      "noms": [
+        "Warner Bros",
+        "Warner Bros Discovery",
+        "Paramount Skydance",
+        "Histoires de Lanterne Magique",
+        "Antoine Jullien",
+        "Lanterne Magique"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/69273a3244d46fbcb28d835e/e/6ac8bf15e53019e890e60cec/media.mp3",
       "duree": 650
-    },
-    {
-      "titre": "La Belle et la Bête a 80 ans, Delphine Seyrig, Pollack, Aldrich...",
-      "date": "2026-09-24",
-      "audio": "https://sphinx.acast.com/p/open/s/69273a3244d46fbcb28d835e/e/6ab43577079b46c819874c69/media.mp3",
-      "duree": 4003
     }
   ],
-  "derniere_activite": "2026-11-19",
-  "frequence_jours": 23
+  "derniere_activite": "2026-12-04",
+  "frequence_jours": 16,
+  "passages": [
+    {
+      "t": "La Dame de Shanghai : le vertige d’Orson Welles",
+      "d": "2026-12-04",
+      "n": [
+        "Dame de Shanghai",
+        "Orson Welles",
+        "Rita Hayworth",
+        "Histoires de Lanterne Magique",
+        "Antoine Jullien"
+      ]
+    },
+    {
+      "t": "De Cannes Classics aux Diables de Ken Russell : entre classiques et redécouvertes",
+      "d": "2026-11-19",
+      "n": [
+        "Cannes Classics",
+        "Diables de Ken Russell",
+        "Gérald Duchaussoy",
+        "Cannes Classics du Festival de Cannes",
+        "Festival Lumière"
+      ]
+    },
+    {
+      "t": "Le Silence des agneaux : histoire d'un thriller culte",
+      "d": "2026-11-06",
+      "n": [
+        "Silence des Agneaux",
+        "Jonathan Demme",
+        "Histoires de Lanterne Magique",
+        "Antoine Jullien"
+      ]
+    },
+    {
+      "t": "Lanterne Magique au festival Lumière : Laurent Heynemann, les frères Coen et nos coups de coeur",
+      "d": "2026-10-21",
+      "n": [
+        "Laurent Heynemann",
+        "Bertrand Tavernier",
+        "Ettore Scola",
+        "Norman Jewison",
+        "Prix Lumière"
+      ]
+    },
+    {
+      "t": "Warner Bros : l'histoire d'un géant d'Hollywood",
+      "d": "2026-10-09",
+      "n": [
+        "Warner Bros",
+        "Warner Bros Discovery",
+        "Paramount Skydance",
+        "Histoires de Lanterne Magique",
+        "Antoine Jullien"
+      ]
+    },
+    {
+      "t": "La Belle et la Bête a 80 ans, Delphine Seyrig, Pollack, Aldrich...",
+      "d": "2026-09-24",
+      "n": [
+        "Delphine Seyrig",
+        "Bête de Jean Cocteau",
+        "Jean-Ollé Laprune",
+        "Forum des Images",
+        "Maison de Poupée de Joseph Losey"
+      ]
+    },
+    {
+      "t": "Questions de cinéma : Nicolas Saada et les voix du septième art",
+      "d": "2026-06-21",
+      "n": [
+        "Nicolas Saada",
+        "David Lynch",
+        "Ennio Morricone",
+        "Dario Argento",
+        "Agnès Varda"
+      ]
+    },
+    {
+      "t": "Sous le signe du Nouvel Hollywood",
+      "d": "2026-05-17",
+      "n": [
+        "Nouvel Hollywood",
+        "Jean-Baptiste Thoret",
+        "Dune de David Lynch",
+        "John Huston",
+        "Splendor Films"
+      ]
+    },
+    {
+      "t": "Jean-Baptiste Thoret : le cinéma comme territoire",
+      "d": "2026-05-15",
+      "n": [
+        "Jean-Baptiste Thoret",
+        "Road Movie",
+        "Bernard Bénoliel",
+        "Robert Altman",
+        "Carlotta Films"
+      ]
+    },
+    {
+      "t": "Anja Breien, M*A*S*H et les marges du cinéma",
+      "d": "2026-04-17",
+      "n": [
+        "Anja Breien",
+        "Anne-Laure Brénéol",
+        "Malavida Films",
+        "Robert Altman",
+        "Pedro Almodovar"
+      ]
+    },
+    {
+      "t": "Claude Sautet et Romy Schneider : l'alchimie du cinéma",
+      "d": "2026-03-11",
+      "n": [
+        "Claude Sautet",
+        "Romy Schneider",
+        "Jean-Pierre Lavoignat",
+        "Studio Magazine",
+        "Institut Lumière"
+      ]
+    },
+    {
+      "t": "De Youssef Chahine au Silence des agneaux : cinéma en mémoire vive",
+      "d": "2026-02-15",
+      "n": [
+        "Youssef Chahine",
+        "Thierry Jousse",
+        "Jonathan Demme",
+        "Nouvelle Vague",
+        "Richard Linklater"
+      ]
+    },
+    {
+      "t": "Carlotta, Warner et les mondes du cinéma",
+      "d": "2026-01-14",
+      "n": [
+        "Vincent Paul-Boncour",
+        "Carlotta Films",
+        "Warner Bros",
+        "Claude Chabrol",
+        "Première Vague"
+      ]
+    },
+    {
+      "t": "Bardot, Piccoli, Coppola",
+      "d": "2025-11-28",
+      "n": [
+        "Elora Thevenet",
+        "Brigitte Bardot",
+        "Sylvain Lefort",
+        "Michel Piccoli",
+        "Francis Ford Coppola"
+      ]
+    }
+  ]
 }

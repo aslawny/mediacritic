@@ -28,36 +28,386 @@
   "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
+      "titre": "Valérie Perrin : Entre amour, rencontres et histoires bouleversantes",
+      "date": "2026-12-07",
+      "noms": [
+        "Hélène Gateau",
+        "Valérie Perrin",
+        "Leïla Bekhti",
+        "Violette Toussaint",
+        "Jean-Pierre Jeunet"
+      ],
+      "audio": "https://audio.ausha.co/1qd1Vf1kaV4a.mp3?t=1796661864",
+      "duree": 3010
+    },
+    {
+      "titre": "Jeff Panacloc : Qui se cache-t vraiment derrière Jean-Marc ?",
+      "date": "2026-11-30",
+      "noms": [
+        "Jeff Panacloc",
+        "Hélène Gateau",
+        "Jeff Panacloc Company",
+        "Noé Noé"
+      ],
+      "audio": "https://audio.ausha.co/jnP6AiQgNg86.mp3?t=1795787911",
+      "duree": 3770
+    },
+    {
       "titre": "Anthony Delon : « Certains chiens ne nous quittent jamais vraiment »",
       "date": "2026-11-23",
+      "noms": [
+        "Anthony Delon",
+        "Hélène Gateau",
+        "Noé Noé"
+      ],
       "audio": "https://audio.ausha.co/WqaZMf3XRrxr.mp3?t=1795445721",
       "duree": 3599
     },
     {
       "titre": "Christophe Willem : Tango, Samba et le chien qui l'a aidé face au harcèlement",
       "date": "2026-11-16",
+      "noms": [
+        "Christophe Willem",
+        "Nouvelle Star",
+        "Hélène Gateau"
+      ],
       "audio": "https://audio.ausha.co/reP6Ns5WkO0G.mp3?t=1794829687",
       "duree": 2901
     },
     {
       "titre": "Karine Ferri : « J’ai voulu cacher l’animal, je n’ai pas voulu le rendre ! »",
       "date": "2026-11-09",
+      "noms": [
+        "Karine Ferri",
+        "Brigitte Bardot"
+      ],
       "audio": "https://audio.ausha.co/RDlNaIV72ApV.mp3?t=1794238223",
       "duree": 2521
-    },
-    {
-      "titre": "Gilles Legardinier : « Abandonner un animal, c'est criminel »",
-      "date": "2026-11-02",
-      "audio": "https://audio.ausha.co/ggP6qfLLWjQm.mp3?t=1793616192",
-      "duree": 3117
-    },
-    {
-      "titre": "Laurent Ruquier : ses labradors, un amant d'un soir et Fifi le hamster",
-      "date": "2026-10-26",
-      "audio": "https://audio.ausha.co/J2QXxFYdMrxn.mp3?t=1792771934",
-      "duree": 2351
     }
   ],
-  "derniere_activite": "2026-11-23",
-  "frequence_jours": 7
+  "derniere_activite": "2026-12-07",
+  "frequence_jours": 7,
+  "passages": [
+    {
+      "t": "Valérie Perrin : Entre amour, rencontres et histoires bouleversantes",
+      "d": "2026-12-07",
+      "n": [
+        "Valérie Perrin",
+        "Leïla Bekhti",
+        "Violette Toussaint",
+        "Jean-Pierre Jeunet"
+      ]
+    },
+    {
+      "t": "Jeff Panacloc : Qui se cache-t vraiment derrière Jean-Marc ?",
+      "d": "2026-11-30",
+      "n": [
+        "Jeff Panacloc",
+        "Jeff Panacloc Company"
+      ]
+    },
+    {
+      "t": "Anthony Delon : « Certains chiens ne nous quittent jamais vraiment »",
+      "d": "2026-11-23",
+      "n": [
+        "Anthony Delon"
+      ]
+    },
+    {
+      "t": "Christophe Willem : Tango, Samba et le chien qui l'a aidé face au harcèlement",
+      "d": "2026-11-16",
+      "n": [
+        "Christophe Willem",
+        "Nouvelle Star"
+      ]
+    },
+    {
+      "t": "Karine Ferri : « J’ai voulu cacher l’animal, je n’ai pas voulu le rendre ! »",
+      "d": "2026-11-09",
+      "n": [
+        "Karine Ferri",
+        "Brigitte Bardot"
+      ]
+    },
+    {
+      "t": "Gilles Legardinier : « Abandonner un animal, c'est criminel »",
+      "d": "2026-11-02",
+      "n": [
+        "Gilles Legardinier",
+        "Seconde Guerre"
+      ]
+    },
+    {
+      "t": "Laurent Ruquier : ses labradors, un amant d'un soir et Fifi le hamster",
+      "d": "2026-10-26",
+      "n": [
+        "Laurent Ruquier",
+        "Grosses Têtes",
+        "Vincent Niclo",
+        "Comédie des Champs-Élysées"
+      ]
+    },
+    {
+      "t": "Bruno Solo : ses chats Nana et Nino, soutiens de sa fille",
+      "d": "2026-10-19",
+      "n": [
+        "Bruno Solo",
+        "Retrouvez Bruno Solo",
+        "Caméra Café"
+      ]
+    },
+    {
+      "t": "Christelle Chollet : Jean-Michel, l'amour qui a du chien",
+      "d": "2026-10-12",
+      "n": [
+        "Christelle Chollet"
+      ]
+    },
+    {
+      "t": "Gil Alma : Ozzy, la pie qui dort dans son lit",
+      "d": "2026-09-28",
+      "n": [
+        "Gil Alma",
+        "César Wagner",
+        "Retrouvez Gil Alma",
+        "Nouveau Spectacle"
+      ]
+    },
+    {
+      "t": "Jean-Luc Reichmann : Thor, Ziggy et sa ferme-arche de Noé",
+      "d": "2026-09-14",
+      "n": [
+        "Jean-Luc Reichmann",
+        "Léo Matteï"
+      ]
+    },
+    {
+      "t": "Jeanne Mas : les loups, l'Arizona et la vache sauvée de l'abattoir",
+      "d": "2026-09-07",
+      "n": [
+        "Jeanne Mas",
+        "Fondation Droit Animal",
+        "Retrouvez Jeanne Mas"
+      ]
+    },
+    {
+      "t": "Mathias Malzieu : ses chats June et Tornado face à la PIF",
+      "d": "2026-08-31",
+      "n": [
+        "Mathias Malzieu"
+      ]
+    },
+    {
+      "t": "Anne Tuffigo, médium : l'âme de nos animaux, ici et après",
+      "d": "2026-08-24",
+      "n": [
+        "Anne Tuffigo"
+      ]
+    },
+    {
+      "t": "Laurie Cholewa : Angie, la caniche meilleure amie de sa fille",
+      "d": "2026-08-03",
+      "n": [
+        "Laurie Cholewa",
+        "Noé Noé le Média",
+        "Hill's Pet Nutrition"
+      ]
+    },
+    {
+      "t": "Elsa Esnoult : son iguane Booba, ses rats et son combat contre la maltraitance",
+      "d": "2026-07-27",
+      "n": [
+        "Elsa Esnoult"
+      ]
+    },
+    {
+      "t": "Xavier de Moulins : sauvé par les chevaux, et le tabou du deuil animal",
+      "d": "2026-07-06",
+      "n": [
+        "Xavier de Moulins",
+        "Arche de Noé"
+      ]
+    },
+    {
+      "t": "Isabelle Morini-Bosc : « Le seul chagrin qu'il m'a fait, c'est de mourir »",
+      "d": "2026-06-29",
+      "n": [
+        "Isabelle Morini-Bosc",
+        "Cyril Hanouna"
+      ]
+    },
+    {
+      "t": "Alexia Laroche-Joubert : comment elle a sauvé les tigres de Fort Boyard",
+      "d": "2026-06-15",
+      "n": [
+        "Alexia Laroche-Joubert",
+        "Fort Boyard",
+        "Loft Story"
+      ]
+    },
+    {
+      "t": "Lolo le Daron : ses fox-terriers Max et Gaïa, et sa seconde vie avec Sam",
+      "d": "2026-06-08",
+      "n": [
+        "Lolo le Daron"
+      ]
+    },
+    {
+      "t": "Julie Zenatti : Alfred, le golden mangeur de chaussettes, et José le chat roux",
+      "d": "2026-06-01",
+      "n": [
+        "Julie Zenatti",
+        "Notre-Dame de Paris"
+      ]
+    },
+    {
+      "t": "Grégory Cohen : on cuisine chez lui en Normandie, avec son chien Simba",
+      "d": "2026-05-27",
+      "n": [
+        "Grégory Cohen"
+      ]
+    },
+    {
+      "t": "Hassen Bouchakour : Peyo, le cheval qui accompagne les malades en fin de vie",
+      "d": "2026-05-20",
+      "n": [
+        "Hassen Bouchakour"
+      ]
+    },
+    {
+      "t": "Frédéric Anton : le chef étoilé qui cuisine pour sa chienne Alba",
+      "d": "2026-05-18",
+      "n": [
+        "Frédéric Anton"
+      ]
+    },
+    {
+      "t": "Julien Courbet : ce que les chiens lui ont appris, sans un mot",
+      "d": "2026-05-13",
+      "n": [
+        "Julien Courbet"
+      ]
+    },
+    {
+      "t": "Julie Ferrier : elle a inventé une langue pour parler à ses animaux",
+      "d": "2026-05-11",
+      "n": [
+        "Julie Ferrier"
+      ]
+    },
+    {
+      "t": "Hélène Gateau : dormir avec son chien, bonne ou mauvaise idée ?",
+      "d": "2026-05-06",
+      "n": [
+        "Albin Michel",
+        "Hélène Gâteau"
+      ]
+    },
+    {
+      "t": "Éric Antoine : ses chiens Cookie et Robin, et son passage au véganisme",
+      "d": "2026-05-04",
+      "n": [
+        "Éric Antoine",
+        "Hill's Pet Nutrition"
+      ]
+    },
+    {
+      "t": "Frédéric Lopez : comment il a réappris à regarder un chien dans les yeux",
+      "d": "2026-04-29",
+      "n": [
+        "Frédéric Lopez"
+      ]
+    },
+    {
+      "t": "Oli & Monday : le chien prodige des réseaux et l'histoire de Patoche",
+      "d": "2026-04-27",
+      "n": [
+        "You Care",
+        "Demeure Monday"
+      ]
+    },
+    {
+      "t": "JeanFi Janssens : Duchesse, la chatte diva qui débarque en plein spectacle",
+      "d": "2026-04-22",
+      "n": [
+        "Jeanfi Janssens"
+      ]
+    },
+    {
+      "t": "Philippe Bas : Chica et Pablo, ses podencos adoptés en Espagne",
+      "d": "2026-04-20",
+      "n": [
+        "Philippe Bas"
+      ]
+    },
+    {
+      "t": "Marlène Schaff : son chien Maxwell Sheffield et la Star Academy",
+      "d": "2026-04-15",
+      "n": [
+        "Marlène Schaff",
+        "Maxwell Sheffield",
+        "Star Academy"
+      ]
+    },
+    {
+      "t": "Brigitte Lahaie : grands chiens, chevaux et un premier amour à quatre pattes",
+      "d": "2026-04-13",
+      "n": [
+        "Brigitte Lahaie"
+      ]
+    },
+    {
+      "t": "Maxime Dereymez : Foxtrott, la chienne mascotte de Danse avec les stars",
+      "d": "2026-04-09",
+      "n": [
+        "Maxime Dereymez"
+      ]
+    },
+    {
+      "t": "Arielle Dombasle : les animaux qui ont traversé sa vie",
+      "d": "2026-04-08",
+      "n": [
+        "Arielle Dombasle"
+      ]
+    },
+    {
+      "t": "Christophe Beaugrand : son berger australien et ce qu'il lui a appris",
+      "d": "2026-03-25",
+      "n": [
+        "Christophe Beaugrand"
+      ]
+    },
+    {
+      "t": "Kévin Lévy : Kapsule, le chien dont il n'arrive pas à faire le deuil",
+      "d": "2026-03-22",
+      "n": [
+        "Kévin Lévy",
+        "Golden Retriever"
+      ]
+    },
+    {
+      "t": "Isabelle Morizet (Karen Cheryl) : Monsieur Serge, son chat de la SPA",
+      "d": "2026-03-15",
+      "n": [
+        "Isabelle Morizet",
+        "Karen Cheryl",
+        "Monsieur Serge",
+        "Show Me You’re Fan"
+      ]
+    },
+    {
+      "t": "Carine Galli : son chien Dodu et tout ce qu'il lui apporte",
+      "d": "2026-03-11",
+      "n": [
+        "Carine Galli"
+      ]
+    },
+    {
+      "t": "Thomas Angelvy : son chat Mallow et ses parents réunis par les chevaux",
+      "d": "2026-03-08",
+      "n": [
+        "Thomas Angelvy"
+      ]
+    }
+  ]
 }

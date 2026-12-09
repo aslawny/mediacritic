@@ -78,25 +78,23 @@
   ],
   "derniere_activite": "2026-11-04",
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-08",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mosthelpful",
+    "releve": "2026-12-09",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "Visha.jess",
+        "titre": "Instructif et documenté",
+        "texte": "Quel plaisir d’écouter l’histoire du parfum de manière simple, intelligible et documentée. Merci Gwendal."
+      },
+      {
+        "note": 5,
+        "auteur": "Admiratrice de parfum",
+        "titre": "Merci Revue Parfum",
+        "texte": "On apprend et on voyage dans le temps ! C’est très agréable de t’écouter 🫶🏻"
+      }
     ]
   },
   "frequence_jours": 15,

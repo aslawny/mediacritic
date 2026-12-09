@@ -27,36 +27,537 @@
   "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
+      "titre": "Capucine Pierard (Havas) : comment les marques redeviennent désirables",
+      "date": "2026-12-08",
+      "noms": [
+        "Brand Zone",
+        "Benoît Dessaux",
+        "Capucine Piérard",
+        "Havas Media Network",
+        "Meaningful Brands",
+        "Havas Delta",
+        "Grand Prix",
+        "Creator Economy"
+      ],
+      "audio": "https://audio.ausha.co/mwWV5hDMJ3Gl.mp3?t=1796661408",
+      "duree": 2486
+    },
+    {
+      "titre": "Christelle Egron (DBM) : son agence d'influence est née d'une transition",
+      "date": "2026-12-03",
+      "noms": [
+        "Brand Zone",
+        "Christelle Egron",
+        "Digital Brand Makers",
+        "Far West",
+        "Jean-Baptiste Barat"
+      ],
+      "audio": "https://audio.ausha.co/KjmXlsgZJrQr.mp3?t=1796237313",
+      "duree": 1746
+    },
+    {
+      "titre": "Frédéric Taillier (impact.com) : pourquoi la Suède a 15 ans d'avance sur la France en influence",
+      "date": "2026-12-01",
+      "noms": [
+        "Brand Zone",
+        "Frédéric Taillier",
+        "Managing Director France",
+        "Selon Frédéric Taillier",
+        "Benoît Dessaux",
+        "Grands Prix"
+      ],
+      "audio": "https://audio.ausha.co/3mg17tPN4ka3.mp3?t=1796053953",
+      "duree": 2292
+    },
+    {
+      "titre": "Pourquoi les marques n'ont plus besoin de produire leur contenu | Jeffrey Melton (impact.com)",
+      "date": "2026-11-26",
+      "noms": [
+        "Brand Zone",
+        "Jeffrey Melton",
+        "Global Creator Consulting",
+        "Depuis New York",
+        "Jean-Baptiste Barat",
+        "Grand Prix",
+        "Creator Economy"
+      ],
+      "audio": "https://audio.ausha.co/De2ElCGMdv84.mp3?t=1795641079",
+      "duree": 2189
+    },
+    {
       "titre": "EXCLU | La DG de L’Oréal Paris France dans Brand Zone : Céline Dion, influence et engagement",
       "date": "2026-11-24",
+      "noms": [
+        "Ingrid Amsellem-Cotte",
+        "Oréal Paris France",
+        "Brand Zone",
+        "Céline Dion",
+        "Oréal Paris",
+        "Stand Up",
+        "Benoît Dessaux",
+        "Grand Prix"
+      ],
       "audio": "https://audio.ausha.co/EeX5lC8dYvmg.mp3?t=1795459051",
       "duree": 3170
-    },
-    {
-      "titre": "Julien Monet, CEO de Ceetadel : pourquoi il a refusé toutes les offres de rachat",
-      "date": "2026-11-19",
-      "audio": "https://audio.ausha.co/BDe2ElC4a95E.mp3?t=1795018837",
-      "duree": 2918
-    },
-    {
-      "titre": "Alexandra Chabanne, CEO de WPP France : IA, influence et futur de la publicité",
-      "date": "2026-11-17",
-      "audio": "https://audio.ausha.co/2r76gSd79Aqa.mp3?t=1794849375",
-      "duree": 2200
-    },
-    {
-      "titre": "Matilda Gyllenhammar (impact.com) : comment les créateurs réconcilient image de marque et ventes",
-      "date": "2026-11-12",
-      "audio": "https://audio.ausha.co/kgWJ7CENk2qX.mp3?t=1794424086",
-      "duree": 447
-    },
-    {
-      "titre": "Bouygues Telecom : 30 ans, nouveau territoire de communication, influence et créateurs",
-      "date": "2026-11-10",
-      "audio": "https://audio.ausha.co/Wqlg9UZWDvWz.mp3?t=1794245411",
-      "duree": 2748
     }
   ],
-  "derniere_activite": "2026-11-24",
-  "frequence_jours": 4
+  "derniere_activite": "2026-12-08",
+  "frequence_jours": 5,
+  "passages": [
+    {
+      "t": "Capucine Pierard (Havas) : comment les marques redeviennent désirables",
+      "d": "2026-12-08",
+      "n": [
+        "Capucine Pierard",
+        "Benoît Dessaux",
+        "Capucine Piérard",
+        "Havas Media Network",
+        "Meaningful Brands"
+      ]
+    },
+    {
+      "t": "Christelle Egron (DBM) : son agence d'influence est née d'une transition",
+      "d": "2026-12-03",
+      "n": [
+        "Christelle Egron",
+        "Digital Brand Makers",
+        "Far West",
+        "Jean-Baptiste Barat"
+      ]
+    },
+    {
+      "t": "Frédéric Taillier (impact.com) : pourquoi la Suède a 15 ans d'avance sur la France en influence",
+      "d": "2026-12-01",
+      "n": [
+        "Frédéric Taillier",
+        "Managing Director France",
+        "Selon Frédéric Taillier",
+        "Benoît Dessaux",
+        "Grands Prix"
+      ]
+    },
+    {
+      "t": "Pourquoi les marques n'ont plus besoin de produire leur contenu | Jeffrey Melton (impact.com)",
+      "d": "2026-11-26",
+      "n": [
+        "Jeffrey Melton",
+        "Global Creator Consulting",
+        "Depuis New York",
+        "Jean-Baptiste Barat",
+        "Grand Prix"
+      ]
+    },
+    {
+      "t": "EXCLU | La DG de L’Oréal Paris France dans Brand Zone : Céline Dion, influence et engagement",
+      "d": "2026-11-24",
+      "n": [
+        "Oréal Paris France",
+        "Céline Dion",
+        "Ingrid Amsellem-Cotte",
+        "Oréal Paris",
+        "Stand Up"
+      ]
+    },
+    {
+      "t": "Julien Monet, CEO de Ceetadel : pourquoi il a refusé toutes les offres de rachat",
+      "d": "2026-11-19",
+      "n": [
+        "Julien Monet",
+        "Super Président",
+        "Karine Le Marchand",
+        "Norbert Tarayre",
+        "Benoît Dessaux"
+      ]
+    },
+    {
+      "t": "Alexandra Chabanne, CEO de WPP France : IA, influence et futur de la publicité",
+      "d": "2026-11-17",
+      "n": [
+        "Alexandra Chabanne",
+        "Media France",
+        "Country Manager",
+        "Burger King",
+        "Benoît Dessaux"
+      ]
+    },
+    {
+      "t": "Matilda Gyllenhammar (impact.com) : comment les créateurs réconcilient image de marque et ventes",
+      "d": "2026-11-12",
+      "n": [
+        "Matilda Gyllenhammar",
+        "Jean-Baptiste Barat",
+        "Commercial Growth",
+        "Retrouve Jean-Baptiste Barat"
+      ]
+    },
+    {
+      "t": "Bouygues Telecom : 30 ans, nouveau territoire de communication, influence et créateurs",
+      "d": "2026-11-10",
+      "n": [
+        "Bouygues Telecom",
+        "Anthony Colombani",
+        "Grand Prix",
+        "Creator Economy"
+      ]
+    },
+    {
+      "t": "MédiaDays : comment Havas fait le tour de France des médias | Jean-Paul Mullie",
+      "d": "2026-11-05",
+      "n": [
+        "Jean-Paul Mullie",
+        "Grand Prix",
+        "Creator Economy"
+      ]
+    },
+    {
+      "t": "Marc Fischer, Co-President chez WMH Project : comment l'événementiel résiste à la perma-crise",
+      "d": "2026-11-03",
+      "n": [
+        "Marc Fischer"
+      ]
+    },
+    {
+      "t": "Olivier Debray (Smalk AI) : comment les marques entrent dans les réponses de l’IA",
+      "d": "2026-10-29",
+      "n": [
+        "Olivier Debray",
+        "Agentic Search"
+      ]
+    },
+    {
+      "t": "Explore Media devient AVRE : les clés d’un média à 1 milliard de vues par an | Maximilien Devay",
+      "d": "2026-10-27",
+      "n": [
+        "Explore Media",
+        "Maximilien Devay",
+        "Jérémie Nacache",
+        "Michaël Sebbag",
+        "Grand Prix"
+      ]
+    },
+    {
+      "t": "EXCLU : Reworld Media, 1er groupe média thématique français – Digital, influence et IA",
+      "d": "2026-10-20",
+      "n": [
+        "Reworld Media",
+        "Élodie Bretaudeau-Fonteilles"
+      ]
+    },
+    {
+      "t": "Éloi Asseline (Burson) : pourquoi les RP n’ont jamais été aussi stratégiques",
+      "d": "2026-10-15",
+      "n": [
+        "Éloi Asseline",
+        "Burson Paris",
+        "Grand Prix",
+        "Creator Economy",
+        "Palais du Pharo"
+      ]
+    },
+    {
+      "t": "Marion de Robillard : comment Payfit a repensé sa marque pour devenir un service",
+      "d": "2026-10-13",
+      "n": [
+        "Marion de Robillard",
+        "Chief Marketing Officer",
+        "Global Head",
+        "Burger King",
+        "Grand Prix"
+      ]
+    },
+    {
+      "t": "Anyssa di Pasquale (Keleops) : comment un média tech est devenu un canal de vente",
+      "d": "2026-10-08",
+      "n": [
+        "Anyssa di Pasquale",
+        "Barat Instagram"
+      ]
+    },
+    {
+      "t": "Emilie Cabanié (Steve) : pourquoi les agences doivent s'adapter aux créateurs",
+      "d": "2026-10-06",
+      "n": [
+        "Emilie Cabanié",
+        "Influence de Socialyse",
+        "Havas Play"
+      ]
+    },
+    {
+      "t": "Jennifer Timmerman (Hightouch) : Le marketing de masse est mort, voici ce qui le remplace",
+      "d": "2026-10-05",
+      "n": [
+        "Jennifer Timmerman",
+        "Sales Europe du Sud"
+      ]
+    },
+    {
+      "t": "Tony Amato : Comment lancer une marque sur TikTok Shop?",
+      "d": "2026-09-17",
+      "n": [
+        "Tony Amato",
+        "Brand Zone Social Commerce",
+        "Social Commerce Festival de Londres",
+        "Jean-Baptiste Barat Instagram"
+      ]
+    },
+    {
+      "t": "Fabrice Plazolles, DG de Havas Play : les coulisses de l’influence, des marques et des créateurs",
+      "d": "2026-09-15",
+      "n": [
+        "Fabrice Plazolles",
+        "Havas Play",
+        "Managing Director",
+        "Chief Creative Officer de Havas"
+      ]
+    },
+    {
+      "t": "Rakuten Advertising x Impact.com : La nouvelle alliance du Partner Marketing",
+      "d": "2026-09-10",
+      "n": [
+        "Rakuten Advertising",
+        "Partner Marketing",
+        "Paul Mazouer",
+        "Global Sales Director Europe"
+      ]
+    },
+    {
+      "t": "RMC+, créateurs, CMA Studio : la stratégie de Stéphane Sallé de Chou pour transformer la télévision",
+      "d": "2026-09-08",
+      "n": [
+        "Stéphane Sallé de Chou"
+      ]
+    },
+    {
+      "t": "Elliott Bobiet : Pourquoi et comment les marques doivent s'adapter aux nouveaux comportements des internautes?",
+      "d": "2026-09-06",
+      "n": [
+        "Elliott Bobiet",
+        "Acquisition Summit",
+        "Disneyland Paris"
+      ]
+    },
+    {
+      "t": "Spotify : les coulisses du leader mondial avec Géraldine Igou, directrice communication Europe",
+      "d": "2026-09-01",
+      "n": [
+        "Géraldine Igou",
+        "Europe de Spotify"
+      ]
+    },
+    {
+      "t": "Lawrence Taylor : le Retail Media, un marché à 190 milliards de dollars en 2026",
+      "d": "2026-08-27",
+      "n": [
+        "Lawrence Taylor",
+        "Retail Media",
+        "Amazon Ads",
+        "Jean-Baptiste Barat",
+        "Suis Brand Zone"
+      ]
+    },
+    {
+      "t": "Matthieu Renard : comment Webedia transforme des créateurs en empires médias",
+      "d": "2026-08-25",
+      "n": [
+        "Matthieu Renard",
+        "Dr Good",
+        "Michel Cymes",
+        "Jamy Gourmaud",
+        "Vie Pro"
+      ]
+    },
+    {
+      "t": "Hugo Bentz : Comment le N°1 de l’influence BtoB a transformé son influence en véritable écosystème",
+      "d": "2026-07-23",
+      "n": [
+        "Hugo Bentz"
+      ]
+    },
+    {
+      "t": "Elle a fait la com des plus grandes stars, elle nous dit ce qui marche vraiment aujourd'hui",
+      "d": "2026-07-22",
+      "n": [
+        "Rachel Moreau",
+        "Accor Arena"
+      ]
+    },
+    {
+      "t": "Télévision, influence, créateurs : comment l’audiovisuel se réinvente avec Paul Royer de Mediawan",
+      "d": "2026-07-21",
+      "n": [
+        "Paul Royer de Mediawan",
+        "Paul Royer"
+      ]
+    },
+    {
+      "t": "Comment faire parler de sa marque aujourd’hui ? RP, influence et créateurs avec Céline Angelini",
+      "d": "2026-07-20",
+      "n": [
+        "Céline Angelini",
+        "Marie Antoinette"
+      ]
+    },
+    {
+      "t": "McCann : comment l’une des plus grandes agences de pub voit l’avenir des marques",
+      "d": "2026-07-16",
+      "n": [
+        "Charlotte Franceries",
+        "Ilon Specht"
+      ]
+    },
+    {
+      "t": "Christian Riedi : télévision vs médias digitaux, quel avenir pour les médias ?",
+      "d": "2026-07-14",
+      "n": [
+        "Christian Riedi"
+      ]
+    },
+    {
+      "t": "Comment Evan Nataf a construit Beastly et Hôtel Mahfouf avec Léna Situations",
+      "d": "2026-07-10",
+      "n": [
+        "Evan Nataf",
+        "Hôtel Mahfouf",
+        "Léna Situations"
+      ]
+    },
+    {
+      "t": "Anthony Ravau : comment Heroiks bouscule les géants de la publicité",
+      "d": "2026-07-07",
+      "n": [
+        "Anthony Ravau"
+      ]
+    },
+    {
+      "t": "Blancheporte : rachetée par ses salariés, devenue la plateforme e-commerce n°1 des femmes 50+",
+      "d": "2026-07-02",
+      "n": [
+        "Brand Zone Social Commerce",
+        "Jean-Baptiste Barat",
+        "Salvatore Spatafora",
+        "Commerce de Blancheporte",
+        "Franck Duriez"
+      ]
+    },
+    {
+      "t": "Cyril Attias : l’un des pionniers du marketing d’influence en France",
+      "d": "2026-06-30",
+      "n": [
+        "Cyril Attias"
+      ]
+    },
+    {
+      "t": "LiveMeUp : Le Social Commerce désormais sur Meta",
+      "d": "2026-06-27",
+      "n": [
+        "Social Commerce",
+        "Guillaume Faure",
+        "Cannes Lions",
+        "Partenaire Technologique",
+        "Jean-Baptiste Barat"
+      ]
+    },
+    {
+      "t": "Les Décalages avec Agathe Lacaron",
+      "d": "2026-06-24",
+      "n": [
+        "Agathe Lacaron",
+        "Agathe Lecaron"
+      ]
+    },
+    {
+      "t": "Delphine Reiland présente en avant-première Saucy, la nouvelle agence influence de Heroiks",
+      "d": "2026-06-23",
+      "n": [
+        "Delphine Reiland"
+      ]
+    },
+    {
+      "t": "Angélique Chaulin, BETC Fullsix : comment une grande agence repense la pub, l’influence et l’IA",
+      "d": "2026-06-16",
+      "n": [
+        "Angélique Chaulin",
+        "Business Director",
+        "Social Media",
+        "Digital Expert"
+      ]
+    },
+    {
+      "t": "Goulven Cornec : comment le trail est devenu un vrai business",
+      "d": "2026-06-12",
+      "n": [
+        "Goulven Cornec",
+        "Fraich’ Touch",
+        "Mathieu Blanchard",
+        "Dorian Louvet",
+        "Aurélien Dunand-Pallaz"
+      ]
+    },
+    {
+      "t": "Caroline Mignaux : comment elle a transformé le personal branding en business à 15M€",
+      "d": "2026-06-09",
+      "n": [
+        "Caroline Mignaux",
+        "Agence Personnelle"
+      ]
+    },
+    {
+      "t": "Center Parcs × Caast : les Live Expérience qui réinventent le tourisme",
+      "d": "2026-06-04",
+      "n": [
+        "Center Parcs",
+        "Antoine Leclercq",
+        "Victor Auger"
+      ]
+    },
+    {
+      "t": "HANNAH ROMAO : DU BRÉSIL À LA FRANCE, COMMENT ELLE A CRÉÉ THE LYFE ET RÉUSSI DANS L’INFLUENCE",
+      "d": "2026-06-02",
+      "n": [
+        "Hannah Romao",
+        "Cannes Series"
+      ]
+    },
+    {
+      "t": "Dorith Naon se livre sans filtre : de la rue à référence LinkedIn, le parcours qui inspire",
+      "d": "2026-05-29",
+      "n": [
+        "Dorith Naon",
+        "Albin Michel",
+        "Fondatrice de Check Le Media"
+      ]
+    },
+    {
+      "t": "Woo, l'agence qui change les règles de l'influence : la directrice des opérations parle sans filtre",
+      "d": "2026-05-26",
+      "n": [
+        "Léa Bernardi"
+      ]
+    },
+    {
+      "t": "Exclu : le patron de Marcel (Publicis) révèle comment la pub se réinvente face aux créateurs",
+      "d": "2026-05-22",
+      "n": [
+        "Derrière Oasis",
+        "Groupe Publicis",
+        "Benjamin Taïeb",
+        "Marcel Worldwide"
+      ]
+    },
+    {
+      "t": "Algorithme, personal branding : les secrets pour cartonner sur LinkedIn par sa directrice business",
+      "d": "2026-05-19",
+      "n": [
+        "Amandine Briand",
+        "Linkedin Marketing Solutions"
+      ]
+    },
+    {
+      "t": "CV, LinkedIn, entretiens, Sarah Zitouni décrypte tous les codes pour être recruté",
+      "d": "2026-05-12",
+      "n": [
+        "Sarah Zitouni"
+      ]
+    }
+  ]
 }

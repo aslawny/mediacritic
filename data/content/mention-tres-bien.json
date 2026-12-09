@@ -26,36 +26,468 @@
   "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
+      "titre": "Il s’ennuyait après 4 ans de boulot : il reprend ses études à 26 ans !",
+      "date": "2026-12-03",
+      "noms": [
+        "Christophe Artous",
+        "Mention Très Bien",
+        "Adrien Morin",
+        "Louis Di Battista",
+        "No Code"
+      ],
+      "audio": "https://audio.ausha.co/XL571H47Y2xx.mp3?t=1796226652",
+      "duree": 1350
+    },
+    {
+      "titre": "Très timide hier, directrice d’hôtel d’ici 5 ans !",
+      "date": "2026-11-26",
+      "noms": [
+        "Christophe Artous",
+        "Mention Très Bien",
+        "Erine Collignon",
+        "Hospitality Business",
+        "École Ferrières",
+        "Paxton Paris Marne-la-Vallée"
+      ],
+      "audio": "https://audio.ausha.co/5djqDS2e483A.mp3?t=1795430446",
+      "duree": 1139
+    },
+    {
       "titre": "La galère pour trouver une alternance : « Que des refus ou pas de réponse »",
       "date": "2026-11-19",
+      "noms": [
+        "Christophe Artous",
+        "Mention Très Bien",
+        "Clara Boissonnot"
+      ],
       "audio": "https://audio.ausha.co/Lxp6PuxPl9z1.mp3?t=1794584888",
       "duree": 1027
     },
     {
       "titre": "Il rebondit après un échec et devient entrepreneur avant même d’être diplômé",
       "date": "2026-11-12",
+      "noms": [
+        "Christophe Artous",
+        "Mention Très Bien",
+        "Tanguy Genet"
+      ],
       "audio": "https://audio.ausha.co/gkMnptqjzLX2.mp3?t=1793804657",
       "duree": 1363
     },
     {
       "titre": "Il croyait le milieu de la mode fermé : son média réunit plus de 70 000 abonnés",
       "date": "2026-11-05",
+      "noms": [
+        "Christophe Artous",
+        "Mention Très Bien",
+        "Johan Brandt",
+        "Decide Magazine"
+      ],
       "audio": "https://audio.ausha.co/QQP7OhxgWKWG.mp3?t=1793803191",
       "duree": 969
-    },
-    {
-      "titre": "Pub et IA : va-t-on vraiment nous remplacer ?",
-      "date": "2026-10-28",
-      "audio": "https://audio.ausha.co/D3n6AsxZ0zZR.mp3?t=1793089953",
-      "duree": 1592
-    },
-    {
-      "titre": "Ingénieure chez Safran : « Il ne faut pas être un crack en maths »",
-      "date": "2026-10-21",
-      "audio": "https://audio.ausha.co/e1E9NSza01Qg.mp3?t=1792509210",
-      "duree": 1764
     }
   ],
-  "derniere_activite": "2026-11-19",
-  "frequence_jours": 7
+  "derniere_activite": "2026-12-03",
+  "frequence_jours": 7,
+  "passages": [
+    {
+      "t": "Il s’ennuyait après 4 ans de boulot : il reprend ses études à 26 ans !",
+      "d": "2026-12-03",
+      "n": [
+        "Adrien Morin",
+        "Louis Di Battista",
+        "No Code"
+      ]
+    },
+    {
+      "t": "Très timide hier, directrice d’hôtel d’ici 5 ans !",
+      "d": "2026-11-26",
+      "n": [
+        "Erine Collignon",
+        "Hospitality Business",
+        "École Ferrières",
+        "Paxton Paris Marne-la-Vallée"
+      ]
+    },
+    {
+      "t": "La galère pour trouver une alternance : « Que des refus ou pas de réponse »",
+      "d": "2026-11-19",
+      "n": [
+        "Clara Boissonnot"
+      ]
+    },
+    {
+      "t": "Il rebondit après un échec et devient entrepreneur avant même d’être diplômé",
+      "d": "2026-11-12",
+      "n": [
+        "Tanguy Genet"
+      ]
+    },
+    {
+      "t": "Il croyait le milieu de la mode fermé : son média réunit plus de 70 000 abonnés",
+      "d": "2026-11-05",
+      "n": [
+        "Johan Brandt",
+        "Decide Magazine"
+      ]
+    },
+    {
+      "t": "Pub et IA : va-t-on vraiment nous remplacer ?",
+      "d": "2026-10-28",
+      "n": [
+        "Maxime Vergnolle",
+        "École Supérieure de Publicité"
+      ]
+    },
+    {
+      "t": "Ingénieure chez Safran : « Il ne faut pas être un crack en maths »",
+      "d": "2026-10-21",
+      "n": [
+        "Anelly Amo",
+        "Safran Transmission Systems"
+      ]
+    },
+    {
+      "t": "Un seul vœu sur Parcoursup : « Ferrandi ou rien » !",
+      "d": "2026-10-14",
+      "n": [
+        "Nathan Lechere",
+        "Bachelor Arts Culinaires",
+        "Ferrandi Paris",
+        "Guy Savoy"
+      ]
+    },
+    {
+      "t": "« Des fous rires en codant ? » Étudier l'IA et la data chez Nexa Digital School",
+      "d": "2026-10-07",
+      "n": [
+        "Nexa Digital School",
+        "Arielle Attias",
+        "Zahoua Aoun",
+        "Master Data",
+        "Intelligence Artificielle"
+      ]
+    },
+    {
+      "t": "Empower College : le BTS qui ouvre les portes des grandes écoles",
+      "d": "2026-09-30",
+      "n": [
+        "Empower College",
+        "Mehdi Cornilliet"
+      ]
+    },
+    {
+      "t": "Supbiotech : et si l'ingénieur de demain soignait le vivant ?",
+      "d": "2026-09-16",
+      "n": [
+        "Vanessa Proux",
+        "Science Biotech"
+      ]
+    },
+    {
+      "t": "Ensemble Scolaire Jean XXIII : L'exigence, oui, mais pas sans accompagner",
+      "d": "2026-09-09",
+      "n": [
+        "Ensemble Scolaire Jean",
+        "Pierre Rehlinger"
+      ]
+    },
+    {
+      "t": "ISEP : faire grandir le numérique au service de l'humain",
+      "d": "2026-09-02",
+      "n": [
+        "Louis-Joseph Brossollet"
+      ]
+    },
+    {
+      "t": "Arts et Métiers/AM Talents : « L'apprentissage n'est pas un échec, c'est un droit à l'erreur »",
+      "d": "2026-07-29",
+      "n": [
+        "Xavier Chateau",
+        "Groupe Arts"
+      ]
+    },
+    {
+      "t": "ISARA : former les ingénieurs agronomes de demain, de la fourche à la fourchette",
+      "d": "2026-07-22",
+      "n": [
+        "Jérôme Zlatoff"
+      ]
+    },
+    {
+      "t": "ESA : former les acteurs de l'agriculture et de l'alimentation de demain",
+      "d": "2026-07-08",
+      "n": [
+        "David Croissant",
+        "École Supérieure des Agricultures"
+      ]
+    },
+    {
+      "t": "IAE Saint-Étienne : les atouts d'une école, les valeurs de l'université.",
+      "d": "2026-06-24",
+      "n": [
+        "Laure Ambroise",
+        "École de Management",
+        "Université Jean-Monnet"
+      ]
+    },
+    {
+      "t": "Former les talents du luxe : les coulisses de l’ISG Luxury Program",
+      "d": "2026-06-17",
+      "n": [
+        "Luxury Program",
+        "Jauhar Dramsy"
+      ]
+    },
+    {
+      "t": "Les métiers de l’immobilier au-delà des clichés : la vision de Suptertiaire",
+      "d": "2026-06-10",
+      "n": [
+        "Charlotte Lepoutre"
+      ]
+    },
+    {
+      "t": "Réinventer la première année de licence : les ambitions de CY Cergy Paris Université",
+      "d": "2026-05-27",
+      "n": [
+        "Cergy Paris Université",
+        "Bruno Fiorio"
+      ]
+    },
+    {
+      "t": "Du garage au pro : former les detailers de demain",
+      "d": "2026-05-13",
+      "n": [
+        "Armand Lospied",
+        "Formation Detailing"
+      ]
+    },
+    {
+      "t": "La logistique, un secteur qui ne s'arrête jamais",
+      "d": "2026-04-29",
+      "n": [
+        "Alexandre Plaza",
+        "Institut Supérieur du Transport",
+        "Logistique Internationale"
+      ]
+    },
+    {
+      "t": "#52 - Il n'a jamais été aussi facile de se reconvertir aujourd'hui ! Jonathan Pinet, Directeur de l'École Euro",
+      "d": "2026-03-16",
+      "n": [
+        "Jonathan Pinet",
+        "École Euro",
+        "École Européenne du Numérique"
+      ]
+    },
+    {
+      "t": "#47 - Les softs skills, c'est la moitié du travail ! Soraya Lucas, Fondatrice de Ed'Up Business School",
+      "d": "2026-02-02",
+      "n": [
+        "Soraya Lucas",
+        "Fondatrice de Ed",
+        "Up Business School"
+      ]
+    },
+    {
+      "t": "#46 - Classement des écoles de commerce : ce qu'ils disent... et ne diront jamais ! Hugo Foyer Co-fondateur de",
+      "d": "2026-01-19",
+      "n": [
+        "Hugo Foyer Co-fondateur",
+        "Hugo Foyer"
+      ]
+    },
+    {
+      "t": "#45 - Les jeunes ne se servent plus de leurs mains ! Alain Cadix, ancien directeur de l'ENSCI - les Ateliers e",
+      "d": "2026-01-05",
+      "n": [
+        "Alain Cadix"
+      ]
+    },
+    {
+      "t": "#43 - On doit avoir le droit de choisir son avenir ! Isabelle Andrieu, Déléguée générale de Crée ton avenir",
+      "d": "2025-12-01",
+      "n": [
+        "Isabelle Andrieu",
+        "Éducation Nationale",
+        "Collectif Orientation"
+      ]
+    },
+    {
+      "t": "#41 - L’école idéale, c’est celle qui donne une chance égale à tous ! Dipty Chander, Présidente d’E-mma et fon",
+      "d": "2025-11-03",
+      "n": [
+        "Dipty Chander"
+      ]
+    },
+    {
+      "t": "#40 - Ce n'est pas Parcoursup qui a créé le stress du passage vers le supérieur ! Jérôme Teillard, Chargé de m",
+      "d": "2025-10-27",
+      "n": [
+        "Jérôme Teillard"
+      ]
+    },
+    {
+      "t": "#39 - Il faut savoir captiver un jeune pour pouvoir le capter ! Erwan Poiraud, Directeur de l'innovation pédag",
+      "d": "2025-10-06",
+      "n": [
+        "Erwan Poiraud"
+      ]
+    },
+    {
+      "t": "#38 - Quand on va bien, on apprend mieux ! Sophie Gosselin, Responsable de la fondation Petit BamBou",
+      "d": "2025-09-22",
+      "n": [
+        "Sophie Gosselin"
+      ]
+    },
+    {
+      "t": "#37 - Le doute doit animer un leader ! Isabelle Huault, Directrice générale emlyon business school",
+      "d": "2025-09-15",
+      "n": [
+        "Isabelle Huault",
+        "Présidente du Directoire"
+      ]
+    },
+    {
+      "t": "#36 - Il faut valoriser l'apprentissage plus que le résultat ! Solenne Bocquillon - Le Goaziou, CEO de SOFT KI",
+      "d": "2025-09-08",
+      "n": [
+        "Solenne Bocquillon"
+      ]
+    },
+    {
+      "t": "#35 - L'ambition n'est pas un gros mot ! Amel Kefif, Directrice des partenariats chez Akkodis",
+      "d": "2025-09-01",
+      "n": [
+        "Amel Kefif"
+      ]
+    },
+    {
+      "t": "#34 - C'est très difficile d'être enseignant aujourd'hui ! Bernard Giry, DG adjoint transformation numérique c",
+      "d": "2025-07-28",
+      "n": [
+        "Bernard Giry",
+        "Directeur Général Adjoint",
+        "Transformation Numérique",
+        "Région Île-de-France"
+      ]
+    },
+    {
+      "t": "#33 - L’IA est entraînée mais n’est pas entraînante ! Marie-Christine Cauchy-Psaume Responsable programme chez",
+      "d": "2025-07-21",
+      "n": [
+        "Marie-Christine Cauchy-Psaume Responsable",
+        "Marie-Christine Cauchy-Psaume",
+        "Faculté Libre de Droit",
+        "Gestion de Paris"
+      ]
+    },
+    {
+      "t": "#32 - Un diplôme sans aucune expérience ne donne pas d'emploi ! Marc-Alexis Roquejoffre, Président IFIC",
+      "d": "2025-07-07",
+      "n": [
+        "Marc-Alexis Roquejoffre"
+      ]
+    },
+    {
+      "t": "#31 - Parcoursup, c'est un Titanic en train de couler ! Justine Pelisson, Responsable stratégie chez SudiAva",
+      "d": "2025-06-30",
+      "n": [
+        "Justine Pelisson",
+        "Justin Pelisson"
+      ]
+    },
+    {
+      "t": "#30 - Le travail avec les mains n'est pas suffisamment valorisé ! Séverine Le Mière, Directrice de CFA",
+      "d": "2025-06-23",
+      "n": [
+        "Séverine Le Mière",
+        "Présidente Île-de-France",
+        "Fédération des Directeurs"
+      ]
+    },
+    {
+      "t": "#29 - Il faut redonner confiance aux jeunes ! François Taddei, Fondateur du Learning Planet Institute",
+      "d": "2025-06-16",
+      "n": [
+        "François Taddei",
+        "Fondateur du Learning Planet Institute",
+        "Learning Planet Institute",
+        "Université des Nations Unies"
+      ]
+    },
+    {
+      "t": "#28 - La France est pessimiste ! Jean-Michel Blanquer, ancien ministre de l'Éducation nationale et Président d",
+      "d": "2025-06-02",
+      "n": [
+        "Jean-Michel Blanquer",
+        "Président de Terra Academia"
+      ]
+    },
+    {
+      "t": "#27 - On est le seul pays à mettre la note au premier plan ! Johanna Legru, Déléguée générale, CEO de Alliance",
+      "d": "2025-05-26",
+      "n": [
+        "Johanna Legru",
+        "United Way"
+      ]
+    },
+    {
+      "t": "#26 - On est déconnecté de la réalité des élèves ! Christelle Meslé-Génin, Présidente et Fondatrice de JobIRL",
+      "d": "2025-05-19",
+      "n": [
+        "Christelle Meslé-Génin"
+      ]
+    },
+    {
+      "t": "#25 - Il faut se mettre en capacité d'apprendre toute sa vie ! Jérôme Saltet, Cofondateur & Directeur associé ",
+      "d": "2025-05-12",
+      "n": [
+        "Jérôme Saltet",
+        "En France",
+        "Groupe Play Bac"
+      ]
+    },
+    {
+      "t": "#24 - La formation supérieure fait face à une crise d'autorité ! Wilfried Granier, Fondateur de SuperProf",
+      "d": "2025-04-28",
+      "n": [
+        "Wilfried Granier"
+      ]
+    },
+    {
+      "t": "#23 - La santé mentale des enseignants : un sujet (trop) négligé ? Florence Rizzo, Co-fondatrice d'Ecolhuma",
+      "d": "2025-04-14",
+      "n": [
+        "Florence Rizzo",
+        "En France",
+        "Forence Rizzo"
+      ]
+    },
+    {
+      "t": "#22 - L'IA vient bousculer tous les métiers ! Sami BELHADJ, directeur ISCPA",
+      "d": "2025-04-07",
+      "n": [
+        "Sami Belhadj"
+      ]
+    },
+    {
+      "t": "#21 - Il y a entre 200 et 300 métiers dans le numérique ! Frédéric Bardeau, Co-fondateur de Simplon",
+      "d": "2025-03-31",
+      "n": [
+        "Frédéric Bardeau",
+        "Co-fondateur de Simplon"
+      ]
+    },
+    {
+      "t": "#20 - La maternelle est la mère de toutes les batailles ! Grégoire Borst, Professeur de psychologie à l'Univer",
+      "d": "2025-03-17",
+      "n": [
+        "Grégoire Borst",
+        "Université de Paris Cité",
+        "Directeur du Laboratoire de Psychologie du Développement"
+      ]
+    }
+  ]
 }

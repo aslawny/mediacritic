@@ -26,6 +26,11 @@
   "updatedAt": "2026-07-25",
   "episodes_recents": [
     {
+      "titre": "J'ai testé ce gravel taillé pour l'aventure : WELT G200",
+      "date": "2026-12-06",
+      "video": "zZoRwtwJQQs"
+    },
+    {
       "titre": "Automne, GRAVEL et champignons : une sortie vraiment insolite !",
       "date": "2026-11-15",
       "video": "7KGq5xnZNg8"
@@ -33,6 +38,10 @@
     {
       "titre": "Bikepacking, Gravel, cyclotourisme… Le rendez-vous incontournable du voyage à vélo !",
       "date": "2026-11-08",
+      "noms": [
+        "Festival International du Voyage",
+        "Centre des Congrès"
+      ],
       "video": "hyXg9K3SBZE"
     },
     {
@@ -44,16 +53,16 @@
       "titre": "RIDE IN BAIE : 120 km de gravel au cœur de la Normandie",
       "date": "2026-10-25",
       "video": "l9QxCNKZN5Y"
-    },
-    {
-      "titre": "Mon premier compteur GPS à petit prix : bonne ou mauvaise idée ?",
-      "date": "2026-10-11",
-      "video": "I5e31xQSCuQ"
     }
   ],
-  "derniere_activite": "2026-11-15",
+  "derniere_activite": "2026-12-06",
   "frequence_jours": 7,
   "videos": [
+    {
+      "titre": "J'ai testé ce gravel taillé pour l'aventure : WELT G200",
+      "date": "2026-12-06",
+      "video": "zZoRwtwJQQs"
+    },
     {
       "titre": "Automne, GRAVEL et champignons : une sortie vraiment insolite !",
       "date": "2026-11-15",
@@ -123,11 +132,32 @@
       "titre": "Bikepacking : tout ce dont j'avais besoin pour 42 jours de voyage !",
       "date": "2026-07-19",
       "video": "EkWrZ6q95-4"
+    }
+  ],
+  "passages": [
+    {
+      "t": "Bikepacking, Gravel, cyclotourisme… Le rendez-vous incontournable du voyage à vélo !",
+      "d": "2026-11-08",
+      "n": [
+        "Festival International du Voyage",
+        "Centre des Congrès"
+      ]
     },
     {
-      "titre": "Test pédales rally 300 G Cluxx #cyclisme #voyageavelo #bikelife #cycling #downhill",
-      "date": "2026-07-16",
-      "video": "Jha_M3dEYNQ"
+      "t": "Lampe, mini-compresseur, maillot… je teste tout !",
+      "d": "2026-10-04",
+      "n": [
+        "Pompe Cycplus",
+        "Lampe Towild",
+        "Towild Bl"
+      ]
+    },
+    {
+      "t": "Le WELT G200 mérite qu’on s’y attarde",
+      "d": "2026-09-13",
+      "n": [
+        "Gravel le Welt"
+      ]
     }
   ]
 }

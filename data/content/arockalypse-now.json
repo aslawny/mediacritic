@@ -28,14 +28,29 @@
   "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
+      "titre": "Nous finirons ensemble & Baba O'Riley de The Who - 021226",
+      "date": "2026-12-02",
+      "noms": [
+        "Riley de The Who"
+      ],
+      "audio": "https://api.octopus.saooti.com/podcast/download/2982891.mp3?origin=rss&slug=itunes.apple.com",
+      "duree": 364
+    },
+    {
       "titre": "X-Men : Apocalypse & Sweet Dreams d'Eurythmics, Metallica 181126",
       "date": "2026-11-18",
+      "noms": [
+        "Sweet Dreams"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/2930615.mp3?origin=rss&slug=itunes.apple.com",
       "duree": 438
     },
     {
       "titre": "Contre toute attente & Against All Odds de Phil Collins - 041126",
       "date": "2026-11-04",
+      "noms": [
+        "Against All Odds de Phil"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/2818752.mp3?origin=rss&slug=itunes.apple.com",
       "duree": 379
     },
@@ -48,16 +63,361 @@
     {
       "titre": "Le Silence des agneaux & American Girl de Tom Petty - 300926",
       "date": "2026-09-30",
+      "noms": [
+        "American Girl de Tom Petty"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/2773892.mp3?origin=rss&slug=itunes.apple.com",
       "duree": 421
-    },
-    {
-      "titre": "Springsteen : Deliver Me From Nowhere & Born to Run, Atlantic City",
-      "date": "2026-09-16",
-      "audio": "https://api.octopus.saooti.com/podcast/download/2745117.mp3?origin=rss&slug=itunes.apple.com",
-      "duree": 386
     }
   ],
-  "derniere_activite": "2026-11-18",
-  "frequence_jours": 14
+  "derniere_activite": "2026-12-02",
+  "frequence_jours": 14,
+  "passages": [
+    {
+      "t": "Nous finirons ensemble & Baba O'Riley de The Who - 021226",
+      "d": "2026-12-02",
+      "n": [
+        "Riley de The Who"
+      ]
+    },
+    {
+      "t": "X-Men : Apocalypse & Sweet Dreams d'Eurythmics, Metallica 181126",
+      "d": "2026-11-18",
+      "n": [
+        "Sweet Dreams"
+      ]
+    },
+    {
+      "t": "Contre toute attente & Against All Odds de Phil Collins - 041126",
+      "d": "2026-11-04",
+      "n": [
+        "Against All Odds de Phil"
+      ]
+    },
+    {
+      "t": "Le Silence des agneaux & American Girl de Tom Petty - 300926",
+      "d": "2026-09-30",
+      "n": [
+        "American Girl de Tom Petty"
+      ]
+    },
+    {
+      "t": "Springsteen : Deliver Me From Nowhere & Born to Run, Atlantic City",
+      "d": "2026-09-16",
+      "n": [
+        "Deliver Me From Nowhere",
+        "Atlantic City"
+      ]
+    },
+    {
+      "t": "Spinal Tap & Heartbrake Hotel d'Elvis Presley - 02092026",
+      "d": "2026-08-25",
+      "n": [
+        "Spinal Tap",
+        "Heartbrake Hotel",
+        "Elvis Presley"
+      ]
+    },
+    {
+      "t": "Le Loup de Wall Street & Plastic Bertand, Lemonheads - 010726",
+      "d": "2026-07-01",
+      "n": [
+        "Loup de Wall Street",
+        "Plastic Bertand"
+      ]
+    },
+    {
+      "t": "The Big Lebowski & Hotel California des Eagles - 170626",
+      "d": "2026-06-17",
+      "n": [
+        "Big Lebowski",
+        "Hotel California des Eagles"
+      ]
+    },
+    {
+      "t": "Les Runaways & Cherry Bomb - 030626",
+      "d": "2026-06-01",
+      "n": [
+        "Cherry Bomb"
+      ]
+    },
+    {
+      "t": "Priscilla & Crimson & Clover de Tommy James & The Shondells - 200526",
+      "d": "2026-05-19",
+      "n": [
+        "Clover de Tommy James"
+      ]
+    },
+    {
+      "t": "Billy Eliott & T Rex, The Jam - 06/05/26",
+      "d": "2026-05-06",
+      "n": [
+        "Billy Eliott"
+      ]
+    },
+    {
+      "t": "The Commitments & Otis redding, Aretha Franklin - 08/04/26",
+      "d": "2026-04-08",
+      "n": [
+        "Aretha Franklin"
+      ]
+    },
+    {
+      "t": "Kingsman service secret & Free Bird de Lynyrd Skynyrd, Salve To Love de Brian Ferry - 25/03/26",
+      "d": "2026-03-25",
+      "n": [
+        "Free Bird de Lynyrd Skynyrd",
+        "Salve To Love de Brian"
+      ]
+    },
+    {
+      "t": "F1 Le Film & Ed Sheeran, Led Zeppelin - 11/03/26",
+      "d": "2026-03-11",
+      "n": [
+        "Ed Sheeran",
+        "Led Zeppelin"
+      ]
+    },
+    {
+      "t": "Music of My Life & Bruce Springsteen - 18/02/26",
+      "d": "2026-02-18",
+      "n": [
+        "Bruce Springsteen"
+      ]
+    },
+    {
+      "t": "Rock Academy & Led Zeppelin, ACDC - 04/02/26",
+      "d": "2026-02-04",
+      "n": [
+        "Rock Academy",
+        "Led Zeppelin"
+      ]
+    },
+    {
+      "t": "Y a t il un pilote dans l'avion & Respect d'Aretha Franklin - 21/01/26",
+      "d": "2026-01-21",
+      "n": [
+        "Aretha Franklin"
+      ]
+    },
+    {
+      "t": "MobLand & Starburster de Fontaine DC - 07/01/26",
+      "d": "2026-01-07",
+      "n": [
+        "Starburster de Fontaine"
+      ]
+    },
+    {
+      "t": "The Wedding Singer Demain on se marie - 19/11/25",
+      "d": "2025-11-19",
+      "n": [
+        "Wedding Singer Demain"
+      ]
+    },
+    {
+      "t": "Walk the line & I Walk The Line, Ring of Fire de Johnny Cash - 05/11/25",
+      "d": "2025-11-05",
+      "n": [
+        "Walk The Line",
+        "Fire de Johnny Cash"
+      ]
+    },
+    {
+      "t": "Good Morning Vitenam & What A Wonderful World, Nowhere To Run To, etc... - 01/10/25",
+      "d": "2025-10-01",
+      "n": [
+        "Good Morning Vitenam",
+        "Wonderful World",
+        "Nowhere To Run To"
+      ]
+    },
+    {
+      "t": "Dracula & Annie Lennox ( Love Song For A Vampire) - 17/09/25",
+      "d": "2025-09-17",
+      "n": [
+        "Annie Lennox",
+        "Love Song For"
+      ]
+    },
+    {
+      "t": "Yesterday & Let It Be, Yesterday, Hey Jude - 03/09/25",
+      "d": "2025-09-03",
+      "n": [
+        "Let It Be",
+        "Hey Jude"
+      ]
+    },
+    {
+      "t": "Les Gardiens de la galaxie Vol 3 & Creep de Radiohead - 30/06/25",
+      "d": "2025-06-30",
+      "n": [
+        "Creep de Radiohead"
+      ]
+    },
+    {
+      "t": "Le Lauréat & Mrs Robinson - 16/06/25",
+      "d": "2025-06-16",
+      "n": [
+        "Mrs Robinson"
+      ]
+    },
+    {
+      "t": "Wayne's World & Staiway To Heaven & Foxy Lady - 12/05/25",
+      "d": "2025-05-12",
+      "n": [
+        "Wayne's World",
+        "Staiway To Heaven",
+        "Foxy Lady"
+      ]
+    },
+    {
+      "t": "Un Parfait inconnu & Blowin' In The Wind & Like A Rolling Stone - 28/04/25",
+      "d": "2025-04-28",
+      "n": [
+        "Blowin' In The Wind",
+        "Rolling Stone"
+      ]
+    },
+    {
+      "t": "Mrs Doubtfire & Dude (Looks Like A Lady) - 07/04/25",
+      "d": "2025-04-07",
+      "n": [
+        "Mrs Doubtfire",
+        "Looks Like"
+      ]
+    },
+    {
+      "t": "Moi, moche et méchant 3 & Michael Jackson, Van Halen, Phil Collins, A-ha, Madonna, Dire Straits - 31/03/25",
+      "d": "2025-03-31",
+      "n": [
+        "Michael Jackson",
+        "Phil Collins",
+        "Dire Straits"
+      ]
+    },
+    {
+      "t": "Quatre garçons dans le vent & A Hard Day's Night, Can't Buy Me Love - 24/03/25",
+      "d": "2025-03-24",
+      "n": [
+        "Hard Day's Night",
+        "Can't Buy Me Love"
+      ]
+    },
+    {
+      "t": "La Chute du faucon noir de Ridley Scott & Alice in Chains, Elvis Presley et Jimi Hendrix - 17/03/25",
+      "d": "2025-03-17",
+      "n": [
+        "Ridley Scott",
+        "Elvis Presley",
+        "Jimi Hendrix"
+      ]
+    },
+    {
+      "t": "Moi, Tonya & ZZ Top, Dire Straits - 10/03/25",
+      "d": "2025-03-10",
+      "n": [
+        "Dire Straits"
+      ]
+    },
+    {
+      "t": "Moi Tonya & ZZ top et Dire Straits - 10/03/25",
+      "d": "2025-03-10",
+      "n": [
+        "Moi Tonya",
+        "Dire Straits"
+      ]
+    },
+    {
+      "t": "Le Journal de Bridget Jones & All By Myself & Don't Get Me Wrong - 03/03/25",
+      "d": "2025-03-03",
+      "n": [
+        "All By Myself",
+        "Don't Get Me Wrong"
+      ]
+    },
+    {
+      "t": "Grease & You're The One That I Want, Grease - 10/02/25",
+      "d": "2025-02-10",
+      "n": [
+        "You're The One That"
+      ]
+    },
+    {
+      "t": "Entretien avec un vampire & Sympathy For The Devil - 03/02/25",
+      "d": "2025-02-03",
+      "n": [
+        "Sympathy For The Devil"
+      ]
+    },
+    {
+      "t": "Deadpool & Wolverine & Hell's Bells d'ACDC - 27/01/25",
+      "d": "2025-01-27",
+      "n": [
+        "Hell's Bells"
+      ]
+    },
+    {
+      "t": "The Wrestler de Darren Aronofsky & Bruce Springsteen, les Guns n'Roses et le hair metal - 20/01/25",
+      "d": "2025-01-20",
+      "n": [
+        "Wrestler de Darren Aronofsky",
+        "Bruce Springsteen"
+      ]
+    },
+    {
+      "t": "Baby Driver & Queen, The Jon Spencer Blues Explosion, Simon & Garfunkel - 13/01/25",
+      "d": "2025-01-13",
+      "n": [
+        "Baby Driver",
+        "Jon Spencer Blues"
+      ]
+    },
+    {
+      "t": "Body Double de Brian de Palma & Relax de Frankie Goes To Hollywood - 06/01/25",
+      "d": "2025-01-06",
+      "n": [
+        "Body Double de Brian de Palma",
+        "Relax de Frankie Goes To"
+      ]
+    },
+    {
+      "t": "L'Amour ouf & A Forest de The Cure et Nothing Compares 2 U de Prince - 16/12/24",
+      "d": "2024-12-16",
+      "n": [
+        "Forest de The Cure",
+        "Nothing Compares"
+      ]
+    },
+    {
+      "t": "Spider-Man Homecoming & Blitzkrieg Bop des Ramones - 09/12/24",
+      "d": "2024-12-09",
+      "n": [
+        "Spider-Man Homecoming",
+        "Blitzkrieg Bop des Ramones"
+      ]
+    },
+    {
+      "t": "Great Balls Of Fire & Jerry Lee Lewis - 02/12/24",
+      "d": "2024-12-02",
+      "n": [
+        "Jerry Lee Lewis"
+      ]
+    },
+    {
+      "t": "Five Nights At Freddy's & Talking In Your Sleep de The Romantics - 25/11/24",
+      "d": "2024-11-25",
+      "n": [
+        "Five Nights At Freddy's",
+        "Talking In Your Sleep"
+      ]
+    },
+    {
+      "t": "Hair & The Flesh Failures (Let's The Sunshine In) - 18/11/24",
+      "d": "2024-11-18",
+      "n": [
+        "Flesh Failures",
+        "Let's The Sunshine In"
+      ]
+    }
+  ]
 }

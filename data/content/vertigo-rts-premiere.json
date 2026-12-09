@@ -27,36 +27,484 @@
   "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
-      "titre": "Maxence Voiseux et Gabin Jourdel pour le film \"Gabin\"",
-      "date": "2026-11-24",
-      "audio": "https://rts-aod-dd.akamaized.net/ww/b54a2212-c202-3931-923c-4ba4dcc76bb7/521a9be0-93ca-3867-ba3a-43859493642f.mp3",
-      "duree": 3371
+      "titre": "Jean Luc Barbezat, le roi des Revues?",
+      "date": "2026-12-08",
+      "audio": "https://rts-aod-dd.akamaized.net/ww/09ddb099-775a-3b58-b700-29c098c57552/26f8268e-70b1-3583-b464-422bf54a88d3.mp3",
+      "duree": 3348
     },
     {
-      "titre": "Zone critique: Franz Gerstch, sous lʹhyperréalisme, la ferveur",
-      "date": "2026-11-24",
-      "audio": "https://rts-aod-dd.akamaized.net/ww/d4614311-b6bf-390a-a82c-b38dd7ddcd0a/87208f1e-78d9-3627-bb02-1f08e4307347.mp3",
-      "duree": 221
+      "titre": "Zone critique: \"Les Joyeuses\" ne font pas mentir leur titre",
+      "date": "2026-12-08",
+      "noms": [
+        "Laure Donzé",
+        "Théâtre du Jura",
+        "Thierry Sartoretti"
+      ],
+      "audio": "https://rts-aod-dd.akamaized.net/ww/640e0af2-4257-309d-a76d-3edf20612e42/ff5e2a2e-ccbc-32bb-8e68-ebcd302caf49.mp3",
+      "duree": 234
     },
     {
-      "titre": "Le bruit qui court: Nouvel album de Louis Matute",
-      "date": "2026-11-24",
-      "audio": "https://rts-aod-dd.akamaized.net/ww/fa48bebc-d31e-3d38-90ed-e2ba8130066a/2810cbb0-91cf-323b-b6f5-45512624c871.mp3",
-      "duree": 289
+      "titre": "La phrase",
+      "date": "2026-12-08",
+      "noms": [
+        "Florence Friedrich",
+        "Espace Berger du Musée Artistes",
+        "Florence Grivel"
+      ],
+      "audio": "https://rts-aod-dd.akamaized.net/ww/34420cb9-d313-3761-bbae-829f446d1e0d/25539055-222d-39f7-a0c4-90b0d6096015.mp3",
+      "duree": 216
     },
     {
-      "titre": "L'Edito: Brecht revient. Et cʹest une mauvaise nouvelle",
-      "date": "2026-11-24",
-      "audio": "https://rts-aod-dd.akamaized.net/ww/b600116e-4e21-3204-9589-3d643a4863be/bcdfc23b-0bce-3c49-a73a-991ce178c58a.mp3",
-      "duree": 180
+      "titre": "J'ai une question: ça ressemble à quoi un tram artistique?",
+      "date": "2026-12-08",
+      "noms": [
+        "Après Genève",
+        "Gilles Furtwängler",
+        "Sarah Clément"
+      ],
+      "audio": "https://rts-aod-dd.akamaized.net/ww/030b6bf5-6073-377b-8ed7-8827beffeb83/ffc58061-deb0-3f6c-a6c8-9c2ad16f484e.mp3",
+      "duree": 287
     },
     {
-      "titre": "ACTU CULTURELLE",
-      "date": "2026-11-24",
-      "audio": "https://rts-aod-dd.akamaized.net/ww/0db5b085-433d-37d1-bdaf-f701e060a821/d9afb3fa-b7cf-38ab-a355-e89b6c5ad400.mp3",
-      "duree": 134
+      "titre": "L'Edito: Du punk de droite, c'est possible?",
+      "date": "2026-12-08",
+      "noms": [
+        "Thierry Sartoretti"
+      ],
+      "audio": "https://rts-aod-dd.akamaized.net/ww/051b5ac2-6681-39ba-adc2-95eeb52c41fe/459adf44-74f9-3f52-b31d-973250564d97.mp3",
+      "duree": 163
     }
   ],
-  "derniere_activite": "2026-11-24",
-  "frequence_jours": 0
+  "derniere_activite": "2026-12-08",
+  "frequence_jours": 0,
+  "passages": [
+    {
+      "t": "Jean Luc Barbezat, le roi des Revues?",
+      "d": "2026-12-08",
+      "n": [
+        "Jean Luc Barbezat"
+      ]
+    },
+    {
+      "t": "Zone critique: \"Les Joyeuses\" ne font pas mentir leur titre",
+      "d": "2026-12-08",
+      "n": [
+        "Laure Donzé",
+        "Théâtre du Jura",
+        "Thierry Sartoretti"
+      ]
+    },
+    {
+      "t": "La phrase",
+      "d": "2026-12-08",
+      "n": [
+        "Florence Friedrich",
+        "Espace Berger du Musée Artistes",
+        "Florence Grivel"
+      ]
+    },
+    {
+      "t": "J'ai une question: ça ressemble à quoi un tram artistique?",
+      "d": "2026-12-08",
+      "n": [
+        "Après Genève",
+        "Gilles Furtwängler",
+        "Sarah Clément"
+      ]
+    },
+    {
+      "t": "L'Edito: Du punk de droite, c'est possible?",
+      "d": "2026-12-08",
+      "n": [
+        "Thierry Sartoretti"
+      ]
+    },
+    {
+      "t": "L'invité: Jean Luc Barbezat, le roi des Revues?",
+      "d": "2026-12-08",
+      "n": [
+        "Jean Luc Barbezat",
+        "Revues de Genève",
+        "Jean-Luc Barbezat",
+        "Revue Vaudoise",
+        "Port de Territet"
+      ]
+    },
+    {
+      "t": "The Young Gods au \"Nouveau Monde\" et \"Antigel\"",
+      "d": "2026-12-07",
+      "n": [
+        "Young Gods",
+        "Nouveau Monde"
+      ]
+    },
+    {
+      "t": "Qui est Lindsay Caldicott ?",
+      "d": "2026-12-07",
+      "n": [
+        "Lindsay Caldicott",
+        "Balthazar Lovay",
+        "John Armleder",
+        "Tomomi Yamakawa",
+        "Florence Grivel"
+      ]
+    },
+    {
+      "t": "Zone Critique : \"Devil's Hour\" Saison 3",
+      "d": "2026-12-07",
+      "n": [
+        "Zone Critique",
+        "Devil's Hour",
+        "Philippe Congiusti"
+      ]
+    },
+    {
+      "t": "L'Edito : Budapest is the Best",
+      "d": "2026-12-07",
+      "n": [
+        "Philippe Congiusti"
+      ]
+    },
+    {
+      "t": "ACTU CULTURELLE",
+      "d": "2026-12-07",
+      "n": [
+        "Monte Young",
+        "Jean-Michel Olivier"
+      ]
+    },
+    {
+      "t": "Les invités : The Young Gods au \"Nouveau Monde\" et \"Antigel\"",
+      "d": "2026-12-07",
+      "n": [
+        "Young Gods",
+        "Nouveau Monde",
+        "Appear Disappear",
+        "Two Gentlemen",
+        "Ludovic Matthey"
+      ]
+    },
+    {
+      "t": "Nicolas Pariser pour son film \"Un peu avant minuit\"",
+      "d": "2026-12-04",
+      "n": [
+        "Nicolas Pariser"
+      ]
+    },
+    {
+      "t": "Série en débat: The offer sur RTS1 et PLAY RTS",
+      "d": "2026-12-04",
+      "n": [
+        "Albert Ruddy",
+        "Mario Puzo",
+        "Francis Ford Coppola"
+      ]
+    },
+    {
+      "t": "Les coups de cœur de Virginie Nussbaum et Philippe Congiusti",
+      "d": "2026-12-04",
+      "n": [
+        "Virginie Nussbaum",
+        "Philippe Congiusti",
+        "Netflix Netflix",
+        "Jane Austen",
+        "Charles Bingley"
+      ]
+    },
+    {
+      "t": "Série en débat: Gordon sur Netflix",
+      "d": "2026-12-04",
+      "n": [
+        "Anibal Gordon",
+        "Pablo Trapero"
+      ]
+    },
+    {
+      "t": "Débat séries: Gordon sur Netflix, Mix tape sur Arte, The offer sur RTS1 et PLAY RTS",
+      "d": "2026-12-04",
+      "n": [
+        "Virginie Nussbaum",
+        "Philippe Congiusti Gordon",
+        "Netflix Mix",
+        "Arte The"
+      ]
+    },
+    {
+      "t": "Les bons plans du week end de Vertigo",
+      "d": "2026-12-04",
+      "n": [
+        "Juliette Binoche",
+        "Comédie de Genève",
+        "Mère Royaume",
+        "Victoria Hall",
+        "Fab Four"
+      ]
+    },
+    {
+      "t": "L'invité: Nicolas Pariser pour son film \"Un peu avant minuit\"",
+      "d": "2026-12-04",
+      "n": [
+        "Nicolas Pariser",
+        "Melvil Poupaud",
+        "Chiara Mastroianni",
+        "Anaïs Demoustier",
+        "Golshifteh Farahani"
+      ]
+    },
+    {
+      "t": "Valérian Guillaume pour son spectacle \"Qui c'est celui-là\"",
+      "d": "2026-12-03",
+      "n": [
+        "Valérian Guillaume"
+      ]
+    },
+    {
+      "t": "J'ai une question",
+      "d": "2026-12-03",
+      "n": [
+        "Martin Zimmermann",
+        "Sidi Larbi Cherkaoui",
+        "Has Been",
+        "Thierry Sartoretti"
+      ]
+    },
+    {
+      "t": "\"Les yeux verts\" de Fanny Liatard et Jérémy Trouilh avec Arcadi Radeff",
+      "d": "2026-12-03",
+      "n": [
+        "Fanny Liatard",
+        "Jérémy Trouilh",
+        "Arcadi Radeff",
+        "Pierre Philippe Cadert"
+      ]
+    },
+    {
+      "t": "L'Edito : Spotify veut faire de chaque abonné un DJ",
+      "d": "2026-12-03",
+      "n": [
+        "Olivier Hornier"
+      ]
+    },
+    {
+      "t": "ACTU CULTURELLE",
+      "d": "2026-12-03",
+      "n": [
+        "Bad Bunny",
+        "Michel Houellebecq"
+      ]
+    },
+    {
+      "t": "L'invité : Valérian Guillaume pour son spectacle \"Qui c'est celui-là\"",
+      "d": "2026-12-03",
+      "n": [
+        "Valérian Guillaume",
+        "Martial Richoz",
+        "Simon Jacquard",
+        "Théâtre de Vidy",
+        "Pierre Philippe Cadert"
+      ]
+    },
+    {
+      "t": "Chance Sayela pour sa pièce \"Une âme pour deux",
+      "d": "2026-12-02",
+      "n": [
+        "Chance Sayela"
+      ]
+    },
+    {
+      "t": "\"Un peu avant minuit\" de Nicolas Pariser",
+      "d": "2026-12-02",
+      "n": [
+        "Nicolas Pariser",
+        "Melvil Poupaud",
+        "Chiara Mastroianni",
+        "Golshifteh Farahani",
+        "Rafael Wolf"
+      ]
+    },
+    {
+      "t": "Les conseils de Rafael Wolf et Catherine Fattebert",
+      "d": "2026-12-02",
+      "n": [
+        "Rafael Wolf",
+        "Catherine Fattebert",
+        "Laurence Olivier",
+        "Michael Caine",
+        "Lee Miller"
+      ]
+    },
+    {
+      "t": "\"Astérix–Le royaume de Nubie\" film dʹanimation dʹAlexandre Heboyan",
+      "d": "2026-12-02",
+      "n": [
+        "Royaume de Nubie",
+        "Alexandre De La Patellière",
+        "Matthieu Delaporte",
+        "Comte de Monte-Cristo",
+        "Alexandre Astier"
+      ]
+    },
+    {
+      "t": "\"Fatherland\" de Pawel Pawlikowski",
+      "d": "2026-12-02",
+      "n": [
+        "Pawel Pawlikowski",
+        "Sandra Hüller",
+        "August Diehl",
+        "Thomas Mann",
+        "Prix Goethe"
+      ]
+    },
+    {
+      "t": "Débat cinéma : \"Fatherland\", \"Astérix–Le royaume de Nubie\", \"Un peu avant minuit\"",
+      "d": "2026-12-02",
+      "n": [
+        "Rafael Wolf",
+        "Catherine Fattebert",
+        "Pawel Pawlikowski",
+        "Nicolas Pariser"
+      ]
+    },
+    {
+      "t": "ACTU CULTURELLE",
+      "d": "2026-12-02",
+      "n": [
+        "Sir Michael Caine Nouvelle",
+        "Alice Guy"
+      ]
+    },
+    {
+      "t": "L'invitée : Chance Sayela pour sa pièce \"Une âme pour deux\"",
+      "d": "2026-12-02",
+      "n": [
+        "Chance Sayela",
+        "Beaux-Arts de Lausanne",
+        "Anne Laure Gannac"
+      ]
+    },
+    {
+      "t": "Comment se fait-il que Tom Waits ait écrit lʹopéra \"The Black Rider: The Casting of the Magic Bullet",
+      "d": "2026-12-01",
+      "n": [
+        "Tom Waits",
+        "Black Rider",
+        "Magic Bullet",
+        "Anne Gillot",
+        "Robert Wilson"
+      ]
+    },
+    {
+      "t": "Le bruit qui court: 20 ans de la SLAAM",
+      "d": "2026-12-01",
+      "n": [
+        "Grand Corps Malade",
+        "Sarah Clément"
+      ]
+    },
+    {
+      "t": "L'Edito: Ah je ris de vous voir si belles, mes cordes vocales!",
+      "d": "2026-12-01",
+      "n": [
+        "Anne Gillot"
+      ]
+    },
+    {
+      "t": "ACTU CULTURELLE",
+      "d": "2026-12-01",
+      "n": [
+        "Nicolas Wadimoff",
+        "James Bond",
+        "David de Michel Ange"
+      ]
+    },
+    {
+      "t": "L'invité: Narcisse pour son nouveau spectacle \"Lʹenvol de Prévert\"",
+      "d": "2026-12-01",
+      "n": [
+        "Jacques Prévert",
+        "Jean-Philippe Daguerre",
+        "Maison de Quartier de Chailly",
+        "Salle Atrium"
+      ]
+    },
+    {
+      "t": "Lord Betterave et Charles Nouveau pour le spectacle \"3 x 30\"",
+      "d": "2026-11-30",
+      "n": [
+        "Lord Betterave",
+        "Charles Nouveau"
+      ]
+    },
+    {
+      "t": "Qui es-tu Blade Runner ?",
+      "d": "2026-11-30",
+      "n": [
+        "Blade Runner",
+        "Philippe Congiusti"
+      ]
+    },
+    {
+      "t": "L'Edito : Et que vogue le paquebot Kanal-Centre Pompidou !",
+      "d": "2026-11-30",
+      "n": [
+        "Kanal-Centre Pompidou",
+        "Florence Grivel"
+      ]
+    },
+    {
+      "t": "La phrase",
+      "d": "2026-11-30",
+      "n": [
+        "Edouard Chapallaz",
+        "Claude Chapallaz",
+        "Florence Grivel"
+      ]
+    },
+    {
+      "t": "ACTU CULTURELLE",
+      "d": "2026-11-30",
+      "n": [
+        "Picasso Le",
+        "Simona Brunel-Ferrarelli"
+      ]
+    },
+    {
+      "t": "Les invités : Lord Betterave et Charles Nouveau pour le spectacle \"3 x 30\"",
+      "d": "2026-11-30",
+      "n": [
+        "Lord Betterave",
+        "Charles Nouveau",
+        "Lorsque Lord Betterave",
+        "Mehdi Bousaidan",
+        "Tour-de-Trême Le"
+      ]
+    },
+    {
+      "t": "Coline Serreau pour les Fables de La Fontaine (Festival Organopole)",
+      "d": "2026-11-27",
+      "n": [
+        "Coline Serreau",
+        "Fables de La Fontaine",
+        "Festival Organopole"
+      ]
+    },
+    {
+      "t": "Les coups de cœur de Sarah Clément et Ivan Garcia",
+      "d": "2026-11-27",
+      "n": [
+        "Sarah Clément",
+        "Ivan Garcia",
+        "Miranda Richmond Mouillot",
+        "Dave Hackett",
+        "Seuil Penseur"
+      ]
+    },
+    {
+      "t": "BD en débat: Goulasch et coton tige de Matilda Josephson, Hhh",
+      "d": "2026-11-27",
+      "n": [
+        "Matilda Josephson"
+      ]
+    }
+  ]
 }

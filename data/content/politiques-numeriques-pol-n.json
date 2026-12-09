@@ -30,36 +30,585 @@
   "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
+      "titre": "Hervé Novelli (soutien de David Lisnard) : \"IA et Chômage, il n'y a pas de fatalité\"",
+      "date": "2026-12-02",
+      "noms": [
+        "Hervé Novelli",
+        "David Lisnard",
+        "Delphine Sabattier",
+        "Mylène Moulet",
+        "Politiques Numériques",
+        "Joseph Camiglieri"
+      ],
+      "audio": "https://audio.ausha.co/rwzVaS0pg3WO.mp3?t=1796217713",
+      "duree": 2094
+    },
+    {
       "titre": "Stop à la colonisation numérique !",
       "date": "2026-10-30",
+      "noms": [
+        "Michel Paulin",
+        "Président du Comité Stratégique de Filière",
+        "Solutions Numériques de Confiance",
+        "Président de Quandela",
+        "Alain Garnier",
+        "Souveraineté Numérique",
+        "Romain Gautier"
+      ],
       "audio": "https://audio.ausha.co/Jd753HYZ9A4l.mp3?t=1793367454",
       "duree": 1788
     },
     {
       "titre": "Manipulation de l'information : comment réagir ?",
       "date": "2026-10-18",
+      "noms": [
+        "Anaïs Meunier",
+        "Politiques Numériques",
+        "Delphine Sabattier",
+        "Mylène Moulet"
+      ],
       "audio": "https://audio.ausha.co/vp5rJS2lekYg.mp3?t=1792268989",
       "duree": 989
     },
     {
       "titre": "Numérique : quel candidat en parlera le mieux ?",
       "date": "2026-10-03",
+      "noms": [
+        "Bernard Benhamou",
+        "Emile Servan-Schreiber",
+        "Forecasting Machine",
+        "Politiques Numériques",
+        "Delphine Sabattier",
+        "Mylène Moulet",
+        "Joseph Camiglieri"
+      ],
       "audio": "https://audio.ausha.co/aKDGZHEa0pLr.mp3?t=1790970190",
       "duree": 1673
     },
     {
       "titre": "Majorité numérique : interdire VS protéger",
       "date": "2026-09-18",
+      "noms": [
+        "Arthur Tréguier",
+        "Digital Services Act",
+        "Bruno Studer"
+      ],
       "audio": "https://audio.ausha.co/VO2N9hDQJLrR.mp3?t=1789765940",
       "duree": 2483
-    },
-    {
-      "titre": "Cybersécurité de l'Etat : qui est responsable ?",
-      "date": "2026-09-04",
-      "audio": "https://audio.ausha.co/qr3vqH43Qx67.mp3?t=1788553723",
-      "duree": 2251
     }
   ],
-  "derniere_activite": "2026-10-30",
-  "frequence_jours": 28
+  "derniere_activite": "2026-12-02",
+  "frequence_jours": 28,
+  "passages": [
+    {
+      "t": "Hervé Novelli (soutien de David Lisnard) : \"IA et Chômage, il n'y a pas de fatalité\"",
+      "d": "2026-12-02",
+      "n": [
+        "Hervé Novelli",
+        "David Lisnard",
+        "Mylène Moulet",
+        "Joseph Camiglieri"
+      ]
+    },
+    {
+      "t": "Stop à la colonisation numérique !",
+      "d": "2026-10-30",
+      "n": [
+        "Michel Paulin",
+        "Président du Comité Stratégique de Filière",
+        "Solutions Numériques de Confiance",
+        "Président de Quandela",
+        "Alain Garnier"
+      ]
+    },
+    {
+      "t": "Manipulation de l'information : comment réagir ?",
+      "d": "2026-10-18",
+      "n": [
+        "Anaïs Meunier",
+        "Mylène Moulet"
+      ]
+    },
+    {
+      "t": "Numérique : quel candidat en parlera le mieux ?",
+      "d": "2026-10-03",
+      "n": [
+        "Bernard Benhamou",
+        "Emile Servan-Schreiber",
+        "Forecasting Machine",
+        "Mylène Moulet",
+        "Joseph Camiglieri"
+      ]
+    },
+    {
+      "t": "Majorité numérique : interdire VS protéger",
+      "d": "2026-09-18",
+      "n": [
+        "Arthur Tréguier",
+        "Digital Services Act",
+        "Bruno Studer"
+      ]
+    },
+    {
+      "t": "Cybersécurité de l'Etat : qui est responsable ?",
+      "d": "2026-09-04",
+      "n": [
+        "Christian Daviot",
+        "Philippe Loudenot",
+        "Fonctionnaire de Sécurité des Systèmes",
+        "Mylène Moulet"
+      ]
+    },
+    {
+      "t": "10 ans de politiques numériques sous Emmanuel Macron #Vivatech",
+      "d": "2026-06-24",
+      "n": [
+        "Emmanuel Macron",
+        "Anne Le Hénanff",
+        "Catherine Morin-Desailly",
+        "Philippe Latombe",
+        "Jean Cattan"
+      ]
+    },
+    {
+      "t": "C'est quoi l'open source \"à l'européenne\" ?",
+      "d": "2026-03-23",
+      "n": [
+        "Anuchika Stanislaus",
+        "Symposium Software Heritage",
+        "Romain Gautier"
+      ]
+    },
+    {
+      "t": "\"L'IA a rendu tout le monde dingue !\", Henri Verdier",
+      "d": "2026-02-23",
+      "n": [
+        "Henri Verdier",
+        "Fondation Inria",
+        "Symposium Software Heritage",
+        "Romain Gautier"
+      ]
+    },
+    {
+      "t": "Il a créé la bibliothèque d'Alexandrie du logiciel : Roberto di Cosmo, Software Heritage",
+      "d": "2026-02-06",
+      "n": [
+        "Roberto di Cosmo",
+        "Software Heritage",
+        "Symposium Software Heritage",
+        "L'interview de Roberto di Cosmo"
+      ]
+    },
+    {
+      "t": "Risques IA : faut-il faire une pause ?",
+      "d": "2025-11-10",
+      "n": [
+        "Super Intelligence",
+        "Ghislaine Senée",
+        "Observatoire des Emplois Menacés",
+        "Muss Laurenty"
+      ]
+    },
+    {
+      "t": "\"Elon Musk tire l'Espace vers la Terre\" : le nouveau récit de la conquête spatiale",
+      "d": "2025-09-10",
+      "n": [
+        "Elon Musk",
+        "Xavier Pasco",
+        "Éditions Tallandier",
+        "Digiworld Institute",
+        "Romain Gautier"
+      ]
+    },
+    {
+      "t": "\"La tech nous éloigne de la science\", Etienne Klein",
+      "d": "2025-07-08",
+      "n": [
+        "Etienne Klein",
+        "Étienne Klein",
+        "Digiworld Institute",
+        "Romain Gautier"
+      ]
+    },
+    {
+      "t": "Sécurité vs Libertés : l'ultra surveillance ?",
+      "d": "2025-06-10",
+      "n": [
+        "Maître Emmanuel Daoud",
+        "Fabrice Epelboin"
+      ]
+    },
+    {
+      "t": "IA et terrorisme : comment lutter ?",
+      "d": "2025-05-26",
+      "n": [
+        "Nathalie Goulet",
+        "Cherche Midi"
+      ]
+    },
+    {
+      "t": "Jeux vidéo : politiques, réveillez-vous !",
+      "d": "2025-04-15",
+      "n": [
+        "Olivier Mauco",
+        "Stellar Blade",
+        "Black Myth Wukong",
+        "Dragon Age",
+        "Assassin’s Creed"
+      ]
+    },
+    {
+      "t": "L'IA dans les collectivités: révolution ou illusion?",
+      "d": "2025-03-18",
+      "n": [
+        "Villes Internet"
+      ]
+    },
+    {
+      "t": "Réseaux sociaux : les nouveaux maîtres du jeu politique ? Avec David Cormand et Gilles Babinet",
+      "d": "2025-02-07",
+      "n": [
+        "David Cormand",
+        "Gilles Babinet",
+        "Elon Musk"
+      ]
+    },
+    {
+      "t": "Intelligence artificielle : mais que fait la France ? Avec Eric Bothorel, Guillaume Avrin et Bernard Benhamou",
+      "d": "2025-01-02",
+      "n": [
+        "Eric Bothorel",
+        "Guillaume Avrin",
+        "Bernard Benhamou",
+        "Joseph Camiglieri Sabattier Hébergé"
+      ]
+    },
+    {
+      "t": "Débat : \"En Europe, la sur-réglementation saborde une génération d'innovateurs\"",
+      "d": "2024-06-29",
+      "n": [
+        "En Europe",
+        "Maurice Ronai",
+        "Parti Socialiste",
+        "Alexandre Stachtchenko",
+        "Caroline Faucher-Winter"
+      ]
+    },
+    {
+      "t": "\"Les réseaux sociaux ont une convergence d'intérêts toxiques avec les campagnes de radicalisation\"",
+      "d": "2024-06-21",
+      "n": [
+        "André Gattolin",
+        "Bernard Benhamou",
+        "Frans Imbert-Vier"
+      ]
+    },
+    {
+      "t": "\"L'IA, ce n'est pas magique, et ce n'est pas qu'une affaire de techniciens\"",
+      "d": "2024-06-15",
+      "n": [
+        "Région Ile-de-France",
+        "Bernard Giry",
+        "Mathieu Weill"
+      ]
+    },
+    {
+      "t": "« La donnée doit être considérée comme un outil de service public », Constance Nebbula",
+      "d": "2024-06-07",
+      "n": [
+        "Constance Nebbula",
+        "Pays de La Loire",
+        "Angers Loire Métropole"
+      ]
+    },
+    {
+      "t": "\"Dans le Far West numérique, il faut des mesures d’urgence pour protéger nos enfants\", Thierry-Paul Valette (E",
+      "d": "2024-06-04",
+      "n": [
+        "Far West",
+        "Thierry-Paul Valette",
+        "Gilets Jaunes",
+        "Europe Équitable",
+        "Maître Garance Mathias"
+      ]
+    },
+    {
+      "t": "\"Pour concurrencer les GAFAM, l’Europe doit avoir l’obsession du financement\", Nicolas Dainville (Les Républic",
+      "d": "2024-06-03",
+      "n": [
+        "Nicolas Dainville",
+        "Nicolas Dainville des Républicains",
+        "François-Xavier Bellamy",
+        "Marie-Christine Levet"
+      ]
+    },
+    {
+      "t": "\"Assurer notre compétitivité en IA est un combat\", Sandro Gozi (Besoin d’Europe)",
+      "d": "2024-05-31",
+      "n": [
+        "Sandro Gozi",
+        "Valérie Hayer",
+        "French Tech",
+        "Emmanuel Macron",
+        "Big Tech"
+      ]
+    },
+    {
+      "t": "\"Face aux défis environnementaux, il faut prioriser nos besoins numériques\", Kévin Vercin (Union Populaire)",
+      "d": "2024-05-24",
+      "n": [
+        "Kévin Vercin",
+        "Union Populaire",
+        "Selon Kévin Vercin",
+        "Manon Aubry",
+        "Kevin Vercin"
+      ]
+    },
+    {
+      "t": "\"Je suis contre le tout-numérique. L'humain avant tout\", Juliette de Causans (Ecologie au centre)",
+      "d": "2024-05-20",
+      "n": [
+        "Juliette de Causans",
+        "Jean Marc Governatori",
+        "Europe Égalité Écologie",
+        "Professeure de Français",
+        "French Tech"
+      ]
+    },
+    {
+      "t": "\"On a trop longtemps nié l'impact d'Internet sur la vie démocratique\", Flora Ghebali (Les Écologistes-EELV)",
+      "d": "2024-05-17",
+      "n": [
+        "Flora Ghebali",
+        "Grande Gueule",
+        "Gabriel Attal",
+        "Nouvelle Calédonie",
+        "Jean Dominique Seval"
+      ]
+    },
+    {
+      "t": "\"Il est nécessaire de se protéger contre les législations brutales qui négligent l'impact à long terme\", Pierr",
+      "d": "2024-05-11",
+      "n": [
+        "Spéciale Européennes",
+        "Pierre Beyssac",
+        "Parti Pirate",
+        "Jean-Paul Smets"
+      ]
+    },
+    {
+      "t": "Européennes : \"La régulation doit permettre aux PME d'exister\", Sven Franck, chef de file Volt",
+      "d": "2024-05-10",
+      "n": [
+        "Sven Franck",
+        "Spéciale Élections",
+        "Actuellement Volt",
+        "En France",
+        "Jean-Paul Smets"
+      ]
+    },
+    {
+      "t": "\"Je m'inquiète du poids du numérique au niveau politique\", Patrick Chaize",
+      "d": "2024-05-03",
+      "n": [
+        "Patrick Chaize",
+        "Recevoir Patrick Chaize",
+        "Numérique du Sénat",
+        "French Tech New York",
+        "Caroline Faucher-Winter"
+      ]
+    },
+    {
+      "t": "IA et auteurs : \"Il va vite falloir déterminer des modes de rémunération\"",
+      "d": "2024-04-26",
+      "n": [
+        "Guillaume Vuilletet",
+        "Maître Garance Mathias",
+        "Benjamin Sauzay",
+        "Alain Goudey",
+        "Joseph Camiglieri Sabattier Hébergé"
+      ]
+    },
+    {
+      "t": "La France va aider l'Ukraine à reconstruire son très haut débit, \"un service vital\"",
+      "d": "2024-04-19",
+      "n": [
+        "Philippe Le Grand",
+        "Olga Givernet",
+        "Aurélien Vigano",
+        "Jean Dominique Seval",
+        "French Tech Pékin"
+      ]
+    },
+    {
+      "t": "\"L'IA rend plus lisible\" l'action publique : interview de la vice-présidente de la région Ile-de-France",
+      "d": "2024-04-13",
+      "n": [
+        "Alexandra Dublanche",
+        "Valérie Pécresse",
+        "Julien Pillot",
+        "Joseph Camiglieri Sabattier Hébergé"
+      ]
+    },
+    {
+      "t": "B. Studer : On crée un droit incomparable sur la protection des enfants en ligne",
+      "d": "2024-04-05",
+      "n": [
+        "Strasbourg Bruno Studer",
+        "Cécile Dard",
+        "Véronique Besse",
+        "Frédérique Meunier",
+        "Bertrand Bouyx"
+      ]
+    },
+    {
+      "t": "Jean-Marie Cavada appelle à l'union des médias face aux géants de l'IA",
+      "d": "2024-03-29",
+      "n": [
+        "Jean-Marie Cavada",
+        "Jean Dominique Seval",
+        "French Tech Pékin",
+        "Connaissez-vous Reelshort"
+      ]
+    },
+    {
+      "t": "Guerre aux contenus illicites : où sont les réponses politiques ?!",
+      "d": "2024-03-22",
+      "n": [
+        "Eric Bothorel",
+        "Armor Jean-Christophe Le Toquin",
+        "Odile Jacob",
+        "Sharone Franco",
+        "Cécile Dard"
+      ]
+    },
+    {
+      "t": "Ingérences étrangères, opérations de déstabilisation : comment regagner la bataille sur les réseaux sociaux",
+      "d": "2024-03-15",
+      "n": [
+        "Laurent Cordonier",
+        "Fondation Descartes",
+        "Thomas Huchon",
+        "Camille Grenier",
+        "Romain Pigenel"
+      ]
+    },
+    {
+      "t": "Numérique : \"On a besoin des femmes !\"",
+      "d": "2024-03-08",
+      "n": [
+        "Marta de Cidrac",
+        "Manon Dubien",
+        "Cercle Femmes Cybersécurité",
+        "Guy Mamou-Mani",
+        "Caroline Ramade"
+      ]
+    },
+    {
+      "t": "Christine Hennion : le besoin de données pour piloter les politiques locales",
+      "d": "2024-03-01",
+      "n": [
+        "Christine Hennion",
+        "Marina Ferrari",
+        "Jean Dominique Seval",
+        "Joseph Camiglieri Sabattier Hébergé"
+      ]
+    },
+    {
+      "t": "Emploi, travail : les effets de l'intelligence artificielle en débat",
+      "d": "2024-02-23",
+      "n": [
+        "Laurent Grandguillaume",
+        "Joséphine Hurstel",
+        "Antoine Couret",
+        "Hub France",
+        "Élisabeth Leblanc"
+      ]
+    },
+    {
+      "t": "Désinformation : \"Guerre et urgence, les mots ne sont pas trop forts\", selon Violette Spillebout",
+      "d": "2024-02-16",
+      "n": [
+        "Violette Spillebout",
+        "Commission des Affaires Culturelles",
+        "Pierre Cordier",
+        "Ugo Bernalicis",
+        "Bertrand Pancher"
+      ]
+    },
+    {
+      "t": "Nos données de santé, \"c'est de l'or pour ceux qui peuvent y accéder\"",
+      "d": "2024-02-09",
+      "n": [
+        "Philippe Latombe",
+        "Guilhem Lettron",
+        "Health Data Hub",
+        "Amiral Arnaud Coustillière",
+        "Excellence Cyber"
+      ]
+    },
+    {
+      "t": "Anne Le Hénanff : renforcer la cybersécurité \"c'est une nécessité vitale pour la nation\"",
+      "d": "2024-02-02",
+      "n": [
+        "Anne Le Hénanff",
+        "Forces Armées",
+        "Maître Alexandra Iteanu",
+        "Julien Pillot",
+        "Jean-Noël de Galzain"
+      ]
+    },
+    {
+      "t": "Stéphanie Yon-Courtin : on doit pouvoir agir contre les mécaniques addictives des big tech",
+      "d": "2024-01-26",
+      "n": [
+        "Stéphanie Yon-Courtin",
+        "Renew Europe",
+        "Jean Dominique Seval",
+        "French Tech Pékin",
+        "Soon Consulting"
+      ]
+    },
+    {
+      "t": "Laetitia Avia : La Haine en ligne a changé d'échelon",
+      "d": "2024-01-19",
+      "n": [
+        "Laetitia Avia",
+        "Pouvoirs Publics",
+        "Véronique Reille-Soult",
+        "Ultime Pouvoir",
+        "Jean-Christophe Le Toquin"
+      ]
+    },
+    {
+      "t": "Philippe Latombe : avec les JO, pensons à nos capacités de résilience",
+      "d": "2024-01-12",
+      "n": [
+        "Philippe Latombe",
+        "Jeux Olympiques",
+        "Joseph Camiglieri Sabattier Hébergé"
+      ]
+    },
+    {
+      "t": "AI Act : peut-on se réjouir de l’accord politique européen sur l'IA ? Débat avec la sénatrice Catherine Morin-",
+      "d": "2023-12-29",
+      "n": [
+        "Catherine Morin",
+        "Catherine Morin-Desailly",
+        "Chantal Genermont",
+        "Tariq Krim",
+        "Bernard Benhamou"
+      ]
+    },
+    {
+      "t": "Le député \"geek\" Eric Bothorel défend son point de vue : projet de loi Sren, AI act, très haut débit...",
+      "d": "2023-12-22",
+      "n": [
+        "Eric Bothorel",
+        "Emmanuel Macron",
+        "Jean Dominique Séval",
+        "Joseph Camiglieri Sabattier Hébergé"
+      ]
+    }
+  ]
 }

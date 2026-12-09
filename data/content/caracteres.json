@@ -31,34 +31,375 @@
     {
       "titre": "Bienvenue à Bellevue !",
       "date": "2026-08-11",
+      "noms": [
+        "Black Lives Matter",
+        "Silicon Valley",
+        "Washington Lake",
+        "Capitol Hill"
+      ],
       "audio": "https://track.podcastics.com/7205/429174.mp3",
       "duree": 1290
     },
     {
       "titre": "Cap sur la Chine, contre vents et marées !",
       "date": "2026-07-24",
+      "noms": [
+        "Monsieur Olivier Guyonvarch"
+      ],
       "audio": "https://track.podcastics.com/7205/427954.mp3",
       "duree": 4354
     },
     {
       "titre": "Retour en Chine, six ans plus tard.",
       "date": "2026-06-27",
+      "noms": [
+        "Empire du Milieu"
+      ],
       "audio": "https://track.podcastics.com/7205/423176.mp3",
       "duree": 2472
     },
     {
       "titre": "Madeleine de Proust dans Pavillon Rouge.",
       "date": "2026-04-26",
+      "noms": [
+        "Pavillon Rouge",
+        "Cao Xueqin",
+        "Grand Timonier",
+        "Julie Wang"
+      ],
       "audio": "https://track.podcastics.com/7205/413608.mp3",
       "duree": 1927
     },
     {
       "titre": "Comment devenir ceinture noire… de mandarin?",
       "date": "2026-04-04",
+      "noms": [
+        "Julien Gaudfroy"
+      ],
       "audio": "https://track.podcastics.com/7205/410061.mp3",
       "duree": 5104
     }
   ],
   "derniere_activite": "2026-08-11",
-  "frequence_jours": 14
+  "frequence_jours": 14,
+  "passages": [
+    {
+      "t": "Bienvenue à Bellevue !",
+      "d": "2026-08-11",
+      "n": [
+        "Black Lives Matter",
+        "Silicon Valley",
+        "Washington Lake",
+        "Capitol Hill"
+      ]
+    },
+    {
+      "t": "Cap sur la Chine, contre vents et marées !",
+      "d": "2026-07-24",
+      "n": [
+        "Monsieur Olivier Guyonvarch"
+      ]
+    },
+    {
+      "t": "Retour en Chine, six ans plus tard.",
+      "d": "2026-06-27",
+      "n": [
+        "Empire du Milieu"
+      ]
+    },
+    {
+      "t": "Madeleine de Proust dans Pavillon Rouge.",
+      "d": "2026-04-26",
+      "n": [
+        "Madeleine de Proust",
+        "Pavillon Rouge",
+        "Cao Xueqin",
+        "Grand Timonier",
+        "Julie Wang"
+      ]
+    },
+    {
+      "t": "Comment devenir ceinture noire… de mandarin?",
+      "d": "2026-04-04",
+      "n": [
+        "Julien Gaudfroy"
+      ]
+    },
+    {
+      "t": "De la caverne d’Alibaba... à l’échoppe de Chloé!",
+      "d": "2026-03-28",
+      "n": [
+        "En Chine",
+        "Chloé Goncalves"
+      ]
+    },
+    {
+      "t": "Top 10 des idées reçues les plus répandues sur les Chinois, avec Alain Abbes.",
+      "d": "2026-02-27",
+      "n": [
+        "Alain Abbes"
+      ]
+    },
+    {
+      "t": "\"Bitterness with benefits, the lost Chinese dream\" with Alessandro Ceschi",
+      "d": "2026-02-21",
+      "n": [
+        "Alessandro Ceschi",
+        "In Chinese"
+      ]
+    },
+    {
+      "t": "Joan Chen's favorite word in French",
+      "d": "2026-02-13",
+      "n": [
+        "Joan Chen's",
+        "Joan Chen",
+        "Twin Peaks",
+        "Valentine's Day"
+      ]
+    },
+    {
+      "t": "Love, Death and... Chinese Zoo, avec Yujia Wang.",
+      "d": "2026-01-16",
+      "n": [
+        "Chinese Zoo",
+        "Yujia Wang",
+        "Jean de La Fontaine",
+        "Studio de Shanghai",
+        "Prince Nezha"
+      ]
+    },
+    {
+      "t": "Marie Hiliquin - Chine, Russie : vraies alliées… ou faux amis ?",
+      "d": "2025-12-19",
+      "n": [
+        "Marie Hiliquin"
+      ]
+    },
+    {
+      "t": "Alain Abbes - La Pérégrination vers l'Est",
+      "d": "2025-12-06",
+      "n": [
+        "Alain Abbes",
+        "Roi Singe",
+        "Shaolin de Kunming"
+      ]
+    },
+    {
+      "t": "Nicolas Rolland - Un producteur né... en Chine.",
+      "d": "2025-11-22",
+      "n": [
+        "Nicolas Rolland",
+        "Jeux Olympiques"
+      ]
+    },
+    {
+      "t": "Camille Brugier - La Chine, au microscope",
+      "d": "2025-11-08",
+      "n": [
+        "Camille Brugier"
+      ]
+    },
+    {
+      "t": "Joewi Verhoeven NSC - The Chinese Way to Cinematography",
+      "d": "2025-10-05",
+      "n": [
+        "Joewi Verhoeven",
+        "Chinese Way",
+        "Beijing Film Academy"
+      ]
+    },
+    {
+      "t": "PoChu AuYeung - Programmer le Festival du Film de Vancouver",
+      "d": "2025-09-26",
+      "n": [
+        "Programmer le Festival du Film de Vancouver",
+        "Hong Kong",
+        "Nouvelle Vague"
+      ]
+    },
+    {
+      "t": "Xiaopeng Jiao - Superviser l'animation du dernier Sylvain Chomet",
+      "d": "2025-06-19",
+      "n": [
+        "Xiaopeng Jiao",
+        "Sylvain Chomet",
+        "Académie du Cinéma de Pékin",
+        "Triplettes de Belleville",
+        "Jérémie Clapin"
+      ]
+    },
+    {
+      "t": "Antoine Lopez - Défendre la Francophonie en Chine",
+      "d": "2025-05-30",
+      "n": [
+        "Antoine Lopez",
+        "Défendre la Francophonie",
+        "Empire du Milieu",
+        "Alliance Française de Kunming"
+      ]
+    },
+    {
+      "t": "Pourquoi les chinois travaillent-ils autant ?",
+      "d": "2025-04-30",
+      "n": [
+        "Lying Flat"
+      ]
+    },
+    {
+      "t": "Yujia Wang - La flamme chinoise de la Poudrière",
+      "d": "2025-03-28",
+      "n": [
+        "Yujia Wang",
+        "Boulevard Saint-Marcel",
+        "Académie du Cinéma de Pékin",
+        "Glen Keane"
+      ]
+    },
+    {
+      "t": "En solo - La France peut-elle adopter « Nezha » ?",
+      "d": "2025-02-22",
+      "n": [
+        "Investiture des Dieux"
+      ]
+    },
+    {
+      "t": "MayaMan - The Taiwanese Mayanist",
+      "d": "2025-02-15",
+      "n": [
+        "Taiwanese Mayanist"
+      ]
+    },
+    {
+      "t": "Eric Meyer - Faire parler l'Empereur du Silence",
+      "d": "2025-02-02",
+      "n": [
+        "Eric Meyer",
+        "Empereur du Silence",
+        "Gianluca Costantini",
+        "Ai Weiwei",
+        "Robinson Crusoe"
+      ]
+    },
+    {
+      "t": "Hommage à David Lynch",
+      "d": "2025-01-19",
+      "n": [
+        "David Lynch"
+      ]
+    },
+    {
+      "t": "Xiaodan He, réalisatrice chinoise tombée en amour avec Montréal.",
+      "d": "2025-01-11",
+      "n": [
+        "Xiaodan He"
+      ]
+    },
+    {
+      "t": "Chris West - Trump, 996, youth retirement homes, Chinese and Taiwanese movies",
+      "d": "2024-11-29",
+      "n": [
+        "Chris West"
+      ]
+    },
+    {
+      "t": "Dom Hopking - 1st overseas Cinematography postgraduate from Beijing Film Academy.",
+      "d": "2024-10-25",
+      "n": [
+        "Dom Hopking",
+        "Beijing Film Academy"
+      ]
+    },
+    {
+      "t": "Paul à Hong Kong - L'Heureux cantonnais",
+      "d": "2024-09-28",
+      "n": [
+        "Hong Kong",
+        "Chungking Mansions",
+        "Occupy Central",
+        "Dim Sum"
+      ]
+    },
+    {
+      "t": "Jean-François Even - Les Pérégrinations vers l’Est",
+      "d": "2024-08-30",
+      "n": [
+        "Jean-François Even"
+      ]
+    },
+    {
+      "t": "Pauline Ferrières - Découvrir un autre \"made in China\"",
+      "d": "2024-08-17",
+      "n": [
+        "Pauline Ferrières"
+      ]
+    },
+    {
+      "t": "Yang Wang - Une actrice chinoise à Paris",
+      "d": "2024-07-28",
+      "n": [
+        "Yang Wang",
+        "Hollwyood Chinois",
+        "Festival de Cannes"
+      ]
+    },
+    {
+      "t": "Jason Ren - Taming the Fury and coordinating Furiosa",
+      "d": "2024-06-28",
+      "n": [
+        "Jason Ren",
+        "George Miller",
+        "Chris Hemsworth",
+        "Anya Taylor-Joy",
+        "Beijing Film Academy"
+      ]
+    },
+    {
+      "t": "Elie Rosenberg - Les Musiques du Yunnan",
+      "d": "2024-06-01",
+      "n": [
+        "Elie Rosenberg",
+        "Musiques du Yunnan",
+        "Fête de Musique"
+      ]
+    },
+    {
+      "t": "Aladin Farré - Producteur dans l'audiovisuel",
+      "d": "2024-05-14",
+      "n": [
+        "Aladin Farré",
+        "Jia Zhangke"
+      ]
+    },
+    {
+      "t": "Nicolas Nemiri - Le Vagabond Céleste",
+      "d": "2024-04-30",
+      "n": [
+        "Nicolas Nemiri",
+        "Vagabond Céleste",
+        "Kim Jung Gi",
+        "Ruthless Blade"
+      ]
+    },
+    {
+      "t": "Alessandro Ceschi - Becoming a Nomadic Writer",
+      "d": "2024-03-31",
+      "n": [
+        "Alessandro Ceschi",
+        "Nomadic Writer",
+        "Middle Kingdom",
+        "Learning Chinese",
+        "China The"
+      ]
+    },
+    {
+      "t": "Gwennaël Gaffric - La traduction du \"Problème à trois corps\"",
+      "d": "2024-03-22",
+      "n": [
+        "Gwennaël Gaffric",
+        "Trois Corps",
+        "Liu Cixin"
+      ]
+    }
+  ]
 }

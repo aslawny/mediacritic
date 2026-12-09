@@ -30,6 +30,9 @@
     {
       "titre": "S1 Hors Série - François, médecin français aux USA",
       "date": "2026-07-20",
+      "noms": [
+        "Imported Nurse"
+      ],
       "audio": "https://api.riverside.com/hosting-analytics/media/edb5bfdfee7304ee07ec930f8a8c1bfd3cca791341f79f4cd29cc01741e362b2/eyJlcGlzb2RlSWQiOiI1NWYyZjA5OC1jMjM4LTRlZjUtYjc0OS02MDViMTgyNmZjZjQiLCJwb2RjYXN0SWQiOiJiNzg1ODA1YS0zMTJjLTRkOGQtODg2YS00YzFhOTczZWM3YmMiLCJhY2NvdW50SWQiOiI2OTU5NjM3ZjRmZDFlMDY1MDU5ZDlhNGUiLCJwYXRoIjoibWVkaWEvY2xpcHMvNmE1OTdkNTFiYWVmZmI4MWE1YmZlYTg2L2NsYWlyZS1zcGVha3NzLXN0dWRpby1jb21wb3Nlci0yMDI2LTctMTdfXzItNTQtNDEubXAzIn0=.mp3",
       "duree": 3634
     },
@@ -48,6 +51,9 @@
     {
       "titre": "S1 Ep5 - Carole, infirmière dans la Silicon Valley",
       "date": "2026-05-18",
+      "noms": [
+        "Silicon Valley"
+      ],
       "audio": "https://api.riverside.com/hosting-analytics/media/4fa741c13c82782f9cc8640e85e321fce0ea342d21c811f8e21d2aab5c01540a/eyJlcGlzb2RlSWQiOiI5MmU0NmNhYi04ZmFjLTQ3NjYtYTExNy03OTQyYWU1N2NlNzAiLCJwb2RjYXN0SWQiOiJiNzg1ODA1YS0zMTJjLTRkOGQtODg2YS00YzFhOTczZWM3YmMiLCJhY2NvdW50SWQiOiI2OTU5NjM3ZjRmZDFlMDY1MDU5ZDlhNGUiLCJwYXRoIjoibWVkaWEvY2xpcHMvNmEwYTRkMzI0YTMwNzY4OGU0ZTFiNjc5L2NsYWlyZS1zcGVha3NzLXN0dWRpby1jb21wb3Nlci0yMDI2LTUtMThfXzEtMjAtMTcubXAzIn0=.mp3",
       "duree": 1975
     },
@@ -59,5 +65,28 @@
     }
   ],
   "derniere_activite": "2026-07-20",
-  "frequence_jours": 20
+  "frequence_jours": 20,
+  "passages": [
+    {
+      "t": "S1 Hors Série - François, médecin français aux USA",
+      "d": "2026-07-20",
+      "n": [
+        "Imported Nurse"
+      ]
+    },
+    {
+      "t": "S1 Ep5 - Carole, infirmière dans la Silicon Valley",
+      "d": "2026-05-18",
+      "n": [
+        "Silicon Valley"
+      ]
+    },
+    {
+      "t": "Trailer - Imported Nurse™",
+      "d": "2026-02-15",
+      "n": [
+        "Imported Nurse"
+      ]
+    }
+  ]
 }

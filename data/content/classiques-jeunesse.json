@@ -32,34 +32,427 @@
     {
       "titre": "L'Ile au trésor E6/6 - La Découverte du trésor",
       "date": "2025-06-25",
+      "noms": [
+        "Robert Louis Stevenson",
+        "Raymond Rouleau",
+        "Pierre-Christian Renard",
+        "Madeleine Robinson",
+        "Pierre Trabaud",
+        "Gérard Oury",
+        "Jean Temerson",
+        "Renaud Mary"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/2081623.mp3?origin=rss",
       "duree": 1236
     },
     {
       "titre": "L'Ile au trésor E5/6 - Jim capturé",
       "date": "2025-06-18",
+      "noms": [
+        "Long John Silver",
+        "Robert Louis Stevenson",
+        "Raymond Rouleau",
+        "Pierre-Christian Renard",
+        "Madeleine Robinson",
+        "Pierre Trabaud",
+        "Gérard Oury",
+        "Jean Temerson"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/2081624.mp3?origin=rss",
       "duree": 1001
     },
     {
       "titre": "L'Ile au trésor E4/6 - Deux capitaines s'affrontent",
       "date": "2025-06-11",
+      "noms": [
+        "L’escapade de Jim",
+        "Long John Silver",
+        "Capitaine Flint",
+        "Robert Louis Stevenson",
+        "Raymond Rouleau",
+        "Pierre-Christian Renard",
+        "Madeleine Robinson",
+        "Pierre Trabaud"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/2081625.mp3?origin=rss",
       "duree": 1350
     },
     {
       "titre": "L'Ile au trésor E3/6 - Secrets à bord de la goélette l'Hispaniola",
       "date": "2025-06-04",
+      "noms": [
+        "Long John Silver",
+        "Capitaine Flint",
+        "Robert Louis Stevenson",
+        "Raymond Rouleau",
+        "Pierre-Christian Renard",
+        "Madeleine Robinson",
+        "Pierre Trabaud",
+        "Gérard Oury"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/2081626.mp3?origin=rss",
       "duree": 1294
     },
     {
       "titre": "L'Ile au trésor E2/6 - En route pour l'aventure !",
       "date": "2025-05-28",
+      "noms": [
+        "Capitaine Smollet",
+        "Long John Silver",
+        "Robert Louis Stevenson",
+        "Raymond Rouleau",
+        "Pierre-Christian Renard",
+        "Madeleine Robinson",
+        "Pierre Trabaud",
+        "Gérard Oury"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/2081627.mp3?origin=rss",
       "duree": 1067
     }
   ],
   "derniere_activite": "2025-06-25",
-  "frequence_jours": 7
+  "frequence_jours": 7,
+  "passages": [
+    {
+      "t": "L'Ile au trésor E6/6 - La Découverte du trésor",
+      "d": "2025-06-25",
+      "n": [
+        "Robert Louis Stevenson",
+        "Raymond Rouleau",
+        "Pierre-Christian Renard",
+        "Madeleine Robinson",
+        "Pierre Trabaud"
+      ]
+    },
+    {
+      "t": "L'Ile au trésor E5/6 - Jim capturé",
+      "d": "2025-06-18",
+      "n": [
+        "Long John Silver",
+        "Robert Louis Stevenson",
+        "Raymond Rouleau",
+        "Pierre-Christian Renard",
+        "Madeleine Robinson"
+      ]
+    },
+    {
+      "t": "L'Ile au trésor E4/6 - Deux capitaines s'affrontent",
+      "d": "2025-06-11",
+      "n": [
+        "L’escapade de Jim",
+        "Long John Silver",
+        "Capitaine Flint",
+        "Robert Louis Stevenson",
+        "Raymond Rouleau"
+      ]
+    },
+    {
+      "t": "L'Ile au trésor E3/6 - Secrets à bord de la goélette l'Hispaniola",
+      "d": "2025-06-04",
+      "n": [
+        "Long John Silver",
+        "Capitaine Flint",
+        "Robert Louis Stevenson",
+        "Raymond Rouleau",
+        "Pierre-Christian Renard"
+      ]
+    },
+    {
+      "t": "L'Ile au trésor E2/6 - En route pour l'aventure !",
+      "d": "2025-05-28",
+      "n": [
+        "Capitaine Smollet",
+        "Long John Silver",
+        "Robert Louis Stevenson",
+        "Raymond Rouleau",
+        "Pierre-Christian Renard"
+      ]
+    },
+    {
+      "t": "L'Ile au trésor E1/6 - Un vieux loup de mer",
+      "d": "2025-05-21",
+      "n": [
+        "Jim Hawkins",
+        "Billy Bones",
+        "Robert Louis Stevenson",
+        "Raymond Rouleau",
+        "Pierre-Christian Renard"
+      ]
+    },
+    {
+      "t": "La case de l'oncle Tom E7/7 - La Mort de l'oncle Tom",
+      "d": "2025-04-30",
+      "n": [
+        "Simon Legree",
+        "Harriet Beecher Stowe",
+        "Roger Pillaudin",
+        "Nathalie Nerval",
+        "Guy Bousquet"
+      ]
+    },
+    {
+      "t": "La case de l'oncle Tom E6/7 - La Tragique histoire de Cassy",
+      "d": "2025-04-23",
+      "n": [
+        "Augustin Saint Clare",
+        "Madame Saint Clare",
+        "Simon Legree",
+        "Harriet Beecher Stowe",
+        "Roger Pillaudin"
+      ]
+    },
+    {
+      "t": "La case de l'oncle Tom E5/7 - Evangéline Saint Clare",
+      "d": "2025-04-16",
+      "n": [
+        "Evangéline Saint Clare",
+        "Madame Shelby",
+        "Saint Clare",
+        "Nouvelle Orléans",
+        "Harriet Beecher Stowe"
+      ]
+    },
+    {
+      "t": "La case de l'oncle Tom E4/7 - Marie et Augustin Saint Clare",
+      "d": "2025-04-09",
+      "n": [
+        "Augustin Saint Clare",
+        "L’oncle Tom",
+        "Saint Clare",
+        "Nouvelle Orléans",
+        "Harriet Beecher Stowe"
+      ]
+    },
+    {
+      "t": "La case de l'oncle Tom E3/7 - Jim et les chasseurs d'esclaves",
+      "d": "2025-04-02",
+      "n": [
+        "Harriet Beecher Stowe",
+        "Roger Pillaudin",
+        "Nathalie Nerval",
+        "Maurice Gautier",
+        "Marcel André"
+      ]
+    },
+    {
+      "t": "La case de l'oncle Tom E2/7 - Fuite d'Élisa et livraison de Tom",
+      "d": "2025-03-26",
+      "n": [
+        "Tom Loker",
+        "Harriet Beecher Stowe",
+        "Roger Pillaudin",
+        "Nathalie Nerval",
+        "François Darbon"
+      ]
+    },
+    {
+      "t": "La case de l'oncle Tom E1/7 - Changement de propriétaire",
+      "d": "2025-03-19",
+      "n": [
+        "Madame Shelby",
+        "Harriet Beecher Stowe",
+        "Roger Pillaudin",
+        "Nathalie Nerval",
+        "Jacques Berthier"
+      ]
+    },
+    {
+      "t": "Le Livre de la jungle - Épisode 8/8",
+      "d": "2025-02-26",
+      "n": [
+        "Rudyard Kipling",
+        "Muse Dalbray",
+        "Jean-Louis Jemma",
+        "Tristan Sévère",
+        "Jacques Degor"
+      ]
+    },
+    {
+      "t": "Le Livre de la jungle - Épisode 7/8",
+      "d": "2025-02-19",
+      "n": [
+        "Rudyard Kipling",
+        "Muse Dalbray",
+        "Henri Nassiet",
+        "Jacques Degor",
+        "Tristan Sévère"
+      ]
+    },
+    {
+      "t": "Le Livre de la jungle - Épisode 6/8",
+      "d": "2025-02-12",
+      "n": [
+        "Rudyard Kipling",
+        "Muse Dalbray",
+        "Linette Lemercier",
+        "Jacques Hilling",
+        "Georges Cusin"
+      ]
+    },
+    {
+      "t": "Le Livre de la jungle - Épisode 5/8",
+      "d": "2025-02-05",
+      "n": [
+        "Rudyard Kipling",
+        "Muse Dalbray",
+        "Linette Lemercier",
+        "Jeanne Dorival",
+        "Jacques Degor"
+      ]
+    },
+    {
+      "t": "Le Livre de la jungle - Épisode 4/8",
+      "d": "2025-01-29",
+      "n": [
+        "Shere Khan",
+        "Rudyard Kipling",
+        "Muse Dalbray",
+        "Linette Lemercier",
+        "Alexandre Rignault"
+      ]
+    },
+    {
+      "t": "Le Livre de la jungle - Épisode 3/8",
+      "d": "2025-01-22",
+      "n": [
+        "Rudyard Kipling",
+        "Muse Dalbray",
+        "René Hiéronimus",
+        "Linette Lemercier",
+        "Harry Krimer"
+      ]
+    },
+    {
+      "t": "Le Livre de la jungle - Épisode 2/8",
+      "d": "2025-01-15",
+      "n": [
+        "Rudyard Kipling",
+        "Muse Dalbray",
+        "Linette Lemercier",
+        "Tristan Sévère",
+        "Jacques Hilling"
+      ]
+    },
+    {
+      "t": "Le Livre de la jungle - Épisode 1/8",
+      "d": "2025-01-08",
+      "n": [
+        "Shere Khan",
+        "Rudyard Kipling",
+        "Muse Dalbray",
+        "Harry Krimer",
+        "Jean Dorival"
+      ]
+    },
+    {
+      "t": "Les Aventures d'Ulysse - Épisode 9/9",
+      "d": "2025-01-01",
+      "n": [
+        "André Fraigneau",
+        "Guy Delaunay",
+        "Henri Sauguet",
+        "André Roussin",
+        "Thérèse Marney"
+      ]
+    },
+    {
+      "t": "Les Aventures d'Ulysse - Épisode 8/9",
+      "d": "2024-12-25",
+      "n": [
+        "André Fraigneau",
+        "Guy Delaunay",
+        "Henri Sauguet",
+        "André Roussin",
+        "Thérèse Marney"
+      ]
+    },
+    {
+      "t": "Les Aventures d'Ulysse - Épisode 7/9",
+      "d": "2024-12-25",
+      "n": [
+        "André Fraigneau",
+        "Guy Delaunay",
+        "Henri Sauguet",
+        "André Roussin",
+        "Thérèse Marney"
+      ]
+    },
+    {
+      "t": "Les Aventures d'Ulysse - Épisode 6/9",
+      "d": "2024-12-18",
+      "n": [
+        "André Fraigneau",
+        "Guy Delaunay",
+        "Henri Sauguet",
+        "André Roussin",
+        "Thérèse Marney"
+      ]
+    },
+    {
+      "t": "Les Aventures d'Ulysse - Épisode 5/9",
+      "d": "2024-12-18",
+      "n": [
+        "André Fraigneau",
+        "Guy Delaunay",
+        "Henri Sauguet",
+        "André Roussin",
+        "Thérèse Marney"
+      ]
+    },
+    {
+      "t": "Les Aventures d'Ulysse - Épisode 4/9",
+      "d": "2024-12-11",
+      "n": [
+        "André Fraigneau",
+        "Guy Delaunay",
+        "Henri Sauguet",
+        "André Roussin",
+        "Thérèse Marney"
+      ]
+    },
+    {
+      "t": "Les Aventures d'Ulysse - Épisode 3/9",
+      "d": "2024-12-11",
+      "n": [
+        "André Fraigneau",
+        "Guy Delaunay",
+        "Henri Sauguet",
+        "André Roussin",
+        "Thérèse Marney"
+      ]
+    },
+    {
+      "t": "Les Aventures d'Ulysse - Épisode 2/9",
+      "d": "2024-12-04",
+      "n": [
+        "André Fraigneau",
+        "Guy Delaunay",
+        "Henri Sauguet",
+        "André Roussin",
+        "Thérèse Marney"
+      ]
+    },
+    {
+      "t": "Les Aventures d'Ulysse - Épisode 1/9",
+      "d": "2024-12-04",
+      "n": [
+        "André Fraigneau",
+        "Guy Delaunay",
+        "Henri Sauguet",
+        "André Roussin",
+        "Thérèse Marney"
+      ]
+    },
+    {
+      "t": "Les Aventures d'Ulysse [Bande-annonce]",
+      "d": "2024-12-04",
+      "n": [
+        "André Fraigneau",
+        "Guy Delaunay",
+        "Henri Sauguet",
+        "André Roussin",
+        "Thérèse Marney"
+      ]
+    }
+  ]
 }

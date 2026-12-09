@@ -28,6 +28,12 @@
   "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
+      "titre": "#30 Man VS Rain",
+      "date": "2026-11-25",
+      "audio": "https://audio.ausha.co/Mn6Y1HR5Z8J9.mp3?t=1795510104",
+      "duree": 667
+    },
+    {
       "titre": "#29 Le périple de Stevenson",
       "date": "2026-11-11",
       "audio": "https://audio.ausha.co/2rKYxfK4PL8Q.mp3?t=1793786850",
@@ -36,12 +42,18 @@
     {
       "titre": "#28 Se préparer à vaincre la bête (ou comment survivre au Chemin de Stevenson)",
       "date": "2026-10-28",
+      "noms": [
+        "Chemin de Stevenson"
+      ],
       "audio": "https://audio.ausha.co/J26zmt307LAG.mp3?t=1793091049",
       "duree": 577
     },
     {
       "titre": "#27 Guide de rando au pays du Puy du Fou",
       "date": "2026-10-14",
+      "noms": [
+        "Puy du Fou"
+      ],
       "audio": "https://audio.ausha.co/008LpH6DRQwX.mp3?t=1791821190",
       "duree": 516
     },
@@ -50,14 +62,82 @@
       "date": "2026-09-30",
       "audio": "https://audio.ausha.co/YD6YgSLkWnZ1.mp3?t=1790680900",
       "duree": 2233
-    },
-    {
-      "titre": "#25 La montagne, ça vous gagne !",
-      "date": "2026-09-16",
-      "audio": "https://audio.ausha.co/Pq7YpuXW2Pam.mp3?t=1789457344",
-      "duree": 1734
     }
   ],
-  "derniere_activite": "2026-11-11",
-  "frequence_jours": 14
+  "derniere_activite": "2026-11-25",
+  "frequence_jours": 14,
+  "passages": [
+    {
+      "t": "#28 Se préparer à vaincre la bête (ou comment survivre au Chemin de Stevenson)",
+      "d": "2026-10-28",
+      "n": [
+        "Chemin de Stevenson"
+      ]
+    },
+    {
+      "t": "#27 Guide de rando au pays du Puy du Fou",
+      "d": "2026-10-14",
+      "n": [
+        "Puy du Fou"
+      ]
+    },
+    {
+      "t": "#23 Anaël et les secrets de Compostelle",
+      "d": "2026-07-01",
+      "n": [
+        "Chemin de Compostelle"
+      ]
+    },
+    {
+      "t": "#21 Xavier et les secrets de la collecte",
+      "d": "2026-06-03",
+      "n": [
+        "Fédération Française de Randonnée Pédestre"
+      ]
+    },
+    {
+      "t": "#20 Le tour du Mont Blanc (de la bière)",
+      "d": "2026-05-20",
+      "n": [
+        "Mont Blanc",
+        "Tour du Mont Blanc"
+      ]
+    },
+    {
+      "t": "#19 Objectif Tour du Mont Blanc : une prépa vraiiiiiiment !",
+      "d": "2026-05-06",
+      "n": [
+        "Objectif Tour du Mont Blanc",
+        "Tour du Mont Blanc"
+      ]
+    },
+    {
+      "t": "#18 Michel et les secrets du balisage",
+      "d": "2026-04-22",
+      "n": [
+        "Fédération Française de Randonnée Pédestre"
+      ]
+    },
+    {
+      "t": "#14 Randonnée, ovaires et contre tout",
+      "d": "2026-03-11",
+      "n": [
+        "Clémence Blot"
+      ]
+    },
+    {
+      "t": "#8 Welcome to Jurassic Parc (aka Madère)",
+      "d": "2025-12-10",
+      "n": [
+        "Jurassic Parc"
+      ]
+    },
+    {
+      "t": "#2 : Avec mon chapeau et mon lasso : tout le monde n’est pas Indiana Jones !",
+      "d": "2025-09-17",
+      "n": [
+        "Indiana Jones"
+      ]
+    }
+  ]
 }

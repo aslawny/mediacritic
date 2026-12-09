@@ -30,6 +30,10 @@
     {
       "titre": "Séminaire : L'IA axée sur les objectifs : vers des machines capables d'apprendre, de raisonner et de planifier",
       "date": "2024-02-09",
+      "noms": [
+        "Collège de France",
+        "Hierarchical Joint Embedding Predictive"
+      ],
       "audio": "https://podcastfichiers.college-de-france.fr/sagot-sem-20240209-lecun.m4a",
       "duree": 4441
     },
@@ -42,6 +46,9 @@
     {
       "titre": "Séminaire : Prédire c'est comprendre : un modèle neuro-cognitif du langage fondé sur la prédiction",
       "date": "2024-02-02",
+      "noms": [
+        "Philippe Blache"
+      ],
       "audio": "https://podcastfichiers.college-de-france.fr/sagot-sem-20240202-blache.m4a",
       "duree": 3457
     },
@@ -54,10 +61,83 @@
     {
       "titre": "Séminaire : Analyse automatique de l'argumentation dans les débats politiques",
       "date": "2024-01-26",
+      "noms": [
+        "Elena Cabrio"
+      ],
       "audio": "https://podcastfichiers.college-de-france.fr/sagot-sem-20240126-cabrio.m4a",
       "duree": 3221
     }
   ],
   "derniere_activite": "2024-02-09",
-  "frequence_jours": 6
+  "frequence_jours": 6,
+  "passages": [
+    {
+      "t": "Séminaire : L'IA axée sur les objectifs : vers des machines capables d'apprendre, de raisonner et de planifier",
+      "d": "2024-02-09",
+      "n": [
+        "Collège de France",
+        "Hierarchical Joint Embedding Predictive"
+      ]
+    },
+    {
+      "t": "Séminaire : Prédire c'est comprendre : un modèle neuro-cognitif du langage fondé sur la prédiction",
+      "d": "2024-02-02",
+      "n": [
+        "Philippe Blache"
+      ]
+    },
+    {
+      "t": "Séminaire : Analyse automatique de l'argumentation dans les débats politiques",
+      "d": "2024-01-26",
+      "n": [
+        "Elena Cabrio"
+      ]
+    },
+    {
+      "t": "Séminaire : Génération de texte à partir de connaissances",
+      "d": "2024-01-19",
+      "n": [
+        "Claire Gardent"
+      ]
+    },
+    {
+      "t": "Séminaire : Traduction neuronale massivement multilingue",
+      "d": "2024-01-12",
+      "n": [
+        "François Yvon",
+        "Institut des Systèmes Intelligents",
+        "Sorbonne Université"
+      ]
+    },
+    {
+      "t": "Séminaire : Apprendre un modèle de langue à partir de l'audio",
+      "d": "2023-12-28",
+      "n": [
+        "Emmanuel Dupoux",
+        "Cognitive Machine"
+      ]
+    },
+    {
+      "t": "Séminaire : Deux exemples d'usage des transducteurs en linguistique",
+      "d": "2023-12-15",
+      "n": [
+        "Guillaume Jacques"
+      ]
+    },
+    {
+      "t": "Séminaire : Quelques exemples d'application du TAL aux humanités numériques",
+      "d": "2023-12-08",
+      "n": [
+        "Daniel Stoekl Ben Ezra",
+        "Baptiste Camps"
+      ]
+    },
+    {
+      "t": "Leçon inaugurale - Benoît Sagot : Apprendre les langues aux machines",
+      "d": "2023-11-30",
+      "n": [
+        "Benoît Sagot"
+      ]
+    }
+  ]
 }

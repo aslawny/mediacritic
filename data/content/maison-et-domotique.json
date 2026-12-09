@@ -30,12 +30,18 @@
     {
       "titre": "L'IA révolutionne le CES 2025 : Plongée au cœur des innovations qui vont transformer notre quotidien",
       "date": "2025-02-05",
+      "noms": [
+        "Retrouvez le Webinar"
+      ],
       "audio": "https://feeds.soundcloud.com/stream/2026900264-maison-et-domotique-debrief-ces-2025.mp3",
       "duree": 1966
     },
     {
       "titre": "Emission n°36: test Beem On, mise à jour Netatmo, prix des installations solaires, etc.",
       "date": "2024-02-09",
+      "noms": [
+        "Beem On"
+      ],
       "audio": "https://feeds.soundcloud.com/stream/1742206722-maison-et-domotique-emission-36-semaine-06-2024.mp3",
       "duree": 782
     },
@@ -48,16 +54,89 @@
     {
       "titre": "Emission n°34: station Sunity, batteries Zendure, Jackery et FossiBot, box Nice, etc.",
       "date": "2023-12-08",
+      "noms": [
+        "Fibaro Nice"
+      ],
       "audio": "https://feeds.soundcloud.com/stream/1685770329-maison-et-domotique-emission-34-semaine-49-2023.mp3",
       "duree": 904
     },
     {
       "titre": "Emission - n°33: circuit électrique en étoile, installer un robot de trading, concours Novlee, etc.",
       "date": "2023-09-29",
+      "noms": [
+        "French Days",
+        "Concours Novlee"
+      ],
       "audio": "https://feeds.soundcloud.com/stream/1628567631-maison-et-domotique-emission-33-semaine-39-2023.mp3",
       "duree": 567
     }
   ],
   "derniere_activite": "2025-02-05",
-  "frequence_jours": 20
+  "frequence_jours": 20,
+  "passages": [
+    {
+      "t": "L'IA révolutionne le CES 2025 : Plongée au cœur des innovations qui vont transformer notre quotidien",
+      "d": "2025-02-05",
+      "n": [
+        "Retrouvez le Webinar"
+      ]
+    },
+    {
+      "t": "Emission n°36: test Beem On, mise à jour Netatmo, prix des installations solaires, etc.",
+      "d": "2024-02-09",
+      "n": [
+        "Beem On"
+      ]
+    },
+    {
+      "t": "Emission n°34: station Sunity, batteries Zendure, Jackery et FossiBot, box Nice, etc.",
+      "d": "2023-12-08",
+      "n": [
+        "Fibaro Nice"
+      ]
+    },
+    {
+      "t": "Emission - n°33: circuit électrique en étoile, installer un robot de trading, concours Novlee, etc.",
+      "d": "2023-09-29",
+      "n": [
+        "French Days",
+        "Concours Novlee"
+      ]
+    },
+    {
+      "t": "Emission - n°31: nouveautés Aqara Matter, installation Adguard, remplacer Gmail",
+      "d": "2023-09-15",
+      "n": [
+        "Aqara Matter",
+        "Docker Synology"
+      ]
+    },
+    {
+      "t": "Emission n°27: tests Sunology, stockage Ecoflow, robot tondeuse Ecoflow Blade, nouveau Roborock S8",
+      "d": "2023-06-16",
+      "n": [
+        "Ecoflow Blade",
+        "Sunology Play Recto Verso",
+        "Lancey Capella",
+        "Yale Smart Cabinet Lock"
+      ]
+    },
+    {
+      "t": "Emission n°26: solaire Sunethic / Sunology, robot tondeuse Segway, Matter et SwitchBot, etc.",
+      "d": "2023-05-12",
+      "n": [
+        "Segway Navimow",
+        "Apple Homekit",
+        "Home Assistant"
+      ]
+    },
+    {
+      "t": "Emission n°24: Synology Reverse Proxy, Docker Ntfy, station solaire Sunethic, test Dreame H12 Pro",
+      "d": "2023-01-28",
+      "n": [
+        "Synology Reverse Proxy",
+        "Docker Ntfy"
+      ]
+    }
+  ]
 }

@@ -70,25 +70,29 @@
   "derniere_activite": "2026-11-26",
   "frequence_jours": 25,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-08",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mosthelpful",
+    "releve": "2026-12-09",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "MarineDelattre",
+        "titre": "Un podcast à partager à toutes les femmes, et pas que !",
+        "texte": "Entre Mères est un super podcast que je conseille souvent à mes patientes (je suis sage-femme). Tant pour les sujets abordés que par ces interventions qui remplacent la singularité de la femme au centre de la maternité et de la féminité.…"
+      },
+      {
+        "note": 5,
+        "auteur": "SolangeDB",
+        "titre": "Un podcast réconfortant",
+        "texte": "« Entre mères » est comme une boisson chaude entre mamans amies : on raconte le joyeux et le douloureux, on discute, on s’informe… La voix gaie et empathique de Cécile Albert guide l’invitée avec beaucoup de douceur."
+      },
+      {
+        "note": 5,
+        "auteur": "GCutt",
+        "titre": "Les papotes",
+        "texte": "De belles et de vraies histoires de vie portant sur la maternité, mais pas que… Merci Cécile pour ces belles papotes !"
+      }
     ]
   },
   "passages": [

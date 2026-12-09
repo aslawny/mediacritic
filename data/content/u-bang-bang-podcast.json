@@ -28,36 +28,365 @@
   "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
+      "titre": "[BBP x Camera Pulitica] Badinter de Pierre Godeau",
+      "date": "2026-12-07",
+      "audio": "https://anchor.fm/s/fb6fe860/podcast/play/130847255/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F438639427-44100-2-18e18db9534af.m4a",
+      "duree": 1269
+    },
+    {
+      "titre": "[BBP x Camera Pulitica] Un bon petit soldat de Stéphane Brizé",
+      "date": "2026-12-07",
+      "noms": [
+        "Audrey Tordelli",
+        "Petru Santu"
+      ],
+      "audio": "https://anchor.fm/s/fb6fe860/podcast/play/130838519/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F438628136-44100-2-82b7d64593fe08.mp3",
+      "duree": 1656
+    },
+    {
       "titre": "[Arte Mare '26] Un jeu dangereux de Karine Silla",
       "date": "2026-10-14",
+      "noms": [
+        "Christophe Giudicelli",
+        "Stephan Regoli"
+      ],
       "audio": "https://anchor.fm/s/fb6fe860/podcast/play/127449744/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-14%2F434137215-44100-2-f98e8370fa229.mp3",
       "duree": 1518
     },
     {
       "titre": "[Arte Mare '26] Malika de Mounia Meddour",
       "date": "2026-10-13",
+      "noms": [
+        "Petru Santu",
+        "Sandy Pujol"
+      ],
       "audio": "https://anchor.fm/s/fb6fe860/podcast/play/127393214/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-13%2F434060284-44100-2-f45d45cc2a1b1.m4a",
       "duree": 2185
     },
     {
       "titre": "[Arte Mare '26] Compétition courts métrages corse",
       "date": "2026-10-05",
+      "noms": [
+        "Dilemme de Jean-Marie",
+        "Olympe de Benoît",
+        "Marion Desseigne",
+        "Nico Pancrazi",
+        "Keiser Et",
+        "Leria Maria Musso"
+      ],
       "audio": "https://anchor.fm/s/fb6fe860/podcast/play/126864666/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-5%2F433381978-44100-2-cd025c54a1ac3.m4a",
       "duree": 3029
-    },
-    {
-      "titre": "[Arte Mare '26] #2 Le coassement de la méduse + Héritage",
-      "date": "2026-10-05",
-      "audio": "https://anchor.fm/s/fb6fe860/podcast/play/126864405/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-5%2F609ce8ea-c917-4f16-2d01-f7681a65f02e.mp3",
-      "duree": 3520
-    },
-    {
-      "titre": "[Arte Mare '26] #1 En haut de la pile de Louis-Julien Petit",
-      "date": "2026-10-05",
-      "audio": "https://anchor.fm/s/fb6fe860/podcast/play/126863483/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-5%2F433380587-44100-2-457f69eaed8a2.m4a",
-      "duree": 1875
     }
   ],
-  "derniere_activite": "2026-10-14",
-  "frequence_jours": 8
+  "derniere_activite": "2026-12-07",
+  "frequence_jours": 8,
+  "passages": [
+    {
+      "t": "[BBP x Camera Pulitica] Badinter de Pierre Godeau",
+      "d": "2026-12-07",
+      "n": [
+        "Camera Pulitica",
+        "Badinter de Pierre Godeau"
+      ]
+    },
+    {
+      "t": "[BBP x Camera Pulitica] Un bon petit soldat de Stéphane Brizé",
+      "d": "2026-12-07",
+      "n": [
+        "Camera Pulitica",
+        "Stéphane Brizé",
+        "Audrey Tordelli",
+        "Petru Santu"
+      ]
+    },
+    {
+      "t": "[Arte Mare '26] Un jeu dangereux de Karine Silla",
+      "d": "2026-10-14",
+      "n": [
+        "Karine Silla",
+        "Christophe Giudicelli",
+        "Stephan Regoli"
+      ]
+    },
+    {
+      "t": "[Arte Mare '26] Malika de Mounia Meddour",
+      "d": "2026-10-13",
+      "n": [
+        "Malika de Mounia Meddour",
+        "Petru Santu",
+        "Sandy Pujol"
+      ]
+    },
+    {
+      "t": "[Arte Mare '26] Compétition courts métrages corse",
+      "d": "2026-10-05",
+      "n": [
+        "Dilemme de Jean-Marie",
+        "Olympe de Benoît",
+        "Marion Desseigne",
+        "Nico Pancrazi",
+        "Keiser Et"
+      ]
+    },
+    {
+      "t": "[Arte Mare '26] #2 Le coassement de la méduse + Héritage",
+      "d": "2026-10-05",
+      "n": [
+        "Spéciale Longs",
+        "Gérard Guerrieri Héritage de Baptist",
+        "Agostini Croce Avec Audrey",
+        "Christian Risticoni",
+        "Gérard Guerrieri"
+      ]
+    },
+    {
+      "t": "[Arte Mare '26] #1 En haut de la pile de Louis-Julien Petit",
+      "d": "2026-10-05",
+      "n": [
+        "Louis-Julien Petit"
+      ]
+    },
+    {
+      "t": "[BBP] Permis de détruire d'Eric Fraticelli",
+      "d": "2026-07-06",
+      "n": [
+        "Eric Fraticelli",
+        "Télérama Autopsie",
+        "Alain Luciani",
+        "Christian Risticoni",
+        "Maureen Zavani"
+      ]
+    },
+    {
+      "t": "[BPP] Obsession de Curry Barker",
+      "d": "2026-07-02",
+      "n": [
+        "Obsession de Curry Barker",
+        "Eva Animation"
+      ]
+    },
+    {
+      "t": "Le BBP à Montpellier '26 - Faire un court en Corse",
+      "d": "2026-04-01",
+      "n": [
+        "Corsica Sinema",
+        "Mona Favoreu",
+        "Christian Risticoni",
+        "Patrizia Gattacecca",
+        "Gabrielle Veislinger"
+      ]
+    },
+    {
+      "t": "BBP [Camera Pulitica] S2 #8 La voix de Hind Rajab de Kaouther Ben Hania",
+      "d": "2025-11-29",
+      "n": [
+        "Camera Pulitica",
+        "Hind Rajab de Kaouther Ben",
+        "Voix de Hind Rajab",
+        "Florence Franceschi",
+        "Anouar Benali"
+      ]
+    },
+    {
+      "t": "BBP [ARTE MARE 2025] S2 #7 C'est quoi l'amour de Fabien Gorgeart",
+      "d": "2025-10-12",
+      "n": [
+        "Fabien Gorgeart",
+        "Michèle Corrotti"
+      ]
+    },
+    {
+      "t": "BBP [ARTE MARE 2025] S2 #6 La Bonne Etoile de Pascal Elbé",
+      "d": "2025-10-12",
+      "n": [
+        "Bonne Etoile de Pascal",
+        "Maureen Zavani",
+        "Alain Luciani"
+      ]
+    },
+    {
+      "t": "BBP [ARTE MARE 2025] S2 #5 Finalement de Claude Lelouch",
+      "d": "2025-10-09",
+      "n": [
+        "Finalement de Claude Lelouch",
+        "Mona Favoreu",
+        "Frédérique Balbinot",
+        "Rachid Tizi Animation"
+      ]
+    },
+    {
+      "t": "BBP [ARTE MARE 2025] S2 #4 Diamanti de Ferzan Özpetek",
+      "d": "2025-10-08",
+      "n": [
+        "Diamanti de Ferzan Özpetek",
+        "Ghjulia Pierrini",
+        "Nicolas Pancrazi"
+      ]
+    },
+    {
+      "t": "BBP [ARTE MARE 2025] S2 #3 le Gang des Amazones de Melissa Drigeard",
+      "d": "2025-10-05",
+      "n": [
+        "Gang des Amazones de Melissa Drigeard",
+        "Mélissa Drigeard"
+      ]
+    },
+    {
+      "t": "BBP [ARTE MARE 2025] S2 #2 Compétition docs corses",
+      "d": "2025-10-05",
+      "n": [
+        "Rempart de Sampiero Raffali",
+        "Petites Aiguilles de Célia",
+        "Leïla Férault",
+        "Charlotte de Casanova",
+        "Christophe Giudicelli"
+      ]
+    },
+    {
+      "t": "BBP [ARTE MARE] SAISON 2 EP #1 Ouverture avec les Aigles de la République de Tarik Saleh",
+      "d": "2025-10-05",
+      "n": [
+        "République de Tarik Saleh",
+        "Gaulle Eid"
+      ]
+    },
+    {
+      "t": "BBP#14 [SERIE] Plaine Orientale, partie 2 (suite et fin, pour toujours)",
+      "d": "2025-07-11",
+      "n": [
+        "Plaine Orientale",
+        "Balbinot Et Emma",
+        "Stephan Regoli"
+      ]
+    },
+    {
+      "t": "BBP #13 [SERIE] Plaine Orientale de Pierre Leccia",
+      "d": "2025-05-29",
+      "n": [
+        "Plaine Orientale de Pierre Leccia",
+        "Dumas-Perini Océane",
+        "Stephan Regoli"
+      ]
+    },
+    {
+      "t": "BBP #12 [Les Musicales] Ciné-concert de Tony Fallone + La Grande Nuit (court-métrage)",
+      "d": "2025-03-30",
+      "n": [
+        "Ciné-concert de Tony Fallone",
+        "Grande Nuit",
+        "Tony Fallone",
+        "Sharon Hakim"
+      ]
+    },
+    {
+      "t": "Au boulot ! de Gilles Perret et François Ruffin",
+      "d": "2025-03-01",
+      "n": [
+        "Gilles Perret",
+        "François Ruffin",
+        "Pancraziet Camille",
+        "Stephan Regoli"
+      ]
+    },
+    {
+      "t": "BBP #10 [Festival du cinéma italien de Bastia] Romeo è Giulietta de Giovanni Veronesi",
+      "d": "2025-02-09",
+      "n": [
+        "Giulietta de Giovanni Veronesi"
+      ]
+    },
+    {
+      "t": "BBP #9 [Corsica Sinemà, Montpellier] La diaspora corse et le cinéma, partir pour réussir ?",
+      "d": "2024-12-17",
+      "n": [
+        "Corsica Sinemà",
+        "Gabrielle Veislinger",
+        "Anghjula-Maria Casanova",
+        "Stephan Regoli"
+      ]
+    },
+    {
+      "t": "BBP #8 [Camera Pulitica, Biguglia] Jouer avec le feu + T. de Peretti et le cinéma corse, est-il condamné à êtr",
+      "d": "2024-11-24",
+      "n": [
+        "Camera Pulitica",
+        "Frédérique Balbinot",
+        "Laurent Hérin",
+        "Béa Bertoux",
+        "Stephan Regoli Dans"
+      ]
+    },
+    {
+      "t": "BBP #7 [Arte Mare] Panorama corse, sur Boswell docu-fiction de Lionel Dumas-Perini et le jeune Sofiane court-m",
+      "d": "2024-10-06",
+      "n": [
+        "Lionel Dumas-Perini",
+        "Sébastien Bonifay Et",
+        "Béatrice Bertoux",
+        "Amandine Arrighi de Casanova",
+        "Océane Santarelli"
+      ]
+    },
+    {
+      "t": "BBP #6 [Arte Mare] Vingt Dieux de Louise Courvoisier",
+      "d": "2024-10-05",
+      "n": [
+        "Vingt Dieux de Louise Courvoisier",
+        "Nicolas Pancrazi",
+        "Léa Maurizi",
+        "Emma Sire"
+      ]
+    },
+    {
+      "t": "[Arte Mare '24] Lettres siciliennes de Fabio Grassadonia et Antonio Piazza",
+      "d": "2024-10-03",
+      "n": [
+        "Fabio Grassadonia",
+        "Antonio Piazza",
+        "Christophe Giudicelli",
+        "Ghjulia Pierrini",
+        "Béatrice Bertoux"
+      ]
+    },
+    {
+      "t": "BPP #4 [Arte Mare] Le Royaume de Julien Colonna",
+      "d": "2024-10-03",
+      "n": [
+        "Royaume de Julien Colonna",
+        "Marie Bronzini",
+        "Laurent Simonpoli Invités",
+        "Julien Colonna",
+        "Thomas Bronzini"
+      ]
+    },
+    {
+      "t": "BPP #3 [Arte Mare] Everbody loves Touda de Nabil Ayouch",
+      "d": "2024-09-30",
+      "n": [
+        "Touda de Nabil Ayouch",
+        "Audrey Tordelli",
+        "Anouar Benali",
+        "Léa-Serena Gandolfi"
+      ]
+    },
+    {
+      "t": "BBP #2 [Arte Mare] Compétition courts-métrages corses (fiction)",
+      "d": "2024-09-29",
+      "n": [
+        "Axelle Bouschon",
+        "Anouar Benali",
+        "Océane Santarelli"
+      ]
+    },
+    {
+      "t": "BBP #1 [Arte Mare] Le Mohican de Frédéric Farrucci",
+      "d": "2024-09-28",
+      "n": [
+        "Mohican de Frédéric Farrucci",
+        "Gaulle Eid",
+        "Léa Maurizi",
+        "Amandine Arrighi de Casanova"
+      ]
+    }
+  ]
 }

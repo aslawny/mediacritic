@@ -29,30 +29,67 @@
     {
       "titre": "#9: P. Jorion : Quel avenir pour l’économie ?",
       "date": "2012-02-17",
+      "noms": [
+        "L'équipe Lemeb",
+        "Animateur Xil",
+        "Philippe Michel Greg",
+        "Invités Paul Jorion"
+      ],
       "audio": "http://2012lemission.fr/medias/2012-9.mp3",
       "duree": 3910
     },
     {
       "titre": "#8: P.Lozès: »Je ne suis pas le candidat des Noirs »",
       "date": "2011-12-21",
+      "noms": [
+        "L'équipe Lemeb",
+        "Animateur Xil",
+        "Philippe Michel Adrien",
+        "Invités Patrick Lozès",
+        "Allez la France",
+        "Conseil Représentatif des Associations Noires"
+      ],
       "audio": "http://2012lemission.fr/medias/2012-8.mp3",
       "duree": 4664
     },
     {
       "titre": "#7 : Lancar / Marchal-Beck : les 2 présidents des mvmts de jeunes UMP/PS",
       "date": "2011-11-30",
+      "noms": [
+        "L'équipe Lemeb",
+        "Animateur Xil",
+        "Philippe Michel Adrien",
+        "Invités Benjamin Lancar",
+        "Jeunes Populaires",
+        "Thierry Marchal-Beck",
+        "Jeunes Socialistes"
+      ],
       "audio": "http://2012lemission.fr/medias/2012-7.mp3",
       "duree": 5133
     },
     {
       "titre": "#6 : Maxime Verner, candidat de la jeunesse",
       "date": "2011-11-09",
+      "noms": [
+        "L'équipe Lemeb",
+        "Animateur Xil",
+        "Philippe Michel",
+        "Invité Maxime Vermer",
+        "Association des Jeunes de France"
+      ],
       "audio": "http://2012lemission.fr/medias/6.mp3",
       "duree": 5333
     },
     {
       "titre": "#5 : « La parité est devenu un thème incontournable »",
       "date": "2011-10-19",
+      "noms": [
+        "L'équipe Lemeb",
+        "Animateur Greg",
+        "Philippe Michel Xil",
+        "Invité Réjane Sénac-Slawinski",
+        "Sciences Po"
+      ],
       "audio": "http://2012lemission.fr/medias/5.mp3",
       "duree": 5536
     }
@@ -76,5 +113,106 @@
         "texte": "Voilà un ton rafraichissant pour un tour d'horizon de l'actualité qui décoiffe. Vivement le prochain!"
       }
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "#9: P. Jorion : Quel avenir pour l’économie ?",
+      "d": "2012-02-17",
+      "n": [
+        "Animateur Xil",
+        "Philippe Michel Greg",
+        "Invités Paul Jorion"
+      ]
+    },
+    {
+      "t": "#8: P.Lozès: »Je ne suis pas le candidat des Noirs »",
+      "d": "2011-12-21",
+      "n": [
+        "Animateur Xil",
+        "Philippe Michel Adrien",
+        "Invités Patrick Lozès",
+        "Allez la France",
+        "Conseil Représentatif des Associations Noires"
+      ]
+    },
+    {
+      "t": "#7 : Lancar / Marchal-Beck : les 2 présidents des mvmts de jeunes UMP/PS",
+      "d": "2011-11-30",
+      "n": [
+        "Animateur Xil",
+        "Philippe Michel Adrien",
+        "Invités Benjamin Lancar",
+        "Jeunes Populaires",
+        "Thierry Marchal-Beck"
+      ]
+    },
+    {
+      "t": "#6 : Maxime Verner, candidat de la jeunesse",
+      "d": "2011-11-09",
+      "n": [
+        "Maxime Verner",
+        "Animateur Xil",
+        "Philippe Michel",
+        "Invité Maxime Vermer",
+        "Association des Jeunes de France"
+      ]
+    },
+    {
+      "t": "#5 : « La parité est devenu un thème incontournable »",
+      "d": "2011-10-19",
+      "n": [
+        "Philippe Michel Xil",
+        "Invité Réjane Sénac-Slawinski",
+        "Sciences Po"
+      ]
+    },
+    {
+      "t": "#4 : En attendant la primaire PS",
+      "d": "2011-10-05",
+      "n": [
+        "Philippe Michel Formule",
+        "Analyses Borloo"
+      ]
+    },
+    {
+      "t": "#3 : G. Bapt : « On m’a passé au crible parce que j’ai attaqué le Mediator »",
+      "d": "2011-09-22",
+      "n": [
+        "Invités Gérard Bapt",
+        "Jack Ralite"
+      ]
+    },
+    {
+      "t": "#2 : C. Vanneste : « L’UMP manque de souffle »",
+      "d": "2011-09-07",
+      "n": [
+        "Philippe Michel Invités Christian"
+      ]
+    },
+    {
+      "t": "#1 : Nouvelles technologies, Cannabis, DSK, Libye",
+      "d": "2011-08-25",
+      "n": [
+        "Philippe Michel Sami Invités",
+        "Geek Ecouter"
+      ]
+    },
+    {
+      "t": "#0b : Pilote n°2",
+      "d": "2011-07-05",
+      "n": [
+        "Invités Lemeb",
+        "Philippe Michel Les Questions",
+        "Philippe Michel",
+        "L'avocat du Diable Sujet"
+      ]
+    },
+    {
+      "t": "#0a : Pilote n°1",
+      "d": "2011-04-02",
+      "n": [
+        "Invités Lemeb"
+      ]
+    }
+  ]
 }

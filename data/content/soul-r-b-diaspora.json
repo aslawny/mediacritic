@@ -28,36 +28,583 @@
   "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
+      "titre": "Mashups Vol 2 (Taylor Swift, TLC, Andy Taylor, Taggy Matcher, Mr Bird...)",
+      "date": "2026-12-03",
+      "noms": [
+        "Mr Bird",
+        "Andy Taylor",
+        "Mariah Carey",
+        "Taggy Matcher",
+        "Lucy Pearl",
+        "Taylor Swift"
+      ],
+      "audio": "https://audio.ausha.co/rezgOi5OKDJJ.mp3?t=1795471597",
+      "duree": 2085
+    },
+    {
+      "titre": "Dancehall mix 2 (Sean Paul, Elephant man, Shenseea, Mr Benn, Bunji Garlin, Major Lazer, Kat Deluna...)",
+      "date": "2026-11-26",
+      "noms": [
+        "Bunji Garlin",
+        "Elephant Man",
+        "Jook Gal",
+        "Wine Wine",
+        "Head Gawn Version",
+        "Featuring Twista",
+        "Sergio Mendes",
+        "Bam Bam"
+      ],
+      "audio": "https://audio.ausha.co/rezgOiqxNOmQ.mp3?t=1787584640",
+      "duree": 1868
+    },
+    {
       "titre": "Zhané mix (Hey mr dj, Groove thang, Vibe, Sending my love, Shame, Request line...)",
       "date": "2026-11-19",
+      "noms": [
+        "Original Mix",
+        "Sending My Love",
+        "Bass Edit",
+        "Groove Theory Mix",
+        "Saturday Night",
+        "Rap Intro Version",
+        "Request Line",
+        "Soulsonic's Hey Mr"
+      ],
       "audio": "https://audio.ausha.co/GgG5aIwllQM7.mp3?t=1792533293",
       "duree": 2323
     },
     {
       "titre": "L'histoire du groupe Zhané (Renée Neufville & Jean Norris)",
       "date": "2026-11-12",
+      "noms": [
+        "Composé de Renée Neufville",
+        "Jean Norris",
+        "Pronounced Jah-nay",
+        "Flavour Unit",
+        "Naughty By",
+        "Queen Latifah",
+        "Michael Wycoff"
+      ],
       "audio": "https://audio.ausha.co/B40X1rtgAOWw.mp3?t=1793806610",
       "duree": 1144
     },
     {
       "titre": "French R&B mix 2026 (BB Noyaa, Neeta, Nassim, Sonny Rave, Sugarwrld, Wary...)",
       "date": "2026-11-05",
+      "noms": [
+        "Sonny Rave",
+        "Cloé Mailly"
+      ],
       "audio": "https://audio.ausha.co/XqRYVF5RN2xD.mp3?t=1793216541",
       "duree": 2022
-    },
-    {
-      "titre": "Soul music vs reprises (R.Kelly, Brownstone, The Dramatics, Shola Ama, Third Degree...)",
-      "date": "2026-10-29",
-      "audio": "https://audio.ausha.co/1qMYNFXMZVxp.mp3?t=1793036051",
-      "duree": 1484
-    },
-    {
-      "titre": "We got the funk mix session (Marlena Shaw, General Caine, Odetto, A.Skillz, Hotmood, Jungle, Slynk....)",
-      "date": "2026-10-22",
-      "audio": "https://audio.ausha.co/6w98ZT9RNv4Y.mp3?t=1790246000",
-      "duree": 2598
     }
   ],
-  "derniere_activite": "2026-11-19",
-  "frequence_jours": 7
+  "derniere_activite": "2026-12-03",
+  "frequence_jours": 7,
+  "passages": [
+    {
+      "t": "Mashups Vol 2 (Taylor Swift, TLC, Andy Taylor, Taggy Matcher, Mr Bird...)",
+      "d": "2026-12-03",
+      "n": [
+        "Taylor Swift",
+        "Andy Taylor",
+        "Taggy Matcher",
+        "Mr Bird",
+        "Mariah Carey"
+      ]
+    },
+    {
+      "t": "Dancehall mix 2 (Sean Paul, Elephant man, Shenseea, Mr Benn, Bunji Garlin, Major Lazer, Kat Deluna...)",
+      "d": "2026-11-26",
+      "n": [
+        "Sean Paul",
+        "Mr Benn",
+        "Bunji Garlin",
+        "Major Lazer",
+        "Kat Deluna"
+      ]
+    },
+    {
+      "t": "Zhané mix (Hey mr dj, Groove thang, Vibe, Sending my love, Shame, Request line...)",
+      "d": "2026-11-19",
+      "n": [
+        "Original Mix",
+        "Sending My Love",
+        "Bass Edit",
+        "Groove Theory Mix",
+        "Saturday Night"
+      ]
+    },
+    {
+      "t": "L'histoire du groupe Zhané (Renée Neufville & Jean Norris)",
+      "d": "2026-11-12",
+      "n": [
+        "Renée Neufville",
+        "Jean Norris",
+        "Composé de Renée Neufville",
+        "Pronounced Jah-nay",
+        "Flavour Unit"
+      ]
+    },
+    {
+      "t": "French R&B mix 2026 (BB Noyaa, Neeta, Nassim, Sonny Rave, Sugarwrld, Wary...)",
+      "d": "2026-11-05",
+      "n": [
+        "Sonny Rave",
+        "Cloé Mailly"
+      ]
+    },
+    {
+      "t": "Soul music vs reprises (R.Kelly, Brownstone, The Dramatics, Shola Ama, Third Degree...)",
+      "d": "2026-10-29",
+      "n": [
+        "Shola Ama",
+        "Third Degree",
+        "Kylie Minogue",
+        "Randy Crawford"
+      ]
+    },
+    {
+      "t": "We got the funk mix session (Marlena Shaw, General Caine, Odetto, A.Skillz, Hotmood, Jungle, Slynk....)",
+      "d": "2026-10-22",
+      "n": [
+        "Marlena Shaw",
+        "General Caine",
+        "Dj Dogba",
+        "Day Weekend",
+        "Skillz Remix"
+      ]
+    },
+    {
+      "t": "Le film Dope (2015 - Rick Famuyiwa)",
+      "d": "2026-10-15",
+      "n": [
+        "Rick Famuyiwa",
+        "Festival du Cinéma Américain de Deauville"
+      ]
+    },
+    {
+      "t": "Public Enemy - Fear of black planet (1990 - Def Jam records)",
+      "d": "2026-10-08",
+      "n": [
+        "Public Enemy",
+        "Def Jam",
+        "Rick Rubin",
+        "Long Island"
+      ]
+    },
+    {
+      "t": "Les sorties R&B du 3ème trimestre 2026 (Jhené Aiko, Odetto, Tape 12, Noah Guy, Washington, Wary...)",
+      "d": "2026-10-01",
+      "n": [
+        "Jhené Aiko",
+        "Noah Guy",
+        "Ice Cube",
+        "Evelyn Champagne King"
+      ]
+    },
+    {
+      "t": "Dancehall session mix (Lady saw, Meryl, Shenseea, L2B, Sean Paul, Skarra Mucci, Koffee, Kranium...)",
+      "d": "2026-09-24",
+      "n": [
+        "Sean Paul",
+        "Skarra Mucci",
+        "Lady Saw",
+        "Blaiz Fayah",
+        "Gwan Like Dem Bad"
+      ]
+    },
+    {
+      "t": "Newjack swing mix (R.Kelly, Guy, Bobby Brown, Justin Timberlake, Playtime, Troop, Pebbles...)",
+      "d": "2026-09-17",
+      "n": [
+        "Bobby Brown",
+        "Justin Timberlake",
+        "Teddy Riley",
+        "Horace Brown",
+        "Houston Feat"
+      ]
+    },
+    {
+      "t": "Teddy Riley - Remember the times Partie 2 (résumé de la biographie en français)",
+      "d": "2026-09-10",
+      "n": [
+        "Teddy Riley",
+        "Evoquer Teddy Riley",
+        "Kool Moe Dee",
+        "Timmy Gatlin",
+        "Aaron Hall"
+      ]
+    },
+    {
+      "t": "Teddy Riley - Remember the times Partie 1 (résumé de la biographie en français)",
+      "d": "2026-09-03",
+      "n": [
+        "Teddy Riley",
+        "Evoquer Teddy Riley",
+        "Kool Moe Dee",
+        "Timmy Gatlin",
+        "Aaron Hall"
+      ]
+    },
+    {
+      "t": "Le film Boyz n the hood (John Singleton - 1991)",
+      "d": "2026-08-27",
+      "n": [
+        "John Singleton",
+        "Poetic Justice",
+        "Regis Dubois",
+        "Five Stairsteps",
+        "One Network"
+      ]
+    },
+    {
+      "t": "Bad Bunny mix (Lo mejor de Bad Bunny - Todos sus éxitos)(rares versions & remixes)",
+      "d": "2026-08-20",
+      "n": [
+        "Bad Bunny",
+        "Plénitude Arena de Paris",
+        "Baile Inolvidable",
+        "Don Omar",
+        "Moscow Mule"
+      ]
+    },
+    {
+      "t": "Mon concert de Bad Bunny (Plenitude arena - juillet 2026)",
+      "d": "2026-08-13",
+      "n": [
+        "Bad Bunny",
+        "Porto Rico",
+        "Gran Combo de Puerto",
+        "Ruben Bl"
+      ]
+    },
+    {
+      "t": "RNB de luxe session (Nu Linh, Karri, Dabeull, Ezra, Cviro, Ella Mai, Odeal...)",
+      "d": "2026-08-06",
+      "n": [
+        "Nu Linh",
+        "Ella Mai",
+        "Kenny Lattimore",
+        "Paul Hopkins",
+        "Zap Mama"
+      ]
+    },
+    {
+      "t": "NKOTB - Face the music (1994 - Columbia)(New Kids on the Block)",
+      "d": "2026-07-30",
+      "n": [
+        "New Kids",
+        "New Kids On The",
+        "Danny Wood",
+        "Donnie Wahlberg",
+        "Jordan Knight"
+      ]
+    },
+    {
+      "t": "Cumbia mix 2026 (2Pac & Dr Dre, Panama Cardoon, Captain Cumbia, Palov, Cumbiasound, Dj Inko...)",
+      "d": "2026-07-23",
+      "n": [
+        "Panama Cardoon",
+        "Captain Cumbia",
+        "Dj Inko",
+        "Snoop Dog",
+        "Boogie Down"
+      ]
+    },
+    {
+      "t": "Mashups Vol 1 (Doechii, Naza, Mariah Carey, Burna Boy, NTM, Isley Brothers...)",
+      "d": "2026-07-16",
+      "n": [
+        "Mariah Carey",
+        "Burna Boy",
+        "Isley Brothers",
+        "Doechii Vs",
+        "Burna Boy Vs"
+      ]
+    },
+    {
+      "t": "A touch of jazz mix (Benjamin Epps, Awa Lemen, Monk Higgins, Nina Simone, Tiemoko, Pharcyde...)",
+      "d": "2026-07-09",
+      "n": [
+        "Benjamin Epps",
+        "Awa Lemen",
+        "Monk Higgins",
+        "Nina Simone",
+        "Soul Rnb Diaspora"
+      ]
+    },
+    {
+      "t": "Les titres rnb (r&b) et soul du 1er semestre 2026",
+      "d": "2026-07-02",
+      "n": [
+        "Dave Hollister",
+        "Cloé Mailly",
+        "Hold Me",
+        "Momo Boyd",
+        "Infinity Song"
+      ]
+    },
+    {
+      "t": "R&B electro mix (Bruno Mars, Kehlani, Sisqo, Brandy, Leon Thomas, Snoop Dogg, Bell Biv Devoe...)",
+      "d": "2026-06-25",
+      "n": [
+        "Bruno Mars",
+        "Leon Thomas",
+        "Snoop Dogg",
+        "Bell Biv Devoe",
+        "Bastian Bell Remix"
+      ]
+    },
+    {
+      "t": "La série Vinyl (HBO - réalisée par Martin Scorsese)",
+      "d": "2026-06-18",
+      "n": [
+        "Martin Scorsese",
+        "Bobby Cannavale",
+        "Olivia Wilde",
+        "Richie Finestra",
+        "Bo Diddley"
+      ]
+    },
+    {
+      "t": "Babyface songs mix (Toni Braxton, TLC, Jhonny Gill, SWV, Madonna, Tevin Campbell, After 7...)",
+      "d": "2026-06-11",
+      "n": [
+        "Toni Braxton",
+        "Jhonny Gill",
+        "Tevin Campbell",
+        "Daryl Simmons",
+        "Til You Do Me"
+      ]
+    },
+    {
+      "t": "L'histoire et l'empreinte de Babyface sur le R&B moderne (évolution, apogée, déclin)",
+      "d": "2026-06-04",
+      "n": [
+        "Fondateur de Laface Records",
+        "Daryl Simmons",
+        "Karyn White",
+        "Mac Band",
+        "Tevin Campbell"
+      ]
+    },
+    {
+      "t": "Quiet Storm mix 2 (Aaron Hall, Janet Jackson, Kut Klose, Kenny Lattimore, Chantay Savage, Silk, Kayna Saymet..",
+      "d": "2026-05-28",
+      "n": [
+        "Quiet Storm",
+        "Aaron Hall",
+        "Janet Jackson",
+        "Kut Klose",
+        "Kenny Lattimore"
+      ]
+    },
+    {
+      "t": "Quiet Storm mix (Chante Moore, Sade, SWV, Diana Ross, Quincy Jones, Toni Tony Tone, Patti Austin...)",
+      "d": "2026-05-21",
+      "n": [
+        "Quiet Storm",
+        "Chante Moore",
+        "Diana Ross",
+        "Quincy Jones",
+        "Toni Tony Tone"
+      ]
+    },
+    {
+      "t": "Qu'est-ce que le quiet storm ? (Origines du concept, évolution, âge d'or...)",
+      "d": "2026-05-14",
+      "n": [
+        "Quiet Storm",
+        "Cultural Analysis",
+        "Armani Roberts",
+        "Woodside Media Group",
+        "Anita Baker"
+      ]
+    },
+    {
+      "t": "Amapiano & Afrobeats mix (Davido, Burna Boy, Dany Synthé, Shai, Hamza, Tayc, Tyla, Dj Boat...)",
+      "d": "2026-05-07",
+      "n": [
+        "Burna Boy",
+        "Dany Synthé",
+        "Dj Boat",
+        "Jaydon Lewis",
+        "Darkest Light"
+      ]
+    },
+    {
+      "t": "Quincy Jones - Q's jook joint (1995)",
+      "d": "2026-04-30",
+      "n": [
+        "Quincy Jones",
+        "Bliboard Jazz",
+        "Sugar Shack",
+        "Marvin Gaye",
+        "Ryan Coogler"
+      ]
+    },
+    {
+      "t": "French RNB mix 90-2000 (R&B Français)(Matt, Afrodiziac, Assia, Wallen, K-Reen, Hasheem, Vibe, Quinze, Tribal J",
+      "d": "2026-04-23",
+      "n": [
+        "Trade Union",
+        "Intro Dj",
+        "Fonky Family",
+        "Poetic Lover",
+        "Dany Dan"
+      ]
+    },
+    {
+      "t": "Michael Jackson vu par 3 producteurs (Quincy Jones, L.A Reid, Babyface & Teddy Riley)",
+      "d": "2026-04-16",
+      "n": [
+        "Michael Jackson",
+        "Quincy Jones",
+        "Teddy Riley",
+        "Antoine Fuqua",
+        "Robert Laffont"
+      ]
+    },
+    {
+      "t": "RNB mix avril 2026 - Mashup, remixes & rarities (Elmiene, Alicia Keys, Blackstreet, Bruno Mars, Khalid, Wary, ",
+      "d": "2026-04-09",
+      "n": [
+        "Alicia Keys",
+        "Bruno Mars",
+        "Extraordinary Magnitude",
+        "Dal Platinum",
+        "Vs Like"
+      ]
+    },
+    {
+      "t": "Antonio L.A Reid : Sing to me (Partie 2) (extraits de sa biographie - producteur rnb avec Babyface)",
+      "d": "2026-04-02",
+      "n": [
+        "Laface Records",
+        "Joel Selvin",
+        "Whitney Houston",
+        "Michael Jackson",
+        "Toni Braxton"
+      ]
+    },
+    {
+      "t": "Antonio L.A Reid : Sing to me (producteur rnb & newjack avec Babyface - extraits de sa biographie)",
+      "d": "2026-03-26",
+      "n": [
+        "Bobby Brown",
+        "Whitney Houston",
+        "Mariah Carey",
+        "Laface Records",
+        "Justin Bieber"
+      ]
+    },
+    {
+      "t": "Le groupe Portrait (rnb oldschool 90's)",
+      "d": "2026-03-19",
+      "n": [
+        "Michael Angelo Saulsberry",
+        "Afro Tees",
+        "Tribal Jam",
+        "Quincy Jones"
+      ]
+    },
+    {
+      "t": "RNB mix mars 2026 - (Brent Faiyaz, Phabo, Bruno Mars, Jenevieve, One Love Crew...)",
+      "d": "2026-03-12",
+      "n": [
+        "Brent Faiyaz",
+        "Bruno Mars",
+        "One Love Crew",
+        "Baby Rose",
+        "Leon Thomas"
+      ]
+    },
+    {
+      "t": "SWV - It's about time (album rnb oldschool de 1992 - RCA records)(Sisters with voices)",
+      "d": "2026-03-05",
+      "n": [
+        "Brian Alexander Morgan",
+        "Wu-Tang Clan",
+        "Craig Mack",
+        "Heaven Can Use Your"
+      ]
+    },
+    {
+      "t": "Luther Vandross - Never too much (documentaire rnb & soul de Dawn Porter - 2024)",
+      "d": "2026-02-26",
+      "n": [
+        "Luther Vandross",
+        "Dawn Porter",
+        "Rnb Américain",
+        "David Bowie",
+        "Aretha Franklin"
+      ]
+    },
+    {
+      "t": "L'histoire new jack swing de Guy (Teddy Riley, New Edition, Gene Griffin)(Partie 2)",
+      "d": "2026-02-19",
+      "n": [
+        "Teddy Riley",
+        "Gene Griffin",
+        "New Jack",
+        "Barry Michael Cooper",
+        "Village Voice"
+      ]
+    },
+    {
+      "t": "L'histoire new jack swing de Guy (Teddy Riley, Aaron Hall, New Edition)(Partie 1)",
+      "d": "2026-02-12",
+      "n": [
+        "Teddy Riley",
+        "Aaron Hall",
+        "New Jack",
+        "Barry Michael Cooper",
+        "Village Voice"
+      ]
+    },
+    {
+      "t": "Les titres rnb (r&b) et soul du mois de janvier 2026",
+      "d": "2026-02-05",
+      "n": [
+        "Ari Lennox",
+        "Samm Henshaw",
+        "Devin Morrison",
+        "Lyonnais Wary",
+        "Durand Bernarr"
+      ]
+    },
+    {
+      "t": "R.Kelly & Ron Isley (aka Mr Biggs) - Analyse de la saga RNB",
+      "d": "2026-01-29",
+      "n": [
+        "Ron Isley",
+        "Mr Biggs",
+        "Isley Brothers",
+        "Charlie Wilson",
+        "Gap Band"
+      ]
+    },
+    {
+      "t": "Les différentes versions d \"Easy to love\" de Leo Sayer (1977)",
+      "d": "2026-01-22",
+      "n": [
+        "Leo Sayer",
+        "Boule Noire",
+        "Lani Hall",
+        "Tom Sawyer V's",
+        "Mc Queen"
+      ]
+    },
+    {
+      "t": "La Selection RNB de l'année 2025 (R&B soul et afrobeats)",
+      "d": "2026-01-16",
+      "n": [
+        "Monsieur Nov",
+        "Tik Tok",
+        "Dollar Sign",
+        "Patience Hébergé"
+      ]
+    }
+  ]
 }

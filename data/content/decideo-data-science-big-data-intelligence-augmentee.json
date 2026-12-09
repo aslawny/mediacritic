@@ -28,8 +28,24 @@
   "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
+      "titre": "#6.23 Claude Data va-t-il remplacer les data analysts ?",
+      "date": "2026-12-04",
+      "noms": [
+        "Claude Data",
+        "Claude Whiteboards",
+        "Claude Sheets",
+        "Claude Dashboards"
+      ],
+      "audio": "https://www.buzzsprout.com/2638271/episodes/20224657-6-23-claude-data-va-t-il-remplacer-les-data-analysts.mp3",
+      "duree": 425
+    },
+    {
       "titre": "#6.22 La méthode GDR pour documenter les décisions de gouvernance des données",
       "date": "2026-11-02",
+      "noms": [
+        "Architecture Decision Record",
+        "Michael Nygard"
+      ],
       "audio": "https://www.buzzsprout.com/2638271/episodes/20059904-6-22-la-methode-gdr-pour-documenter-les-decisions-de-gouvernance-des-donnees.mp3",
       "duree": 551
     },
@@ -48,16 +64,296 @@
     {
       "titre": "#6.19 Valorisez vos données, vos algorithmes et autres actifs immatériels",
       "date": "2026-10-05",
+      "noms": [
+        "Laurence Joly"
+      ],
       "audio": "https://www.buzzsprout.com/2638271/episodes/19912761-6-19-valorisez-vos-donnees-vos-algorithmes-et-autres-actifs-immateriels.mp3",
       "duree": 1522
-    },
-    {
-      "titre": "#6.18 Violet Pâle et le monde du futur nous semble déjà réalité !",
-      "date": "2026-09-20",
-      "audio": "https://www.buzzsprout.com/2638271/episodes/19758917-6-18-violet-pale-et-le-monde-du-futur-nous-semble-deja-realite.mp3",
-      "duree": 234
     }
   ],
-  "derniere_activite": "2026-11-02",
-  "frequence_jours": 7
+  "derniere_activite": "2026-12-04",
+  "frequence_jours": 7,
+  "passages": [
+    {
+      "t": "#6.23 Claude Data va-t-il remplacer les data analysts ?",
+      "d": "2026-12-04",
+      "n": [
+        "Claude Data",
+        "Claude Whiteboards",
+        "Claude Sheets",
+        "Claude Dashboards"
+      ]
+    },
+    {
+      "t": "#6.22 La méthode GDR pour documenter les décisions de gouvernance des données",
+      "d": "2026-11-02",
+      "n": [
+        "Architecture Decision Record",
+        "Michael Nygard"
+      ]
+    },
+    {
+      "t": "#6.19 Valorisez vos données, vos algorithmes et autres actifs immatériels",
+      "d": "2026-10-05",
+      "n": [
+        "Laurence Joly"
+      ]
+    },
+    {
+      "t": "#6.18 Violet Pâle et le monde du futur nous semble déjà réalité !",
+      "d": "2026-09-20",
+      "n": [
+        "Violet Pâle",
+        "Pierre-Emmanuel Durand",
+        "Seconde Guerre",
+        "Salon des Arts Ménagers"
+      ]
+    },
+    {
+      "t": "#6.17 Chapitre 29, un roman inspirant, sur un sujet sérieux, la vie privée",
+      "d": "2026-09-13",
+      "n": [
+        "Alessandro Fiorentio",
+        "Francesco Libero"
+      ]
+    },
+    {
+      "t": "#6.16 Une compagnie morte, mais des données bien vivantes et bien valorisées",
+      "d": "2026-09-06",
+      "n": [
+        "Spirit Airlines",
+        "Frontier Airlines"
+      ]
+    },
+    {
+      "t": "#6.15 Et vous, êtes-vous plutôt KQL ou SQL ?",
+      "d": "2026-08-30",
+      "n": [
+        "Kusto Query Language"
+      ]
+    },
+    {
+      "t": "#6.14 Des milliers d’applications à faire évoluer, du shadow IT à détecter : Paris Aéroports face à un projet ",
+      "d": "2026-08-23",
+      "n": [
+        "Paris Aéroports",
+        "Paris Charles de Gaulle"
+      ]
+    },
+    {
+      "t": "#6.11 Intelligence Artificielle, comment redéfinit-elle le métier de directeur financier",
+      "d": "2026-05-04",
+      "n": [
+        "Intelligence Artificielle",
+        "Selon Deloitte"
+      ]
+    },
+    {
+      "t": "#6.10 Découvrons le context engineering avec Dataloma",
+      "d": "2026-04-20",
+      "n": [
+        "Laura Bonnafé",
+        "Matthieu Fauchon"
+      ]
+    },
+    {
+      "t": "#6.7 IA, RH et données avec José Rodriguez, Cornerstone",
+      "d": "2026-03-30",
+      "n": [
+        "José Rodriguez",
+        "José Alberto Rodriguez Ruiz",
+        "Chief Data Protection",
+        "Governance Officer"
+      ]
+    },
+    {
+      "t": "#6.6 Les agriculteurs dépossédés de leurs données, avec Caroline Gans Combe",
+      "d": "2026-03-23",
+      "n": [
+        "Caroline Gans Combe"
+      ]
+    },
+    {
+      "t": "#6.5 Alain Garnier, Jamespot, défend une diversité souveraine",
+      "d": "2026-03-16",
+      "n": [
+        "Alain Garnier"
+      ]
+    },
+    {
+      "t": "#6.3 Automatisation des services comptables avec Geoffrey Nozerand, Dext",
+      "d": "2026-03-02",
+      "n": [
+        "Geoffrey Nozerand"
+      ]
+    },
+    {
+      "t": "#5.10 Archives, documents, données... tant de points communs !",
+      "d": "2025-09-02",
+      "n": [
+        "Margot Georges"
+      ]
+    },
+    {
+      "t": "#5.9 L'éthique de l'IA expliquée à mon fils, avec Enrico Panaï",
+      "d": "2025-04-23",
+      "n": [
+        "Enrico Panaï",
+        "En Chine",
+        "En Iran"
+      ]
+    },
+    {
+      "t": "#5.8 Natalie Maroun nous parle de données et de communication de crise",
+      "d": "2025-04-17",
+      "n": [
+        "Natalie Maroun",
+        "Photo Crédit Lakhdar Bouzouaid",
+        "Cabinet Element"
+      ]
+    },
+    {
+      "t": "#5.7 Data Chain, une plateforme de données française, avec Sandra Mathieu de Adobis Group",
+      "d": "2025-03-28",
+      "n": [
+        "Data Chain",
+        "Sandra Mathieu de Adobis Group",
+        "Sandra Mathieu",
+        "Adobis Group"
+      ]
+    },
+    {
+      "t": "#5.6 De l'IA oui, mais pas sans Data Spaces, avec Matthias de Bièvre, VISIONS",
+      "d": "2025-02-28",
+      "n": [
+        "Data Spaces",
+        "Matthias de Bièvre"
+      ]
+    },
+    {
+      "t": "#5.4 Jean-Georges Perrin, Pape du Data Mesh et des Data Contracts",
+      "d": "2024-11-16",
+      "n": [
+        "Jean-Georges Perrin",
+        "Pape du Data Mesh",
+        "Data Contracts",
+        "Data Mesh",
+        "Au Data Mesh"
+      ]
+    },
+    {
+      "t": "#5.3 Cartographie des données et des systèmes avec David Bougearel de Cartographit",
+      "d": "2024-10-20",
+      "n": [
+        "David Bougearel de Cartographit",
+        "David Bougearel"
+      ]
+    },
+    {
+      "t": "#5.2 IA ? Et si nous parlions français !",
+      "d": "2024-09-11",
+      "n": [
+        "République Française",
+        "Grands Modèles de Langage"
+      ]
+    },
+    {
+      "t": "#4.22 La donnée sous tous les angles, avec Philippe Charpentier, CTO de NetApp",
+      "d": "2024-07-01",
+      "n": [
+        "Philippe Charpentier"
+      ]
+    },
+    {
+      "t": "#4.21 IBM se lance dans le data mesh avec Data Product Hub",
+      "d": "2024-06-26",
+      "n": [
+        "Data Product Hub"
+      ]
+    },
+    {
+      "t": "#4.20 Cinq ans de prison, si vous tentez de prévoir les décisions d'un juge",
+      "d": "2024-06-17",
+      "n": [
+        "Aux Etats-Unis"
+      ]
+    },
+    {
+      "t": "#4.19 Données CSRD et ESG avec Nicolas Letavernier Workiva",
+      "d": "2024-06-12",
+      "n": [
+        "Nicolas Letavernier Workiva"
+      ]
+    },
+    {
+      "t": "#4.18 Ethique et responsabilité de l'IA : et si la clef venait des graphes, avec Nicolas Rouyer, Neo4j",
+      "d": "2024-06-07",
+      "n": [
+        "Nicolas Rouyer"
+      ]
+    },
+    {
+      "t": "#4.16 Les mots-clefs du Data Mesh",
+      "d": "2024-05-20",
+      "n": [
+        "Data Mesh"
+      ]
+    },
+    {
+      "t": "#4.15 Observabilité des données avec Jean-Paul Otte, Precisely",
+      "d": "2024-05-13",
+      "n": [
+        "Jean-Paul Otte"
+      ]
+    },
+    {
+      "t": "#4.14 Stéphane Juillard, fondateur de Orkestra Data",
+      "d": "2024-05-06",
+      "n": [
+        "Stéphane Juillard",
+        "Orkestra Data"
+      ]
+    },
+    {
+      "t": "#4.13 Un assistant personnel IA \"designed by Jonathan Ive\" ?",
+      "d": "2024-05-02",
+      "n": [
+        "Jonathan Ive",
+        "Steve Jobs"
+      ]
+    },
+    {
+      "t": "#4.12 Données personnelles, reprenons le pouvoir, avec Cécile Petitgand",
+      "d": "2024-04-29",
+      "n": [
+        "Cécile Petitgand",
+        "Editions Hermann"
+      ]
+    },
+    {
+      "t": "#4.11 Nomination des premiers CAIO (Chief Artificial Intelligence Officer) aux Etats-Unis",
+      "d": "2024-04-25",
+      "n": [
+        "Chief Artificial Intelligence Officer",
+        "Executive Order",
+        "Joe Biden"
+      ]
+    },
+    {
+      "t": "#4.10 Les prompts sont des données : il va falloir les cataloguer",
+      "d": "2024-04-21",
+      "n": [
+        "Associated Press"
+      ]
+    },
+    {
+      "t": "#4.9 Votre plan de métro des compétences, avec Jean-Guillaume Pelletier de Mindmatcher",
+      "d": "2024-04-15",
+      "n": [
+        "Jean-Guillaume Pelletier de Mindmatcher",
+        "Jean-Guillaume Pelletier",
+        "Grande Ecole du Numérique"
+      ]
+    }
+  ]
 }

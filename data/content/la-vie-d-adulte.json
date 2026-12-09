@@ -28,18 +28,27 @@
     {
       "titre": "E06 - La vie d'adulte (avec Mona Guba)",
       "date": "2026-10-04",
+      "noms": [
+        "Mona Guba"
+      ],
       "audio": "https://anchor.fm/s/106c30634/podcast/play/126789791/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-4%2F433292780-44100-2-4514adbd1e103.mp3",
       "duree": 2684
     },
     {
       "titre": "E05 - C'est bien (avec Myra)",
       "date": "2026-07-19",
+      "noms": [
+        "Mauvaise Bouche"
+      ],
       "audio": "https://anchor.fm/s/106c30634/podcast/play/122995102/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-18%2F428176282-44100-2-a1f3ce1df36c9.mp3",
       "duree": 2395
     },
     {
       "titre": "EO4 - Deux Minutes (avec Morgan Noam)",
       "date": "2026-02-22",
+      "noms": [
+        "Morgan Noam"
+      ],
       "audio": "https://anchor.fm/s/106c30634/podcast/play/115864227/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-1-22%2F418582501-44100-2-469d494485b01.mp3",
       "duree": 2358
     },
@@ -57,5 +66,36 @@
     }
   ],
   "derniere_activite": "2026-10-04",
-  "frequence_jours": 91
+  "frequence_jours": 91,
+  "passages": [
+    {
+      "t": "E06 - La vie d'adulte (avec Mona Guba)",
+      "d": "2026-10-04",
+      "n": [
+        "Mona Guba"
+      ]
+    },
+    {
+      "t": "E05 - C'est bien (avec Myra)",
+      "d": "2026-07-19",
+      "n": [
+        "Mauvaise Bouche"
+      ]
+    },
+    {
+      "t": "EO4 - Deux Minutes (avec Morgan Noam)",
+      "d": "2026-02-22",
+      "n": [
+        "Deux Minutes",
+        "Morgan Noam"
+      ]
+    },
+    {
+      "t": "E01 - Noir ou blanc (avec Swann Périssé)",
+      "d": "2025-07-09",
+      "n": [
+        "Swann Périssé"
+      ]
+    }
+  ]
 }

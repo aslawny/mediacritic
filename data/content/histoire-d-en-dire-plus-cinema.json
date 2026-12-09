@@ -30,36 +30,595 @@
   "updatedAt": "2026-12-08",
   "episodes_recents": [
     {
+      "titre": "🎧💀 LE CINÉMA SORT DE L'ÉCRAN… ET ENTRE DANS VOS OREILLES !",
+      "date": "2026-12-08",
+      "noms": [
+        "Wes Craven",
+        "Freddy Krueger"
+      ],
+      "audio": "https://sphinx.acast.com/p/open/s/63a052d4ee31ed00115e9909/e/6b18962c77818589a1aea250/media.mp3",
+      "duree": 134
+    },
+    {
+      "titre": "CARRIE (1976) : Le Film Maudit Né d'une Poubelle",
+      "date": "2026-12-02",
+      "noms": [
+        "Stephen King",
+        "Tabitha King",
+        "Brian De Palma",
+        "Movie Brats",
+        "George Lucas",
+        "Star Wars",
+        "Betty Buckley",
+        "Nancy Allen"
+      ],
+      "audio": "https://sphinx.acast.com/p/open/s/63a052d4ee31ed00115e9909/e/6b0bd0eaa8359a81e017aa29/media.mp3",
+      "duree": 13186
+    },
+    {
+      "titre": "TRAVAUX : Jean-Michel BTP a assassiné le podcast (mais Carrie arrive)",
+      "date": "2026-11-29",
+      "noms": [
+        "Mad Max",
+        "Fury Road",
+        "Brian De Palma",
+        "Nicolas Cage",
+        "Red Bull",
+        "Carrie de Brian De Palma"
+      ],
+      "audio": "https://sphinx.acast.com/p/open/s/63a052d4ee31ed00115e9909/e/6b0b831a1318d7444c401927/media.mp3",
+      "duree": 60
+    },
+    {
       "titre": "Street Fighter 1994 : 35 Millions pour la Plus Belle Merde du Cinéma — L'Autopsie Complète",
       "date": "2026-11-04",
+      "noms": [
+        "Street Fighter",
+        "Jean-Claude Van Damme",
+        "Raul Julia",
+        "Steven de Souza",
+        "Pieds Nickelés",
+        "Die Hard"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/63a052d4ee31ed00115e9909/e/6aeab2e175cd7e9589605e82/media.mp3",
       "duree": 14570
     },
     {
       "titre": "Iron Man : comment un junkie à Burger King a sauvé Hollywood #Cinema #Podcast #HDDPC",
       "date": "2026-10-14",
+      "noms": [
+        "Iron Man",
+        "Marvel Comics",
+        "David Maisel",
+        "Merrill Lynch",
+        "Jon Favreau",
+        "Burger King",
+        "Terrence Howard",
+        "Stan Winston"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/63a052d4ee31ed00115e9909/e/6acebe113dc1c1be4ac3de24/media.mp3",
       "duree": 12760
-    },
-    {
-      "titre": "Madame Doubtfire : Robin Williams a cramé ses faux seins pour 441M$ #Cinema #Podcast",
-      "date": "2026-10-07",
-      "audio": "https://sphinx.acast.com/p/open/s/63a052d4ee31ed00115e9909/e/6ac560559fea6e0a6486f93c/media.mp3",
-      "duree": 8388
-    },
-    {
-      "titre": "JUMANJI : Le bordel derrière le film culte que Tom Hanks a refusé 💀 #Cinema #Podcast",
-      "date": "2026-08-15",
-      "audio": "https://sphinx.acast.com/p/open/s/63a052d4ee31ed00115e9909/e/6a8003db6e5b5bfda6c2d6d5/media.mp3",
-      "duree": 6808
-    },
-    {
-      "titre": "BERNIE (1996) Dupontel déterre le cinéma français à coups de pelle",
-      "date": "2026-06-24",
-      "audio": "https://sphinx.acast.com/p/open/s/63a052d4ee31ed00115e9909/e/6a36edc4db494ef85c2a9c49/media.mp3",
-      "duree": 7107
     }
   ],
-  "derniere_activite": "2026-11-04",
-  "frequence_jours": 8
+  "derniere_activite": "2026-12-08",
+  "frequence_jours": 9,
+  "passages": [
+    {
+      "t": "🎧💀 LE CINÉMA SORT DE L'ÉCRAN… ET ENTRE DANS VOS OREILLES !",
+      "d": "2026-12-08",
+      "n": [
+        "Wes Craven",
+        "Freddy Krueger"
+      ]
+    },
+    {
+      "t": "CARRIE (1976) : Le Film Maudit Né d'une Poubelle",
+      "d": "2026-12-02",
+      "n": [
+        "Film Maudit Né",
+        "Stephen King",
+        "Tabitha King",
+        "Brian De Palma",
+        "Movie Brats"
+      ]
+    },
+    {
+      "t": "TRAVAUX : Jean-Michel BTP a assassiné le podcast (mais Carrie arrive)",
+      "d": "2026-11-29",
+      "n": [
+        "Mad Max",
+        "Fury Road",
+        "Brian De Palma",
+        "Nicolas Cage",
+        "Red Bull"
+      ]
+    },
+    {
+      "t": "Street Fighter 1994 : 35 Millions pour la Plus Belle Merde du Cinéma — L'Autopsie Complète",
+      "d": "2026-11-04",
+      "n": [
+        "Street Fighter",
+        "Belle Merde du Cinéma",
+        "Autopsie Complète",
+        "Jean-Claude Van Damme",
+        "Raul Julia"
+      ]
+    },
+    {
+      "t": "Iron Man : comment un junkie à Burger King a sauvé Hollywood #Cinema #Podcast #HDDPC",
+      "d": "2026-10-14",
+      "n": [
+        "Iron Man",
+        "Burger King",
+        "Marvel Comics",
+        "David Maisel",
+        "Merrill Lynch"
+      ]
+    },
+    {
+      "t": "Madame Doubtfire : Robin Williams a cramé ses faux seins pour 441M$ #Cinema #Podcast",
+      "d": "2026-10-07",
+      "n": [
+        "Madame Doubtfire",
+        "Robin Williams",
+        "Jurassic Park",
+        "Oscar du Meilleur Maquillage",
+        "Golden Globe du Meilleur"
+      ]
+    },
+    {
+      "t": "JUMANJI : Le bordel derrière le film culte que Tom Hanks a refusé 💀 #Cinema #Podcast",
+      "d": "2026-08-15",
+      "n": [
+        "Tom Hanks",
+        "Robin Williams",
+        "Scarlett Johansson",
+        "New Hampshire",
+        "Joe Johnston"
+      ]
+    },
+    {
+      "t": "BERNIE (1996) Dupontel déterre le cinéma français à coups de pelle",
+      "d": "2026-06-24",
+      "n": [
+        "Alain de Greef",
+        "Grand Prix",
+        "Robin Williams",
+        "Albert Dupontel",
+        "Gilles Laurent"
+      ]
+    },
+    {
+      "t": "TOY STORY : Le jouet qui a failli ruiner Steve Jobs",
+      "d": "2026-06-13",
+      "n": [
+        "Steve Jobs",
+        "Toy Story",
+        "John Lasseter",
+        "Larry Ellison",
+        "Jeffrey Katzenberg"
+      ]
+    },
+    {
+      "t": "S E V E N L'autopsie du chef-d'oeuvre de David Fincher (1995)",
+      "d": "2026-06-04",
+      "n": [
+        "David Fincher",
+        "Denzel Washington",
+        "Brad Pitt",
+        "Kevin Spacey",
+        "Kyle Cooper"
+      ]
+    },
+    {
+      "t": "APOCALYPSE NOW : le tournage qui a rendu Coppola FOU (vrais cadavres, buffle égorgé) 🎬",
+      "d": "2026-05-29",
+      "n": [
+        "Francis Ford Coppola",
+        "Apocalypse Now",
+        "Martin Sheen",
+        "Marlon Brando",
+        "Tennessee Williams"
+      ]
+    },
+    {
+      "t": "Mortal Kombat (1995) : Le bordel sanglant qui a botté le cul d'Hollywood",
+      "d": "2026-05-21",
+      "n": [
+        "Mortal Kombat",
+        "Christophe Lambert",
+        "Mortal Kombat de Paul",
+        "Sean Connery",
+        "Brandon Lee"
+      ]
+    },
+    {
+      "t": "APOCALYPSE NOW : le tournage qui a rendu Coppola FOU (vrais cadavres, buffle égorgé) 🎬#ApocalypseNow #PodcastC",
+      "d": "2026-05-17",
+      "n": [
+        "Francis Ford Coppola",
+        "Apocalypse Now",
+        "Martin Sheen",
+        "Marlon Brando",
+        "Tennessee Williams"
+      ]
+    },
+    {
+      "t": "SNATCH : Le film où Brad Pitt n'a pas pris de douche pendant 8 semaines",
+      "d": "2026-05-14",
+      "n": [
+        "Brad Pitt",
+        "Guy Ritchie",
+        "Father Ted",
+        "Stephen Graham",
+        "Vinnie Jones"
+      ]
+    },
+    {
+      "t": "INGLOURIOUS BASTERDS — Quand Tarantino a étranglé son actrice POUR DE VRAI",
+      "d": "2026-05-06",
+      "n": [
+        "Quentin Tarantino",
+        "Pulp Fiction",
+        "Seconde Guerre",
+        "Kill Bill",
+        "Puis Kill Bill"
+      ]
+    },
+    {
+      "t": "MARIO : DU PIXEL AU MILLIARD La Vraie Version !! Originale avec ma vraie voix !",
+      "d": "2026-04-27",
+      "n": [
+        "Vraie Version"
+      ]
+    },
+    {
+      "t": "LE PARRAIN : Quand la Vraie Mafia a Failli Buter le Plus Grand Film de l'Histoire 💀",
+      "d": "2026-03-28",
+      "n": [
+        "Vraie Mafia",
+        "Failli Buter le Plus Grand",
+        "Atlantic City",
+        "Saint Louis",
+        "Sergio Leone"
+      ]
+    },
+    {
+      "t": "BURN AFTER READING : LA CIA, LE VÉLO D'APPARTEMENT ET LE QI D'UNE HUÎTRE",
+      "d": "2026-03-18",
+      "n": [
+        "Coen Brothers",
+        "Burn After Reading",
+        "Brad Pitt",
+        "George Clooney",
+        "Linda Tripp"
+      ]
+    },
+    {
+      "t": "LE SEIGNEUR DES ANNEAUX : Quand Peter Jackson a transformé la Nouvelle-Zélande en enfer de production",
+      "d": "2026-03-11",
+      "n": [
+        "Peter Jackson",
+        "Seigneur des Anneaux",
+        "Stanley Kubrick",
+        "John Lennon",
+        "New Line Cinema"
+      ]
+    },
+    {
+      "t": "PREDATOR (1987) QUAND SCHWARZENEGGER S'EST FAIT CHASSER LE CUL DANS LA JUNGLE",
+      "d": "2026-03-04",
+      "n": [
+        "Arnold Schwarzenegger",
+        "Sonny Landham",
+        "Jean-Claude Van Damme",
+        "Stan Winston"
+      ]
+    },
+    {
+      "t": "SCREAM : 30 ANS DE COUTEAU DANS LA PLAIE",
+      "d": "2026-02-25",
+      "n": [
+        "Bob Weinstein",
+        "Wes Craven",
+        "Drew Barrymore",
+        "Janet Leigh",
+        "Matthew Lillard"
+      ]
+    },
+    {
+      "t": "LA MOUCHE : Quand Jeff Goldblum a Passé 5 Heures Par Jour à Se Faire Coller de la Merde sur la Gueule",
+      "d": "2026-02-13",
+      "n": [
+        "Jeff Goldblum",
+        "Heures Par Jour",
+        "Se Faire Coller",
+        "Horreur le Plus Dégueu de Tous",
+        "David Cronenberg"
+      ]
+    },
+    {
+      "t": "28 JOURS PLUS TARD - Le Film qui a Foutu la Trouille au Genre Zombie avec 8 Millions et des Caméras de Mariage",
+      "d": "2026-01-28",
+      "n": [
+        "Foutu la Trouille",
+        "Genre Zombie",
+        "Caméras de Mariage",
+        "Failli Tuer Cillian Murphy",
+        "Jours Plus Tard"
+      ]
+    },
+    {
+      "t": "LA LIGNE VERTE : Quand Tom Hanks a Électrocuté nos Émotions et Fait Pleurer l'Amérique",
+      "d": "2026-01-21",
+      "n": [
+        "Tom Hanks",
+        "Fait Pleurer",
+        "Green Mile",
+        "Frank Darabont",
+        "Audio Binaural"
+      ]
+    },
+    {
+      "t": "DIKKENEK : Sauce Dallas sur le Plus Gros Bide Belge 🍟",
+      "d": "2026-01-14",
+      "n": [
+        "Sauce Dallas",
+        "Gros Bide Belge",
+        "Beau Bide du Cinéma",
+        "Belge Bienvenue",
+        "Olivier Van Hoofstadt"
+      ]
+    },
+    {
+      "t": "LES VISITEURS : Okaaayyy ! Comment Clavier et Reno ont rendu 14 millions de Français complètement tarés",
+      "d": "2026-01-07",
+      "n": [
+        "Visiteurs de Jean-Marie Poiré",
+        "Jean-Marie Poiré",
+        "Christian Clavier",
+        "Didier Pain",
+        "Jacqueline Maillan"
+      ]
+    },
+    {
+      "t": "Forrest Gump : Cours, Connard, Cours ! — Comment un débile léger a baisé Hollywood et l'Histoire américaine »",
+      "d": "2025-12-27",
+      "n": [
+        "Forrest Gump",
+        "Tom Hanks",
+        "Winston Groom",
+        "John Travolta",
+        "Bill Murray"
+      ]
+    },
+    {
+      "t": "ALIEN 3 : Le jour où la Fox a chié dans la combinaison spatiale de tout le monde",
+      "d": "2025-12-19",
+      "n": [
+        "Apocalypse Now",
+        "David Fincher",
+        "William Gibson",
+        "Vincent Ward",
+        "Michael Biehn"
+      ]
+    },
+    {
+      "t": "Bande-Annonce : Le Film que Fincher Veut Oublier Vendredi 19h",
+      "d": "2025-12-14",
+      "n": [
+        "Fincher Veut Oublier Vendredi",
+        "David Fincher",
+        "Michelle Pfeiffer",
+        "Michael Biehn"
+      ]
+    },
+    {
+      "t": "L'Opération Corned Beef : Quand Jean Reno Torture un Français Moyen (et On Adore Ça)",
+      "d": "2025-12-07",
+      "n": [
+        "Opération Corned Beef",
+        "Jean Reno Torture",
+        "Français Moyen",
+        "Adore Ça",
+        "L'opération Corned Beef"
+      ]
+    },
+    {
+      "t": "GLADIATOR - Quand Ridley Scott a décidé de nous refaire péter les rotules à coups de glaive",
+      "d": "2025-11-30",
+      "n": [
+        "Ridley Scott",
+        "Russell Crowe",
+        "Maximus Decimus Meridius",
+        "Oliver Reed",
+        "Royal Navy"
+      ]
+    },
+    {
+      "t": "Abyss : Quand James Cameron a décidé de tous nous noyer",
+      "d": "2025-11-21",
+      "n": [
+        "James Cameron",
+        "Ed Harris",
+        "Mary Elizabeth Mastrantonio",
+        "Caroline du Sud",
+        "Industrial Light"
+      ]
+    },
+    {
+      "t": "Le Fabuleux Bordel d'Amélie Poulain - Un Podcast Bien de Chez Nous",
+      "d": "2025-11-14",
+      "n": [
+        "Fabuleux Bordel",
+        "Amélie Poulain",
+        "Fabuleux Destin",
+        "Jean-Pierre Jeunet",
+        "Emily Watson"
+      ]
+    },
+    {
+      "t": "Toy Story : Quand Pixar a Failli se Planter Magistralement",
+      "d": "2025-11-08",
+      "n": [
+        "Toy Story",
+        "Planter Magistralement",
+        "Steve Jobs"
+      ]
+    },
+    {
+      "t": "Le Podcast qui Fait Mal : Oldboy, ou Comment Bouffer des Poulpes Vivants Devient un Art",
+      "d": "2025-11-02",
+      "n": [
+        "Fait Mal",
+        "Bouffer des Poulpes Vivants",
+        "Park Chan-wook",
+        "Choi Min-sik",
+        "Spike Lee"
+      ]
+    },
+    {
+      "t": "La Vie est un Long Fleuve Tranquille : Le Film qui a Tout Pété",
+      "d": "2025-10-26",
+      "n": [
+        "Long Fleuve Tranquille",
+        "Étienne Chatiliez",
+        "Benoît Magimel"
+      ]
+    },
+    {
+      "t": "La Cité de Dieu : Quand Rio devient un putain de GTA en vrai",
+      "d": "2025-10-20",
+      "n": [
+        "Cité de Dieu",
+        "Fernando Meirelles",
+        "Zé Pequeno",
+        "Slumdog Millionaire"
+      ]
+    },
+    {
+      "t": "Trainspotting : Choisir la vie, ou pas - Un podcast pas très catholique",
+      "d": "2025-10-15",
+      "n": [
+        "Danny Boyle",
+        "Robert Carlyle",
+        "Iggy Pop",
+        "Lou Reed"
+      ]
+    },
+    {
+      "t": "Shining : Quand Stanley Kubrick a Décidé de Rendre Tout le Monde Complètement Dingue",
+      "d": "2025-10-08",
+      "n": [
+        "Stanley Kubrick",
+        "Décidé de Rendre Tout le Monde",
+        "Complètement Dingue",
+        "Enfer Glacé de Kubrick",
+        "Here's Johnny"
+      ]
+    },
+    {
+      "t": "Les Goonies : Le Film Qui a Traumatisé Toute Une Génération (Dans le Bon Sens du Terme) le Bon",
+      "d": "2025-10-01",
+      "n": [
+        "Film Qui",
+        "Traumatisé Toute Une Génération",
+        "Bon Sens du Terme",
+        "Sean Astin",
+        "Josh Brolin"
+      ]
+    },
+    {
+      "t": "Menace II Society - Le ghetto, les flingues et les frères Hughes",
+      "d": "2025-09-22",
+      "n": [
+        "Albert Hughes",
+        "South Central Los Angeles",
+        "Tom Cruise",
+        "Allen Hughes",
+        "Tyrin Turner"
+      ]
+    },
+    {
+      "t": "Fight Club : Le Film qui t'a fait détester ton Canapé IKEA",
+      "d": "2025-09-15",
+      "n": [
+        "Fight Club",
+        "David Fincher",
+        "Tyler Durden",
+        "Chuck Palahniuk",
+        "Edward Norton"
+      ]
+    },
+    {
+      "t": "Last Action Hero : La Méta-Bombe qui a Explosé à la Gueule d'Arnold",
+      "d": "2025-09-08",
+      "n": [
+        "Last Action Hero",
+        "Jurassic Park",
+        "Shane Black"
+      ]
+    },
+    {
+      "t": "Les Affranchis : Dans les coulisses du chef-d'œuvre de Scorsese",
+      "d": "2025-09-02",
+      "n": [
+        "Secrets Inavouables du Chef-d",
+        "Martin Scorsese",
+        "Joe Pesci",
+        "Ray Liotta"
+      ]
+    },
+    {
+      "t": "Retour vers le Futur 2 - Le Bordel Temporel de Zemeckis",
+      "d": "2025-08-23",
+      "n": [
+        "Bordel Temporel de Zemeckis",
+        "Christopher Lloyd",
+        "Crispin Glover",
+        "Elisabeth Shue",
+        "Donald Trump"
+      ]
+    },
+    {
+      "t": "Léon, le tueur à gages qui nous a tous fait chialer",
+      "d": "2025-08-18",
+      "n": [
+        "Luc Besson",
+        "Jean Reno",
+        "Gary Oldman",
+        "Natalie Portman"
+      ]
+    },
+    {
+      "t": "Piège de Cristal - Quand Hollywood a inventé le film d'action parfait",
+      "d": "2025-08-11",
+      "n": [
+        "Piège de Cristal",
+        "Frank Sinatra",
+        "Arnold Schwarzenegger",
+        "Clint Eastwood",
+        "Bruce Willis"
+      ]
+    },
+    {
+      "t": "ARMAGEDDON : LE PODCAST QUI FORE PLUS PROFOND QUE HARRY STAMPER",
+      "d": "2025-08-04",
+      "n": [
+        "Film le Plus Con",
+        "Génial de Michael Bay Décortiqué",
+        "Bruce Willis",
+        "Michael Bay",
+        "Steve Buscemi"
+      ]
+    },
+    {
+      "t": "Pour les Abonnés Apple Podcasts : Informations Importantes",
+      "d": "2025-08-02",
+      "n": [
+        "Abonnés Apple Podcasts",
+        "Informations Importantes"
+      ]
+    }
+  ]
 }

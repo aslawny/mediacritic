@@ -37,12 +37,19 @@
     {
       "titre": "Le Mont Viso, le géant bienveillant",
       "date": "2025-12-22",
+      "noms": [
+        "Mont Viso"
+      ],
       "audio": "https://anchor.fm/s/10a3bf050/podcast/play/111830596/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-10-28%2Fda8b1a3a-42b2-8a81-b057-93114caade1b.mp3",
       "duree": 326
     },
     {
       "titre": "Les Gabelous, un gîte pas comme les autres",
       "date": "2025-12-15",
+      "noms": [
+        "Destinations Queyras",
+        "Carnets du Queyras"
+      ],
       "audio": "https://anchor.fm/s/10a3bf050/podcast/play/110927852/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-10-9%2F24cf818e-41b1-a4aa-d842-e4b1330469ab.mp3",
       "duree": 1126
     },
@@ -60,5 +67,29 @@
     }
   ],
   "derniere_activite": "2025-12-24",
-  "frequence_jours": 7
+  "frequence_jours": 7,
+  "passages": [
+    {
+      "t": "Le Mont Viso, le géant bienveillant",
+      "d": "2025-12-22",
+      "n": [
+        "Mont Viso"
+      ]
+    },
+    {
+      "t": "Les Gabelous, un gîte pas comme les autres",
+      "d": "2025-12-15",
+      "n": [
+        "Destinations Queyras",
+        "Carnets du Queyras"
+      ]
+    },
+    {
+      "t": "Au départ du sentier",
+      "d": "2025-11-06",
+      "n": [
+        "Carnets du Queyras"
+      ]
+    }
+  ]
 }

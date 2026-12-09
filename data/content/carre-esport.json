@@ -31,12 +31,19 @@
     {
       "titre": "Carré Esport #5 avec Noi, Pioupiou et Tipsa",
       "date": "2025-05-14",
+      "noms": [
+        "Carré Esport",
+        "Clash Royale"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/674edec2c50f9761d5c8fa7a/e/6824626315d5c17e055479b8/media.mp3",
       "duree": 5065
     },
     {
       "titre": "Carré Esport #4 avec TPK, Paul Arrivé et une interview exclusive de Zerator",
       "date": "2025-03-20",
+      "noms": [
+        "Versus Fighting"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/674edec2c50f9761d5c8fa7a/e/67dbe65bd1a5740aebd29725/media.mp3",
       "duree": 6607
     },
@@ -60,5 +67,31 @@
     }
   ],
   "derniere_activite": "2025-05-14",
-  "frequence_jours": 48
+  "frequence_jours": 48,
+  "passages": [
+    {
+      "t": "Carré Esport #5 avec Noi, Pioupiou et Tipsa",
+      "d": "2025-05-14",
+      "n": [
+        "Clash Royale"
+      ]
+    },
+    {
+      "t": "Carré Esport #4 avec TPK, Paul Arrivé et une interview exclusive de Zerator",
+      "d": "2025-03-20",
+      "n": [
+        "Paul Arrivé",
+        "Versus Fighting"
+      ]
+    },
+    {
+      "t": "Carré Esport #2 avec Samuel Étienne, Laure Valée et Paul Arrivé",
+      "d": "2024-12-19",
+      "n": [
+        "Samuel Étienne",
+        "Laure Valée",
+        "Paul Arrivé"
+      ]
+    }
+  ]
 }
