@@ -1288,7 +1288,7 @@ def render_fiche(data):
     # ▶ d'en-tete ecrit dans la page (consolidation, 02/12/2026) : console.js
     # l'ajoutait apres coup. Masque en classique (console.css) ; clic : barre.js.
     lire_tete = (chr(10) + f'      <button type="button" class="cs-lire cs-lire-tete" data-mc-fiche="{h(slug)}">▶ Écouter</button>'
-                 if lisible(data) else "")
+                 if ecoutable(data) else "")
     onglets_html = critique_html = apropos_id = ""
     robots_meta = "index, follow"
     og_image = rangs.og(slug, image or BASE_URL + '/assets/banner.png')
@@ -1584,6 +1584,21 @@ def lisible(data):
     return bool(((data.get("platforms") or {}).get("apple") or {}).get("trackId"))
 
 
+# Emissions dont Apple ne renvoie aucun episode (scripts/verifier_ecoute.py,
+# 08/12/2026) : pour elles, le trackId seul ne suffit pas, le ▶ ne lirait rien.
+try:
+    _SANS_APPLE = set(json.loads((ROOT / "data" / "_apple_sans_episodes.json").read_text(encoding="utf-8")))
+except (OSError, json.JSONDecodeError):
+    _SANS_APPLE = set()
+
+
+def ecoutable(data):
+    """Le ▶ lira quelque chose : episode recent, video, ou episodes chez Apple."""
+    if data.get("slug") in _SANS_APPLE:
+        return lisible({k: v for k, v in data.items() if k != "platforms"})
+    return lisible(data)
+
+
 def ecrire_non_lisibles():
     non = set()
     for dossier in (DATA_DIR, ROOT / "data" / "content_intl"):
@@ -1592,7 +1607,7 @@ def ecrire_non_lisibles():
                 d = json.loads(p.read_text(encoding="utf-8"))
             except (json.JSONDecodeError, OSError):
                 continue
-            if isinstance(d, dict) and d.get("slug") and not lisible(d):
+            if isinstance(d, dict) and d.get("slug") and not ecoutable(d):
                 non.add(d["slug"])
     sortie = ROOT / "data" / "non-lisible.json"
     texte = json.dumps(sorted(non), ensure_ascii=False, separators=(",", ":")) + "\n"
