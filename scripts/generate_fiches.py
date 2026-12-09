@@ -955,7 +955,24 @@ def bloc_critique_fusion(slug, title):
                 nav.append(f'<a class="btn mc-crit-{cls}" href="/{fusion.lien_critique(r["page"])}">'
                            f'<span>{sens}</span>Ép. {nums[j]} — {h(r.get("title") or "")}</a>')
     hotes = c.get("hotes_html") or ""
-    return (f'\n  <section class="card mc-critique" id="critique">'
+    # Notre episode en donnees structurees (PodcastEpisode), comme sur
+    # l'ancienne page critique : rien d'invente, tout vient de l'extraction et
+    # de mc_reviews (fusion generale, 07/12/2026).
+    rev = MC_REVIEWS.get(str(ep)) or {}
+    ep_ld = {"@context": "https://schema.org", "@type": "PodcastEpisode", "episodeNumber": ep,
+             "name": _sans_balises(c.get("titre") or title)}
+    if rev.get("verdict"):
+        ep_ld["description"] = rev["verdict"]
+    _sp = re.search(r'href="(https://open\.spotify\.com/episode/[^"]+)"', liens)
+    if _sp:
+        ep_ld["url"] = _sp.group(1)
+    ep_ld["partOfSeries"] = {"@type": "PodcastSeries", "name": "MediaCritic", "url": BASE_URL + "/"}
+    _aut = re.findall(r"<strong>(.*?)</strong>", hotes)
+    _aut = [n.strip() for a in _aut for n in re.split(r"\s*·\s*|\s*&amp;\s*|\s*&\s*|,\s*", _sans_balises(a)) if n.strip()]
+    if _aut:
+        ep_ld["author"] = [{"@type": "Person", "name": n} for n in dict.fromkeys(_aut)]
+    ld = '\n  <script type="application/ld+json">' + json.dumps(ep_ld, ensure_ascii=False) + "</script>"
+    return (ld + f'\n  <section class="card mc-critique" id="critique">'
             f'\n    <h2>Notre critique <span class="mc-crit-num"><span aria-hidden="true">· </span>Épisode {ep} — Saison {c["saison"]}</span></h2>'
             + (f'\n    <p class="mc-crit-hotes">{hotes}</p>' if hotes else "")
             + f'\n    <div class="mc-crit-ecoute">{ecoute_html}{liens}</div>\n    '
@@ -1134,6 +1151,11 @@ def render_fiche(data):
             href = analyse_url.replace("https://www.mediacritic.fr", "")
         else:
             href = f"/episodes/{mediacritic.get('episodeSlug', slug)}.html"
+        # Critique fusionnee : lien direct vers la fiche qui la porte (les
+        # fiches Big 5, Step Back… vont vers celle des podcasts de L'Équipe).
+        _pg = re.match(r"^/episodes/([^/#?]+)\.html$", href)
+        if _pg and fusion.fusionne(_pg.group(1)):
+            href = "/" + fusion.lien_critique(_pg.group(1))
         # Note MediaCritic (data/mc_reviews.json, clé = numéro d'épisode)
         review = MC_REVIEWS.get(str(ep_num), {})
         note_html = ""

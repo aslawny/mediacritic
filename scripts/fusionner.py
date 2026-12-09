@@ -21,7 +21,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-from fusion import FUSION, est_renvoi, page_renvoi  # noqa: E402
+from fusion import FUSION, est_renvoi, page_renvoi, page_de  # noqa: E402
 from charte import CSP_META  # noqa: E402
 
 ROOT = Path(__file__).parent.parent
@@ -38,7 +38,8 @@ def bloc_equilibre(t, debut):
     return None
 
 
-def extraire(slug, t):
+def extraire(slug, t, page=None):
+    page = page or slug
     corps = t.split("<!-- /mc-header -->", 1)[-1].split("<!-- mc-footer -->", 1)[0]
     m = re.search(r'class="ep-num-badge">\s*Épisode\s+(\d+)\s*—\s*Saison\s+(\d+)', corps)
     if not m:
@@ -74,7 +75,7 @@ def extraire(slug, t):
         "ecoute_donnees": donnees,
         "liens_html": liens,
         "cartes_html": cartes,
-        "source": f"episodes/{slug}.html (extrait le 30/11/2026 avant fusion)",
+        "source": f"episodes/{page}.html (extrait avant fusion)",
     }
 
 
@@ -87,7 +88,8 @@ def main():
     pages_en = en.get("pages", [])
     ajout_pages = []
     for slug in sorted(FUSION):
-        ep_p = ROOT / "episodes" / f"{slug}.html"
+        page = page_de(slug)   # ancienne page (« coloscopie ») de la fiche (« laurent-baffie »)
+        ep_p = ROOT / "episodes" / f"{page}.html"
         cr_p = ROOT / "data" / "critiques" / f"{slug}.json"
         t = ep_p.read_text(encoding="utf-8") if ep_p.exists() else ""
         if cr_p.exists() and est_renvoi(t):
@@ -95,7 +97,7 @@ def main():
             continue
         if not t or est_renvoi(t):
             raise SystemExit(f"{slug} : page critique absente et aucune extraction : rien a fusionner")
-        d = extraire(slug, t)
+        d = extraire(slug, t, page)
         print(f"  {slug} : ep {d['ep']} saison {d['saison']}, {len(d['cartes_html'])} cartes, "
               f"{len(d['liens_html'])} lien(s) d'ecoute, lecteur {'oui' if d['ecoute_html'] else 'non'}")
         if ESSAI:
@@ -103,7 +105,7 @@ def main():
         cr_p.parent.mkdir(parents=True, exist_ok=True)
         cr_p.write_text(json.dumps(d, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
         # Traduction anglaise : memes blocs de texte, desormais sur la fiche.
-        tr_ep = ROOT / "i18n" / "en" / "pages" / "episodes" / f"{slug}.html.json"
+        tr_ep = ROOT / "i18n" / "en" / "pages" / "episodes" / f"{page}.html.json"
         if tr_ep.exists():
             tr_f = ROOT / "i18n" / "en" / "pages" / "fiches" / f"{slug}.html.json"
             tr_f.parent.mkdir(parents=True, exist_ok=True)
@@ -117,7 +119,7 @@ def main():
                         encoding="utf-8", newline="\n")
         # Sitemap : l'URL de la critique sort (bloc <url> complet).
         smap, n = re.subn(r"\s*<url>\s*<loc>https://www\.mediacritic\.fr/episodes/%s\.html</loc>.*?</url>"
-                          % re.escape(slug), "", smap, flags=re.S)
+                          % re.escape(page), "", smap, flags=re.S)
         print(f"    sitemap : {n} URL retiree")
     if ESSAI:
         print("Essai : rien ecrit.")
@@ -141,7 +143,7 @@ def main():
     idx = idx_p.read_bytes().decode("utf-8")
     n = 0
     for slug in sorted(FUSION):
-        idx, k = re.subn(r'(["\'])episodes/%s\.html\1' % re.escape(slug),
+        idx, k = re.subn(r'(["\'])episodes/%s\.html\1' % re.escape(page_de(slug)),
                          lambda m, s=slug: m.group(1) + f"fiches/{s}.html#critique" + m.group(1), idx)
         n += k
     if n:

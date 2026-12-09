@@ -1,5 +1,13 @@
 {
-  "_": "Fusion fiche + critique (pilote valide par l'utilisateur le 30/11/2026). Critiques dont la page /episodes/x.html renvoie vers /fiches/x.html#critique. Temoins (inchanges) : le-podcast-du-weekend, seldell, extraterrien, quelle-histoire, the-first-take. Generalisation decidee apres le 2e export Search Console (~05/01/2027).",
-  "pilote": ["blockbusters", "safepace", "lheure-du-crime", "les-veilleurs-au-rempart", "trashtalk"],
-  "debut": "2026-11-30"
+  "_": "Fusion fiche + critique. Pilote valide le 30/11/2026 (5 critiques), generalisee le 14/12/2026 (decision de l'utilisateur du 07/12 : un seul format par emission). « generale » : toute critique NOTEE de data/mc_reviews.json est sur sa fiche (champ slug), episodes a venir compris ; l'ancienne page /episodes/x.html renvoie vers /fiches/<slug>.html#critique, hors sitemap. Hors-series (FAQ) : non concernes, ils n'ont pas de fiche.",
+  "debut": "2026-11-30",
+  "generalisee": "2026-12-14",
+  "generale": true,
+  "pilote_initial": [
+    "blockbusters",
+    "safepace",
+    "lheure-du-crime",
+    "les-veilleurs-au-rempart",
+    "trashtalk"
+  ]
 }

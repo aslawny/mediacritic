@@ -256,14 +256,21 @@ def main():
     if n == 0 and libelle not in idx:
         die("compteur de saison introuvable dans index.html")
     # Classe de la charte (assets/mc.css), plus de style en ligne.
+    # Fusion fiche + critique (generale depuis le 14/12/2026) : apres
+    # fusionner.py, les liens de l'accueil pointent vers fiches/<slug>.html#critique.
+    # Une relance doit retrouver l'entree et l'ancre sous l'une OU l'autre forme.
     li = f'    <li><a href="episodes/{page}" class="mc-meta">Ép. {ep} — {title}</a></li>'
+    formes = (f'href="episodes/{page}"', f'href="fiches/{slug}.html#critique"')
     anchor = f'<li><a href="episodes/{prev["page"]}"'
+    _anc_fus = f'<li><a href="fiches/{prev["slug"]}.html#critique"'
+    if anchor not in idx and _anc_fus in idx:
+        anchor = _anc_fus
     # On repere l'entree existante par son URL, jamais par la ligne entiere :
     # une relance apres changement de titre ne retrouvait pas l'ancienne ligne
     # et en ajoutait une seconde. L'accueil a ainsi affiche deux fois
     # l'episode 43, les deux entrees pointant vers la meme page.
     existantes = [l for l in idx.split("\n")
-                  if f'href="episodes/{page}"' in l and "<li>" in l]
+                  if any(f in l for f in formes) and "<li>" in l]
     if existantes:
         for doublon in existantes[1:]:
             idx = idx.replace("\n" + doublon, "", 1)
@@ -318,6 +325,15 @@ def main():
         smap = smap[:j] + line + smap[j:]
         spath.write_text(smap, encoding="utf-8")
     print("  ✓ sitemap.xml")
+
+    # ── 7 bis. Fusion fiche + critique ──────────────────────────────────────
+    # La critique part sur sa fiche (#critique) ; la page episode devient un
+    # renvoi hors sitemap. Une relance (--push apres --staging) reecrit la page
+    # complete a l'etape 1, et fusionner.py re-extrait : les liens d'ecoute
+    # ajoutes au go arrivent ainsi sur la fiche.
+    if not hors_serie and json.loads((ROOT / "data" / "fusion.json").read_text(encoding="utf-8")).get("generale"):
+        run([sys.executable, "scripts/fusionner.py"])
+        print(f"  ✓ critique fusionnée sur fiches/{slug}.html#critique")
 
     # ── 8. Régénérations ────────────────────────────────────────────────────
     regenerer()

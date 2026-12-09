@@ -720,7 +720,8 @@ def main():
         if not (jour.weekday() == 6 or sortie_du_jour(jour)):
             print("Pas un jour de sortie : le podcast du jour reste inchangé.")
             return
-        url = f"https://www.mediacritic.fr/episodes/{m['page']}"
+        # Fusion fiche + critique : la critique est sur la fiche (#critique).
+        url = __import__("fusion").lien_critique(m["page"], absolu=True)
         enregistrer(etat, entree_episode(jour, m["slug"], m["ep"], url, m.get("note"), m.get("verdict")))
         return
 

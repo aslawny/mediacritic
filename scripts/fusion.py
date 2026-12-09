@@ -29,7 +29,30 @@ def _charger():
         return {}
 
 
-FUSION = set(_charger().get("pilote") or [])
+def _critiques_notees():
+    """{page sans .html: slug de la fiche} pour chaque critique NOTEE de
+    data/mc_reviews.json. Les hors-series (FAQ) n'ont pas de fiche : exclus."""
+    try:
+        r = json.loads((ROOT / "data" / "mc_reviews.json").read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return {}
+    return {str(v.get("page", "")).removesuffix(".html"): v["slug"] for v in r.values()
+            if v.get("slug") and v.get("page") and v.get("note") is not None and not v.get("hors_serie")}
+
+
+_CONF = _charger()
+# Fusion generale (decision de l'utilisateur, 07/12/2026 : un seul format par
+# emission) : TOUTE critique notee est sur sa fiche, y compris les episodes a
+# venir, sans liste a tenir. Sinon (pilote du 30/11) : la liste « pilote ».
+if _CONF.get("generale"):
+    FICHE_DE_PAGE = _critiques_notees()
+    FUSION = set(FICHE_DE_PAGE.values())
+else:
+    FICHE_DE_PAGE = {}
+    FUSION = set(_CONF.get("pilote") or [])
+# Page critique -> fiche quand les noms different (« coloscopie » -> fiche
+# « laurent-baffie ») ; sans entree : meme nom.
+PAGE_DE_FICHE = {f: p for p, f in FICHE_DE_PAGE.items()}
 
 
 def slug_de(page):
@@ -37,16 +60,27 @@ def slug_de(page):
     return str(page or "").rsplit("/", 1)[-1].removesuffix(".html")
 
 
+def fiche_de(page):
+    """Slug de la fiche qui porte la critique de la page `page`."""
+    s = slug_de(page)
+    return FICHE_DE_PAGE.get(s, s)
+
+
+def page_de(fiche):
+    """Nom (sans .html) de l'ancienne page critique de la fiche `fiche`."""
+    return PAGE_DE_FICHE.get(fiche, fiche)
+
+
 def fusionne(page_ou_slug):
-    return slug_de(page_ou_slug) in FUSION
+    return fiche_de(page_ou_slug) in FUSION
 
 
 def lien_critique(page, absolu=False, relatif=""):
     """Lien vers une critique : la fiche (#critique) si elle est fusionnee,
     sinon l'ancienne page episode. `relatif` = prefixe des liens relatifs
     (« ../ », « » ...) ; `absolu` = URL complete."""
-    s = slug_de(page)
-    chemin = f"fiches/{s}.html#critique" if s in FUSION else f"episodes/{s}.html"
+    s, f = slug_de(page), fiche_de(page)
+    chemin = f"fiches/{f}.html#critique" if f in FUSION else f"episodes/{s}.html"
     return f"{BASE}/{chemin}" if absolu else f"{relatif}{chemin}"
 
 

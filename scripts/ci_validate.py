@@ -68,13 +68,13 @@ reviews = data.get("mc_reviews.json", {})
 # 28/11) : pour une critique de data/fusion.json, l'ancienne page est un
 # RENVOI vers la fiche (#critique), hors du sitemap ; la fiche existe, est dans
 # le sitemap et porte la section « Notre critique » (id="critique").
-from fusion import FUSION as _FUSION, est_renvoi as _est_renvoi, critique as _critique  # noqa: E402
+from fusion import FUSION as _FUSION, est_renvoi as _est_renvoi, critique as _critique, fiche_de as _fiche_de  # noqa: E402
 for ep, r in reviews.items():
     _pg = ROOT / "episodes" / r["page"]
     if not _pg.exists():
         err(f"mc_reviews ep{ep} : episodes/{r['page']} manquant")
         continue
-    _s = r["page"].removesuffix(".html")
+    _s = _fiche_de(r["page"])   # fiche qui porte la critique (« coloscopie » -> laurent-baffie)
     if _s in _FUSION:
         _tx = _pg.read_text(encoding="utf-8")
         _fi = ROOT / "fiches" / f"{_s}.html"
