@@ -37,7 +37,8 @@
     if (chargement) return chargement;
     chargement = Promise.all([
       fetch('/data/catalog.json').then(function (r) { if (!r.ok) throw 0; return r.json(); }),
-      script('/assets/vendor/fuse-7.2.0.min.js')
+      script('/assets/vendor/fuse-7.2.0.min.js'),
+      window.MCListe && MCListe.muettes ? MCListe.muettes() : null
     ]).then(function (x) {
       catalogue = Array.isArray(x[0]) ? x[0] : [];
       fuse = new Fuse(catalogue, { keys: [{ name: 'title', weight: .5 }, { name: 'author', weight: .2 },
@@ -117,6 +118,8 @@
     tx.appendChild(t2);
     a.appendChild(im); a.appendChild(tx); li.appendChild(a);
     // « + » de liste.js ; console.js lui adjoint le ▶ (ou pas, émission muette).
+    // Émission sans rien à écouter : ni + ni ▶ (09/12/2026).
+    if (window.MCListe && MCListe.muette && MCListe.muette(i.slug)) return li;
     var b = el('button', 'mc-ec-carte rq-plus', '+'); b.type = 'button';
     b.setAttribute('data-mc-fiche', i.slug);
     b.setAttribute('aria-label', 'Ajouter le dernier épisode de ' + (i.title || i.slug) + ' à ma liste d\'écoute');

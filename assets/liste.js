@@ -198,6 +198,21 @@
     return fetch(url, { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); });
   }
   function texte(s) { return typeof s === 'string' ? s : ''; }
+  // Émissions sans rien à écouter (data/non-lisible.json, generate_fiches) :
+  // pas de « + » non plus (09/12/2026), il ne ferait qu'afficher « Pas encore
+  // d'épisode lisible ». Index absent : « + » partout, comme avant.
+  var MUETTES = null, muettesPret = null;
+  function chargerMuettes() {
+    if (!muettesPret) muettesPret = jsonDe('/data/non-lisible.json').then(function (l) {
+      MUETTES = {}; (Array.isArray(l) ? l : []).forEach(function (x) { MUETTES[x] = 1; });
+      document.querySelectorAll('.mc-ec-carte[data-mc-fiche]').forEach(function (b) {
+        if (MUETTES[b.getAttribute('data-mc-fiche')]) b.remove();
+      });
+      return MUETTES;
+    }).catch(function () { MUETTES = {}; return MUETTES; });
+    return muettesPret;
+  }
+  function muette(slug) { return !!(MUETTES && slug && MUETTES[slug]); }
   // Videos recentes des chaines actives, un seul fichier lu une fois par page.
   // Absent ou illisible : objet vide, on garde les videos de la fiche.
   var ytCache = null;
@@ -323,7 +338,7 @@
     var href = '';
     try { var u = new URL(a.href, location.href); if (u.origin === location.origin) href = u.pathname; } catch (x) {}
     var m = href.match(RE_FICHE), e = m ? null : href.match(RE_EP);
-    if (!(m || e) || a.closest(EXCLU)) return;
+    if (!(m || e) || a.closest(EXCLU) || (m && muette(m[1]))) return;
     var img = a.querySelector('img,.card-cover-ph,.card-cover-placeholder');
     if (!img) return;
     var nom = nomCarte(a);
@@ -379,6 +394,7 @@
   document.addEventListener('click', clic);
   window.addEventListener('storage', function (e) { if (e.key === CLE) pastille(); });
   function demarrer() {
+    chargerMuettes();
     pastille();
     balayer(document);
     // Grilles construites en JS (accueil, annuaire, comparateur) et « afficher plus ».
@@ -404,6 +420,8 @@
     pageCritique: pageCritique,
     suiteEmission: suiteEmission,
     episodes: episodesFiche,
+    muette: muette,
+    muettes: chargerMuettes,
     pastille: pastille,
     toast: toast,
     nomActif: nomActif
