@@ -1020,6 +1020,10 @@ function mcVignette(u){
     fetch('data/catalog.json').then(r=>r.json()).then(data=>{fullLoaded=true;hydrate(data,true);}).catch(()=>{fullLoading=false;});
   }
   ['pointerdown','keydown','scroll'].forEach(ev=>window.addEventListener(ev,loadFull,{once:true,passive:true}));
+  // Recherche arrivee par l'adresse (/?q=…, liens partages, moteurs) : elle doit
+  // porter sur tout le catalogue, pas sur les 300 entrees du catalogue leger
+  // (10/12/2026 : « routes phones » ne trouvait rien). On charge le complet tout de suite.
+  if(urlQ)loadFull();
   // Plus de chargement aveugle apres 4 s : un visiteur qui lit le hero et
   // repart ne telecharge plus 1,5 Mo pour rien. Le catalogue complet arrive
   // au premier scroll, clic ou frappe — donc avant tout besoin reel.
