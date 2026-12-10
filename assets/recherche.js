@@ -1,5 +1,8 @@
 /* App mobile, étape 2a (07/12/2026, skill mediacritic-mobile) : vue recherche.
- * Téléphone (≤ 760 px) et app installée seulement ; l'ordinateur ne change pas.
+ * Ordinateur (10/12/2026) : la même vue, en fenêtre centrée au-dessus de la
+ * page, ouverte par la loupe, le champ de l'accueil, « / » ou Ctrl+K ; flèches
+ * ↑ ↓ + Entrée, Échap ferme ; « Voir tous les résultats » mène à l'annuaire.
+ * Classement : assets/moteur-recherche.js (commun à l'accueil et à l'annuaire).
  * Chargé par console.js. Toucher la loupe, le champ de recherche de l'accueil
  * ou arriver avec ?q= ouvre une vue plein écran qui ne montre QUE des
  * émissions : une ligne compacte par émission, « + » (Ma liste) et ▶ (lit
@@ -19,7 +22,8 @@
   window.MCRecherche = true;
   var d = document, h = d.documentElement, CLE = 'mc-recherches-v1', PAS = 30;
   var mobile = window.matchMedia ? matchMedia('(max-width: 760px)') : { matches: false };
-  function actif() { return mobile.matches || h.classList.contains('mc-app'); }
+  function telephone() { return mobile.matches || h.classList.contains('mc-app'); }
+  function actif() { return true; }
   function ga(n, p) { try { if (window.gtag) window.gtag('event', n, p || {}); } catch (e) {} }
   var EN = h.classList.contains('mc-i18n');
   function T(fr, en) { return EN ? en : fr; }
@@ -27,9 +31,9 @@
 
   /* ---------- données ---------- */
   var catalogue = null, fuse = null, chargement = null;
-  function script(src) {
+  function script(src, deja) {
     return new Promise(function (ok, ko) {
-      if (window.Fuse) return ok();
+      if (deja()) return ok();
       var s = d.createElement('script'); s.src = src; s.onload = ok; s.onerror = ko; d.head.appendChild(s);
     });
   }
@@ -37,13 +41,12 @@
     if (chargement) return chargement;
     chargement = Promise.all([
       fetch('/data/catalog.json').then(function (r) { if (!r.ok) throw 0; return r.json(); }),
-      script('/assets/vendor/fuse-7.2.0.min.js'),
+      script('/assets/vendor/fuse-7.2.0.min.js', function () { return window.Fuse; }),
+      script('/assets/moteur-recherche.js', function () { return window.MCMoteur; }),
       window.MCListe && MCListe.muettes ? MCListe.muettes() : null
     ]).then(function (x) {
       catalogue = Array.isArray(x[0]) ? x[0] : [];
-      fuse = new Fuse(catalogue, { keys: [{ name: 'title', weight: .5 }, { name: 'author', weight: .2 },
-        { name: 'categories', weight: .2 }, { name: 'description', weight: .1 }],
-        threshold: .35, includeScore: true, minMatchCharLength: 2 });
+      fuse = MCMoteur.creer(catalogue);
     }).catch(function () { chargement = null; throw 0; });
     return chargement;
   }
@@ -80,7 +83,7 @@
     ['mc', T('Notés MC', 'Rated by MC'), function (i) { return i.mcNote != null; }],
     ['indep', T('Indés', 'Indie'), function (i) { return !!i.independant; }]
   ];
-  var vue, champ, puces, corps, filtre = 'tous', resultats = [], montres = 0, ouvert = false, pousse = false, minuterie;
+  var fond, vue, champ, puces, corps, filtre = 'tous', resultats = [], montres = 0, ouvert = false, pousse = false, minuterie;
 
   function nombre(n) { return String(n).replace('.', ','); }
   function abonnes(n) {
@@ -195,14 +198,33 @@
       corps.appendChild(b);
     }
   }
+  // Ordinateur : lien vers l'annuaire, qui garde filtres et tris.
+  function tous(q) {
+    if (telephone() || !resultats.length) return;
+    var a = el('a', 'rq-tous', T('Voir tous les résultats dans l\'annuaire', 'See all results in the directory') + ' →');
+    a.href = '/catalogue.html?q=' + encodeURIComponent(q);
+    a.addEventListener('click', function () { memoriser(q); });
+    corps.appendChild(a);
+  }
+  // Flèches ↑ ↓ : parcourent les résultats (ou les recherches récentes).
+  var actifK = -1;
+  function cibles() { return corps ? [].slice.call(corps.querySelectorAll('a.rq-l, .rq-recente, a.rq-tous')) : []; }
+  function surligner(k) {
+    var c = cibles(); if (!c.length) { actifK = -1; return; }
+    actifK = (k + c.length) % c.length;
+    c.forEach(function (x, j) { x.classList.toggle('rq-actif', j === actifK); });
+    c[actifK].scrollIntoView({ block: 'nearest' });
+  }
   function chercher() {
+    actifK = -1;
     var q = champ.value.trim();
     vue.classList.toggle('rq-saisie', !!champ.value);
     if (q.length < 2) { resultats = []; majPuces(); accueilVue(); return; }
     if (!fuse) { corps.textContent = ''; corps.appendChild(el('p', 'rq-info', T('Chargement de l\'annuaire…', 'Loading the directory…'))); return; }
     var f = FILTRES.filter(function (x) { return x[0] === filtre; })[0][2];
-    resultats = fuse.search(q).map(function (r) { return r.item; }).filter(f);
+    resultats = fuse.chercher(q).filter(f);
     majPuces(); afficher(); coches();
+    tous(q);
   }
 
   function construire() {
@@ -231,10 +253,18 @@
     });
     corps = el('div', 'rq-corps'); corps.setAttribute('aria-live', 'polite');
     vue.appendChild(haut); vue.appendChild(puces); vue.appendChild(corps);
-    d.body.appendChild(vue);
+    // Ordinateur : voile derrière la fenêtre, un clic dessus la ferme.
+    fond = el('div', 'rq-fond'); fond.hidden = true; fond.addEventListener('click', fermer);
+    d.body.appendChild(fond); d.body.appendChild(vue);
     champ.addEventListener('input', function () { clearTimeout(minuterie); minuterie = setTimeout(chercher, 120); });
     champ.addEventListener('keydown', function (e) {
-      if (e.key === 'Enter') { e.preventDefault(); memoriser(champ.value); champ.blur(); }
+      if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); surligner(actifK + (e.key === 'ArrowDown' ? 1 : -1)); }
+      else if (e.key === 'Enter') {
+        e.preventDefault(); memoriser(champ.value);
+        var c = cibles()[actifK];
+        if (!c && !telephone() && resultats.length) c = corps.querySelector('a.rq-l');
+        if (c) c.click(); else champ.blur();
+      }
       else if (e.key === 'Escape') fermer();
     });
     // Mesure + recherche gardée en mémoire dès qu'on agit sur un résultat.
@@ -258,9 +288,9 @@
   function ouvrir(q, depuis) {
     if (!vue) construire();
     if (!ouvert) {
-      ouvert = true; vue.hidden = false; h.classList.add('rq-ouvert');
+      ouvert = true; vue.hidden = false; fond.hidden = false; h.classList.add('rq-ouvert');
       try { history.pushState({ rq: 1 }, ''); pousse = true; } catch (e) { pousse = false; }
-      ga('recherche_mobile', { depuis: depuis || 'loupe' });
+      ga(telephone() ? 'recherche_mobile' : 'recherche_ordi', { depuis: depuis || 'loupe' });
     }
     if (q != null) champ.value = q;
     champ.focus({ preventScroll: true });
@@ -270,7 +300,7 @@
   }
   function cacher() {
     if (!ouvert) return;
-    ouvert = false; vue.hidden = true; h.classList.remove('rq-ouvert', 'rq-clavier');
+    ouvert = false; vue.hidden = true; fond.hidden = true; h.classList.remove('rq-ouvert', 'rq-clavier');
     if (champ) champ.blur();
   }
   function fermer() { if (pousse) { pousse = false; history.back(); } else cacher(); }
@@ -287,18 +317,27 @@
   // Champ de recherche de la page (accueil, annuaire) et mini-champ de l'en-tête.
   d.addEventListener('focusin', function (e) {
     var t = e.target;
-    if (!actif() || ouvert || !t || !t.matches || !t.matches('#search-input, .cs-mini input')) return;
+    if (ouvert || !t || !t.matches || !t.matches(telephone() ? '#search-input, .cs-mini input'
+      : '.cs-accueil #search-input, .cs-mini input')) return;
     var v = t.value; t.blur();
     ouvrir(v || null, 'champ');
   });
-  // Lien partagé : /?q=… ouvre la vue préremplie (téléphone seulement).
+  // Lien partagé : /?q=… ouvre la vue préremplie (accueil).
   function auDemarrage() {
     var m = /[?&]q=([^&#]*)/.exec(location.search);
-    if (!m || !actif() || !d.getElementById('search-input')) return;
+    if (!m || !d.getElementById('search-input') || (!telephone() && !h.classList.contains('cs-accueil'))) return;
     var q = ''; try { q = decodeURIComponent(m[1].replace(/\+/g, ' ')); } catch (e) { q = m[1]; }
     if (q.trim()) ouvrir(q, 'lien');
   }
   if (d.readyState === 'loading') d.addEventListener('DOMContentLoaded', auDemarrage); else auDemarrage();
-  // Passage à l'ordinateur (fenêtre élargie) : la vue se ferme.
-  if (mobile.addEventListener) mobile.addEventListener('change', function () { if (!actif()) fermer(); });
+  // « / » ou Ctrl+K (⌘K) : ouvre la recherche depuis n'importe quelle page,
+  // sauf pendant une saisie.
+  d.addEventListener('keydown', function (e) {
+    if (ouvert) { if (e.key === 'Escape') fermer(); return; }
+    var t = e.target, saisie = t && (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName));
+    if ((e.key === '/' && !saisie && !e.ctrlKey && !e.metaKey && !e.altKey) ||
+        ((e.ctrlKey || e.metaKey) && !e.altKey && (e.key === 'k' || e.key === 'K'))) {
+      e.preventDefault(); ouvrir(saisie && t.value ? t.value : null, 'clavier');
+    }
+  });
 })();

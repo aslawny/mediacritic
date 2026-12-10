@@ -716,5 +716,19 @@ html.mc-console .rq .mc-ec-carte.rq-plus{position:static;order:1;flex:none;width
 html.mc-console .rq .cs-lire{order:2;flex:none;width:40px;height:40px;margin:0}
 .rq-plus-res{display:block;margin:14px auto;height:44px;padding:0 18px;border-radius:12px;border:2px solid var(--cs-trait);
   background:var(--cs-touche);color:var(--cs-encre);font:700 13px var(--cs-mono);cursor:pointer}
-@media (min-width:761px){html:not(.mc-app) .rq{display:none}}
+/* Recherche sur ordinateur (10/12/2026) : la vue du téléphone en fenêtre
+   centrée au-dessus de la page, voile derrière (clic = fermer). */
+.rq-fond{display:none}
+.rq-actif{background:var(--cs-touche);outline:2px solid var(--cs-orange-txt);outline-offset:-2px;border-radius:10px}
+.rq-tous{display:block;margin:10px 12px 14px;padding:12px;text-align:center;border-radius:12px;border:2px solid var(--cs-trait);
+  color:inherit;font:700 13px var(--cs-mono);text-transform:uppercase;letter-spacing:.04em;text-decoration:none}
+.rq-tous:hover{background:var(--cs-touche)}
+@media (min-width:761px){
+  html:not(.mc-app) .rq-fond:not([hidden]){display:block;position:fixed;inset:0;z-index:599;background:rgba(10,10,10,.45)}
+  html:not(.mc-app) .rq{inset:auto;top:7vh;left:50%;transform:translateX(-50%);width:min(720px,calc(100vw - 48px));
+    max-height:min(760px,84vh);border-radius:18px;border:2px solid var(--cs-trait);box-shadow:0 24px 70px rgba(0,0,0,.35);overflow:hidden}
+  html:not(.mc-app) .rq-corps{padding-bottom:6px}
+  html:not(.mc-app) .rq-haut{padding:10px 12px}
+  html:not(.mc-app) .rq-li:hover{background:var(--cs-touche)}
+}
 html.mc-console .rq .mc-ec-carte.rq-plus.rq-deja{color:var(--cs-orange-txt);border-color:var(--cs-orange-txt)}
