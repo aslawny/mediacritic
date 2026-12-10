@@ -27,39 +27,376 @@
     "numerique"
   ],
   "addedAt": "2026-07-24",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "episodes_recents": [
     {
       "titre": "Combiner des médicaments existants pour traiter des maladies incurables",
       "date": "2026-03-09",
+      "noms": [
+        "Guillaume Brachet",
+        "France Parkinson"
+      ],
       "audio": "https://track.podcastics.com/8037/397967.mp3",
       "duree": 1307
     },
     {
       "titre": "L'assurance de stérilité : les clés pour prévenir les contaminations en production",
       "date": "2026-03-09",
+      "noms": [
+        "Tony Dinis",
+        "Ceva Santé Animale"
+      ],
       "audio": "https://track.podcastics.com/8037/394904.mp3",
       "duree": 914
     },
     {
       "titre": "Vêtements ultra-propres en salle blanche : performances, filtration & validation Qualité",
       "date": "2026-03-09",
+      "noms": [
+        "Patrick Radi",
+        "Elis Cleanroom",
+        "Ellis Cleanroom"
+      ],
       "audio": "https://track.podcastics.com/8037/393626.mp3",
       "duree": 887
     },
     {
       "titre": "Comment bâtir une culture qualité durable grâce à l’éducation ?",
       "date": "2026-03-09",
+      "noms": [
+        "Yves Moinard",
+        "Antoine Akar",
+        "First Air"
+      ],
       "audio": "https://track.podcastics.com/8037/391863.mp3",
       "duree": 1031
     },
     {
       "titre": "Quand l’Humain rappelle la véritable force de la pharma !",
       "date": "2025-11-14",
+      "noms": [
+        "Congrès de Biarritz",
+        "Anne Cassart",
+        "Dominique Ben Dhaou"
+      ],
       "audio": "https://track.podcastics.com/8037/391365.mp3",
       "duree": 784
     }
   ],
   "derniere_activite": "2026-03-09",
-  "frequence_jours": 0
+  "frequence_jours": 0,
+  "passages": [
+    {
+      "t": "Combiner des médicaments existants pour traiter des maladies incurables",
+      "d": "2026-03-09",
+      "n": [
+        "Guillaume Brachet",
+        "France Parkinson"
+      ]
+    },
+    {
+      "t": "L'assurance de stérilité : les clés pour prévenir les contaminations en production",
+      "d": "2026-03-09",
+      "n": [
+        "Tony Dinis",
+        "Ceva Santé Animale"
+      ]
+    },
+    {
+      "t": "Vêtements ultra-propres en salle blanche : performances, filtration & validation Qualité",
+      "d": "2026-03-09",
+      "n": [
+        "Patrick Radi",
+        "Elis Cleanroom",
+        "Ellis Cleanroom"
+      ]
+    },
+    {
+      "t": "Comment bâtir une culture qualité durable grâce à l’éducation ?",
+      "d": "2026-03-09",
+      "n": [
+        "Yves Moinard",
+        "Antoine Akar",
+        "First Air"
+      ]
+    },
+    {
+      "t": "Quand l’Humain rappelle la véritable force de la pharma !",
+      "d": "2025-11-14",
+      "n": [
+        "Congrès de Biarritz",
+        "Anne Cassart",
+        "Dominique Ben Dhaou"
+      ]
+    },
+    {
+      "t": "REX d'un directeur Qualité groupe : digitalisation, IA et culture d'entreprise",
+      "d": "2025-11-14",
+      "n": [
+        "Pierre André",
+        "Leo Pharma"
+      ]
+    },
+    {
+      "t": "Les secrets d’un auditeur pharma : pratiques clés et erreurs à éviter",
+      "d": "2025-11-14",
+      "n": [
+        "Géraud Papon"
+      ]
+    },
+    {
+      "t": "🇬🇧 How Real-Time Viable Particle Detection improves Aseptic Fill-Finish Control?",
+      "d": "2025-11-14",
+      "n": [
+        "Real-Time Viable Particle",
+        "Aseptic Fill-Finish Control",
+        "Michael Dingle",
+        "Senior Product Specialist"
+      ]
+    },
+    {
+      "t": "IA, LLM et agents autonomes en industrie pharmaceutique : comment rester conforme ?",
+      "d": "2025-11-06",
+      "n": [
+        "Jean-Louis Jouve"
+      ]
+    },
+    {
+      "t": "Changer de secteur : leçons d’agilité et de conformité pour la Pharma",
+      "d": "2025-11-06",
+      "n": [
+        "Jean-Charles Rousset"
+      ]
+    },
+    {
+      "t": "Conduite du changement : aligner vision, outils et compétences",
+      "d": "2025-11-06",
+      "n": [
+        "Dominique Ben Dhaou",
+        "Nicolas Quoëx",
+        "Point North International",
+        "Gestion Prévisionnelle des Emplois"
+      ]
+    },
+    {
+      "t": "Pas de problème, pas d’amélioration : le Lean Management appliqué à la Pharma",
+      "d": "2025-11-06",
+      "n": [
+        "Lean Management",
+        "Ronan Le Floch",
+        "Congrès de Biarritz",
+        "Right First Time"
+      ]
+    },
+    {
+      "t": "Garantir l’intégrité des flacons et seringues : approche globale et risques à maîtriser !",
+      "d": "2025-11-06",
+      "n": [
+        "Henri Hebting",
+        "Container Closure Integrity",
+        "Headspace Analysis",
+        "Residual Seal Force"
+      ]
+    },
+    {
+      "t": "Injectables complexes : microsphères, nanovecteurs et Combination Products expliqués",
+      "d": "2025-11-06",
+      "n": [
+        "Combination Products",
+        "Anne Rigoulot"
+      ]
+    },
+    {
+      "t": "REX d'un directeur Qualité groupe : système Qualité unique pour médicaments, DM et Cosmétique",
+      "d": "2025-11-06",
+      "n": [
+        "Directeur Qualité",
+        "Pierre Fabre",
+        "David Franger Riteau"
+      ]
+    },
+    {
+      "t": "Piloter déviations & CAPA sans backlog dans l'industrie pharmaceutique",
+      "d": "2025-11-06",
+      "n": [
+        "Arnaud Huc"
+      ]
+    },
+    {
+      "t": "Revamping de lignes pharmaceutiques : solutions RABS, conformité Annexe 1 et innovation",
+      "d": "2025-09-30",
+      "n": [
+        "Paul-Adrien Mathon",
+        "Yoann Vanel",
+        "Solutions Barrière"
+      ]
+    },
+    {
+      "t": "Inspection visuelle : formation, habilitation et défi du mirage manuel",
+      "d": "2025-09-30",
+      "n": [
+        "Paul-Adrien Mathon",
+        "Ludovic Demoor"
+      ]
+    },
+    {
+      "t": "Lyophilisation en isolateur : automatisation, nettoyage et validation expliqués",
+      "d": "2025-09-30",
+      "n": [
+        "Olivier Cozzatti",
+        "Interfaces Critiques",
+        "Défis Projet",
+        "Conformité Aseptique"
+      ]
+    },
+    {
+      "t": "Lyo & APS : maîtriser les risques selon l’Annexe 1",
+      "d": "2025-09-30",
+      "n": [
+        "Aseptic Process Simulation",
+        "Paul-Adrien Mathon",
+        "Élodie Deconinck",
+        "Analyse de Risques",
+        "Gestion Opérationnelle"
+      ]
+    },
+    {
+      "t": "Conception de ligne aseptique : les clés de la Réussite",
+      "d": "2025-09-01",
+      "n": [
+        "Paul-Adrien Mathon",
+        "Patrick Coppens"
+      ]
+    },
+    {
+      "t": "Comment répondre aux normes Ecocert sans compromis sur l’efficacité ?",
+      "d": "2025-09-01",
+      "n": [
+        "Paul-Adrien Mathon",
+        "Alexis Gordiet",
+        "Symbiose Environnement"
+      ]
+    },
+    {
+      "t": "Maîtriser les isolateurs, le First Air et la désinfection selon l’Annexe 1",
+      "d": "2025-07-24",
+      "n": [
+        "First Air",
+        "Technologies Barrières",
+        "Paul-Adrien Mathon",
+        "Antoine Toussaint",
+        "First Air Les"
+      ]
+    },
+    {
+      "t": "Formulation cosmétique naturelle : les nouveaux défis de la stabilité et de la conservation",
+      "d": "2025-07-21",
+      "n": [
+        "Paul-Adrien Mathon",
+        "Aurore Avisse"
+      ]
+    },
+    {
+      "t": "Isolateurs et stérilité : tout comprendre sur les gants techniques et leurs matériaux",
+      "d": "2025-07-21",
+      "n": [
+        "Franck Aréthuse"
+      ]
+    },
+    {
+      "t": "Lyophilisation : transposition d’un cycle de paillasse à 20 000 flacons",
+      "d": "2025-07-21",
+      "n": [
+        "Technologies Barrières",
+        "Sylvain Bation"
+      ]
+    },
+    {
+      "t": "Température produit en lyophilisation : suivre la température produit sans fil ni batterie",
+      "d": "2025-07-21",
+      "n": [
+        "Harald Galonska"
+      ]
+    },
+    {
+      "t": "Isolateurs aseptiques : comment interpréter l’Annexe 1 sans tomber dans la surqualité ?",
+      "d": "2025-07-21",
+      "n": [
+        "Marc Besson",
+        "Axis Network"
+      ]
+    },
+    {
+      "t": "Maîtriser la contamination, avec la décontamination par voie aérienne",
+      "d": "2025-07-21",
+      "n": [
+        "Technologies Barrières",
+        "Pierre Uminski",
+        "Devea Environnement"
+      ]
+    },
+    {
+      "t": "Dossiers de lots électroniques en cosmétique : enjeux, gains et solutions digitales",
+      "d": "2025-07-21",
+      "n": [
+        "Cédric Granell",
+        "Paul-Adrien Mathon",
+        "Qualité Efficace",
+        "Electronic Batch Record"
+      ]
+    },
+    {
+      "t": "Quality by Design (QbD) : Méthodologie, Design Space et application en industrie pharmaceutique",
+      "d": "2025-06-03",
+      "n": [
+        "Design Space",
+        "Product Life Cycle",
+        "Paul-Adrien Mathon",
+        "Christelle Lourd",
+        "Continuous Process Verification"
+      ]
+    },
+    {
+      "t": "Plan d’expérience et robustesse analytique",
+      "d": "2025-06-03",
+      "n": [
+        "Paul-Adrien Mathon",
+        "Jean-Marc Roussel"
+      ]
+    },
+    {
+      "t": "OOS en industrie pharmaceutique : comment mener une investigation efficace et sereine ?",
+      "d": "2025-06-03",
+      "n": [
+        "Product Life Cycle",
+        "Élodie Keromnes",
+        "Sandrine Duclos"
+      ]
+    },
+    {
+      "t": "Pourquoi les statistiques sont essentielles en industrie pharmaceutique ? Conseils d’un expert",
+      "d": "2025-06-03",
+      "n": [
+        "Paul-Adrien Maton",
+        "Mourad Mellal"
+      ]
+    },
+    {
+      "t": "Comprendre la CPV : La Vérification Continue des Procédés en industrie pharmaceutique",
+      "d": "2025-06-03",
+      "n": [
+        "Vérification Continue des Procédés",
+        "Alain Nonn"
+      ]
+    },
+    {
+      "t": "QbD analytique en Pharma. Anticiper les risques & maîtriser le Cycle de Vie du médicament (ICH Q14)",
+      "d": "2025-05-06",
+      "n": [
+        "Cycle de Vie",
+        "Paul-Adrien Mathon",
+        "Gérald de Fontenay"
+      ]
+    }
+  ]
 }

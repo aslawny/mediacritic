@@ -26,27 +26,81 @@
     "societe"
   ],
   "addedAt": "2026-06-12",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "episodes_recents": [
     {
       "titre": "Entretien avec Gérard Guérand, ex chef des sports et chef de village",
       "date": "2023-11-18",
+      "noms": [
+        "Gérard Guérand",
+        "Jean-Philippe Déranlot",
+        "Club Med"
+      ],
       "audio": "https://stats.podcloud.fr/sound-memory-club-med/entretien-avec-gerard-guerand-ex-chef-des-sports-et-chef-de-village/enclosure.fff7041e526f4f5e0ef344c4e90cb28e6e0e7c203005c117acb011817d046742.mp3?p=f",
       "duree": 1816
     },
     {
       "titre": "Entretien avec Stanley Gorsse, chef de village pétri de bienveillance et de générosité",
       "date": "2023-08-06",
+      "noms": [
+        "Entretien de Jean-Philippe Déranlot",
+        "Stanley Gorsse",
+        "Club Med",
+        "Club Méditerranée",
+        "Gerry Mulligan"
+      ],
       "audio": "https://stats.podcloud.fr/sound-memory-club-med/entretien-avec-stanley-gorsse-chef-de-village-petri-de-bienveillance-et-de-generosite/enclosure.82abd0760e97646aa09ad93fbde0e30f037c6b86b88c49453520a801b6b2bf53.mp3?p=f",
       "duree": 4178
     },
     {
       "titre": "Entretien avec Maurice ILLOUZ, ex-directeur animation Club Med",
       "date": "2023-03-15",
+      "noms": [
+        "Entretien de Jean-Philippe Déranlot",
+        "Maurice Illouz",
+        "Maurice Benzaquen",
+        "Club Med",
+        "Serge Lama",
+        "Jacques Debronckart"
+      ],
       "audio": "https://stats.podcloud.fr/sound-memory-club-med/entretien-avec-maurice-illouz-ex-directeur-animation-club-med/enclosure.eea73c9cfbec9c123d89d24c93a3c552ea9072ea554dc000cde03bd46fe28a9f.mp3?p=f",
       "duree": 3476
     }
   ],
   "derniere_activite": "2023-11-18",
-  "frequence_jours": 144
+  "frequence_jours": 144,
+  "passages": [
+    {
+      "t": "Entretien avec Gérard Guérand, ex chef des sports et chef de village",
+      "d": "2023-11-18",
+      "n": [
+        "Gérard Guérand",
+        "Jean-Philippe Déranlot",
+        "Club Med"
+      ]
+    },
+    {
+      "t": "Entretien avec Stanley Gorsse, chef de village pétri de bienveillance et de générosité",
+      "d": "2023-08-06",
+      "n": [
+        "Stanley Gorsse",
+        "Entretien de Jean-Philippe Déranlot",
+        "Club Med",
+        "Club Méditerranée",
+        "Gerry Mulligan"
+      ]
+    },
+    {
+      "t": "Entretien avec Maurice ILLOUZ, ex-directeur animation Club Med",
+      "d": "2023-03-15",
+      "n": [
+        "Club Med",
+        "Entretien de Jean-Philippe Déranlot",
+        "Maurice Illouz",
+        "Maurice Benzaquen",
+        "Serge Lama",
+        "Jacques Debronckart"
+      ]
+    }
+  ]
 }

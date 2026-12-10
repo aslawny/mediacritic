@@ -27,11 +27,16 @@
     "international"
   ],
   "addedAt": "2026-05-23",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "episodes_recents": [
     {
       "titre": "Nouvel épisode du 19/08 17:24",
       "date": "2024-08-19",
+      "noms": [
+        "Empire Grec",
+        "Empire Romain",
+        "Empire Byzantin"
+      ],
       "audio": "https://audio.ausha.co/gdPG3uNrj4RP.mp3?t=1724081135",
       "duree": 1045
     },
@@ -56,10 +61,31 @@
     {
       "titre": "chapitre 1 CEJM: Agents économiques en relation avec l'entreprise",
       "date": "2024-01-23",
+      "noms": [
+        "Etat Hébergé"
+      ],
       "audio": "https://audio.ausha.co/gdPG3u0nnnM3.mp3?t=1706034861",
       "duree": 500
     }
   ],
   "derniere_activite": "2024-08-19",
-  "frequence_jours": 5
+  "frequence_jours": 5,
+  "passages": [
+    {
+      "t": "Nouvel épisode du 19/08 17:24",
+      "d": "2024-08-19",
+      "n": [
+        "Empire Grec",
+        "Empire Romain",
+        "Empire Byzantin"
+      ]
+    },
+    {
+      "t": "chapitre 1 CEJM: Agents économiques en relation avec l'entreprise",
+      "d": "2024-01-23",
+      "n": [
+        "Etat Hébergé"
+      ]
+    }
+  ]
 }

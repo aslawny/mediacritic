@@ -25,39 +25,416 @@
     "culture"
   ],
   "addedAt": "2026-08-26",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "episodes_recents": [
     {
       "titre": "Experto en Hoteles: Ingo Brieke, Banyan Tree Cabo Marqués",
       "date": "2025-12-02",
+      "noms": [
+        "Marcos Toscani",
+        "Ingo Brieke",
+        "General Manager de Banyan Tree",
+        "Cabo Marqués"
+      ],
       "audio": "https://anchor.fm/s/2555b700/podcast/play/112020632/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-11-2%2F67e89a0f-0314-babd-6830-256c2114faab.mp3",
       "duree": 792
     },
     {
       "titre": "Belmond en México y la reapertura de Maroma, a Belmond Hotel",
       "date": "2023-11-13",
+      "noms": [
+        "Belmond Hotel",
+        "Marcos Toscani",
+        "Federico Echaiz",
+        "Area Manager",
+        "Sylvia Smith",
+        "Area Director Sales",
+        "Belmond Mexico y Daniel Camacho",
+        "Chef Ejecutivo de Maroma"
+      ],
       "audio": "https://anchor.fm/s/2555b700/podcast/play/78589613/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2023-10-13%2F355430921-44100-2-6acb19ae8d78e.mp3",
       "duree": 1884
     },
     {
       "titre": "Nizuc Resort & Spa, Meliá Hotels International y Casa de Sierra Nevada, a Belmond Hotel",
       "date": "2023-06-30",
+      "noms": [
+        "Marcos Toscani",
+        "Nizuc Resort",
+        "Alfonso Martinez",
+        "General Manager",
+        "Santiago Garcia Solimei",
+        "Global Head",
+        "Social Media",
+        "Hotels International"
+      ],
       "audio": "https://anchor.fm/s/2555b700/podcast/play/72804879/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2023-5-30%2F337420643-44100-2-44b5d1ec3ee05.mp3",
       "duree": 2661
     },
     {
       "titre": "Sofitel Mexico City, The Salamander Washington DC & Waldorf Astoria Cancún",
       "date": "2023-06-01",
+      "noms": [
+        "Imperial Suite de Sofitel Mexico",
+        "City Reforma",
+        "Marcos Toscani",
+        "Salamander Hotels",
+        "Managing Director de The Salamander",
+        "George Stanfield",
+        "Managing Director de Waldorf Astoria"
+      ],
       "audio": "https://anchor.fm/s/2555b700/podcast/play/71408778/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2023-5-1%2F332798624-44100-2-8ee92172c6ea4.mp3",
       "duree": 2564
     },
     {
       "titre": "Mandarin Oriental Ritz, Madrid; Gran Meliá Iguazú y Live Aqua San Miguel",
       "date": "2022-05-05",
+      "noms": [
+        "Marcos Toscani",
+        "Greg Liddell",
+        "Vicepresidente de Area",
+        "Mandarin Oriental y General Manager",
+        "Mandarin Oriental Ritz",
+        "Ana Goti",
+        "General Manager de Gran",
+        "Alfonso Martinez"
+      ],
       "audio": "https://anchor.fm/s/2555b700/podcast/play/51569378/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2022-4-5%2F263727933-44100-2-e500c31fd178a.mp3",
       "duree": 2630
     }
   ],
   "derniere_activite": "2025-12-02",
-  "frequence_jours": 52
+  "frequence_jours": 52,
+  "passages": [
+    {
+      "t": "Experto en Hoteles: Ingo Brieke, Banyan Tree Cabo Marqués",
+      "d": "2025-12-02",
+      "n": [
+        "Ingo Brieke",
+        "Banyan Tree Cabo Marqués",
+        "Marcos Toscani",
+        "General Manager de Banyan Tree",
+        "Cabo Marqués"
+      ]
+    },
+    {
+      "t": "Belmond en México y la reapertura de Maroma, a Belmond Hotel",
+      "d": "2023-11-13",
+      "n": [
+        "Belmond Hotel",
+        "Marcos Toscani",
+        "Federico Echaiz",
+        "Area Manager",
+        "Sylvia Smith"
+      ]
+    },
+    {
+      "t": "Nizuc Resort & Spa, Meliá Hotels International y Casa de Sierra Nevada, a Belmond Hotel",
+      "d": "2023-06-30",
+      "n": [
+        "Nizuc Resort",
+        "Hotels International y Casa de Sierra",
+        "Belmond Hotel",
+        "Marcos Toscani",
+        "Alfonso Martinez"
+      ]
+    },
+    {
+      "t": "Sofitel Mexico City, The Salamander Washington DC & Waldorf Astoria Cancún",
+      "d": "2023-06-01",
+      "n": [
+        "Sofitel Mexico City",
+        "Salamander Washington",
+        "Waldorf Astoria",
+        "Imperial Suite de Sofitel Mexico",
+        "City Reforma"
+      ]
+    },
+    {
+      "t": "Mandarin Oriental Ritz, Madrid; Gran Meliá Iguazú y Live Aqua San Miguel",
+      "d": "2022-05-05",
+      "n": [
+        "Mandarin Oriental Ritz",
+        "Aqua San Miguel",
+        "Marcos Toscani",
+        "Greg Liddell",
+        "Vicepresidente de Area"
+      ]
+    },
+    {
+      "t": "Belmond en Sudamérica, Careyes & Chileno Bay",
+      "d": "2021-06-25",
+      "n": [
+        "Chileno Bay",
+        "Laurent Carraset",
+        "Filippo Brignone",
+        "Yvan Mucharraz",
+        "Chef Ejecutivo de Chileno Bay"
+      ]
+    },
+    {
+      "t": "Six Senses Resorts & Spas, Copacabana Palace, a Belmond Hotel y Pizá Golf",
+      "d": "2021-06-04",
+      "n": [
+        "Six Senses Resorts",
+        "Copacabana Palace",
+        "Belmond Hotel",
+        "Sebastien Styger",
+        "Director de Ventas y Marketing"
+      ]
+    },
+    {
+      "t": "Chileno Bay Auberge, Ritz-Carlton Aruba, Turks & Caicos y St. Regis Bermuda & IHG en América Latina",
+      "d": "2021-04-12",
+      "n": [
+        "Chileno Bay Auberge",
+        "Ritz-Carlton Aruba",
+        "Caicos y St",
+        "Regis Bermuda",
+        "América Latina"
+      ]
+    },
+    {
+      "t": "Waldorf Astoria Los Cabos Pedregal, Meliá Hotels International y Marugal",
+      "d": "2021-03-12",
+      "n": [
+        "Waldorf Astoria Los Cabos",
+        "Hotels International y Marugal",
+        "Fernando Flores",
+        "General Manager de Waldorf Astoria",
+        "Los Cabos Pedregal"
+      ]
+    },
+    {
+      "t": "Four Seasons Madrid, Taj Hotels y Small Luxury Hotels",
+      "d": "2021-02-03",
+      "n": [
+        "Four Seasons Madrid",
+        "Taj Hotels y Small Luxury",
+        "Adrian Messerli",
+        "Vicepresidente Regional y General Manager",
+        "Melinda Anderson-de Regil"
+      ]
+    },
+    {
+      "t": "Four Seasons Tamarindo, Maison Albar Hotels Le Monumental Palace & Borgo San Felice",
+      "d": "2020-12-04",
+      "n": [
+        "Four Seasons Tamarindo",
+        "Maison Albar Hotels Le",
+        "Monumental Palace",
+        "Borgo San Felice",
+        "Félix Murillo"
+      ]
+    },
+    {
+      "t": "Royal Mansour Marrakech, W Punta de Mita & Turismo Incluyente",
+      "d": "2020-11-27",
+      "n": [
+        "Royal Mansour Marrakech",
+        "Punta de Mita",
+        "Turismo Incluyente",
+        "Thierry Torrents",
+        "Director de Ventas y Marketing"
+      ]
+    },
+    {
+      "t": "Aman, Grupo Habita y Grand Hyatt Bogotá",
+      "d": "2020-11-20",
+      "n": [
+        "Grupo Habita y Grand Hyatt",
+        "Karime Buraye",
+        "Directora de Ventas",
+        "Estados Unidos y América Latina",
+        "Carlos Couturier"
+      ]
+    },
+    {
+      "t": "Four Seasons Punta Mita, One&Only Resorts y Hotel Unique São Paulo",
+      "d": "2020-11-13",
+      "n": [
+        "Four Seasons Punta Mita",
+        "Only Resorts y Hotel Unique",
+        "Annie Monnier",
+        "Resort Manager",
+        "Riviera Nayarit"
+      ]
+    },
+    {
+      "t": "Kempinski Hotels en Las Américas, Hilton en América Latina & W Bogotá",
+      "d": "2020-11-06",
+      "n": [
+        "Kempinski Hotels",
+        "Las Américas",
+        "América Latina",
+        "Xavier Destribats",
+        "Chief Operating Officer"
+      ]
+    },
+    {
+      "t": "The Haciendas, The Luxury Collection, Aranwa Cusco Boutique Hotel y Hotel Arpoador",
+      "d": "2020-10-16",
+      "n": [
+        "Luxury Collection",
+        "Aranwa Cusco Boutique Hotel",
+        "Hotel Arpoador",
+        "Enrique Solari",
+        "General Manager de The Haciendas"
+      ]
+    },
+    {
+      "t": "Rosewood San Miguel de Allende, EOLO Patagonia's Spirit y The St. Regis Punta Mita",
+      "d": "2020-10-09",
+      "n": [
+        "Rosewood San Miguel de Allende",
+        "Patagonia's Spirit y The St",
+        "Regis Punta Mita",
+        "General Manager de Rosewood San",
+        "Miguel de Allende"
+      ]
+    },
+    {
+      "t": "Belmond Cap Juluca, Banyan Tree Cabo Marqués y Secretos de Colombia",
+      "d": "2020-10-02",
+      "n": [
+        "Belmond Cap Juluca",
+        "Banyan Tree Cabo Marqués",
+        "Secretos de Colombia",
+        "Tiago Moraes Sarmento",
+        "General Manager de Belmond Cap"
+      ]
+    },
+    {
+      "t": "One&Only Mandarina, Anantara & Minor Hotels y Hyatt Centric Las Condes Santiago",
+      "d": "2020-09-25",
+      "n": [
+        "Only Mandarina",
+        "Minor Hotels y Hyatt Centric",
+        "Las Condes Santiago",
+        "Serge Ditesheim",
+        "General Manager de One"
+      ]
+    },
+    {
+      "t": "The Mark Hotel NY, Cayuga Collection & Montage Los Cabos",
+      "d": "2020-09-18",
+      "n": [
+        "Mark Hotel",
+        "Cayuga Collection",
+        "Montage Los Cabos",
+        "Manuel Martinez",
+        "General Manager de The Mark"
+      ]
+    },
+    {
+      "t": "Dorchester Collection, The St. Regis Mexico City y Preferred Hotels",
+      "d": "2020-09-11",
+      "n": [
+        "Dorchester Collection",
+        "Regis Mexico City y Preferred",
+        "Gloria Mendez",
+        "Directora de Ventas",
+        "América Latina"
+      ]
+    },
+    {
+      "t": "Oetker Collection, Nima Local House Hotel & Visit México",
+      "d": "2020-09-04",
+      "n": [
+        "Oetker Collection",
+        "Nima Local House Hotel",
+        "Visit México",
+        "Director General de Visit México",
+        "Ernesto Draque"
+      ]
+    },
+    {
+      "t": "Vik Retreats, Belmond Maroma y Rocco Forte Hotels",
+      "d": "2020-08-28",
+      "n": [
+        "Vik Retreats",
+        "Belmond Maroma y Rocco Forte",
+        "Federico Echaiz",
+        "General Manager de Belmond Maroma",
+        "Riviera Maya"
+      ]
+    },
+    {
+      "t": "Awasi Experience, Acqualina Resort & Residences y Sofitel Mexico City Reforma",
+      "d": "2020-08-21",
+      "n": [
+        "Awasi Experience",
+        "Acqualina Resort",
+        "Residences y Sofitel Mexico City",
+        "Director General de Awasi Experience",
+        "Chile y Argentina"
+      ]
+    },
+    {
+      "t": "Baha Mar, Grace Cafayate y Andaz Mayakoba",
+      "d": "2020-08-14",
+      "n": [
+        "Baha Mar",
+        "Grace Cafayate y Andaz Mayakoba",
+        "Karin Salinas",
+        "Alejandro Gallegos",
+        "General Manager de Grace Cafayate"
+      ]
+    },
+    {
+      "t": "Tambo del Inka, a Luxury Collection, Belmond Casa de Sierra Nevada y Casa San Agustín",
+      "d": "2020-08-07",
+      "n": [
+        "Luxury Collection",
+        "Belmond Casa de Sierra Nevada",
+        "Casa San",
+        "Bruno Giordano",
+        "General Manager de Tambo"
+      ]
+    },
+    {
+      "t": "Regent Porto Montenegro, Palacio Duhau Park Hyatt Buenos Aires y Zadún, a Ritz-Carlton Reserve",
+      "d": "2020-07-31",
+      "n": [
+        "Regent Porto Montenegro",
+        "Palacio Duhau Park Hyatt",
+        "Buenos Aires",
+        "Ritz-Carlton Reserve",
+        "Ivan Rudolf Gajic"
+      ]
+    },
+    {
+      "t": "Descalzo en Maldivas, Belmond La Residencia y Viceroy Riviera Maya",
+      "d": "2020-07-24",
+      "n": [
+        "Belmond La Residencia y Viceroy",
+        "Riviera Maya",
+        "Ulisses Marreiros",
+        "General Manager de Belmond La",
+        "Pedro Lara"
+      ]
+    },
+    {
+      "t": "Cala de Mar, Pilar Sordo y Rosewood Mayakoba",
+      "d": "2020-07-17",
+      "n": [
+        "Cala de Mar",
+        "Pilar Sordo y Rosewood Mayakoba",
+        "Pilar Sordo",
+        "Juan Pablo Loza",
+        "Director de Operaciones Culinarias"
+      ]
+    },
+    {
+      "t": "Four Seasons Buenos Aires , Cirque du Soleil JOYÀ y Hyatt Centric Lima",
+      "d": "2020-07-09",
+      "n": [
+        "Four Seasons Buenos Aires",
+        "Cirque du Soleil",
+        "Hyatt Centric Lima",
+        "Juan Gaffuri",
+        "Chef Ejecutivo de Four Seasons"
+      ]
+    }
+  ]
 }

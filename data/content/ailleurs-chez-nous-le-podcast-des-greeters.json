@@ -25,17 +25,27 @@
     "culture"
   ],
   "addedAt": "2026-09-20",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "episodes_recents": [
     {
       "titre": "Ailleurs chez nous, le podcast des Greeters à Nancy",
       "date": "2023-01-09",
+      "noms": [
+        "Louis Majorelle",
+        "Marie Marvingt",
+        "Art Nouveau",
+        "Visiter Nancy"
+      ],
       "audio": "https://anchor.fm/s/81976338/podcast/play/63115479/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-0-5%2F6bb3d11b-1944-a215-974e-6818d9095d47.mp3",
       "duree": 700
     },
     {
       "titre": "Ailleurs chez nous, le podcast des Greeters à Saint Gervais Mont Blanc",
       "date": "2022-11-15",
+      "noms": [
+        "Saint Gervais",
+        "Mont Blanc"
+      ],
       "audio": "https://anchor.fm/s/81976338/podcast/play/60659189/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-10-15%2F297113877-44100-2-a6b947fe60249.m4a",
       "duree": 1102
     },
@@ -48,10 +58,45 @@
     {
       "titre": "Ailleurs chez nous, le podcast des greeters à Marseille",
       "date": "2022-02-07",
+      "noms": [
+        "Didier Raoult",
+        "Zinédine Zidane",
+        "Connaissez-vous Samatan"
+      ],
       "audio": "https://anchor.fm/s/81976338/podcast/play/47117619/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-1-3%2F245933461-44100-2-5342b9c303aac.m4a",
       "duree": 1018
     }
   ],
   "derniere_activite": "2023-01-09",
-  "frequence_jours": 55
+  "frequence_jours": 55,
+  "passages": [
+    {
+      "t": "Ailleurs chez nous, le podcast des Greeters à Nancy",
+      "d": "2023-01-09",
+      "n": [
+        "Louis Majorelle",
+        "Marie Marvingt",
+        "Art Nouveau",
+        "Visiter Nancy"
+      ]
+    },
+    {
+      "t": "Ailleurs chez nous, le podcast des Greeters à Saint Gervais Mont Blanc",
+      "d": "2022-11-15",
+      "n": [
+        "Saint Gervais Mont Blanc",
+        "Saint Gervais",
+        "Mont Blanc"
+      ]
+    },
+    {
+      "t": "Ailleurs chez nous, le podcast des greeters à Marseille",
+      "d": "2022-02-07",
+      "n": [
+        "Didier Raoult",
+        "Zinédine Zidane",
+        "Connaissez-vous Samatan"
+      ]
+    }
+  ]
 }

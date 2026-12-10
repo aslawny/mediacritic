@@ -25,39 +25,331 @@
     "business"
   ],
   "addedAt": "2026-09-20",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "episodes_recents": [
+    {
+      "titre": "De la faillite frôlée à 12 000 € de MRR sans démarcher personne",
+      "date": "2026-12-08",
+      "noms": [
+        "Jonathan Nabais"
+      ],
+      "audio": "https://audio.ausha.co/ld1Y0f1qkGR7.mp3?t=1796759547",
+      "duree": 50
+    },
+    {
+      "titre": "Plus de 100 clients sans démarcher personne",
+      "date": "2026-12-07",
+      "noms": [
+        "Jonathan Nabais"
+      ],
+      "audio": "https://audio.ausha.co/1nLARsXaqKOa.mp3?t=1796666599",
+      "duree": 615
+    },
+    {
+      "titre": "Son IA devine 91 % des votes des députés",
+      "date": "2026-12-01",
+      "noms": [
+        "Founder Trace",
+        "Anselme Boussuge"
+      ],
+      "audio": "https://audio.ausha.co/wAnL2iggxDm1.mp3?t=1796151176",
+      "duree": 715
+    },
     {
       "titre": "Comment une app Shopify codée avec Claude a généré 2,5 M€ de ventes",
       "date": "2026-11-16",
+      "noms": [
+        "Founder Trace",
+        "Bastien Riccio",
+        "Shopify App Store",
+        "Retrouver Bastien",
+        "Retrouver Lucas"
+      ],
       "audio": "https://audio.ausha.co/jMVw7f1J32Xm.mp3?t=1794855869",
       "duree": 1453
     },
     {
       "titre": "9 ans chez LinkedIn, elle lance le Groupon de la pub Meta",
       "date": "2026-11-09",
+      "noms": [
+        "Founder Trace",
+        "Charlène Lin",
+        "Retrouver Charlène",
+        "Retrouver Lucas"
+      ],
       "audio": "https://audio.ausha.co/Y56jks1aa9VW.mp3?t=1794248027",
       "duree": 953
-    },
-    {
-      "titre": "Comment ils trouvent leurs clients B2B à 3, sans lever de fonds",
-      "date": "2026-11-03",
-      "audio": "https://audio.ausha.co/ZMznmfpxr3xj.mp3?t=1793729610",
-      "duree": 1680
-    },
-    {
-      "titre": "On t'a menti sur les SaaS lancés en un mois",
-      "date": "2026-10-26",
-      "audio": "https://audio.ausha.co/Rz75JfOEjdN7.mp3?t=1793050515",
-      "duree": 1136
-    },
-    {
-      "titre": "Son 1er client à 1500 € trouvé grâce à un podcast",
-      "date": "2026-10-19",
-      "audio": "https://audio.ausha.co/NAvVaiGMRGWd.mp3?t=1792432326",
-      "duree": 1674
     }
   ],
-  "derniere_activite": "2026-11-16",
-  "frequence_jours": 7
+  "derniere_activite": "2026-12-08",
+  "frequence_jours": 7,
+  "passages": [
+    {
+      "t": "De la faillite frôlée à 12 000 € de MRR sans démarcher personne",
+      "d": "2026-12-08",
+      "n": [
+        "Jonathan Nabais"
+      ]
+    },
+    {
+      "t": "Plus de 100 clients sans démarcher personne",
+      "d": "2026-12-07",
+      "n": [
+        "Jonathan Nabais"
+      ]
+    },
+    {
+      "t": "Son IA devine 91 % des votes des députés",
+      "d": "2026-12-01",
+      "n": [
+        "Anselme Boussuge"
+      ]
+    },
+    {
+      "t": "Comment une app Shopify codée avec Claude a généré 2,5 M€ de ventes",
+      "d": "2026-11-16",
+      "n": [
+        "Bastien Riccio",
+        "Shopify App Store",
+        "Retrouver Bastien",
+        "Retrouver Lucas"
+      ]
+    },
+    {
+      "t": "9 ans chez LinkedIn, elle lance le Groupon de la pub Meta",
+      "d": "2026-11-09",
+      "n": [
+        "Charlène Lin",
+        "Retrouver Charlène",
+        "Retrouver Lucas"
+      ]
+    },
+    {
+      "t": "Comment ils trouvent leurs clients B2B à 3, sans lever de fonds",
+      "d": "2026-11-03",
+      "n": [
+        "Mathis Léonard",
+        "Selon Mathis",
+        "Tester Airscale",
+        "Retrouver Mathis",
+        "Retrouver Lucas"
+      ]
+    },
+    {
+      "t": "On t'a menti sur les SaaS lancés en un mois",
+      "d": "2026-10-26",
+      "n": [
+        "Lucien Arbieu",
+        "Retrouver Lucien",
+        "Retrouver Lucas"
+      ]
+    },
+    {
+      "t": "Son 1er client à 1500 € trouvé grâce à un podcast",
+      "d": "2026-10-19",
+      "n": [
+        "Caroline Rousset",
+        "Gorilyft House",
+        "Retrouver Caroline",
+        "Retrouver Lucas",
+        "Virgile Rietsch"
+      ]
+    },
+    {
+      "t": "À 24 ans, il a lancé un SaaS SEO IA… et a tout quitté",
+      "d": "2026-10-12",
+      "n": [
+        "Retrouver Thibault",
+        "Insta Thibault",
+        "Retrouver Lucas",
+        "Virgile Rietsch"
+      ]
+    },
+    {
+      "t": "Il vend l'IA dans la vraie vie : 20 clients payants avec un agent",
+      "d": "2026-10-05",
+      "n": [
+        "Julien Talbot",
+        "Retrouver Julien",
+        "Retrouver Lucas"
+      ]
+    },
+    {
+      "t": "Il gère toute sa logistique depuis la Chine, sans agent chinois",
+      "d": "2026-09-28",
+      "n": [
+        "Voltship Logistics",
+        "Retrouver Corentin",
+        "Retrouver Lucas"
+      ]
+    },
+    {
+      "t": "Il mobilise des centaines d’affiliés et fait +500 000 € de CA",
+      "d": "2026-09-21",
+      "n": [
+        "Franck des Wizards"
+      ]
+    },
+    {
+      "t": "Il a dépensé 20 000$ sur un GPS vélo. Ça lui a ouvert un poste de chercheur.",
+      "d": "2026-09-14",
+      "n": [
+        "Julien Sebire",
+        "Founder Tr"
+      ]
+    },
+    {
+      "t": "Tout le monde fait de l'inbound. Lui fait ça à l'ancienne.",
+      "d": "2026-09-07",
+      "n": [
+        "Issa Hadjidj"
+      ]
+    },
+    {
+      "t": "Comment il génère 14 000$ par mois avec une app Shopify",
+      "d": "2026-08-24",
+      "n": [
+        "Nano Banana",
+        "Shopify App Store",
+        "Présentation de Thibault"
+      ]
+    },
+    {
+      "t": "Comment il reste 5 fois moins cher que ses concurrents sans perdre d'argent",
+      "d": "2026-08-17",
+      "n": [
+        "Présentation de Makelead"
+      ]
+    },
+    {
+      "t": "Groupilot : de l'infoproduit à un SaaS à 99 €/mois",
+      "d": "2026-06-15",
+      "n": [
+        "Valentin Cordier"
+      ]
+    },
+    {
+      "t": "Comment vendre le GEO aux Agences",
+      "d": "2026-06-01",
+      "n": [
+        "Alexandre Rastello",
+        "Stack Next"
+      ]
+    },
+    {
+      "t": "Comment lancer un OS pour Agences (CRM, devis, facturation) en 2026",
+      "d": "2026-05-25",
+      "n": [
+        "Raphaël Ghikh",
+        "Stack React"
+      ]
+    },
+    {
+      "t": "Comment monétiser un Discord en 2026 (140 € de MRR, 0 € de pub, étude de cas)",
+      "d": "2026-05-18",
+      "n": [
+        "Youcef Belludini",
+        "Claude Code",
+        "L'inspiration League",
+        "Deep Work",
+        "L'offre Whop"
+      ]
+    },
+    {
+      "t": "Mon Miroir : une IA lancée en 1,5 mois sans coder une ligne",
+      "d": "2026-05-11",
+      "n": [
+        "Essayer Mon Miroir"
+      ]
+    },
+    {
+      "t": "Comment automatiser sa prospection LinkedIn avec l'IA (cas réel avec MimikFlow)",
+      "d": "2026-05-04",
+      "n": [
+        "Mo Alani"
+      ]
+    },
+    {
+      "t": "Comment valider un SaaS en un week-end grâce à un festival niche",
+      "d": "2026-04-27",
+      "n": [
+        "Météo France",
+        "Storm Predict"
+      ]
+    },
+    {
+      "t": "Comment gagner de l'argent sur LinkedIn en 2026 ?",
+      "d": "2026-04-20",
+      "n": [
+        "Alexis Jarre"
+      ]
+    },
+    {
+      "t": "3 méthodes pour trouver une idée de business en 2026",
+      "d": "2026-04-16",
+      "n": [
+        "Prz Art"
+      ]
+    },
+    {
+      "t": "Elle a brainstormé Gorilyft avec Claude dans un avion. Une semaine après, elle lançait.",
+      "d": "2026-04-06",
+      "n": [
+        "Caroline Rousset"
+      ]
+    },
+    {
+      "t": "700€ en 1 mois sur un marché que personne n'ose toucher",
+      "d": "2026-03-30",
+      "n": [
+        "Andréa Courtois"
+      ]
+    },
+    {
+      "t": "Il a 23 ans, 125 utilisateurs et 0€ de pub. Son SaaS commence à marcher",
+      "d": "2026-03-23",
+      "n": [
+        "Smart Rules"
+      ]
+    },
+    {
+      "t": "Il est nul en vente, mais fait 65% de closing ? Il nous révèle tout.",
+      "d": "2026-03-16",
+      "n": [
+        "Rayane Zebentout",
+        "Infinity Views",
+        "Come Up"
+      ]
+    },
+    {
+      "t": "16 000 $ en 3 mois avec une galerie d'art judaïque générée par IA : Ruben, fondateur de PRZ Art",
+      "d": "2026-03-09",
+      "n": [
+        "Eden Gallery"
+      ]
+    },
+    {
+      "t": "Il génère 200 000€ avec son app e-commerce bootstrappée (sans pub)",
+      "d": "2026-03-02",
+      "n": [
+        "Importance de Connaître Son",
+        "Modèle Économique"
+      ]
+    },
+    {
+      "t": "Callroom : une « salle de sport » pour entraîner les commerciaux",
+      "d": "2026-02-23",
+      "n": [
+        "Newsletter Founder Trace"
+      ]
+    },
+    {
+      "t": "izyLocal : 248 000 abonnés et un SaaS lancé en une semaine, 0 € de pub",
+      "d": "2026-02-16",
+      "n": [
+        "Quentin Saboureau",
+        "Google Maps"
+      ]
+    }
+  ]
 }

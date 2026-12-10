@@ -24,7 +24,7 @@
     "culture"
   ],
   "addedAt": "2026-06-27",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "avis_publics": {
     "epuise": true,
     "releve": "2026-12-05",
@@ -46,5 +46,165 @@
       "apple:mc/mosthelpful",
       "apple:mc/mostrecent"
     ]
-  }
+  },
+  "episodes_recents": [
+    {
+      "titre": "\"La Lettre à Elise\" de Ludwig van Beethoven",
+      "date": "2024-08-24",
+      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/f79e684d-a655-434f-8007-88ac8b137a4e/5ad2ffef-c531-42a0-baf6-a2b84f650a18/23765-26.06.2023-ITEMA_23418430-2023F49982E0003-21.mp3",
+      "duree": 843
+    },
+    {
+      "titre": "\"Une petite musique de nuit\" de Wolfgang Amadeus Mozart",
+      "date": "2024-08-17",
+      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/f79e684d-a655-434f-8007-88ac8b137a4e/32085f47-6404-477f-84f9-492c5a7be571/23765-26.06.2023-ITEMA_23418430-2023F49982E0002-21.mp3",
+      "duree": 701
+    },
+    {
+      "titre": "\"Le Boléro\" de Maurice Ravel",
+      "date": "2024-08-10",
+      "noms": [
+        "Boléro de Ravel"
+      ],
+      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/f79e684d-a655-434f-8007-88ac8b137a4e/c4044ca4-1694-4281-94da-135f48975c64/23765-26.06.2023-ITEMA_23418430-2023F49982E0011-21.mp3",
+      "duree": 715
+    },
+    {
+      "titre": "\"La Première Gymnopédie\" de Satie",
+      "date": "2024-08-03",
+      "noms": [
+        "Erik Satie",
+        "Première Gymnopédie"
+      ],
+      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/f79e684d-a655-434f-8007-88ac8b137a4e/6d68b355-5ae2-467d-b6d1-09acbc4f1f91/23765-26.06.2023-ITEMA_23418430-2023F49982E0009-21.mp3",
+      "duree": 733
+    },
+    {
+      "titre": "\"Le Cygne\" de Camille Saint-Saëns",
+      "date": "2024-07-27",
+      "noms": [
+        "Camille Saint-Saëns",
+        "Mardi Gras"
+      ],
+      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/f79e684d-a655-434f-8007-88ac8b137a4e/64e0d2c9-d877-4b8a-8dc8-e442ebfae771/23765-26.06.2023-ITEMA_23418430-2023F49982E0008-21.mp3",
+      "duree": 790
+    }
+  ],
+  "passages": [
+    {
+      "t": "\"La Lettre à Elise\" de Ludwig van Beethoven",
+      "d": "2024-08-24",
+      "n": [
+        "Ludwig van Beethoven"
+      ]
+    },
+    {
+      "t": "\"Une petite musique de nuit\" de Wolfgang Amadeus Mozart",
+      "d": "2024-08-17",
+      "n": [
+        "Wolfgang Amadeus Mozart"
+      ]
+    },
+    {
+      "t": "\"Le Boléro\" de Maurice Ravel",
+      "d": "2024-08-10",
+      "n": [
+        "Maurice Ravel",
+        "Boléro de Ravel"
+      ]
+    },
+    {
+      "t": "\"La Première Gymnopédie\" de Satie",
+      "d": "2024-08-03",
+      "n": [
+        "Première Gymnopédie",
+        "Erik Satie"
+      ]
+    },
+    {
+      "t": "\"Le Cygne\" de Camille Saint-Saëns",
+      "d": "2024-07-27",
+      "n": [
+        "Camille Saint-Saëns",
+        "Mardi Gras"
+      ]
+    },
+    {
+      "t": "\"La Habanera de Carmen\" de Georges Bizet",
+      "d": "2024-07-20",
+      "n": [
+        "Habanera de Carmen",
+        "Georges Bizet"
+      ]
+    },
+    {
+      "t": "\"La Berceuse\" de Johannes Brahms",
+      "d": "2024-07-06",
+      "n": [
+        "Johannes Brahms"
+      ]
+    },
+    {
+      "t": "\"Le Boléro\" de Maurice Ravel",
+      "d": "2023-06-26",
+      "n": [
+        "Maurice Ravel",
+        "Boléro de Ravel"
+      ]
+    },
+    {
+      "t": "\"La Première Gymnopédie\" de Satie",
+      "d": "2023-06-14",
+      "n": [
+        "Première Gymnopédie",
+        "Erik Satie"
+      ]
+    },
+    {
+      "t": "\"Le Cygne\" de Camille Saint-Saëns",
+      "d": "2023-06-14",
+      "n": [
+        "Camille Saint-Saëns",
+        "Mardi Gras"
+      ]
+    },
+    {
+      "t": "\"La Habanera de Carmen\" de Georges Bizet",
+      "d": "2023-06-14",
+      "n": [
+        "Habanera de Carmen",
+        "Georges Bizet"
+      ]
+    },
+    {
+      "t": "\"La Berceuse\" de Johannes Brahms",
+      "d": "2023-06-14",
+      "n": [
+        "Johannes Brahms"
+      ]
+    },
+    {
+      "t": "\"La Lettre à Elise\" de Ludwig van Beethoven",
+      "d": "2023-06-14",
+      "n": [
+        "Ludwig van Beethoven"
+      ]
+    },
+    {
+      "t": "\"Une petite musique de nuit\" de Wolfgang Amadeus Mozart",
+      "d": "2023-06-14",
+      "n": [
+        "Wolfgang Amadeus Mozart"
+      ]
+    },
+    {
+      "t": "\"Le Prélude en ut majeur\" de Jean-Sébastien Bach",
+      "d": "2023-06-14",
+      "n": [
+        "Jean-Sébastien Bach"
+      ]
+    }
+  ],
+  "derniere_activite": "2024-08-24",
+  "frequence_jours": 7
 }

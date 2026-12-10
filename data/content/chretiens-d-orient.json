@@ -25,7 +25,7 @@
     "spiritualite"
   ],
   "addedAt": "2026-09-14",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "avis_publics": {
     "epuise": true,
     "releve": "2026-12-01",
@@ -47,5 +47,135 @@
       "apple:mc/mosthelpful",
       "apple:mc/mostrecent"
     ]
-  }
+  },
+  "episodes_recents": [
+    {
+      "titre": "L'Orient dessiné, avec Jacques Ferrandez",
+      "date": "2026-11-29",
+      "noms": [
+        "Ulysse Manhes",
+        "Jacques Ferrandez",
+        "Corinne Amar",
+        "François Caunac",
+        "Jacques Ferrandez Auteur"
+      ],
+      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/b443e1a7-458a-11e5-9fe0-005056a87c89/ba1a6681-b7e6-4b55-a21d-67d8033682f4/27062-29.11.2026-ITEMA_24772076-2026C21363E0023-ITE_00163288_RSCE-25-cb61d1f98f47bf9a456a788626dd8c4c.m4a",
+      "duree": 1380
+    },
+    {
+      "titre": "Cap sur l'Asie centrale, avec Sébastien de Courtois",
+      "date": "2026-11-15",
+      "noms": [
+        "Ulysse Manhes",
+        "Sébastien de Courtois",
+        "Corinne Amar",
+        "François Caunac",
+        "Sébastien de Courtois Journaliste"
+      ],
+      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/b443e1a7-458a-11e5-9fe0-005056a87c89/bec57c5e-9124-4ed4-8645-4215262836c4/27062-15.11.2026-ITEMA_24753116-2026C21363E0022-ITE_00163001_RSCE-25-3dca62ebcec2ffe1f422d593467ed4b8.m4a",
+      "duree": 1388
+    },
+    {
+      "titre": "L'Œuvre d'Orient face au défi de la paix avec Mgr Hugues de Woillemont",
+      "date": "2026-11-01",
+      "noms": [
+        "Ulysse Manhes",
+        "Mgr Hugues de Woillemont",
+        "Corinne Amar",
+        "François Caunac",
+        "Hugues de Woillemont Porte-parole"
+      ],
+      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/b443e1a7-458a-11e5-9fe0-005056a87c89/edfc739f-a4a0-451d-8525-a072a5481c15/27062-01.11.2026-ITEMA_24734438-2026C21363E0021-ITE_00162901_RSCE-25-1e5175dec366b90d595a8b5f1ef07052.m4a",
+      "duree": 1384
+    },
+    {
+      "titre": "Les fantômes du père Théodore, avec Théodore Eristavi",
+      "date": "2026-10-25",
+      "noms": [
+        "Ulysse Manhes",
+        "Théodore Eristavi",
+        "Corinne Amar",
+        "François Caunac",
+        "Théodore Eristavi Compositeur"
+      ],
+      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/b443e1a7-458a-11e5-9fe0-005056a87c89/33018211-e92f-4058-b235-af9b2baca4ce/27062-25.10.2026-ITEMA_24725533-2026C21363E0020-ITE_00161854_RSCE-25-6f1827ba009bee24b96b71a7cf2fd408.m4a",
+      "duree": 1382
+    },
+    {
+      "titre": "Voyage littéraire oriental avec Mirna Helou",
+      "date": "2026-10-11",
+      "noms": [
+        "Ulysse Manhes",
+        "Mirna Helou",
+        "Corinne Amar",
+        "François Caunac",
+        "Charles Berberian Dessinateur",
+        "Mirna Helou Journaliste"
+      ],
+      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/b443e1a7-458a-11e5-9fe0-005056a87c89/334f3122-96bf-4db9-a6bc-7fecbaec2598/27062-11.10.2026-ITEMA_24707190-2026C21363E0019-ITE_00161848_RSCE-25-6211fbc16dbd52b643aabb4f76bf7c05.m4a",
+      "duree": 1382
+    }
+  ],
+  "passages": [
+    {
+      "t": "L'Orient dessiné, avec Jacques Ferrandez",
+      "d": "2026-11-29",
+      "n": [
+        "Jacques Ferrandez",
+        "Jacques Ferrandez Auteur"
+      ]
+    },
+    {
+      "t": "Cap sur l'Asie centrale, avec Sébastien de Courtois",
+      "d": "2026-11-15",
+      "n": [
+        "Sébastien de Courtois",
+        "Sébastien de Courtois Journaliste"
+      ]
+    },
+    {
+      "t": "L'Œuvre d'Orient face au défi de la paix avec Mgr Hugues de Woillemont",
+      "d": "2026-11-01",
+      "n": [
+        "Mgr Hugues de Woillemont",
+        "Hugues de Woillemont Porte-parole"
+      ]
+    },
+    {
+      "t": "Les fantômes du père Théodore, avec Théodore Eristavi",
+      "d": "2026-10-25",
+      "n": [
+        "Théodore Eristavi",
+        "Théodore Eristavi Compositeur"
+      ]
+    },
+    {
+      "t": "Voyage littéraire oriental avec Mirna Helou",
+      "d": "2026-10-11",
+      "n": [
+        "Mirna Helou",
+        "Charles Berberian Dessinateur",
+        "Mirna Helou Journaliste"
+      ]
+    },
+    {
+      "t": "Jean-Luc Soulé : itinéraire oriental d'un diplomate philanthrope",
+      "d": "2026-09-27",
+      "n": [
+        "Jean-Luc Soulé",
+        "Jean-Luc Soulé Président",
+        "Festival du Périgord Noir Vous"
+      ]
+    },
+    {
+      "t": "L'Institut chrétiens d'Orient : transmettre une culture, défendre une mémoire",
+      "d": "2026-09-13",
+      "n": [
+        "Antoine Fleyfel",
+        "Charbel Maalouf Docteur"
+      ]
+    }
+  ],
+  "derniere_activite": "2026-11-29",
+  "frequence_jours": 14
 }

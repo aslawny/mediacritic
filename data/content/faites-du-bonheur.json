@@ -23,39 +23,421 @@
   "tags": [
     "histoire"
   ],
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "episodes_recents": [
+    {
+      "titre": "Le Bonheur de Luc Langevin",
+      "date": "2026-11-26",
+      "noms": [
+        "Faites du Bonheur"
+      ],
+      "audio": "https://feeds.soundcloud.com/stream/2445546480-genevaliveradio-le-bonheur-de-luc-langevin.mp3",
+      "duree": 3039
+    },
     {
       "titre": "Spéciale Il faut bruler maman",
       "date": "2026-11-13",
-      "audio": "https://feeds.soundcloud.com/stream/2437543452-user-805681361-spe-ciale-il-faut-bruler-maman.mp3",
+      "noms": [
+        "Faites du Bonheur"
+      ],
+      "audio": "https://feeds.soundcloud.com/stream/2437543452-genevaliveradio-spe-ciale-il-faut-bruler-maman.mp3",
       "duree": 1410
     },
     {
       "titre": "Le Bonheur du Petit Curieux du 1er novembre 2026",
       "date": "2026-11-01",
-      "audio": "https://feeds.soundcloud.com/stream/2430232026-user-805681361-le-bonheur-du-petit-935979182.mp3",
+      "noms": [
+        "Faites du Bonheur"
+      ],
+      "audio": "https://feeds.soundcloud.com/stream/2430232026-genevaliveradio-le-bonheur-du-petit-935979182.mp3",
       "duree": 2972
     },
     {
       "titre": "Le Bonheur de PiMi du 6 novembre 2026",
       "date": "2026-10-30",
-      "audio": "https://feeds.soundcloud.com/stream/2429364192-user-805681361-le-bonheur-de-pimi.mp3",
+      "noms": [
+        "Petit Curieux",
+        "Association Faites du Bonheur"
+      ],
+      "audio": "https://feeds.soundcloud.com/stream/2429364192-genevaliveradio-le-bonheur-de-pimi.mp3",
       "duree": 1928
     },
     {
       "titre": "Le Bonheur de Charlie Winston",
       "date": "2026-10-28",
-      "audio": "https://feeds.soundcloud.com/stream/2427578940-user-805681361-le-bonheur-de-charlie-1.mp3",
+      "noms": [
+        "Bonheur de Charlie Winston"
+      ],
+      "audio": "https://feeds.soundcloud.com/stream/2427578940-genevaliveradio-le-bonheur-de-charlie-1.mp3",
       "duree": 1870
-    },
-    {
-      "titre": "Le Bonheur de Virginie",
-      "date": "2026-09-02",
-      "audio": "https://feeds.soundcloud.com/stream/2393179890-user-805681361-le-bonheur-de-virginie.mp3",
-      "duree": 2111
     }
   ],
-  "derniere_activite": "2026-11-13",
-  "frequence_jours": 13
+  "derniere_activite": "2026-11-26",
+  "frequence_jours": 13,
+  "passages": [
+    {
+      "t": "Le Bonheur de Luc Langevin",
+      "d": "2026-11-26",
+      "n": [
+        "Bonheur de Luc Langevin",
+        "Faites du Bonheur"
+      ]
+    },
+    {
+      "t": "Spéciale Il faut bruler maman",
+      "d": "2026-11-13",
+      "n": [
+        "Faites du Bonheur"
+      ]
+    },
+    {
+      "t": "Le Bonheur du Petit Curieux du 1er novembre 2026",
+      "d": "2026-11-01",
+      "n": [
+        "Bonheur du Petit Curieux",
+        "Faites du Bonheur"
+      ]
+    },
+    {
+      "t": "Le Bonheur de PiMi du 6 novembre 2026",
+      "d": "2026-10-30",
+      "n": [
+        "Petit Curieux"
+      ]
+    },
+    {
+      "t": "Le Bonheur de Charlie Winston",
+      "d": "2026-10-28",
+      "n": [
+        "Bonheur de Charlie Winston"
+      ]
+    },
+    {
+      "t": "Le Bonheur de Virginie",
+      "d": "2026-09-02",
+      "n": [
+        "Bonheur de Virginie",
+        "Faites du Bonheur"
+      ]
+    },
+    {
+      "t": "Le Bonheur d'Arthur Harari",
+      "d": "2026-08-24",
+      "n": [
+        "Arthur Harari",
+        "Petit Curieux",
+        "Faites du Bonheur"
+      ]
+    },
+    {
+      "t": "Le Bonheur du Petit Curieux (30.07.26)",
+      "d": "2026-07-29",
+      "n": [
+        "Bonheur du Petit Curieux"
+      ]
+    },
+    {
+      "t": "Le Bonheur de Gilles Paris",
+      "d": "2026-05-27",
+      "n": [
+        "Bonheur de Gilles Paris",
+        "Faites du Bonheur"
+      ]
+    },
+    {
+      "t": "Le Bonheur de Laurent Guiraud",
+      "d": "2026-05-08",
+      "n": [
+        "Bonheur de Laurent Guiraud",
+        "Faites du Bonheur"
+      ]
+    },
+    {
+      "t": "Le Bonheur du Petit Curieux du 25 avril 2026",
+      "d": "2026-04-25",
+      "n": [
+        "Bonheur du Petit Curieux"
+      ]
+    },
+    {
+      "t": "Le Bonheur de Philippe Andoque",
+      "d": "2026-04-16",
+      "n": [
+        "Bonheur de Philippe Andoque",
+        "Faites du Bonheur"
+      ]
+    },
+    {
+      "t": "Le Bonheur de Georges-Marc Benamou",
+      "d": "2026-03-30",
+      "n": [
+        "Bonheur de Georges-Marc Benamou",
+        "Faites du Bonheur"
+      ]
+    },
+    {
+      "t": "Le Bonheur de Laetitia Dosch et Mélisa Godet",
+      "d": "2026-03-12",
+      "n": [
+        "Bonheur de Laetitia Dosch",
+        "Faites du Bonheur"
+      ]
+    },
+    {
+      "t": "Le Bonheur de Reda Kateb",
+      "d": "2026-01-28",
+      "n": [
+        "Bonheur de Reda Kateb",
+        "Faites du Bonheur"
+      ]
+    },
+    {
+      "t": "Le Bonheur d'Alexandre Jardin",
+      "d": "2026-01-08",
+      "n": [
+        "Alexandre Jardin"
+      ]
+    },
+    {
+      "t": "Le Bonheur du Petit Curieux du 26 décembre 2025",
+      "d": "2025-12-25",
+      "n": [
+        "Bonheur du Petit Curieux",
+        "Faites du Bonheur"
+      ]
+    },
+    {
+      "t": "Le Bonheur de Jefferson Andrade",
+      "d": "2025-11-28",
+      "n": [
+        "Bonheur de Jefferson Andrade"
+      ]
+    },
+    {
+      "t": "Le Bonheur d'Eric-Emmanuel Schmitt",
+      "d": "2025-11-06",
+      "n": [
+        "Eric-Emmanuel Schmitt"
+      ]
+    },
+    {
+      "t": "Le Bonheur de Jean-Michel Mattei",
+      "d": "2025-10-13",
+      "n": [
+        "Bonheur de Jean-Michel Mattei"
+      ]
+    },
+    {
+      "t": "Le Bonheur du Petit Curieux du 23 août 2025",
+      "d": "2025-08-23",
+      "n": [
+        "Bonheur du Petit Curieux"
+      ]
+    },
+    {
+      "t": "Le Bonheur du Petit Curieux du 19 juillet 2025",
+      "d": "2025-07-19",
+      "n": [
+        "Bonheur du Petit Curieux"
+      ]
+    },
+    {
+      "t": "Le Bonheur de Julien Clerc",
+      "d": "2025-05-23",
+      "n": [
+        "Bonheur de Julien Clerc"
+      ]
+    },
+    {
+      "t": "Le Bonheur du Petit Curieux du 17 mai 2025",
+      "d": "2025-05-17",
+      "n": [
+        "Bonheur du Petit Curieux"
+      ]
+    },
+    {
+      "t": "Le Bonheur du Petit Curieux du 3 mai 2025",
+      "d": "2025-05-03",
+      "n": [
+        "Bonheur du Petit Curieux"
+      ]
+    },
+    {
+      "t": "Le Bonheur du Petit Curieux du 19 avril 2025",
+      "d": "2025-04-19",
+      "n": [
+        "Bonheur du Petit Curieux",
+        "Eva Bolivar"
+      ]
+    },
+    {
+      "t": "Le Bonheur de Jean-Pierre Améris",
+      "d": "2025-04-15",
+      "n": [
+        "Bonheur de Jean-Pierre Ame",
+        "Petit Curieux"
+      ]
+    },
+    {
+      "t": "Le Bonheur du Petit Curieux du 5 avril 2025",
+      "d": "2025-04-05",
+      "n": [
+        "Bonheur du Petit Curieux"
+      ]
+    },
+    {
+      "t": "Le Bonheur du Petit Cururieux du 22 mars 2025",
+      "d": "2025-03-22",
+      "n": [
+        "Bonheur du Petit Cururieux"
+      ]
+    },
+    {
+      "t": "Le Bonheur de Michel Fugain",
+      "d": "2025-03-20",
+      "n": [
+        "Bonheur de Michel Fugain"
+      ]
+    },
+    {
+      "t": "Le Bonheur de Celeste Dalla Porta",
+      "d": "2025-03-13",
+      "n": [
+        "Bonheur de Celeste Dalla"
+      ]
+    },
+    {
+      "t": "Le Bonheur du Petit Curieux du 8 mars 2025",
+      "d": "2025-03-08",
+      "n": [
+        "Bonheur du Petit Curieux"
+      ]
+    },
+    {
+      "t": "Le Bonheur de Mathias Mlekuz et de Philippe Rebbot",
+      "d": "2025-03-07",
+      "n": [
+        "Bonheur de Mathias Mlekuz",
+        "Philippe Rebbot",
+        "Faites du Bonheur"
+      ]
+    },
+    {
+      "t": "Le Bonheur de Barbara Miller",
+      "d": "2025-02-21",
+      "n": [
+        "Bonheur de Barbara Miller"
+      ]
+    },
+    {
+      "t": "Le Bonheur des Lös Gatillos",
+      "d": "2025-02-13",
+      "n": [
+        "Bonheur des Lo"
+      ]
+    },
+    {
+      "t": "Le Bonheur du Petit Curieux du 8 février 2025",
+      "d": "2025-02-07",
+      "n": [
+        "Bonheur du Petit Curieux"
+      ]
+    },
+    {
+      "t": "Le Bonheur de Ramon et Silvan Zürcher",
+      "d": "2025-01-30",
+      "n": [
+        "Bonheur de Ramon",
+        "Silvan Zu"
+      ]
+    },
+    {
+      "t": "Le Bonheur du Petit Curieux du 25 janvier 2025",
+      "d": "2025-01-25",
+      "n": [
+        "Bonheur du Petit Curieux"
+      ]
+    },
+    {
+      "t": "Le Bonheur de Joya Marleen",
+      "d": "2025-01-16",
+      "n": [
+        "Bonheur de Joya Marleen"
+      ]
+    },
+    {
+      "t": "Le Bonheur du Petit Curieux du 4 janvier 2025",
+      "d": "2025-01-04",
+      "n": [
+        "Bonheur du Petit Curieux"
+      ]
+    },
+    {
+      "t": "Le Bonheur du Petit Curieux du 14 décembre 2024",
+      "d": "2024-12-14",
+      "n": [
+        "Bonheur du Petit Curieux"
+      ]
+    },
+    {
+      "t": "Le Bonheur de Louise Courvoisier",
+      "d": "2024-12-13",
+      "n": [
+        "Bonheur de Louise Courvoisier"
+      ]
+    },
+    {
+      "t": "Le Bonheur de Noa Segal",
+      "d": "2024-12-04",
+      "n": [
+        "Bonheur de Noa Segal"
+      ]
+    },
+    {
+      "t": "Le Bonheur du Petit Curieux du 30 novembre 2024",
+      "d": "2024-11-30",
+      "n": [
+        "Bonheur du Petit Curieux"
+      ]
+    },
+    {
+      "t": "Le Bonheur d'Agathe Riedinger",
+      "d": "2024-11-20",
+      "n": [
+        "Agathe Riedinger"
+      ]
+    },
+    {
+      "t": "Le Bonheur du Petit Curieux du 16 novembre 2024",
+      "d": "2024-11-16",
+      "n": [
+        "Bonheur du Petit Curieux",
+        "Petit Curieux"
+      ]
+    },
+    {
+      "t": "Le Bonheur de Nuit Incolore",
+      "d": "2024-11-06",
+      "n": [
+        "Bonheur de Nuit Incolore",
+        "Faites du Bonheur"
+      ]
+    },
+    {
+      "t": "Le Bonheur du Petit Curieux du 2 novembre 2024",
+      "d": "2024-11-02",
+      "n": [
+        "Bonheur du Petit Curieux"
+      ]
+    },
+    {
+      "t": "Le Bonheur de Mc Solaar et de Bambi Cruz",
+      "d": "2024-10-31",
+      "n": [
+        "Bonheur de Mc Solaar",
+        "Bambi Cruz",
+        "Petit Curieux"
+      ]
+    }
+  ]
 }

@@ -24,7 +24,7 @@
     "gastronomie",
     "cuisine"
   ],
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "episodes_recents": [
     {
       "titre": "1513e émission - Thomas Regin et Lise Thérin",
@@ -99,25 +99,23 @@
   "derniere_activite": "2026-12-06",
   "frequence_jours": 1,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-09",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mosthelpful",
+    "releve": "2026-12-10",
+    "extraits": [
+      {
+        "note": 4,
+        "auteur": "Mfrsnt",
+        "titre": "Bouche pâteuse",
+        "texte": "Émission toujours aussi bien après tant d’années, mais l’écoute devient de plus en plus désagréable… on en vient à se croire dans la bouche pâteuse et asséchées des personnes invitées et interviewées. Des réglages micro ou des grands verres d’eau sont les bienvenus !!!"
+      },
+      {
+        "note": 4,
+        "auteur": "photostoppeur",
+        "titre": "Arrêtez la pub pour Diam svp",
+        "texte": "Excellent podcast qui fait place aux avis divergents et pas dans l’air du temps. Je trouve néanmoins très gênante la publicité incessante pour la compagnie Diam. C’est à se demander pourquoi..."
+      }
     ]
   },
   "passages": [

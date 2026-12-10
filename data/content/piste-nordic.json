@@ -24,39 +24,361 @@
     "culture"
   ],
   "addedAt": "2026-06-06",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "episodes_recents": [
     {
       "titre": "Episode 16 : Delphine Claudel, Alexandre Rousselet, Fabien Saguez",
       "date": "2022-02-20",
+      "noms": [
+        "Fabien Saguez",
+        "Française Delphine Claudel",
+        "Alexandre Rousselet"
+      ],
       "audio": "https://stats.podcloud.fr/pistenordic/episode-16-delphine-claudel-alexandre-rousselet-fabien-saguez/enclosure.38f866073401673511b0b1f28183f517e9b2219ea8747d3ac4a617fe95b1dd0a.mp3?p=f",
       "duree": 1952
     },
     {
       "titre": "Episode 15 : Clément Parisse, Jules Burnotte",
       "date": "2022-02-19",
+      "noms": [
+        "Piste Nordic",
+        "Clément Parisse",
+        "Alexandre Rousselet",
+        "Jean-Marc Chabloz",
+        "Jules Burnotte"
+      ],
       "audio": "https://stats.podcloud.fr/pistenordic/episode-15-clement-parisse-jules-burnotte/enclosure.60275e22ed1b106d8e799adba8aa456491a09348479c3302c0cb6cd1fb865a98.mp3?p=f",
       "duree": 1088
     },
     {
       "titre": "Episode 14 : Justine Braisaz en or",
       "date": "2022-02-18",
+      "noms": [
+        "Piste Nordic",
+        "Justine Braisaz",
+        "Sandrine Bailly",
+        "Pierre Deneu",
+        "Olivier Reydellet",
+        "Richard Loosen",
+        "Quentin Fillon-Maillet",
+        "Hugo Lapalus"
+      ],
       "audio": "https://stats.podcloud.fr/pistenordic/episode-14-justine-braisaz-en-or/enclosure.116d3e3aca41d19aa43253e0a57530caf9b1c3332609ef07863557e17e6142c7.mp3?p=f",
       "duree": 1378
     },
     {
       "titre": "Episode 13 : Martin Fourcade, Christophe Vassallo, Gaël Blondeau, Olivier Michaud",
       "date": "2022-02-17",
+      "noms": [
+        "Jens Luraas Oftebro",
+        "Vinzenz Geiger",
+        "Français Gaël Blondeau",
+        "Martin Fourcade",
+        "Comité International",
+        "Olivier Michaud",
+        "Christophe Vassallo"
+      ],
       "audio": "https://stats.podcloud.fr/pistenordic/episode-13-martin-fourcade-christophe-vassallo-gael-blondeau-olivier-michaud/enclosure.228911097df66725447bf6ae9101c9936954a7e63b1b0f525abdae5993158faa.mp3?p=f",
       "duree": 1088
     },
     {
       "titre": "Episode 12 : Richard Jouve, Hugo Lapalus, Thibaut Chêne",
       "date": "2022-02-16",
+      "noms": [
+        "Piste Nordic",
+        "Richard Jouve",
+        "Hugo Lapalus",
+        "L'entraîneur de Mélissa Gal",
+        "Léna Quintin",
+        "Thibaut Chêne"
+      ],
       "audio": "https://stats.podcloud.fr/pistenordic/episode-12-richard-jouve-hugo-lapalus-thibaut-chene/enclosure.555eed484b17a11fb6a2284d31dfa60e7312d9c12a9b41b76a31cabc42ebc8db.mp3?p=f",
       "duree": 554
     }
   ],
   "derniere_activite": "2022-02-20",
-  "frequence_jours": 0
+  "frequence_jours": 0,
+  "passages": [
+    {
+      "t": "Episode 16 : Delphine Claudel, Alexandre Rousselet, Fabien Saguez",
+      "d": "2022-02-20",
+      "n": [
+        "Delphine Claudel",
+        "Alexandre Rousselet",
+        "Fabien Saguez",
+        "Française Delphine Claudel"
+      ]
+    },
+    {
+      "t": "Episode 15 : Clément Parisse, Jules Burnotte",
+      "d": "2022-02-19",
+      "n": [
+        "Clément Parisse",
+        "Jules Burnotte",
+        "Alexandre Rousselet",
+        "Jean-Marc Chabloz"
+      ]
+    },
+    {
+      "t": "Episode 14 : Justine Braisaz en or",
+      "d": "2022-02-18",
+      "n": [
+        "Justine Braisaz",
+        "Sandrine Bailly",
+        "Pierre Deneu",
+        "Olivier Reydellet",
+        "Richard Loosen"
+      ]
+    },
+    {
+      "t": "Episode 13 : Martin Fourcade, Christophe Vassallo, Gaël Blondeau, Olivier Michaud",
+      "d": "2022-02-17",
+      "n": [
+        "Martin Fourcade",
+        "Christophe Vassallo",
+        "Gaël Blondeau",
+        "Olivier Michaud",
+        "Jens Luraas Oftebro"
+      ]
+    },
+    {
+      "t": "Episode 12 : Richard Jouve, Hugo Lapalus, Thibaut Chêne",
+      "d": "2022-02-16",
+      "n": [
+        "Richard Jouve",
+        "Hugo Lapalus",
+        "Thibaut Chêne",
+        "L'entraîneur de Mélissa Gal",
+        "Léna Quintin"
+      ]
+    },
+    {
+      "t": "Episode 11 : Eric Perrot, Mélissa Gal",
+      "d": "2022-02-15",
+      "n": [
+        "Eric Perrot",
+        "Mélissa Gal",
+        "Emilien Jacquelin",
+        "C'est Joergen Graabak",
+        "Jens Luraas Oftebro"
+      ]
+    },
+    {
+      "t": "Episode 10 : Flora Dolci, Matthieu Llorca",
+      "d": "2022-02-14",
+      "n": [
+        "Flora Dolci",
+        "Matthieu Llorca"
+      ]
+    },
+    {
+      "t": "Episode 9 : Fillon-Maillet dans l'histoire, les fondeurs tricolores en bronze",
+      "d": "2022-02-13",
+      "n": [
+        "Richard Jouve",
+        "Hugo Lapalus",
+        "Clément Parisse",
+        "Maurice Manificat",
+        "Alexandre Rousselet"
+      ]
+    },
+    {
+      "t": "Episode 8 : Johannes Thingnes Boe, Marius Lindvik et les fondeuses russes en or",
+      "d": "2022-02-12",
+      "n": [
+        "Johannes Thingnes Boe",
+        "Marius Lindvik",
+        "Nordic Magazine"
+      ]
+    },
+    {
+      "t": "Episode 7 : Hugo Lapalus, Jean-Marc Chabloz, Carole Gomez, Anaël Huard",
+      "d": "2022-02-11",
+      "n": [
+        "Hugo Lapalus",
+        "Jean-Marc Chabloz",
+        "Carole Gomez",
+        "Anaël Huard",
+        "Iivo Niskanen"
+      ]
+    },
+    {
+      "t": "Episode 6 : Mélissa Gal, Joséphine Pagnier, Jérôme Laheurte",
+      "d": "2022-02-10",
+      "n": [
+        "Mélissa Gal",
+        "Joséphine Pagnier",
+        "Jérôme Laheurte",
+        "Aux Jeux",
+        "Therese Johaug"
+      ]
+    },
+    {
+      "t": "Episode 5 : Geiger en or, les biathlètes jurassiens fiers de Fillon-Maillet",
+      "d": "2022-02-09",
+      "n": [
+        "Vinzenz Geiger",
+        "Mattéo Baud",
+        "Autrichien Lukas Greiderer",
+        "Quentin Fillon-Maillet",
+        "Ecoutez Léonie Jeannier"
+      ]
+    },
+    {
+      "t": "Episode 4 : Fillon-Maillet en or/Speaker des JO",
+      "d": "2022-02-08",
+      "n": [
+        "Quentin Fillon-Maillet",
+        "Canadien Roger Archambault"
+      ]
+    },
+    {
+      "t": "Episode 3 : Anaïs Chevalier en argent, Simon Fourcade",
+      "d": "2022-02-07",
+      "n": [
+        "Anaïs Chevalier",
+        "Simon Fourcade",
+        "Anaïs Chevalier-Bouchet",
+        "Denise Herrmann"
+      ]
+    },
+    {
+      "t": "Episode 2 : Bolshunov en or, les combinés en Chine",
+      "d": "2022-02-06",
+      "n": [
+        "Russe Alexander Bolshunov",
+        "Nordic Magazine",
+        "Hugo Lapalus",
+        "Alexandre Rousselet",
+        "Vincent Meilleur"
+      ]
+    },
+    {
+      "t": "Episode 1 : les Jeux de Pékin ont débuté",
+      "d": "2022-02-05",
+      "n": [
+        "Jeux de Pékin",
+        "Nordic Magazine",
+        "Norvégienne Therese Johaug",
+        "Delphine Claudel",
+        "Martin Fourcade"
+      ]
+    },
+    {
+      "t": "Episode 11 : coup de théâtre à Oberstdorf, Johannes Lamparter, Laurent Muhlethaler",
+      "d": "2021-03-07",
+      "n": [
+        "Johannes Lamparter",
+        "Laurent Muhlethaler",
+        "Norvégien Johannes Hoesflot",
+        "Nordic Magazine",
+        "Français Laurent Muhlethaler"
+      ]
+    },
+    {
+      "t": "Episode 10 : Johaug, Autriche et Allemagne en or, Léo Mignerey",
+      "d": "2021-03-06",
+      "n": [
+        "Léo Mignerey",
+        "Norvégienne Therese Johaug",
+        "Autrichiens Johannes Lamparter",
+        "Lukas Greiderer",
+        "Nordic Magazine"
+      ]
+    },
+    {
+      "t": "Episode 9 : la France en bronze, Riitta-Liisa Roponen",
+      "d": "2021-03-05",
+      "n": [
+        "Riitta-Liisa Roponen",
+        "Hugo Lapalus",
+        "Maurice Manificat",
+        "Clément Parisse",
+        "Jules Lapierre"
+      ]
+    },
+    {
+      "t": "Episode 8 : Norvège et Lamparter en or, Joséphine Pagnier, Laurent Muhlethaler",
+      "d": "2021-03-04",
+      "n": [
+        "Joséphine Pagnier",
+        "Laurent Muhlethaler",
+        "Aux Mondiaux",
+        "Nordic Magazine",
+        "Mattéo Baud"
+      ]
+    },
+    {
+      "t": "Episode 7 : Holund et Lundby en or, Gaël Blondeau, Jovian Hediger",
+      "d": "2021-03-03",
+      "n": [
+        "Gaël Blondeau",
+        "Jovian Hediger",
+        "Hans Christer Holund",
+        "Français Maurice Manificat",
+        "Clément Parisse"
+      ]
+    },
+    {
+      "t": "Episode 6 : Johaug en or, Antoine Gérard, Delphine Claudel",
+      "d": "2021-03-02",
+      "n": [
+        "Antoine Gérard",
+        "Delphine Claudel",
+        "Aux Mondiaux",
+        "Norvégienne Therese Johaug",
+        "Française Delphine Claudel"
+      ]
+    },
+    {
+      "t": "Episode 5 : Norvège, Suède et Allemagne en or, Hugo Lapalus",
+      "d": "2021-02-28",
+      "n": [
+        "Hugo Lapalus",
+        "Nordic Magazine"
+      ]
+    },
+    {
+      "t": "Episode 4 : Delphine Claudel, Ilkka Herola, première historique en combiné, Thibaut de Marre",
+      "d": "2021-02-27",
+      "n": [
+        "Delphine Claudel",
+        "Ilkka Herola",
+        "Thibaut de Marre",
+        "Therese Johaug",
+        "Alexander Bolshunov"
+      ]
+    },
+    {
+      "t": "Episode 3 : Riiber et les sauteuses autrichiennes en or, Léna Brocard, Martin Collet",
+      "d": "2021-02-26",
+      "n": [
+        "Léna Brocard",
+        "Martin Collet",
+        "Jarl Magnus Riiber",
+        "Laurent Muhlethaler",
+        "Clément Parisse"
+      ]
+    },
+    {
+      "t": "Episode 2 : sprint classique, Klæbo et Klinec en or, Jouve, Muhlethaler, Lapierre",
+      "d": "2021-02-25",
+      "n": [
+        "Norvégien Johannes Hoesflot Klæbo",
+        "Slovène Ema Klinec",
+        "Nordic Magazine",
+        "Laurent Muhlethaler",
+        "Jules Lapierre"
+      ]
+    },
+    {
+      "t": "Episode 1 : début des Mondiaux d'Oberstdorf 2021, James Clugnet",
+      "d": "2021-02-24",
+      "n": [
+        "James Clugnet",
+        "Nordic Magazine",
+        "Louis Schwartz"
+      ]
+    }
+  ]
 }

@@ -26,7 +26,7 @@
     "culture"
   ],
   "addedAt": "2026-05-16",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "avis_publics": {
     "source": "apple",
     "boutique": "fr",
@@ -57,34 +57,256 @@
     {
       "titre": "Sourate Al-Ankaboot",
       "date": "2023-11-16",
+      "noms": [
+        "Sourate Al-Ankaboot",
+        "Mishary Al-Afasy"
+      ],
       "audio": "https://anchor.fm/s/3709306c/podcast/play/78742451/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2023-10-16%2F355922032-44100-2-e6bace349442b.mp3",
       "duree": 1285
     },
     {
       "titre": "Sourate Al-Qasas",
       "date": "2023-11-16",
+      "noms": [
+        "Sourate Al-Qasas",
+        "Mishary Al-Afasy"
+      ],
       "audio": "https://anchor.fm/s/3709306c/podcast/play/78742216/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2023-10-16%2F355921896-44100-2-ca17957edc242.mp3",
       "duree": 1903
     },
     {
       "titre": "Sourate An-Naml",
       "date": "2020-12-28",
+      "noms": [
+        "Sourate An-Naml",
+        "Mishary Al-Afasy"
+      ],
       "audio": "https://anchor.fm/s/3709306c/podcast/play/24492099/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-11-28%2F5de38977-df4e-3175-42b7-6fdf5cbe75b4.mp3",
       "duree": 1572
     },
     {
       "titre": "Sourate As-shu3ra'",
       "date": "2020-12-28",
+      "noms": [
+        "Sourate As",
+        "Mishary Al Afasy"
+      ],
       "audio": "https://anchor.fm/s/3709306c/podcast/play/24491600/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-11-28%2Fb32b241b-c831-076a-1740-2d4dc1f2234d.mp3",
       "duree": 1847
     },
     {
       "titre": "Sourate Al-Furqan",
       "date": "2020-10-07",
+      "noms": [
+        "Sourate Al-Furqan",
+        "Mishary Al-Afasy"
+      ],
       "audio": "https://anchor.fm/s/3709306c/podcast/play/20742093/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-9-7%2Fd7c2f720-ddbe-f647-6800-a6d798013308.mp3",
       "duree": 1101
     }
   ],
   "derniere_activite": "2023-11-16",
-  "frequence_jours": 0
+  "frequence_jours": 0,
+  "passages": [
+    {
+      "t": "Sourate Al-Ankaboot",
+      "d": "2023-11-16",
+      "n": [
+        "Sourate Al-Ankaboot"
+      ]
+    },
+    {
+      "t": "Sourate Al-Qasas",
+      "d": "2023-11-16",
+      "n": [
+        "Sourate Al-Qasas"
+      ]
+    },
+    {
+      "t": "Sourate An-Naml",
+      "d": "2020-12-28",
+      "n": [
+        "Sourate An-Naml"
+      ]
+    },
+    {
+      "t": "Sourate As-shu3ra'",
+      "d": "2020-12-28",
+      "n": [
+        "Sourate As",
+        "Mishary Al Afasy"
+      ]
+    },
+    {
+      "t": "Sourate Al-Furqan",
+      "d": "2020-10-07",
+      "n": [
+        "Sourate Al-Furqan"
+      ]
+    },
+    {
+      "t": "Sourate An-Noor",
+      "d": "2020-10-07",
+      "n": [
+        "Sourate An-Noor"
+      ]
+    },
+    {
+      "t": "Sourate Al-Mouminoun",
+      "d": "2020-10-07",
+      "n": [
+        "Sourate Al-Mouminoun"
+      ]
+    },
+    {
+      "t": "Sourate Al-Hajj",
+      "d": "2020-10-07",
+      "n": [
+        "Sourate Al-Hajj"
+      ]
+    },
+    {
+      "t": "Sourate Al-Anbiya",
+      "d": "2020-10-04",
+      "n": [
+        "Sourate Al-Anbiya"
+      ]
+    },
+    {
+      "t": "Sourate Ta-Ha",
+      "d": "2020-10-04",
+      "n": [
+        "Sourate Ta-Ha"
+      ]
+    },
+    {
+      "t": "Sourate Maryam",
+      "d": "2020-10-04",
+      "n": [
+        "Sourate Maryam"
+      ]
+    },
+    {
+      "t": "Sourate Al-Isra",
+      "d": "2020-10-04",
+      "n": [
+        "Sourate Al-Isra"
+      ]
+    },
+    {
+      "t": "Sourate An-Nahl",
+      "d": "2020-10-04",
+      "n": [
+        "Sourate An-Nahl"
+      ]
+    },
+    {
+      "t": "Sourate Ibrahim",
+      "d": "2020-10-04",
+      "n": [
+        "Sourate Ibrahim"
+      ]
+    },
+    {
+      "t": "Sourate Ar-Rad",
+      "d": "2020-10-04",
+      "n": [
+        "Sourate Ar-Rad"
+      ]
+    },
+    {
+      "t": "Sourate Yusuf",
+      "d": "2020-10-04",
+      "n": [
+        "Sourate Yusuf"
+      ]
+    },
+    {
+      "t": "Sourate Hud",
+      "d": "2020-10-04",
+      "n": [
+        "Sourate Hud"
+      ]
+    },
+    {
+      "t": "Sourate Younous",
+      "d": "2020-10-03",
+      "n": [
+        "Sourate Younous"
+      ]
+    },
+    {
+      "t": "Sourate At-Tawbah",
+      "d": "2020-10-03",
+      "n": [
+        "Sourate At-Tawbah"
+      ]
+    },
+    {
+      "t": "Sourate Al-Anfal",
+      "d": "2020-10-02",
+      "n": [
+        "Sourate Al-Anfal"
+      ]
+    },
+    {
+      "t": "Sourate Al-Araf",
+      "d": "2020-10-02",
+      "n": [
+        "Sourate Al-Araf"
+      ]
+    },
+    {
+      "t": "Sourate Al-Anaam",
+      "d": "2020-10-02",
+      "n": [
+        "Sourate Al-Anaam"
+      ]
+    },
+    {
+      "t": "Sourate Al-Maeeda",
+      "d": "2020-10-02",
+      "n": [
+        "Sourate Al-Maeeda"
+      ]
+    },
+    {
+      "t": "Sourate An-Nisa",
+      "d": "2020-10-02",
+      "n": [
+        "Sourate An-Nisa"
+      ]
+    },
+    {
+      "t": "Sourate Al-Imran",
+      "d": "2020-10-02",
+      "n": [
+        "Sourate Al-Imran",
+        "Sourate Al-imran"
+      ]
+    },
+    {
+      "t": "Sourate Ya-Sin",
+      "d": "2020-10-02",
+      "n": [
+        "Sourate Ya-Sin",
+        "Sourate Ya-sin"
+      ]
+    },
+    {
+      "t": "Sourate Al-Kahf",
+      "d": "2020-09-25",
+      "n": [
+        "Sourate Al-Kahf",
+        "Cheikh Mishary Al-Afasy"
+      ]
+    },
+    {
+      "t": "Sourate Al-Baqara",
+      "d": "2020-09-18",
+      "n": [
+        "Sourate Al-Baqara"
+      ]
+    }
+  ]
 }

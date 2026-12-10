@@ -23,7 +23,7 @@
     "musique"
   ],
   "addedAt": "2026-09-17",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "avis_publics": {
     "epuise": true,
     "releve": "2026-11-16",
@@ -45,5 +45,67 @@
       "apple:mc/mosthelpful",
       "apple:mc/mostrecent"
     ]
-  }
+  },
+  "episodes_recents": [
+    {
+      "titre": "Mouv' DJ : Muxxa du lundi 19 juin 2023",
+      "date": "2023-06-19",
+      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/f41bf9b0-f9b0-468e-9c52-1dec451e1097/a70f4508-5e45-49c3-9147-a054c2ff36cb/20348-19.06.2023-ITEMA_23415264-2023J36413S0170-21.mp3",
+      "duree": 3673
+    },
+    {
+      "titre": "Muxxa : Bang ! Bang ! Mix : Shenseea, Rema, Tiakola, Adekunle Gold...",
+      "date": "2023-05-29",
+      "noms": [
+        "Mix de Muxxa"
+      ],
+      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/f41bf9b0-f9b0-468e-9c52-1dec451e1097/fa4432f0-66e8-4a5d-b6a0-8ea810cf25f0/20348-29.05.2023-ITEMA_23393422-2023J36413S0149-21.mp3",
+      "duree": 3664
+    },
+    {
+      "titre": "Muxxa : Bang ! Bang ! Mix : Squidji, Usky, Guy2Bezbar, Jok'Air...",
+      "date": "2023-05-22",
+      "noms": [
+        "Mix de Muxxa"
+      ],
+      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/f41bf9b0-f9b0-468e-9c52-1dec451e1097/4a1cf195-e478-48f4-a768-17bfd3c2d0e3/20348-22.05.2023-ITEMA_23386184-2023J36413S0142-21.mp3",
+      "duree": 3587
+    },
+    {
+      "titre": "Muxxa : Bang ! Bang ! Mix : Special Afro",
+      "date": "2023-05-15",
+      "noms": [
+        "Mix de Muxxa"
+      ],
+      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/f41bf9b0-f9b0-468e-9c52-1dec451e1097/a97e1e3a-452d-47e8-9e9c-26b3d4ff67ba/20348-15.05.2023-ITEMA_23378999-2023J36413S0135-21.mp3",
+      "duree": 3607
+    },
+    {
+      "titre": "Muxxa : Bang ! Bang ! Mix : Coi Leray, Ehla, SZA, Jäde...",
+      "date": "2023-05-08",
+      "noms": [
+        "Mix de Muxxa"
+      ],
+      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/f41bf9b0-f9b0-468e-9c52-1dec451e1097/2ae8a983-8c89-4faa-8227-b8a00d7bfdff/20348-08.05.2023-ITEMA_23371742-2023J36413S0128-21.mp3",
+      "duree": 3667
+    }
+  ],
+  "passages": [
+    {
+      "t": "Muxxa : Bang ! Bang ! Mix : Shenseea, Rema, Tiakola, Adekunle Gold...",
+      "d": "2023-05-29",
+      "n": [
+        "Adekunle Gold"
+      ]
+    },
+    {
+      "t": "Muxxa : Bang ! Bang ! Mix : Coi Leray, Ehla, SZA, Jäde...",
+      "d": "2023-05-08",
+      "n": [
+        "Coi Leray"
+      ]
+    }
+  ],
+  "derniere_activite": "2023-06-19",
+  "frequence_jours": 7
 }

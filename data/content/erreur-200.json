@@ -26,17 +26,23 @@
     "numerique"
   ],
   "addedAt": "2026-05-16",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "episodes_recents": [
     {
       "titre": "Analytics Web, GDPR et Google Analytics",
       "date": "2023-04-23",
+      "noms": [
+        "Google Analytics"
+      ],
       "audio": "https://erreur200.s3.eu-west-3.amazonaws.com/11-analytics-web-gdpr-et-google-analytics.mp3",
       "duree": 3180
     },
     {
       "titre": "Questions de débutants en développement web avec Killian Vaillant",
       "date": "2022-10-04",
+      "noms": [
+        "Killian Vaillant"
+      ],
       "audio": "https://erreur200.s3.eu-west-3.amazonaws.com/10-questions-de-debutants-en-developpement-web-killian-vaillant.mp3",
       "duree": 3151
     },
@@ -60,5 +66,83 @@
     }
   ],
   "derniere_activite": "2023-04-23",
-  "frequence_jours": 35
+  "frequence_jours": 35,
+  "passages": [
+    {
+      "t": "Prologue",
+      "d": "2021-02-09",
+      "n": [
+        "David Dias"
+      ]
+    },
+    {
+      "t": "Matthieu Cneude, le développeur Mouseless immigré à Berlin",
+      "d": "2021-03-16",
+      "n": [
+        "Matthieu Cneude",
+        "Mouseless Dev"
+      ]
+    },
+    {
+      "t": "Apprentissage et Veille Technologique au quotidien",
+      "d": "2022-03-22",
+      "n": [
+        "Veille Technologique"
+      ]
+    },
+    {
+      "t": "La Communication Dans Le Monde Du Web",
+      "d": "2022-03-29",
+      "n": [
+        "Communication Dans Le",
+        "Monde Du Web"
+      ]
+    },
+    {
+      "t": "Les Tendances du Développement Web en 2022",
+      "d": "2022-04-20",
+      "n": [
+        "Tendances du Développement Web"
+      ]
+    },
+    {
+      "t": "Questions de débutants en développement web avec Killian Vaillant",
+      "d": "2022-10-04",
+      "n": [
+        "Killian Vaillant"
+      ]
+    },
+    {
+      "t": "Analytics Web, GDPR et Google Analytics",
+      "d": "2023-04-23",
+      "n": [
+        "Analytics Web",
+        "Google Analytics"
+      ]
+    },
+    {
+      "t": "La Vie du Développeur : Harmoniser Travail et Loisirs",
+      "d": "2023-08-06",
+      "n": [
+        "Vie du Développeur",
+        "Harmoniser Travail"
+      ]
+    },
+    {
+      "t": "Syndrome de L'imposteur Chez Les Développeurs Web",
+      "d": "2023-08-22",
+      "n": [
+        "Syndrome de L'imposteur Chez Les",
+        "Développeurs Web"
+      ]
+    },
+    {
+      "t": "Les ETLs, Kafka et Confluent avec Fred Cecilia",
+      "d": "2023-10-24",
+      "n": [
+        "Fred Cecilia",
+        "Fred Cécilia"
+      ]
+    }
+  ]
 }

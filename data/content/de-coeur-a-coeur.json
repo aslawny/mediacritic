@@ -26,17 +26,23 @@
     "culture"
   ],
   "addedAt": "2026-05-23",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "episodes_recents": [
     {
       "titre": "Le parcours inspirant de Laetitia Luzi, herboriste, mais pas que...",
       "date": "2024-03-11",
+      "noms": [
+        "Laetitia Luzi"
+      ],
       "audio": "https://anchor.fm/s/edb9830c/podcast/play/83866921/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-2-11%2Fb488628a-10f4-2f31-9c85-cc7ca83a0d29.mp3",
       "duree": 4920
     },
     {
       "titre": "L'instruction en famille, quels choix pour nos enfants ?",
       "date": "2024-03-04",
+      "noms": [
+        "Enfance Libre"
+      ],
       "audio": "https://anchor.fm/s/edb9830c/podcast/play/83559041/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-2-4%2F3f1685fe-a799-389d-13ea-a7b5c35b051b.mp3",
       "duree": 2682
     },
@@ -49,10 +55,39 @@
     {
       "titre": "Au-delà de Wish : Pouvons-nous réaliser nos rêves ?",
       "date": "2024-02-05",
+      "noms": [
+        "Kelly Lambert",
+        "Human Design"
+      ],
       "audio": "https://anchor.fm/s/edb9830c/podcast/play/82241781/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-1-5%2F1ba0bddd-4c52-240a-1022-0d908ee3e1ce.mp3",
       "duree": 705
     }
   ],
   "derniere_activite": "2024-03-11",
-  "frequence_jours": 6
+  "frequence_jours": 6,
+  "passages": [
+    {
+      "t": "Le parcours inspirant de Laetitia Luzi, herboriste, mais pas que...",
+      "d": "2024-03-11",
+      "n": [
+        "Laetitia Luzi"
+      ]
+    },
+    {
+      "t": "L'instruction en famille, quels choix pour nos enfants ?",
+      "d": "2024-03-04",
+      "n": [
+        "Enfance Libre"
+      ]
+    },
+    {
+      "t": "Au-delà de Wish : Pouvons-nous réaliser nos rêves ?",
+      "d": "2024-02-05",
+      "n": [
+        "Au-delà de Wish",
+        "Kelly Lambert",
+        "Human Design"
+      ]
+    }
+  ]
 }

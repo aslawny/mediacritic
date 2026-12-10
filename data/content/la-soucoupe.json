@@ -25,7 +25,7 @@
     "humour",
     "comedie"
   ],
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "episodes_recents": [
     {
       "titre": "HORS SERIE #2",
@@ -36,28 +36,58 @@
     {
       "titre": "S2EP02 : Django Unchained x Spider-Man : Into the Spider-Verse",
       "date": "2023-12-13",
+      "noms": [
+        "Django Unchained"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/633c308e161e0900116a430c/e/65786e03483dd70016f21065/media.mp3",
       "duree": 5782
     },
     {
       "titre": "S2EP01 : Bullet Train x Ready Player One",
       "date": "2023-11-08",
+      "noms": [
+        "Ready Player One",
+        "Bullet Train"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/633c308e161e0900116a430c/e/654a625f8d43c80012a589b9/media.mp3",
       "duree": 4261
     },
     {
       "titre": "S1EP07 : LES AMIS",
       "date": "2023-05-09",
+      "noms": [
+        "Valentin Hébergé"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/633c308e161e0900116a430c/e/645ab4dca4d4a300111b94fb/media.mp3",
       "duree": 4631
     },
     {
       "titre": "S1EP06 : LES CHIENS",
       "date": "2023-04-11",
+      "noms": [
+        "Valentin Hébergé"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/633c308e161e0900116a430c/e/64356bcea957b20011d9b99a/media.mp3",
       "duree": 3981
     }
   ],
   "derniere_activite": "2024-01-24",
-  "frequence_jours": 32
+  "frequence_jours": 32,
+  "passages": [
+    {
+      "t": "S2EP02 : Django Unchained x Spider-Man : Into the Spider-Verse",
+      "d": "2023-12-13",
+      "n": [
+        "Django Unchained"
+      ]
+    },
+    {
+      "t": "S2EP01 : Bullet Train x Ready Player One",
+      "d": "2023-11-08",
+      "n": [
+        "Bullet Train",
+        "Ready Player One"
+      ]
+    }
+  ]
 }

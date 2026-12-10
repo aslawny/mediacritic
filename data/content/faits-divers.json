@@ -24,39 +24,368 @@
     "gastronomie",
     "cuisine"
   ],
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "episodes_recents": [
     {
       "titre": "Shahin - Faits Divers #57",
       "date": "2025-09-15",
+      "noms": [
+        "Faits Divers"
+      ],
       "audio": "https://anchor.fm/s/bfe738c/podcast/play/108354767/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-8-15%2F53ab078a-c61a-6c07-4c9d-9259f3121e5c.mp3",
       "duree": 7575
     },
     {
       "titre": "Félix Lévesque - Faits Divers #56",
       "date": "2024-12-21",
+      "noms": [
+        "Occupation Double",
+        "Félix Lévesque Like",
+        "Faits Divers"
+      ],
       "audio": "https://anchor.fm/s/bfe738c/podcast/play/96128571/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-0-8%2F392740710-44100-2-ec5b9eae5beb3.mp3",
       "duree": 7102
     },
     {
       "titre": "Ruba Ghazal - Faits Divers #55",
       "date": "2024-11-28",
+      "noms": [
+        "Porte-parole de Québec Solidaire",
+        "Ruba Ghazal",
+        "Faits Divers"
+      ],
       "audio": "https://anchor.fm/s/bfe738c/podcast/play/95065526/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-10-28%2F9d2a4322-05b2-888a-70f8-430f54b4a239.mp3",
       "duree": 6885
     },
     {
       "titre": "Farnell Morisset - Faits Divers #54",
       "date": "2024-11-20",
+      "noms": [
+        "Farnell Morisset Like"
+      ],
       "audio": "https://anchor.fm/s/bfe738c/podcast/play/94725328/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-10-20%2Fd1c9c152-bdc2-fcc3-30ba-16e687ccb6f2.mp3",
       "duree": 7086
     },
     {
       "titre": "Marianne Plaisance - Faits Divers #53",
       "date": "2024-11-13",
+      "noms": [
+        "Marianne Plaisance"
+      ],
       "audio": "https://anchor.fm/s/bfe738c/podcast/play/94362023/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-10-13%2Ff9c8f2f1-34cd-67a2-2bf4-cf752e8485b2.mp3",
       "duree": 7146
     }
   ],
   "derniere_activite": "2025-09-15",
-  "frequence_jours": 34
+  "frequence_jours": 34,
+  "passages": [
+    {
+      "t": "Félix Lévesque - Faits Divers #56",
+      "d": "2024-12-21",
+      "n": [
+        "Félix Lévesque",
+        "Occupation Double",
+        "Félix Lévesque Like"
+      ]
+    },
+    {
+      "t": "Ruba Ghazal - Faits Divers #55",
+      "d": "2024-11-28",
+      "n": [
+        "Ruba Ghazal",
+        "Porte-parole de Québec Solidaire"
+      ]
+    },
+    {
+      "t": "Farnell Morisset - Faits Divers #54",
+      "d": "2024-11-20",
+      "n": [
+        "Farnell Morisset",
+        "Farnell Morisset Like"
+      ]
+    },
+    {
+      "t": "Marianne Plaisance - Faits Divers #53",
+      "d": "2024-11-13",
+      "n": [
+        "Marianne Plaisance"
+      ]
+    },
+    {
+      "t": "Antoine Dionne Charest - Faits Divers #52",
+      "d": "2024-11-06",
+      "n": [
+        "Antoine Dionne Charest",
+        "Jean Charest"
+      ]
+    },
+    {
+      "t": "Catherine Dorion - Faits Divers #51",
+      "d": "2023-12-20",
+      "n": [
+        "Catherine Dorion"
+      ]
+    },
+    {
+      "t": "Jean-François Lépine - Faits Divers #50",
+      "d": "2023-10-21",
+      "n": [
+        "Jean-François Lépine"
+      ]
+    },
+    {
+      "t": "Jay Du Temple - Faits Divers #49",
+      "d": "2023-09-16",
+      "n": [
+        "Jay Du Temple",
+        "Jay du Temple"
+      ]
+    },
+    {
+      "t": "Jean-François Lisée - Faits Divers #48",
+      "d": "2023-04-24",
+      "n": [
+        "Jean-François Lisée",
+        "Jean-Francois Lisée"
+      ]
+    },
+    {
+      "t": "Dominique Anglade - Assemblée | Ep. 4",
+      "d": "2022-09-12",
+      "n": [
+        "Dominique Anglade"
+      ]
+    },
+    {
+      "t": "Paul St-Pierre Plamondon - Assemblée | Ep. 3",
+      "d": "2022-09-08",
+      "n": [
+        "Paul St-Pierre Plamondon"
+      ]
+    },
+    {
+      "t": "Gabriel Nadeau-Dubois - Assemblée | Ep. 2",
+      "d": "2022-09-04",
+      "n": [
+        "Gabriel Nadeau-Dubois",
+        "Production des Studios Expaz",
+        "Maire de Laval Studios Expaz"
+      ]
+    },
+    {
+      "t": "Éric Duhaime - Assemblée | Ep. 1",
+      "d": "2022-08-31",
+      "n": [
+        "Éric Duhaime"
+      ]
+    },
+    {
+      "t": "Hubert Lenoir - Faits Divers #45",
+      "d": "2021-11-24",
+      "n": [
+        "Hubert Lenoir",
+        "Hubert Lenoir Merci"
+      ]
+    },
+    {
+      "t": "Mehdi Bousaidan - Faits Divers #44",
+      "d": "2021-11-11",
+      "n": [
+        "Mehdi Bousaidan"
+      ]
+    },
+    {
+      "t": "Jenny - Faits Divers #41",
+      "d": "2021-10-23",
+      "n": [
+        "Occupation Double"
+      ]
+    },
+    {
+      "t": "Noémie Lacerte - Faits Divers #39",
+      "d": "2021-10-13",
+      "n": [
+        "Noémie Lacerte"
+      ]
+    },
+    {
+      "t": "Miro Laflaga - Faits Divers #38",
+      "d": "2021-10-06",
+      "n": [
+        "Miro Laflaga"
+      ]
+    },
+    {
+      "t": "Karine St-Michel - Faits Divers #37",
+      "d": "2021-09-29",
+      "n": [
+        "Karine St-Michel",
+        "Occupation Double Karine St-Michel"
+      ]
+    },
+    {
+      "t": "Renzel Dashington - Faits Divers #36",
+      "d": "2021-09-23",
+      "n": [
+        "Renzel Dashington",
+        "Renzel Dashington Merci"
+      ]
+    },
+    {
+      "t": "DJ Crowd - Faits Divers #35",
+      "d": "2021-09-15",
+      "n": [
+        "Crowd Merci"
+      ]
+    },
+    {
+      "t": "Madeleine Dalphond-Guiral - Faits Divers #34",
+      "d": "2021-09-08",
+      "n": [
+        "Madeleine Dalphond-Guiral",
+        "Bloc Québécois",
+        "Jacques Chirac",
+        "Députée Fédérale de Laval-centre"
+      ]
+    },
+    {
+      "t": "Mindflip - Faits Divers #33",
+      "d": "2021-09-01",
+      "n": [
+        "Gatineau Mindflip"
+      ]
+    },
+    {
+      "t": "Gurky - Faits Divers #30",
+      "d": "2021-08-11",
+      "n": [
+        "Youtubeur Gurky"
+      ]
+    },
+    {
+      "t": "Murphy Cooper - Faits Divers #29",
+      "d": "2021-08-04",
+      "n": [
+        "Murphy Cooper",
+        "Murphy Cooper Merci"
+      ]
+    },
+    {
+      "t": "Patrice Laliberté - Faits Divers #28",
+      "d": "2021-07-28",
+      "n": [
+        "Patrice Laliberté"
+      ]
+    },
+    {
+      "t": "Keke Calixte - Faits Divers #27",
+      "d": "2021-07-21",
+      "n": [
+        "Keke Calixte"
+      ]
+    },
+    {
+      "t": "Drôlement Inspirant - Faits Divers #26",
+      "d": "2021-07-14",
+      "n": [
+        "Drôlement Inspirant",
+        "Drôlement Inspirant Merci"
+      ]
+    },
+    {
+      "t": "High Klassified - Faits Divers #25",
+      "d": "2021-07-07",
+      "n": [
+        "High Klassified",
+        "High Klassified Merci"
+      ]
+    },
+    {
+      "t": "Élie Pilon - Faits Divers #24",
+      "d": "2021-06-30",
+      "n": [
+        "Élie Pilon",
+        "Élie Pilon Merci"
+      ]
+    },
+    {
+      "t": "Yes Mccan - Faits Divers #22",
+      "d": "2021-06-16",
+      "n": [
+        "Yes Mccan",
+        "Yes Mccan Merci"
+      ]
+    },
+    {
+      "t": "Roxane Bruneau - Faits Divers #21",
+      "d": "2021-06-09",
+      "n": [
+        "Roxane Bruneau",
+        "Roxane Bruneau Merci"
+      ]
+    },
+    {
+      "t": "Oussama Fares - Faits Divers #20",
+      "d": "2021-06-02",
+      "n": [
+        "Oussama Fares",
+        "Oussama Fares Merci"
+      ]
+    },
+    {
+      "t": "Philippe-Audrey Larrue-St-Jacques - Faits Divers #19",
+      "d": "2021-05-26",
+      "n": [
+        "Philippe-Audrey Larrue-St-Jacques",
+        "Philippe-Audrey Larrue-St-Jacque Pour",
+        "Philippe-Audrey Larrue-St-Jacque"
+      ]
+    },
+    {
+      "t": "Nicolas Duvernois - Faits Divers #18",
+      "d": "2021-05-19",
+      "n": [
+        "Nicolas Duvernois",
+        "Pur Vodka",
+        "Duvernois Merci"
+      ]
+    },
+    {
+      "t": "Arnaud Soly - Faits Divers #16",
+      "d": "2021-05-05",
+      "n": [
+        "Arnaud Soly",
+        "Arnaud Soly Merci"
+      ]
+    },
+    {
+      "t": "Rowjay - Faits Divers #15",
+      "d": "2021-04-28",
+      "n": [
+        "Rowjay Merci"
+      ]
+    },
+    {
+      "t": "ICI Charlie - Faits Divers #14",
+      "d": "2021-04-21",
+      "n": [
+        "Charlie Merci"
+      ]
+    },
+    {
+      "t": "Victoria Charlton - Faits Divers #13",
+      "d": "2021-04-14",
+      "n": [
+        "Victoria Charlton",
+        "Victoria Charlton Merci"
+      ]
+    },
+    {
+      "t": "Naïla Rabel - Faits Divers #12",
+      "d": "2021-04-07",
+      "n": [
+        "Naïla Rabel"
+      ]
+    }
+  ]
 }

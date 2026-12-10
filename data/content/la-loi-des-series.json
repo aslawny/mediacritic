@@ -24,7 +24,7 @@
     "cinéma",
     "séries"
   ],
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "episodes_recents": [
     {
       "titre": "Gedebe et ses années Dorothée – L’univers de Freddy Dermidjian | Le Club #100",
@@ -71,25 +71,29 @@
   "derniere_activite": "2026-11-25",
   "frequence_jours": 5,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-09",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mostrecent",
+    "releve": "2026-12-10",
+    "extraits": [
+      {
+        "note": 4,
+        "auteur": "CHuOK",
+        "titre": "Titre des épisodes",
+        "texte": "Dommage, le titres des épisodes ne sont pas très équivoques pour choisir les épisodes à écouter à l’occasion (j’avoue ne pas pouvoir m’abonner faute de temps d’écoute)."
+      },
+      {
+        "note": 1,
+        "auteur": "KLAATU",
+        "titre": "???",
+        "texte": "Impossible charger les derniers podcasts sur Jean Paul Zehnacker et Eliane Gautier ! Le même problème sue l’an passé…"
+      },
+      {
+        "note": 3,
+        "auteur": "Geclic",
+        "titre": "Épisodes qui disparaissent........",
+        "texte": "Certains épisodes ont disparu d’un seul coup ; notamment celui avec Sara Mortensen, Vraiment dommage"
+      }
     ]
   },
   "passages": [

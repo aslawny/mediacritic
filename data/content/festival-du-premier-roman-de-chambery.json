@@ -26,39 +26,527 @@
     "culture"
   ],
   "addedAt": "2026-05-25",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "episodes_recents": [
     {
       "titre": "Les Flâneries Sonores - La Chute de Rome",
       "date": "2025-12-09",
+      "noms": [
+        "Lectures Plurielles",
+        "Fontaine des Éléphants de Chambéry",
+        "Alexandre Civico",
+        "Thibaud Guichardan"
+      ],
       "audio": "https://anchor.fm/s/4d68e690/podcast/play/112361419/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-11-9%2F414037286-44100-2-47d5033b2f41c.m4a",
       "duree": 728
     },
     {
       "titre": "Les Flâneries Sonores - Clos Savoiroux",
       "date": "2025-12-09",
+      "noms": [
+        "Lectures Plurielles",
+        "Clos Savoiroux de Chambéry",
+        "Dima Abdallah",
+        "Thibaud Guichardan"
+      ],
       "audio": "https://anchor.fm/s/4d68e690/podcast/play/112361050/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-11-9%2F414036816-44100-2-baa658f6b7372.m4a",
       "duree": 779
     },
     {
       "titre": "Écrire demain pour repenser aujourd'hui, avec Mathieu Larnaudie et Carole Martinez",
       "date": "2024-12-12",
+      "noms": [
+        "Mathieu Larnaudie",
+        "Carole Martinez"
+      ],
       "audio": "https://anchor.fm/s/4d68e690/podcast/play/95737937/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-11-12%2F391441830-44100-2-c3f46a2252485.m4a",
       "duree": 5232
     },
     {
       "titre": "Urgence de vivre, avec Avril Bénard et Laurent Petitmangin",
       "date": "2024-08-29",
+      "noms": [
+        "Avril Bénard",
+        "Laurent Petitmangin",
+        "Danielle Maurel",
+        "Lectures Plurielles"
+      ],
       "audio": "https://anchor.fm/s/4d68e690/podcast/play/91030722/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-7-29%2F8960e3df-6433-5424-eae3-3cfebfb6cafe.mp3",
       "duree": 4146
     },
     {
       "titre": "Roman d'aventure et d'histoire - Delphine Grouès et Yan Lespoux",
       "date": "2024-08-29",
+      "noms": [
+        "Danielle Maurel",
+        "Lectures Plurielles"
+      ],
       "audio": "https://anchor.fm/s/4d68e690/podcast/play/91030541/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-7-29%2F1e1c4f0e-a8f8-fa4f-e6e4-32bd296d8713.mp3",
       "duree": 4213
     }
   ],
   "derniere_activite": "2025-12-09",
-  "frequence_jours": 0
+  "frequence_jours": 0,
+  "passages": [
+    {
+      "t": "Les Flâneries Sonores - La Chute de Rome",
+      "d": "2025-12-09",
+      "n": [
+        "Flâneries Sonores",
+        "Chute de Rome",
+        "Fontaine des Éléphants de Chambéry",
+        "Alexandre Civico",
+        "Thibaud Guichardan"
+      ]
+    },
+    {
+      "t": "Les Flâneries Sonores - Clos Savoiroux",
+      "d": "2025-12-09",
+      "n": [
+        "Flâneries Sonores",
+        "Clos Savoiroux",
+        "Clos Savoiroux de Chambéry",
+        "Dima Abdallah",
+        "Thibaud Guichardan"
+      ]
+    },
+    {
+      "t": "Écrire demain pour repenser aujourd'hui, avec Mathieu Larnaudie et Carole Martinez",
+      "d": "2024-12-12",
+      "n": [
+        "Mathieu Larnaudie",
+        "Carole Martinez"
+      ]
+    },
+    {
+      "t": "Urgence de vivre, avec Avril Bénard et Laurent Petitmangin",
+      "d": "2024-08-29",
+      "n": [
+        "Avril Bénard",
+        "Laurent Petitmangin",
+        "Danielle Maurel"
+      ]
+    },
+    {
+      "t": "Roman d'aventure et d'histoire - Delphine Grouès et Yan Lespoux",
+      "d": "2024-08-29",
+      "n": [
+        "Delphine Grouès",
+        "Yan Lespoux",
+        "Danielle Maurel"
+      ]
+    },
+    {
+      "t": "Pourquoi choisir la fiction - Feurat Alani, Yan Lespoux et Marie Saglio",
+      "d": "2024-08-29",
+      "n": [
+        "Feurat Alani",
+        "Yan Lespoux",
+        "Marie Saglio",
+        "Yann Nicol"
+      ]
+    },
+    {
+      "t": "Les mots pour dire sa vérité - Sara Mychkine et Rouda",
+      "d": "2024-08-29",
+      "n": [
+        "Sara Mychkine",
+        "Alexandre Blomme"
+      ]
+    },
+    {
+      "t": "Grand Entretien - Mathias Enard",
+      "d": "2024-08-29",
+      "n": [
+        "Grand Entretien",
+        "Mathias Enard",
+        "Actes Sud",
+        "Yann Nicol"
+      ]
+    },
+    {
+      "t": "Fresque historique et sociale - Delphine Grouès et Laurent Binet",
+      "d": "2024-08-29",
+      "n": [
+        "Delphine Grouès",
+        "Laurent Binet",
+        "Yann Nicol"
+      ]
+    },
+    {
+      "t": "Ecrire, se reconstruire - Marie Rebour, Cristina Araujo Gamir",
+      "d": "2024-08-29",
+      "n": [
+        "Marie Rebour",
+        "Cristina Araujo Gamir",
+        "Kerenn Elkaïm",
+        "Instituto Cervantes de Lyon"
+      ]
+    },
+    {
+      "t": "Avril Bénard et Marie Rebour échangent avec des lycéens",
+      "d": "2024-08-29",
+      "n": [
+        "Avril Bénard",
+        "Marie Rebour"
+      ]
+    },
+    {
+      "t": "Rencontre scolaire avec Alice Renard",
+      "d": "2024-08-29",
+      "n": [
+        "Alice Renard"
+      ]
+    },
+    {
+      "t": "Échange en VO avec Elisabeth Delo",
+      "d": "2024-08-29",
+      "n": [
+        "Elisabeth Delo",
+        "Alison Wisdom"
+      ]
+    },
+    {
+      "t": "Rouda et Sophie Wouters - échange avec les scolaires",
+      "d": "2024-08-29",
+      "n": [
+        "Sophie Wouters"
+      ]
+    },
+    {
+      "t": "Les Flâneries Sonores - Cavitations",
+      "d": "2024-05-04",
+      "n": [
+        "Flâneries Sonores",
+        "Métropole de Chambéry",
+        "Martina Merletti",
+        "Thibaud Guichardan"
+      ]
+    },
+    {
+      "t": "Les Flâneries Sonores - La Crypte de Lémenc",
+      "d": "2024-05-04",
+      "n": [
+        "Flâneries Sonores",
+        "Crypte de Lémenc",
+        "Bernard Chambaz",
+        "Thibaud Guichardan"
+      ]
+    },
+    {
+      "t": "Les Flâneries Sonores - Les Charmettes",
+      "d": "2024-05-04",
+      "n": [
+        "Flâneries Sonores",
+        "Musée Jean-Jacques Rousseau",
+        "Mathieu Larnaudie",
+        "Thibaud Guichardan"
+      ]
+    },
+    {
+      "t": "Flânerie Sonores - Mon ami - Les allées de Chambéry",
+      "d": "2024-05-04",
+      "n": [
+        "Flânerie Sonores",
+        "Hugo Paviot",
+        "Thibaud Guichardan"
+      ]
+    },
+    {
+      "t": "Les Flâneries Sonores - La Rotonde Ferroviaire",
+      "d": "2024-05-04",
+      "n": [
+        "Flâneries Sonores",
+        "Rotonde Ferroviaire",
+        "Fanny Saintenoy",
+        "Thibaud Guichardan"
+      ]
+    },
+    {
+      "t": "Les Flâneries Sonores - Bande annonce",
+      "d": "2024-04-29",
+      "n": [
+        "Flâneries Sonores",
+        "Cathédrale Saint-François de Sales",
+        "Musée des Charmettes",
+        "Hôtel de Cordon de Chambéry"
+      ]
+    },
+    {
+      "t": "Portraits d’une jeunesse d’aujourd’hui - avec Diaty Diallo",
+      "d": "2023-07-03",
+      "n": [
+        "Diaty Diallo",
+        "Danielle Maurel"
+      ]
+    },
+    {
+      "t": "Redonner vie et lumière aux oubliés - Avec Lionel Destremau, Anthony Passeron et Murielle Szac",
+      "d": "2023-07-03",
+      "n": [
+        "Lionel Destremau",
+        "Anthony Passeron",
+        "Murielle Szac",
+        "Yann Nicol"
+      ]
+    },
+    {
+      "t": "Mosaïque linguistique - Avec Maxime Raymond Bock, Polina Panassenko et Oliver Rohe",
+      "d": "2023-07-03",
+      "n": [
+        "Maxime Raymond Bock",
+        "Polina Panassenko",
+        "Oliver Rohe",
+        "Oliver Roheanimé",
+        "Yann Nicol"
+      ]
+    },
+    {
+      "t": "Le puzzle de la mémoire - Avec Rebecca Benhamou et Maria Larrea",
+      "d": "2023-07-03",
+      "n": [
+        "Rebecca Benhamou",
+        "Maria Larrea",
+        "Thierry Caquais"
+      ]
+    },
+    {
+      "t": "Comment se construire malgré tout ? Avec Sarah Jollien-Fardel, Philippe Krhajak et Do Levy Dewind",
+      "d": "2023-07-03",
+      "n": [
+        "Sarah Jollien-Fardel",
+        "Philippe Krhajak",
+        "Do Levy Dewind",
+        "Yann Nicol"
+      ]
+    },
+    {
+      "t": "L’être et la mémoire - Avec Rebecca Benhamou et Montserrat Iglesias",
+      "d": "2023-07-03",
+      "n": [
+        "Rebecca Benhamou",
+        "Montserrat Iglesias",
+        "Danielle Maurel"
+      ]
+    },
+    {
+      "t": "Famille, la nécessité de dire - Sabrina Giarratana et Anthony Passeron",
+      "d": "2023-07-03",
+      "n": [
+        "Sabrina Giarratana",
+        "Anthony Passeron",
+        "Alexandre Blomme"
+      ]
+    },
+    {
+      "t": "Entretien avec Philippe Claudel",
+      "d": "2023-07-03",
+      "n": [
+        "Philippe Claudel",
+        "Kerenn Elkaïm"
+      ]
+    },
+    {
+      "t": "Les plaidoiries littéraires",
+      "d": "2023-07-03",
+      "n": [
+        "Monge de Chambéry"
+      ]
+    },
+    {
+      "t": "Maria Larrea et Laurine Thizy échangent avec les lycéens",
+      "d": "2023-07-03",
+      "n": [
+        "Maria Larrea",
+        "Laurine Thizy"
+      ]
+    },
+    {
+      "t": "Les rouages du pouvoir - avec Bettina Wohlfarth",
+      "d": "2023-07-03",
+      "n": [
+        "Bettina Wohlfarth",
+        "Liana Levi",
+        "Yann Nicol"
+      ]
+    },
+    {
+      "t": "Histoires ouvrières - avec Arno Bertina, Maxime Raymond Bock et Céline Righi",
+      "d": "2023-07-03",
+      "n": [
+        "Arno Bertina",
+        "Maxime Raymond Bock",
+        "Céline Righi",
+        "Yann Nicol"
+      ]
+    },
+    {
+      "t": "L’humour, un oiseau rebelle - Entretien avec Dominique Rabaté",
+      "d": "2023-07-03",
+      "n": [
+        "Dominique Rabaté",
+        "Université de Paris Cité",
+        "Louis-René des Forêts",
+        "Pascal Quignard",
+        "Arno Bertina"
+      ]
+    },
+    {
+      "t": "Vis comica et parcours littéraires décalés - entretien avec Arno Bertina",
+      "d": "2023-06-05",
+      "n": [
+        "Arno Bertina",
+        "Joseph Heller",
+        "Homme-dé de Luke Rhinehart",
+        "Actes Sud",
+        "Thierry Caquais"
+      ]
+    },
+    {
+      "t": "Le rire, (presque) le propre de l’homme : de l’anthropologie à la littérature",
+      "d": "2023-06-05",
+      "n": [
+        "Alain Vaillant",
+        "Thierry Caquais"
+      ]
+    },
+    {
+      "t": "La nature, un écrin, avec Isabel Gutierrez, Alain Mascaro et Marie Vingtras",
+      "d": "2023-04-19",
+      "n": [
+        "Isabel Gutierrez",
+        "Alain Mascaro",
+        "Marie Vingtras",
+        "Yann Nicol Dans"
+      ]
+    },
+    {
+      "t": "Frontières, avec Abigail Assor, Stéphanie Coste et Julie Ruocco",
+      "d": "2023-04-19",
+      "n": [
+        "Abigail Assor",
+        "Stéphanie Coste",
+        "Julie Ruocco",
+        "Yann Nicol La"
+      ]
+    },
+    {
+      "t": "Vivre en exil, avec Madeleine Assas, Sandrine Berthet et Bibiana Candia",
+      "d": "2023-04-19",
+      "n": [
+        "Madeleine Assas",
+        "Sandrine Berthet",
+        "Bibiana Candia",
+        "Kerenn Elkaïm Les",
+        "Nouvelle Calédonie"
+      ]
+    },
+    {
+      "t": "Des romans résolument urbains – Madeleine Assas, Abigail Assor, Jean D’Amérique",
+      "d": "2023-04-19",
+      "n": [
+        "Madeleine Assas",
+        "Abigail Assor",
+        "Kerenn Elkaïm Casablanca"
+      ]
+    },
+    {
+      "t": "Un roman : une belle façon de dire l’Histoire ? – Sandrine Berthet et Alain Mascaro",
+      "d": "2023-04-19",
+      "n": [
+        "Sandrine Berthet",
+        "Alain Mascaro",
+        "Danielle Maurel Dans"
+      ]
+    },
+    {
+      "t": "Scène ouverte",
+      "d": "2023-04-19",
+      "n": [
+        "Hugo Paviot"
+      ]
+    },
+    {
+      "t": "Regarder la nature humaine dans les yeux",
+      "d": "2023-04-19",
+      "n": [
+        "Danielle Maurel On"
+      ]
+    },
+    {
+      "t": "Je suis mon histoire – Sedef Ecer, Johanna Krawczyk, et Maria Orban",
+      "d": "2023-04-19",
+      "n": [
+        "Sedef Ecer",
+        "Johanna Krawczyk",
+        "Maria Orban",
+        "Kerenn Elkaïm",
+        "Florica Courriol Nous"
+      ]
+    },
+    {
+      "t": "Clara Dupont-Monod échange avec les élèves des lycées de L’oiselet",
+      "d": "2023-04-19",
+      "n": [
+        "Clara Dupont-Monod",
+        "Yann Nicol"
+      ]
+    },
+    {
+      "t": "La banalité du mal avec Stéphanie Coste, Johanna Krawczyk et Myriam Vincent",
+      "d": "2023-04-19",
+      "n": [
+        "Stéphanie Coste",
+        "Johanna Krawczyk",
+        "Myriam Vincent",
+        "Yann Nicol Trois"
+      ]
+    },
+    {
+      "t": "Impro-lecture en musique avec Dédou Domboué",
+      "d": "2023-04-19",
+      "n": [
+        "Dédou Domboué",
+        "Dédou Domboué Les",
+        "Henry Bordeaux",
+        "Louis Armand",
+        "Eric Faraill"
+      ]
+    },
+    {
+      "t": "Tenir le cap – Sophie D’Aubreby, Sedef Ecer et Paola Pigani",
+      "d": "2023-04-19",
+      "n": [
+        "Sedef Ecer",
+        "Paola Pigani",
+        "Danielle Maurel Ces"
+      ]
+    },
+    {
+      "t": "Sophie D’Aubreby échange avec les élèves du lycée Louis Armand",
+      "d": "2023-04-19",
+      "n": [
+        "Louis Armand",
+        "Marie-Joëlle Pollet"
+      ]
+    },
+    {
+      "t": "Plaidoiries littéraires",
+      "d": "2023-04-19",
+      "n": [
+        "Stéphanie Coste",
+        "Abigail Assor"
+      ]
+    },
+    {
+      "t": "Hommage Ultime – Isabel Guttierez et Marie Mangez",
+      "d": "2023-04-19",
+      "n": [
+        "Hommage Ultime",
+        "Isabel Guttierez",
+        "Marie Mangez",
+        "Fanette Arnaud Notre"
+      ]
+    }
+  ]
 }

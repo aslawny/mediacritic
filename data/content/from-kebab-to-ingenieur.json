@@ -23,11 +23,14 @@
     "sciences"
   ],
   "addedAt": "2026-05-23",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "episodes_recents": [
     {
       "titre": "Discipline & Foi - From Kebab to Ingénieur #1.4",
       "date": "2024-12-03",
+      "noms": [
+        "From Kebab To Ingénieur"
+      ],
       "audio": "https://anchor.fm/s/f439f838/podcast/play/95205283/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-11-1%2F390784102-44100-2-1b013e8d660c8.m4a",
       "duree": 4074
     },
@@ -46,10 +49,30 @@
     {
       "titre": "De DUT, à prépa, à Centrale Lille",
       "date": "2024-03-30",
+      "noms": [
+        "Centrale Lille"
+      ],
       "audio": "https://anchor.fm/s/f439f838/podcast/play/84745802/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-2-30%2F372683414-44100-2-7cf356685f7f2.m4a",
       "duree": 2866
     }
   ],
   "derniere_activite": "2024-12-03",
-  "frequence_jours": 20
+  "frequence_jours": 20,
+  "passages": [
+    {
+      "t": "Discipline & Foi - From Kebab to Ingénieur #1.4",
+      "d": "2024-12-03",
+      "n": [
+        "From Kebab",
+        "From Kebab To Ingénieur"
+      ]
+    },
+    {
+      "t": "De DUT, à prépa, à Centrale Lille",
+      "d": "2024-03-30",
+      "n": [
+        "Centrale Lille"
+      ]
+    }
+  ]
 }

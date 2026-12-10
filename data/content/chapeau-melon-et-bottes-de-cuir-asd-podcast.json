@@ -25,39 +25,429 @@
     "series"
   ],
   "addedAt": "2026-07-27",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "episodes_recents": [
+    {
+      "titre": "ON A BESOIN DE NOUS n°26 : L'oiseau qui en savait trop",
+      "date": "2026-11-28",
+      "noms": [
+        "Bird Who Knew",
+        "Too Much",
+        "Swinging London"
+      ],
+      "audio": "https://anchor.fm/s/f940e3c8/podcast/play/130209079/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-27%2F437765829-44100-2-923d7dc54794b8.mp3",
+      "duree": 2980
+    },
     {
       "titre": "ON A BESOIN DE NOUS n°25 : EMMA PEEL, la MODE en noir et blanc (saison 4)",
       "date": "2026-10-31",
+      "noms": [
+        "Emma Peel",
+        "Jean Muir",
+        "John Bates",
+        "Liz Eggleston"
+      ],
       "audio": "https://anchor.fm/s/f940e3c8/podcast/play/128507293/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-31%2F435527192-44100-2-ea641b3359af5.mp3",
       "duree": 4069
     },
     {
       "titre": "ON A BESOIN DE NOUS n°24 : la carrière de LINDA THORSON (1966-1972)",
       "date": "2026-09-19",
+      "noms": [
+        "Linda Thorson",
+        "Tara King",
+        "Royal Academy",
+        "Dramatic Art",
+        "Palmiers du Métropolitain",
+        "It’s Two Feet Under",
+        "No Sex Please",
+        "We’re British"
+      ],
       "audio": "https://anchor.fm/s/f940e3c8/podcast/play/125994784/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-19%2F432243259-44100-2-b667b051d54fb.mp3",
       "duree": 3841
     },
     {
       "titre": "ON A BESOIN DE NOUS n°23 : Le grand MATCH de la SAISON 5 Emma PEEL couleur (TOP/FLOP/débats)",
       "date": "2026-08-05",
+      "noms": [
+        "John Steed",
+        "Emma Peel",
+        "Avengers Academy Awards",
+        "Avengers Academy",
+        "Mrs Peel",
+        "Meilleur Tag",
+        "Lucia Aniello",
+        "We're Needed de Rodney Marshall"
+      ],
       "audio": "https://anchor.fm/s/f940e3c8/podcast/play/123803753/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-7-5%2F429266321-44100-2-58e5b073e7299.mp3",
       "duree": 3616
     },
     {
       "titre": "ON A BESOIN DE NOUS n°23 : Le grand MATCH de la SAISON 5 Emma PEEL couleur (TOP/FLOP/débats)",
       "date": "2026-07-25",
+      "noms": [
+        "John Steed",
+        "Emma Peel",
+        "Avengers Academy Awards",
+        "Avengers Academy",
+        "Mrs Peel",
+        "Meilleur Tag",
+        "Lucia Aniello",
+        "We're Needed de Rodney Marshall"
+      ],
       "audio": "https://anchor.fm/s/f940e3c8/podcast/play/123275651/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-24%2F428556402-44100-2-10e0d9b8fe104.mp3",
       "duree": 3616
-    },
-    {
-      "titre": "ON A BESOIN DE NOUS - Hors-série : Bilan à mi-saison (Courrier des auditeurs, bêtisier)",
-      "date": "2026-06-20",
-      "audio": "https://anchor.fm/s/f940e3c8/podcast/play/121750598/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-5-20%2F426505817-44100-2-6de7e065565c3.mp3",
-      "duree": 2528
     }
   ],
-  "derniere_activite": "2026-10-31",
-  "frequence_jours": 34
+  "derniere_activite": "2026-11-28",
+  "frequence_jours": 34,
+  "passages": [
+    {
+      "t": "ON A BESOIN DE NOUS n°26 : L'oiseau qui en savait trop",
+      "d": "2026-11-28",
+      "n": [
+        "Bird Who Knew",
+        "Too Much",
+        "Swinging London"
+      ]
+    },
+    {
+      "t": "ON A BESOIN DE NOUS n°25 : EMMA PEEL, la MODE en noir et blanc (saison 4)",
+      "d": "2026-10-31",
+      "n": [
+        "Emma Peel",
+        "Jean Muir",
+        "John Bates",
+        "Liz Eggleston"
+      ]
+    },
+    {
+      "t": "ON A BESOIN DE NOUS n°24 : la carrière de LINDA THORSON (1966-1972)",
+      "d": "2026-09-19",
+      "n": [
+        "Linda Thorson",
+        "Tara King",
+        "Royal Academy",
+        "Dramatic Art",
+        "Palmiers du Métropolitain"
+      ]
+    },
+    {
+      "t": "ON A BESOIN DE NOUS n°23 : Le grand MATCH de la SAISON 5 Emma PEEL couleur (TOP/FLOP/débats)",
+      "d": "2026-08-05",
+      "n": [
+        "John Steed",
+        "Emma Peel",
+        "Avengers Academy Awards",
+        "Avengers Academy",
+        "Mrs Peel"
+      ]
+    },
+    {
+      "t": "ON A BESOIN DE NOUS n°23 : Le grand MATCH de la SAISON 5 Emma PEEL couleur (TOP/FLOP/débats)",
+      "d": "2026-07-25",
+      "n": [
+        "John Steed",
+        "Emma Peel",
+        "Avengers Academy Awards",
+        "Avengers Academy",
+        "Mrs Peel"
+      ]
+    },
+    {
+      "t": "ON A BESOIN DE NOUS - Hors-série : Bilan à mi-saison (Courrier des auditeurs, bêtisier)",
+      "d": "2026-06-20",
+      "n": [
+        "Avengers Academy Awards",
+        "Lancement des Avengers"
+      ]
+    },
+    {
+      "t": "ON A BESOIN DE NOUS n°22 : La Carrière de DIANA RIGG partie 3 (1976 - 1982)",
+      "d": "2026-05-30",
+      "n": [
+        "Diana Rigg",
+        "Tom Stoppard",
+        "Elisabeth Taylor",
+        "Henrik Ibsen",
+        "Noël Coward"
+      ]
+    },
+    {
+      "t": "ON A BESOIN DE NOUS n°21 : Drôles de dames, petites sœurs des Avengers girls ? Spécial Spelling",
+      "d": "2026-04-25",
+      "n": [
+        "Charlie’s Angels",
+        "Aaron Spelling",
+        "Drôles de Dames",
+        "Honey West"
+      ]
+    },
+    {
+      "t": "ON A BESOIN DE NOUS n°20 : Chapeau melon et bottes de cuir - le film de 1998 (avec Joseph)",
+      "d": "2026-03-21",
+      "n": [
+        "Jeremiah Chechik",
+        "Jerry Weintraub",
+        "Warner Bros",
+        "Adapter The Avengers",
+        "Raph Fiennes"
+      ]
+    },
+    {
+      "t": "ON A BESOIN DE NOUS n°20 : Chapeau melon et bottes de cuir - le film de 1998 (avec Joseph)",
+      "d": "2026-03-21",
+      "n": [
+        "Jeremiah Chechik",
+        "Jerry Weintraub",
+        "Warner Bros",
+        "Adapter The Avengers",
+        "Raph Fiennes"
+      ]
+    },
+    {
+      "t": "ON A BESOIN DE NOUS n°19 - KINKY AVENGERS - FANTASMES et S3XE dans CHAPEAU MELON ET BOTTES DE CUIR",
+      "d": "2026-02-14",
+      "n": [
+        "Stay Tuned"
+      ]
+    },
+    {
+      "t": "ON A BESOIN DE NOUS n°18 - Les 65 ans de la série, les débuts de CHAPEAU MELON ET BOTTES DE CUIR",
+      "d": "2026-01-31",
+      "n": [
+        "Carol Wilson",
+        "Bêtisier Recommandations",
+        "Répulsions de Roman Polanski",
+        "Two Against",
+        "Alan Hayes"
+      ]
+    },
+    {
+      "t": "ON A BESOIN DE NOUS n°17 : Ne m'oubliez pas",
+      "d": "2025-12-26",
+      "n": [
+        "C’est Noël",
+        "Brian Clemens",
+        "James Hill",
+        "Mrs Peel",
+        "Tara King"
+      ]
+    },
+    {
+      "t": "Résultats du JEU CONCOURS - NEW AVENGERS 4K (+ Courrier des auditeurs - ON A BESOIN DE NOUS)",
+      "d": "2025-12-07",
+      "n": [
+        "New Avengers"
+      ]
+    },
+    {
+      "t": "ON A BESOIN DE NOUS n°16 : La sortie des NEW AVENGERS en 4K - STUDIOCANAL répond à nos questions !",
+      "d": "2025-11-29",
+      "n": [
+        "New Avengers"
+      ]
+    },
+    {
+      "t": "ON A BESOIN DE NOUS n°15 : La Carrière de DIANA RIGG partie 2 (1970 - 1976)",
+      "d": "2025-10-04",
+      "n": [
+        "Dame Diana Rigg",
+        "National Theater",
+        "In This House",
+        "Phaedra Britannica"
+      ]
+    },
+    {
+      "t": "ON A BESOIN DE NOUS n°14 : Hommage à Dave Rogers, l'historien de Chapeau melon et bottes de cuir",
+      "d": "2025-09-13",
+      "n": [
+        "Dave Rogers"
+      ]
+    },
+    {
+      "t": "ON A BESOIN DE NOUS n°13 : Spécial VACANCES - Les Avengers à la plage !",
+      "d": "2025-08-16",
+      "n": [
+        "Centaure Club"
+      ]
+    },
+    {
+      "t": "ON A BESOIN DE NOUS n°12 : Le grand MATCH de la SAISON 4 (TOP/FLOP, débats, Avengers Academy Awards)",
+      "d": "2025-07-19",
+      "n": [
+        "Avengers Academy Awards",
+        "Avengers Academy",
+        "Meilleur Tag"
+      ]
+    },
+    {
+      "t": "ON A BESOIN DE NOUS n°11 : AFFECTUEUSEMENT VOTRE (Spécial Tara King)",
+      "d": "2025-06-21",
+      "n": [
+        "Tara King",
+        "Jeremy Burnham",
+        "Don Chaffey",
+        "New Avengers",
+        "Courrier des Auditeurs"
+      ]
+    },
+    {
+      "t": "ON A BESOIN DE NOUS n°10 : TARA KING selon JOHN BRYCE (avec Joris)",
+      "d": "2025-05-31",
+      "n": [
+        "John Bryce",
+        "Tara King",
+        "Casting de Tara",
+        "Tara Look"
+      ]
+    },
+    {
+      "t": "ON A BESOIN DE NOUS n°9 : le lancement des NEW AVENGERS",
+      "d": "2025-05-10",
+      "n": [
+        "Joanna Lumley",
+        "Gareth Hunt",
+        "Mike Gambit"
+      ]
+    },
+    {
+      "t": "ON A BESOIN DE NOUS n°8 : Le Retour des Cybernautes/ Bêtisier / Courrier des auditeurs",
+      "d": "2025-04-19",
+      "n": [
+        "Retour des Cybernautes",
+        "L'énigme Chapeau"
+      ]
+    },
+    {
+      "t": "ASD n°9 - LE RETOUR DES CYBERNAUTES (Saga des Cybernautes partie 2)",
+      "d": "2025-03-29",
+      "n": [
+        "Saga des Cybernautes",
+        "Cybernautes de Philip Levene",
+        "Chapeau Melon",
+        "Bottes de Cuir",
+        "Peter Cushing"
+      ]
+    },
+    {
+      "t": "ON A BESOIN DE NOUS n°7 : La Carrière de DIANA RIGG partie 1 (1955 - 1969)",
+      "d": "2025-03-08",
+      "n": [
+        "Dame Diana Rigg",
+        "Royal Shakespeare",
+        "James Bond",
+        "Royal Academy",
+        "Armchair Theater"
+      ]
+    },
+    {
+      "t": "ON A BESOIN DE NOUS n°5 : Meurtre au programme (Hommage à Jennifer Croxton / Lady Forbes-Blakeney)",
+      "d": "2025-01-25",
+      "n": [
+        "Jennifer Croxton",
+        "Lady Forbes-Blakeney",
+        "Tony Williamson",
+        "Cliff Owen",
+        "Tara King"
+      ]
+    },
+    {
+      "t": "ON A BESOIN DE NOUS n°4 : Interférences + Hommage à Julie Stevens (Vénus Smith)",
+      "d": "2025-01-04",
+      "n": [
+        "Julie Stevens",
+        "Vénus Smith",
+        "Philip Levene",
+        "Robert Day",
+        "Christopher Lee"
+      ]
+    },
+    {
+      "t": "ON A BESOIN DE NOUS n°3 - spécial Noël, Faîtes de beaux rêves",
+      "d": "2024-12-24",
+      "n": [
+        "Père Noël",
+        "Tony Williamson",
+        "Roy Ward Baker",
+        "Faîtes de Beaux",
+        "Conclusion Pour"
+      ]
+    },
+    {
+      "t": "ON A BESOIN DE NOUS n°2 - 007 et The Avengers",
+      "d": "2024-12-07",
+      "n": [
+        "James Bond",
+        "Ian Fleming",
+        "Pussy Galore",
+        "Cathy Gale",
+        "Diana Rigg"
+      ]
+    },
+    {
+      "t": "ASD n°8 - GOLDENGIRL : De Cathy Gale à Pussy Galore",
+      "d": "2024-11-23",
+      "n": [
+        "Cathy Gale",
+        "Pussy Galore",
+        "James Bond",
+        "Roger Marshall",
+        "Iconiser Cathy"
+      ]
+    },
+    {
+      "t": "ASD n°7 - LES CYBERNAUTES partie 1",
+      "d": "2024-09-21",
+      "n": [
+        "Philip Levene"
+      ]
+    },
+    {
+      "t": "ASD n°5 Le Joker - l'arrivée du voyeurisme à la télévision",
+      "d": "2024-07-26",
+      "n": [
+        "Max Prendergast",
+        "Madame Peel"
+      ]
+    },
+    {
+      "t": "ASD n°4 - Vénus SMITH",
+      "d": "2024-07-26",
+      "n": [
+        "Au Sujet De Vénus",
+        "Vénus Smith"
+      ]
+    },
+    {
+      "t": "ASD n°3 - Faites de beaux rêves",
+      "d": "2024-07-26",
+      "n": [
+        "Au Sujet De",
+        "Christmas Trees",
+        "Tony Williamson",
+        "Roy Ward Baker"
+      ]
+    },
+    {
+      "t": "ASD n° 2 - Warlock : Est-il le premier Cathy Gale ?",
+      "d": "2024-07-26",
+      "n": [
+        "Cathy Gale",
+        "Peter Hammond",
+        "Doreen Montgomery Juillet",
+        "Léonard White",
+        "Doreen Montgomery"
+      ]
+    },
+    {
+      "t": "ASD n°1 - Mon rêve le plus fou",
+      "d": "2024-07-26",
+      "n": [
+        "Au Sujet De Mon",
+        "Philip Levene",
+        "Robert Fuest"
+      ]
+    }
+  ]
 }

@@ -25,29 +25,45 @@
     "culture"
   ],
   "addedAt": "2026-05-17",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "episodes_recents": [
     {
       "titre": "ÉPISODE 5 : À la rencontre de Victor Julien-Laferrière",
       "date": "2026-05-20",
+      "noms": [
+        "Victor Julien-Laferrière"
+      ],
       "audio": "https://audio.ausha.co/7wPX3C68pVwn.mp3?t=1779282549",
       "duree": 814
     },
     {
       "titre": "ÉPISODE 4 : À la rencontre d'Emmanuel Krivine",
       "date": "2026-05-06",
+      "noms": [
+        "Emmanuel Krivine"
+      ],
       "audio": "https://audio.ausha.co/wANkZiq5M2E6.mp3?t=1778065690",
       "duree": 772
     },
     {
       "titre": "ÉPISODE 3 : À la rencontre de Paul Lay",
       "date": "2026-04-22",
+      "noms": [
+        "Full Solo",
+        "Paul Lay"
+      ],
       "audio": "https://audio.ausha.co/kJg5pUqQq6YO.mp3?t=1776856704",
       "duree": 841
     },
     {
       "titre": "ÉPISODE 2 : À la rencontre de Gabriel Le Magadure & Marie Chilemme",
       "date": "2026-04-08",
+      "noms": [
+        "Gabriel Le Magadure",
+        "Marie Chilemme",
+        "Quatuor Ébène",
+        "Grand Sourd"
+      ],
       "audio": "https://audio.ausha.co/ypjZRzF5AYaP.mp3?t=1775651487",
       "duree": 1125
     },
@@ -59,5 +75,46 @@
     }
   ],
   "derniere_activite": "2026-05-20",
-  "frequence_jours": 14
+  "frequence_jours": 14,
+  "passages": [
+    {
+      "t": "ÉPISODE 5 : À la rencontre de Victor Julien-Laferrière",
+      "d": "2026-05-20",
+      "n": [
+        "Victor Julien-Laferrière"
+      ]
+    },
+    {
+      "t": "ÉPISODE 4 : À la rencontre d'Emmanuel Krivine",
+      "d": "2026-05-06",
+      "n": [
+        "Emmanuel Krivine"
+      ]
+    },
+    {
+      "t": "ÉPISODE 3 : À la rencontre de Paul Lay",
+      "d": "2026-04-22",
+      "n": [
+        "Paul Lay",
+        "Full Solo"
+      ]
+    },
+    {
+      "t": "ÉPISODE 2 : À la rencontre de Gabriel Le Magadure & Marie Chilemme",
+      "d": "2026-04-08",
+      "n": [
+        "Gabriel Le Magadure",
+        "Marie Chilemme",
+        "Quatuor Ébène",
+        "Grand Sourd"
+      ]
+    },
+    {
+      "t": "ÉPISODE 1 : À la rencontre du Quatuor Dutilleux",
+      "d": "2026-03-18",
+      "n": [
+        "Quatuor Dutilleux"
+      ]
+    }
+  ]
 }

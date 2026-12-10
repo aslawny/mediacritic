@@ -25,39 +25,604 @@
     "comedie"
   ],
   "addedAt": "2026-06-06",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "episodes_recents": [
     {
       "titre": "PIFFF 2024 : Strange Darling, Daniela Forever et Cuckoo (Jour 6)",
       "date": "2024-12-10",
+      "noms": [
+        "Paris International Fantastic Film",
+        "Dernier Monde Cannibale",
+        "Strange Darling",
+        "Mollner Synopsis",
+        "Daniela Forever de Nacho Vigalondo",
+        "Cuckoo de Tilman Singer Synopsis"
+      ],
       "audio": "https://anchor.fm/s/2366aa94/podcast/play/95616213/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-11-10%2F67a7208a-9310-4f5c-99d6-049a44b7374a.mp3",
       "duree": 2084
     },
     {
       "titre": "PIFFF 2024 : Du court-métrage, Desert Road et Dead Mail (Jour 5)",
       "date": "2024-12-09",
+      "noms": [
+        "Paris International Fantastic Film",
+        "Desert Road de Shannon Triplett",
+        "Dead Mail de Joe"
+      ],
       "audio": "https://anchor.fm/s/2366aa94/podcast/play/95558189/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-11-9%2F7490b0f2-ebe2-dce2-eeae-a52b202db07c.mp3",
       "duree": 1663
     },
     {
       "titre": "PIFFF 2024 : Dead Talent Society, Demoliton Man, U Are The Universe et The Rule of Jenny Pen (Jour 4)",
       "date": "2024-12-08",
+      "noms": [
+        "Paris International Fantastic Film",
+        "Dead Talents Society de John",
+        "Hsu Synopsis",
+        "Demoliton Man de Marco Brambilla",
+        "San Angeles",
+        "Simon Phoenix",
+        "John Spartan",
+        "Demolition Man"
+      ],
       "audio": "https://anchor.fm/s/2366aa94/podcast/play/95532036/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-11-8%2Fb71f58be-3cab-17ed-eed1-8cee84daa93f.mp3",
       "duree": 2230
     },
     {
       "titre": "PIFFF 2024 : Blood Star, Chair Pour Frankenstein, The Wailing et Sew Torn (Jour 2)",
       "date": "2024-12-06",
+      "noms": [
+        "Paris International Fantastic Film",
+        "Blood Star de Lawrence Jacomelli",
+        "Chair Pour Frankenstein de Paul",
+        "Morrissey Synopsis",
+        "Victor de Frankenstein",
+        "Wailing de Pedro",
+        "Calero Synopsis",
+        "Sew Torn de Freddy Macdonald"
+      ],
       "audio": "https://anchor.fm/s/2366aa94/podcast/play/95453503/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-11-6%2Fcbfb88de-d41f-e98e-91d0-59d92212cc5a.mp3",
       "duree": 2418
     },
     {
       "titre": "PIFFF 2024 : Ouverture, Ick et Torque (jour 1)",
       "date": "2024-12-05",
+      "noms": [
+        "Paris International Fantastic Film",
+        "Joseph Kahn",
+        "Ick de Joseph Kahn Synopsis",
+        "Torque de Joseph Cannes Synopsis"
+      ],
       "audio": "https://anchor.fm/s/2366aa94/podcast/play/95385495/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-11-5%2F9c4cc463-8e47-64ed-c765-82b5c83c3a16.mp3",
       "duree": 1200
     }
   ],
   "derniere_activite": "2024-12-10",
-  "frequence_jours": 1
+  "frequence_jours": 1,
+  "passages": [
+    {
+      "t": "PIFFF 2024 : Strange Darling, Daniela Forever et Cuckoo (Jour 6)",
+      "d": "2024-12-10",
+      "n": [
+        "Strange Darling",
+        "Daniela Forever",
+        "Paris International Fantastic Film",
+        "Dernier Monde Cannibale",
+        "Mollner Synopsis"
+      ]
+    },
+    {
+      "t": "PIFFF 2024 : Du court-métrage, Desert Road et Dead Mail (Jour 5)",
+      "d": "2024-12-09",
+      "n": [
+        "Desert Road",
+        "Dead Mail",
+        "Paris International Fantastic Film",
+        "Desert Road de Shannon Triplett",
+        "Dead Mail de Joe"
+      ]
+    },
+    {
+      "t": "PIFFF 2024 : Dead Talent Society, Demoliton Man, U Are The Universe et The Rule of Jenny Pen (Jour 4)",
+      "d": "2024-12-08",
+      "n": [
+        "Dead Talent Society",
+        "Demoliton Man",
+        "Jenny Pen",
+        "Paris International Fantastic Film",
+        "Dead Talents Society de John"
+      ]
+    },
+    {
+      "t": "PIFFF 2024 : Blood Star, Chair Pour Frankenstein, The Wailing et Sew Torn (Jour 2)",
+      "d": "2024-12-06",
+      "n": [
+        "Blood Star",
+        "Chair Pour Frankenstein",
+        "Sew Torn",
+        "Paris International Fantastic Film",
+        "Blood Star de Lawrence Jacomelli"
+      ]
+    },
+    {
+      "t": "PIFFF 2024 : Ouverture, Ick et Torque (jour 1)",
+      "d": "2024-12-05",
+      "n": [
+        "Paris International Fantastic Film",
+        "Joseph Kahn",
+        "Ick de Joseph Kahn Synopsis",
+        "Torque de Joseph Cannes Synopsis"
+      ]
+    },
+    {
+      "t": "PIFFF 2024 : Annonce de ma couverture et attentes pour le festival (jour 0)",
+      "d": "2024-12-04",
+      "n": [
+        "Paris International Fantastic Film"
+      ]
+    },
+    {
+      "t": "LES SORTIES DE NOVEMBRE (et une avp !) #2 : Wicked, Les Reines du Drame, Heretic",
+      "d": "2024-12-03",
+      "n": [
+        "Reines du Drame",
+        "Heretic Films",
+        "Wicked de Jon",
+        "Chu Synopsis",
+        "Université de Shiz"
+      ]
+    },
+    {
+      "t": "LES SORTIES DU NOVEMBRE #1 : Gladiator II, Here et Finalement",
+      "d": "2024-11-19",
+      "n": [
+        "Finalement Films",
+        "Ridley Scott Synopsis",
+        "Robert Zemeckis Synopsis",
+        "Finalement de Claude Lelouch Synopsis"
+      ]
+    },
+    {
+      "t": "L'Histoire de Souleymane, Le Robot Sauvage et Terrifier 3 : les films d'octobre 2024",
+      "d": "2024-11-06",
+      "n": [
+        "Histoire de Souleymane",
+        "Robot Sauvage",
+        "Histoire de Souleymane de Boris Lojkine",
+        "Robot Sauvage de Chris",
+        "Sanders Synopsis"
+      ]
+    },
+    {
+      "t": "ETRANGE FESTIVAL 2024 : My Left Eye Sees Ghosts, Escape From The 21st Century et The Devil's Bath (Jour 12)",
+      "d": "2024-09-16",
+      "n": [
+        "Left Eye Sees",
+        "Escape From The",
+        "Devil's Bath",
+        "Etrange Festival",
+        "Left Eyes Sees"
+      ]
+    },
+    {
+      "t": "ETRANGE FESTIVAL 2024 : Veni Vidi Vici, Swimming Home, The Gazer et Else (Jour 10)",
+      "d": "2024-09-14",
+      "n": [
+        "Veni Vidi Vici",
+        "Swimming Home",
+        "Etrange Festival",
+        "Nouveaux Talents",
+        "America de Daniel Hoesl"
+      ]
+    },
+    {
+      "t": "ETRANGE FESTIVAL 2024 : Eye For An Eye 1 et 2 (Jour 9)",
+      "d": "2024-09-12",
+      "n": [
+        "Eye For An Eye",
+        "Etrange Festival",
+        "Yang Binjia",
+        "Yang Bingjia Synopsis"
+      ]
+    },
+    {
+      "t": "ETRANGE FESTIVAL 2024 : Rock Bottom, Riverboom et Astrid's Saints (Jour 8)",
+      "d": "2024-09-11",
+      "n": [
+        "Rock Bottom",
+        "Astrid's Saints",
+        "Etrange Festival",
+        "Nouveaux Talents",
+        "Mariano Baino Astrid's Saints"
+      ]
+    },
+    {
+      "t": "ETRANGE FESTIVAL 2024 : Kidnapping Inc., Sayara et The Visitor (jour 7)",
+      "d": "2024-09-10",
+      "n": [
+        "Kidnapping Inc",
+        "Etrange Festival",
+        "Nouveaux Talents",
+        "Bruno Mourral Synopsis",
+        "Sayara de Can Evrenol Synopsis"
+      ]
+    },
+    {
+      "t": "ETRANGE FESTIVAL 2024 : The Box Man et Timestalker (Jour 6)",
+      "d": "2024-09-09",
+      "n": [
+        "Box Man",
+        "Etrange Festival",
+        "Box Man de Sogo",
+        "Ishii Synopsis",
+        "Timestalker de Alice Lowe Synopsis"
+      ]
+    },
+    {
+      "t": "ETRANGE FESTIVAL : Les Ames Propres et Maldoror (Jour 4)",
+      "d": "2024-09-07",
+      "n": [
+        "Ames Propres",
+        "Etrange Festival",
+        "Fabrice du Welz Maldoror",
+        "Ames Propres de Anja",
+        "Kreis Synopsis"
+      ]
+    },
+    {
+      "t": "ETRANGE FESTIVAL 2024 : The Killing of America, Exhuma et House Of Sayuri (Jour 3)",
+      "d": "2024-09-06",
+      "n": [
+        "Etrange Festival",
+        "America de Sheldon Renan",
+        "Leonard Schrader Synopsis",
+        "Exhuma de Jang Jae-hyun Synopsis",
+        "Sayuri de Kôji Shiraishi Synopsis"
+      ]
+    },
+    {
+      "t": "ETRANGE FESTIVAL 2024 : Peg O' My Heart, Schirkoa et Gold Boy (Jour 2)",
+      "d": "2024-09-05",
+      "n": [
+        "Peg O' My Heart",
+        "Gold Boy",
+        "Etrange Festival",
+        "Nouveaux Talents",
+        "Heart de Nick Cheung"
+      ]
+    },
+    {
+      "t": "ETRANGE FESTIVAL 2024 : Sanatorium Under The Sign Of The Hourglass et Kill (Jour 1)",
+      "d": "2024-09-04",
+      "n": [
+        "Sanatorium Under The Sign",
+        "Etrange Festival",
+        "Stephen Quay Synopsis",
+        "Kill de Nikhil Nagesh Bhat",
+        "New Delhi"
+      ]
+    },
+    {
+      "t": "ETRANGE FESTIVAL 2024 : Mon programme et mes attentes (Jour 0)",
+      "d": "2024-09-03",
+      "n": [
+        "Etrange Festival"
+      ]
+    },
+    {
+      "t": "CANNES 2024 : Parthenope, Grand Tour et Motel Destino (Jour 9)",
+      "d": "2024-05-23",
+      "n": [
+        "Grand Tour",
+        "Motel Destino",
+        "Festival de Cannes",
+        "Paolo Sorrentino",
+        "Miguel Gomes"
+      ]
+    },
+    {
+      "t": "CANNES 2024 : Anora, Marcello Mio et Maria (Jour 8)",
+      "d": "2024-05-22",
+      "n": [
+        "Marcello Mio",
+        "Festival de Cannes",
+        "Sean Baker",
+        "Christophe Honoré",
+        "Jessica Palud"
+      ]
+    },
+    {
+      "t": "CANNES 2024 : Le Procès du Chien, The Apprentice et The Shrouds (Les Linceuls) (Jour 7)",
+      "d": "2024-05-21",
+      "n": [
+        "Procès du Chien",
+        "Festival de Cannes",
+        "Certain Regard",
+        "Ali Abbasi",
+        "David Cronenberg"
+      ]
+    },
+    {
+      "t": "CANNES 2024 : Caught By The Tides, Limonov et The Substance (Jour 6)",
+      "d": "2024-05-20",
+      "n": [
+        "Caught By The Tides",
+        "Festival de Cannes",
+        "Jia Zhangke",
+        "Jia Zhang-ke",
+        "Limonov de Kirill Serebrennikov"
+      ]
+    },
+    {
+      "t": "CANNES 2024 : Armand, Emilia Perez, C'est Pas Moi et Rumours (Jour 5)",
+      "d": "2024-05-19",
+      "n": [
+        "Emilia Perez",
+        "C'est Pas Moi",
+        "Festival de Cannes",
+        "Renate Reinsve",
+        "Armand de Halfdan Ullmann"
+      ]
+    },
+    {
+      "t": "CANNES 2024 : Bird, Vingt Dieux, Kinds of Kindness et Oh Canada (Jour 4)",
+      "d": "2024-05-18",
+      "n": [
+        "Vingt Dieux",
+        "Oh Canada",
+        "Festival de Cannes",
+        "Kindness de Yorgos Lantimos",
+        "Certain Regard"
+      ]
+    },
+    {
+      "t": "CANNES 2024 : Megalopolis et Rendez Vous Avec Pol Pot (Jour 3)",
+      "d": "2024-05-17",
+      "n": [
+        "Rendez Vous Avec Pol",
+        "Festival de Cannes",
+        "Cannes Premiere",
+        "Megalopolis de Francis Ford Coppola",
+        "New Rome"
+      ]
+    },
+    {
+      "t": "CANNES 2024 : Le Deuxième Acte, Diamant Brut, Furiosa et Pigen Med Nalen (Jour 2)",
+      "d": "2024-05-16",
+      "n": [
+        "Deuxième Acte",
+        "Diamant Brut",
+        "Pigen Med Nalen",
+        "Festival de Cannes",
+        "Furiosa de Geogre Miller"
+      ]
+    },
+    {
+      "t": "CANNES 2024 : Annonce de ma couverture et de mes attentes (Jour 0)",
+      "d": "2024-05-14",
+      "n": [
+        "Festival de Cannes"
+      ]
+    },
+    {
+      "t": "NOUS LES LEROY, MONKEY MAN ET CIVIL WAR : LES FILMS D'AVRIL 2024 #1",
+      "d": "2024-04-20",
+      "n": [
+        "Monkey Man",
+        "Civil War",
+        "Leroy de Florent Bernard",
+        "Sandrine Leroy",
+        "Monkey Man de Dev Patel"
+      ]
+    },
+    {
+      "t": "LA SALLE DES PROFS, LA JEUNE FILLE ET LES PAYSANS, KUNG FU PANDA 4 : LES FILMS DE MARS 2024",
+      "d": "2024-04-05",
+      "n": [
+        "Salle des Profs",
+        "Jeune Fille",
+        "Kung Fu Panda",
+        "Çatak Synopsis",
+        "Carla Nowak"
+      ]
+    },
+    {
+      "t": "NOUVEAU PRINCE : ENTRETIEN AVEC CLEMENT LACROIX ET BAURA CHIV (réalisateurs)",
+      "d": "2023-12-24",
+      "n": [
+        "Daily Movies",
+        "Clément Lacroix",
+        "Baura Chiv",
+        "Nouveau Prince Nouveau Prince",
+        "Baura Chiv Synopsis"
+      ]
+    },
+    {
+      "t": "PIFFF 2023 JOUR 7 : DARIO ARGENTO, HITCHER, CLOTURE ET PALMARES !",
+      "d": "2023-12-13",
+      "n": [
+        "Paris International Fantastic Film",
+        "Dario Argento Panico",
+        "There's Something",
+        "Dario Argento Panico de Simone",
+        "Scafaldi Synopsis"
+      ]
+    },
+    {
+      "t": "PIFFF 2023 JOUR 6 : LAST STRAW ET THE COFFEE TABLE",
+      "d": "2023-12-12",
+      "n": [
+        "Paris International Fantastic Film",
+        "Last Straw",
+        "Coffee Table",
+        "Last Straw de Alan Scott",
+        "Neal Synopsis"
+      ]
+    },
+    {
+      "t": "PIFFF 2023 JOUR 4 : EN BOUCLE, A L'INTERIEUR, LATE NIGHT WITH THE DEVIL, WAKE UP ET RUN AND KILL",
+      "d": "2023-12-10",
+      "n": [
+        "Paris International Fantastic Film",
+        "En Boucle",
+        "Late Night With The",
+        "Wake Up",
+        "En Boucle de Junta Yamaguchi"
+      ]
+    },
+    {
+      "t": "PIFFF 2023 JOUR 3 : THE SACRIFICE GAME, HALFWAY HOME, L'ENFER DES ARMES ET STOPMOTION",
+      "d": "2023-12-09",
+      "n": [
+        "Paris International Fantastic Film",
+        "Sacrifice Game",
+        "Halfway Hom",
+        "Enfer des Armes",
+        "Sacrifice Game de Jennifer"
+      ]
+    },
+    {
+      "t": "PIFFF 2023 JOUR 2 : VERMINES ET PROPERTY",
+      "d": "2023-12-08",
+      "n": [
+        "Paris International Fantastic Film",
+        "Vermines de Sébastien",
+        "Property de Daniel Bandeira Synopsis",
+        "God Bless de Hamza"
+      ]
+    },
+    {
+      "t": "PIFFF 2023 JOUR 1 : OUVERTURE ET GODZILLA MINUS ONE",
+      "d": "2023-12-07",
+      "n": [
+        "Paris International Fantastic Film",
+        "Godzilla Minus One",
+        "Godzilla Minus One de Takashi",
+        "Yamazaki Synopsis",
+        "Seconde Guerre"
+      ]
+    },
+    {
+      "t": "PIFFF 2023 JOUR 0 : ANNONCE DE MA COUVERTURE + MES HYPES POUR LE FESTIVAL",
+      "d": "2023-12-06",
+      "n": [
+        "Paris International Fantastic Film"
+      ]
+    },
+    {
+      "t": "CONANN (2023)",
+      "d": "2023-12-05",
+      "n": [
+        "Bertrand Mandico",
+        "Karine Durance"
+      ]
+    },
+    {
+      "t": "DUMB MONEY (2023)",
+      "d": "2023-12-01",
+      "n": [
+        "Dumb Money",
+        "Craig Gillespie",
+        "Wall Street",
+        "Keith Gill",
+        "Mensch Agency"
+      ]
+    },
+    {
+      "t": "HUNGER GAMES : LA BALLADE DU SERPENT ET DE L'OISEAU CHANTEUR (2023)",
+      "d": "2023-11-18",
+      "n": [
+        "Hunger Games",
+        "Ballade du Serpent",
+        "Oiseau Chanteur",
+        "Francis Lawrence",
+        "Lucy Gray Baird"
+      ]
+    },
+    {
+      "t": "HOW TO HAVE SEX (2023)",
+      "d": "2023-11-15",
+      "n": [
+        "Molly Manning Walker",
+        "To Have Sex",
+        "Makna Presse",
+        "Condor Films",
+        "Monia Chokri"
+      ]
+    },
+    {
+      "t": "LE GARCON ET LE HERON (2023)",
+      "d": "2023-10-31",
+      "n": [
+        "Hayao Miyazaki",
+        "Salles Obscures"
+      ]
+    },
+    {
+      "t": "ETRANGE FESTIVAL 2023 JOUR 9 : ON THE LINE, THE THEORY OF EVERYTHING ET DON'T BUY THE SELLER",
+      "d": "2023-09-14",
+      "n": [
+        "Etrange Festival",
+        "Don't Buy The Seller",
+        "Line de Gok",
+        "Sun Kim Synopsis",
+        "Everything de Timm Kröger Synopsis"
+      ]
+    },
+    {
+      "t": "ETRANGE FESTIVAL 2023 JOUR 8 : KENNEDY ET CONCRETE UTOPIA",
+      "d": "2023-09-13",
+      "n": [
+        "Etrange Festival",
+        "Concrete Utopia",
+        "Kennedy de Anurag Kashyap Synopsis",
+        "Concrete Utopia de Um Tae-hwa",
+        "Hwang Gung"
+      ]
+    },
+    {
+      "t": "ETRANGE FESTIVAL 2023 JOUR 7 : GOLIATH, CARNIFEX ET YOU'LL NEVER FIND ME",
+      "d": "2023-09-12",
+      "n": [
+        "Etrange Festival",
+        "You'll Never Find Me",
+        "Goliath de Adilkhan Yerzhanov Synopsis",
+        "Carnifex de Sean Lahiff Synopsis",
+        "Josiah Allen"
+      ]
+    },
+    {
+      "t": "ETRANGE FESTIVAL 2023 JOUR 5 : AMERICAN CARNAGE, MOON GARDEN ET EMBRYO LARVA BUTTERFLY",
+      "d": "2023-09-10",
+      "n": [
+        "Etrange Festival",
+        "American Carnage",
+        "Moon Garden",
+        "Embryo Larva Butterfly",
+        "American Carnage de Diego Hallivis"
+      ]
+    },
+    {
+      "t": "ETRANGE FESTIVAL 2023 JOUR 4 : LE FESTIN NU, COMME UN LUNDI ET THE ROUNDUP : NO WAY OUT",
+      "d": "2023-09-09",
+      "n": [
+        "Etrange Festival",
+        "Festin Nu de David Cronenberg",
+        "Nouveaux Talents",
+        "Comme Un Lundi",
+        "No Way Out"
+      ]
+    },
+    {
+      "t": "ETRANGE FESTIVAL 2023 JOUR 3 : THE SURVIVAL OF KINDNESS ET THE SWEET EAST",
+      "d": "2023-09-08",
+      "n": [
+        "Etrange Festival",
+        "Sweet East",
+        "Kindness de Rolf de Heer Synopsis",
+        "Sweet East de Sean",
+        "Price Williams Synopsis"
+      ]
+    }
+  ]
 }

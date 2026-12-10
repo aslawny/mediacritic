@@ -26,39 +26,626 @@
     "culture"
   ],
   "addedAt": "2026-05-23",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "episodes_recents": [
+    {
+      "titre": "S03E17 • SOS MUF ! #3 : Y a pas de questions bêtes",
+      "date": "2026-12-06",
+      "noms": [
+        "Animation Magic Inspecteur Gadget",
+        "Bruno Bianchi",
+        "Andy Heyward",
+        "Trivial Pursuit",
+        "Chris Haney",
+        "Bonne Paye",
+        "Maison du Porc",
+        "Fantastique Famille Madrigal"
+      ],
+      "audio": "https://sphinx.acast.com/p/open/s/662932b46b51e80012ebc7df/e/6b1313951f77d4a315e23501/media.mp3",
+      "duree": 6857
+    },
     {
       "titre": "S03E16 • Il s'agit de nos adelphes",
       "date": "2026-11-25",
+      "noms": [
+        "France Gallla Maison de Jules",
+        "Jean Gabin",
+        "Monsieur Lambert",
+        "Elisabetta Gnone",
+        "Alessandro Barbucci",
+        "John Musker",
+        "Andrew Adamson",
+        "Pyjama Sam"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/662932b46b51e80012ebc7df/e/6b0617db21102685827f518a/media.mp3",
       "duree": 9521
     },
     {
       "titre": "S03E15 • Muffin à la Citrouille",
       "date": "2026-10-31",
+      "noms": [
+        "C'est Halloween",
+        "Joyeux Halloween",
+        "Troie de Boullele",
+        "Scary Skeletons",
+        "Paco Plaza",
+        "Big Adventure",
+        "Garden Wall",
+        "Hélène Bruller"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/662932b46b51e80012ebc7df/e/6ae5d9cd7f979512c114009c/media.mp3",
       "duree": 4757
     },
     {
       "titre": "S03E14 • Anatomie d'une mouette",
       "date": "2026-10-22",
+      "noms": [
+        "Mouette Rieuse",
+        "Yann Barthès",
+        "Pascal Praud",
+        "Yaya Jalloux"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/662932b46b51e80012ebc7df/e/6ad900e285adacac7de49204/media.mp3",
       "duree": 6961
     },
     {
       "titre": "S03E13 • Le podcast des Mimi Cracra",
       "date": "2026-09-28",
+      "noms": [
+        "Comic Strip",
+        "Serge Gainsbourg",
+        "Brigitte Bardot",
+        "Fernand Dineur",
+        "Bande Dessinée",
+        "Mini Frac",
+        "Christopher Nolan",
+        "Steve Sheraton"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/662932b46b51e80012ebc7df/e/6aba963ff4720dfefb1db5f8/media.mp3",
       "duree": 6615
-    },
-    {
-      "titre": "S03E12 • Écouter des bébés cadum",
-      "date": "2026-09-13",
-      "audio": "https://sphinx.acast.com/p/open/s/662932b46b51e80012ebc7df/e/6aa5fc29c939da279518fa03/media.mp3",
-      "duree": 2502
     }
   ],
-  "derniere_activite": "2026-11-25",
-  "frequence_jours": 16
+  "derniere_activite": "2026-12-06",
+  "frequence_jours": 15,
+  "passages": [
+    {
+      "t": "S03E17 • SOS MUF ! #3 : Y a pas de questions bêtes",
+      "d": "2026-12-06",
+      "n": [
+        "Animation Magic Inspecteur Gadget",
+        "Bruno Bianchi",
+        "Andy Heyward",
+        "Trivial Pursuit",
+        "Chris Haney"
+      ]
+    },
+    {
+      "t": "S03E16 • Il s'agit de nos adelphes",
+      "d": "2026-11-25",
+      "n": [
+        "France Gallla Maison de Jules",
+        "Jean Gabin",
+        "Monsieur Lambert",
+        "Elisabetta Gnone",
+        "Alessandro Barbucci"
+      ]
+    },
+    {
+      "t": "S03E15 • Muffin à la Citrouille",
+      "d": "2026-10-31",
+      "n": [
+        "C'est Halloween",
+        "Joyeux Halloween",
+        "Troie de Boullele",
+        "Scary Skeletons",
+        "Paco Plaza"
+      ]
+    },
+    {
+      "t": "S03E14 • Anatomie d'une mouette",
+      "d": "2026-10-22",
+      "n": [
+        "Mouette Rieuse",
+        "Yann Barthès",
+        "Pascal Praud",
+        "Yaya Jalloux"
+      ]
+    },
+    {
+      "t": "S03E13 • Le podcast des Mimi Cracra",
+      "d": "2026-09-28",
+      "n": [
+        "Mimi Cracra",
+        "Comic Strip",
+        "Serge Gainsbourg",
+        "Brigitte Bardot",
+        "Fernand Dineur"
+      ]
+    },
+    {
+      "t": "S03E12 • Écouter des bébés cadum",
+      "d": "2026-09-13",
+      "n": [
+        "Frac Picardie",
+        "Mini Frac",
+        "Chris Sanders"
+      ]
+    },
+    {
+      "t": "S03E11 • Encore un coup du schtroumpf farceur !",
+      "d": "2026-08-27",
+      "n": [
+        "Lucky Luke",
+        "Pénélope Bagieu",
+        "Emil Ferris",
+        "Littéralement Proust",
+        "François Ruffin"
+      ]
+    },
+    {
+      "t": "S03E10 • Chasseuses de dédicaces",
+      "d": "2026-07-31",
+      "n": [
+        "Bande Dessinée",
+        "Maëlle Reat",
+        "Pénélope Bagieu",
+        "Chien Fou",
+        "Lolita Couturier"
+      ]
+    },
+    {
+      "t": "S03E09 • Mi-cuit avant la Nuit",
+      "d": "2026-07-16",
+      "n": [
+        "Needed Me"
+      ]
+    },
+    {
+      "t": "S03E08 • SOS MUF ! #2 : Consultantes en tout",
+      "d": "2026-07-06",
+      "n": [
+        "Bugs Bunny",
+        "François Hollande",
+        "Jack Lang",
+        "Jean-Pierre Mocky",
+        "Renan Luce"
+      ]
+    },
+    {
+      "t": "S03E07 • Mini moto dans un slibard",
+      "d": "2026-06-14",
+      "n": [
+        "Quatre Sœurs",
+        "Malika Ferdjoukh",
+        "Rolling Stones",
+        "John Pasche",
+        "Benny Feldman"
+      ]
+    },
+    {
+      "t": "S03E06 • Corset orange et toque en peluche",
+      "d": "2026-06-03",
+      "n": [
+        "Future Awards",
+        "Ultime Fanbase",
+        "France Soir",
+        "Horoscope Quotidien",
+        "Charles Trenet"
+      ]
+    },
+    {
+      "t": "S03E05 • L'évidence de la pâte à modeler",
+      "d": "2026-05-16",
+      "n": [
+        "Léa Bozier",
+        "David Lynch",
+        "Dark Crystal",
+        "Jim Henson",
+        "Delphine Seyrig"
+      ]
+    },
+    {
+      "t": "S03E04 • On a tous une vache en nous",
+      "d": "2026-04-23",
+      "n": [
+        "Sens Cri-trique",
+        "Jacques Demy",
+        "Planning Familial",
+        "Cinéma Orson Welles",
+        "Violette Leduc"
+      ]
+    },
+    {
+      "t": "Uvel Matin • L'émission du mercredi 1er avril 2026 - Partie 3/3 • UFM",
+      "d": "2026-04-09",
+      "n": [
+        "Uvel Matin",
+        "Lounge Jazz Elevator Music",
+        "Mykola Odnoroh",
+        "But It's Tavern Music",
+        "Hans Zimmer"
+      ]
+    },
+    {
+      "t": "S03E02 • Le bodycount de Bernard Arnault",
+      "d": "2026-03-21",
+      "n": [
+        "Bernard Arnault",
+        "Faux Léa Passion",
+        "Animal Crossing",
+        "Thierry Jaspart",
+        "Steven Universe"
+      ]
+    },
+    {
+      "t": "S03E01 • La saison du downfall",
+      "d": "2026-03-07",
+      "n": [
+        "Agatha Christie",
+        "Stardew Valley",
+        "Eric Barone",
+        "Good Morning England",
+        "Richard Curtis"
+      ]
+    },
+    {
+      "t": "MUF Saison 3 • Teaser",
+      "d": "2026-03-04",
+      "n": [
+        "Antoine Halbaut Musique",
+        "Dmitrii Kolesnikov",
+        "Pixabay Hébergé"
+      ]
+    },
+    {
+      "t": "S02E24 • Bourré au Zizi Coin Coin",
+      "d": "2026-01-31",
+      "n": [
+        "Zizi Coin Coin",
+        "Mouloud Achour",
+        "Parc Saint-Pierre",
+        "Edgar Cayce",
+        "Olivier Fagnère"
+      ]
+    },
+    {
+      "t": "S02E23 • L'entretien d'embûche",
+      "d": "2026-01-21",
+      "n": [
+        "France Travail",
+        "Joyeux Noël",
+        "Lounge Relaxing Background Music",
+        "Mikhaïl Smusev",
+        "Eugénie Bidaut"
+      ]
+    },
+    {
+      "t": "S02E22 • Fortes en ping-pong",
+      "d": "2025-12-17",
+      "n": [
+        "Ping Pong",
+        "Marion Bernard",
+        "Léa Babé",
+        "Moite Moite",
+        "Kim Bradford"
+      ]
+    },
+    {
+      "t": "S02E21 • Spawn en train de chier",
+      "d": "2025-12-04",
+      "n": [
+        "Dream Track de Mosimann de Wish",
+        "Sens Cri'trique",
+        "Johnny Hallyday",
+        "Osteria Trudaine",
+        "Paris Ciao"
+      ]
+    },
+    {
+      "t": "S02E20 • SOS MUF !",
+      "d": "2025-11-12",
+      "n": [
+        "Spooky Scary Skeletons",
+        "Andrew Gold",
+        "Henry Selick",
+        "Manu Chao",
+        "Info Club Sandwich"
+      ]
+    },
+    {
+      "t": "S02E19 • Kick Samère",
+      "d": "2025-10-29",
+      "n": [
+        "Kick Samère",
+        "Crazy Frog",
+        "Potes Cast de Yacine",
+        "Didier Cros",
+        "Smiling Friends"
+      ]
+    },
+    {
+      "t": "S02E18 • Bugs Bunny fraude le fisc",
+      "d": "2025-10-22",
+      "n": [
+        "Bugs Bunny",
+        "Blonde Platine",
+        "Physique Personnalité Carrière",
+        "Eugène Pottier",
+        "Anne Sylvestre"
+      ]
+    },
+    {
+      "t": "S02E17 • Pomme et Poire, les meilleures amies du verger",
+      "d": "2025-10-05",
+      "n": [
+        "Yaya Jalloux",
+        "Multi Blindtest",
+        "Premier Amour",
+        "Faire Plays",
+        "Toujours Paris"
+      ]
+    },
+    {
+      "t": "S02E16 • Pécho Gargantua",
+      "d": "2025-09-17",
+      "n": [
+        "Pécho Gargantua",
+        "Chanson des Restos",
+        "Jeanne Puchol",
+        "Céline Bessière",
+        "Sibylle Gollac"
+      ]
+    },
+    {
+      "t": "S02E15 • Pizzeria Pizzicato",
+      "d": "2025-09-04",
+      "n": [
+        "Pizzeria Pizzicato",
+        "L'expo Niki de Saint Phalle",
+        "Jean Tinguely",
+        "Pontus Hulten",
+        "Grand Palais"
+      ]
+    },
+    {
+      "t": "S02E14 • Mufchiasse",
+      "d": "2025-08-20",
+      "n": [
+        "Hélène Rollès",
+        "Florent Bernard",
+        "Adrien Ménielle",
+        "Jean-Baptiste Toussaint",
+        "Mehdi Benchebana"
+      ]
+    },
+    {
+      "t": "S02E13 • Le bruit de la terrasse",
+      "d": "2025-07-31",
+      "n": [
+        "Rachida Dati",
+        "Pretty Gay",
+        "Francis Bacon",
+        "Impact Berliner Kebap",
+        "Clément Cotentin"
+      ]
+    },
+    {
+      "t": "S02E12 • Des asticots dans le paprika",
+      "d": "2025-07-16",
+      "n": [
+        "Madame Figaro",
+        "P'tit Louis",
+        "France Bleu Picardie",
+        "Dominique de Saint-Mars",
+        "Serge Bloch"
+      ]
+    },
+    {
+      "t": "BONUF • Mini avant la Nuit",
+      "d": "2025-07-02",
+      "n": [
+        "Lune des Pirates",
+        "Vache Folle Dingue",
+        "Murmure du Son",
+        "Celebrations Days Festival",
+        "Eddy de Pretto"
+      ]
+    },
+    {
+      "t": "S02E11 • Minuit avant la Pluie",
+      "d": "2025-06-25",
+      "n": [
+        "Phillipe Katerine",
+        "Lune des Pirates",
+        "Chilly Gonzales"
+      ]
+    },
+    {
+      "t": "S02E10 • Le gros trou du cul d'Obélix",
+      "d": "2025-06-11",
+      "n": [
+        "Suivez Ethan",
+        "Cosy Floodcast",
+        "Chorizo Snacker de Wheaty",
+        "David Warren",
+        "Jesse Armstrong"
+      ]
+    },
+    {
+      "t": "S02E09 • Bon anniversaire les p'tits muffins",
+      "d": "2025-05-29",
+      "n": [
+        "Auditeur Peu Convaincant",
+        "Yaya Jalloux",
+        "Signé Furax",
+        "Pierre Dac",
+        "Francis Blanche"
+      ]
+    },
+    {
+      "t": "S02E08 • Rendre hommage au clitoris",
+      "d": "2025-05-14",
+      "n": [
+        "Deux Bons Potes",
+        "Florent Bernard",
+        "Adrien Ménielle",
+        "Nuit Originale",
+        "Thomas Hercouët"
+      ]
+    },
+    {
+      "t": "S02E07 • Vos oreilles bien sales",
+      "d": "2025-04-30",
+      "n": [
+        "Deux Bons Potes",
+        "Cowboys Fringants",
+        "Bruno Podalydès",
+        "Jean Stout",
+        "Anne Germain"
+      ]
+    },
+    {
+      "t": "S02E06 • Deux bons ennemis",
+      "d": "2025-04-16",
+      "n": [
+        "Deux Bon Potes",
+        "Bon Moment",
+        "Multi Blindtest",
+        "Deux Bons Potes",
+        "Florent Bernard"
+      ]
+    },
+    {
+      "t": "FUM #328 • Devenir son propre guide",
+      "d": "2025-04-01",
+      "n": [
+        "Union des Fumeurs Militants",
+        "Marcel Piston",
+        "Jonathan Grille-Pain",
+        "Allen Carr",
+        "Crypto Philo"
+      ]
+    },
+    {
+      "t": "BONUF • Le physique du colibri",
+      "d": "2025-03-27",
+      "n": [
+        "Physique Personnalité Carrière",
+        "Bertrand Jérôme",
+        "Françoise Treussard",
+        "Florent Bernard",
+        "Adrien Ménielle"
+      ]
+    },
+    {
+      "t": "S02E04 • On est des ordures",
+      "d": "2025-03-20",
+      "n": [
+        "Kyan Khojandi",
+        "Touch Detective",
+        "Professeur Layton",
+        "Étrange Village",
+        "Boîte de Pandore"
+      ]
+    },
+    {
+      "t": "S02E03 • Ready Play Erwanent",
+      "d": "2025-03-05",
+      "n": [
+        "Ready Play Erwanent",
+        "Sens Cri",
+        "Suivez Erwanent",
+        "Nikon Film Festival",
+        "Kyan Khojandi"
+      ]
+    },
+    {
+      "t": "S02E02 • Le serial pisseur",
+      "d": "2025-02-20",
+      "n": [
+        "Love Trivia",
+        "Musc Intime",
+        "Piero Manzoni",
+        "Fred Vargas",
+        "Gilles Monet"
+      ]
+    },
+    {
+      "t": "S02E01 • Cheveux constamment gras",
+      "d": "2025-02-05",
+      "n": [
+        "Fabien Vehlmann",
+        "Patrick Sobral",
+        "Benoît de Saint Chamas",
+        "Patricia Lyfoung",
+        "Julien Neel"
+      ]
+    },
+    {
+      "t": "S01E16 • Y a Ciotti dans ton appart",
+      "d": "2024-12-31",
+      "n": [
+        "Marie de Brauer",
+        "Copain du Web",
+        "Jojo's Bizarre Adventure",
+        "Steel Ball Run",
+        "Hirohiko Araki"
+      ]
+    },
+    {
+      "t": "S01E15 • Vous allez en bouffer du Noël",
+      "d": "2024-12-25",
+      "n": [
+        "Père Noël",
+        "Valentin Blairy",
+        "Fumito Ueda",
+        "L'œuvre de Giorgio De Chirico",
+        "Spider-Man de Sam Raimi"
+      ]
+    },
+    {
+      "t": "S01E14 • Deux connes et deux micros",
+      "d": "2024-12-18",
+      "n": [
+        "Gaston Lagaffe",
+        "Axelle Red",
+        "Benoît Piéron",
+        "Lucie Camous",
+        "Avent de Deux Bons Potes"
+      ]
+    },
+    {
+      "t": "S01E13 • Le pédiluve sur la nuque",
+      "d": "2024-11-20",
+      "n": [
+        "Jacques Chirac",
+        "Sens Cri-trique",
+        "Go Sleep",
+        "Inside Jamel Comedy Club",
+        "Jamel Debbouze"
+      ]
+    },
+    {
+      "t": "S01E12 • King Kong, Godzilla et ton gros daron",
+      "d": "2024-11-13",
+      "n": [
+        "King Kong",
+        "Secret Story",
+        "Bob Razowski",
+        "Kill Marry Fuck",
+        "Ethel Cain"
+      ]
+    },
+    {
+      "t": "S01E11 • Jamais vu une noix aussi dure...",
+      "d": "2024-11-06",
+      "n": [
+        "Green Corner",
+        "One Direction",
+        "Kill Mary Fuck",
+        "David Lefèvre",
+        "L'artiste Kenny Dunkan"
+      ]
+    }
+  ]
 }

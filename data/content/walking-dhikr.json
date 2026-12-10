@@ -26,17 +26,23 @@
     "societe"
   ],
   "addedAt": "2026-05-20",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "episodes_recents": [
     {
       "titre": "Walking dhikr: 133 Al Fatiha",
       "date": "2024-10-21",
+      "noms": [
+        "Al Fatiha"
+      ],
       "audio": "https://anchor.fm/s/c74f4ecc/podcast/play/93322785/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-9-21%2F1a6b4a81-920c-a265-7f48-5e89c3ff58f5.mp3",
       "duree": 2247
     },
     {
       "titre": "Walking dhikr: 1770 Ya Latif",
       "date": "2024-06-12",
+      "noms": [
+        "Ya Latif"
+      ],
       "audio": "https://anchor.fm/s/c74f4ecc/podcast/play/87929127/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-5-12%2F765bf3f9-0804-ce69-2d73-be23cb485a43.mp3",
       "duree": 3562
     },
@@ -54,5 +60,21 @@
     }
   ],
   "derniere_activite": "2024-10-21",
-  "frequence_jours": 130
+  "frequence_jours": 130,
+  "passages": [
+    {
+      "t": "Walking dhikr: 133 Al Fatiha",
+      "d": "2024-10-21",
+      "n": [
+        "Al Fatiha"
+      ]
+    },
+    {
+      "t": "Walking dhikr: 1770 Ya Latif",
+      "d": "2024-06-12",
+      "n": [
+        "Ya Latif"
+      ]
+    }
+  ]
 }

@@ -26,7 +26,7 @@
     "gastronomie",
     "cuisine"
   ],
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "episodes_recents": [
     {
       "titre": "KOME - Discussion de comptoir d'izakaya",
@@ -43,6 +43,15 @@
     {
       "titre": "KOME : épisode 6 - Terre de Vin",
       "date": "2025-06-23",
+      "noms": [
+        "Terre de Vin",
+        "Jesus Christ",
+        "Indication Géographique",
+        "Préfecture de Yamanashi",
+        "Mont Fuji",
+        "Grace Winery",
+        "Pall Mall"
+      ],
       "audio": "https://audio.ausha.co/vp7AAh0Mgd61.mp3?t=1750670257",
       "duree": 2235
     },
@@ -55,10 +64,86 @@
     {
       "titre": "KOME : épisode 4 - Terre d'Anis",
       "date": "2025-04-24",
+      "noms": [
+        "Pays du Soleil Levant"
+      ],
       "audio": "https://audio.ausha.co/oaKR00uLlE2R.mp3?t=1745521752",
       "duree": 2268
     }
   ],
   "derniere_activite": "2025-12-12",
-  "frequence_jours": 31
+  "frequence_jours": 31,
+  "passages": [
+    {
+      "t": "KOME : épisode 6 - Terre de Vin",
+      "d": "2025-06-23",
+      "n": [
+        "Terre de Vin",
+        "Jesus Christ",
+        "Indication Géographique",
+        "Préfecture de Yamanashi",
+        "Mont Fuji"
+      ]
+    },
+    {
+      "t": "KOME : épisode 4 - Terre d'Anis",
+      "d": "2025-04-24",
+      "n": [
+        "Pays du Soleil Levant"
+      ]
+    },
+    {
+      "t": "KOME : épisode 3 - Terre de Shintoïsme",
+      "d": "2025-03-24",
+      "n": [
+        "Terre de Shintoïsme"
+      ]
+    },
+    {
+      "t": "KOME - épisode 9 : Terre de Shochu",
+      "d": "2024-12-20",
+      "n": [
+        "Terre de Shochu",
+        "Patrimoine Mondial Immatériel"
+      ]
+    },
+    {
+      "t": "Kome - épisode 7 : Cuisine Basque & alcools japonais",
+      "d": "2024-09-20",
+      "n": [
+        "Cuisine Basque",
+        "Thomas Galharague",
+        "Pays Basque",
+        "Maison Pariès"
+      ]
+    },
+    {
+      "t": "Kome - épisode 6 : Cheffe nomade & Umami",
+      "d": "2024-08-20",
+      "n": [
+        "Stéphanie Bottreau"
+      ]
+    },
+    {
+      "t": "Kome - épisode 5 : Terre de Cèdres",
+      "d": "2024-07-20",
+      "n": [
+        "Terre de Cèdres"
+      ]
+    },
+    {
+      "t": "Kome - épisode 3 : Terre de Canards",
+      "d": "2024-05-15",
+      "n": [
+        "Terre de Canards"
+      ]
+    },
+    {
+      "t": "Kome - épisode 1 : L'année du Dragon",
+      "d": "2024-02-15",
+      "n": [
+        "L'année du Dragon"
+      ]
+    }
+  ]
 }

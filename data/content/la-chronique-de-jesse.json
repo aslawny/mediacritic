@@ -24,7 +24,7 @@
     "comedie"
   ],
   "addedAt": "2026-05-16",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "avis_publics": {
     "epuise": true,
     "releve": "2026-11-24",
@@ -46,5 +46,79 @@
       "apple:mc/mosthelpful",
       "apple:mc/mostrecent"
     ]
-  }
+  },
+  "episodes_recents": [
+    {
+      "titre": "La cathosphère",
+      "date": "2026-12-08",
+      "noms": [
+        "Billet de Jessé"
+      ],
+      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/04b15355-0338-4630-8aa0-0b12bda51fe3/bcaa0096-121c-4773-9e94-92b74474da99/26834-08.12.2026-ITEMA_24784075-2026F54108S0342-NET_MFI_BFB418F0-EEC5-4839-A705-D2BC9B5A4513-27-db7c2a7fd2b3065401a7f07de4c74c58.m4a",
+      "duree": 197
+    },
+    {
+      "titre": "Le Téléthon",
+      "date": "2026-12-07",
+      "noms": [
+        "Billet de Jessé"
+      ],
+      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/04b15355-0338-4630-8aa0-0b12bda51fe3/034fc4a2-6cc6-4927-b28f-f6a35d938e00/26834-07.12.2026-ITEMA_24782463-2026F54108S0341-NET_MFI_03FB3451-2900-4E86-BDCE-03EFB3954C77-27-325d0d939174930f8c328dc203b0e5d0.m4a",
+      "duree": 243
+    },
+    {
+      "titre": "Le 1er décembre, bientôt la quille !",
+      "date": "2026-12-01",
+      "noms": [
+        "Billet de Jessé"
+      ],
+      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/04b15355-0338-4630-8aa0-0b12bda51fe3/857f4eb0-2d66-41bb-a4c6-5b9b28994dec/26834-01.12.2026-ITEMA_24774743-2026F54108S0335-NET_MFI_AE395B84-FB96-4171-9A3E-590027468385-27-a721bd081f881693470e2bed0eb8f437.m4a",
+      "duree": 207
+    },
+    {
+      "titre": "Le fantôme de Sarah Bernhardt",
+      "date": "2026-11-30",
+      "noms": [
+        "Billet de Jessé",
+        "Sarah Bernhardt"
+      ],
+      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/04b15355-0338-4630-8aa0-0b12bda51fe3/12e24c5c-697e-433b-a19f-e1a78aedad57/26834-30.11.2026-ITEMA_24773065-2026F54108S0334-NET_MFI_7E97F7F2-D4F8-4D2E-B51D-0435A4F1A18C-27-fcd63369ac294abbf075416debe7bb87.m4a",
+      "duree": 249
+    },
+    {
+      "titre": "L’extinction de masse",
+      "date": "2026-11-24",
+      "noms": [
+        "Billet de Jessé"
+      ],
+      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/04b15355-0338-4630-8aa0-0b12bda51fe3/d86dd472-5cf0-445b-95d0-7e850b24b4c1/26834-24.11.2026-ITEMA_24765318-2026F54108S0328-NET_MFI_B1DC9EBD-0932-49A3-B641-DEF1C3318F76-27-caa86544a726cdf2d3e90b5e5ffefe32.m4a",
+      "duree": 251
+    }
+  ],
+  "passages": [
+    {
+      "t": "Le fantôme de Sarah Bernhardt",
+      "d": "2026-11-30",
+      "n": [
+        "Sarah Bernhardt"
+      ]
+    },
+    {
+      "t": "Les Manifs Awards !",
+      "d": "2026-10-26",
+      "n": [
+        "Manifs Awards",
+        "Music Awards"
+      ]
+    },
+    {
+      "t": "Jessé candidat à l'élection présidentielle",
+      "d": "2026-10-19",
+      "n": [
+        "Benjamin Duhamel"
+      ]
+    }
+  ],
+  "derniere_activite": "2026-12-08",
+  "frequence_jours": 5
 }

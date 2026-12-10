@@ -24,7 +24,7 @@
     "culture"
   ],
   "addedAt": "2026-06-24",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "avis_publics": {
     "epuise": true,
     "releve": "2026-11-15",
@@ -46,5 +46,463 @@
       "apple:mc/mosthelpful",
       "apple:mc/mostrecent"
     ]
-  }
+  },
+  "episodes_recents": [
+    {
+      "titre": "David Moreau : « Chaque concert en famille est un moment privilégié »",
+      "date": "2026-12-09",
+      "noms": [
+        "Sofia Anastasio",
+        "David Moreau"
+      ],
+      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/b5f66d95-85ac-4e1b-a30b-51142e7c9d84/9f8f11e2-548c-4d8f-9ece-71e0be2b37fb/28717-09.12.2026-ITEMA_24785126-2026M55518S0343-NET_MFM_7A25A13E-0888-4145-B191-1F1EB0B8A26C-25-e220cb6336177f5fbd656b2708c62d6e.m4a",
+      "duree": 483
+    },
+    {
+      "titre": "Revue de presse du mercredi 09 décembre 2026",
+      "date": "2026-12-09",
+      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/b5f66d95-85ac-4e1b-a30b-51142e7c9d84/59f208f4-65af-4d81-9fca-939c9aee4bd0/26855-09.12.2026-ITEMA_24785139-2026M19694S0343-NET_MFM_C016CCEF-9787-4C0A-A083-A3EE4EF39075-25-900433a2ae5c149af63d6dd0c45e8e7d.m4a",
+      "duree": 283
+    },
+    {
+      "titre": "Les références musicales de La La Land",
+      "date": "2026-12-09",
+      "noms": [
+        "Max Dozolme",
+        "Damien Chazelle",
+        "Justin Hurwitz",
+        "Philomène Drif Vous"
+      ],
+      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/b5f66d95-85ac-4e1b-a30b-51142e7c9d84/b189eb39-a944-4aee-b219-1c32478f33ff/21713-09.12.2026-ITEMA_24785195-2026M41006S0343-NET_MFM_26F8D63C-C488-481D-BA4D-4491E610314C-25-513d6740d7794389f349c9cf7be05f31.m4a",
+      "duree": 449
+    },
+    {
+      "titre": "Le Bach du matin avec Angela Hewitt",
+      "date": "2026-12-09",
+      "noms": [
+        "Charlotte Landru-Chandès",
+        "Hippolyte Pérès",
+        "Jean-Sébastien Bach",
+        "Angela Hewitt"
+      ],
+      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/b5f66d95-85ac-4e1b-a30b-51142e7c9d84/250ce325-1579-463f-8692-db0ab2319d37/26891-09.12.2026-ITEMA_24785138-2026M53865S0343-NET_MFM_743CB83C-BBF5-4D13-B20F-FA7F2516FA52-25-96bf4b855d32d977b50f2990529e0095.m4a",
+      "duree": 344
+    },
+    {
+      "titre": "La Philharmonie de Paris rassemble les chœurs",
+      "date": "2026-12-09",
+      "noms": [
+        "Philharmonie de Paris",
+        "Sofia Anastasio Vous"
+      ],
+      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/b5f66d95-85ac-4e1b-a30b-51142e7c9d84/b600d1e0-2e95-47c2-91a1-fae7bdd0daa7/26907-09.12.2026-ITEMA_24785127-2026M41008S0343-NET_MFM_820042D2-E300-49FC-B103-B42E8C8F7591-25-2e880d91e9f3339dce2b549bdba20661.m4a",
+      "duree": 252
+    }
+  ],
+  "passages": [
+    {
+      "t": "David Moreau : « Chaque concert en famille est un moment privilégié »",
+      "d": "2026-12-09",
+      "n": [
+        "David Moreau",
+        "Sofia Anastasio"
+      ]
+    },
+    {
+      "t": "Les références musicales de La La Land",
+      "d": "2026-12-09",
+      "n": [
+        "Max Dozolme",
+        "Damien Chazelle",
+        "Justin Hurwitz",
+        "Philomène Drif Vous"
+      ]
+    },
+    {
+      "t": "Le Bach du matin avec Angela Hewitt",
+      "d": "2026-12-09",
+      "n": [
+        "Angela Hewitt",
+        "Hippolyte Pérès",
+        "Jean-Sébastien Bach"
+      ]
+    },
+    {
+      "t": "La Philharmonie de Paris rassemble les chœurs",
+      "d": "2026-12-09",
+      "n": [
+        "Philharmonie de Paris",
+        "Sofia Anastasio Vous"
+      ]
+    },
+    {
+      "t": "Rossini, fan de bons petits plats",
+      "d": "2026-12-09",
+      "n": [
+        "Tournedos Rossini",
+        "Guillaume Tell"
+      ]
+    },
+    {
+      "t": "Musique matin du mercredi 9 décembre 2026",
+      "d": "2026-12-09",
+      "n": [
+        "Hippolyte Pérès",
+        "Max Dozolme",
+        "Sofia Anastasio",
+        "Valentin Lévy-Chaudet",
+        "Mathilde Carissan"
+      ]
+    },
+    {
+      "t": "1955 : Rosa Parks refuse de céder sa place à un passager blanc",
+      "d": "2026-12-08",
+      "n": [
+        "Rosa Parks",
+        "Aude Giger"
+      ]
+    },
+    {
+      "t": "Les inspirations classiques de Björk : Bizet, Ravel, Schoenberg et les autres",
+      "d": "2026-12-08",
+      "n": [
+        "Max Dozolme",
+        "Philomène Drif Vous"
+      ]
+    },
+    {
+      "t": "Le Bach du matin avec Trevor Pinnock",
+      "d": "2026-12-08",
+      "n": [
+        "Trevor Pinnock",
+        "Hippolyte Pérès",
+        "Concerto Brandebourgeois",
+        "Ré Majeur",
+        "Jean-Sébastien Bach"
+      ]
+    },
+    {
+      "t": "Philippe Lafeuille : \"L'humour est une arme de séduction massive dans la danse\"",
+      "d": "2026-12-08",
+      "n": [
+        "Philippe Lafeuille",
+        "Hippolyte Pérès",
+        "Théâtre Bobino",
+        "Mathilde Carissan",
+        "Clémence Luczak"
+      ]
+    },
+    {
+      "t": "Mariage tragique entre Marie-Laure Truffot et Camille Saint-Saëns",
+      "d": "2026-12-08",
+      "n": [
+        "Marie-Laure Truffot",
+        "Camille Saint-Saëns"
+      ]
+    },
+    {
+      "t": "Musique matin du mardi 8 décembre 2026",
+      "d": "2026-12-08",
+      "n": [
+        "Hippolyte Pérès",
+        "Max Dozolme",
+        "Aude Giger",
+        "Valentin Lévy-Chaudet",
+        "Mathilde Carissan"
+      ]
+    },
+    {
+      "t": "Vaslav Nijinski sous l'emprise de son amant, Serge de Diaghilev",
+      "d": "2026-12-07",
+      "n": [
+        "Vaslav Nijinski",
+        "Serge de Diaghilev",
+        "Hippolyte Pérès"
+      ]
+    },
+    {
+      "t": "Le Noël idéal de Benjamin Britten : A Ceremony of Carols",
+      "d": "2026-12-07",
+      "n": [
+        "Benjamin Britten",
+        "Max Dozolme",
+        "Philomène Drif Vous"
+      ]
+    },
+    {
+      "t": "Le Bach du matin avec Steven Osborne",
+      "d": "2026-12-07",
+      "n": [
+        "Steven Osborne",
+        "Jean-Sébastien Bach"
+      ]
+    },
+    {
+      "t": "Odéon, un nouveau jeu de société spécial classique : \"On est partis du métier de musicien d'orchestre pour cré",
+      "d": "2026-12-07",
+      "n": [
+        "Hippolyte Pérès",
+        "Mathilde Carissan",
+        "Clémence Luczak",
+        "Valentin Lévy-Chaudet",
+        "Arthur Rayrole"
+      ]
+    },
+    {
+      "t": "La correspondance osée de Mozart",
+      "d": "2026-12-07",
+      "n": [
+        "Wolfgang Amadeus Mozart"
+      ]
+    },
+    {
+      "t": "Musique matin du lundi 7 décembre 2026",
+      "d": "2026-12-07",
+      "n": [
+        "Hippolyte Pérès",
+        "Max Dozolme",
+        "Valentin Lévy-Chaudet",
+        "Mathilde Carissan",
+        "Clémence Luczak"
+      ]
+    },
+    {
+      "t": "La Nuit de Rameau : mystères et enchantements",
+      "d": "2026-12-05",
+      "n": [
+        "Nuit de Rameau",
+        "Max Dozolme"
+      ]
+    },
+    {
+      "t": "Le Bach du matin Daniel Lozakovich",
+      "d": "2026-12-05",
+      "n": [
+        "Daniel Lozakovich",
+        "Jean-Sébastien Bach"
+      ]
+    },
+    {
+      "t": "Folle Journée de Nantes : Vanessa Wagner prend la relève de l'édition 2027",
+      "d": "2026-12-05",
+      "n": [
+        "Folle Journée de Nantes",
+        "Vanessa Wagner",
+        "Gabrielle Oliveira Guyon",
+        "René Martin",
+        "Mathilde Carissan"
+      ]
+    },
+    {
+      "t": "Oxygène de Jean-Michel Jarre a 50 ans !",
+      "d": "2026-12-04",
+      "n": [
+        "Oxygène de Jean-Michel Jarre",
+        "Max Dozolme",
+        "Jean-Michel Jarre",
+        "Yassine Bouzar Vous"
+      ]
+    },
+    {
+      "t": "Le Bach du matin avec Murray Perahia",
+      "d": "2026-12-04",
+      "n": [
+        "Murray Perahia",
+        "Gabrielle Oliveira Guyon",
+        "Jean-Sébastien Bach"
+      ]
+    },
+    {
+      "t": "À la Roche-sur-Yon, la culture tente de panser les plaies ouvertes par les coupes de la région",
+      "d": "2026-12-04",
+      "n": [
+        "Direction la Roche-sur-Yon",
+        "Sofia Anastasio",
+        "Louis-Valentin Lopez Vous"
+      ]
+    },
+    {
+      "t": "Le chant choral, une pratique ouverte à toutes et tous ?",
+      "d": "2026-12-03",
+      "n": [
+        "Roselyne Bachelot",
+        "Philharmonie de Paris"
+      ]
+    },
+    {
+      "t": "Les blagues musicales de Rayman Legends Retold",
+      "d": "2026-12-03",
+      "n": [
+        "Rayman Legends Retold",
+        "Max Dozolme",
+        "Rayman Legends",
+        "Christophe Héral",
+        "Billy Martin"
+      ]
+    },
+    {
+      "t": "Le Bach du matin avec Friedrich Gulda",
+      "d": "2026-12-03",
+      "n": [
+        "Friedrich Gulda",
+        "Hippolyte Pérès",
+        "Jean-Sébastien Bach"
+      ]
+    },
+    {
+      "t": "Disparition d'Alain Lombard : \"Au pupitre, il y avait une sorte de magnétisme animal\"",
+      "d": "2026-12-03",
+      "n": [
+        "Alain Lombard",
+        "Hippolyte Pérès",
+        "Christian Merlin",
+        "Yassine Bouzar",
+        "Mathilde Carissan"
+      ]
+    },
+    {
+      "t": "Duke Ellington, le baseball avant la musique",
+      "d": "2026-12-03",
+      "n": [
+        "Duke Ellington"
+      ]
+    },
+    {
+      "t": "Musique matin du jeudi 3 décembre 2026",
+      "d": "2026-12-03",
+      "n": [
+        "Hippolyte Pérès",
+        "Yassine Bouzar",
+        "Max Dozolme",
+        "Roselyne Bachelot",
+        "Valentin Lévy-Chaudet"
+      ]
+    },
+    {
+      "t": "Bruce Liu, pianiste : « Je me sens parfois comme un messager entre le compositeur et le public »",
+      "d": "2026-12-02",
+      "n": [
+        "Bruce Liu",
+        "Sofia Anastasio",
+        "Futurs Classiques"
+      ]
+    },
+    {
+      "t": "À quoi pensent les adolescents ? La réponse musicale de Teitur",
+      "d": "2026-12-02",
+      "n": [
+        "Max Dozolme",
+        "Teitur Lassen",
+        "Philomène Drif Vous"
+      ]
+    },
+    {
+      "t": "Le Bach du matin avec Lucas et Arthur Jussen",
+      "d": "2026-12-02",
+      "n": [
+        "Arthur Jussen",
+        "Hippolyte Pérès",
+        "Sieben Choralbearbeitungen",
+        "Johann Sebastian Bach",
+        "Reinhard Febel"
+      ]
+    },
+    {
+      "t": "Entre obstacles et opportunités : paroles de jeunes artistes de moins de 30 ans",
+      "d": "2026-12-02",
+      "n": [
+        "Sofia Anastasio",
+        "Louis-Valentin Lopez Vous"
+      ]
+    },
+    {
+      "t": "Chouchou, la petite princesse de Debussy",
+      "d": "2026-12-02",
+      "n": [
+        "Emma Bardac",
+        "Claude Debussy",
+        "Children's Corner"
+      ]
+    },
+    {
+      "t": "Musique matin du mercredi 2 décembre 2026",
+      "d": "2026-12-02",
+      "n": [
+        "Hippolyte Pérès",
+        "Max Dozolme",
+        "Sofia Anastasio",
+        "Valentin Lévy-Chaudet",
+        "Mathilde Carissan"
+      ]
+    },
+    {
+      "t": "1640 : La guerre de Restauration au Portugal",
+      "d": "2026-12-01",
+      "n": [
+        "Aude Giger"
+      ]
+    },
+    {
+      "t": "La Fille aux cheveux de lin : de Debussy à Frànçois and the Atlas Mountains",
+      "d": "2026-12-01",
+      "n": [
+        "Atlas Mountains",
+        "Max Dozolme",
+        "Claude Debussy",
+        "Philomène Drif Vous"
+      ]
+    },
+    {
+      "t": "Le Bach du matin avec Philippe Herreweghe",
+      "d": "2026-12-01",
+      "n": [
+        "Philippe Herreweghe",
+        "Hippolyte Pérès",
+        "Saint Jean",
+        "Jean-Sébastien Bach",
+        "Collegium Vocale de Gand"
+      ]
+    },
+    {
+      "t": "Saskia De Ville : \"Tchaïkovski aurait pu ne jamais se lancer dans la musique\"",
+      "d": "2026-12-01",
+      "n": [
+        "Saskia De Ville",
+        "Hippolyte Pérès",
+        "Mathilde Carissan",
+        "Clémence Luczak",
+        "Valentin Lévy-Chaudet"
+      ]
+    },
+    {
+      "t": "Nadia Boulanger, frondeuse au Prix de Rome",
+      "d": "2026-12-01",
+      "n": [
+        "Nadia Boulanger",
+        "Prix de Rome"
+      ]
+    },
+    {
+      "t": "Musique matin du mardi 1er décembre 2026",
+      "d": "2026-12-01",
+      "n": [
+        "Hippolyte Pérès",
+        "Max Dozolme",
+        "Aude Giger",
+        "Sofia Anastasio",
+        "Roselyne Bachelot"
+      ]
+    },
+    {
+      "t": "\"L'Après-midi d'un faune\" de Nijinski : une première chorégraphie dans la légende",
+      "d": "2026-11-30",
+      "n": [
+        "Hippolyte Pérès",
+        "Vaslav Nijinski",
+        "Léon Bakst"
+      ]
+    }
+  ],
+  "derniere_activite": "2026-12-09",
+  "frequence_jours": 0
 }

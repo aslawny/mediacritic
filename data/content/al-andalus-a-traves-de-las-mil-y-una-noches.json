@@ -26,7 +26,7 @@
     "societe"
   ],
   "addedAt": "2026-06-06",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "episodes_recents": [
     {
       "titre": "EP16- Tarif",
@@ -43,12 +43,18 @@
     {
       "titre": "EP14- Castillo de Aracena",
       "date": "2021-05-18",
+      "noms": [
+        "Castillo de Aracena"
+      ],
       "audio": "https://anchor.fm/s/5b639b64/podcast/play/33759349/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-4-18%2Fb5bc9ea9-8071-6bf4-6dd8-3481661a1cf4.mp3",
       "duree": 654
     },
     {
       "titre": "EP13- Mezquita de Almonaster",
       "date": "2021-05-18",
+      "noms": [
+        "Mezquita de Almonaster la Real"
+      ],
       "audio": "https://anchor.fm/s/5b639b64/podcast/play/33759289/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-4-18%2Fbfa6f433-0590-14a5-74fa-99b20273205a.mp3",
       "duree": 487
     },
@@ -60,5 +66,43 @@
     }
   ],
   "derniere_activite": "2021-05-18",
-  "frequence_jours": 0
+  "frequence_jours": 0,
+  "passages": [
+    {
+      "t": "EP14- Castillo de Aracena",
+      "d": "2021-05-18",
+      "n": [
+        "Castillo de Aracena"
+      ]
+    },
+    {
+      "t": "EP13- Mezquita de Almonaster",
+      "d": "2021-05-18",
+      "n": [
+        "Mezquita de Almonaster",
+        "Mezquita de Almonaster la Real"
+      ]
+    },
+    {
+      "t": "EP7- Medina Azahara",
+      "d": "2021-05-18",
+      "n": [
+        "Medina Azahara"
+      ]
+    },
+    {
+      "t": "EP4- Fortaleza La Mota",
+      "d": "2021-05-18",
+      "n": [
+        "Fortaleza La Mota"
+      ]
+    },
+    {
+      "t": "EP3 - Los Jardines de la Alhambra",
+      "d": "2021-05-18",
+      "n": [
+        "Los Jardines"
+      ]
+    }
+  ]
 }

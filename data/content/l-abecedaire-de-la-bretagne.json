@@ -23,39 +23,479 @@
     "histoire"
   ],
   "addedAt": "2026-05-16",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "episodes_recents": [
     {
       "titre": "S comme secondaire",
       "date": "2024-06-25",
+      "noms": [
+        "Benjamin Keltz",
+        "Bretagne Secondaire",
+        "Joëlle Bocel",
+        "Arnaud Wassmer",
+        "Bretagne Culture Diversité",
+        "Jeff Alluin"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/715478.mp3?origin=rss",
       "duree": 2371
     },
     {
       "titre": "E comme Enquête",
       "date": "2024-05-15",
+      "noms": [
+        "Julie Lallouët-Geoffroy",
+        "Raphaël Baldos",
+        "Nolwenn Weiler",
+        "Yann-Malo Kerbrat",
+        "Arnaud Wassmer",
+        "Bretagne Culture Diversité",
+        "Jeff Alluin"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/653374.mp3?origin=rss",
       "duree": 2243
     },
     {
       "titre": "L comme littérature",
       "date": "2024-04-22",
+      "noms": [
+        "Francis Favereau",
+        "Skol Vreizh"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/620664.mp3?origin=rss",
       "duree": 2331
     },
     {
       "titre": "M comme Mort",
       "date": "2024-03-15",
+      "noms": [
+        "Yves Coativy",
+        "Université de Bretagne Occidentale",
+        "Centre de Recherche Bretonne",
+        "Musée de Bretagne",
+        "Arnaud Wassmer",
+        "Bretagne Culture Diversité",
+        "Jeff Alluin",
+        "Ilona Hans-Collas"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/560050.mp3?origin=rss",
       "duree": 2170
     },
     {
       "titre": "T comme Transatlantique",
       "date": "2024-02-19",
+      "noms": [
+        "Amérique du Nord",
+        "Zélie Guével",
+        "Jean-Yves Le Disez",
+        "Université de Bretagne Occidentale",
+        "Arnaud Wassmer",
+        "Bretagne Culture Diversité",
+        "Jeff Alluin"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/527557.mp3?origin=rss",
       "duree": 2215
     }
   ],
   "derniere_activite": "2024-06-25",
-  "frequence_jours": 31
+  "frequence_jours": 31,
+  "passages": [
+    {
+      "t": "S comme secondaire",
+      "d": "2024-06-25",
+      "n": [
+        "Benjamin Keltz",
+        "Bretagne Secondaire",
+        "Joëlle Bocel"
+      ]
+    },
+    {
+      "t": "E comme Enquête",
+      "d": "2024-05-15",
+      "n": [
+        "Julie Lallouët-Geoffroy",
+        "Raphaël Baldos",
+        "Nolwenn Weiler",
+        "Yann-Malo Kerbrat"
+      ]
+    },
+    {
+      "t": "L comme littérature",
+      "d": "2024-04-22",
+      "n": [
+        "Francis Favereau",
+        "Skol Vreizh"
+      ]
+    },
+    {
+      "t": "M comme Mort",
+      "d": "2024-03-15",
+      "n": [
+        "Yves Coativy",
+        "Université de Bretagne Occidentale",
+        "Centre de Recherche Bretonne",
+        "Musée de Bretagne",
+        "Ilona Hans-Collas"
+      ]
+    },
+    {
+      "t": "T comme Transatlantique",
+      "d": "2024-02-19",
+      "n": [
+        "Amérique du Nord",
+        "Zélie Guével",
+        "Jean-Yves Le Disez",
+        "Université de Bretagne Occidentale"
+      ]
+    },
+    {
+      "t": "P comme Pays",
+      "d": "2024-01-18",
+      "n": [
+        "Jean-Pierre Montier",
+        "Presses Universitaires de Rennes",
+        "Marc Gontard"
+      ]
+    },
+    {
+      "t": "B comme Bagne",
+      "d": "2023-12-11",
+      "n": [
+        "Sorj Chalandon",
+        "Jules Bonneau"
+      ]
+    },
+    {
+      "t": "#33 M comme Menhirs",
+      "d": "2023-11-15",
+      "n": [
+        "Dominique Sellier",
+        "Presses Universitaires de Rennes"
+      ]
+    },
+    {
+      "t": "Episode 32 : J comme Justice",
+      "d": "2023-10-16",
+      "n": [
+        "Jean-Yves Cavaud",
+        "Bretagne de Nominoë",
+        "Editions Montagnes"
+      ]
+    },
+    {
+      "t": "Episode 31 : A comme agriculture",
+      "d": "2023-09-20",
+      "n": [
+        "Nicolas Legendre",
+        "Anne Lecourt"
+      ]
+    },
+    {
+      "t": "Episode 30!: O comme Odeur avec Roger Faligot",
+      "d": "2023-06-13",
+      "n": [
+        "Roger Faligot"
+      ]
+    },
+    {
+      "t": "Episode 29: S comme Seiz Breur",
+      "d": "2023-05-10",
+      "n": [
+        "Seiz Breur",
+        "Jeanne Malivel",
+        "Olivier Levasseur",
+        "Locus Solus",
+        "Lucile Trunel"
+      ]
+    },
+    {
+      "t": "Episode 28 S comme Science, de la station biologique de Roscoff aux collections naturalistes de l'université d",
+      "d": "2023-04-13",
+      "n": [
+        "Dominique Bernard",
+        "Fabrice Not",
+        "Locus Solus"
+      ]
+    },
+    {
+      "t": "Episode 27 P comme Politique avec Christian Bougeard et Erik Neveu",
+      "d": "2023-03-14",
+      "n": [
+        "Christian Bougeard",
+        "Erik Neveu",
+        "Presses Universitaires de Rennes"
+      ]
+    },
+    {
+      "t": "F comme Frontière - L'Abécédaire de la Bretagne",
+      "d": "2023-02-15",
+      "n": [
+        "Benjamin Keltz",
+        "Philippe Créhange"
+      ]
+    },
+    {
+      "t": "A comme Animaux avec François de Beaulieu et les races bretonnes - L'Abécédaire de la Bretagne",
+      "d": "2023-01-11",
+      "n": [
+        "François de Beaulieu",
+        "Coucou de Rennes"
+      ]
+    },
+    {
+      "t": "H comme Habiter, avec Emmanuel Lepage - L'Abécédaire de la Bretagne",
+      "d": "2022-12-12",
+      "n": [
+        "Emmanuel Lepage",
+        "Valérie Chopin",
+        "Desseins Communs",
+        "Anna Quéré"
+      ]
+    },
+    {
+      "t": "Episode 23 V comme Vin - L'Abécédaire de la Bretagne",
+      "d": "2022-11-14",
+      "n": [
+        "Alain Poulard",
+        "Marcel Jussiaume",
+        "Guy Saindrenan",
+        "Locus Solus",
+        "Pierre Guigui"
+      ]
+    },
+    {
+      "t": "Episode 22 L comme Langue et la loi Molac avec Philippe Blanchet et Jeanne Toutous - L'Abécédaire de la Bretag",
+      "d": "2022-10-12",
+      "n": [
+        "Philippe Blanchet",
+        "Jeanne Toutous",
+        "Anna Quéré"
+      ]
+    },
+    {
+      "t": "I comme île avec Louis Brigand et Jean-Paul Le Bihan - L'Abécédaire de la Bretagne",
+      "d": "2022-09-09",
+      "n": [
+        "Louis Brigand",
+        "Jean-Paul Le Bihan",
+        "Jean-François Villard",
+        "Institut Universitaire Européen",
+        "Anna Quéré"
+      ]
+    },
+    {
+      "t": "Episode 20 N comme Nature, des parcs régionaux de Bretagne au potager Rocambole - L'Abécédaire de la Bretagne",
+      "d": "2022-07-29",
+      "n": [
+        "Luc Bienvenu",
+        "Laurent Houssin",
+        "Tugdual Ruellan",
+        "Hervé Ronné",
+        "Anna Quéré"
+      ]
+    },
+    {
+      "t": "Episode 19 C comme Corsaire avec Dominique Le Brun et Jean-Marie Quéméner - L'Abécédaire de la Bretagne",
+      "d": "2022-07-19",
+      "n": [
+        "Dominique Le Brun",
+        "Jean-Marie Quéméner",
+        "Robert Surcouf",
+        "Anna Quéré"
+      ]
+    },
+    {
+      "t": "Episode 18, M comme migrations - L'Abécédaire de la Bretagne",
+      "d": "2022-06-15",
+      "n": [
+        "Kofi Yamgnane",
+        "Olivier Le Dour",
+        "Commission Européenne",
+        "Locus Solus",
+        "Union des Bretons de Belgique"
+      ]
+    },
+    {
+      "t": "Episode 17, E comme esclavage - L'Abécédaire de la Bretagne",
+      "d": "2022-05-06",
+      "n": [
+        "L'exposition L'abîme",
+        "Krystel Gualdé",
+        "Karfa Diallo",
+        "Anna Quéré"
+      ]
+    },
+    {
+      "t": "Episode 16, C comme celtique - L'Abécédaire de la Bretagne",
+      "d": "2022-04-15",
+      "n": [
+        "Musée de Bretagne",
+        "Manon Six",
+        "Barzaz Breiz",
+        "Nelly Blanchard",
+        "Julien Godest"
+      ]
+    },
+    {
+      "t": "Episode 15, F comme Femme : Colette Cosnier et Anne de Bretagne au travail. - L'Abécédaire de la Bretagne",
+      "d": "2022-03-07",
+      "n": [
+        "Colette Cosnier",
+        "Anne de Bretagne",
+        "Annie Dussuet",
+        "Joël Cornette",
+        "Marie Bashkirtseff"
+      ]
+    },
+    {
+      "t": "#14 U comme Utopie : nuit Debout et Notre-Dame-des-Landes - L'Abécédaire de la Bretagne",
+      "d": "2022-02-10",
+      "n": [
+        "Eleonore Duplay",
+        "Christine Guionnet",
+        "Nuit Debout",
+        "Michel Wieviorka",
+        "Presses Universitaires de Rennes"
+      ]
+    },
+    {
+      "t": "#13 A comme Anonyme : Louise de Quengo, Auguste Brizeux et les duchesses - L'Abécédaire de la Bretagne",
+      "d": "2022-01-20",
+      "n": [
+        "Louise de Quengo",
+        "Auguste Brizeux",
+        "Anne de Bretagne",
+        "Laurence Moal",
+        "Joseph Rio"
+      ]
+    },
+    {
+      "t": "#12 R comme religion - L'Abécédaire de la Bretagne",
+      "d": "2021-12-18",
+      "n": [
+        "Jean-Yves Andrieux",
+        "Presses Universitaires de Rennes",
+        "Luc Chantre",
+        "Yvon Tranvouez"
+      ]
+    },
+    {
+      "t": "#11 M comme maire avec Edmond Hervé - L'Abécédaire de la Bretagne",
+      "d": "2021-11-12",
+      "n": [
+        "Edmond Hervé",
+        "Erwan Le Gall de Bretagne",
+        "Culture Diversité",
+        "Matthieu Boisdron",
+        "Pierre Méhaignerie"
+      ]
+    },
+    {
+      "t": "#10 comme Costume avec Pascal Aumasson - L'Abécédaire de la Bretagne",
+      "d": "2021-10-13",
+      "n": [
+        "Pascal Aumasson",
+        "Jean-Pierre Gonidec",
+        "Solenn Boënnec",
+        "Bigouden de Pont-l",
+        "Erwan Le Gall"
+      ]
+    },
+    {
+      "t": "#9 P comme Peinture avec Denise Delouche et Anne de Stoop - L'Abécédaire de la Bretagne",
+      "d": "2021-09-10",
+      "n": [
+        "Denise Delouche",
+        "Anne de Stoop",
+        "Erwan Le Gall de Bretagne",
+        "Culture Diversité",
+        "Gérard Denizeau"
+      ]
+    },
+    {
+      "t": "#8 B comme Bord de mer avec Gérard Le Bouëdec - L'Abécédaire de la Bretagne",
+      "d": "2021-07-29",
+      "n": [
+        "Gérard Le Bouëdec",
+        "François de Beaulieu",
+        "Golfe du Morbihan",
+        "Erwan Sonnic",
+        "Bretagne Sud"
+      ]
+    },
+    {
+      "t": "#7 C comme Culture avec Roland Becker - L'Abécédaire de la Bretagne",
+      "d": "2021-07-12",
+      "n": [
+        "Roland Becker",
+        "Florence Leroy",
+        "Erwan Le Gall"
+      ]
+    },
+    {
+      "t": "#6 M comme Mer avec Michel Morvan - L'Abécédaire de la Bretagne",
+      "d": "2021-06-17",
+      "n": [
+        "Michel Morvan",
+        "Erwan Le Gall de Bretagne",
+        "Culture Diversité",
+        "Sylviane Llinares",
+        "Malo Durand"
+      ]
+    },
+    {
+      "t": "#5 A comme Arthur avec Christine Ferlampin-Acher - L'Abécédaire de la Bretagne",
+      "d": "2021-05-17",
+      "n": [
+        "Christine Ferlampin-Acher",
+        "Erwan Le Gall de Bretagne",
+        "Culture Diversité",
+        "Alexandre Astier",
+        "Moyen Âge"
+      ]
+    },
+    {
+      "t": "#4 R comme Révolte avec Christian Le Bart - L'Abécédaire de la Bretagne",
+      "d": "2021-04-15",
+      "n": [
+        "Christian Le Bart",
+        "Erwan Le Gall de Bretagne",
+        "Culture Diversité",
+        "Bonnets Rouges",
+        "Gilets Jaunes"
+      ]
+    },
+    {
+      "t": "#3 V comme Ville avec Romain Pasquier - L'Abécédaire de la Bretagne",
+      "d": "2021-03-11",
+      "n": [
+        "Romain Pasquier",
+        "Erwan Le Gall de Bretagne",
+        "Culture Diversité",
+        "Sciences-Po Rennes",
+        "Thibault Tellier"
+      ]
+    },
+    {
+      "t": "#2 G comme Gourmandise avec Bertrand Guillet - L'Abécédaire de la Bretagne",
+      "d": "2021-02-08",
+      "n": [
+        "Bertrand Guillet",
+        "Erwan Le Gall de Bretagne",
+        "Culture Diversité",
+        "Château des Ducs",
+        "Virginie Gorrec"
+      ]
+    },
+    {
+      "t": "#1. P comme Populaire avec Alain Croix - L'Abécédaire de la Bretagne",
+      "d": "2021-01-08",
+      "n": [
+        "Alain Croix",
+        "Erwan Le Gall de Bretagne",
+        "Culture Diversité",
+        "Presses Universitaires de Rennes",
+        "Thierry Guidet"
+      ]
+    }
+  ]
 }

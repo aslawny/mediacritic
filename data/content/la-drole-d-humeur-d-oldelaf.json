@@ -24,7 +24,7 @@
     "comedie"
   ],
   "addedAt": "2026-06-18",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "avis_publics": {
     "epuise": true,
     "releve": "2026-11-11",
@@ -46,5 +46,251 @@
       "apple:mc/mosthelpful",
       "apple:mc/mostrecent"
     ]
-  }
+  },
+  "episodes_recents": [
+    {
+      "titre": "Fan de La BO",
+      "date": "2026-06-26",
+      "noms": [
+        "Bande Originale"
+      ],
+      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/74941d65-69de-46eb-a9db-234b192f8f80/43ad13f9-c600-4174-9ac5-87f72f0323d1/15275-26.06.2026-ITEMA_24570416-2026F53439S0177-NET_MFI_5397FB00-77EC-43F6-837E-12D9F6134951-27-487ef0afd2049793ff1d7ac7333cdf4c.m4a",
+      "duree": 173
+    },
+    {
+      "titre": "FanCaro",
+      "date": "2026-06-25",
+      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/74941d65-69de-46eb-a9db-234b192f8f80/59a5f37b-0ed9-42dd-9355-40ab92a85d73/13939-25.06.2026-ITEMA_24568361-2026F53439S0176-NET_MFI_AE02D718-F22B-4C53-916C-A84C5C1BB3B4-27-eacc2a5f75668913dd63ffed9b04fb30.m4a",
+      "duree": 176
+    },
+    {
+      "titre": "Fan de Simon Abkarian et d’Antonin Baudry",
+      "date": "2026-06-24",
+      "noms": [
+        "Simon Abkarian",
+        "Antonin Baudry",
+        "Bataille de Gaulle"
+      ],
+      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/74941d65-69de-46eb-a9db-234b192f8f80/2ed264c4-a592-408a-8237-aaaff7902518/15275-24.06.2026-ITEMA_24566810-2026F53439S0175-NET_MFI_EA863AA2-03E2-4100-9A51-E909F61B4B6D-27-898b153fb91fd0608354ce04e7fdbbc6.m4a",
+      "duree": 190
+    },
+    {
+      "titre": "Fan de Francis Huster et Philippe Torreton",
+      "date": "2026-06-23",
+      "noms": [
+        "Francis Huster",
+        "Philippe Torreton"
+      ],
+      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/74941d65-69de-46eb-a9db-234b192f8f80/bf06374d-a29a-4621-b77e-affa33e5e583/13939-23.06.2026-ITEMA_24564978-2026F53439S0174-NET_MFI_20D0373E-46DA-4937-826B-BBFE89B3760F-27-9156200fad130a9910d74ba7aec779bf.m4a",
+      "duree": 210
+    },
+    {
+      "titre": "Fan de Pauline Clément et Julien Frison",
+      "date": "2026-06-22",
+      "noms": [
+        "Pauline Clément",
+        "Julien Frison",
+        "Martin Darondeau",
+        "Bertrand Usclat"
+      ],
+      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/74941d65-69de-46eb-a9db-234b192f8f80/8471934b-5add-4b56-8b8c-3124e061cb33/15275-22.06.2026-ITEMA_24563404-2026F53439S0173-NET_MFI_D96C41C7-3A01-433D-8867-7BDCD752E13E-27-129bc72c85769a7bd706cf3b9eeccc90.m4a",
+      "duree": 179
+    }
+  ],
+  "passages": [
+    {
+      "t": "Fan de La BO",
+      "d": "2026-06-26",
+      "n": [
+        "Fan de La",
+        "Bande Originale"
+      ]
+    },
+    {
+      "t": "Fan de Simon Abkarian et d’Antonin Baudry",
+      "d": "2026-06-24",
+      "n": [
+        "Fan de Simon Abkarian",
+        "Antonin Baudry",
+        "Simon Abkarian",
+        "Bataille de Gaulle"
+      ]
+    },
+    {
+      "t": "Fan de Francis Huster et Philippe Torreton",
+      "d": "2026-06-23",
+      "n": [
+        "Fan de Francis Huster",
+        "Philippe Torreton",
+        "Francis Huster"
+      ]
+    },
+    {
+      "t": "Fan de Pauline Clément et Julien Frison",
+      "d": "2026-06-22",
+      "n": [
+        "Fan de Pauline Clément",
+        "Julien Frison",
+        "Pauline Clément",
+        "Martin Darondeau",
+        "Bertrand Usclat"
+      ]
+    },
+    {
+      "t": "Fan d’Audrey Fleurot et Ramzy Bedia",
+      "d": "2026-06-19",
+      "n": [
+        "Audrey Fleurot",
+        "Ramzy Bedia"
+      ]
+    },
+    {
+      "t": "Fan d’Anne Marivin et Rudy Milstein",
+      "d": "2026-06-18",
+      "n": [
+        "Anne Marivin",
+        "Rudy Milstein"
+      ]
+    },
+    {
+      "t": "Fan de Dora Tillier et Michel Leclerc",
+      "d": "2026-06-17",
+      "n": [
+        "Fan de Dora Tillier",
+        "Michel Leclerc",
+        "Dora Tillier",
+        "Enfant Roi"
+      ]
+    },
+    {
+      "t": "Fan de Manu Payet et Marie-Julie Baup",
+      "d": "2026-06-16",
+      "n": [
+        "Fan de Manu Payet",
+        "Marie-Julie Baup",
+        "Manu Payet"
+      ]
+    },
+    {
+      "t": "Fan d’Elodie Bouchez et Stanislas Merhar",
+      "d": "2026-06-15",
+      "n": [
+        "Elodie Bouchez",
+        "Stanislas Merhar",
+        "Elodie Meïssonne"
+      ]
+    },
+    {
+      "t": "Fan d’Aïssa Maïga et Manon Fleury",
+      "d": "2026-06-12",
+      "n": [
+        "Aïssa Maïga",
+        "Manon Fleury",
+        "Refugee Food Festival"
+      ]
+    },
+    {
+      "t": "Fan de Virginie Grimaldi",
+      "d": "2026-06-11",
+      "n": [
+        "Fan de Virginie Grimaldi",
+        "Virginie Grimaldi",
+        "D’autres Printemps"
+      ]
+    },
+    {
+      "t": "Fan de Philippe Rebbot",
+      "d": "2026-06-10",
+      "n": [
+        "Fan de Philippe Rebbot",
+        "Philippe Rebbot"
+      ]
+    },
+    {
+      "t": "Fan de Romain Duris et Safy Nebbou",
+      "d": "2026-06-09",
+      "n": [
+        "Fan de Romain Duris",
+        "Safy Nebbou",
+        "Romain Duris"
+      ]
+    },
+    {
+      "t": "Fan de Bruno Solo et Michel Cymes",
+      "d": "2026-06-08",
+      "n": [
+        "Fan de Bruno Solo",
+        "Michel Cymes",
+        "Bruno Solo"
+      ]
+    },
+    {
+      "t": "Fan de Sarah Biasini et Pierre Rochefort",
+      "d": "2026-06-05",
+      "n": [
+        "Fan de Sarah Biasini",
+        "Pierre Rochefort",
+        "Sarah Biasini"
+      ]
+    },
+    {
+      "t": "Fan d’Hervé Le Tellier",
+      "d": "2026-06-04",
+      "n": [
+        "Hervé Le Tellier"
+      ]
+    },
+    {
+      "t": "Fan du rythme de Juliette Binoche",
+      "d": "2026-06-03",
+      "n": [
+        "Juliette Binoche",
+        "En Nous",
+        "Anglais Akram Khan"
+      ]
+    },
+    {
+      "t": "Fan de Caroline Proust et Charles Berling",
+      "d": "2026-06-02",
+      "n": [
+        "Fan de Caroline Proust",
+        "Charles Berling",
+        "Caroline Proust"
+      ]
+    },
+    {
+      "t": "Fan de Camille Chamoux",
+      "d": "2026-06-01",
+      "n": [
+        "Fan de Camille Chamoux",
+        "Camille Chamoux",
+        "Anna Hait"
+      ]
+    },
+    {
+      "t": "Fan de Patrice Duhamel",
+      "d": "2026-05-29",
+      "n": [
+        "Fan de Patrice Duhamel",
+        "Patrice Duhamel",
+        "Crépuscule des Dieux"
+      ]
+    },
+    {
+      "t": "Fan d’Alizé Cornet",
+      "d": "2026-05-28",
+      "n": [
+        "Alizé Cornet"
+      ]
+    },
+    {
+      "t": "Fan d’Audrey Dana",
+      "d": "2026-05-27",
+      "n": [
+        "Audrey Dana"
+      ]
+    }
+  ],
+  "derniere_activite": "2026-06-26",
+  "frequence_jours": 1
 }

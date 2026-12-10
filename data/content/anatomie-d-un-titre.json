@@ -25,39 +25,419 @@
     "critique"
   ],
   "addedAt": "2026-09-26",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "episodes_recents": [
+    {
+      "titre": "BLACK BEAUTY - PORTRAIT D'UNE REINE",
+      "date": "2026-12-03",
+      "noms": [
+        "Florence Mills",
+        "Duke Ellington",
+        "Cotton Club",
+        "Black Beauty",
+        "Harlem Renaissance"
+      ],
+      "audio": "https://audio.ausha.co/omVW08sO3dQv.mp3?t=1796398689",
+      "duree": 213
+    },
+    {
+      "titre": "GOD BLESS THE CHILD - BOYCOTT ET INDÉPENDANCE",
+      "date": "2026-11-26",
+      "noms": [
+        "God Bless",
+        "Billie Holiday"
+      ],
+      "audio": "https://audio.ausha.co/vAxQ8fkZzngQ.mp3?t=1795794986",
+      "duree": 235
+    },
     {
       "titre": "WHAT A WONDERFUL WORLD - CACHER LE BRUIT DES BOMBES",
       "date": "2026-11-19",
+      "noms": [
+        "Louis Armstrong",
+        "Wonderful World",
+        "Bob Dylan",
+        "American Way"
+      ],
       "audio": "https://audio.ausha.co/VxlzJhDkrAaW.mp3?t=1795192653",
       "duree": 259
     },
     {
       "titre": "GEORGIA ON MY MIND - C'EST QUI CELLE LÀ ?",
       "date": "2026-11-12",
+      "noms": [
+        "Hoagy Carmichael",
+        "Frankie Trumbauer",
+        "Sud des Etats-Unis",
+        "Stuart Gorrell",
+        "Georgia On My Mind",
+        "Etat du Sud",
+        "Georgia Carmichael",
+        "Ray Charles"
+      ],
       "audio": "https://audio.ausha.co/Rz4AYhVYMg0n.mp3?t=1794588790",
       "duree": 289
     },
     {
       "titre": "DESAFINADO - LE DÉSACCORD QUI MET TOUT LE MONDE D'ACCORD",
       "date": "2026-11-05",
+      "noms": [
+        "Rua Nascimento Silva",
+        "Rio de Janeiro",
+        "Antonio Carlos Jobim",
+        "Vinicius de Moraes",
+        "Quincy Jones",
+        "Big Band Bossa Nova",
+        "Mercury Records",
+        "George Michael"
+      ],
       "audio": "https://audio.ausha.co/E5XGjhzGP28A.mp3?t=1793983314",
       "duree": 240
-    },
-    {
-      "titre": "CHEROKEE - GRILLE À FACETTES",
-      "date": "2026-10-13",
-      "audio": "https://audio.ausha.co/a0lr1hNDL84L.mp3?t=1791978126",
-      "duree": 217
-    },
-    {
-      "titre": "RHAPSODY IN BLUE - KALÉIDOSCOPIQUE",
-      "date": "2026-10-12",
-      "audio": "https://audio.ausha.co/JGkDNsaL3DzJ.mp3?t=1791887219",
-      "duree": 226
     }
   ],
-  "derniere_activite": "2026-11-19",
-  "frequence_jours": 1
+  "derniere_activite": "2026-12-03",
+  "frequence_jours": 2,
+  "passages": [
+    {
+      "t": "BLACK BEAUTY - PORTRAIT D'UNE REINE",
+      "d": "2026-12-03",
+      "n": [
+        "Florence Mills",
+        "Duke Ellington",
+        "Cotton Club",
+        "Black Beauty",
+        "Harlem Renaissance"
+      ]
+    },
+    {
+      "t": "GOD BLESS THE CHILD - BOYCOTT ET INDÉPENDANCE",
+      "d": "2026-11-26",
+      "n": [
+        "God Bless",
+        "Billie Holiday"
+      ]
+    },
+    {
+      "t": "WHAT A WONDERFUL WORLD - CACHER LE BRUIT DES BOMBES",
+      "d": "2026-11-19",
+      "n": [
+        "Louis Armstrong",
+        "Wonderful World",
+        "Bob Dylan",
+        "American Way"
+      ]
+    },
+    {
+      "t": "GEORGIA ON MY MIND - C'EST QUI CELLE LÀ ?",
+      "d": "2026-11-12",
+      "n": [
+        "Hoagy Carmichael",
+        "Frankie Trumbauer",
+        "Sud des Etats-Unis",
+        "Stuart Gorrell",
+        "Georgia On My Mind"
+      ]
+    },
+    {
+      "t": "DESAFINADO - LE DÉSACCORD QUI MET TOUT LE MONDE D'ACCORD",
+      "d": "2026-11-05",
+      "n": [
+        "Rua Nascimento Silva",
+        "Rio de Janeiro",
+        "Antonio Carlos Jobim",
+        "Vinicius de Moraes",
+        "Quincy Jones"
+      ]
+    },
+    {
+      "t": "CHEROKEE - GRILLE À FACETTES",
+      "d": "2026-10-13",
+      "n": [
+        "Ray Noble",
+        "Indian Suite",
+        "Charlie Barnet Orchestra",
+        "Billy May",
+        "Minton’s Club"
+      ]
+    },
+    {
+      "t": "RHAPSODY IN BLUE - KALÉIDOSCOPIQUE",
+      "d": "2026-10-12",
+      "n": [
+        "Tin Pan Alley",
+        "George Gershwin",
+        "New York Tribune",
+        "Aeolian Hall de Manhattan"
+      ]
+    },
+    {
+      "t": "BLUE MOON - VISER LA LUNE",
+      "d": "2026-10-09",
+      "n": [
+        "Richard Rodgers",
+        "Lorenz Hart",
+        "Grande Dépression",
+        "Adieu Broadway",
+        "Vincent Lopez"
+      ]
+    },
+    {
+      "t": "MACK THE KNIFE - COMPLAINTE D'UNE CRAPULE",
+      "d": "2026-10-08",
+      "n": [
+        "Bertolt Brecht",
+        "Elisabeth Hauptmann",
+        "Kurt Weill",
+        "Jonathan Jeremiah",
+        "Harald Paulsen"
+      ]
+    },
+    {
+      "t": "GOODBYE PORK PIE HAT - REQUIEM POUR UNE TOURTE",
+      "d": "2026-10-07",
+      "n": [
+        "Lester Young",
+        "C’est le New York Times",
+        "Charles Mingus",
+        "Half Note de New York",
+        "Goodbye Pork Pie Hat"
+      ]
+    },
+    {
+      "t": "LUSH LIFE - STANDARD DE LUXE",
+      "d": "2026-10-06",
+      "n": [
+        "Billy Strayhorn",
+        "Duke Ellington",
+        "Peaceful Side",
+        "Peaceful Records",
+        "Carnegie Hall"
+      ]
+    },
+    {
+      "t": "MISTY - ECRAN DE FUMÉE",
+      "d": "2026-10-05",
+      "n": [
+        "Erroll Garner",
+        "Clint Eastwood",
+        "Play Misty",
+        "Mercury Records",
+        "Dakota Stanton"
+      ]
+    },
+    {
+      "t": "NATURE BOY - BURN BABYLON",
+      "d": "2026-10-02",
+      "n": [
+        "Nature Boy",
+        "Eden Ahbez",
+        "Natures Boy",
+        "Nat King Cole",
+        "Lincoln Theater de Los Angeles"
+      ]
+    },
+    {
+      "t": "THE PEANUT VENDOR - ET SON PETIT PESANT DE CACAHUÈTES",
+      "d": "2026-10-01",
+      "n": [
+        "Donald Trump",
+        "Moisés Simons",
+        "Rita Montaner",
+        "Columbia Records",
+        "Verve Records"
+      ]
+    },
+    {
+      "t": "SWEET GEORGIA BROWN - EN JAZZ ET EN OS",
+      "d": "2026-09-30",
+      "n": [
+        "Sweet Georgia Brown",
+        "Freeman Davis",
+        "Brother Bones",
+        "Whistling Sam",
+        "Tempo Records"
+      ]
+    },
+    {
+      "t": "HOW DEEP IS THE OCEAN - LA RENAISSANCE D'IRVING BERLIN",
+      "d": "2026-09-29",
+      "n": [
+        "Irving Berlin",
+        "Amérique des Années Folles",
+        "Grande Dépression",
+        "Concernant Berlin",
+        "Max Winslow"
+      ]
+    },
+    {
+      "t": "PERDIDO - SANS BOUSSOLE À LA NOUVELLE ORLÉANS",
+      "d": "2026-09-28",
+      "n": [
+        "Nouvelle Orléans",
+        "Perdido Street",
+        "Buddy Bolden",
+        "Louis Armstrong",
+        "Duke Ellington"
+      ]
+    },
+    {
+      "t": "STORMY WEATHER - COTTON CLUB SOUS TURBULENCES",
+      "d": "2026-09-25",
+      "n": [
+        "Cotton Club",
+        "Jack Johnson",
+        "Owney Madden",
+        "Sing Sing",
+        "Duke Ellington"
+      ]
+    },
+    {
+      "t": "AUTUMN LEAVES - ITINÉRAIRE DE FEUILLES MORTES",
+      "d": "2026-09-24",
+      "n": [
+        "Sarah Bernhardt",
+        "Joseph Kosma",
+        "Michel Carné",
+        "Portes de La Nuit",
+        "Jacques Prévert"
+      ]
+    },
+    {
+      "t": "MY FAVORITE THINGS - THE SOUND OF COLTRANE",
+      "d": "2026-09-23",
+      "n": [
+        "Favorite Things",
+        "Mélodie du Bonheur",
+        "Miles Davis",
+        "John Coltrane",
+        "Giant Steps"
+      ]
+    },
+    {
+      "t": "AUTUMN IN NEW YORK - AMERICAN EQUINOX",
+      "d": "2026-09-22",
+      "n": [
+        "Vernon Duke",
+        "Thumbs Up",
+        "Autumn In New York",
+        "Oscar Peterson Sings",
+        "Clefs Records"
+      ]
+    },
+    {
+      "t": "IT DON'T MEAN A THING - IF IT AIN'T GOT THAT BUBBER MIILEY",
+      "d": "2026-09-21",
+      "n": [
+        "Bubber Miley",
+        "Caroline du Sud",
+        "Duke Ellington",
+        "Hollywood Club de Broadway",
+        "Tricky Sam"
+      ]
+    },
+    {
+      "t": "COME SUNDAY - DE LA SUITE DANS LES IDEES",
+      "d": "2026-09-18",
+      "n": [
+        "Duke Ellington",
+        "Carnegie Hall",
+        "Harlem Renaissance",
+        "Come Sunday"
+      ]
+    },
+    {
+      "t": "CONCERTO FOR COOTIE - PAR COOTIE, POUR COOTIE, AVEC COOTIE",
+      "d": "2026-09-17",
+      "n": [
+        "Mobile City",
+        "Cootie Williams",
+        "Edmond Hall",
+        "Chick Webb",
+        "Duke Ellington"
+      ]
+    },
+    {
+      "t": "EPISTROPHY - FIGURE DE STYLE",
+      "d": "2026-09-16",
+      "n": [
+        "Paul Eluard",
+        "Thelonious Monk"
+      ]
+    },
+    {
+      "t": "KING PORTER STOMP - ON N'ARRÊTE PAS LE PROGRÈS",
+      "d": "2026-09-15",
+      "n": [
+        "Nouvelle Orléans",
+        "Hot Jazz",
+        "Louis Armstrong",
+        "Jelly Roll Morton",
+        "King Porter Stomp"
+      ]
+    },
+    {
+      "t": "HONEYSUCKLE ROSE - CECI N'EST PAS UNE FLEUR",
+      "d": "2026-09-14",
+      "n": [
+        "Station Spatiale Internationale",
+        "Dr Helen",
+        "Jésus Christ",
+        "Fats Waller",
+        "Connie’s Inn"
+      ]
+    },
+    {
+      "t": "Stars Fell on Alabama - attaque de Léonides",
+      "d": "2026-09-11",
+      "n": [
+        "Stars Fell",
+        "Florence Gazette",
+        "Carl Carmer",
+        "Frank Perkin",
+        "Mitchell Paris"
+      ]
+    },
+    {
+      "t": "Take the A Trane - Le RER du jazz",
+      "d": "2026-09-10",
+      "n": [
+        "Billy Strayhorn",
+        "Duke Ellington",
+        "Big Apple",
+        "Sugar Hill",
+        "Tito Puente"
+      ]
+    },
+    {
+      "t": "On the Sunnyside of the Street - the dark side of Fats Waller",
+      "d": "2026-09-09",
+      "n": [
+        "Fats Waller",
+        "Anti Grande Dépression",
+        "Maurice Waller"
+      ]
+    },
+    {
+      "t": "Darn That Dream - Shakespeare à Broadway",
+      "d": "2026-09-08",
+      "n": [
+        "Darn That Dream",
+        "William Shakespeare",
+        "Erik Charell",
+        "Nouvelle Orléans",
+        "Louis Armstrong"
+      ]
+    },
+    {
+      "t": "Willow Weep For Me - Rentrée sous les saules",
+      "d": "2026-09-07",
+      "n": [
+        "Willow Weep For Me",
+        "Radcliffe College de Cambridge",
+        "Ann Ronell",
+        "Milt Jackson",
+        "Thelonious Monk Quintet"
+      ]
+    }
+  ]
 }

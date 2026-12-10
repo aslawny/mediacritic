@@ -27,39 +27,102 @@
     "cuisine"
   ],
   "addedAt": "2026-05-23",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "episodes_recents": [
     {
       "titre": "Sous les projecteurs - Rencontre avec Grégory Cuilleron, cuisinier et conférencier découvert dans Un dîner Pre",
       "date": "2025-06-09",
+      "noms": [
+        "Petit Paumé",
+        "Grégory Cuilleron",
+        "Presque Parfait"
+      ],
       "audio": "https://audio.ausha.co/dzLmGfX3k3LV.mp3?t=1749476479",
       "duree": 1422
     },
     {
       "titre": "Sous les projecteurs - Rencontre avec la tatoueuse Alyson Dacher",
       "date": "2025-06-03",
+      "noms": [
+        "Petit Paumé"
+      ],
       "audio": "https://audio.ausha.co/M9ax5Sx3LE0r.mp3?t=1748965221",
       "duree": 940
     },
     {
       "titre": "Sous les projecteurs - Rencontre avec le rappeur El Bobby",
       "date": "2025-05-27",
+      "noms": [
+        "Petit Paumé"
+      ],
       "audio": "https://audio.ausha.co/wEmlJcL8VrV7.mp3?t=1748362050",
       "duree": 1377
     },
     {
       "titre": "Derrière les fourneaux - Maxime Périer, gérant du Café du Peintre",
       "date": "2025-05-13",
+      "noms": [
+        "Maxime Périer",
+        "Café du Peintre",
+        "Petit Paumé"
+      ],
       "audio": "https://audio.ausha.co/dzLmGfGPeVm7.mp3?t=1747147890",
       "duree": 1256
     },
     {
       "titre": "Derrière les fourneaux - Jean-François Têtedoie, co-fondateur du Café Terroir et de Monsieur P",
       "date": "2025-05-07",
+      "noms": [
+        "Café Terroir",
+        "Jean-François Têtedoie",
+        "Petit Paumé"
+      ],
       "audio": "https://audio.ausha.co/jzgplf6wjKA7.mp3?t=1746627214",
       "duree": 1187
     }
   ],
   "derniere_activite": "2025-06-09",
-  "frequence_jours": 7
+  "frequence_jours": 7,
+  "passages": [
+    {
+      "t": "Sous les projecteurs - Rencontre avec Grégory Cuilleron, cuisinier et conférencier découvert dans Un dîner Pre",
+      "d": "2025-06-09",
+      "n": [
+        "Grégory Cuilleron",
+        "Presque Parfait"
+      ]
+    },
+    {
+      "t": "Sous les projecteurs - Rencontre avec la tatoueuse Alyson Dacher",
+      "d": "2025-06-03",
+      "n": [
+        "Alyson Dacher"
+      ]
+    },
+    {
+      "t": "Derrière les fourneaux - Maxime Périer, gérant du Café du Peintre",
+      "d": "2025-05-13",
+      "n": [
+        "Maxime Périer",
+        "Café du Peintre"
+      ]
+    },
+    {
+      "t": "Derrière les fourneaux - Jean-François Têtedoie, co-fondateur du Café Terroir et de Monsieur P",
+      "d": "2025-05-07",
+      "n": [
+        "Jean-François Têtedoie",
+        "Café Terroir"
+      ]
+    },
+    {
+      "t": "Derrière les fourneaux - Khalis, fondateur de Toda et Lyon Eats",
+      "d": "2025-04-21",
+      "n": [
+        "Lyon Eats",
+        "Rue Cuvier",
+        "Khalis Hadjeres"
+      ]
+    }
+  ]
 }

@@ -23,39 +23,537 @@
     "histoire"
   ],
   "addedAt": "2026-07-12",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "episodes_recents": [
+    {
+      "titre": "Promenade et flâneries au domaine de poésie du 4 décembre 2026 : « Avec Jean Hautepierre, poète »",
+      "date": "2026-12-04",
+      "noms": [
+        "Pascal Payen-Appenzeller",
+        "Jean Hautepierre",
+        "L’article Promenade"
+      ],
+      "audio": "https://media.rc.fr/file/RadioCourtoisie/radiocourtoisie/2026/12/2026-12-04-Promenade-et-flaneries-BOB41.mp3",
+      "duree": 3480
+    },
+    {
+      "titre": "Libre journal de Lucien Rabouille du 27 novembre 2026 : « Rémy de Gourmont »",
+      "date": "2026-11-27",
+      "noms": [
+        "Lucien Rabouille",
+        "Vincent Gogibu",
+        "L’article Libre",
+        "Rémy de Gourmont"
+      ],
+      "audio": "https://media.rc.fr/file/RadioCourtoisie/radiocourtoisie/2026/11/2026-11-27-Rabouille-BOB41.mp3",
+      "duree": 5215
+    },
     {
       "titre": "Libre journal des éditeurs du 20 novembre 2026 : « Lecture d’automne avec les écrivains : Michèle Dassas, Marc",
       "date": "2026-11-20",
+      "noms": [
+        "Jean-Paul Naddeo",
+        "Michèle Dassas",
+        "Marc Menant",
+        "Alfred Gilder",
+        "L’article Libre"
+      ],
       "audio": "https://media.rc.fr/file/RadioCourtoisie/radiocourtoisie/2026/11/2026-11-20-Editeurs-BOB66.mp3",
       "duree": 5250
     },
     {
       "titre": "Promenade et flâneries au domaine de poésie du 20 novembre 2026 : « Lucile Montassier, un atelier d’écriture e",
       "date": "2026-11-20",
+      "noms": [
+        "Pascal Payen-Appenzeller",
+        "Lucile Montassier",
+        "L’article Promenade"
+      ],
       "audio": "https://media.rc.fr/file/RadioCourtoisie/radiocourtoisie/2026/11/2026-11-20-Promenade-et-flaneries-BOB35.mp3",
       "duree": 3335
     },
     {
       "titre": "Libre journal de lumière de l’espérance du 5 juillet 2026 : « Une nouvelle approche de la Révolution française",
       "date": "2026-11-15",
+      "noms": [
+        "Olivier Figueras",
+        "Reynald Secher",
+        "Vendée Une",
+        "L’article Libre"
+      ],
       "audio": "https://media.rc.fr/file/RadioCourtoisie/radiocourtoisie/2026/07/2026-07-05-Lumiere-de-l-esperance-BOB46.mp3",
       "duree": 5306
-    },
-    {
-      "titre": "Promenade et flâneries au domaine de poésie du 6 novembre 2026 : « Frédéric Abdrey pour son livre Le Retour du",
-      "date": "2026-11-06",
-      "audio": "https://media.rc.fr/file/RadioCourtoisie/radiocourtoisie/2026/11/2026-11-06-Promenade-et-flanerie-BOB35.mp3",
-      "duree": 3358
-    },
-    {
-      "titre": "Libre journal de lumière de l’espérance du 25 octobre 2026 : « Carlo Acutis, un saint comme autrefois, avec Je",
-      "date": "2026-10-25",
-      "audio": "https://media.rc.fr/file/RadioCourtoisie/radiocourtoisie/2026/10/2026-10-25-Lumiere-de-l-esperance-BOB38.mp3",
-      "duree": 5281
     }
   ],
-  "derniere_activite": "2026-11-20",
-  "frequence_jours": 5
+  "derniere_activite": "2026-12-04",
+  "frequence_jours": 6,
+  "passages": [
+    {
+      "t": "Promenade et flâneries au domaine de poésie du 4 décembre 2026 : « Avec Jean Hautepierre, poète »",
+      "d": "2026-12-04",
+      "n": [
+        "Jean Hautepierre",
+        "Pascal Payen-Appenzeller",
+        "L’article Promenade"
+      ]
+    },
+    {
+      "t": "Libre journal de Lucien Rabouille du 27 novembre 2026 : « Rémy de Gourmont »",
+      "d": "2026-11-27",
+      "n": [
+        "Lucien Rabouille",
+        "Rémy de Gourmont",
+        "Vincent Gogibu"
+      ]
+    },
+    {
+      "t": "Libre journal des éditeurs du 20 novembre 2026 : « Lecture d’automne avec les écrivains : Michèle Dassas, Marc",
+      "d": "2026-11-20",
+      "n": [
+        "Michèle Dassas",
+        "Jean-Paul Naddeo",
+        "Marc Menant",
+        "Alfred Gilder"
+      ]
+    },
+    {
+      "t": "Promenade et flâneries au domaine de poésie du 20 novembre 2026 : « Lucile Montassier, un atelier d’écriture e",
+      "d": "2026-11-20",
+      "n": [
+        "Lucile Montassier",
+        "Pascal Payen-Appenzeller",
+        "L’article Promenade"
+      ]
+    },
+    {
+      "t": "Libre journal de lumière de l’espérance du 5 juillet 2026 : « Une nouvelle approche de la Révolution française",
+      "d": "2026-11-15",
+      "n": [
+        "Olivier Figueras",
+        "Reynald Secher",
+        "Vendée Une"
+      ]
+    },
+    {
+      "t": "Promenade et flâneries au domaine de poésie du 6 novembre 2026 : « Frédéric Abdrey pour son livre Le Retour du",
+      "d": "2026-11-06",
+      "n": [
+        "Frédéric Abdrey",
+        "Pascal Payen-Appenzeller",
+        "L’article Promenade"
+      ]
+    },
+    {
+      "t": "Libre journal de lumière de l’espérance du 25 octobre 2026 : « Carlo Acutis, un saint comme autrefois, avec Je",
+      "d": "2026-10-25",
+      "n": [
+        "Carlo Acutis",
+        "Olivier Figueras",
+        "Jeanne Smits",
+        "Diocèse de Paris Carlo Acutis"
+      ]
+    },
+    {
+      "t": "Libre journal des éditeurs du 23 octobre 2026 : « Les amoureux de Verrières, les souvenirs inachevés et les mi",
+      "d": "2026-10-23",
+      "n": [
+        "Jean-Paul Naddeo",
+        "Maryline Martin",
+        "Sylvain Reisser",
+        "Christine Rolland-Ducrest"
+      ]
+    },
+    {
+      "t": "Promenade et flâneries au domaine de poésie du 23 octobre 2026 : « Isabelle Renaud-Chamska, autour du colloque",
+      "d": "2026-10-23",
+      "n": [
+        "Isabelle Renaud-Chamska",
+        "Pascal Payen-Appenzeller",
+        "L’article Promenade",
+        "Patrice de La Tour du Pin"
+      ]
+    },
+    {
+      "t": "Libre journal de Lucien Rabouille du 2 octobre 2026 : « Philippe Brunet, traducteur de l’Iliade et l’Odyssée »",
+      "d": "2026-10-02",
+      "n": [
+        "Lucien Rabouille",
+        "Philippe Brunet"
+      ]
+    },
+    {
+      "t": "Libre journal des éditeurs du 25 septembre 2026 : « Energie et lecture avec Sylvie Ganter, Sioux Berger, Silva",
+      "d": "2026-09-25",
+      "n": [
+        "Sylvie Ganter",
+        "Sioux Berger",
+        "Jean-Paul Naddeo",
+        "Silvana Bergonzi",
+        "Editions du Rocher Energie"
+      ]
+    },
+    {
+      "t": "Promenade et flâneries au domaine de poésie du 25 septembre 2026 : « Le journal de voyage de Montaigne, avec F",
+      "d": "2026-09-25",
+      "n": [
+        "Pascal Payen-Appenzeller",
+        "Franck Lestringant",
+        "L’article Promenade"
+      ]
+    },
+    {
+      "t": "Histoires à la loupe du 18 septembre 2026 : « L’échange 2 »",
+      "d": "2026-09-18",
+      "n": [
+        "Patrick Simon",
+        "L’article Histoires"
+      ]
+    },
+    {
+      "t": "Libre journal de la douceur de vivre du 12 septembre 2026 : « Sacha Guitry en prison ; De la pop celtique au b",
+      "d": "2026-09-12",
+      "n": [
+        "Sacha Guitry",
+        "Alain Paucard",
+        "Albert Willemetz",
+        "Sacha Guitry Philippe Hervouet"
+      ]
+    },
+    {
+      "t": "Libre journal d’Hugues Sérapion du 25 avril 2026 : « La France peut-elle être réformée ? »",
+      "d": "2026-09-12",
+      "n": [
+        "Hugues Sérapion",
+        "Xavier Fontanet"
+      ]
+    },
+    {
+      "t": "Promenade et flâneries au domaine de poésie du 11 septembre 2026 : « Sentinelles de l’aube avec Raymond Magnar",
+      "d": "2026-09-11",
+      "n": [
+        "Raymond Magnar",
+        "Pascal Payen-Appenzeller",
+        "Frédéric Andreu",
+        "Edouard Mayran de Chamisso",
+        "Raymond Magnand"
+      ]
+    },
+    {
+      "t": "Français mon beau souci du 7 septembre 2026 : « L’histoire des mots, à travers leurs racines et leurs familles",
+      "d": "2026-09-07",
+      "n": [
+        "Marc Favre",
+        "Jean Pruvost",
+        "L’article Français"
+      ]
+    },
+    {
+      "t": "Libre journal des amitiés françaises du 6 septembre 2026 : « Les guerres puniques avec Yann Le Bohec ; Le deux",
+      "d": "2026-09-06",
+      "n": [
+        "Yann Le Bohec",
+        "Thierry Delcourt",
+        "Université de Paris Sorbonne Eric",
+        "Eric Anceau"
+      ]
+    },
+    {
+      "t": "Libre journal de lumière de l’espérance du 6 septembre 2026 : « Entretien avec Bertrand Vergely autour de son ",
+      "d": "2026-09-06",
+      "n": [
+        "Bertrand Vergely",
+        "Isabelle Prêtre",
+        "Dieu Référence"
+      ]
+    },
+    {
+      "t": "Libre journal de Lucien Rabouille du 4 septembre 2026 : « Carl Schmitt, une biographie intellectuelle avec Pie",
+      "d": "2026-09-04",
+      "n": [
+        "Lucien Rabouille",
+        "Carl Schmitt",
+        "Pierre Gentillet",
+        "Jérôme Besnard",
+        "Ghislain Benhessa"
+      ]
+    },
+    {
+      "t": "Libre journal des littératures du 3 septembre 2026 : « Le drame roumain au XXème siècle, autour d’Emil Cioran ",
+      "d": "2026-09-03",
+      "n": [
+        "Emil Cioran",
+        "Lucien Rabouille",
+        "Marilena Lica-Masala",
+        "Florin Popesco",
+        "Lusiana Savaton"
+      ]
+    },
+    {
+      "t": "Libre journal de lumière de l’espérance du 30 août 2026 : « Notre dame de Guadalupe face à l’histoire et à la ",
+      "d": "2026-08-30",
+      "n": [
+        "Olivier Figueras",
+        "Jeanne Smits",
+        "Gérald Valette"
+      ]
+    },
+    {
+      "t": "Libre journal des éditeurs du 13 février 2026 : « Sinatra, Amour et Mafia ; La colonne des Cendres ; Voir gran",
+      "d": "2026-08-28",
+      "n": [
+        "Jean-Paul Naddeo",
+        "Amazing Ameziane",
+        "Claude Rodhain",
+        "Brigitte Legendre",
+        "Sylvana Bergonzi"
+      ]
+    },
+    {
+      "t": "Promenade et flâneries au domaine de poésie du 28 août 2026 : « Un grand moment de poésie avec Jeanne Marie »",
+      "d": "2026-08-28",
+      "n": [
+        "Jeanne Marie",
+        "Pascal Payen-Appenzeller",
+        "Association Esperanza",
+        "L’article Promenade"
+      ]
+    },
+    {
+      "t": "Libre journal de lumière de l’espérance du 9 août 2026 : « La morale et le plaisir 2 »",
+      "d": "2026-08-09",
+      "n": [
+        "Isabelle Prêtre"
+      ]
+    },
+    {
+      "t": "Libre journal de lumière de l’espérance du 2 août 2026 : « Jeanne d’Arc, sainte de l’église ou héroïne de la p",
+      "d": "2026-08-02",
+      "n": [
+        "Olivier Figueras",
+        "Guillaume Bernard",
+        "Pucelle de Lorraine"
+      ]
+    },
+    {
+      "t": "Libre journal des éditeurs du 13 mars 2026 : « Amour, roman et histoire »",
+      "d": "2026-07-31",
+      "n": [
+        "Jean-Paul Naddeo",
+        "Thomas Morales",
+        "Lyane Guillaume",
+        "Silvana Bergonzi"
+      ]
+    },
+    {
+      "t": "Promenade et flâneries au domaine de poésie du 31 juillet 2026 : « Rares papiers de poésie de François Riffard",
+      "d": "2026-07-31",
+      "n": [
+        "François Riffard",
+        "Pascal Payen-Appenzeller",
+        "L’article Promenade"
+      ]
+    },
+    {
+      "t": "Libre journal de la francophonie heureuse : « La Providence chez Bossuet, avec Alain Lanavère et l’abbé Alain ",
+      "d": "2026-07-28",
+      "n": [
+        "Alain Lanavère",
+        "Antoine-Joseph Assaf",
+        "Alain Lorans"
+      ]
+    },
+    {
+      "t": "Au fil des pages du 22 juillet 2026 : « Dernières publications et actualités : conférences et signatures de Je",
+      "d": "2026-07-22",
+      "n": [
+        "Benoît Mancheron",
+        "Jean-Pierre Maugendre",
+        "Renaissance Catholique Jean-Christophe Gruau",
+        "Duquesne Dernières",
+        "L’article Au"
+      ]
+    },
+    {
+      "t": "Libre journal de la transmission du 20 juillet 2026 : « Tout savoir sur la dévotion au Sacré-Cœur : des podcas",
+      "d": "2026-07-20",
+      "n": [
+        "Geneviève Vignes",
+        "Sacré-Cœur de Jésus",
+        "Routes du Rêve",
+        "Alfred Violey"
+      ]
+    },
+    {
+      "t": "Libre journal de la douceur de vivre du 18 juillet 2026 : « Les poèmes mis en musique et chantés avec Thierry ",
+      "d": "2026-07-18",
+      "n": [
+        "Alain Paucard",
+        "Thierry Sajat"
+      ]
+    },
+    {
+      "t": "Promenade et flâneries au domaine de poésie du 17 juillet 2026 : « Pascal Payen-Appenzeller et son dernier liv",
+      "d": "2026-07-17",
+      "n": [
+        "Pascal Payen-Appenzeller",
+        "L’article Promenade"
+      ]
+    },
+    {
+      "t": "Libre journal de Lucien Rabouille du 10 juillet 2026 : « Une vie, une œuvre : Maurice Barrès, avec Michel Guén",
+      "d": "2026-07-10",
+      "n": [
+        "Lucien Rabouille",
+        "Maurice Barrès",
+        "Michel Guén",
+        "Gabriel Pinès",
+        "Michel Guénaire"
+      ]
+    },
+    {
+      "t": "Libre journal des littératures du 14 mai 2026 : « Le drame roumain au XXème siècle, entre Nicolae Ceaușescu et",
+      "d": "2026-07-09",
+      "n": [
+        "Lucien Rabouille",
+        "Traian Sandu",
+        "Marilena Lica-Masala",
+        "Florin Popesco",
+        "Lusiana Savaton"
+      ]
+    },
+    {
+      "t": "Libre journal des éditeurs du 3 juillet 2026 : « Quatre auteurs pour un début début d’été : Sioux Berger, Emma",
+      "d": "2026-07-03",
+      "n": [
+        "Sioux Berger",
+        "Jean-Paul Naddeo",
+        "Emmanuelle de Boyson",
+        "Fanny Brucker",
+        "Emma Becker"
+      ]
+    },
+    {
+      "t": "Promenade et flâneries au domaine de poésie du 3 juillet 2026 : « Deux poètes décédées qui illustrèrent les an",
+      "d": "2026-07-03",
+      "n": [
+        "Pascal Payen-Appenzeller",
+        "Georges Clément",
+        "L’article Promenade"
+      ]
+    },
+    {
+      "t": "Libre journal de la France fidèle du 20 juin 2026 : « Le catholicisme et le progrès technique : avec Jacques d",
+      "d": "2026-06-20",
+      "n": [
+        "Jacques de Guillebon",
+        "Pape Léon"
+      ]
+    },
+    {
+      "t": "Promenade et flâneries au domaine de poésie du 19 juin 2026 : « Evidences et certitudes »",
+      "d": "2026-06-19",
+      "n": [
+        "Pascal Payen-Appenzeller",
+        "Victoria Coronakis",
+        "L’article Promenade"
+      ]
+    },
+    {
+      "t": "Français mon beau souci du 15 juin 2026 : « 70 ans du Concours de l’Eurovision, de la chanson, et son multilin",
+      "d": "2026-06-15",
+      "n": [
+        "Marc Favre",
+        "Jean-Claude Amboise",
+        "Barreau de Paris",
+        "L’article Français"
+      ]
+    },
+    {
+      "t": "Libre journal des littératures du 11 juin 2026 : « Le drame roumain au XXème siècle, entre Nicolae Ceaușescu e",
+      "d": "2026-06-11",
+      "n": [
+        "Lucien Rabouille",
+        "Traian Sandu",
+        "Marilena Lica-Masala",
+        "Florin Popesco",
+        "Lusiana Savaton"
+      ]
+    },
+    {
+      "t": "Libre journal des éditeurs du 5 juin 2026 : « Trois auteurs pour trois lectures d’été : Christine Goguet, Flor",
+      "d": "2026-06-05",
+      "n": [
+        "Christine Goguet",
+        "Jean-Paul Naddeo",
+        "Florian Coupé",
+        "Julien Donadille"
+      ]
+    },
+    {
+      "t": "En toute bonne foi du 31 mai 2026 : « Marie Noël, la rebelle de Dieu »",
+      "d": "2026-05-31",
+      "n": [
+        "Marie Noël",
+        "France Andrieux",
+        "Raymond Magnant",
+        "L’article En"
+      ]
+    },
+    {
+      "t": "Libre journal de la France fidèle du 23 mai 2026 : « Le déclassement des couches populaires, et le mépris dont",
+      "d": "2026-05-23",
+      "n": [
+        "Philippe Richard",
+        "Diane de Bourguesdon"
+      ]
+    },
+    {
+      "t": "Libre journal de la douceur de vivre du 23 mai 2026 : « Du communisme de pénurie (Ceaușescu) au communisme de ",
+      "d": "2026-05-23",
+      "n": [
+        "Alain Paucard",
+        "Radu Portocala",
+        "Isabelle Sojfer"
+      ]
+    },
+    {
+      "t": "Français mon beau souci du 18 mai 2026 : « Maurice Barrès, la vie, l’oeuvre et la postérité d’un homme libre »",
+      "d": "2026-05-18",
+      "n": [
+        "Maurice Barrès",
+        "Marc Favre",
+        "Michel Guénaire",
+        "Dominique Decherf",
+        "L’article Français"
+      ]
+    },
+    {
+      "t": "Libre journal de lumière de l’espérance du 17 mai 2026 : « Dieu veut des dieux, la vie divine »",
+      "d": "2026-05-17",
+      "n": [
+        "Isabelle Prêtre",
+        "Bertrand Vergely"
+      ]
+    },
+    {
+      "t": "Libre journal de chrétienté du 30 avril 2026 : « Le quatrième centenaire de la naissance de madame de sévigné ",
+      "d": "2026-04-30",
+      "n": [
+        "L’abbé Guillaume de Tanoüarn",
+        "Anne Bernet",
+        "Thierry Bouclier"
+      ]
+    },
+    {
+      "t": "Libre journal de la douceur de vivre du 25 avril 2026 : « Sacha Guitry, présent plus que jamais ; Son mariage ",
+      "d": "2026-04-25",
+      "n": [
+        "Sacha Guitry",
+        "Alain Paucard",
+        "Albert Willemetz",
+        "Association des Amis de Sacha Guitry",
+        "Patrick Wagner"
+      ]
+    }
+  ]
 }

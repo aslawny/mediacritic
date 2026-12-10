@@ -25,33 +25,121 @@
     "histoire"
   ],
   "addedAt": "2026-09-20",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "episodes_recents": [
+    {
+      "titre": "FEUX D'ARTIFICE",
+      "date": "2026-12-07",
+      "noms": [
+        "Théâtre des Champs-Elysées",
+        "Jeanine de Bique",
+        "Thomas Hengelbrock",
+        "Coronation Anthem"
+      ],
+      "audio": "https://audio.ausha.co/XE3j6T4Dw4MZ.mp3?t=1796643526",
+      "duree": 449
+    },
+    {
+      "titre": "ÉVEIL DU ROMANTISME",
+      "date": "2026-12-04",
+      "noms": [
+        "Théâtre des Champs-Elysées",
+        "Carolin Widmann",
+        "Michele Spotti"
+      ],
+      "audio": "https://audio.ausha.co/Q6p5auElRE0J.mp3?t=1796384948",
+      "duree": 431
+    },
     {
       "titre": "MOZART REQUIEM",
       "date": "2026-11-13",
+      "noms": [
+        "Philharmonie de Paris",
+        "Maîtrise de Notre-Dame de Paris"
+      ],
       "audio": "https://audio.ausha.co/Q6p5auwvGjkK.mp3?t=1794577984",
       "duree": 408
     },
     {
       "titre": "NUITS TRANSFIGURÉES",
       "date": "2026-10-05",
+      "noms": [
+        "Théâtre du Châtelet",
+        "Izabelé Jankauskaité",
+        "Aimi Kobayashi"
+      ],
       "audio": "https://audio.ausha.co/MANaGc5aaDxd.mp3?t=1791211687",
       "duree": 344
     },
     {
       "titre": "D'UNE PROFONDE LÉGÈRETÉ",
       "date": "2026-09-21",
+      "noms": [
+        "Émeline Concé",
+        "Sophie Guille des Buttes",
+        "Stephie Souppaya",
+        "Livia Stanese",
+        "Florent Pujuila"
+      ],
       "audio": "https://audio.ausha.co/E5XlMc8Kmv35.mp3?t=1790000712",
       "duree": 159
-    },
-    {
-      "titre": "DEUX VIENNE(S)",
-      "date": "2026-09-16",
-      "audio": "https://audio.ausha.co/8QvlduqR0pmD.mp3?t=1789556300",
-      "duree": 271
     }
   ],
-  "derniere_activite": "2026-11-13",
-  "frequence_jours": 14
+  "derniere_activite": "2026-12-07",
+  "frequence_jours": 14,
+  "passages": [
+    {
+      "t": "FEUX D'ARTIFICE",
+      "d": "2026-12-07",
+      "n": [
+        "Jeanine de Bique",
+        "Thomas Hengelbrock",
+        "Coronation Anthem"
+      ]
+    },
+    {
+      "t": "ÉVEIL DU ROMANTISME",
+      "d": "2026-12-04",
+      "n": [
+        "Carolin Widmann",
+        "Michele Spotti"
+      ]
+    },
+    {
+      "t": "MOZART REQUIEM",
+      "d": "2026-11-13",
+      "n": [
+        "Philharmonie de Paris",
+        "Maîtrise de Notre-Dame de Paris"
+      ]
+    },
+    {
+      "t": "NUITS TRANSFIGURÉES",
+      "d": "2026-10-05",
+      "n": [
+        "Théâtre du Châtelet",
+        "Izabelé Jankauskaité",
+        "Aimi Kobayashi"
+      ]
+    },
+    {
+      "t": "D'UNE PROFONDE LÉGÈRETÉ",
+      "d": "2026-09-21",
+      "n": [
+        "Émeline Concé",
+        "Sophie Guille des Buttes",
+        "Stephie Souppaya",
+        "Livia Stanese",
+        "Florent Pujuila"
+      ]
+    },
+    {
+      "t": "DEUX VIENNE(S)",
+      "d": "2026-09-16",
+      "n": [
+        "Alena Baeva",
+        "Philipp von Steinaecker"
+      ]
+    }
+  ]
 }

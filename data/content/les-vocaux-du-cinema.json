@@ -25,39 +25,336 @@
     "critique"
   ],
   "addedAt": "2026-10-29",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "episodes_recents": [
     {
       "titre": "Notre Salut : Vis ma vie de collabo ! - Critique | LVC.24",
       "date": "2026-10-21",
+      "noms": [
+        "Emmanuel Marre",
+        "Swann Arlaud",
+        "Festival de Cannes",
+        "Vocaux du Cinéma",
+        "France de Vichy"
+      ],
       "audio": "https://audio.ausha.co/pJYdGfAEGkWJ.mp3?t=1792527291",
       "duree": 5119
     },
     {
       "titre": "L'Inconnue : Peut-on nous voler notre propre corps ? - Critique | LVC.23",
       "date": "2026-09-05",
+      "noms": [
+        "Arthur Harari",
+        "Léa Seydoux",
+        "Niels Schneider",
+        "Après Diamant",
+        "Cas David Zimmerman",
+        "Lucas Harari",
+        "Festival de Cannes",
+        "David Zimmerman"
+      ],
       "audio": "https://audio.ausha.co/QQzXpiWdPx9e.mp3?t=1788555558",
       "duree": 2606
     },
     {
       "titre": "Disclosure Day : un mauvais Steven Spielberg ? - Critique | LVC.22",
       "date": "2026-06-21",
+      "noms": [
+        "Vocaux du Cinéma",
+        "Disclosure Day",
+        "Steven Spielberg",
+        "Après Rencontres",
+        "Critique de Disclosure Day",
+        "Emily Blunt"
+      ],
       "audio": "https://audio.ausha.co/M9e5NfZZKqRz.mp3?t=1781999641",
       "duree": 2370
     },
     {
       "titre": "L'Être Aimé de Sorogoyen : bas les masques ! - Critique | LVC.21",
       "date": "2026-05-27",
+      "noms": [
+        "Être Aimé",
+        "Rodrigo Sorogoyen",
+        "Festival de Cannes",
+        "Javier Bardem",
+        "Victoria Luengo",
+        "Vocaux du Cinéma"
+      ],
       "audio": "https://audio.ausha.co/9PjYzSr8NJK9.mp3?t=1779832002",
       "duree": 3019
     },
     {
       "titre": "Festival de Cannes 2026 : nos attentes - Les Vocaux du Cinéma | LVC.20",
       "date": "2026-04-21",
+      "noms": [
+        "Festival de Cannes",
+        "Thierry Frémaux",
+        "Asghar Farhadi",
+        "Arthur Harari",
+        "Léa Mysius",
+        "Rodrigo Sorogoyen",
+        "Quentin Dupieux",
+        "Na Hong-jin"
+      ],
       "audio": "https://audio.ausha.co/Lx7EVSg9qn6g.mp3?t=1776697240",
       "duree": 1781
     }
   ],
   "derniere_activite": "2026-10-21",
-  "frequence_jours": 28
+  "frequence_jours": 28,
+  "passages": [
+    {
+      "t": "Notre Salut : Vis ma vie de collabo ! - Critique | LVC.24",
+      "d": "2026-10-21",
+      "n": [
+        "Emmanuel Marre",
+        "Swann Arlaud",
+        "Festival de Cannes",
+        "France de Vichy"
+      ]
+    },
+    {
+      "t": "L'Inconnue : Peut-on nous voler notre propre corps ? - Critique | LVC.23",
+      "d": "2026-09-05",
+      "n": [
+        "Arthur Harari",
+        "Léa Seydoux",
+        "Niels Schneider",
+        "Après Diamant",
+        "Cas David Zimmerman"
+      ]
+    },
+    {
+      "t": "Disclosure Day : un mauvais Steven Spielberg ? - Critique | LVC.22",
+      "d": "2026-06-21",
+      "n": [
+        "Disclosure Day",
+        "Steven Spielberg",
+        "Après Rencontres",
+        "Critique de Disclosure Day",
+        "Emily Blunt"
+      ]
+    },
+    {
+      "t": "L'Être Aimé de Sorogoyen : bas les masques ! - Critique | LVC.21",
+      "d": "2026-05-27",
+      "n": [
+        "Être Aimé de Sorogoyen",
+        "Être Aimé",
+        "Rodrigo Sorogoyen",
+        "Festival de Cannes",
+        "Javier Bardem"
+      ]
+    },
+    {
+      "t": "Festival de Cannes 2026 : nos attentes - Les Vocaux du Cinéma | LVC.20",
+      "d": "2026-04-21",
+      "n": [
+        "Festival de Cannes",
+        "Thierry Frémaux",
+        "Asghar Farhadi",
+        "Arthur Harari",
+        "Léa Mysius"
+      ]
+    },
+    {
+      "t": "Projet Dernière Chance : la SF feel good a-t-elle un avenir ? - Critique | LVC.19",
+      "d": "2026-03-25",
+      "n": [
+        "Projet Dernière Chance",
+        "Project Hail Mary",
+        "Phil Lord",
+        "Christopher Miller",
+        "Jump Street"
+      ]
+    },
+    {
+      "t": "La Grazia de Sorrentino : beauté mélancolique et Toni Servillo au sommet – Critique | LVC.18",
+      "d": "2026-02-11",
+      "n": [
+        "Grazia de Sorrentino",
+        "Toni Servillo",
+        "Paolo Sorrentino",
+        "Mostra de Venise",
+        "Grazia de Paolo Sorrentino"
+      ]
+    },
+    {
+      "t": "Bilan Cinéma 2025 : nos meilleurs films de l'année – Les Vocaux du Cinéma",
+      "d": "2026-01-13",
+      "n": [
+        "Bilan Cinéma",
+        "Lost Highway",
+        "Mission Impossible The Final",
+        "Ans Plus Tard"
+      ]
+    },
+    {
+      "t": "Resurrection de Bi Gan (Cannes 2025) : poésie visuelle ou arnaque cinéphile ? – Critique | LVC.16",
+      "d": "2025-12-22",
+      "n": [
+        "Resurrection de Bi Gan",
+        "Long Day's Journey Into",
+        "Festival de Cannes",
+        "Résurrection de Bi Gan",
+        "Prix du Jury"
+      ]
+    },
+    {
+      "t": "Arco de Ugo Bienvenu : le Ghibli français est-il arrivé ? – Critique animation | LVC.15",
+      "d": "2025-11-04",
+      "n": [
+        "Arco de Ugo Bienvenu",
+        "Ugo Bienvenu"
+      ]
+    },
+    {
+      "t": "Nouvelle Vague de Linklater : pastiche de Godard ou hommage sincère ? – Critique | LVC.14",
+      "d": "2025-10-22",
+      "n": [
+        "Nouvelle Vague de Linklater",
+        "Nouvelle Vague",
+        "Richard Linklater",
+        "Jean-Luc Godard",
+        "Jean-Paul Belmondo"
+      ]
+    },
+    {
+      "t": "Une Bataille Après L'autre de Paul Thomas Anderson : film politique ou provoc ? – Critique | LVC.13",
+      "d": "2025-10-03",
+      "n": [
+        "Bataille Après L'autre",
+        "Paul Thomas Anderson",
+        "Boogie Nights",
+        "Licorice Pizza",
+        "Phantom Thread"
+      ]
+    },
+    {
+      "t": "Sirāt d'Oliver Laxe : Grand Prix Cannes 2025 – Critique avec spoilers | LVC.12",
+      "d": "2025-09-24",
+      "n": [
+        "Oliver Laxe",
+        "Grand Prix Cannes",
+        "Grand Prix",
+        "Grand Prix de Cannes"
+      ]
+    },
+    {
+      "t": "Alpha de Julia Ducournau : génie visuel ou chaos narratif ? – Critique Cannes | LVC.11",
+      "d": "2025-08-26",
+      "n": [
+        "Alpha de Julia Ducournau",
+        "Critique Cannes",
+        "Julia Ducournau",
+        "Or de Titane"
+      ]
+    },
+    {
+      "t": "Les Filles Désir de Prïncia Car : cinéma social marseillais – Critique | LVC.10",
+      "d": "2025-07-25",
+      "n": [
+        "Filles Désir de Prïncia",
+        "Filles Désir",
+        "Prïncia Car",
+        "Quinzaine des Cinéastes"
+      ]
+    },
+    {
+      "t": "28 Ans Plus Tard de Dany Boyle : la suite qui relance la saga ? – Critique | LVC.09",
+      "d": "2025-07-14",
+      "n": [
+        "Ans Plus Tard de Dany",
+        "Ans Plus Tard",
+        "Danny Boyle",
+        "Jours Plus Tard",
+        "Jodie Comer"
+      ]
+    },
+    {
+      "t": "Ballerina (John Wick) avec Ana de Armas : le spin-off valait le coup ? – Critique | LVC.08",
+      "d": "2025-06-20",
+      "n": [
+        "John Wick",
+        "Ana de Armas",
+        "Keanu Reeves",
+        "Eve Macarro",
+        "Len Wiseman"
+      ]
+    },
+    {
+      "t": "Mission Impossible The Final Reckoning : on a tout à dire – Critique ciné | LVC.07",
+      "d": "2025-05-29",
+      "n": [
+        "Mission Impossible The Final",
+        "Ethan Hunt",
+        "Tom Cruise",
+        "Dead Reckoning",
+        "Simon Pegg"
+      ]
+    },
+    {
+      "t": "The Doors d'Oliver Stone et Val Kilmer : hommage à un acteur mythique – Critique | LVC.06",
+      "d": "2025-04-18",
+      "n": [
+        "Oliver Stone",
+        "Val Kilmer",
+        "Jim Morrison",
+        "Meg Ryan",
+        "Batman Forever"
+      ]
+    },
+    {
+      "t": "Mickey 17 de Bong Joon-ho : on est pas d'accord – Critique podcast ciné | LVC.05",
+      "d": "2025-03-11",
+      "n": [
+        "Bong Joon-ho",
+        "Robert Pattinson",
+        "Mickey Barnes"
+      ]
+    },
+    {
+      "t": "Queer de Guadagnino : Burroughs adapté à l'écran, ça donne quoi ? – Critique | LVC.04",
+      "d": "2025-03-06",
+      "n": [
+        "Queer de Guadagnino",
+        "Luca Guadagnino",
+        "Daniel Craig",
+        "James Bond",
+        "Drew Starkey"
+      ]
+    },
+    {
+      "t": "The Brutalist de Brady Corbet : chef-d'œuvre ou film surestimé ? – Critique ciné | LVC.03",
+      "d": "2025-02-24",
+      "n": [
+        "Brutalist de Brady Corbet",
+        "Brady Corbet",
+        "Seconde Guerre",
+        "Adrien Brody",
+        "Guy Pearce"
+      ]
+    },
+    {
+      "t": "Presence de Soderbergh : le film de fantômes qui réinvente le genre – Critique | LVC.02",
+      "d": "2025-02-10",
+      "n": [
+        "Presence de Soderbergh",
+        "Steven Soderbergh",
+        "Lucy Liu"
+      ]
+    },
+    {
+      "t": "Lost Highway de Lynch : hommage ou œuvre à part entière ? – Podcast Critique | LVC.01",
+      "d": "2025-02-03",
+      "n": [
+        "Lost Highway de Lynch",
+        "Lost Highway",
+        "David Lynch",
+        "Lost Highway de David Lynch",
+        "Bill Pullman"
+      ]
+    }
+  ]
 }

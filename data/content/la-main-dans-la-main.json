@@ -23,17 +23,23 @@
     "sciences"
   ],
   "addedAt": "2026-06-06",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "episodes_recents": [
     {
       "titre": "La main dans la main #7 - Julien",
       "date": "2021-04-13",
+      "noms": [
+        "Jean Moulin de Berck"
+      ],
       "audio": "https://fondation-lamap.org/sites/default/files/upload/media/comm/podcast/LMDLM7-julien.mp3",
       "duree": 1192
     },
     {
       "titre": "La main dans la main #6 - Louis",
       "date": "2021-01-20",
+      "noms": [
+        "Jean Rostand"
+      ],
       "audio": "http://www.fondation-lamap.org/sites/default/files/upload/media/comm/podcast/LMDLM6-louis.mp3",
       "duree": 1246
     },
@@ -46,6 +52,9 @@
     {
       "titre": "La main dans la main #4 - Djamila",
       "date": "2019-01-04",
+      "noms": [
+        "Collège Pilote La"
+      ],
       "audio": "http://www.fondation-lamap.org/sites/default/files/upload/media/comm/podcast/LMDLM_04_Djamila.mp3",
       "duree": 958
     },
@@ -57,5 +66,35 @@
     }
   ],
   "derniere_activite": "2021-04-13",
-  "frequence_jours": 83
+  "frequence_jours": 83,
+  "passages": [
+    {
+      "t": "La main dans la main #1 - Fatima",
+      "d": "2018-10-05",
+      "n": [
+        "Enseignement Intégré"
+      ]
+    },
+    {
+      "t": "La main dans la main #4 - Djamila",
+      "d": "2019-01-04",
+      "n": [
+        "Collège Pilote La"
+      ]
+    },
+    {
+      "t": "La main dans la main #6 - Louis",
+      "d": "2021-01-20",
+      "n": [
+        "Jean Rostand"
+      ]
+    },
+    {
+      "t": "La main dans la main #7 - Julien",
+      "d": "2021-04-13",
+      "n": [
+        "Jean Moulin de Berck"
+      ]
+    }
+  ]
 }

@@ -26,39 +26,159 @@
     "numerique"
   ],
   "addedAt": "2026-05-20",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "episodes_recents": [
+    {
+      "titre": "Pirater pour protéger, expliquer pour sensibiliser : la double vie de Waked XY",
+      "date": "2026-12-01",
+      "audio": "https://sphinx.acast.com/p/open/s/695d68a139d31c858847c671/e/6ac612b38c09288fa1955242/media.mp3",
+      "duree": 1234
+    },
     {
       "titre": "Cybercrime : quand le crime organisé copie l’entreprise",
       "date": "2026-11-17",
+      "noms": [
+        "Kimberley Bort"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/695d68a139d31c858847c671/e/6ac3775878903d06c546c8d9/media.mp3",
       "duree": 1451
     },
     {
       "titre": "Au cœur du CLUSIF : comment le collectif prépare les entreprises aux cybermenaces",
       "date": "2026-11-03",
+      "noms": [
+        "Florence Puybareau"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/695d68a139d31c858847c671/e/6ac376d578903d06c546c8d8/media.mp3",
       "duree": 1541
     },
     {
       "titre": "PME : qui veille vraiment sur votre cybersécurité ?",
       "date": "2026-10-20",
+      "noms": [
+        "Philippe Ginot"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/695d68a139d31c858847c671/e/6ab67e1d9438dc54eeae03ea/media.mp3",
       "duree": 1003
     },
     {
       "titre": "Trop d’outils, pas assez de maîtrise : le paradoxe cyber des PME",
       "date": "2026-10-06",
+      "noms": [
+        "Benoît Grunemwald",
+        "Thierry Defois"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/695d68a139d31c858847c671/e/6abb6efcbcfa9ec98aa01be3/media.mp3",
       "duree": 1634
-    },
-    {
-      "titre": "Crise cyber : l’espoir n’est pas une stratégie",
-      "date": "2026-09-22",
-      "audio": "https://sphinx.acast.com/p/open/s/695d68a139d31c858847c671/e/6aaafa967925bbf2121a0055/media.mp3",
-      "duree": 1389
     }
   ],
-  "derniere_activite": "2026-11-17",
-  "frequence_jours": 14
+  "derniere_activite": "2026-12-01",
+  "frequence_jours": 14,
+  "passages": [
+    {
+      "t": "Cybercrime : quand le crime organisé copie l’entreprise",
+      "d": "2026-11-17",
+      "n": [
+        "Kimberley Bort"
+      ]
+    },
+    {
+      "t": "Au cœur du CLUSIF : comment le collectif prépare les entreprises aux cybermenaces",
+      "d": "2026-11-03",
+      "n": [
+        "Florence Puybareau"
+      ]
+    },
+    {
+      "t": "PME : qui veille vraiment sur votre cybersécurité ?",
+      "d": "2026-10-20",
+      "n": [
+        "Philippe Ginot"
+      ]
+    },
+    {
+      "t": "Trop d’outils, pas assez de maîtrise : le paradoxe cyber des PME",
+      "d": "2026-10-06",
+      "n": [
+        "Benoît Grunemwald",
+        "Thierry Defois"
+      ]
+    },
+    {
+      "t": "Crise cyber : l’espoir n’est pas une stratégie",
+      "d": "2026-09-22",
+      "n": [
+        "Élodie Muh",
+        "Hey Cyber",
+        "Référentiel Cyber France"
+      ]
+    },
+    {
+      "t": "Fraude, usurpation, manipulation : les deepfakes arrivent en entreprise",
+      "d": "2026-09-08",
+      "n": [
+        "Claire Poirson"
+      ]
+    },
+    {
+      "t": "Dans les coulisses des grands événements cyber : ce qui inquiète vraiment les entreprises",
+      "d": "2026-05-26",
+      "n": [
+        "Maria Iacono"
+      ]
+    },
+    {
+      "t": "Cybermenaces : comment convaincre sa direction d’augmenter le budget sécurité",
+      "d": "2026-04-28",
+      "n": [
+        "Anne Doré"
+      ]
+    },
+    {
+      "t": "Hacking éthique : où est la ligne ? Du bug bounty à la divulgation responsable",
+      "d": "2026-03-31",
+      "n": [
+        "Gaël Musquet"
+      ]
+    },
+    {
+      "t": "Cybersécurité managée : est-ce que le MDR vaut vraiment le coup ?",
+      "d": "2026-03-10",
+      "n": [
+        "Jérôme Fossat",
+        "Patrimoine Languedocienne",
+        "Guillaume Dos Santos"
+      ]
+    },
+    {
+      "t": "La plus grande faille de votre cybersécurité ? Votre messagerie.",
+      "d": "2026-02-24",
+      "n": [
+        "Philippe Monatte",
+        "Responsable Infrastructure Groupe"
+      ]
+    },
+    {
+      "t": "Cyberattaque : se préparer, réagir, reconstruire",
+      "d": "2026-02-10",
+      "n": [
+        "Laurent Verdier"
+      ]
+    },
+    {
+      "t": "EDR, MDR, XDR… On en parle beaucoup, mais à quoi ça sert vraiment ?",
+      "d": "2026-02-10",
+      "n": [
+        "Grégory Ezrati",
+        "Benoît Grunemwald"
+      ]
+    },
+    {
+      "t": "Être chercheur en cybermenaces, ce n’est pas ce que vous pensez !”",
+      "d": "2026-02-10",
+      "n": [
+        "Mathieu Tartare"
+      ]
+    }
+  ]
 }

@@ -24,7 +24,7 @@
     "culture"
   ],
   "addedAt": "2026-05-16",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "avis_publics": {
     "source": "apple",
     "boutique": "fr",
@@ -50,5 +50,105 @@
         "texte": "Auditeur assidu de Repassez-moi l’standard, je découvre cette émission d’été, tout aussi brillante, à la programmation virtuose, notamment les épisodes consacrés à Jane B. et Stevie Wonder, merci."
       }
     ]
-  }
+  },
+  "episodes_recents": [
+    {
+      "titre": "Hommage à Jean-Claude Vannier",
+      "date": "2026-12-05",
+      "noms": [
+        "Thierry Jousse",
+        "Laurent Valero",
+        "Jean-Claude Vannier",
+        "Xavier Carrère Vous"
+      ],
+      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/59b167d0-8b96-4ea6-a94d-e56c37587009/5a142a43-6362-4ef8-81c7-4aedd1cd4d25/26558-05.12.2026-ITEMA_24780154-2026M25658S0339-NET_MFM_45599076-8337-4ABA-80BF-BFCD003F5E7F-25-5948c8e4f202e3487b29f16129cb54b0.m4a",
+      "duree": 7136
+    },
+    {
+      "titre": "Saravah, 60 ans d'artisanat musical : Pierre Barouh, Brigitte Fontaine, Areski Belkacem et les autres…",
+      "date": "2026-11-28",
+      "noms": [
+        "Thierry Jousse",
+        "Laurent Valero",
+        "Pierre Barouh",
+        "Brigitte Fontaine",
+        "Areski Belkacem",
+        "Jacques Higelin",
+        "Xavier Carrère Vous"
+      ],
+      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/59b167d0-8b96-4ea6-a94d-e56c37587009/464dcb9a-337e-4732-8cf5-d8c4f1a89573/26558-28.11.2026-ITEMA_24771284-2026M25658S0332-NET_MFM_4EE7192D-2F3D-4804-B638-D493A239E82E-25-8a6f4ec8f234c87bcb8623724e9b30f4.m4a",
+      "duree": 7199
+    },
+    {
+      "titre": "Francis Lai, trésors cachés / Prix France Musique/SACEM",
+      "date": "2026-11-21",
+      "noms": [
+        "Thierry Jousse",
+        "Laurent Valero",
+        "Francis Lai",
+        "Xavier Carrère Vous"
+      ],
+      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/59b167d0-8b96-4ea6-a94d-e56c37587009/252b2938-812a-48f2-a304-e9b71723e04a/26558-21.11.2026-ITEMA_24761208-2026M25658S0325-NET_MFM_426AD10D-30CA-4F94-966C-307FC480D4AD-25-80bbc036300dc541b18f902303256984.m4a",
+      "duree": 7158
+    },
+    {
+      "titre": "Arrangeurs du jazz",
+      "date": "2026-11-14",
+      "noms": [
+        "Thierry Jousse",
+        "Laurent Valero",
+        "Xavier Carrère Vous"
+      ],
+      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/59b167d0-8b96-4ea6-a94d-e56c37587009/9f604795-c385-467a-831b-1f8d55f7b9e4/26558-14.11.2026-ITEMA_24751817-2026M25658S0318-NET_MFM_308F69FC-5F66-41EB-A015-F670C8BB2C18-25-eaf37698295ef1bf9f42cc9651e6b8bb.m4a",
+      "duree": 7061
+    },
+    {
+      "titre": "Leonard Cohen, chansons et légendes",
+      "date": "2026-11-07",
+      "noms": [
+        "Thierry Jousse",
+        "Laurent Valero",
+        "Leonard Cohen",
+        "Xavier Carrère Vous"
+      ],
+      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/59b167d0-8b96-4ea6-a94d-e56c37587009/f5ad388f-7fef-4175-ab14-6ad5649e498d/26558-07.11.2026-ITEMA_24742519-2026M25658S0311-NET_MFM_7268C597-029F-49AC-B9F4-0D04963655EC-25-c9e76ed2eea4dd2b0659b890b21a22b6.m4a",
+      "duree": 7177
+    }
+  ],
+  "passages": [
+    {
+      "t": "Hommage à Jean-Claude Vannier",
+      "d": "2026-12-05",
+      "n": [
+        "Jean-Claude Vannier"
+      ]
+    },
+    {
+      "t": "Saravah, 60 ans d'artisanat musical : Pierre Barouh, Brigitte Fontaine, Areski Belkacem et les autres…",
+      "d": "2026-11-28",
+      "n": [
+        "Pierre Barouh",
+        "Brigitte Fontaine",
+        "Areski Belkacem",
+        "Jacques Higelin"
+      ]
+    },
+    {
+      "t": "Francis Lai, trésors cachés / Prix France Musique/SACEM",
+      "d": "2026-11-21",
+      "n": [
+        "Francis Lai",
+        "Prix France Musique"
+      ]
+    },
+    {
+      "t": "Leonard Cohen, chansons et légendes",
+      "d": "2026-11-07",
+      "n": [
+        "Leonard Cohen"
+      ]
+    }
+  ],
+  "derniere_activite": "2026-12-05",
+  "frequence_jours": 7
 }

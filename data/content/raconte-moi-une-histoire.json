@@ -14,8 +14,8 @@
     "apple": {
       "url": "https://podcasts.apple.com/fr/podcast/raconte-moi-une-histoire/id6826860765?uo=2",
       "trackId": 6826860765,
-      "rating": 4.7,
-      "ratingCount": 3,
+      "rating": 4.8,
+      "ratingCount": 4,
       "episodeCount": null
     }
   },
@@ -25,39 +25,511 @@
     "culture"
   ],
   "addedAt": "2026-11-02",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "episodes_recents": [
     {
-      "titre": "Histoire pour Dormir 💤 Jamais Plus | Livre audio",
-      "date": "2026-11-26",
-      "audio": "https://traffic.megaphone.fm/APO7580748586.mp3",
-      "duree": 11910
+      "titre": "Histoire pour Dormir 💤 Hercule Poirot | La Silhouette du Premier Rang | Livre Audio",
+      "date": "2026-12-09",
+      "noms": [
+        "Hercule Poirot",
+        "Frans Hals",
+        "Sir Reginald Ashworth",
+        "Sir Reginald",
+        "Silhouette du Premier",
+        "Agatha Christie"
+      ],
+      "audio": "https://traffic.megaphone.fm/APO9100604776.mp3",
+      "duree": 14869
     },
     {
-      "titre": "Histoire pour Dormir 💤 Miss Marple | Un Meurtre est Prévu à 18h30… | Agatha Christie",
-      "date": "2026-11-25",
-      "audio": "https://traffic.megaphone.fm/APO2669257415.mp3",
-      "duree": 13699
+      "titre": "Histoire pour Dormir 💤 La Bibliothèque des Cœurs Cabossés | Livre audio",
+      "date": "2026-12-08",
+      "noms": [
+        "Broken Wheel",
+        "Katarina Bivald"
+      ],
+      "audio": "https://traffic.megaphone.fm/APO9790937210.mp3",
+      "duree": 3220
     },
     {
-      "titre": "Histoire pour Dormir 💤 Sous le Soleil d'Italie | Livre audio relaxant",
-      "date": "2026-11-24",
-      "audio": "https://traffic.megaphone.fm/APO2375961806.mp3",
-      "duree": 11882
+      "titre": "Histoire pour Dormir 💤 Adrian Monk | Le Mystère des 250 000 Dominos | Livre Audio",
+      "date": "2026-12-07",
+      "noms": [
+        "Adrian Monk",
+        "Lyle Pruitt",
+        "Inspecteur Monk",
+        "Natalie Teeger"
+      ],
+      "audio": "https://traffic.megaphone.fm/APO6852302537.mp3",
+      "duree": 7782
     },
     {
-      "titre": "Histoire pour Dormir 💤 Hercule Poirot | Mort sur le Nil | Livre Audio",
-      "date": "2026-11-23",
-      "audio": "https://traffic.megaphone.fm/APO3611787297.mp3",
-      "duree": 10559
+      "titre": "Histoire pour Dormir 💤 Un Hiver à Paris | Livre audio relaxant",
+      "date": "2026-12-06",
+      "noms": [
+        "Chaleur des Cœurs Solitaires"
+      ],
+      "audio": "https://traffic.megaphone.fm/APO9483178453.mp3",
+      "duree": 12039
     },
     {
-      "titre": "Histoire pour Dormir 💤 Nonnas | Les Recettes du Bonheur | Livre audio relaxant",
-      "date": "2026-11-21",
-      "audio": "https://traffic.megaphone.fm/APO6896815299.mp3",
-      "duree": 18043
+      "titre": "Histoire pour Dormir 💤 Sherlock Holmes | L'Aventure de James Phillimore | Livre Audio",
+      "date": "2026-12-05",
+      "noms": [
+        "Sherlock Holmes",
+        "Baker Street",
+        "Mr James Phillimore",
+        "Campden Hill",
+        "Gregson de Scotland Yard",
+        "Étrange Disparition de James Phillimore",
+        "Sir Arthur Conan Doyle"
+      ],
+      "audio": "https://traffic.megaphone.fm/APO9333483853.mp3",
+      "duree": 7592
     }
   ],
-  "derniere_activite": "2026-11-26",
-  "frequence_jours": 1
+  "derniere_activite": "2026-12-09",
+  "frequence_jours": 1,
+  "passages": [
+    {
+      "t": "Histoire pour Dormir 💤 Hercule Poirot | La Silhouette du Premier Rang | Livre Audio",
+      "d": "2026-12-09",
+      "n": [
+        "Hercule Poirot",
+        "Silhouette du Premier Rang",
+        "Livre Audio",
+        "Frans Hals",
+        "Sir Reginald Ashworth"
+      ]
+    },
+    {
+      "t": "Histoire pour Dormir 💤 La Bibliothèque des Cœurs Cabossés | Livre audio",
+      "d": "2026-12-08",
+      "n": [
+        "Bibliothèque des Cœurs Cabossés",
+        "Broken Wheel",
+        "Katarina Bivald"
+      ]
+    },
+    {
+      "t": "Histoire pour Dormir 💤 Adrian Monk | Le Mystère des 250 000 Dominos | Livre Audio",
+      "d": "2026-12-07",
+      "n": [
+        "Adrian Monk",
+        "Livre Audio",
+        "Lyle Pruitt",
+        "Inspecteur Monk",
+        "Natalie Teeger"
+      ]
+    },
+    {
+      "t": "Histoire pour Dormir 💤 Un Hiver à Paris | Livre audio relaxant",
+      "d": "2026-12-06",
+      "n": [
+        "Chaleur des Cœurs Solitaires"
+      ]
+    },
+    {
+      "t": "Histoire pour Dormir 💤 Sherlock Holmes | L'Aventure de James Phillimore | Livre Audio",
+      "d": "2026-12-05",
+      "n": [
+        "Sherlock Holmes",
+        "Aventure de James Phillimore",
+        "Livre Audio",
+        "Baker Street",
+        "Mr James Phillimore"
+      ]
+    },
+    {
+      "t": "Histoire pour Dormir 💤 Le Bonheur de Vivre à Nouveau | Livre Audio",
+      "d": "2026-12-03",
+      "n": [
+        "Bonheur de Vivre",
+        "Livre Audio",
+        "Fredrik Backman"
+      ]
+    },
+    {
+      "t": "Histoire pour Dormir 💤 Hercule Poirot | Témoin Muet | Livre audio",
+      "d": "2026-12-02",
+      "n": [
+        "Hercule Poirot",
+        "Témoin Muet",
+        "Agatha Christie",
+        "Miss Emily Arundell",
+        "Miss Arundell"
+      ]
+    },
+    {
+      "t": "Histoire pour Dormir 💤 Le Bonheur de Recommencer | Livre audio relaxant",
+      "d": "2026-12-01",
+      "n": [
+        "Bonheur de Recommencer",
+        "Trois Vies"
+      ]
+    },
+    {
+      "t": "Histoire pour dormir 💤 Sherlock Holmes : Les Treize Coups de Minuit",
+      "d": "2026-11-30",
+      "n": [
+        "Sherlock Holmes",
+        "Treize Coups de Minuit",
+        "Baker Street",
+        "Thornscar Hall",
+        "Sir Marmaduke Thorne"
+      ]
+    },
+    {
+      "t": "Histoire pour Dormir 💤 Le Boulanger du Village | Livre Audio",
+      "d": "2026-11-29",
+      "n": [
+        "Boulanger du Village",
+        "Livre Audio",
+        "Pain des Jours Heureux"
+      ]
+    },
+    {
+      "t": "Histoire pour Dormir 💤 Jessica Fletcher | Un Meurtre en Arizona | Livre audio",
+      "d": "2026-11-27",
+      "n": [
+        "Jessica Fletcher",
+        "Mesa Rattlers",
+        "Lorsque Sylvester Cole",
+        "Ty Ramos",
+        "Terrain de Baseball"
+      ]
+    },
+    {
+      "t": "Histoire pour Dormir 💤 Hercule Poirot | Une mémoire d'éléphant | Agatha Christie",
+      "d": "2026-11-27",
+      "n": [
+        "Hercule Poirot",
+        "Agatha Christie",
+        "Célia Ravenscroft",
+        "Ariadne Oliver"
+      ]
+    },
+    {
+      "t": "Histoire pour Dormir 💤 Jamais Plus | Livre audio",
+      "d": "2026-11-26",
+      "n": [
+        "Jamais Plus",
+        "Lily Bloom",
+        "Ryle Kincaid",
+        "It Ends",
+        "Colleen Hoover"
+      ]
+    },
+    {
+      "t": "Histoire pour Dormir 💤 Miss Marple | Un Meurtre est Prévu à 18h30… | Agatha Christie",
+      "d": "2026-11-25",
+      "n": [
+        "Miss Marple",
+        "Agatha Christie",
+        "Little Paddocks",
+        "Chipping Cleghorn"
+      ]
+    },
+    {
+      "t": "Histoire pour Dormir 💤 Sous le Soleil d'Italie | Livre audio relaxant",
+      "d": "2026-11-24",
+      "n": [
+        "Sous le Soleil"
+      ]
+    },
+    {
+      "t": "Histoire pour Dormir 💤 Hercule Poirot | Mort sur le Nil | Livre Audio",
+      "d": "2026-11-23",
+      "n": [
+        "Hercule Poirot",
+        "Livre Audio",
+        "Linnet Ridgeway",
+        "Lorsque Linnet",
+        "Agatha Christie"
+      ]
+    },
+    {
+      "t": "Histoire pour Dormir 💤 Nonnas | Les Recettes du Bonheur | Livre audio relaxant",
+      "d": "2026-11-21",
+      "n": [
+        "Recettes du Bonheur",
+        "Staten Island",
+        "Joe Scaravella"
+      ]
+    },
+    {
+      "t": "Histoire pour Dormir 💤 Miss Marple | La Malédiction de Blackwood Manor | Livre audio",
+      "d": "2026-11-21",
+      "n": [
+        "Miss Marple",
+        "Malédiction de Blackwood Manor",
+        "Saint Mary Mead",
+        "Blackwood Manor",
+        "Dame Blanche"
+      ]
+    },
+    {
+      "t": "Histoire pour Dormir 💤 Le Papillon Blanc | Livre audio",
+      "d": "2026-11-20",
+      "n": [
+        "Papillon Blanc"
+      ]
+    },
+    {
+      "t": "Histoire pour Dormir 💤 Hercule Poirot | Meurtre à Halloween | Agatha Christie",
+      "d": "2026-11-19",
+      "n": [
+        "Hercule Poirot",
+        "Agatha Christie",
+        "Woodleigh Common"
+      ]
+    },
+    {
+      "t": "Histoire pour Dormir 💤 Le Bureau des Enfants Perdus | Livre audio relaxant",
+      "d": "2026-11-18",
+      "n": [
+        "Bureau des Enfants Perdus",
+        "Monsieur Tarel",
+        "Bureau des Enfants"
+      ]
+    },
+    {
+      "t": "Histoire pour Dormir 💤 Miss Marple | Le Train de 16 h 50 | Livre Audio",
+      "d": "2026-11-17",
+      "n": [
+        "Miss Marple",
+        "Livre Audio",
+        "Agatha Christie"
+      ]
+    },
+    {
+      "t": "Histoire pour Dormir 💤 L'Amour au Bout d'une Lettre | Livre Audio",
+      "d": "2026-11-16",
+      "n": [
+        "Livre Audio",
+        "Lettres du Hasard"
+      ]
+    },
+    {
+      "t": "Histoire pour Dormir 💤 Hercule Poirot | Meurtre à Petra| Livre Audio",
+      "d": "2026-11-15",
+      "n": [
+        "Hercule Poirot",
+        "Livre Audio",
+        "Madame Boynton",
+        "Agatha Christie",
+        "Laissez Hercule Poirot"
+      ]
+    },
+    {
+      "t": "Histoire pour Dormir 💤 Adaline | Une Vie Hors du Temps | Livre audio",
+      "d": "2026-11-14",
+      "n": [
+        "Vie Hors du Temps",
+        "Adaline Bowman",
+        "Ellis Jones"
+      ]
+    },
+    {
+      "t": "Histoire pour Dormir 💤 Miss Marple | À l'hôtel Bertram | Agatha Christie |",
+      "d": "2026-11-13",
+      "n": [
+        "Miss Marple",
+        "Agatha Christie"
+      ]
+    },
+    {
+      "t": "Histoire pour Dormir 💤 Hercule Poirot | La Folie des Apparences | Agatha Christie",
+      "d": "2026-11-12",
+      "n": [
+        "Hercule Poirot",
+        "Folie des Apparences",
+        "Agatha Christie"
+      ]
+    },
+    {
+      "t": "Histoire pour Dormir 💤 Le Café des Nuits Silencieuses | Livre audio relaxant",
+      "d": "2026-11-10",
+      "n": [
+        "Café des Nuits Silencieuses"
+      ]
+    },
+    {
+      "t": "Histoire pour Dormir 💤 Sherlock Holmes | L’Aventure du parapluie de Mr Phillimore | Livre audio",
+      "d": "2026-11-09",
+      "n": [
+        "Sherlock Holmes",
+        "Mr Phillimore",
+        "James Phillimore",
+        "Baker Street",
+        "Scotland Yard"
+      ]
+    },
+    {
+      "t": "Histoire pour Dormir 💤 Gran Torino | Livre Audio",
+      "d": "2026-11-08",
+      "n": [
+        "Gran Torino",
+        "Livre Audio",
+        "Walt Kowalski",
+        "Clint Eastwood"
+      ]
+    },
+    {
+      "t": "Histoire pour Dormir 💤 Miss Marple | Le Club du Mardi | Agatha Christie",
+      "d": "2026-11-07",
+      "n": [
+        "Miss Marple",
+        "Club du Mardi",
+        "Agatha Christie"
+      ]
+    },
+    {
+      "t": "Histoire pour Dormir 💤 Hercule Poirot | Le Crime de l’Orient-Express | Livre audio",
+      "d": "2026-11-05",
+      "n": [
+        "Hercule Poirot",
+        "Agatha Christie"
+      ]
+    },
+    {
+      "t": "Histoire pour Dormir 💤 Beauté Cachée | Une Histoire d’Amour et d’Espoir | Livre audio",
+      "d": "2026-11-04",
+      "n": [
+        "Beauté Cachée"
+      ]
+    },
+    {
+      "t": "Histoire pour Dormir 💤 Miss Marple | L’Illusion Fatale | Agatha Christie | Livre audio",
+      "d": "2026-11-03",
+      "n": [
+        "Miss Marple",
+        "Illusion Fatale",
+        "Agatha Christie"
+      ]
+    },
+    {
+      "t": "Histoire pour Dormir 💤 Le Secret des Racines | Livre audio relaxant",
+      "d": "2026-10-31",
+      "n": [
+        "Secret des Racines"
+      ]
+    },
+    {
+      "t": "Histoire pour Dormir 💤 Ensemble, c’est Tout | Anna Gavalda | Livre audio",
+      "d": "2026-10-30",
+      "n": [
+        "Anna Gavalda"
+      ]
+    },
+    {
+      "t": "Histoire pour Dormir 💤 Miss Marple | Jeux de glaces | Agatha Christie",
+      "d": "2026-10-29",
+      "n": [
+        "Miss Marple",
+        "Agatha Christie"
+      ]
+    },
+    {
+      "t": "Histoire pour Dormir 💤 Les Trois Mousquetaires | D’Artagnan et les Secrets du Roi | Livre audio",
+      "d": "2026-10-28",
+      "n": [
+        "Trois Mousquetaires",
+        "Secrets du Roi",
+        "Alexandre Dumas"
+      ]
+    },
+    {
+      "t": "Histoire pour Dormir 💤 Hercule Poirot | Je ne suis pas coupable | Agatha Christie | Livre Audio",
+      "d": "2026-10-27",
+      "n": [
+        "Hercule Poirot",
+        "Agatha Christie",
+        "Livre Audio",
+        "Elinor Carlisle",
+        "Mary Gerrard"
+      ]
+    },
+    {
+      "t": "Histoire pour Dormir 💤 Chris Gardner, à la recherche du bonheur | Livre Audio",
+      "d": "2026-10-26",
+      "n": [
+        "Chris Gardner",
+        "Livre Audio",
+        "Recherche du Bonheur"
+      ]
+    },
+    {
+      "t": "Histoire pour Dormir 💤 Miss Marple | Le Mystère de l’Hôtel Bertram | Livre Audio",
+      "d": "2026-10-25",
+      "n": [
+        "Miss Marple",
+        "Hôtel Bertram",
+        "Livre Audio",
+        "Agatha Christie"
+      ]
+    },
+    {
+      "t": "Histoire pour Dormir 💤 Mercredi Addams | Le Miroir sans Reflet | Livre audio",
+      "d": "2026-10-24",
+      "n": [
+        "Mercredi Addams"
+      ]
+    },
+    {
+      "t": "Histoire pour Dormir 💤 Hercule Poirot | Le Cocktail Mortel | Livre audio",
+      "d": "2026-10-23",
+      "n": [
+        "Hercule Poirot",
+        "Cocktail Mortel"
+      ]
+    },
+    {
+      "t": "Histoire pour Dormir 💤 Une Vie Extraordinaire | Livre audio",
+      "d": "2026-10-22",
+      "n": [
+        "Vie Extraordinaire",
+        "Forrest Gump"
+      ]
+    },
+    {
+      "t": "Histoire pour Dormir 💤 Sherlock Holmes | Le Mystère du Septième Passager | Livre audio",
+      "d": "2026-10-21",
+      "n": [
+        "Sherlock Holmes",
+        "Mystère du Septième Passager",
+        "Arthur Conan Doyle",
+        "Docteur Watson"
+      ]
+    },
+    {
+      "t": "Histoire pour Dormir 💤 Hercule Poirot | Un Noël Mortel | Agatha Christie",
+      "d": "2026-10-19",
+      "n": [
+        "Hercule Poirot",
+        "Noël Mortel",
+        "Agatha Christie",
+        "Gorston Hall",
+        "Simeon Lee"
+      ]
+    },
+    {
+      "t": "Histoire pour Dormir 💤 Sherlock Holmes | Le Mystère de la Serre Scellée | Livre audio",
+      "d": "2026-10-17",
+      "n": [
+        "Sherlock Holmes",
+        "Serre Scellée",
+        "Scotland Yard",
+        "Baker Street"
+      ]
+    },
+    {
+      "t": "Histoire pour Dormir 💤 L’Appel de Minuit | Livre Audio",
+      "d": "2026-10-16",
+      "n": [
+        "Appel de Minuit",
+        "Livre Audio"
+      ]
+    }
+  ]
 }

@@ -25,7 +25,7 @@
     "culture"
   ],
   "addedAt": "2026-10-20",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "avis_publics": {
     "epuise": true,
     "releve": "2026-11-21",
@@ -47,5 +47,132 @@
       "apple:mc/mosthelpful",
       "apple:mc/mostrecent"
     ]
-  }
+  },
+  "episodes_recents": [
+    {
+      "titre": "Albert Camus : de son enfance algérienne à son roman autobiographique \"Le Premier Homme\"",
+      "date": "2022-08-28",
+      "noms": [
+        "Laurent Seksik",
+        "Albert Camus",
+        "Premier Homme",
+        "Xavier Pestuggia Vous"
+      ],
+      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/b08cb4a1-c4b9-4360-8ed1-c3a1ffacfb6d/8e4d156a-e0e1-40f0-aed6-586894810737/23215-28.08.2022-ITEMA_23115059-2022F48180S0240-22.mp3",
+      "duree": 2517
+    },
+    {
+      "titre": "Patrick Modiano : une plume magnifiée par les affres et les souvenirs du passé",
+      "date": "2022-08-21",
+      "noms": [
+        "Laurent Seksik",
+        "Xavier Pestuggia Vous"
+      ],
+      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/b08cb4a1-c4b9-4360-8ed1-c3a1ffacfb6d/2a7297af-0c9f-4c87-9279-eeb319459570/23215-21.08.2022-ITEMA_23110085-2022F48180S0233-22.mp3",
+      "duree": 2525
+    },
+    {
+      "titre": "Simone de Beauvoir : une adolescence propice à la révolte",
+      "date": "2022-08-14",
+      "noms": [
+        "Laurent Seksik",
+        "Simone de Beauvoir",
+        "Xavier Pestuggia Vous"
+      ],
+      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/b08cb4a1-c4b9-4360-8ed1-c3a1ffacfb6d/1ada3993-86e8-481f-bbc8-8e3952885e58/23215-14.08.2022-ITEMA_23105860-2022F48180S0226-22.mp3",
+      "duree": 2511
+    },
+    {
+      "titre": "Antoine de Saint-Exupéry, l'enfance d'un écrivain la tête dans les nuages",
+      "date": "2022-08-07",
+      "noms": [
+        "Laurent Seksik",
+        "Antoine de Saint-Exupéry",
+        "Petit Prince",
+        "Xavier Pestuggia Vous"
+      ],
+      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/b08cb4a1-c4b9-4360-8ed1-c3a1ffacfb6d/30329262-de4d-404a-9deb-4dec0b79f232/23215-07.08.2022-ITEMA_23101651-2022F48180S0219-22.mp3",
+      "duree": 2520
+    },
+    {
+      "titre": "Georges Perec : une histoire de fureur et de drame, marquée par le grand vide de l'absence",
+      "date": "2022-07-31",
+      "noms": [
+        "Laurent Seksik",
+        "Xavier Pestuggia Vous"
+      ],
+      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/b08cb4a1-c4b9-4360-8ed1-c3a1ffacfb6d/2a4cbe92-3024-4267-a436-37284918b9ba/23215-31.07.2022-ITEMA_23097136-2022F48180S0212-22.mp3",
+      "duree": 2493
+    }
+  ],
+  "passages": [
+    {
+      "t": "Albert Camus : de son enfance algérienne à son roman autobiographique \"Le Premier Homme\"",
+      "d": "2022-08-28",
+      "n": [
+        "Albert Camus",
+        "Premier Homme"
+      ]
+    },
+    {
+      "t": "Patrick Modiano : une plume magnifiée par les affres et les souvenirs du passé",
+      "d": "2022-08-21",
+      "n": [
+        "Patrick Modiano"
+      ]
+    },
+    {
+      "t": "Simone de Beauvoir : une adolescence propice à la révolte",
+      "d": "2022-08-14",
+      "n": [
+        "Simone de Beauvoir"
+      ]
+    },
+    {
+      "t": "Antoine de Saint-Exupéry, l'enfance d'un écrivain la tête dans les nuages",
+      "d": "2022-08-07",
+      "n": [
+        "Antoine de Saint-Exupéry",
+        "Petit Prince"
+      ]
+    },
+    {
+      "t": "Georges Perec : une histoire de fureur et de drame, marquée par le grand vide de l'absence",
+      "d": "2022-07-31",
+      "n": [
+        "Georges Perec"
+      ]
+    },
+    {
+      "t": "Françoise Sagan, une enfance lumineuse dans les ténèbres",
+      "d": "2022-07-24",
+      "n": [
+        "Françoise Sagan"
+      ]
+    },
+    {
+      "t": "Jean-Marie Gustave Le Clézio : l'enfance fantasmée",
+      "d": "2022-07-17",
+      "n": [
+        "Jean-Marie Gustave Le Clézio",
+        "Prix Nobel"
+      ]
+    },
+    {
+      "t": "Marguerite Duras, une enfance pauvre qui marquera son œuvre",
+      "d": "2022-07-10",
+      "n": [
+        "Marguerite Duras"
+      ]
+    },
+    {
+      "t": "Romain Gary, quand l'enfance sert la créativité",
+      "d": "2022-07-03",
+      "n": [
+        "Romain Gary"
+      ]
+    }
+  ],
+  "derniere_activite": "2022-08-28",
+  "frequence_jours": 7
 }

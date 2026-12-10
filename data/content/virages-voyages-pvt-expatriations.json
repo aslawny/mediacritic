@@ -26,11 +26,14 @@
     "societe"
   ],
   "addedAt": "2026-06-09",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "episodes_recents": [
     {
       "titre": "Silvère et Mathieu : frères galères en PVT Australie",
       "date": "2022-01-13",
+      "noms": [
+        "Permis Vacances Travail"
+      ],
       "audio": "https://anchor.fm/s/d69ee5a4/podcast/play/62409058/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-11-19%2F303870493-48000-2-4f446c810dff2af5.mp3",
       "duree": 1928
     },
@@ -43,6 +46,9 @@
     {
       "titre": "Florent : un nouvel art de vie après le PVT Nouvelle-Zélande",
       "date": "2021-10-06",
+      "noms": [
+        "Permis Vacances Travail"
+      ],
       "audio": "https://anchor.fm/s/d69ee5a4/podcast/play/62409059/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-11-19%2F303870492-48000-2-99f39434236e0c80.mp3",
       "duree": 2140
     },
@@ -55,10 +61,36 @@
     {
       "titre": "Maëlle : à la conquête des cafés d'Australie",
       "date": "2021-06-16",
+      "noms": [
+        "Porto Rico"
+      ],
       "audio": "https://anchor.fm/s/d69ee5a4/podcast/play/62409056/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-11-19%2F303870499-44100-2-69a369768e164a90.mp3",
       "duree": 1259
     }
   ],
   "derniere_activite": "2022-01-13",
-  "frequence_jours": 58
+  "frequence_jours": 58,
+  "passages": [
+    {
+      "t": "Silvère et Mathieu : frères galères en PVT Australie",
+      "d": "2022-01-13",
+      "n": [
+        "Permis Vacances Travail"
+      ]
+    },
+    {
+      "t": "Florent : un nouvel art de vie après le PVT Nouvelle-Zélande",
+      "d": "2021-10-06",
+      "n": [
+        "Permis Vacances Travail"
+      ]
+    },
+    {
+      "t": "Maëlle : à la conquête des cafés d'Australie",
+      "d": "2021-06-16",
+      "n": [
+        "Porto Rico"
+      ]
+    }
+  ]
 }

@@ -26,39 +26,615 @@
     "numerique"
   ],
   "addedAt": "2026-06-27",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "episodes_recents": [
+    {
+      "titre": "The year AI broke math: 2026 in review",
+      "date": "2026-12-04",
+      "noms": [
+        "Visit Mixture",
+        "David Zax",
+        "Kush Varshney",
+        "Levent Alpöge",
+        "Leiden Declaration",
+        "Terence Tao",
+        "Terence Tao's"
+      ],
+      "audio": "https://cdnapisec.kaltura.com/p/1773841/sp/177384100/playManifest/entryId/1_a9xm1h0z/format/download/protocol/https/flavorParamIds/0/name/media.mp3",
+      "duree": 3979
+    },
+    {
+      "titre": "Is AI too pessimistic? Plus, Jensen Huang returns to NVIDIA",
+      "date": "2026-11-27",
+      "noms": [
+        "Visit Mixture",
+        "David Zax",
+        "Mihai Criveti",
+        "Skyler Speakman",
+        "Martin Keen",
+        "Jensen Huang",
+        "As Mihai"
+      ],
+      "audio": "https://cdnapisec.kaltura.com/p/1773841/sp/177384100/playManifest/entryId/1_6cvub327/format/download/protocol/https/flavorParamIds/0/name/media.mp3",
+      "duree": 2019
+    },
     {
       "titre": "Anthropic goes public, ChatGPT gets a wallet & AI designs new drugs",
       "date": "2026-11-20",
+      "noms": [
+        "Visit Mixture",
+        "Grand Theft Auto",
+        "David Zax",
+        "Alexis Zamkow",
+        "Sridhar Rajagopalan",
+        "Kush Varshney",
+        "Isomorphic Labs"
+      ],
       "audio": "https://cdnapisec.kaltura.com/p/1773841/sp/177384100/playManifest/entryId/1_kvspgb8m/format/download/protocol/https/flavorParamIds/0/name/media.mp3",
       "duree": 1673
     },
     {
       "titre": "Jensen Huang exits NVIDIA & does Claude Fable 5.2 count as AGI?",
       "date": "2026-11-13",
+      "noms": [
+        "Visit Mixture",
+        "Jensen Huang",
+        "David Zax",
+        "Derek Robertson",
+        "Bri Kopecki",
+        "Kiyu Gabriel",
+        "Claude Fable",
+        "Confluent's Streamhouse"
+      ],
       "audio": "https://cdnapisec.kaltura.com/p/1773841/sp/177384100/playManifest/entryId/1_duq9wsy2/format/download/protocol/https/flavorParamIds/0/name/media.mp3",
       "duree": 2154
     },
     {
       "titre": "AI fixes AI in MIT study, Mistral's open model & Google Genie 4",
       "date": "2026-11-06",
+      "noms": [
+        "Visit Mixture",
+        "Chris Hay",
+        "Sascha Brodsky",
+        "Kiyu Gabriel",
+        "Google’s Genie"
+      ],
       "audio": "https://cdnapisec.kaltura.com/p/1773841/sp/177384100/playManifest/entryId/1_pptyyin4/format/download/protocol/https/flavorParamIds/0/name/media.mp3",
       "duree": 2155
-    },
-    {
-      "titre": "AI exposes a major web security flaw, plus a new kind of voice model",
-      "date": "2026-10-30",
-      "audio": "https://cdnapisec.kaltura.com/p/1773841/sp/177384100/playManifest/entryId/1_0bsajwek/format/download/protocol/https/flavorParamIds/0/name/media.mp3",
-      "duree": 2364
-    },
-    {
-      "titre": "Self-replicating AI, your doctor’s chatbot & agents at dinner",
-      "date": "2026-10-23",
-      "audio": "https://cdnapisec.kaltura.com/p/1773841/sp/177384100/playManifest/entryId/1_e8inrjg7/format/download/protocol/https/flavorParamIds/0/name/media.mp3",
-      "duree": 2170
     }
   ],
-  "derniere_activite": "2026-11-20",
-  "frequence_jours": 7
+  "derniere_activite": "2026-12-04",
+  "frequence_jours": 7,
+  "passages": [
+    {
+      "t": "The year AI broke math: 2026 in review",
+      "d": "2026-12-04",
+      "n": [
+        "David Zax",
+        "Kush Varshney",
+        "Levent Alpöge",
+        "Leiden Declaration",
+        "Terence Tao"
+      ]
+    },
+    {
+      "t": "Is AI too pessimistic? Plus, Jensen Huang returns to NVIDIA",
+      "d": "2026-11-27",
+      "n": [
+        "Jensen Huang",
+        "David Zax",
+        "Mihai Criveti",
+        "Skyler Speakman",
+        "Martin Keen"
+      ]
+    },
+    {
+      "t": "Anthropic goes public, ChatGPT gets a wallet & AI designs new drugs",
+      "d": "2026-11-20",
+      "n": [
+        "Grand Theft Auto",
+        "David Zax",
+        "Alexis Zamkow",
+        "Sridhar Rajagopalan",
+        "Kush Varshney"
+      ]
+    },
+    {
+      "t": "Jensen Huang exits NVIDIA & does Claude Fable 5.2 count as AGI?",
+      "d": "2026-11-13",
+      "n": [
+        "Jensen Huang",
+        "Claude Fable",
+        "David Zax",
+        "Derek Robertson",
+        "Bri Kopecki"
+      ]
+    },
+    {
+      "t": "AI fixes AI in MIT study, Mistral's open model & Google Genie 4",
+      "d": "2026-11-06",
+      "n": [
+        "Google Genie",
+        "Chris Hay",
+        "Sascha Brodsky",
+        "Kiyu Gabriel",
+        "Google’s Genie"
+      ]
+    },
+    {
+      "t": "AI exposes a major web security flaw, plus a new kind of voice model",
+      "d": "2026-10-30",
+      "n": [
+        "David Zax",
+        "Ash Minhas",
+        "Judith Aquino",
+        "Jessica Nahulan",
+        "Block's Dessa"
+      ]
+    },
+    {
+      "t": "Self-replicating AI, your doctor’s chatbot & agents at dinner",
+      "d": "2026-10-23",
+      "n": [
+        "David Zax",
+        "Sandhya Iyer",
+        "Jacob Repp"
+      ]
+    },
+    {
+      "t": "Decision models take off & Anthropic bans cruelty to Claude",
+      "d": "2026-10-16",
+      "n": [
+        "David Zax",
+        "Kaoutar El Maghraoui",
+        "Nick Gallagher",
+        "Volkmar Uhlig"
+      ]
+    },
+    {
+      "t": "OpenAI's always-on agents, 700+ math manuscripts & HackerRank's AI interviewer",
+      "d": "2026-10-09",
+      "n": [
+        "David Zax",
+        "Kush Varshney",
+        "Skyler Speakman",
+        "Utsav Dholakia"
+      ]
+    },
+    {
+      "t": "OpenAI cancels Astra release, Sonnet 5.5 & what Meta Muse means for work",
+      "d": "2026-10-02",
+      "n": [
+        "Meta Muse",
+        "David Zax",
+        "Chris Hay",
+        "Madison Gooch",
+        "Ash Minhas"
+      ]
+    },
+    {
+      "t": "New frontier AI models, TypeSafe’s Jev AI, & NASA’s IBM collab",
+      "d": "2026-09-25",
+      "n": [
+        "David Zax",
+        "Kaoutar El Maghraoui",
+        "Gabe Goodhart",
+        "Martin Keen",
+        "Claude Opus"
+      ]
+    },
+    {
+      "t": "Pacing the AI frontier, IBM Granite 4.2 & Meta’s Muse assistant",
+      "d": "2026-09-18",
+      "n": [
+        "Meta’s Muse",
+        "David Zax",
+        "Mihai Criveti",
+        "Abraham Daniels",
+        "Dario Amodei's"
+      ]
+    },
+    {
+      "t": "OpenAI talks GPT-6 Astra and Millenium Prize, researchers create WeWorm exploit & IBM’s US Open app",
+      "d": "2026-09-11",
+      "n": [
+        "Millenium Prize",
+        "David Zax",
+        "Bri Kopecki",
+        "Aaron Baughman",
+        "Olivia Buzek"
+      ]
+    },
+    {
+      "t": "Anthropic reveals Claude updates and new hardware guidelines, OpenAI talks rogue agents, and Runway debuts Sol",
+      "d": "2026-09-04",
+      "n": [
+        "Sascha Brodsky",
+        "Chris Hay",
+        "Kaoutar El Maghraoui",
+        "Kush Varshney",
+        "Claude Fable"
+      ]
+    },
+    {
+      "t": "IBM’s mainframe chip collab, NVIDIA’s Poolside deal & Ox Alpha’s reveal",
+      "d": "2026-08-28",
+      "n": [
+        "Ox Alpha’s",
+        "Gabe Goodhart",
+        "Ash Minhas",
+        "Skyler Speakman",
+        "Hot Chips"
+      ]
+    },
+    {
+      "t": "Stripe buys OpenRouter, Ramp’s AI Index & IBM’s OpenAI deal",
+      "d": "2026-08-21",
+      "n": [
+        "Ramp's August"
+      ]
+    },
+    {
+      "t": "IBM’s cloud collab, Meta’s Muse Glimmer & OpenAI’s upcoming Astra model",
+      "d": "2026-08-14",
+      "n": [
+        "Meta’s Muse Glimmer",
+        "Muse Glimmer",
+        "Meta Muse Glimmer"
+      ]
+    },
+    {
+      "t": "Anthropic’s sandbox breach, EU’s AI transparency push and DeepSeek’s cost-cutting model",
+      "d": "2026-08-07",
+      "n": [
+        "Bri Kopecki",
+        "Olivia Buzek",
+        "Gabe Goodhart"
+      ]
+    },
+    {
+      "t": "AI Security Costs Rise: Cost of a Data Breach Report & Claude Opus 5",
+      "d": "2026-07-31",
+      "n": [
+        "Security Costs Rise",
+        "Data Breach Report",
+        "Claude Opus",
+        "Experts Tim Hwang",
+        "Nathalie Baracaldo"
+      ]
+    },
+    {
+      "t": "OpenAI hacks Hugging Face in security test gone wrong",
+      "d": "2026-07-24",
+      "n": [
+        "Hugging Face",
+        "Olivia Buzek",
+        "Kaoutar El Maghraoui",
+        "Ambhi Ganesan",
+        "Hugging Face's"
+      ]
+    },
+    {
+      "t": "Thinking Machines Lab drops Inkling & Meta’s Muse Spark 1.1",
+      "d": "2026-07-17",
+      "n": [
+        "Thinking Machines Lab",
+        "Meta’s Muse Spark",
+        "Aaron Baughman",
+        "Chris Hay",
+        "Merve Unuvar"
+      ]
+    },
+    {
+      "t": "Reddit cracks down on AI slop & the future of AI compute",
+      "d": "2026-07-10",
+      "n": [
+        "Mihai Criveti",
+        "Rynne Whitnah",
+        "Gabe Goodhart",
+        "Anthropic's Economic Index",
+        "Anthropic Economic Index"
+      ]
+    },
+    {
+      "t": "GPT-5.6 Sol, AI investing & FIFA’s AI playbook",
+      "d": "2026-07-03",
+      "n": [
+        "Chris Hay",
+        "Kush Varshney",
+        "Anthropic’s Mythos",
+        "Wall Street",
+        "Fifa World Cup"
+      ]
+    },
+    {
+      "t": "New AI models, token minimization and IBM’s new sub-1nm chip",
+      "d": "2026-06-26",
+      "n": [
+        "Sascha Brodsky",
+        "Huiming Bu",
+        "Silicon Technology",
+        "Abraham Daniels",
+        "Gabe Goodhart"
+      ]
+    },
+    {
+      "t": "Microsoft’s new AI models & bots dominate the internet",
+      "d": "2026-06-19",
+      "n": [
+        "Ambhi Ganesan",
+        "Rynne Whitnah",
+        "Sandi Besen",
+        "Tribeca Film Festival",
+        "Tribeca Film Festival The"
+      ]
+    },
+    {
+      "t": "Claude Fable 5 & Apple’s NVIDIA deal",
+      "d": "2026-06-12",
+      "n": [
+        "Claude Fable",
+        "Christopher Hay",
+        "Kaoutar El Maghraoui",
+        "Volkmar Uhlig",
+        "Claude’s Fable"
+      ]
+    },
+    {
+      "t": "The future of software engineering, tokenmaxxing and AI in higher education",
+      "d": "2026-06-05",
+      "n": [
+        "One Madison",
+        "New York Tech Week",
+        "Neil Sundaresan",
+        "Kaoutar El Maghraoui",
+        "Thiru Venkatachalam"
+      ]
+    },
+    {
+      "t": "Agent control planes & OpenAI model solves Erdős",
+      "d": "2026-05-29",
+      "n": [
+        "Mihai Criveti",
+        "Olivia Buzek",
+        "Akash Srivastava",
+        "Agentic Control Plane"
+      ]
+    },
+    {
+      "t": "AI at college graduations and why Claude blackmails",
+      "d": "2026-05-22",
+      "n": [
+        "Marina Danilevsky",
+        "Gabe Goodhart",
+        "Chris Hay"
+      ]
+    },
+    {
+      "t": "AI skills security, Open AI Deployment Company & zero days",
+      "d": "2026-05-15",
+      "n": [
+        "Deployment Company",
+        "Kush Varshney",
+        "Aaron Baughman",
+        "Dustin Haywood",
+        "Evil Mog"
+      ]
+    },
+    {
+      "t": "Live from Think 2026: AI operating model, VC funding & CAIO evolution",
+      "d": "2026-05-08",
+      "n": [
+        "Ambhi Ganesan",
+        "Hillery Hunter",
+        "Tim Crawford",
+        "Business Value",
+        "Hybrid Cloud"
+      ]
+    },
+    {
+      "t": "AI Hardware: Training, inference, devices and model optimization",
+      "d": "2024-07-03",
+      "n": [
+        "Bryan Casey",
+        "Volkmar Uhlig",
+        "Chris Hay",
+        "Kaoutar El Maghraoui"
+      ]
+    },
+    {
+      "t": "Granite 4.1, IBM Bob & the quantum computing future",
+      "d": "2026-04-30",
+      "n": [
+        "Marina Danilevsky",
+        "Gabe Goodhart",
+        "Kaoutar El Maghraoui",
+        "Jamie Garcia",
+        "Project Bob"
+      ]
+    },
+    {
+      "t": "Apple’s new CEO & how AI understands intent",
+      "d": "2026-04-24",
+      "n": [
+        "Will Apple",
+        "John Ternus",
+        "Senior Vice President",
+        "Hardware Engineering",
+        "Claude Mythos"
+      ]
+    },
+    {
+      "t": "Claude Opus 4.7, Apple’s AI glasses and Allbirds AI pivot",
+      "d": "2026-04-17",
+      "n": [
+        "Claude Opus",
+        "Chris Hay",
+        "Abraham Daniels",
+        "Will Apple"
+      ]
+    },
+    {
+      "t": "Claude Mythos, Project Glasswing and AI cybersecurity risks",
+      "d": "2026-04-10",
+      "n": [
+        "Claude Mythos",
+        "Project Glasswing",
+        "Kaoutar El Maghraoui",
+        "Martin Keen",
+        "Anthropic's Project Glasswing"
+      ]
+    },
+    {
+      "t": "SpaceX IPO & AI data centers in space",
+      "d": "2026-04-03",
+      "n": [
+        "Gabe Goodhart",
+        "Mihai Criveti",
+        "Sandi Besen",
+        "Ezra Klein's",
+        "Bluesky's Attie"
+      ]
+    },
+    {
+      "t": "AI agent adoption: From scientists to CFOs",
+      "d": "2026-03-27",
+      "n": [
+        "Ritika Gunnar",
+        "Volkmar Uhlig",
+        "Kaoutar El Maghraoui",
+        "Claude Code",
+        "Dan Dern"
+      ]
+    },
+    {
+      "t": "NVIDIA NemoClaw, OpenAI’s pivot and Shopify agents",
+      "d": "2026-03-20",
+      "n": [
+        "Merve Unuvar",
+        "Martin Keen",
+        "Olivia Buzek",
+        "Jensen Huang",
+        "Vera Rubin"
+      ]
+    },
+    {
+      "t": "AI code security: Codex agents & crypto mining",
+      "d": "2026-03-13",
+      "n": [
+        "Ambhi Ganesan",
+        "Kaoutar El Maghraoui",
+        "Sandi Besen",
+        "Codex Security"
+      ]
+    },
+    {
+      "t": "Inside Perplexity Computer’s agent platform",
+      "d": "2026-03-06",
+      "n": [
+        "Inside Perplexity Computer’s",
+        "Host Tim Hwang",
+        "Gabe Goodhart",
+        "Chris Hay",
+        "Aaron Baughman"
+      ]
+    },
+    {
+      "t": "Mainframe modernization explained: COBOL and AI",
+      "d": "2026-02-27",
+      "n": [
+        "Skyla Loomis",
+        "Maryam Ashoori",
+        "Kaoutar El Maghraoui",
+        "Tech Summit"
+      ]
+    },
+    {
+      "t": "India's USD $200B AI hub & Claude builds C compiler",
+      "d": "2026-02-13",
+      "n": [
+        "Matt Kosinski",
+        "Security Intelligence",
+        "Mihai Criveti",
+        "Martin Keen",
+        "Kush Varshney"
+      ]
+    },
+    {
+      "t": "Copilot usage reveals AI adoption patterns",
+      "d": "2026-02-13",
+      "n": [
+        "Microsoft's Copilot",
+        "Host Tim Hwang",
+        "Fellow Kush Varshney",
+        "Volkmar Uhlig",
+        "Ralph Wiggum"
+      ]
+    },
+    {
+      "t": "Codex launch & OpenClaw/Moltbook chaos: This week in AI",
+      "d": "2026-02-06",
+      "n": [
+        "Host Tim Hwang",
+        "Abraham Daniels",
+        "Ambhi Ganesan",
+        "Sandhya Iyer"
+      ]
+    },
+    {
+      "t": "Anthropic Claude Opus 4.6 vs OpenAI GPT-5.3-Codex: The AI \"big game”",
+      "d": "2026-02-06",
+      "n": [
+        "Anthropic Claude Opus",
+        "Chris Hay",
+        "Mihai Criveti",
+        "Anthropic's Claude Opus",
+        "Claude Opus"
+      ]
+    },
+    {
+      "t": "OpenClaw (Clawdbot): Open-source agents go mainstream",
+      "d": "2026-01-30",
+      "n": [
+        "Kaoutar El Maghraoui",
+        "Marina Danilevsky",
+        "Aaron Baughman",
+        "Dario Amodei",
+        "Dario Amodei's"
+      ]
+    },
+    {
+      "t": "The new AI race: Enterprise innovation in 2026",
+      "d": "2026-01-23",
+      "n": [
+        "Claude Code",
+        "Chris Hay",
+        "Gabe Goodhart",
+        "Francesco Brenna",
+        "Business Value"
+      ]
+    },
+    {
+      "t": "Claude Cowork analysis & Apple picks Gemini",
+      "d": "2026-01-16",
+      "n": [
+        "Claude Cowork",
+        "Volkmar Uhlig",
+        "Olivia Buzek",
+        "Mihai Criveti",
+        "Anthropic's Claude Cowork"
+      ]
+    },
+    {
+      "t": "CES 2026 AI highlights: NVIDIA Rubin & wild gadgets",
+      "d": "2026-01-09",
+      "n": [
+        "Chris Hay",
+        "Kaoutar El Maghraoui",
+        "Martin Keen",
+        "Jensen Huang",
+        "Billion Manus"
+      ]
+    }
+  ]
 }

@@ -25,39 +25,111 @@
     "culture"
   ],
   "addedAt": "2026-09-11",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "episodes_recents": [
     {
       "titre": "Croisière dans les canaux de Patagonie",
       "date": "2026-02-18",
+      "noms": [
+        "Punta Arenas",
+        "Cap Horn",
+        "Altiplano Voyage",
+        "Sandrine Mercier",
+        "Cécile Ribault",
+        "Anne-Cécile Perri Hébergé"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/695d263bc61b033dae6a5db6/e/696fa6956544003fe9f09c65/media.mp3",
       "duree": 562
     },
     {
       "titre": "Au Cambodge... Angkor j’adore !",
       "date": "2026-02-13",
+      "noms": [
+        "Altiplano Voyage",
+        "Sandrine Mercier",
+        "Anne-Cécile Perrin Hébergé"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/695d263bc61b033dae6a5db6/e/696fa685cf18de22d7d177c2/media.mp3",
       "duree": 604
     },
     {
       "titre": "Attention ! en Croatie une île peut en cacher une autre",
       "date": "2026-02-08",
+      "noms": [
+        "Ave Maria",
+        "Marco Polo",
+        "Altiplano Voyage",
+        "Sandrine Mercier",
+        "Cécile Ribault",
+        "Anne-Cécile Perrin Hébergé"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/695d263bc61b033dae6a5db6/e/696fa66925b879f328dfc3d2/media.mp3",
       "duree": 632
     },
     {
       "titre": "Pantanal, joyau naturel du Brésil",
       "date": "2026-02-02",
+      "noms": [
+        "Altiplano Voyage",
+        "Sandrine Mercier",
+        "Anne-Cécile Perrin Hébergé"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/695d263bc61b033dae6a5db6/e/696fa641f66127afddc17bc4/media.mp3",
       "duree": 731
     },
     {
       "titre": "Sri Lanka, l'île de beauté",
       "date": "2026-01-27",
+      "noms": [
+        "Altiplano Voyage",
+        "Sandrine Mercier",
+        "Cécile Ribault",
+        "Anne-Cécile Perrin Hébergé"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/695d263bc61b033dae6a5db6/e/696fa5f6cf18de22d7d143a5/media.mp3",
       "duree": 555
     }
   ],
   "derniere_activite": "2026-02-18",
-  "frequence_jours": 6
+  "frequence_jours": 6,
+  "passages": [
+    {
+      "t": "Croisière dans les canaux de Patagonie",
+      "d": "2026-02-18",
+      "n": [
+        "Punta Arenas",
+        "Cap Horn",
+        "Anne-Cécile Perri Hébergé"
+      ]
+    },
+    {
+      "t": "Au Cambodge... Angkor j’adore !",
+      "d": "2026-02-13",
+      "n": [
+        "Au Cambodge"
+      ]
+    },
+    {
+      "t": "Attention ! en Croatie une île peut en cacher une autre",
+      "d": "2026-02-08",
+      "n": [
+        "Ave Maria",
+        "Marco Polo"
+      ]
+    },
+    {
+      "t": "Sri Lanka, l'île de beauté",
+      "d": "2026-01-27",
+      "n": [
+        "Sri Lanka"
+      ]
+    },
+    {
+      "t": "Tout est bon dans le Yukon",
+      "d": "2026-01-15",
+      "n": [
+        "Dempster Highway"
+      ]
+    }
+  ]
 }

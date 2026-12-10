@@ -26,23 +26,35 @@
     "societe"
   ],
   "addedAt": "2026-05-28",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "episodes_recents": [
     {
       "titre": "Toulouse : Comment organiser son escapade dans la ville rose ?",
       "date": "2026-10-02",
+      "noms": [
+        "Ville Rose"
+      ],
       "audio": "https://anchor.fm/s/1031cd514/podcast/play/126562577/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-30%2F432999192-44100-2-890cff6f805cb.m4a",
       "duree": 564
     },
     {
       "titre": "Toulouse : Bienvenue dans la ville rose !",
       "date": "2026-09-11",
+      "noms": [
+        "Souffle du Voyage",
+        "Ville Rose"
+      ],
       "audio": "https://anchor.fm/s/1031cd514/podcast/play/125091998/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-2%2F431035490-44100-2-339cbfe255a1f.m4a",
       "duree": 1601
     },
     {
       "titre": "Bali : Notre Top 10 avec Guita",
       "date": "2026-06-12",
+      "noms": [
+        "Gili Air",
+        "Ubud Yoga House",
+        "Beji Griya"
+      ],
       "audio": "https://anchor.fm/s/1031cd514/podcast/play/121280270/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-5-10%2F425875773-44100-2-d991cf10352e6.m4a",
       "duree": 2276
     },
@@ -55,10 +67,89 @@
     {
       "titre": "Bali : Bienvenue sur l'île des dieux",
       "date": "2026-05-15",
+      "noms": [
+        "Souffle du Voyage"
+      ],
       "audio": "https://anchor.fm/s/1031cd514/podcast/play/119728769/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-9%2F423803989-44100-2-ac8628b9aeae2.m4a",
       "duree": 1375
     }
   ],
   "derniere_activite": "2026-10-02",
-  "frequence_jours": 14
+  "frequence_jours": 14,
+  "passages": [
+    {
+      "t": "Toulouse : Comment organiser son escapade dans la ville rose ?",
+      "d": "2026-10-02",
+      "n": [
+        "Ville Rose"
+      ]
+    },
+    {
+      "t": "Toulouse : Bienvenue dans la ville rose !",
+      "d": "2026-09-11",
+      "n": [
+        "Ville Rose"
+      ]
+    },
+    {
+      "t": "Bali : Notre Top 10 avec Guita",
+      "d": "2026-06-12",
+      "n": [
+        "Gili Air",
+        "Ubud Yoga House",
+        "Beji Griya"
+      ]
+    },
+    {
+      "t": "Florence : L'âme artistique d'Italie",
+      "d": "2026-04-03",
+      "n": [
+        "Léonard de Vinci"
+      ]
+    },
+    {
+      "t": "Pékin : Le Guide de Voyage Ultime",
+      "d": "2025-12-05",
+      "n": [
+        "Guide de Voyage Ultime"
+      ]
+    },
+    {
+      "t": "En direct de Bali : mon itinéraire, mes coups de cœur et mes rencontres",
+      "d": "2025-10-23",
+      "n": [
+        "Izy Trip"
+      ]
+    },
+    {
+      "t": "Santorin : Notre top 10 avec Anaëlle & Emma",
+      "d": "2025-10-09",
+      "n": [
+        "Anaëlle Pour"
+      ]
+    },
+    {
+      "t": "Santorin : Guide de Voyage Complet : Budget, Conseils et Itinéraire",
+      "d": "2025-09-25",
+      "n": [
+        "Guide de Voyage Complet",
+        "Guide de Voyage"
+      ]
+    },
+    {
+      "t": "Suisse : Préparez votre voyage en Suisse Romande",
+      "d": "2025-08-14",
+      "n": [
+        "Suisse Romande"
+      ]
+    },
+    {
+      "t": "Suisse : Découverte et immersion",
+      "d": "2025-07-31",
+      "n": [
+        "Suisse Romande",
+        "Lac Léman"
+      ]
+    }
+  ]
 }

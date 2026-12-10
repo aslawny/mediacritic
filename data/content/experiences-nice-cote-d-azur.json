@@ -26,39 +26,110 @@
     "societe"
   ],
   "addedAt": "2026-06-30",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "episodes_recents": [
     {
       "titre": "Épisode 5 : Terre d’événement - Avec Tiffenn Lannou et Juliette Marti",
       "date": "2026-04-22",
+      "noms": [
+        "Expériences Nice Côte",
+        "Nice Côte",
+        "Tiffen Lannou",
+        "Directrice de Panda Events",
+        "Juliette Marty"
+      ],
       "audio": "https://audio.ausha.co/EeVLjF8WL7Pr.mp3?t=1776858489",
       "duree": 2639
     },
     {
       "titre": "La gastronomie avec Ludovic Gambini et Jean-Philippe Gazan",
       "date": "2026-01-22",
+      "noms": [
+        "Jean-Philippe Gazan",
+        "Ludovic Gambini"
+      ],
       "audio": "https://audio.ausha.co/ZRw69HmZRZ4v.mp3?t=1769070545",
       "duree": 2148
     },
     {
       "titre": "Art et Culture : Partie 1 - Avec Guillaume Cavalier et Jen Miller",
       "date": "2025-10-21",
+      "noms": [
+        "Guillaume Cavalier",
+        "Jen Miller"
+      ],
       "audio": "https://audio.ausha.co/qxYQ8f4AWYk4.mp3?t=1761034669",
       "duree": 2613
     },
     {
       "titre": "Le sport en montagne, avec Yannis Pelé et Maxime Montaggioni",
       "date": "2025-08-08",
+      "noms": [
+        "Yannis Pelé",
+        "Stand Up Enduro",
+        "Maxime Montaggioni"
+      ],
       "audio": "https://audio.ausha.co/Gg1QkHMYP7xj.mp3?t=1754645445",
       "duree": 2423
     },
     {
       "titre": "En mer, avec Arthur Guérin-Boëri",
       "date": "2025-06-25",
+      "noms": [
+        "Arthur Guérin Boeri",
+        "Nice Côte"
+      ],
       "audio": "https://audio.ausha.co/zrZ38S1NJ4dj.mp3?t=1750769673",
       "duree": 2679
     }
   ],
   "derniere_activite": "2026-04-22",
-  "frequence_jours": 90
+  "frequence_jours": 90,
+  "passages": [
+    {
+      "t": "Épisode 5 : Terre d’événement - Avec Tiffenn Lannou et Juliette Marti",
+      "d": "2026-04-22",
+      "n": [
+        "Tiffenn Lannou",
+        "Juliette Marti",
+        "Expériences Nice Côte",
+        "Nice Côte",
+        "Tiffen Lannou"
+      ]
+    },
+    {
+      "t": "La gastronomie avec Ludovic Gambini et Jean-Philippe Gazan",
+      "d": "2026-01-22",
+      "n": [
+        "Ludovic Gambini",
+        "Jean-Philippe Gazan"
+      ]
+    },
+    {
+      "t": "Art et Culture : Partie 1 - Avec Guillaume Cavalier et Jen Miller",
+      "d": "2025-10-21",
+      "n": [
+        "Guillaume Cavalier",
+        "Jen Miller"
+      ]
+    },
+    {
+      "t": "Le sport en montagne, avec Yannis Pelé et Maxime Montaggioni",
+      "d": "2025-08-08",
+      "n": [
+        "Yannis Pelé",
+        "Maxime Montaggioni",
+        "Stand Up Enduro"
+      ]
+    },
+    {
+      "t": "En mer, avec Arthur Guérin-Boëri",
+      "d": "2025-06-25",
+      "n": [
+        "Arthur Guérin-Boëri",
+        "Arthur Guérin Boeri",
+        "Nice Côte"
+      ]
+    }
+  ]
 }

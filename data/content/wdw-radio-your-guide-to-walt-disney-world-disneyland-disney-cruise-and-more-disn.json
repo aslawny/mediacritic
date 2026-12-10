@@ -25,39 +25,641 @@
     "culture"
   ],
   "addedAt": "2026-11-14",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "episodes_recents": [
+    {
+      "titre": "891 · Disney’s Port Orleans Riverside: A Deluxe Experience at a Moderate Resort (Now Even Better)",
+      "date": "2026-12-09",
+      "noms": [
+        "Disney’s Port Orleans Riverside",
+        "Deluxe Experience",
+        "Moderate Resort",
+        "Now Even Better",
+        "Walt Disney World",
+        "Royal Guest Rooms",
+        "Magnolia Bend",
+        "Alligator Bayou"
+      ],
+      "audio": "https://episodes.captivate.fm/episode/6d7b16cd-684f-4d75-8a9a-6dc1059eab11.mp3",
+      "duree": 3081
+    },
+    {
+      "titre": "890 · From Dropout to Imagineering: The Self-Taught Woodcarver Behind Disneyland’s Signs, Raymond Kinman",
+      "date": "2026-12-01",
+      "noms": [
+        "From Dropout",
+        "Self-Taught Woodcarver Behind",
+        "Disneyland’s Signs",
+        "Indiana Jones Adventure",
+        "Disney Parks",
+        "Raymond Kinman",
+        "Walt Disney Imagineering",
+        "Disney Park"
+      ],
+      "audio": "https://episodes.captivate.fm/episode/4470ded5-1c9c-4738-a825-1380b22a74a3.mp3",
+      "duree": 5677
+    },
     {
       "titre": "889 · Jock Lindsey’s Holiday Bar at Disney Springs: We Tried Every Dish (and a few drinks)",
       "date": "2026-11-23",
+      "noms": [
+        "Jock Lindsey’s Holiday Bar",
+        "Disney Springs",
+        "We Tried Every Dish",
+        "Walt Disney World",
+        "Disney Park",
+        "Disney Cruise Line",
+        "Mouse Fan Travel",
+        "Stay Connected"
+      ],
       "audio": "https://episodes.captivate.fm/episode/828bf228-093a-4124-9207-47fe16f74ffe.mp3",
       "duree": 4069
     },
     {
       "titre": "888 · Disney Holidays \"Would You Rather?\" - The Christmas Choices We Can't Always Agree On",
       "date": "2026-11-16",
+      "noms": [
+        "Disney Holidays",
+        "Would You Rather",
+        "Christmas Choices We",
+        "Can't Always Agree",
+        "Magic Kingdom",
+        "Mickey's Very Merry Christmas",
+        "Disney Jollywood Nights",
+        "Beci Mahnken"
+      ],
       "audio": "https://episodes.captivate.fm/episode/25c2a1b2-6c14-4552-a82a-12e3bf15bd25.mp3",
       "duree": 3375
     },
     {
       "titre": "887 · Disney Jollywood Nights: A Different Era in Every Area",
       "date": "2026-11-10",
+      "noms": [
+        "Disney Jollywood Nights",
+        "Different Era",
+        "Disney's Hollywood Studios",
+        "Hollywood Boulevard",
+        "Twilight Soirée",
+        "Tip Top Club",
+        "Miss Piggy",
+        "Disney Afternoon"
+      ],
       "audio": "https://episodes.captivate.fm/episode/537c5cf2-76ca-4970-b1b2-dc2aff305604.mp3",
       "duree": 2339
-    },
-    {
-      "titre": "886 · Disney Legend Bob Gurr: 20 Incredible Stories and a Candid Interview",
-      "date": "2026-11-03",
-      "audio": "https://episodes.captivate.fm/episode/76e470e3-4ad9-432f-ba09-9843cab5bc55.mp3",
-      "duree": 7166
-    },
-    {
-      "titre": "885 · The Scary Side of Disney: The Secret Reason We Love Being Scared",
-      "date": "2026-10-27",
-      "audio": "https://episodes.captivate.fm/episode/27b9bc58-9fdf-485d-936a-2ea8287cc6b0.mp3",
-      "duree": 2439
     }
   ],
-  "derniere_activite": "2026-11-23",
-  "frequence_jours": 7
+  "derniere_activite": "2026-12-09",
+  "frequence_jours": 7,
+  "passages": [
+    {
+      "t": "891 · Disney’s Port Orleans Riverside: A Deluxe Experience at a Moderate Resort (Now Even Better)",
+      "d": "2026-12-09",
+      "n": [
+        "Disney’s Port Orleans Riverside",
+        "Deluxe Experience",
+        "Moderate Resort",
+        "Now Even Better",
+        "Walt Disney World"
+      ]
+    },
+    {
+      "t": "890 · From Dropout to Imagineering: The Self-Taught Woodcarver Behind Disneyland’s Signs, Raymond Kinman",
+      "d": "2026-12-01",
+      "n": [
+        "From Dropout",
+        "Self-Taught Woodcarver Behind",
+        "Disneyland’s Signs",
+        "Raymond Kinman",
+        "Indiana Jones Adventure"
+      ]
+    },
+    {
+      "t": "889 · Jock Lindsey’s Holiday Bar at Disney Springs: We Tried Every Dish (and a few drinks)",
+      "d": "2026-11-23",
+      "n": [
+        "Jock Lindsey’s Holiday Bar",
+        "Disney Springs",
+        "We Tried Every Dish",
+        "Walt Disney World",
+        "Disney Park"
+      ]
+    },
+    {
+      "t": "888 · Disney Holidays \"Would You Rather?\" - The Christmas Choices We Can't Always Agree On",
+      "d": "2026-11-16",
+      "n": [
+        "Disney Holidays",
+        "Would You Rather",
+        "Christmas Choices We",
+        "Can't Always Agree On",
+        "Can't Always Agree"
+      ]
+    },
+    {
+      "t": "887 · Disney Jollywood Nights: A Different Era in Every Area",
+      "d": "2026-11-10",
+      "n": [
+        "Disney Jollywood Nights",
+        "Different Era",
+        "Every Area",
+        "Disney's Hollywood Studios",
+        "Hollywood Boulevard"
+      ]
+    },
+    {
+      "t": "886 · Disney Legend Bob Gurr: 20 Incredible Stories and a Candid Interview",
+      "d": "2026-11-03",
+      "n": [
+        "Disney Legend Bob Gurr",
+        "Incredible Stories",
+        "Candid Interview",
+        "Walt Disney",
+        "Vice President"
+      ]
+    },
+    {
+      "t": "885 · The Scary Side of Disney: The Secret Reason We Love Being Scared",
+      "d": "2026-10-27",
+      "n": [
+        "Scary Side",
+        "Secret Reason We",
+        "Love Being Scared",
+        "Love Being",
+        "Evil Queen"
+      ]
+    },
+    {
+      "t": "883 · Disney Believe: A New Ship, a Familiar Feeling",
+      "d": "2026-10-12",
+      "n": [
+        "Disney Believe",
+        "New Ship",
+        "Familiar Feeling",
+        "Haunted Mansion Parlor",
+        "Disney Cruise Line’s"
+      ]
+    },
+    {
+      "t": "883 · Disney In or Out? Do We Agree on Disney Parks, Movies and Food?",
+      "d": "2026-10-04",
+      "n": [
+        "Disney In",
+        "Do We Agree",
+        "Disney Parks",
+        "Disney Animation",
+        "Walt Disney World"
+      ]
+    },
+    {
+      "t": "882 · Marvel in Disney Parks: Behind the Magic with Brian Crosby",
+      "d": "2026-09-21",
+      "n": [
+        "Disney Parks",
+        "Brian Crosby",
+        "Peter Pan",
+        "Marvel Studios' Brian Crosby",
+        "Hong Kong Disneyland"
+      ]
+    },
+    {
+      "t": "881 · The Magic of Disney Animation: An E-Ticket Without a Ride at Disney's Hollywood Studios",
+      "d": "2026-09-15",
+      "n": [
+        "Disney Animation",
+        "Ticket Without",
+        "Disney's Hollywood Studios",
+        "Disney's Hollywood",
+        "Disney’s Hollywood Studios"
+      ]
+    },
+    {
+      "t": "880 · Tasting Disney History: The Unofficial Disney Parks Retro Cookbook with Carly Caramanna",
+      "d": "2026-09-07",
+      "n": [
+        "Tasting Disney History",
+        "Unofficial Disney Parks",
+        "Retro Cookbook",
+        "Carly Caramanna",
+        "Retro Cookbook What"
+      ]
+    },
+    {
+      "t": "879 · Return to Progress City: Imagining Walt Disney’s City of Tomorrow",
+      "d": "2026-08-31",
+      "n": [
+        "Progress City",
+        "Imagining Walt Disney’s City",
+        "Walt Disney’s Progress City",
+        "Walt Disney Imagineering President",
+        "Bob Weis"
+      ]
+    },
+    {
+      "t": "878 · D23 Disney Parks Announcements: Sightlines Into Yesterday, Tomorrow, and Fantasy",
+      "d": "2026-08-24",
+      "n": [
+        "Disney Parks Announcements",
+        "Sightlines Into Yesterday",
+        "Disney Parks",
+        "Villains Land",
+        "Piston Peak National Park"
+      ]
+    },
+    {
+      "t": "877 · Disney Worldbuilders Interview with Leslie Iwerks",
+      "d": "2026-08-10",
+      "n": [
+        "Disney Worldbuilders Interview",
+        "Leslie Iwerks",
+        "Imagineering Story",
+        "Disneyland Handcrafted",
+        "Disney Worldbuilders"
+      ]
+    },
+    {
+      "t": "876 · D23 Predictions: Promises, Proof, and Possibilities",
+      "d": "2026-08-03",
+      "n": [
+        "Ultimate Disney Fan",
+        "Disney Experiences Showcase",
+        "Villains Land",
+        "Piston Peak",
+        "Walt Disney's Carousel"
+      ]
+    },
+    {
+      "t": "875 · The runDisney Companion: Your Race Day Guide from Fantasy to Finish Line",
+      "d": "2026-07-27",
+      "n": [
+        "Race Day Guide",
+        "Finish Line",
+        "Walt Disney World",
+        "Cinderella Castle",
+        "Lou Mongello"
+      ]
+    },
+    {
+      "t": "874 · The Walt Disney World Time Capsule - What Would You Put in the Box?",
+      "d": "2026-07-20",
+      "n": [
+        "Walt Disney World",
+        "Time Capsule",
+        "Would You Put",
+        "Magic Kingdom",
+        "Disney's Hollywood Studios"
+      ]
+    },
+    {
+      "t": "873 · Your Disney Questions + Our Disneyland Halloween Special Events",
+      "d": "2026-07-13",
+      "n": [
+        "Disney Questions",
+        "Disney Park",
+        "Heroes Week",
+        "Oogie Boogie Bash",
+        "Disney California Adventure"
+      ]
+    },
+    {
+      "t": "872 · Why Disney Changed the Rules… and a D23 Tease",
+      "d": "2026-07-06",
+      "n": [
+        "Disney Changed",
+        "Tease This",
+        "Disney Springs",
+        "Adventurers Club",
+        "Ultimate Disney Fan"
+      ]
+    },
+    {
+      "t": "871 · The Most Surprising Hotel Near Walt Disney World: My ette Hotel Review",
+      "d": "2026-06-30",
+      "n": [
+        "Most Surprising Hotel",
+        "Near Walt Disney World",
+        "Hotel Review",
+        "Disney's Animal Kingdom",
+        "Lou Mongello"
+      ]
+    },
+    {
+      "t": "870 · 10 Reasons to Visit Shanghai Disneyland... and Why This Trip Changed Me",
+      "d": "2026-06-23",
+      "n": [
+        "Visit Shanghai Disneyland",
+        "Trip Changed",
+        "Shanghai Disneyland",
+        "Lou Mongello",
+        "Shanghai Disneyland's"
+      ]
+    },
+    {
+      "t": "869 · How Disney Magic Changed Baseball - Jesse Cole and the Savannah Bananas",
+      "d": "2026-06-08",
+      "n": [
+        "Disney Magic Changed",
+        "Jesse Cole",
+        "Savannah Bananas",
+        "Walt Disney's",
+        "Banana Ball"
+      ]
+    },
+    {
+      "t": "868 · Walt Disney's Carousel of Progress: History, Debate & What's Next",
+      "d": "2026-06-01",
+      "n": [
+        "Walt Disney's Carousel",
+        "What's Next",
+        "Walt Disney",
+        "Edison Square",
+        "World's Fair"
+      ]
+    },
+    {
+      "t": "867 · Walt Disney World Just Got Major Upgrades - and This Summer Is the Best Time to Visit",
+      "d": "2026-05-25",
+      "n": [
+        "Walt Disney World Just",
+        "Got Major Upgrades",
+        "Summer Is",
+        "Walt Disney World",
+        "Summer Fun Fest"
+      ]
+    },
+    {
+      "t": "866 · The Best Food at Walt Disney World Isn't Where You Think It Is",
+      "d": "2026-05-18",
+      "n": [
+        "Walt Disney World Isn't",
+        "Where You Think It",
+        "Walt Disney World",
+        "Lou Mongello",
+        "Disney's Animal Kingdom"
+      ]
+    },
+    {
+      "t": "865 · When Wishes Assemble: The Story of Disney and Make-A-Wish",
+      "d": "2026-05-11",
+      "n": [
+        "Wishes Assemble",
+        "Disney Make",
+        "Avengers Campus",
+        "Disney California Adventure",
+        "Anthony Mackie"
+      ]
+    },
+    {
+      "t": "864 · What Does It Actually Take to Lead Disney? Chairman Thomas Mazloum - His First Interview",
+      "d": "2026-05-04",
+      "n": [
+        "Does It Actually",
+        "Lead Disney",
+        "Chairman Thomas Mazloum",
+        "His First Interview",
+        "His First"
+      ]
+    },
+    {
+      "t": "863 · 10 Disney Adventure Cruise Surprises (What You Need to Know)",
+      "d": "2026-04-26",
+      "n": [
+        "Disney Adventure Cruise Surprises",
+        "You Need",
+        "Disney Adventure",
+        "Disney Cruise Line",
+        "Disney Park"
+      ]
+    },
+    {
+      "t": "862 · The Happiest Factory on Earth: Disneyland, Automation, and the Future of Theme Parks",
+      "d": "2026-04-05",
+      "n": [
+        "Happiest Factory",
+        "Theme Parks",
+        "Lou Mongello",
+        "Roland Betancourt",
+        "Guggenheim Fellow"
+      ]
+    },
+    {
+      "t": "861 · Daredevil Born Again Season 2: Spoiler-Free Review",
+      "d": "2026-03-30",
+      "n": [
+        "Daredevil Born Again Season",
+        "Spoiler-Free Review",
+        "Born Again Season",
+        "Marvel Studios",
+        "Northern Star"
+      ]
+    },
+    {
+      "t": "860 · Inside World of Frozen Disneyland Paris - Disney Adventure World",
+      "d": "2026-03-23",
+      "n": [
+        "Inside World",
+        "Frozen Disneyland Paris",
+        "Disney Adventure World",
+        "Disney Adventure",
+        "Adventure World"
+      ]
+    },
+    {
+      "t": "859 · EPCOT Flower & Garden Festival Sweet 16 Bracket-Style Tournament",
+      "d": "2026-03-09",
+      "n": [
+        "Garden Festival Sweet",
+        "Bracket-Style Tournament",
+        "World Showcase",
+        "Sweet Treat",
+        "Garden Festival"
+      ]
+    },
+    {
+      "t": "857 · 50+ Disney Cruise Line Insider Hacks | The Ultimate Guide",
+      "d": "2026-03-02",
+      "n": [
+        "Disney Cruise Line Insider",
+        "Ultimate Guide",
+        "Disney Magic",
+        "Lou Mongello",
+        "Mouse Fan Travel’s Beci"
+      ]
+    },
+    {
+      "t": "857 · Top Ten Extinct Walt Disney World Experiences We'd Bring Back",
+      "d": "2026-02-23",
+      "n": [
+        "Top Ten Extinct Walt",
+        "Disney World Experiences We'd",
+        "Bring Back",
+        "Bring Back Some",
+        "Walt Disney World"
+      ]
+    },
+    {
+      "t": "856 · I Just Got Off a Call With Disney’s New CEO, Josh D’Amaro",
+      "d": "2026-02-09",
+      "n": [
+        "Just Got Off",
+        "Call With Disney’s New",
+        "Amaro Disney",
+        "Cast Members",
+        "Dana Walden"
+      ]
+    },
+    {
+      "t": "855 · My Interview with Tony Baxter on Figment and the Art of Imagination at Disney",
+      "d": "2026-01-26",
+      "n": [
+        "Tony Baxter",
+        "Disney Parks",
+        "Disney Legend Tony Baxter",
+        "International Festival",
+        "Michael Young"
+      ]
+    },
+    {
+      "t": "854 · Disney In or Out - Pick a Side on These Disney Debates",
+      "d": "2026-01-21",
+      "n": [
+        "Disney In",
+        "These Disney Debates",
+        "These Disney",
+        "From Star Wars Galaxy’s",
+        "Magic Kingdom"
+      ]
+    },
+    {
+      "t": "853 · Disneyland Handcrafted Review and Interview with Leslie Iwerks",
+      "d": "2026-01-12",
+      "n": [
+        "Disneyland Handcrafted Review",
+        "Leslie Iwerks",
+        "But Disneyland Handcrafted",
+        "Academy Award",
+        "Disneyland Handcrafted"
+      ]
+    },
+    {
+      "t": "852 · The State of the Disney Parks: What 2025 Changed and Why 2026 Matters",
+      "d": "2026-01-04",
+      "n": [
+        "Disney Parks",
+        "Disney Park",
+        "Disney Cruise Line",
+        "Mouse Fan Travel",
+        "Stay Connected"
+      ]
+    },
+    {
+      "t": "851 · D23 and the Future of Disney Fandom with Michael Vargo",
+      "d": "2025-12-15",
+      "n": [
+        "Disney Fandom",
+        "Michael Vargo",
+        "Lou Mongello",
+        "Ultimate Disney Fan",
+        "Annual Morgan"
+      ]
+    },
+    {
+      "t": "850 · Disney Q&A: Hidden Magic & Helpful Advice",
+      "d": "2025-12-08",
+      "n": [
+        "Hidden Magic",
+        "Helpful Advice",
+        "Disney Cruise Line",
+        "Disney Park",
+        "Mouse Fan Travel"
+      ]
+    },
+    {
+      "t": "849 · My Five Hidden Dining Gems at Walt Disney World",
+      "d": "2025-11-30",
+      "n": [
+        "Five Hidden Dining",
+        "Walt Disney World",
+        "Walt Disney",
+        "Disney World",
+        "Five Overlooked Dining"
+      ]
+    },
+    {
+      "t": "848 · How to Walk Smarter and Feel Better at Walt Disney World",
+      "d": "2025-11-24",
+      "n": [
+        "Walk Smarter",
+        "Feel Better",
+        "Walt Disney World",
+        "Walt Disney",
+        "Disney Park"
+      ]
+    },
+    {
+      "t": "847 · Top Ten Reasons You Need to Cruise on Disney Destiny",
+      "d": "2025-11-19",
+      "n": [
+        "Top Ten Reasons You",
+        "Disney Destiny",
+        "Top Ten Reasons Why",
+        "You Need",
+        "Disney Cruise Line’s"
+      ]
+    },
+    {
+      "t": "846 · Mary Poppins: Untold Stories and the Making of a Disney Classic",
+      "d": "2025-11-08",
+      "n": [
+        "Mary Poppins",
+        "Untold Stories",
+        "Disney Classic",
+        "Shawshank Redemption",
+        "Todd James Pierce"
+      ]
+    },
+    {
+      "t": "845 · Cotino – What It’s Really Like Inside Disney’s First Storyliving Community",
+      "d": "2025-11-02",
+      "n": [
+        "It’s Really Like",
+        "Inside Disney’s First Storyliving",
+        "Disney Park",
+        "Disney Cruise Line",
+        "Mouse Fan Travel"
+      ]
+    },
+    {
+      "t": "844 · My Five Spooky Disney Halloween Ideas for Walt Disney World",
+      "d": "2025-10-27",
+      "n": [
+        "Five Spooky Disney",
+        "Halloween Ideas",
+        "Walt Disney World",
+        "Lou Mongello",
+        "Disney Halloween"
+      ]
+    },
+    {
+      "t": "843 · In or Out? - Agree, Disagree, and Defend Your Disney Picks",
+      "d": "2025-10-06",
+      "n": [
+        "Defend Your Disney Picks",
+        "Walt Disney World",
+        "Should Genie",
+        "Lou Mongello",
+        "Disney Cruise Line"
+      ]
+    },
+    {
+      "t": "842 · Disney Adults: Fandom, Identity, and the Magic of Never Growing Up",
+      "d": "2025-09-08",
+      "n": [
+        "Disney Adults",
+        "Never Growing Up",
+        "Never Growing",
+        "Disney Adult",
+        "Disney Food Blog"
+      ]
+    }
+  ]
 }

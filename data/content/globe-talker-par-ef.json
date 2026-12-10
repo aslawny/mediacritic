@@ -26,11 +26,16 @@
     "societe"
   ],
   "addedAt": "2026-05-31",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "episodes_recents": [
     {
       "titre": "Épisode 5 : Charline Pradeau nous partage son rêve américain 🇺🇸✨",
       "date": "2026-02-19",
+      "noms": [
+        "Charline Pradeau",
+        "San Diego",
+        "Julie Ferrat"
+      ],
       "audio": "https://audio.ausha.co/v3WWwI6wXmLJ.mp3?t=1771497527",
       "duree": 1299
     },
@@ -43,6 +48,9 @@
     {
       "titre": "Épisode 3 : Aloha Evelyne, cap sur Hawaï !",
       "date": "2025-04-23",
+      "noms": [
+        "Globe Talker"
+      ],
       "audio": "https://audio.ausha.co/9PggmSpMLQZX.mp3?t=1745333341",
       "duree": 1485
     },
@@ -55,10 +63,39 @@
     {
       "titre": "Épisode 1 : Bienvenue sur EF Globe Talker",
       "date": "2025-01-31",
+      "noms": [
+        "Globe Talker"
+      ],
       "audio": "https://audio.ausha.co/D3XXQI0lXOar.mp3?t=1738315070",
       "duree": 1784
     }
   ],
   "derniere_activite": "2026-02-19",
-  "frequence_jours": 132
+  "frequence_jours": 132,
+  "passages": [
+    {
+      "t": "Épisode 5 : Charline Pradeau nous partage son rêve américain 🇺🇸✨",
+      "d": "2026-02-19",
+      "n": [
+        "Charline Pradeau",
+        "San Diego",
+        "Julie Ferrat"
+      ]
+    },
+    {
+      "t": "Épisode 3 : Aloha Evelyne, cap sur Hawaï !",
+      "d": "2025-04-23",
+      "n": [
+        "Aloha Evelyne",
+        "Globe Talker"
+      ]
+    },
+    {
+      "t": "Épisode 1 : Bienvenue sur EF Globe Talker",
+      "d": "2025-01-31",
+      "n": [
+        "Globe Talker"
+      ]
+    }
+  ]
 }

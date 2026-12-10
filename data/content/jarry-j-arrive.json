@@ -26,7 +26,7 @@
     "sciences"
   ],
   "addedAt": "2026-06-06",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "episodes_recents": [
     {
       "titre": "5/5 : Roi à Rennes",
@@ -37,6 +37,9 @@
     {
       "titre": "4/5 : Gravé en lettres du Mordor",
       "date": "2024-06-29",
+      "noms": [
+        "Seigneur des Anneaux"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/66604f740b43f50012f571eb/e/66608dbeaa134f00127e0547/media.mp3",
       "duree": 1943
     },
@@ -49,16 +52,49 @@
     {
       "titre": "2/5 : Une chouette aventure",
       "date": "2024-06-29",
+      "noms": [
+        "Tour de France",
+        "Alfred-Jarry de Saint-Brieuc",
+        "Bernard Hinault"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/66604f740b43f50012f571eb/e/66608d855259600012aec2b2/media.mp3",
       "duree": 1708
     },
     {
       "titre": "1/5 : Préparatifs hâtifs",
       "date": "2024-06-29",
+      "noms": [
+        "Monsieur Bernard Hinault"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/66604f740b43f50012f571eb/e/66608d6ce177f1001293486c/media.mp3",
       "duree": 2165
     }
   ],
   "derniere_activite": "2024-06-29",
-  "frequence_jours": 0
+  "frequence_jours": 0,
+  "passages": [
+    {
+      "t": "4/5 : Gravé en lettres du Mordor",
+      "d": "2024-06-29",
+      "n": [
+        "Seigneur des Anneaux"
+      ]
+    },
+    {
+      "t": "2/5 : Une chouette aventure",
+      "d": "2024-06-29",
+      "n": [
+        "Tour de France",
+        "Alfred-Jarry de Saint-Brieuc",
+        "Bernard Hinault"
+      ]
+    },
+    {
+      "t": "1/5 : Préparatifs hâtifs",
+      "d": "2024-06-29",
+      "n": [
+        "Monsieur Bernard Hinault"
+      ]
+    }
+  ]
 }

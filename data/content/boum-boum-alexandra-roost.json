@@ -24,39 +24,411 @@
     "sport",
     "running"
   ],
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "episodes_recents": [
+    {
+      "titre": "BRIEUC (Star Academy) : Regrets sur ses prestations, réaction de sa famille, la déception de la tournée !",
+      "date": "2026-12-08",
+      "noms": [
+        "Star Academy"
+      ],
+      "audio": "https://sphinx.acast.com/p/open/s/68da856a86008eb23050509c/e/6b171dc64ffd8682d01cc1ac/media.mp3",
+      "duree": 708
+    },
+    {
+      "titre": "YDRISS (Star Academy) : il revient sur le choc de son élimination et sa peur de l'après !",
+      "date": "2026-12-01",
+      "noms": [
+        "Star Academy"
+      ],
+      "audio": "https://sphinx.acast.com/p/open/s/68da856a86008eb23050509c/e/6b0dc654ac85fa8cb3d709a6/media.mp3",
+      "duree": 809
+    },
+    {
+      "titre": "ELENA NAGAPETYAN : Tout quitter à 15 ans, les épreuves et les sacrifices derrière sa réussite !",
+      "date": "2026-11-29",
+      "noms": [
+        "Boum Boum",
+        "Elena Nagapetyan"
+      ],
+      "audio": "https://sphinx.acast.com/p/open/s/68da856a86008eb23050509c/e/6b0c56d727c247dbfd72825d/media.mp3",
+      "duree": 4058
+    },
     {
       "titre": "AMEL (Star Academy) : Son élimination face à Ydriss, ses doutes et ses liens au château !",
       "date": "2026-11-24",
+      "noms": [
+        "Star Academy"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/68da856a86008eb23050509c/e/6b04dab2a8857c7f80466598/media.mp3",
       "duree": 878
     },
     {
       "titre": "LOLA : Les confidences de la gagnante de Koh-Lanta All Stars !",
       "date": "2026-11-20",
+      "noms": [
+        "Koh-Lanta All Stars"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/68da856a86008eb23050509c/e/6aff1b018f8ad2908f94c3d2/media.mp3",
       "duree": 1013
-    },
-    {
-      "titre": "TRACY (Star Academy) : du Top 3 à l’élimination, son échange avec Mosimann et son amitié avec Amel !",
-      "date": "2026-11-17",
-      "audio": "https://sphinx.acast.com/p/open/s/68da856a86008eb23050509c/e/6afb5110a7a01041bb20d424/media.mp3",
-      "duree": 854
-    },
-    {
-      "titre": "JARRY : Ses enfants, l’amour, et le chemin vers soi !",
-      "date": "2026-11-16",
-      "audio": "https://sphinx.acast.com/p/open/s/68da856a86008eb23050509c/e/6af9bccc08be5707d1a215ef/media.mp3",
-      "duree": 1567
-    },
-    {
-      "titre": "MÉLANIE DA CRUZ : Faut-il rester pour les enfants ?",
-      "date": "2026-11-15",
-      "audio": "https://sphinx.acast.com/p/open/s/68da856a86008eb23050509c/e/6af8683f28531eda453e077e/media.mp3",
-      "duree": 3199
     }
   ],
-  "derniere_activite": "2026-11-24",
-  "frequence_jours": 2
+  "derniere_activite": "2026-12-08",
+  "frequence_jours": 1,
+  "passages": [
+    {
+      "t": "BRIEUC (Star Academy) : Regrets sur ses prestations, réaction de sa famille, la déception de la tournée !",
+      "d": "2026-12-08",
+      "n": [
+        "Star Academy"
+      ]
+    },
+    {
+      "t": "YDRISS (Star Academy) : il revient sur le choc de son élimination et sa peur de l'après !",
+      "d": "2026-12-01",
+      "n": [
+        "Star Academy"
+      ]
+    },
+    {
+      "t": "ELENA NAGAPETYAN : Tout quitter à 15 ans, les épreuves et les sacrifices derrière sa réussite !",
+      "d": "2026-11-29",
+      "n": [
+        "Elena Nagapetyan"
+      ]
+    },
+    {
+      "t": "AMEL (Star Academy) : Son élimination face à Ydriss, ses doutes et ses liens au château !",
+      "d": "2026-11-24",
+      "n": [
+        "Star Academy"
+      ]
+    },
+    {
+      "t": "LOLA : Les confidences de la gagnante de Koh-Lanta All Stars !",
+      "d": "2026-11-20",
+      "n": [
+        "Koh-Lanta All Stars"
+      ]
+    },
+    {
+      "t": "TRACY (Star Academy) : du Top 3 à l’élimination, son échange avec Mosimann et son amitié avec Amel !",
+      "d": "2026-11-17",
+      "n": [
+        "Star Academy"
+      ]
+    },
+    {
+      "t": "JARRY : Ses enfants, l’amour, et le chemin vers soi !",
+      "d": "2026-11-16",
+      "n": [
+        "Festival International du Film de Comédie"
+      ]
+    },
+    {
+      "t": "MÉLANIE DA CRUZ : Faut-il rester pour les enfants ?",
+      "d": "2026-11-15",
+      "n": [
+        "Mélanie Da Cruz",
+        "Secret Story"
+      ]
+    },
+    {
+      "t": "ANTOINE DULÉRY : son besoin d'être aimé, les coulisses de CAMPING, Belmondo et ses blessures intimes",
+      "d": "2026-11-13",
+      "n": [
+        "Antoine Duléry",
+        "Paulo Gatineau",
+        "Festival International du Film de Comédie"
+      ]
+    },
+    {
+      "t": "LAMBERT WILSON : Sa carrière, ses complexes, l'amour, l'humour et ses peurs !",
+      "d": "2026-11-12",
+      "n": [
+        "Lambert Wilson",
+        "Festival International du Film de Comédie",
+        "Sean Connery",
+        "Valérie Lemercier"
+      ]
+    },
+    {
+      "t": "MARIE-ANNE CHAZEL : Le Splendid, les Bronzés, l'amour et les souvenirs d'une vie !",
+      "d": "2026-11-11",
+      "n": [
+        "Marie-Anne Chazel",
+        "Festival International du Film de Comédie"
+      ]
+    },
+    {
+      "t": "MORGAN (Star Academy) : les coulisses de son ÉLIMINATION, Pierre Garnier, ses amitiés, ses doutes et ses ambit",
+      "d": "2026-11-10",
+      "n": [
+        "Star Academy",
+        "Pierre Garnier"
+      ]
+    },
+    {
+      "t": "OZZY : Pourquoi il ne voulait pas faire NOUVELLE ECOLE, ses blessures et son parcours !",
+      "d": "2026-11-08",
+      "n": [
+        "Nouvelle École",
+        "Ozzy Cafard"
+      ]
+    },
+    {
+      "t": "ANTOINE (Star Academy) : Son élimination, sa relation avec Zoé, le conseil de Vianney et les moments qui l'ont",
+      "d": "2026-11-03",
+      "n": [
+        "Star Academy",
+        "Sofia Morgavi"
+      ]
+    },
+    {
+      "t": "ELIJA (Star Academy) : Première confidence, elimination, Vote des élèves, départ du château et révélations sur",
+      "d": "2026-10-27",
+      "n": [
+        "Star Academy"
+      ]
+    },
+    {
+      "t": "VALENTINA : Enfant star dès 7 ans, l'envers du décor de sa célébrité !",
+      "d": "2026-10-25",
+      "n": [
+        "Voice Kids",
+        "Kids United",
+        "Eurovision Junior"
+      ]
+    },
+    {
+      "t": "JESSICA THIVENIN : Son divorce, sa nouvelle vie, ses enfants, prête pour l’amour ?",
+      "d": "2026-10-11",
+      "n": [
+        "Jessica Thivenin"
+      ]
+    },
+    {
+      "t": "GAËLLE GARCIA DIAZ : Les coulisses de Martine Cosmetics x Totally Spies !",
+      "d": "2026-09-27",
+      "n": [
+        "Martine Cosmetics",
+        "Totally Spies",
+        "Cœur de Boum Boum",
+        "Gaëlle Garcia Diaz"
+      ]
+    },
+    {
+      "t": "LUCIE MARIOTTI : La villa des coeurs brisés, polyamour, infidélités: elle répond à toutes les questions sur l’",
+      "d": "2026-09-13",
+      "n": [
+        "Lucie Mariotti",
+        "Villa des Cœurs Brisés",
+        "Carla Moreau"
+      ]
+    },
+    {
+      "t": "RICHARD ORLINSKI : Les coulisses de la réussite !",
+      "d": "2026-08-30",
+      "n": [
+        "Richard Orlinski"
+      ]
+    },
+    {
+      "t": "RACHEL TRAPANI : La vérité sur la maternité (post-partum, baby blues, césarienne & culpabilité)",
+      "d": "2026-08-16",
+      "n": [
+        "Rachel Legrain-Trapani",
+        "Miss France",
+        "Valentin Léonard"
+      ]
+    },
+    {
+      "t": "MANI NORDINE : Les anecdotes les plus folles d'un agent de célébrités américaines",
+      "d": "2026-08-02",
+      "n": [
+        "Mani Nordine",
+        "Michael Jackson",
+        "Snoop Dogg",
+        "Paris Hilton",
+        "Kanye West"
+      ]
+    },
+    {
+      "t": "FÉLIX RADU : Peut-on aimer sans souffrir ?",
+      "d": "2026-07-05",
+      "n": [
+        "Félix Radu"
+      ]
+    },
+    {
+      "t": "KIARA : L'amour 2.0 !",
+      "d": "2026-06-21",
+      "n": [
+        "Kiara Amato"
+      ]
+    },
+    {
+      "t": "LYNDA SHERAZADE : Comment rester forte ?",
+      "d": "2026-06-07",
+      "n": [
+        "Lynda Sherazade",
+        "Accor Arena"
+      ]
+    },
+    {
+      "t": "LÉA HADDAD : Son combat pour devenir mère !",
+      "d": "2026-05-24",
+      "n": [
+        "Léa Haddad"
+      ]
+    },
+    {
+      "t": "MARLÈNE SCHAFF : Les choix d'une femme libre !",
+      "d": "2026-05-10",
+      "n": [
+        "Marlène Schaff",
+        "Retrouvez Marlène Schaff"
+      ]
+    },
+    {
+      "t": "GEREMY CREDEVILLE : L'amour sans contrat !",
+      "d": "2026-05-03",
+      "n": [
+        "Geremy Credeville"
+      ]
+    },
+    {
+      "t": "REDOUANE BOUGHERABA : Dans le coeur du papa !",
+      "d": "2026-04-26",
+      "n": [
+        "Redouane Bougheraba",
+        "Théâtre Édouard"
+      ]
+    },
+    {
+      "t": "DIANE SEGARD : Chagrin d’amour, maternité, peur de mourir & nostalgie !",
+      "d": "2026-04-12",
+      "n": [
+        "Diane Segard",
+        "Dôme de Paris"
+      ]
+    },
+    {
+      "t": "DIANE LEYRE (Miss France) : Femme et libre avant tout !",
+      "d": "2026-03-29",
+      "n": [
+        "Miss France",
+        "Diane Leyre",
+        "Élue Miss France"
+      ]
+    },
+    {
+      "t": "YADLEY (Validé 3) : Réussir sans se trahir !",
+      "d": "2026-03-15",
+      "n": [
+        "Casus Belli"
+      ]
+    },
+    {
+      "t": "ST GRAAL : Le long chemin de l'estime de soi !",
+      "d": "2026-02-15",
+      "n": [
+        "St Graal",
+        "Saint Graal"
+      ]
+    },
+    {
+      "t": "K.MARO : l'après Femme Like You !",
+      "d": "2026-01-04",
+      "n": [
+        "Femme Like You",
+        "Place de Loréane"
+      ]
+    },
+    {
+      "t": "Abou Tall : Tout reprendre à zéro !",
+      "d": "2025-12-20",
+      "n": [
+        "Abou Tall",
+        "Monsieur Saudade",
+        "Shin Sekai"
+      ]
+    },
+    {
+      "t": "Élie Semoun : Ses racines, ses blessures !",
+      "d": "2025-12-10",
+      "n": [
+        "Élie Semoun"
+      ]
+    },
+    {
+      "t": "Zoé Clauzure : Grandir dans la musique !",
+      "d": "2025-11-23",
+      "n": [
+        "Zoé Clauzure",
+        "Eurovision Junior"
+      ]
+    },
+    {
+      "t": "Julie Zenatti : Trouver sa place !",
+      "d": "2025-11-17",
+      "n": [
+        "Julie Zenatti",
+        "Notre-Dame de Paris"
+      ]
+    },
+    {
+      "t": "Gaëtan Roussel : Bouger, douter, renaître !",
+      "d": "2025-11-03",
+      "n": [
+        "Gaëtan Roussel",
+        "Louise Attaque"
+      ]
+    },
+    {
+      "t": "Claudio Capeo : l'envers du succès !",
+      "d": "2025-10-27",
+      "n": [
+        "Claudio Capeo",
+        "Claudio Capéo"
+      ]
+    },
+    {
+      "t": "Lola Dubini : la grossophobie dans la pop culture !",
+      "d": "2025-10-24",
+      "n": [
+        "Lola Dubini"
+      ]
+    },
+    {
+      "t": "Issa Doumbia : Parcours à coeur ouvert",
+      "d": "2025-10-12",
+      "n": [
+        "Issa Doumbia"
+      ]
+    },
+    {
+      "t": "Inès Reg : Ses proches, ses piliers !",
+      "d": "2025-09-29",
+      "n": [
+        "Inès Reg"
+      ]
+    },
+    {
+      "t": "Coeur de Pirate : l'anxiété au quotidien !",
+      "d": "2025-09-29",
+      "n": [
+        "Coeur de Pirate",
+        "Cœur de Pirate",
+        "Béatrice Martin"
+      ]
+    },
+    {
+      "t": "Camille Chamoux : Sourire coûte que coûte !",
+      "d": "2025-09-29",
+      "n": [
+        "Camille Chamoux"
+      ]
+    }
+  ]
 }

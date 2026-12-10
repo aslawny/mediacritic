@@ -26,11 +26,14 @@
     "politique"
   ],
   "addedAt": "2026-05-23",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "episodes_recents": [
     {
       "titre": "Archivoque #04 - La Déambulation Révolutionnaire de Viollet-le-Duc",
-      "date": "2017-08-05"
+      "date": "2017-08-05",
+      "noms": [
+        "Sieur Nicolas"
+      ]
     },
     {
       "titre": "Archivoque #03 - Le Top Archiculture Générale Des Somatotypes De Massalia",
@@ -41,16 +44,66 @@
     {
       "titre": "Archivoque #02 - La Perception Anarchique De La Philarmonie d'Antonin Artaud",
       "date": "2015-03-18",
+      "noms": [
+        "Antonin Artaud",
+        "Philarmonie de Paris",
+        "Hara-Kiri Hebdo"
+      ],
       "audio": "https://stats.podcloud.fr/archivoque/archivoque-number-02-la-perception-anarchique-de-la-philarmonie-dantonin-artaud/enclosure.1ac2bfeeb75c0ef69a19be5989cbd39be819a8492c9e6324bc92f56dee700142.mp3?p=f",
       "duree": 10146
     },
     {
       "titre": "Archivoque #Pilote - Le Ministère De L'Art Contemporain Pour Les Nuls",
       "date": "2015-01-19",
+      "noms": [
+        "Brad Pitt",
+        "Frank Gehry",
+        "Sonia Delaunay",
+        "André Malraux"
+      ],
       "audio": "https://stats.podcloud.fr/archivoque/archivoque-number-pilote-le-ministere-de-lart-contemporain-pour-les-nuls/enclosure.2fcb35145fccc397be9ffcf0399884402ca635f20c3f38a018f180f1ae9fcae9.mp3?p=f",
       "duree": 8299
     }
   ],
   "derniere_activite": "2017-08-05",
-  "frequence_jours": 254
+  "frequence_jours": 254,
+  "passages": [
+    {
+      "t": "Archivoque #04 - La Déambulation Révolutionnaire de Viollet-le-Duc",
+      "d": "2017-08-05",
+      "n": [
+        "Sieur Nicolas"
+      ]
+    },
+    {
+      "t": "Archivoque #03 - Le Top Archiculture Générale Des Somatotypes De Massalia",
+      "d": "2016-11-24",
+      "n": [
+        "Top Archiculture Ge",
+        "Somatotypes De Massalia"
+      ]
+    },
+    {
+      "t": "Archivoque #02 - La Perception Anarchique De La Philarmonie d'Antonin Artaud",
+      "d": "2015-03-18",
+      "n": [
+        "Perception Anarchique De",
+        "Antonin Artaud",
+        "Philarmonie de Paris",
+        "Hara-Kiri Hebdo"
+      ]
+    },
+    {
+      "t": "Archivoque #Pilote - Le Ministère De L'Art Contemporain Pour Les Nuls",
+      "d": "2015-01-19",
+      "n": [
+        "Ministère De",
+        "Art Contemporain Pour Les",
+        "Brad Pitt",
+        "Frank Gehry",
+        "Sonia Delaunay",
+        "André Malraux"
+      ]
+    }
+  ]
 }

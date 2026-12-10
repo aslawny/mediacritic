@@ -24,7 +24,7 @@
     "culture"
   ],
   "addedAt": "2026-05-16",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "avis_publics": {
     "source": "apple",
     "boutique": "fr",
@@ -50,5 +50,408 @@
         "texte": "Excellent Concert. Merci France Inter. Quand allons pouvoir le réécouter en podcast ? Merci pour votre réponse ."
       }
     ]
-  }
+  },
+  "episodes_recents": [
+    {
+      "titre": "Concert en hommage à Catherine Ringer",
+      "date": "2026-09-15",
+      "noms": [
+        "Rita Mitsouko",
+        "Catherine Ringer Chanteuse"
+      ],
+      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/f526452c-15a3-4863-9d85-dceb2dd6f5f1/faa3f312-61b0-4c3c-a95d-6597e73c72fe/26817-15.09.2026-ITEMA_24673441-2026F23111S0258-NET_MFI_2AACCBF6-ACF4-467E-9B58-A047A1FF17E8-27-11a22e27ae201a2fae1a1828e793627a.m4a",
+      "duree": 3362
+    },
+    {
+      "titre": "Le concert de Paris en direct sur France Inter",
+      "date": "2026-07-13",
+      "noms": [
+        "Anna Sigalevitch",
+        "Orchestre National de France",
+        "Chœur de Radio France",
+        "Jérôme Chelius Vous"
+      ],
+      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/f526452c-15a3-4863-9d85-dceb2dd6f5f1/2bf7bdf1-ab7b-4a9b-b9c9-23cfa746de33/26817-13.07.2026-ITEMA_24593032-2026F23111S0194-NET_MFI_572631DA-0A80-4569-9037-0D03E9CD80D1-27-4e1fb1c9c613b48c466a7dcfe567ea7f.m4a",
+      "duree": 5868
+    },
+    {
+      "titre": "Le songe d’une nuit d’été de Félix Mendelssohn",
+      "date": "2026-04-25",
+      "noms": [
+        "Jean-François Zygel",
+        "Orchestre Philharmonique de Radio France"
+      ],
+      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/f526452c-15a3-4863-9d85-dceb2dd6f5f1/c2079eaf-4ee2-45dc-aa11-889b529ea632/27408-25.04.2026-ITEMA_24488905-2026F53126S0115-NET_MFI_029E6C21-74E8-449A-AEEB-375B1072E8A1-27-d6dc7509a9cb1b8a7fa06d3601a23ae7.m4a",
+      "duree": 6546
+    },
+    {
+      "titre": "Spéciale Bad Bunny : de Porto Rico au show du Super Bowl, qui est la star mondiale qui fustige Trump et l'ICE ",
+      "date": "2026-02-08",
+      "noms": [
+        "Camille Diao",
+        "Mehdi Maïzi",
+        "Super Bowl",
+        "Bad Bunny",
+        "Donald Trump",
+        "Gaetan Kolly",
+        "Alexia Lacour",
+        "Redwane Telha Vous"
+      ],
+      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/f526452c-15a3-4863-9d85-dceb2dd6f5f1/47c68439-f89d-475a-a3b2-f3fb7267bc10/23083-02.02.2026-ITEMA_24395128-2026F47897S0039-ITE_00156886_RSCE-27-4e344f5dd6cb8a3329c66e8743e971ee.m4a",
+      "duree": 7081
+    },
+    {
+      "titre": "Alain Souchon & Fils en concert en direct du studio 104",
+      "date": "2025-11-14",
+      "noms": [
+        "Alain Souchon",
+        "Pierre Souchon"
+      ],
+      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/f526452c-15a3-4863-9d85-dceb2dd6f5f1/5661ddf4-a5ec-4abc-b133-4fdcb6a02401/14195-14.11.2025-ITEMA_24311831-2025F23111T0003-NET_MFI_97223129-E814-4C2A-9659-68583105EFFB-27-b591b7fa46754c0fc31a03a90a976703.m4a",
+      "duree": 32
+    }
+  ],
+  "passages": [
+    {
+      "t": "Concert en hommage à Catherine Ringer",
+      "d": "2026-09-15",
+      "n": [
+        "Catherine Ringer",
+        "Rita Mitsouko",
+        "Catherine Ringer Chanteuse"
+      ]
+    },
+    {
+      "t": "Le concert de Paris en direct sur France Inter",
+      "d": "2026-07-13",
+      "n": [
+        "Anna Sigalevitch",
+        "Orchestre National de France",
+        "Chœur de Radio France",
+        "Jérôme Chelius Vous"
+      ]
+    },
+    {
+      "t": "Le songe d’une nuit d’été de Félix Mendelssohn",
+      "d": "2026-04-25",
+      "n": [
+        "Félix Mendelssohn",
+        "Jean-François Zygel",
+        "Orchestre Philharmonique de Radio France"
+      ]
+    },
+    {
+      "t": "Spéciale Bad Bunny : de Porto Rico au show du Super Bowl, qui est la star mondiale qui fustige Trump et l'ICE ",
+      "d": "2026-02-08",
+      "n": [
+        "Spéciale Bad Bunny",
+        "Porto Rico",
+        "Super Bowl",
+        "Camille Diao",
+        "Mehdi Maïzi"
+      ]
+    },
+    {
+      "t": "Alain Souchon & Fils en concert en direct du studio 104",
+      "d": "2025-11-14",
+      "n": [
+        "Alain Souchon",
+        "Pierre Souchon"
+      ]
+    },
+    {
+      "t": "Concert du 14 juillet au pied de la Tour Eiffel à Paris",
+      "d": "2025-07-14",
+      "n": [
+        "Tour Eiffel",
+        "Concert de Paris"
+      ]
+    },
+    {
+      "t": "Yamê et Ino Casablanca",
+      "d": "2025-06-25",
+      "n": [
+        "Ino Casablanca"
+      ]
+    },
+    {
+      "t": "Bertrand Belin et Rémi Klein",
+      "d": "2025-06-24",
+      "n": [
+        "Bertrand Belin",
+        "Rémi Klein"
+      ]
+    },
+    {
+      "t": "Deep forest et Airwave",
+      "d": "2025-06-20",
+      "n": [
+        "Deep Forest"
+      ]
+    },
+    {
+      "t": "Herman Dune et Kyrie Kristmanson",
+      "d": "2025-06-19",
+      "n": [
+        "Herman Dune",
+        "Kyrie Kristmanson",
+        "Krie Kristmanson"
+      ]
+    },
+    {
+      "t": "Uèle Lamore et Renaud Létang",
+      "d": "2025-06-18",
+      "n": [
+        "Uèle Lamore",
+        "Renaud Létang"
+      ]
+    },
+    {
+      "t": "Keren Ann et Feu Chatterton !",
+      "d": "2025-06-17",
+      "n": [
+        "Keren Ann",
+        "Feu Chatterton"
+      ]
+    },
+    {
+      "t": "Bonnie banane, Joseph Schiano di Lombo et Draga",
+      "d": "2025-06-16",
+      "n": [
+        "Joseph Schiano di Lombo",
+        "Bonnie Banane",
+        "Joseph Schiano Di Lombo"
+      ]
+    },
+    {
+      "t": "Julie Desire et Sapphist Eye",
+      "d": "2025-06-13",
+      "n": [
+        "Julie Desire",
+        "Sapphist Eye",
+        "Côté Clubbing"
+      ]
+    },
+    {
+      "t": "Flavien Berger et Léonie Pernet",
+      "d": "2025-06-12",
+      "n": [
+        "Flavien Berger",
+        "Léonie Pernet"
+      ]
+    },
+    {
+      "t": "Vincent Delerm et Gabriel Tur",
+      "d": "2025-06-11",
+      "n": [
+        "Vincent Delerm",
+        "Gabriel Tur"
+      ]
+    },
+    {
+      "t": "Philippe Katerine et Médine",
+      "d": "2025-06-10",
+      "n": [
+        "Philippe Katerine",
+        "Stentor Acte"
+      ]
+    },
+    {
+      "t": "Clinique Lacuna et Voiron",
+      "d": "2025-06-06",
+      "n": [
+        "Clinique Lacuna",
+        "Clinic Lacuna",
+        "Voir O'one"
+      ]
+    },
+    {
+      "t": "Camille Yembe et Babysolo33",
+      "d": "2025-06-05",
+      "n": [
+        "Camille Yembe",
+        "Marion Guilbaud"
+      ]
+    },
+    {
+      "t": "James BKS et Invigo",
+      "d": "2025-06-04",
+      "n": [
+        "See Us Rise"
+      ]
+    },
+    {
+      "t": "Aimé Simone et Kaky",
+      "d": "2025-06-03",
+      "n": [
+        "Aimé Simone"
+      ]
+    },
+    {
+      "t": "Julien Clerc et Sophie Bénard",
+      "d": "2025-05-29",
+      "n": [
+        "Julien Clerc",
+        "Sophie Bénard"
+      ]
+    },
+    {
+      "t": "Naomi Greene et Léo Blomov",
+      "d": "2025-05-28",
+      "n": [
+        "Naomi Greene",
+        "Léo Blomov",
+        "Wounded Hero"
+      ]
+    },
+    {
+      "t": "Los Fanfarons et Sam Sauvage",
+      "d": "2025-05-27",
+      "n": [
+        "Los Fanfarons",
+        "Sam Sauvage"
+      ]
+    },
+    {
+      "t": "Scylla & Furax Barbarossa et jean",
+      "d": "2025-05-26",
+      "n": [
+        "Furax Barbarossa"
+      ]
+    },
+    {
+      "t": "Alma Elste, Da Capo et Brieg Guerveno",
+      "d": "2025-05-22",
+      "n": [
+        "Alma Elste",
+        "Brieg Guerveno",
+        "Alma Este"
+      ]
+    },
+    {
+      "t": "Mathias Malzieu et Thierry Suc",
+      "d": "2025-05-21",
+      "n": [
+        "Mathias Malzieu",
+        "Thierry Suc"
+      ]
+    },
+    {
+      "t": "Camion Bip Bip et Naya Mo",
+      "d": "2025-05-20",
+      "n": [
+        "Camion Bip Bip",
+        "Naya Mo"
+      ]
+    },
+    {
+      "t": "Manu Le Malin et The Bousculaires",
+      "d": "2025-05-16",
+      "n": [
+        "Manu Le Malin",
+        "Manu le Malin"
+      ]
+    },
+    {
+      "t": "Morning Star et Quinquis",
+      "d": "2025-05-14",
+      "n": [
+        "Morning Star"
+      ]
+    },
+    {
+      "t": "Celia Wa et Sami Galbi",
+      "d": "2025-05-13",
+      "n": [
+        "Celia Wa",
+        "Sami Galbi",
+        "Célia Wa"
+      ]
+    },
+    {
+      "t": "Mehdi Kerkouche et Lucie Antunes, et PR2B et Thomas Krameyer",
+      "d": "2025-05-12",
+      "n": [
+        "Mehdi Kerkouche",
+        "Lucie Antunes",
+        "Thomas Krameyer"
+      ]
+    },
+    {
+      "t": "Swooh et FFAME",
+      "d": "2025-05-09",
+      "n": [
+        "Côté Clubbing"
+      ]
+    },
+    {
+      "t": "Michel Polnareff, Jean-Luc Verna et Julien Bienaimé",
+      "d": "2025-05-08",
+      "n": [
+        "Michel Polnareff",
+        "Jean-Luc Verna",
+        "Julien Bienaimé"
+      ]
+    },
+    {
+      "t": "Mathilda et Jo Vague",
+      "d": "2025-05-07",
+      "n": [
+        "Jo Vague"
+      ]
+    },
+    {
+      "t": "Howard, Basic Partner et Treaks",
+      "d": "2025-05-06",
+      "n": [
+        "Basic Partner"
+      ]
+    },
+    {
+      "t": "Jean Guidoni et Fosse",
+      "d": "2025-05-05",
+      "n": [
+        "Jean Guidoni"
+      ]
+    },
+    {
+      "t": "Anoraak et Bambounou",
+      "d": "2025-05-02",
+      "n": [
+        "Marion Guilbaud",
+        "Anoraak Anoraak Vous"
+      ]
+    },
+    {
+      "t": "Vendredi-sur-mer et Kids Return",
+      "d": "2025-05-01",
+      "n": [
+        "Kids Return",
+        "Malabar Princess"
+      ]
+    },
+    {
+      "t": "Marie-Flore et Victor Lee Gabriel",
+      "d": "2025-04-30",
+      "n": [
+        "Victor Lee Gabriel"
+      ]
+    },
+    {
+      "t": "Bolivard et Grand Gamin",
+      "d": "2025-04-29",
+      "n": [
+        "Grand Gamin"
+      ]
+    },
+    {
+      "t": "Jeanne Cherhal et Lianor",
+      "d": "2025-04-24",
+      "n": [
+        "Jeanne Cherhal"
+      ]
+    }
+  ],
+  "derniere_activite": "2026-09-15",
+  "frequence_jours": 18
 }

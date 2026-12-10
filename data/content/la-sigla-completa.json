@@ -24,7 +24,7 @@
     "politique"
   ],
   "addedAt": "2026-06-06",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "episodes_recents": [
     {
       "titre": "Episode 04 - RoboPop",
@@ -35,28 +35,106 @@
     {
       "titre": "Bonus 1 - Bagad Café",
       "date": "2019-12-21",
+      "noms": [
+        "Sigla Completa",
+        "Jean-Luc Roudeaut",
+        "Haïm Saban",
+        "Shuki Levy Bugel",
+        "Jean Chalopin",
+        "Shuki Levy"
+      ],
       "audio": "https://stats.podcloud.fr/la-sigla-completa/bonus-1-bagad-cafe/enclosure.43d5eb49495c62c3e5c6d539143efcbc879cf0232f107f667a6a2f18d5cb1faf.mp3?p=f",
       "duree": 1209
     },
     {
       "titre": "Episode 03 - Le Retour de la Reine",
       "date": "2019-11-06",
+      "noms": [
+        "Gordian Le",
+        "Princesse Sarah",
+        "Occhi di Gatto",
+        "Giorgio Vanni",
+        "Time Machine"
+      ],
       "audio": "https://stats.podcloud.fr/la-sigla-completa/episode-03-le-retour-de-la-reine/enclosure.4982c38502d24d3a3778530ddb6eca23701c462724aa25aa662a8804d56d11d1.mp3?p=f",
       "duree": 9746
     },
     {
       "titre": "Episode 02 - Into the Vanniverse",
       "date": "2019-05-07",
+      "noms": [
+        "Sigla Completa",
+        "Giorgio Vanni",
+        "Always Coca Cola",
+        "Giorgio Vanni La",
+        "Silver Pozzoli Le",
+        "Hero Academia Openings",
+        "Melodians La Bandiera",
+        "Rossa Un"
+      ],
       "audio": "https://stats.podcloud.fr/la-sigla-completa/episode-02-into-the-vanniverse/enclosure.da458cd88baf644194f611070fe5f86c992f695a48c8f608a7cc50e633a0da4f.mp3?p=f",
       "duree": 9470
     },
     {
       "titre": "Episode 01 - Mediaset Mercenaires",
       "date": "2019-02-21",
+      "noms": [
+        "Sigla Completa",
+        "Giorgio Vanni"
+      ],
       "audio": "https://stats.podcloud.fr/la-sigla-completa/episode-01-mediaset-mercenaires/enclosure.8af72cf468c8b5abb6a72c73372c296b875f6b0eda919a3c9a05da54063a5ebe.mp3?p=f",
       "duree": 8276
     }
   ],
   "derniere_activite": "2025-07-02",
-  "frequence_jours": 183
+  "frequence_jours": 183,
+  "passages": [
+    {
+      "t": "Bonus 1 - Bagad Café",
+      "d": "2019-12-21",
+      "n": [
+        "Bagad Café",
+        "Sigla Completa",
+        "Jean-Luc Roudeaut",
+        "Haïm Saban",
+        "Shuki Levy Bugel",
+        "Jean Chalopin",
+        "Shuki Levy"
+      ]
+    },
+    {
+      "t": "Episode 03 - Le Retour de la Reine",
+      "d": "2019-11-06",
+      "n": [
+        "Gordian Le",
+        "Princesse Sarah",
+        "Occhi di Gatto",
+        "Giorgio Vanni",
+        "Time Machine"
+      ]
+    },
+    {
+      "t": "Episode 02 - Into the Vanniverse",
+      "d": "2019-05-07",
+      "n": [
+        "Sigla Completa",
+        "Giorgio Vanni",
+        "Always Coca Cola",
+        "Giorgio Vanni La",
+        "Silver Pozzoli Le",
+        "Hero Academia Openings",
+        "Melodians La Bandiera",
+        "Rossa Un"
+      ]
+    },
+    {
+      "t": "Episode 01 - Mediaset Mercenaires",
+      "d": "2019-02-21",
+      "n": [
+        "Mediaset Mercenaires",
+        "Sigla Completa",
+        "Giorgio Vanni"
+      ]
+    }
+  ]
 }

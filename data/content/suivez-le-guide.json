@@ -25,39 +25,582 @@
     "politique"
   ],
   "addedAt": "2026-05-23",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "episodes_recents": [
+    {
+      "titre": "A Montbéliard, marché et Lumières de Noël dans la Cité des Princes",
+      "date": "2026-12-07",
+      "noms": [
+        "Lumières de Noël",
+        "Christine Schmitt",
+        "Tante Airie",
+        "Sébastien Converset",
+        "Jean Riblet",
+        "Jeannot la Saucisse",
+        "Philippe Hugon",
+        "Nicolas Studer"
+      ],
+      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/7c93da9e-5ccb-41d4-b1e0-be05a163ff4f.mp3?_=1796397615",
+      "duree": 3164
+    },
+    {
+      "titre": "Grande musique et Grande Dame, Bye Bye Hong Kong",
+      "date": "2026-12-05",
+      "noms": [
+        "Hong Kong",
+        "Suivez le Guide",
+        "Jacques Boissier",
+        "Grand Dame",
+        "Far East",
+        "Olivier Nowak",
+        "Symphony Under"
+      ],
+      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/5a7b4864-573c-4627-a319-d44aa8322e7c.mp3?_=1795681700",
+      "duree": 3340
+    },
+    {
+      "titre": "Au Canada, à Ottawa, Les femmes sont des personnes",
+      "date": "2026-11-30",
+      "noms": [
+        "Vladimir Jean-Gilles",
+        "Château Laurier"
+      ],
+      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/79d217e4-9508-4133-b39c-c0046eb8b114.mp3?_=1796040911",
+      "duree": 3212
+    },
+    {
+      "titre": "En Bretagne, Paul Gauguin a vécu au Pouldu et à Pont-Aven",
+      "date": "2026-11-28",
+      "noms": [
+        "Suivez le Guide",
+        "Atelier du Pouldu",
+        "Jeanne Billot",
+        "Annaïg Trouboul",
+        "Joël Séria",
+        "Galettes de Pont-Aven"
+      ],
+      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/14d89fb9-4947-4677-ab95-3c9675a837e5.mp3?_=1795434019",
+      "duree": 3395
+    },
     {
       "titre": "Au Japon : le musée du Mémorial de la Paix d'Hiroshima et Kyoto à vélo",
       "date": "2026-11-23",
+      "noms": [
+        "Suivez le Guide",
+        "Manon Féjard",
+        "Mohamed Salhi"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/2d27d7a9-d4b3-477b-92cb-4d15c84f1d6d.mp3?_=1795424864",
       "duree": 3330
-    },
-    {
-      "titre": "Voyage, voyage au coeur de RCF Jerico Moselle",
-      "date": "2026-11-21",
-      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/ee7cff78-836c-4776-9ed8-89bddd0ae007.mp3?_=1794832722",
-      "duree": 3375
-    },
-    {
-      "titre": "Voyage, voyage au coeur de RCF Jérico Moselle",
-      "date": "2026-11-16",
-      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/b06d6adc-a796-44bf-98c2-2d3e19d6d8f9.mp3?_=1794836710",
-      "duree": 3304
-    },
-    {
-      "titre": "En Bretagne, Concarneau et Le Pouldu, Dupin et Gauguin en toile de fond",
-      "date": "2026-11-14",
-      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/2bf61eea-7083-42dd-8426-bd844814ca3c.mp3?_=1794565073",
-      "duree": 3469
-    },
-    {
-      "titre": "Au Japon : le théâtre Nô à Tokyo et le Parc du Mémorial de la Paix à Hiroshima",
-      "date": "2026-11-09",
-      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/ec3de6d6-64c4-4e00-8aa2-a4634a95e41b.mp3?_=1794222557",
-      "duree": 3340
     }
   ],
-  "derniere_activite": "2026-11-23",
-  "frequence_jours": 5
+  "derniere_activite": "2026-12-07",
+  "frequence_jours": 2,
+  "passages": [
+    {
+      "t": "A Montbéliard, marché et Lumières de Noël dans la Cité des Princes",
+      "d": "2026-12-07",
+      "n": [
+        "Lumières de Noël",
+        "Cité des Princes",
+        "Christine Schmitt",
+        "Tante Airie",
+        "Sébastien Converset"
+      ]
+    },
+    {
+      "t": "Grande musique et Grande Dame, Bye Bye Hong Kong",
+      "d": "2026-12-05",
+      "n": [
+        "Grande Dame",
+        "Bye Bye Hong Kong",
+        "Hong Kong",
+        "Jacques Boissier",
+        "Grand Dame"
+      ]
+    },
+    {
+      "t": "Au Canada, à Ottawa, Les femmes sont des personnes",
+      "d": "2026-11-30",
+      "n": [
+        "Au Canada",
+        "Vladimir Jean-Gilles",
+        "Château Laurier"
+      ]
+    },
+    {
+      "t": "En Bretagne, Paul Gauguin a vécu au Pouldu et à Pont-Aven",
+      "d": "2026-11-28",
+      "n": [
+        "En Bretagne",
+        "Paul Gauguin",
+        "Atelier du Pouldu",
+        "Jeanne Billot",
+        "Annaïg Trouboul"
+      ]
+    },
+    {
+      "t": "Au Japon : le musée du Mémorial de la Paix d'Hiroshima et Kyoto à vélo",
+      "d": "2026-11-23",
+      "n": [
+        "Au Japon",
+        "Manon Féjard",
+        "Mohamed Salhi"
+      ]
+    },
+    {
+      "t": "Voyage, voyage au coeur de RCF Jerico Moselle",
+      "d": "2026-11-21",
+      "n": [
+        "Jerico Moselle",
+        "Cédric Rouillon",
+        "Ève Géronimus",
+        "Guillemette In",
+        "Jean-Marie Reinert"
+      ]
+    },
+    {
+      "t": "Voyage, voyage au coeur de RCF Jérico Moselle",
+      "d": "2026-11-16",
+      "n": [
+        "Jérico Moselle",
+        "Jerico Moselle",
+        "Cédric Rouillon",
+        "Ève Géronimus",
+        "Guillemette In"
+      ]
+    },
+    {
+      "t": "En Bretagne, Concarneau et Le Pouldu, Dupin et Gauguin en toile de fond",
+      "d": "2026-11-14",
+      "n": [
+        "En Bretagne",
+        "Ville Close",
+        "Pascal Le Boédec",
+        "Kommissar Dupin",
+        "Au Centre"
+      ]
+    },
+    {
+      "t": "Au Japon : le théâtre Nô à Tokyo et le Parc du Mémorial de la Paix à Hiroshima",
+      "d": "2026-11-09",
+      "n": [
+        "Au Japon",
+        "Parc du Mémorial",
+        "Sébastien Moncus",
+        "Manon Féjard"
+      ]
+    },
+    {
+      "t": "Pas de séjour à l’île Maurice sans visiter Port-Louis",
+      "d": "2026-11-07",
+      "n": [
+        "Jeffrey Ip",
+        "Chinatown Foundation",
+        "Domaine de Saint-Aubin",
+        "Sabrina Domingue",
+        "Jessica Lebon"
+      ]
+    },
+    {
+      "t": "Dans les Pays-Baltes, à Tallinn, la perle de la Baltique",
+      "d": "2026-11-02",
+      "n": [
+        "Julia Lukashenkina",
+        "Ülle Kirsimägi",
+        "Carcassonne du Nord",
+        "Andreï Tarkovski"
+      ]
+    },
+    {
+      "t": "Rhum, vanille et gâteau la cire à l’Île Maurice",
+      "d": "2026-10-31",
+      "n": [
+        "Île Maurice",
+        "Isle de France",
+        "Jeffrey Ip",
+        "Chinatown Foundation",
+        "Domaine de Saint-Aubin"
+      ]
+    },
+    {
+      "t": "Dans les Pays-Baltes, à Vilnius, la Jérusalem de Lituanie",
+      "d": "2026-10-26",
+      "n": [
+        "Jérusalem de Lituanie",
+        "Loïc Salfati",
+        "Avant la Seconde Guerre"
+      ]
+    },
+    {
+      "t": "A l’île Maurice, Bois Chéri et Blue Penny",
+      "d": "2026-10-19",
+      "n": [
+        "Bois Chéri",
+        "Blue Penny",
+        "Emmanuel Richon",
+        "Blue Penny Museum",
+        "Domaine de Bois Chéri"
+      ]
+    },
+    {
+      "t": "A l’île Maurice, l'heureux séjour au Cap Malheureux",
+      "d": "2026-10-12",
+      "n": [
+        "Cap Malheureux",
+        "Notre-Dame Auxiliatrice",
+        "Ron Iohanz Bhoyroo",
+        "Didier de Brest",
+        "Nishal Purbhoo"
+      ]
+    },
+    {
+      "t": "Au Maroc, à Ouarzawood, la capitale africaine du cinéma",
+      "d": "2026-10-11",
+      "n": [
+        "Au Maroc",
+        "Odyssée de Christopher Nolan",
+        "Allal Kiki",
+        "Desert Dream",
+        "Aït Ali Lahsen"
+      ]
+    },
+    {
+      "t": "En Bourgogne, à Beaune, la moutarde nous monte au nez",
+      "d": "2026-10-05",
+      "n": [
+        "En Bourgogne",
+        "Flora Lavagna",
+        "Ludovic Monnier",
+        "Moutarderie Edmond Fallot",
+        "Romain Bordiaux"
+      ]
+    },
+    {
+      "t": "En Arizona, Mary et Bryan, Tucsonans d’adoption",
+      "d": "2026-10-04",
+      "n": [
+        "En Arizona",
+        "Mary Carryer",
+        "Bryan Rosenbaum",
+        "Tucson Electric Power",
+        "Kon Tiki"
+      ]
+    },
+    {
+      "t": "À Beaune, la capitale des vins de Bourgogne",
+      "d": "2026-09-28",
+      "n": [
+        "Thérèse Besancenot",
+        "Flora Lavagna",
+        "Grande Vadrouille"
+      ]
+    },
+    {
+      "t": "Dans le Colorado, Anne-Fleur et Antoine, citoyens franco-américains à Denver",
+      "d": "2026-09-21",
+      "n": [
+        "French Denverites",
+        "Anne-Fleur Andrle",
+        "French Expat",
+        "Antoine Ligier",
+        "Red Rocks Park"
+      ]
+    },
+    {
+      "t": "En Arizona, Lee Marvin dans “Premiers pas à Tucson” guest star Emily Belleranti",
+      "d": "2026-09-19",
+      "n": [
+        "En Arizona",
+        "Lee Marvin",
+        "Emily Belleranti",
+        "Mary Carryer",
+        "Bryan Rosenbaum"
+      ]
+    },
+    {
+      "t": "Dans le Colorado, Anne-Fleur et Antoine, deux Français devenus Denverites",
+      "d": "2026-09-14",
+      "n": [
+        "Anne-Fleur Andrle",
+        "French Expat",
+        "Antoine Ligier"
+      ]
+    },
+    {
+      "t": "Au Québec, de Gaspé au rocher Percé, aux confins de la Gaspésie",
+      "d": "2026-09-12",
+      "n": [
+        "Au Québec",
+        "Jardins de Métis",
+        "Berceau du Canada",
+        "Jean-Pierre Jacques",
+        "Charles Colas"
+      ]
+    },
+    {
+      "t": "En Catalogne, Fin du voyage au Pays de Dali",
+      "d": "2026-09-07",
+      "n": [
+        "En Catalogne",
+        "Pays de Dali",
+        "Laura Bartolomé",
+        "Cap de Creus",
+        "Anèliya Trendafilova"
+      ]
+    },
+    {
+      "t": "Au Canada, à Ottawa : rorquals, ours polaires et queue de castor",
+      "d": "2026-09-05",
+      "n": [
+        "Au Canada",
+        "Vladimir Jean-Gilles",
+        "Tourisme Ottawa",
+        "Derek Main"
+      ]
+    },
+    {
+      "t": "En Catalogne, Salvador Dali, Fou de Figueras",
+      "d": "2026-08-31",
+      "n": [
+        "En Catalogne",
+        "Salvador Dali",
+        "Fou de Figueras",
+        "Hôtel Duran"
+      ]
+    },
+    {
+      "t": "The French Girl et La Grande Dame de Hong Kong",
+      "d": "2026-08-01",
+      "n": [
+        "French Girl",
+        "Grande Dame de Hong",
+        "Jacques Boissier",
+        "Grand Old Lady",
+        "Grande Vieille Dame"
+      ]
+    },
+    {
+      "t": "A Hong Kong, Tai kwun, l’ancienne prison et cuisine nippo-brésilienne",
+      "d": "2026-07-30",
+      "n": [
+        "Hong Kong",
+        "Béatrice Remy",
+        "Aude Camus",
+        "Hong Kong Madame",
+        "Alexis Offre"
+      ]
+    },
+    {
+      "t": "A Hong Kong, chaussons rouges et restaurant Ami",
+      "d": "2026-07-29",
+      "n": [
+        "Hong Kong",
+        "Beatrice Remy",
+        "Jacques Boissier",
+        "Nicolas Boutin"
+      ]
+    },
+    {
+      "t": "Dernières dégustations sur l'île des Dieux en Indonésie",
+      "d": "2026-07-28",
+      "n": [
+        "Joël Ponte",
+        "Surya Shanti Villas",
+        "Ketut Semita"
+      ]
+    },
+    {
+      "t": "A Bali, temple familial et marché aux poissons",
+      "d": "2026-07-27",
+      "n": [
+        "Sylvie Ponte",
+        "Surya Shanti Villas",
+        "Ketut Semita"
+      ]
+    },
+    {
+      "t": "A Bali, Bienvenue chez Nyoman à Ubud et chez Sylvie à Sideman",
+      "d": "2026-07-26",
+      "n": [
+        "Nyoman Kardiana",
+        "Sylvie Ponte",
+        "Surya Shanti Villas"
+      ]
+    },
+    {
+      "t": "En Côte d’Or, Au Cep et sur les remparts de Beaune",
+      "d": "2026-07-25",
+      "n": [
+        "En Côte",
+        "Jean-Claude Bernard",
+        "Véronique Mangold"
+      ]
+    },
+    {
+      "t": "En Côte d’Or, Beaune dégustation à Lameloise et découverte des Climats",
+      "d": "2026-07-23",
+      "n": [
+        "En Côte",
+        "Eric Pras",
+        "Maison Lameloise",
+        "Guide Michelin",
+        "Olivier Le Roy"
+      ]
+    },
+    {
+      "t": "En Finlande, sauna et aventures dans les îles à Helsinki",
+      "d": "2026-07-22",
+      "n": [
+        "En Finlande",
+        "Pascal Marie",
+        "Kristina Kajaani-Kurki"
+      ]
+    },
+    {
+      "t": "En Finlande, Métro, bateau, resto à Helsinki",
+      "d": "2026-07-21",
+      "n": [
+        "En Finlande",
+        "Pascal Marie",
+        "Kristina Kajaani-Kurki"
+      ]
+    },
+    {
+      "t": "En Finlande, le mode de vie détendu à Helsinki",
+      "d": "2026-07-20",
+      "n": [
+        "En Finlande",
+        "Kristina Kajaani-Kurki",
+        "Mia Saporito",
+        "Pascal Marie"
+      ]
+    },
+    {
+      "t": "En Finlande, Helsinki, la Perle de la Baltique",
+      "d": "2026-07-19",
+      "n": [
+        "En Finlande",
+        "Kristina Kajaani-Kurki",
+        "Mia Saporito"
+      ]
+    },
+    {
+      "t": "Au Canada, à Ottawa, Les femmes sont des personnes !",
+      "d": "2026-07-18",
+      "n": [
+        "Au Canada",
+        "Vladimir Jean-Gilles",
+        "Ottawa Tourism",
+        "Château Laurier",
+        "Irene Parlby"
+      ]
+    },
+    {
+      "t": "Ottawa, la capitale méconnue du Canada",
+      "d": "2026-07-16",
+      "n": [
+        "Colline du Parlement",
+        "Vladimir Jean-Gilles",
+        "Tourisme Ottawa",
+        "Fairmont Château Laurier",
+        "Stacey Blacquiere"
+      ]
+    },
+    {
+      "t": "En Bretagne, retrouvons Nathalie dans son atelier et Laurent à Quimper",
+      "d": "2026-07-15",
+      "n": [
+        "En Bretagne",
+        "Nathalie Derouet",
+        "Laurent Paubert",
+        "Vieux Quimper"
+      ]
+    },
+    {
+      "t": "En Bretagne, Nathalie céramiste à Douarnenez et Laurent guide à Quimper",
+      "d": "2026-07-14",
+      "n": [
+        "En Bretagne",
+        "Nathalie Dérouet",
+        "Laurent Paubert"
+      ]
+    },
+    {
+      "t": "En Bretagne, Olivier Bellin, l’aubergiste 2 étoiles des Glazicks",
+      "d": "2026-07-13",
+      "n": [
+        "En Bretagne",
+        "Olivier Bellin",
+        "Serge Kergoat",
+        "Armand Peugeot",
+        "Auberge des Glazicks"
+      ]
+    },
+    {
+      "t": "En Bretagne, de Brest à la presqu’île de Crozon dans le Finistère",
+      "d": "2026-07-12",
+      "n": [
+        "En Bretagne",
+        "Ronan Caradec",
+        "Rozenn Paraire",
+        "Serge Kergoat"
+      ]
+    },
+    {
+      "t": "En Afrique australe, vers les chutes Victoria et la Montagne de la table",
+      "d": "2026-07-12",
+      "n": [
+        "En Afrique",
+        "Victoria Falls",
+        "Barry Johnson",
+        "Moïse Awillow",
+        "Table Mountain"
+      ]
+    },
+    {
+      "t": "En Afrique australe, croisière sur le fleuve Zambèze au coucher du soleil",
+      "d": "2026-07-10",
+      "n": [
+        "En Afrique",
+        "Victoria Falls",
+        "Barry Johnson",
+        "Moïse Awillow",
+        "Alfred Waterfront"
+      ]
+    },
+    {
+      "t": "En Afrique australe, gardons Le Cap de Bonne Espérance",
+      "d": "2026-07-09",
+      "n": [
+        "En Afrique",
+        "Cap de Bonne Espérance",
+        "Moïse Awilow",
+        "Afrique du Sud",
+        "Table Mountain"
+      ]
+    },
+    {
+      "t": "A Hong Kong, Béatrice Remy et Marc Guyon au pays de Bruce Lee et Wong Kar-Wai",
+      "d": "2026-07-08",
+      "n": [
+        "Hong Kong",
+        "Béatrice Remy",
+        "Marc Guyon",
+        "Bruce Lee",
+        "Wong Kar-Wai"
+      ]
+    },
+    {
+      "t": "Hong Kong et son légendaire Mandarin Oriental",
+      "d": "2026-07-07",
+      "n": [
+        "Hong Kong",
+        "Mandarin Oriental",
+        "Jacques Boissier",
+        "Four Seasons",
+        "Hubert Chabot"
+      ]
+    }
+  ]
 }

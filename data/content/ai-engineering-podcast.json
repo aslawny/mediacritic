@@ -25,7 +25,7 @@
     "numerique"
   ],
   "addedAt": "2026-10-11",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "episodes_recents": [
     {
       "titre": "SpaceX rachète Cursor pour $60b?",
@@ -42,6 +42,9 @@
     {
       "titre": "Que devient dbt quand l’IA écrit le code ? (and news)",
       "date": "2026-04-17",
+      "noms": [
+        "Code Mode Cloudflare"
+      ],
       "audio": "https://pub-4ff2e85593bd4bee9df83cd32bec10ca.r2.dev/episodes/ep010-que-devient-dbt-quand-lia-écrit-le-code-and-news/audio.mp3",
       "duree": 3425
     },
@@ -54,10 +57,158 @@
     {
       "titre": "Claude Code leaked (on explique tout)",
       "date": "2026-04-02",
+      "noms": [
+        "Claude Code"
+      ],
       "audio": "https://pub-4ff2e85593bd4bee9df83cd32bec10ca.r2.dev/episodes/ep009-claude-code-leaked-on-explique-tout/audio.mp3",
       "duree": 2335
     }
   ],
   "derniere_activite": "2026-05-04",
-  "frequence_jours": 6
+  "frequence_jours": 6,
+  "passages": [
+    {
+      "t": "S01E02 — AI agents coding, Claude Code dumbed down?, Something big is happening",
+      "d": "2026-03-12",
+      "n": [
+        "Claude Code"
+      ]
+    },
+    {
+      "t": "S01E03 — OpenClaw, futur des métiers de la data, constitution des AI",
+      "d": "2026-03-12",
+      "n": [
+        "Alexis Blandin"
+      ]
+    },
+    {
+      "t": "S01E04 — Math Driven Spec, Computer agents (avec Benoit Pimpaud)",
+      "d": "2026-03-12",
+      "n": [
+        "Math Driven Spec",
+        "Benoit Pimpaud"
+      ]
+    },
+    {
+      "t": "Data engineering at the age of AI (xorq, ETL, orchestration)",
+      "d": "2026-03-27",
+      "n": [
+        "Hussain Sultan",
+        "Voltron Data"
+      ]
+    },
+    {
+      "t": "Cursor Composer 2, AgentMail, design bash tools et le futur des warehouses",
+      "d": "2026-03-27",
+      "n": [
+        "Cursor Composer"
+      ]
+    },
+    {
+      "t": "Claude Code leaked (on explique tout)",
+      "d": "2026-04-02",
+      "n": [
+        "Claude Code"
+      ]
+    },
+    {
+      "t": "Que devient dbt quand l’IA écrit le code ? (and news)",
+      "d": "2026-04-17",
+      "n": [
+        "Code Mode Cloudflare"
+      ]
+    },
+    {
+      "t": "Mistral devant les députés (et c'est super intéressant)",
+      "d": "2026-05-26",
+      "n": [
+        "Arthur Mensch"
+      ]
+    },
+    {
+      "t": "Combien de datacenters la France doit construire ? (+ Google I/O and Anthropic news)",
+      "d": "2026-05-26",
+      "n": [
+        "Arthur Mensch"
+      ]
+    },
+    {
+      "t": "Software factories, Grok Bot, GPT-6 Astra",
+      "d": "2026-09-15",
+      "n": [
+        "Grok Bot"
+      ]
+    },
+    {
+      "t": "Meta Muse, Jev et le plagiat en IA",
+      "d": "2026-10-07",
+      "n": [
+        "Meta Muse"
+      ]
+    },
+    {
+      "t": "Photoshop et Excel open-source, Meta Muse Wonder",
+      "d": "2026-10-21",
+      "n": [
+        "Meta Muse Wonder"
+      ]
+    },
+    {
+      "t": "Anthropic, agents personnels et la bataille de la transcription | S02E07",
+      "d": "2026-11-05",
+      "n": [
+        "Elon Musk",
+        "Google Sheets",
+        "Meta Muse Spark",
+        "Anthropic Public Benefit Fund",
+        "Muse Spark Open"
+      ]
+    },
+    {
+      "t": "Genie 4, IPO d’Anthropic et sécurité des IA | S02E08",
+      "d": "2026-11-05",
+      "n": [
+        "Christophe Blefari",
+        "Julien Hurault"
+      ]
+    },
+    {
+      "t": "Anthropic, le bien commun privatisé ? | S02E09",
+      "d": "2026-11-18",
+      "n": [
+        "Jensen Huang",
+        "Long-Term Benefit Trust",
+        "Claude Whiteboard",
+        "Claude Sheets",
+        "Claude Data"
+      ]
+    },
+    {
+      "t": "Quel futur pour Nvidia ? | S02E10",
+      "d": "2026-11-26",
+      "n": [
+        "Jensen Huang",
+        "Claude Meetings",
+        "Christophe Blefari",
+        "Julien Hurault"
+      ]
+    },
+    {
+      "t": "OVH vs Mistral : la bataille made in France | S02E11",
+      "d": "2026-12-02",
+      "n": [
+        "Jensen Huang",
+        "Mistral Vibe"
+      ]
+    },
+    {
+      "t": "La fin du chiffrement ? | S02E12",
+      "d": "2026-12-08",
+      "n": [
+        "Claude Code",
+        "Situational Awareness",
+        "Jensen Huang"
+      ]
+    }
+  ]
 }

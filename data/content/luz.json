@@ -23,8 +23,14 @@
     "education"
   ],
   "addedAt": "2026-10-20",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "episodes_recents": [
+    {
+      "titre": "Sophia",
+      "date": "2026-12-05",
+      "audio": "https://sphinx.acast.com/p/open/s/699445d58b7fe5457d2958ed/e/6b144e7d8bb2c8f3b0602d21/media.mp3",
+      "duree": 4603
+    },
     {
       "titre": "Blanche",
       "date": "2026-10-31",
@@ -46,10 +52,24 @@
     {
       "titre": "Ornella",
       "date": "2026-09-19",
+      "noms": [
+        "Léon Guérin",
+        "Martin Poughon Hébergé"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/699445d58b7fe5457d2958ed/e/6aadc239f0112d8f459b4317/media.mp3",
       "duree": 5337
     }
   ],
-  "derniere_activite": "2026-10-31",
-  "frequence_jours": 14
+  "derniere_activite": "2026-12-05",
+  "frequence_jours": 14,
+  "passages": [
+    {
+      "t": "Ornella",
+      "d": "2026-09-19",
+      "n": [
+        "Léon Guérin",
+        "Martin Poughon Hébergé"
+      ]
+    }
+  ]
 }

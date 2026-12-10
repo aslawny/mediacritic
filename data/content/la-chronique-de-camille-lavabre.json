@@ -24,7 +24,7 @@
     "comedie"
   ],
   "addedAt": "2026-05-16",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "avis_publics": {
     "epuise": true,
     "releve": "2026-11-23",
@@ -46,5 +46,96 @@
       "apple:mc/mosthelpful",
       "apple:mc/mostrecent"
     ]
-  }
+  },
+  "episodes_recents": [
+    {
+      "titre": "Ludmilla Mantra, directrice de campagne de Teddy Riner",
+      "date": "2026-12-08",
+      "noms": [
+        "Camille Lavabre",
+        "Teddy Riner",
+        "Ludmilla Mantra"
+      ],
+      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/b88b8e1b-dabc-43c7-9a3e-510d68f32219/2f0f0f57-f278-4ab9-9226-47ad70c01c2f/26713-08.12.2026-ITEMA_24784101-2026F49154S0342-NET_MFI_7F21D6F2-E3BD-44BD-B588-A5D84D62AA5C-27-a9255a29195553d0117ab35809f6f382.m4a",
+      "duree": 188
+    },
+    {
+      "titre": "Miss Univers est maman, tiens donc",
+      "date": "2026-12-01",
+      "noms": [
+        "Camille Lavabre",
+        "Svetlana Piktavodka"
+      ],
+      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/b88b8e1b-dabc-43c7-9a3e-510d68f32219/1402bf3a-9b9b-4757-aa5f-409a171a1411/26713-01.12.2026-ITEMA_24774769-2026F49154S0335-NET_MFI_0A9FEC52-5542-4826-AD5A-9F790095B92B-27-212600d7e043b38ccbe45b144949412c.m4a",
+      "duree": 161
+    },
+    {
+      "titre": "La défaite de Donald Trump ?",
+      "date": "2026-11-10",
+      "noms": [
+        "Camille Lavabre",
+        "Daniel Morin"
+      ],
+      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/b88b8e1b-dabc-43c7-9a3e-510d68f32219/29f46633-0ac5-43e5-9a0f-d8e1293714c8/26713-10.11.2026-ITEMA_24746487-2026F49154S0314-NET_MFI_85AE3037-6EDB-4176-8C36-0A9C04CC8E04-27-82167e9d4329f8bbe1e583aa3b50011e.m4a",
+      "duree": 220
+    },
+    {
+      "titre": "Angélica Rideau, le stand up est-il du théâtre ?",
+      "date": "2026-10-27",
+      "noms": [
+        "Camille Lavabre",
+        "Daniel Morin",
+        "Angelica Rideau",
+        "Bérengère Krief"
+      ],
+      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/b88b8e1b-dabc-43c7-9a3e-510d68f32219/030d538d-0f2b-47bb-bba6-7ad66e728f8e/26713-22.09.2026-ITEMA_24681842-2026F49154S0265-NET_MFI_1C19CB16-7547-46FA-A1A8-07C8814806E2-27-31c1c2ad2d4db3522da22701f65e4e31.m4a",
+      "duree": 267
+    },
+    {
+      "titre": "Mélody et le blocus des lycéens",
+      "date": "2026-10-16",
+      "noms": [
+        "Camille Lavabre"
+      ],
+      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/b88b8e1b-dabc-43c7-9a3e-510d68f32219/5d24d94c-fa9f-4a17-9cbf-63237c47a99b/26713-16.10.2026-ITEMA_24714337-2026F49154S0289-NET_MFI_611AA417-4A00-4131-B33C-C2B04C9234A0-27-b24ff20d472208988d2a07f064d50305.m4a",
+      "duree": 201
+    }
+  ],
+  "passages": [
+    {
+      "t": "Ludmilla Mantra, directrice de campagne de Teddy Riner",
+      "d": "2026-12-08",
+      "n": [
+        "Ludmilla Mantra",
+        "Teddy Riner"
+      ]
+    },
+    {
+      "t": "Miss Univers est maman, tiens donc",
+      "d": "2026-12-01",
+      "n": [
+        "Miss Univers",
+        "Svetlana Piktavodka"
+      ]
+    },
+    {
+      "t": "La défaite de Donald Trump ?",
+      "d": "2026-11-10",
+      "n": [
+        "Donald Trump",
+        "Daniel Morin"
+      ]
+    },
+    {
+      "t": "Angélica Rideau, le stand up est-il du théâtre ?",
+      "d": "2026-10-27",
+      "n": [
+        "Daniel Morin",
+        "Angelica Rideau",
+        "Bérengère Krief"
+      ]
+    }
+  ],
+  "derniere_activite": "2026-12-08",
+  "frequence_jours": 11
 }

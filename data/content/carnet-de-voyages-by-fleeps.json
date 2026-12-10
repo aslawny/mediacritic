@@ -26,33 +26,95 @@
     "societe"
   ],
   "addedAt": "2026-06-18",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "episodes_recents": [
     {
       "titre": "Le road trip d'une vie - 24 jours dans l'Ouest Américain avec Mylène - Un Rêve un Voyage",
       "date": "2024-08-30",
+      "noms": [
+        "Rêve Un Voyage",
+        "Entre Bryce Canyon",
+        "Monument Valley",
+        "Antelope Canyon"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/666c3cf3fc8fc3001266881a/e/66c848941a47e1e4f77946ed/media.mp3",
       "duree": 1426
     },
     {
       "titre": "2 ans de PVT en Australie avec Audrey et Steve - Les Manalas",
       "date": "2024-07-22",
+      "noms": [
+        "Programme Vacances Travail",
+        "Working Holiday Visa",
+        "Alice Springs",
+        "Coober Pedy"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/666c3cf3fc8fc3001266881a/e/669a36546a2f3a594d242c3f/media.mp3",
       "duree": 2818
     },
     {
       "titre": "La ville qui ne dort jamais - New York avec Mélanie - Travel on the Wheels",
       "date": "2024-07-04",
+      "noms": [
+        "Carnet de Voyages",
+        "Grosse Pomme"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/666c3cf3fc8fc3001266881a/e/66827a10da59509cbaa87726/media.mp3",
       "duree": 1222
     },
     {
       "titre": "Roadtrip en terres irlandaises - Wild Atlantic Way avec Jen et Victor - Carnet de Voyages #1",
       "date": "2024-06-14",
+      "noms": [
+        "Aventures de Jen",
+        "Wild Atlantic Way",
+        "Irlande du Nord"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/666c3cf3fc8fc3001266881a/e/666c470afc8fc3001268b653/media.mp3",
       "duree": 1545
     }
   ],
   "derniere_activite": "2024-08-30",
-  "frequence_jours": 19
+  "frequence_jours": 19,
+  "passages": [
+    {
+      "t": "Le road trip d'une vie - 24 jours dans l'Ouest Américain avec Mylène - Un Rêve un Voyage",
+      "d": "2024-08-30",
+      "n": [
+        "Ouest Américain",
+        "Rêve Un Voyage",
+        "Entre Bryce Canyon",
+        "Monument Valley",
+        "Antelope Canyon"
+      ]
+    },
+    {
+      "t": "2 ans de PVT en Australie avec Audrey et Steve - Les Manalas",
+      "d": "2024-07-22",
+      "n": [
+        "Programme Vacances Travail",
+        "Working Holiday Visa",
+        "Alice Springs",
+        "Coober Pedy"
+      ]
+    },
+    {
+      "t": "La ville qui ne dort jamais - New York avec Mélanie - Travel on the Wheels",
+      "d": "2024-07-04",
+      "n": [
+        "Carnet de Voyages",
+        "Grosse Pomme"
+      ]
+    },
+    {
+      "t": "Roadtrip en terres irlandaises - Wild Atlantic Way avec Jen et Victor - Carnet de Voyages #1",
+      "d": "2024-06-14",
+      "n": [
+        "Wild Atlantic Way",
+        "Carnet de Voyages",
+        "Aventures de Jen",
+        "Irlande du Nord"
+      ]
+    }
+  ]
 }

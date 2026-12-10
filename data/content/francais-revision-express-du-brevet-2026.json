@@ -16,8 +16,8 @@
     "apple": {
       "url": "https://podcasts.apple.com/fr/podcast/fran%C3%A7ais-r%C3%A9vision-express-du-brevet-2026/id1896840465?uo=2",
       "trackId": 1896840465,
-      "rating": 5.0,
-      "ratingCount": 2,
+      "rating": 3.7,
+      "ratingCount": 3,
       "episodeCount": null
     }
   },
@@ -26,11 +26,15 @@
     "education"
   ],
   "addedAt": "2026-06-15",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "episodes_recents": [
     {
       "titre": "Hors-série 🔥 \"Fahrenheit 451\" de Ray Bradbury",
       "date": "2026-05-29",
+      "noms": [
+        "Guy Montag",
+        "Meilleur Résumé"
+      ],
       "audio": "https://track.podcastics.com/9234/418615.mp3",
       "duree": 1225
     },
@@ -43,6 +47,10 @@
     {
       "titre": "19 - Science-fiction et dystopies",
       "date": "2026-05-29",
+      "noms": [
+        "Big Brother",
+        "Mary Shelley"
+      ],
       "audio": "https://track.podcastics.com/9234/418612.mp3",
       "duree": 769
     },
@@ -55,10 +63,78 @@
     {
       "titre": "17 - Les écrivains face à la guerre",
       "date": "2026-05-29",
+      "noms": [
+        "Primo Levi",
+        "Charlotte Delbo"
+      ],
       "audio": "https://track.podcastics.com/9234/418609.mp3",
       "duree": 791
     }
   ],
   "derniere_activite": "2026-05-29",
-  "frequence_jours": 0
+  "frequence_jours": 0,
+  "passages": [
+    {
+      "t": "Hors-série 🔥 \"Fahrenheit 451\" de Ray Bradbury",
+      "d": "2026-05-29",
+      "n": [
+        "Ray Bradbury",
+        "Guy Montag",
+        "Meilleur Résumé"
+      ]
+    },
+    {
+      "t": "19 - Science-fiction et dystopies",
+      "d": "2026-05-29",
+      "n": [
+        "Big Brother",
+        "Mary Shelley"
+      ]
+    },
+    {
+      "t": "17 - Les écrivains face à la guerre",
+      "d": "2026-05-29",
+      "n": [
+        "Primo Levi",
+        "Charlotte Delbo"
+      ]
+    },
+    {
+      "t": "16 - Les récits autobiographiques",
+      "d": "2026-05-29",
+      "n": [
+        "Annie Ernaux"
+      ]
+    },
+    {
+      "t": "15 - Les romans d'aventure",
+      "d": "2026-05-29",
+      "n": [
+        "Jules Verne",
+        "Jack London"
+      ]
+    },
+    {
+      "t": "8 - La Révolution française vue par les écrivains",
+      "d": "2026-05-29",
+      "n": [
+        "Olympe de Gouges"
+      ]
+    },
+    {
+      "t": "5 - Les Fables de La Fontaine",
+      "d": "2026-05-29",
+      "n": [
+        "Fables de La Fontaine"
+      ]
+    },
+    {
+      "t": "3 - Chevaliers, dragons et quête du Graal",
+      "d": "2026-05-29",
+      "n": [
+        "Moyen Âge",
+        "Chrétien de Troyes"
+      ]
+    }
+  ]
 }

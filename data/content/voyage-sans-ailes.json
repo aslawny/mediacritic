@@ -25,39 +25,293 @@
     "gastronomie",
     "cuisine"
   ],
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "episodes_recents": [
+    {
+      "titre": "Des roues et des voix",
+      "date": "2026-12-07",
+      "audio": "https://track.podcastics.com/1058/443129.mp3",
+      "duree": 3582
+    },
     {
       "titre": "Bivouac et itinérance en famille",
       "date": "2026-11-24",
+      "noms": [
+        "Piémont de Compostelle",
+        "Corée du Sud",
+        "Auteur de La"
+      ],
       "audio": "https://track.podcastics.com/1058/440944.mp3",
       "duree": 3488
     },
     {
       "titre": "Lost in the Swell, Combi grec et défis en stop",
       "date": "2026-11-17",
+      "noms": [
+        "Ewen de Lost",
+        "Bernard Naef",
+        "Clément Belin",
+        "Clément Procureur",
+        "Entre Grand Nord",
+        "Volkswagen Combi",
+        "No Plane",
+        "Retrouvez Allô la Planète"
+      ],
       "audio": "https://track.podcastics.com/1058/440106.mp3",
       "duree": 3590
     },
     {
       "titre": "Ch'ti Malaya, bivouacs et refuges",
       "date": "2026-11-03",
+      "noms": [
+        "Depuis Chambéry",
+        "Ch'ti Malaya",
+        "Tigre Bleu"
+      ],
       "audio": "https://track.podcastics.com/1058/438238.mp3",
       "duree": 3555
     },
     {
       "titre": "Photographie, grande randonnée et santé mentale",
       "date": "2026-10-29",
+      "noms": [
+        "Emmanuel Dayan",
+        "Victoria Godin",
+        "Léa Guillon",
+        "France Alzheimer",
+        "Krimmler Achental",
+        "Border Collie",
+        "Nouvel Air",
+        "Tolga Sarikos"
+      ],
       "audio": "https://track.podcastics.com/1058/437232.mp3",
       "duree": 3540
-    },
-    {
-      "titre": "L'apprentissage en voyage",
-      "date": "2026-10-20",
-      "audio": "https://track.podcastics.com/1058/436261.mp3",
-      "duree": 3667
     }
   ],
-  "derniere_activite": "2026-11-24",
-  "frequence_jours": 8
+  "derniere_activite": "2026-12-07",
+  "frequence_jours": 9,
+  "passages": [
+    {
+      "t": "Bivouac et itinérance en famille",
+      "d": "2026-11-24",
+      "n": [
+        "Piémont de Compostelle",
+        "Corée du Sud",
+        "Auteur de La"
+      ]
+    },
+    {
+      "t": "Lost in the Swell, Combi grec et défis en stop",
+      "d": "2026-11-17",
+      "n": [
+        "Ewen de Lost",
+        "Bernard Naef",
+        "Clément Belin",
+        "Clément Procureur",
+        "Entre Grand Nord"
+      ]
+    },
+    {
+      "t": "Ch'ti Malaya, bivouacs et refuges",
+      "d": "2026-11-03",
+      "n": [
+        "Ch'ti Malaya",
+        "Depuis Chambéry",
+        "Tigre Bleu"
+      ]
+    },
+    {
+      "t": "Photographie, grande randonnée et santé mentale",
+      "d": "2026-10-29",
+      "n": [
+        "Emmanuel Dayan",
+        "Victoria Godin",
+        "Léa Guillon",
+        "France Alzheimer",
+        "Krimmler Achental"
+      ]
+    },
+    {
+      "t": "L'apprentissage en voyage",
+      "d": "2026-10-20",
+      "n": [
+        "Romain Vandicke",
+        "Mathieu Aventurieux",
+        "Romain Vandycke",
+        "Depuis la Bolivie"
+      ]
+    },
+    {
+      "t": "Voile, vélo et parapente",
+      "d": "2026-10-17",
+      "n": [
+        "Patrizia Bruno",
+        "Guillaume Funck"
+      ]
+    },
+    {
+      "t": "Marionnette, vélo, voile et faune sauvage",
+      "d": "2026-10-07",
+      "n": [
+        "Sébastien Meyer",
+        "Antoine Dupuis",
+        "Thomas Julienne",
+        "Sebastian Mayer",
+        "Plancton Planète"
+      ]
+    },
+    {
+      "t": "Des cols, des roues et un tour du monde",
+      "d": "2026-08-20",
+      "n": [
+        "Maxime Rey"
+      ]
+    },
+    {
+      "t": "Les voyageurs du pas de côté",
+      "d": "2026-08-01",
+      "n": [
+        "Isabelle Contentin",
+        "Anaïs Dubreuil"
+      ]
+    },
+    {
+      "t": "Se perdre pour mieux se trouver",
+      "d": "2026-07-20",
+      "n": [
+        "Marc Neusch",
+        "Brice Mouton",
+        "Ibn Battûta"
+      ]
+    },
+    {
+      "t": "La route comme engagement",
+      "d": "2026-06-12",
+      "n": [
+        "Marche Verte",
+        "Vélo Pirate"
+      ]
+    },
+    {
+      "t": "Vent, pédales et obstination",
+      "d": "2026-06-10",
+      "n": [
+        "Atteindre le Vietnam",
+        "Amérique du Sud"
+      ]
+    },
+    {
+      "t": "Des pas des roues et des rêves",
+      "d": "2026-03-08",
+      "n": [
+        "Afrique du Sud"
+      ]
+    },
+    {
+      "t": "Le monde à portée de roue",
+      "d": "2026-01-25",
+      "n": [
+        "L’émission Voyage",
+        "Allo la Planète"
+      ]
+    },
+    {
+      "t": "Le dépassement de soi",
+      "d": "2025-11-17",
+      "n": [
+        "Allo la Planète",
+        "Groupe Militaire de Haute Montagne"
+      ]
+    },
+    {
+      "t": "Itinérances à vélo",
+      "d": "2025-11-10",
+      "n": [
+        "Allo la Planète"
+      ]
+    },
+    {
+      "t": "Du souffle et des rêves",
+      "d": "2025-10-31",
+      "n": [
+        "Asie du Sud-Est"
+      ]
+    },
+    {
+      "t": "Trois routes vers le vivant",
+      "d": "2025-10-23",
+      "n": [
+        "Chronique Carnet"
+      ]
+    },
+    {
+      "t": "À contre-courant du monde pressé",
+      "d": "2025-10-13",
+      "n": [
+        "Jack London"
+      ]
+    },
+    {
+      "t": "Des canaux aux canopées",
+      "d": "2025-09-07",
+      "n": [
+        "Amérique du Sud",
+        "Rio Napo",
+        "Seul Libre"
+      ]
+    },
+    {
+      "t": "Lenteur et rêves sur la route",
+      "d": "2025-08-26",
+      "n": [
+        "L’émission Voyage",
+        "Découvrez Manon de Rouage"
+      ]
+    },
+    {
+      "t": "Entre défi sportif et scène vivante",
+      "d": "2025-08-07",
+      "n": [
+        "Mille Bornes"
+      ]
+    },
+    {
+      "t": "L’appel des routes lentes",
+      "d": "2025-08-01",
+      "n": [
+        "Gian Battista",
+        "Arabie Saoudite"
+      ]
+    },
+    {
+      "t": "Des pavés belges aux dunes dorées",
+      "d": "2025-07-16",
+      "n": [
+        "Cap de Bonne Espérance",
+        "Aux Émirats"
+      ]
+    },
+    {
+      "t": "Des racines et des voiles",
+      "d": "2025-03-23",
+      "n": [
+        "Depuis Sète"
+      ]
+    },
+    {
+      "t": "En route, sans détour ni décollage",
+      "d": "2025-03-12",
+      "n": [
+        "Trois Mousquetons",
+        "Cercle Polaire"
+      ]
+    },
+    {
+      "t": "Lentement vers l’ailleurs",
+      "d": "2025-03-09",
+      "n": [
+        "Bike Ride"
+      ]
+    }
+  ]
 }

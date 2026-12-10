@@ -28,34 +28,57 @@
   "updatedAt": "2026-07-19",
   "episodes_recents": [
     {
+      "titre": "Comment consulter le PLU de sa commune et imprimer une carte ? | Géoportail de l’Urbanisme",
+      "date": "2026-11-29",
+      "noms": [
+        "Information Géographique",
+        "Plan Local",
+        "Découvrir le Géoportail",
+        "Urbanisme Le Géoportail"
+      ],
+      "video": "UT_01z1-sLk"
+    },
+    {
       "titre": "GeoPackage dans QGIS : création, couches et symbologie",
       "date": "2026-11-21",
+      "noms": [
+        "Information Géographique"
+      ],
       "video": "GNotG25oBT0"
     },
     {
       "titre": "Comment le GPS sait-il où tu es ? | La cartographie expliquée",
       "date": "2026-11-12",
+      "noms": [
+        "Information Géographique"
+      ],
       "video": "padMHhsYfDI"
     },
     {
       "titre": "GéoRisques : Comment identifier tous les risques sur une parcelle ? | Tutoriel cartographie",
       "date": "2026-11-05",
+      "noms": [
+        "Information Géographique"
+      ],
       "video": "7BuGdEHQESM"
     },
     {
       "titre": "QGIS : Réaliser 3 mises en page de cartes différentes | Tutoriel complet",
       "date": "2026-10-30",
+      "noms": [
+        "Information Géographique"
+      ],
       "video": "_9SCirWe62A"
-    },
-    {
-      "titre": "L’Histoire des Cartes : des Premières Cartes au GPS 🗺️",
-      "date": "2026-10-25",
-      "video": "vY3QW8AXGF0"
     }
   ],
-  "derniere_activite": "2026-11-21",
+  "derniere_activite": "2026-11-29",
   "frequence_jours": 5,
   "videos": [
+    {
+      "titre": "Comment consulter le PLU de sa commune et imprimer une carte ? | Géoportail de l’Urbanisme",
+      "date": "2026-11-29",
+      "video": "UT_01z1-sLk"
+    },
     {
       "titre": "GeoPackage dans QGIS : création, couches et symbologie",
       "date": "2026-11-21",
@@ -125,11 +148,24 @@
       "titre": "MNT : Créer un compte sur opentopography accès MNT gratuit",
       "date": "2026-09-16",
       "video": "CsnVnjcES44"
+    }
+  ],
+  "passages": [
+    {
+      "t": "Comment consulter le PLU de sa commune et imprimer une carte ? | Géoportail de l’Urbanisme",
+      "d": "2026-11-29",
+      "n": [
+        "Plan Local",
+        "Découvrir le Géoportail",
+        "Urbanisme Le Géoportail"
+      ]
     },
     {
-      "titre": "Qgis : Dupliquer les formes vectorielles (polygones, lignes, points)",
-      "date": "2026-09-06",
-      "video": "LASUxJqiaEA"
+      "t": "Masquer les lieux favoris sur GoogleMaps",
+      "d": "2026-10-12",
+      "n": [
+        "Google Maps"
+      ]
     }
   ]
 }

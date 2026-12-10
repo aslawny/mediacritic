@@ -25,39 +25,346 @@
     "humour",
     "comedie"
   ],
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "episodes_recents": [
+    {
+      "titre": "Ramène ton +1 #1 - Paco + Chiara",
+      "date": "2026-12-08",
+      "audio": "https://anchor.fm/s/cd1c578c/podcast/play/130901367/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-8%2F30163a10-695e-cb12-4673-1214d740f26f.mp3",
+      "duree": 6498
+    },
+    {
+      "titre": "Annonce du nouveau format - Ramène ton +1 #0",
+      "date": "2026-11-29",
+      "noms": [
+        "Tanguy Joubert",
+        "Simon Gasquet"
+      ],
+      "audio": "https://anchor.fm/s/cd1c578c/podcast/play/130319469/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-29%2F0f1a1049-b21f-8040-37ba-43fe66ef582d.mp3",
+      "duree": 114
+    },
     {
       "titre": "Potes Corn #4- Chien 51 avec Romain Colson",
       "date": "2026-10-25",
+      "noms": [
+        "Potes Corn",
+        "Romain Colson",
+        "Cédric Jimenez"
+      ],
       "audio": "https://anchor.fm/s/cd1c578c/podcast/play/127978008/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-23%2F9782508c-95cb-2a87-56e4-0e0a37ccbb45.mp3",
       "duree": 3919
     },
     {
       "titre": "DUP #30 - Alexi : Sport / Professorat / Lecture",
       "date": "2026-09-27",
+      "noms": [
+        "Tanguy Joubert",
+        "Simon Gasquet"
+      ],
       "audio": "https://anchor.fm/s/cd1c578c/podcast/play/126286099/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-25%2F5e4b4ad8-cacb-5acb-e6b5-32e1c2f3fa41.mp3",
       "duree": 6588
     },
     {
       "titre": "La compil' des extraits coupés #4",
       "date": "2026-09-06",
+      "noms": [
+        "Raphaël Thomas",
+        "Mickaël Coche"
+      ],
       "audio": "https://anchor.fm/s/cd1c578c/podcast/play/125280900/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-6%2Fce550caf-3c5f-e3f9-66c6-ae9c3f74baa2.mp3",
       "duree": 1776
-    },
-    {
-      "titre": "MP #7 - Le temps avec Marie et Mickaël",
-      "date": "2026-03-22",
-      "audio": "https://anchor.fm/s/cd1c578c/podcast/play/117231350/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-20%2F6721d2db-0d8a-af7b-630d-7aaeafd86fb3.mp3",
-      "duree": 4922
-    },
-    {
-      "titre": "Hors-série #5 : Mes recos de 2025",
-      "date": "2026-03-01",
-      "audio": "https://anchor.fm/s/cd1c578c/podcast/play/116227808/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-1%2F45e65631-ba2e-6fce-3244-bbf0d6a14746.mp3",
-      "duree": 2666
     }
   ],
-  "derniere_activite": "2026-10-25",
-  "frequence_jours": 34
+  "derniere_activite": "2026-12-08",
+  "frequence_jours": 28,
+  "passages": [
+    {
+      "t": "Potes Corn #4- Chien 51 avec Romain Colson",
+      "d": "2026-10-25",
+      "n": [
+        "Potes Corn",
+        "Romain Colson",
+        "Cédric Jimenez"
+      ]
+    },
+    {
+      "t": "La compil' des extraits coupés #4",
+      "d": "2026-09-06",
+      "n": [
+        "Raphaël Thomas",
+        "Mickaël Coche"
+      ]
+    },
+    {
+      "t": "MP #7 - Le temps avec Marie et Mickaël",
+      "d": "2026-03-22",
+      "n": [
+        "Marie Grinand",
+        "Mickaël Coche"
+      ]
+    },
+    {
+      "t": "DUP #29 - Raphaël : Kultur Dékonne / Relation conflictuelle / Deuil",
+      "d": "2026-02-13",
+      "n": [
+        "Kultur Dékonne"
+      ]
+    },
+    {
+      "t": "DUP #28 - Aurélien : E-Sport / Poker / Complicité EXTREME",
+      "d": "2025-12-21",
+      "n": [
+        "Aurélien Farenc",
+        "Ambre Gasquet"
+      ]
+    },
+    {
+      "t": "Melting Potes #6 - Réseaux sociaux avec Marianne et Julot",
+      "d": "2025-11-30",
+      "n": [
+        "Melting Potes",
+        "Marianne Sabatier",
+        "Jules Gipouloux",
+        "Nouveau Melting Potes"
+      ]
+    },
+    {
+      "t": "Potes Corn #3 - Le cinquième élément avec Rémi Di Savino",
+      "d": "2025-10-13",
+      "n": [
+        "Potes Corn",
+        "Rémi Di Savino",
+        "Luc Besson"
+      ]
+    },
+    {
+      "t": "Best-of des scènes coupées #3",
+      "d": "2025-08-17",
+      "n": [
+        "Mathias Didot",
+        "Marie Grinand",
+        "Élise Ogier",
+        "Alexi Alcieri",
+        "Aurélien Farenc"
+      ]
+    },
+    {
+      "t": "Potes Corn #2 - Didier avec Mathys Daste",
+      "d": "2025-06-29",
+      "n": [
+        "Potes Corn",
+        "Mathys Daste"
+      ]
+    },
+    {
+      "t": "DUP #26 - Élise Ogier : Art / Jeu de société / Voyages",
+      "d": "2025-04-27",
+      "n": [
+        "Élise Ogier"
+      ]
+    },
+    {
+      "t": "Melting Potes #5 - Travail",
+      "d": "2025-04-06",
+      "n": [
+        "Melting Potes",
+        "Émilie Ponçon",
+        "Nouveau Melting Potes"
+      ]
+    },
+    {
+      "t": "DUP #25 - Marie Grinand : Tapis / Tufting / Touffetage",
+      "d": "2025-03-16",
+      "n": [
+        "Marie Grinand",
+        "Ordonnaz City"
+      ]
+    },
+    {
+      "t": "Potes Corn #1 - Whiplash avec Paco Thomas",
+      "d": "2025-03-02",
+      "n": [
+        "Potes Corn",
+        "Paco Thomas",
+        "Damien Chazelle"
+      ]
+    },
+    {
+      "t": "DUP #24 - Léo Faguet : Pizzeria / Deuil / Téléphone",
+      "d": "2025-01-26",
+      "n": [
+        "Léo Faguet"
+      ]
+    },
+    {
+      "t": "Hors-série #4 : Tanguy - Top 10 de 2024",
+      "d": "2025-01-12",
+      "n": [
+        "Thomas Combret"
+      ]
+    },
+    {
+      "t": "Melting Potes #4 - Amitié",
+      "d": "2024-12-22",
+      "n": [
+        "Melting Potes",
+        "Aurélien Farenc"
+      ]
+    },
+    {
+      "t": "DUP #23 - Mathias : Volleyball / Réorientations / Souvenirs de lycée",
+      "d": "2024-12-01",
+      "n": [
+        "Mathias Didot"
+      ]
+    },
+    {
+      "t": "DUP #22 - Julie : Thèse / Microbiologie/ Spiritualité",
+      "d": "2024-10-13",
+      "n": [
+        "Julie Hesnard"
+      ]
+    },
+    {
+      "t": "Melting Potes #3 - Sports & JO",
+      "d": "2024-09-22",
+      "n": [
+        "Melting Potes",
+        "Corentin Roumieux",
+        "Alexi Alcieri"
+      ]
+    },
+    {
+      "t": "Best-of des scènes coupées #2",
+      "d": "2024-09-09",
+      "n": [
+        "Mickaël Coche",
+        "Marc Sabatier",
+        "William Honvo",
+        "Gillian Benklifia",
+        "Guénola Giordano"
+      ]
+    },
+    {
+      "t": "DUP #21 - Gautier : Arts & Métiers / Gones / Tramoyes",
+      "d": "2024-07-07",
+      "n": [
+        "Gautier Lucas"
+      ]
+    },
+    {
+      "t": "Melting Potes #2 - Écologie",
+      "d": "2024-05-19",
+      "n": [
+        "Melting Potes",
+        "Clément Coulet",
+        "Valentin Patillon",
+        "Simon Gasquet Présenté"
+      ]
+    },
+    {
+      "t": "DUP #19 - Colombe : Coaching / Émotions / Philosophie",
+      "d": "2024-04-28",
+      "n": [
+        "Colombe Chaffardon"
+      ]
+    },
+    {
+      "t": "DUP #18 - Guénola : Basket / Arbitrage / Deuil",
+      "d": "2024-04-07",
+      "n": [
+        "Guénola Giordano"
+      ]
+    },
+    {
+      "t": "Melting Potes #1 - Cinéma",
+      "d": "2024-02-25",
+      "n": [
+        "Melting Potes",
+        "Louise Le Stum",
+        "Paco Thomas",
+        "Meting Potes"
+      ]
+    },
+    {
+      "t": "Annonce - Melting Potes #0",
+      "d": "2024-02-18",
+      "n": [
+        "Melting Potes"
+      ]
+    },
+    {
+      "t": "DUP #17 : Gillian - Noël / Opération / Amitié",
+      "d": "2024-01-30",
+      "n": [
+        "Gillian Benklifa",
+        "C'est Gillian"
+      ]
+    },
+    {
+      "t": "DUP #16 - William : Bande Dessinée / Economie / Bénin",
+      "d": "2024-01-22",
+      "n": [
+        "Bande Dessinée",
+        "William Honvo",
+        "Banque de France",
+        "Caisse des Dépôts",
+        "Adrien Chaussinand"
+      ]
+    },
+    {
+      "t": "DUP #15 - Marc : Portugal / Jumeau / Singularités",
+      "d": "2024-01-22",
+      "n": [
+        "Marc Sabatier"
+      ]
+    },
+    {
+      "t": "[Bonus] DUP Saison 1 : Scènes coupées",
+      "d": "2023-09-10",
+      "n": [
+        "Antoine Pizzoccaro",
+        "Chloé Chassot",
+        "Émilie Ponçon",
+        "Clément Coulet",
+        "Marie Coulet"
+      ]
+    },
+    {
+      "t": "DUP #9 - Julot : Association / Être soi-même / Fous rires",
+      "d": "2023-05-21",
+      "n": [
+        "Jules Gipouloux"
+      ]
+    },
+    {
+      "t": "DUP #8 - Émilie : Art / Tatouage / Voyages",
+      "d": "2023-04-30",
+      "n": [
+        "Émilie Ponçon"
+      ]
+    },
+    {
+      "t": "DUP #7 - Jocelyn : Marine / Insomnie/ Jeux Vidéo",
+      "d": "2023-04-09",
+      "n": [
+        "Jeux Vidéo"
+      ]
+    },
+    {
+      "t": "DUP #6 - Antoine et Chloé : Hôpital / Auvergne / Spiritualité",
+      "d": "2023-03-19",
+      "n": [
+        "Antoine Pizzocaro",
+        "Chloé Chassot"
+      ]
+    },
+    {
+      "t": "DUP #5 - Clément : Québec / Politique / Sport",
+      "d": "2023-02-28",
+      "n": [
+        "Clément Coulet"
+      ]
+    }
+  ]
 }

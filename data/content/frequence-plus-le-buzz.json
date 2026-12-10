@@ -24,39 +24,477 @@
     "running"
   ],
   "addedAt": "2026-05-17",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "episodes_recents": [
     {
-      "titre": "Le Buzz du 25 novembre : \"Nini Spaghetti, une histoire de macaroni\", le nouveau roman jeunesse de Mona Doreche",
-      "date": "2026-11-25",
-      "audio": "https://www.frequenceplus.fr/Podcast/buzz/mp3/buzz_261125_mona_dorechen.mp3",
-      "duree": 617
+      "titre": "Le Buzz du 09 décembre : 47 Ter à Pontarlier pour un Noël XXL",
+      "date": "2026-12-09",
+      "noms": [
+        "Côte Ouest",
+        "Depuis La",
+        "Espace Pourny",
+        "Commanderie de Dole"
+      ],
+      "audio": "https://www.frequenceplus.fr/Podcast/buzz/mp3/buzz_261209_miguel_47_ter.mp3",
+      "duree": 634
     },
     {
-      "titre": "Le Buzz du 24 novembre : Les voyages touristiques du Chouette express à Dijon",
-      "date": "2026-11-24",
-      "audio": "https://www.frequenceplus.fr/Podcast/buzz/mp3/buzz_261124_aurelien_quatrepoint.mp3",
-      "duree": 590
-    },
-    {
-      "titre": "Le Buzz du 23 novembre : The Jeff Panacloc Company samedi 28 novembre au Spot de Mâcon",
-      "date": "2026-11-23",
-      "audio": "https://www.frequenceplus.fr/Podcast/buzz/mp3/buzz_261123_jeff_panacloc.mp3",
-      "duree": 628
-    },
-    {
-      "titre": "Le Buzz du 20 novembre : Lila-May, la nouvelle étoile montante de la scène jazz / soul française à Dijon",
-      "date": "2026-11-20",
-      "audio": "https://www.frequenceplus.fr/Podcast/buzz/mp3/buzz_261120_lila_may.mp3",
-      "duree": 630
-    },
-    {
-      "titre": "Le Buzz du 19 novembre : Sellig et son Episode 6 à Dole",
-      "date": "2026-11-19",
-      "audio": "https://www.frequenceplus.fr/Podcast/buzz/mp3/buzz_261119_sellig.mp3",
+      "titre": "Le Buzz du 08 décembre : Sellig présente son Episode 6 à Dole",
+      "date": "2026-12-08",
+      "audio": "https://www.frequenceplus.fr/Podcast/buzz/mp3/buzz_261208_sellig.mp3",
       "duree": 603
+    },
+    {
+      "titre": "Le Buzz du 07 décembre : l'association Coccinelle accompagne les parents à Besançon",
+      "date": "2026-12-07",
+      "noms": [
+        "Claudine Pichot"
+      ],
+      "audio": "https://www.frequenceplus.fr/Podcast/buzz/mp3/buzz_261207_claudine_pichot.mp3",
+      "duree": 605
+    },
+    {
+      "titre": "Le Buzz du 04 décembre : Ibrahim Maalouf & Hiba Tawaji à Dole et Mâcon",
+      "date": "2026-12-04",
+      "noms": [
+        "Ibrahim Maalouf",
+        "Commanderie de Dole"
+      ],
+      "audio": "https://www.frequenceplus.fr/Podcast/buzz/mp3/buzz_261204_ibrahim_maalouf_02.mp3",
+      "duree": 638
+    },
+    {
+      "titre": "Le Buzz du 03 décembre : Luiza fait rayonner son Soleil bleu à Dijon et Lons-le-Saunier",
+      "date": "2026-12-03",
+      "noms": [
+        "Bleu Soleil"
+      ],
+      "audio": "https://www.frequenceplus.fr/Podcast/buzz/mp3/buzz_261203_luiza.mp3",
+      "duree": 628
     }
   ],
-  "derniere_activite": "2026-11-25",
-  "frequence_jours": 1
+  "derniere_activite": "2026-12-09",
+  "frequence_jours": 1,
+  "passages": [
+    {
+      "t": "Le Buzz du 09 décembre : 47 Ter à Pontarlier pour un Noël XXL",
+      "d": "2026-12-09",
+      "n": [
+        "Côte Ouest",
+        "Depuis La",
+        "Espace Pourny",
+        "Commanderie de Dole"
+      ]
+    },
+    {
+      "t": "Le Buzz du 07 décembre : l'association Coccinelle accompagne les parents à Besançon",
+      "d": "2026-12-07",
+      "n": [
+        "Claudine Pichot"
+      ]
+    },
+    {
+      "t": "Le Buzz du 04 décembre : Ibrahim Maalouf & Hiba Tawaji à Dole et Mâcon",
+      "d": "2026-12-04",
+      "n": [
+        "Ibrahim Maalouf",
+        "Hiba Tawaji",
+        "Commanderie de Dole"
+      ]
+    },
+    {
+      "t": "Le Buzz du 03 décembre : Luiza fait rayonner son Soleil bleu à Dijon et Lons-le-Saunier",
+      "d": "2026-12-03",
+      "n": [
+        "Bleu Soleil"
+      ]
+    },
+    {
+      "t": "Le Buzz du 02 décembre : Charlie Winston au Boeuf sur le toit à Lons-le-Saunier",
+      "d": "2026-12-02",
+      "n": [
+        "Charlie Winston"
+      ]
+    },
+    {
+      "t": "Le Buzz du 1er décembre : la tournée événement \"De Michel à France\" à Besançon",
+      "d": "2026-12-01",
+      "n": [
+        "Michel Berger",
+        "France Gall",
+        "Léa Deleau",
+        "Erick Benzi",
+        "Microplis Besançon"
+      ]
+    },
+    {
+      "t": "Le Buzz du 30 novembre : Forbon est \"Zola...pas comme Emile\" aux Forges de Fraisans",
+      "d": "2026-11-30",
+      "n": [
+        "Forges de Fraisans"
+      ]
+    },
+    {
+      "t": "Le Buzz du 27 novembre : \"Mon fils Président\", le nouveau film de Mathias Mlekuz",
+      "d": "2026-11-27",
+      "n": [
+        "Mathias Mlekuz",
+        "Philippe Rebbot",
+        "Pathé de Dijon"
+      ]
+    },
+    {
+      "t": "Le Buzz du 26 novembre : le producteur électro bisontin Follo sort son premier album",
+      "d": "2026-11-26",
+      "n": [
+        "Lons Electronic Festival",
+        "Inouïs du Printemps de Bourges"
+      ]
+    },
+    {
+      "t": "Le Buzz du 25 novembre : \"Nini Spaghetti, une histoire de macaroni\", le nouveau roman jeunesse de Mona Doreche",
+      "d": "2026-11-25",
+      "n": [
+        "Nini Spaghetti",
+        "Mona Doreche",
+        "Mona Dorechen",
+        "Enquêtes de Parlotte"
+      ]
+    },
+    {
+      "t": "Le Buzz du 24 novembre : Les voyages touristiques du Chouette express à Dijon",
+      "d": "2026-11-24",
+      "n": [
+        "Lumières de Noël de Montbéliard",
+        "Aurélien Quatrepoint"
+      ]
+    },
+    {
+      "t": "Le Buzz du 23 novembre : The Jeff Panacloc Company samedi 28 novembre au Spot de Mâcon",
+      "d": "2026-11-23",
+      "n": [
+        "Jeff Panacloc Company",
+        "Spot de Mâcon",
+        "Jeff Panacloc"
+      ]
+    },
+    {
+      "t": "Le Buzz du 20 novembre : Lila-May, la nouvelle étoile montante de la scène jazz / soul française à Dijon",
+      "d": "2026-11-20",
+      "n": [
+        "Amy Winehouse"
+      ]
+    },
+    {
+      "t": "Le Buzz du 18 novembre : Lynda Lemay & Jean-Félix Lalanne Autour de leurs guitares à Besançon",
+      "d": "2026-11-18",
+      "n": [
+        "Lynda Lemay",
+        "Jean-Félix Lalanne Autour",
+        "Jean-Félix Lalanne",
+        "Grand Kursaal de Besançon"
+      ]
+    },
+    {
+      "t": "Le Buzz du 17 novembre : \"Vivez l'expérience pompier\" à Autun",
+      "d": "2026-11-17",
+      "n": [
+        "Thibault Breuillé"
+      ]
+    },
+    {
+      "t": "Le Buzz du 16 novembre : à Beaune, Chloé Le Guilloux accompagne les femmes à chaque étape de leur cycle",
+      "d": "2026-11-16",
+      "n": [
+        "Chloé Le Guilloux",
+        "Alma Oya"
+      ]
+    },
+    {
+      "t": "Le Buzz du 13 novembre : le groupe Java et le chanteur Winston McAnuff débarquent à la Rodia à Besançon",
+      "d": "2026-11-13",
+      "n": [
+        "Paris Rockin",
+        "Alexis Bossard",
+        "Tom Fire"
+      ]
+    },
+    {
+      "t": "Le Buzz du 12 novembre : Roman Doduik au Bistrot de la scène à Dijon",
+      "d": "2026-11-12",
+      "n": [
+        "Roman Doduik"
+      ]
+    },
+    {
+      "t": "Le Buzz du 11 novembre : le trompettiste Ibrahim Maalouf à Dole et Mâcon",
+      "d": "2026-11-11",
+      "n": [
+        "Ibrahim Maalouf",
+        "Hiba Tawaji",
+        "Bourgogne Franche-Comté",
+        "Commanderie de Dole"
+      ]
+    },
+    {
+      "t": "Le Buzz du 10 novembre : 3ème édition de la Prolé Wars à Saint-Claude",
+      "d": "2026-11-10",
+      "n": [
+        "Prolé Wars",
+        "Prolé Escrime",
+        "Palais des Sports",
+        "Fabrice Valentino",
+        "Prolé Escrime de Saint-Claude"
+      ]
+    },
+    {
+      "t": "Le Buzz du 09 novembre : Pierre de Maere à la Saline Royale d'Arc-et-Senans",
+      "d": "2026-11-09",
+      "n": [
+        "Pierre de Maere",
+        "Saline Royale",
+        "Ave de Maere"
+      ]
+    },
+    {
+      "t": "Le Buzz du 06 novembre : 9ème édition du Festival des Différences à Labergement-Sainte-Marie",
+      "d": "2026-11-06",
+      "n": [
+        "Festival des Différences",
+        "Espace Mont",
+        "Espace des Vallières",
+        "Aurélien Bouveret"
+      ]
+    },
+    {
+      "t": "Le Buzz du 05 novembre : le festival Les Utopiks à Chalon-sur-Saône du 13 au 21 novembre",
+      "d": "2026-11-05",
+      "n": [
+        "Espace des Arts",
+        "Aude Girod"
+      ]
+    },
+    {
+      "t": "Le Buzz du 04 novembre : l'humoriste Harold Barbé au Bistrot de la scène à Dijon",
+      "d": "2026-11-04",
+      "n": [
+        "Harold Barbé",
+        "Relax Max"
+      ]
+    },
+    {
+      "t": "Le Buzz du 03 novembre : la compagnie du Brouillard aux Forges de Fraisans",
+      "d": "2026-11-03",
+      "n": [
+        "Forges de Fraisans",
+        "Compagnie du Brouillard",
+        "Gilles Granouillet",
+        "Christophe Vincent",
+        "Mélanie Manuélian"
+      ]
+    },
+    {
+      "t": "Le Buzz du 02 novembre : la chanteuse Daysy au Scénacle à Besançon avec Cobalt",
+      "d": "2026-11-02",
+      "n": [
+        "Matt Pokora",
+        "Kendji Girac",
+        "Claudio Capéo",
+        "Pierre Garnier",
+        "Monde Demain"
+      ]
+    },
+    {
+      "t": "Le Buzz du 30 octobre : l'humoriste Gérémy Crédeville devient \"Enchanteur\"",
+      "d": "2026-10-30",
+      "n": [
+        "Gérémy Crédeville",
+        "Grand Kursaal de Besançon"
+      ]
+    },
+    {
+      "t": "Le Buzz du 29 octobre : Jeff Panacloc et sa company au Spot de Mâcon",
+      "d": "2026-10-29",
+      "n": [
+        "Jeff Panacloc",
+        "Spot de Mâcon",
+        "Jeff Panacloc Company"
+      ]
+    },
+    {
+      "t": "Le Buzz du 28 octobre : le saxophoniste Patrick Bourgoin à Dijon avec le spectacle « Balavoine, ma bataille »",
+      "d": "2026-10-28",
+      "n": [
+        "Patrick Bourgoin",
+        "Ray Charles",
+        "Johnny Hallyday",
+        "Elton John",
+        "Charles Aznavour"
+      ]
+    },
+    {
+      "t": "Le Buzz du 27 octobre : « Comme on quitte un imperméable » le nouveau spectacle de Thomas fersen",
+      "d": "2026-10-27",
+      "n": [
+        "Thomas Fersen"
+      ]
+    },
+    {
+      "t": "Le Buzz du 26 octobre : Jérémy Hababou \"Unorthodox pianist\" à Dole",
+      "d": "2026-10-26",
+      "n": [
+        "Jérémy Hababou",
+        "Finaliste du Montreux Jazz Festival",
+        "Unorthodox Pianist",
+        "Georges Brassens",
+        "Aya Nakamura"
+      ]
+    },
+    {
+      "t": "Le Buzz du 23 octobre : le chanteur Léo Vita en concert à Bourbon-Lancy",
+      "d": "2026-10-23",
+      "n": [
+        "Léo Vita",
+        "Espace Culturel Saint-Léger de Bourbon-Lancy"
+      ]
+    },
+    {
+      "t": "Le Buzz du 22 octobre : témoignage de Rachel Ponsot à l'occasion d'Octobre rose",
+      "d": "2026-10-22",
+      "n": [
+        "Rachel Ponsot"
+      ]
+    },
+    {
+      "t": "Le Buzz du 21 octobre : Timothée Curado à Talant et Besançon",
+      "d": "2026-10-21",
+      "n": [
+        "Timothée Curado",
+        "Petit Kursaal de Besançon"
+      ]
+    },
+    {
+      "t": "Le Buzz du 20 octobre : Voyage Intérieur Expérimental avec Bernard Werber",
+      "d": "2026-10-20",
+      "n": [
+        "Voyage Intérieur Expérimental",
+        "Bernard Werber"
+      ]
+    },
+    {
+      "t": "Le Buzz du 19 octobre : 5ème édition du Festival d’Autres formes à Besançon",
+      "d": "2026-10-19",
+      "n": [
+        "Simon Nicolas",
+        "Nouvelles Formes"
+      ]
+    },
+    {
+      "t": "Le Buzz du 16 octobre : Hommage à Kérel de l'association en médiation équine \"Les frisons du coeur\" à Dole",
+      "d": "2026-10-16",
+      "n": [
+        "Airelle Laloë"
+      ]
+    },
+    {
+      "t": "Le Buzz du 15 octobre : Nelson Collonges, hypnotiseur de Saône-et-Loire publie \"Le journal d'un hypnotiseur\"",
+      "d": "2026-10-15",
+      "n": [
+        "Nelson Collonges",
+        "Nelson Collonge"
+      ]
+    },
+    {
+      "t": "Le Buzz du 14 octobre : \"Compath\" une application GPS outdoor made in Côte d'Or",
+      "d": "2026-10-14",
+      "n": [
+        "Robin Valtot",
+        "Google Play",
+        "App Store"
+      ]
+    },
+    {
+      "t": "Le Buzz du 13 octobre : voyage extraordinaire pour Halloween avec le Coni'fer",
+      "d": "2026-10-13",
+      "n": [
+        "Méline Viennet",
+        "Chemin de Fer Touristique Pontarlier-Vallorbe"
+      ]
+    },
+    {
+      "t": "Le Buzz du 12 octobre : le collectif Ensemble à Dole",
+      "d": "2026-10-12",
+      "n": [
+        "Commanderie de Dole"
+      ]
+    },
+    {
+      "t": "Le Buzz du 09 octobre : Octobre rose avec l'association OncoDoubs",
+      "d": "2026-10-09",
+      "n": [
+        "Xavier Pivot",
+        "François Vuillemin",
+        "Octobre Rose",
+        "Aurélie Fleury"
+      ]
+    },
+    {
+      "t": "Le Buzz du 08 octobre : la Maison du comté à Poligny fête ses 5 ans",
+      "d": "2026-10-08",
+      "n": [
+        "Flora Lembach",
+        "Maison du Comté"
+      ]
+    },
+    {
+      "t": "Le Buzz du 07 octobre : Marine Dargon et Maud Wlek, autrices du Jura",
+      "d": "2026-10-07",
+      "n": [
+        "Marine Dargon",
+        "Maud Wlek",
+        "Originaire de Domblans",
+        "Rivière de Rubis"
+      ]
+    },
+    {
+      "t": "Le Buzz du 06 octobre : le chanteur Léo Vita en concert à Bourbon-Lancy",
+      "d": "2026-10-06",
+      "n": [
+        "Léo Vita",
+        "Espace Culturel Saint-Léger de Bourbon-Lancy"
+      ]
+    },
+    {
+      "t": "Le Buzz du 05 octobre : la chanteuse Daysy prochainement à Dijon et Besançon",
+      "d": "2026-10-05",
+      "n": [
+        "Matt Pokora",
+        "Kendji Girac",
+        "Claudio Capéo",
+        "Pierre Garnier",
+        "Monde Demain"
+      ]
+    },
+    {
+      "t": "Le Buzz du 02 octobre : le duo comique bressan Croquignol et Yoyo en tournée",
+      "d": "2026-10-02",
+      "n": [
+        "Stéphane Seurre",
+        "Lionel Massot",
+        "Toujours Gay",
+        "Théâtre La Grange Rouge"
+      ]
+    },
+    {
+      "t": "Le Buzz du 1er octobre : les Goldmen au Zénith de Dijon",
+      "d": "2026-10-01",
+      "n": [
+        "Zénith de Dijon",
+        "Frédéricks Goldman Jones",
+        "Carole Fredericks",
+        "Jean-Jacques Goldman",
+        "Michael Jones"
+      ]
+    }
+  ]
 }

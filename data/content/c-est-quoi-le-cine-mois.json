@@ -27,39 +27,415 @@
     "comedie"
   ],
   "addedAt": "2026-06-06",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "episodes_recents": [
     {
       "titre": "CQL'ACTU - THE BIKERIDERS, VICE-VERSA 2, L'ARMEE DES OMBRES (+ Love Lies Bleeding & C'est pas moi)",
       "date": "2024-07-01",
+      "noms": [
+        "Jeff Nichols",
+        "Louis Mylon"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/61eba84afd33c00012c8ab7c/e/66826e70d805340b4c43b09d/media.mp3",
       "duree": 5253
     },
     {
       "titre": "CQL'ACTU - FURIOSA, LA PLANETE DES SINGES, LONG WEEKEND (+ petit point Cannes 2024)",
       "date": "2024-06-01",
+      "noms": [
+        "Georges Miller",
+        "Long Weekend de Colin Eggleston",
+        "Louis Mylon",
+        "Mad Max"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/61eba84afd33c00012c8ab7c/e/6658d60b645b2d0012502369/media.mp3",
       "duree": 5771
     },
     {
       "titre": "CQL'ACTU - LE MAL N'EXISTE PAS, CIVIL WAR & ROUGE de Stanley Kwan",
       "date": "2024-05-01",
+      "noms": [
+        "Alex Garland",
+        "Rouge de Stanley Kwan",
+        "Louis Mylon",
+        "Existe Pas"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/61eba84afd33c00012c8ab7c/e/66323bbf687458001225baee/media.mp3",
       "duree": 5640
     },
     {
       "titre": "CQLVHS - ROBOCOP de Paul Verhoeven",
       "date": "2024-04-24",
+      "noms": [
+        "Paul Verhoeven",
+        "Louan Nivesse",
+        "William Carlier",
+        "Louis Debaque",
+        "James Murphy",
+        "Michael Miner",
+        "Peter Weller",
+        "Nancy Allen"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/61eba84afd33c00012c8ab7c/e/6628bc6e33dbf40012aacf5a/media.mp3",
       "duree": 2299
     },
     {
       "titre": "CQLVHS - HITCHER de Robert Harmon",
       "date": "2024-04-12",
+      "noms": [
+        "Hitcher de Robert Harmon",
+        "Louan Nivesse",
+        "William Carlier",
+        "Jim Halsey",
+        "John Ryder",
+        "Robert Harmon",
+        "Rutger Hauer",
+        "Thomas Howell"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/61eba84afd33c00012c8ab7c/e/66192b6a41d9200016cafc75/media.mp3",
       "duree": 1568
     }
   ],
   "derniere_activite": "2024-07-01",
-  "frequence_jours": 15
+  "frequence_jours": 15,
+  "passages": [
+    {
+      "t": "CQL'ACTU - THE BIKERIDERS, VICE-VERSA 2, L'ARMEE DES OMBRES (+ Love Lies Bleeding & C'est pas moi)",
+      "d": "2024-07-01",
+      "n": [
+        "Love Lies Bleeding",
+        "Jeff Nichols",
+        "Louis Mylon"
+      ]
+    },
+    {
+      "t": "CQL'ACTU - FURIOSA, LA PLANETE DES SINGES, LONG WEEKEND (+ petit point Cannes 2024)",
+      "d": "2024-06-01",
+      "n": [
+        "Georges Miller",
+        "Long Weekend de Colin Eggleston",
+        "Louis Mylon",
+        "Mad Max"
+      ]
+    },
+    {
+      "t": "CQL'ACTU - LE MAL N'EXISTE PAS, CIVIL WAR & ROUGE de Stanley Kwan",
+      "d": "2024-05-01",
+      "n": [
+        "Stanley Kwan",
+        "Alex Garland",
+        "Rouge de Stanley Kwan",
+        "Louis Mylon",
+        "Existe Pas"
+      ]
+    },
+    {
+      "t": "CQLVHS - ROBOCOP de Paul Verhoeven",
+      "d": "2024-04-24",
+      "n": [
+        "Paul Verhoeven",
+        "Louan Nivesse",
+        "William Carlier",
+        "Louis Debaque",
+        "James Murphy"
+      ]
+    },
+    {
+      "t": "CQLVHS - HITCHER de Robert Harmon",
+      "d": "2024-04-12",
+      "n": [
+        "Robert Harmon",
+        "Hitcher de Robert Harmon",
+        "Louan Nivesse",
+        "William Carlier",
+        "Jim Halsey"
+      ]
+    },
+    {
+      "t": "CQLCM 24 - VAMPIRE HUMANISTE, LA JEUNE FILLE ET LES PAYSANS & ON MURMURE DANS LA VILLE (+ Pas de Vagues, etc..",
+      "d": "2024-04-05",
+      "n": [
+        "Louan Nivesse",
+        "Thierry De Pinsun",
+        "Louis Debaque",
+        "Margaux Maekelberg"
+      ]
+    },
+    {
+      "t": "CQL'ACTU - FERRARI, SYMPATHY FOR MISTER VENGEANCE (+ The Sweat East & La Salle des Profs)",
+      "d": "2024-03-20",
+      "n": [
+        "Sweat East",
+        "Salle des Profs",
+        "Michael Mann",
+        "Park Chan-wook",
+        "Mister Vengeance"
+      ]
+    },
+    {
+      "t": "CQLCM 23 - DUNE : DEUXIÈME PARTIE, LE SUCCESSEUR, L'EMPIRE & GOODBYE, LENIN !",
+      "d": "2024-03-04",
+      "n": [
+        "Louan Nivesse",
+        "Thierry De Pinsun",
+        "Louis Debaque",
+        "Margaux Maekelberg"
+      ]
+    },
+    {
+      "t": "CQL'ACTU - LA ZONE D'INTERET, DAAAAAALI!, LA BÊTE & BIRTH",
+      "d": "2024-02-22",
+      "n": [
+        "Madame Web",
+        "Commander Gregg Araki",
+        "Fabien Demangeot"
+      ]
+    },
+    {
+      "t": "CQLCM 22 - CHAMBRES ROUGES, IRON CLAW, PAUVRES CRÉATURES & DÉDÉ, À TRAVERS LES BRUMES",
+      "d": "2024-02-01",
+      "n": [
+        "André Dédé Fortin",
+        "Louan Nivesse",
+        "Thierry De Pinsun",
+        "Louis Debaque",
+        "Margaux Maekelberg"
+      ]
+    },
+    {
+      "t": "CQL'ACTU - VERMINES, L'INNOCENCE, PRISCILLA & WONG KAR-WAI",
+      "d": "2024-01-17",
+      "n": [
+        "Pré-commander Gregg Araki",
+        "Fabien Demangeot",
+        "Jeunesse de Wang Bing",
+        "Cercle des Neiges de Juan",
+        "Antonia Bayona"
+      ]
+    },
+    {
+      "t": "CQLCM 21 -NAPOLEON, HOW TO HAVE SEX & RESIDENT EVIL (ou pas..)",
+      "d": "2023-12-20",
+      "n": [
+        "Louan Nivesse",
+        "Louis Debaque",
+        "To Have",
+        "Resident Evil"
+      ]
+    },
+    {
+      "t": "SJALTV EP.4 - LOKI",
+      "d": "2023-11-20",
+      "n": [
+        "Tom Hiddleston",
+        "Owen Wilson",
+        "Sophia Di Martino"
+      ]
+    },
+    {
+      "t": "CQL'ACTU - LA PASSION DE DODIN BOUFFANT, LE GARÇON ET LE HÉRON & SIMPLE COMME SYLVAIN (+The Marvels)",
+      "d": "2023-11-16",
+      "n": [
+        "Passion de Dodin Bouffant"
+      ]
+    },
+    {
+      "t": "CQLCM EP.20 - LE PROCES GOLDMAN, LE REGNE ANIMAL, LE CONSENTEMENT & SYMBOL",
+      "d": "2023-10-21",
+      "n": [
+        "Hitoshi Matsumoto",
+        "Symbol de Hitoshi"
+      ]
+    },
+    {
+      "t": "SJALTV EP.3 - AHSOKA",
+      "d": "2023-10-11",
+      "n": [
+        "Star Wars",
+        "Rosario Dawson",
+        "Natasha Liu Bordizzo",
+        "Mary Elizabeth Winstead"
+      ]
+    },
+    {
+      "t": "CQLCM EP.18 (LIVE) - OPPENHEIMER, BARBIE & PROFESSION : REPORTER",
+      "d": "2023-07-31",
+      "n": [
+        "Thierry de Pinsun"
+      ]
+    },
+    {
+      "t": "CQLCM EP.17 - INDIANA JONES 5, ELEMENTAIRE, ASTEROID CITY, FARANG & HOUSE",
+      "d": "2023-07-02",
+      "n": [
+        "Nobuhiko Ôbayashi",
+        "Monsieur Personne"
+      ]
+    },
+    {
+      "t": "CQLCM EP.16 - ACROSS THE SPIDER-VERSE, CANNES 2023, L'ILE ROUGE, FAST X & POINT LIMITE",
+      "d": "2023-06-09",
+      "n": [
+        "Sidney Lumet"
+      ]
+    },
+    {
+      "t": "SJALTV EP.2 - THE MANDALORIAN (S3)",
+      "d": "2023-04-24",
+      "n": [
+        "Boba Fett",
+        "Pedro Pascal",
+        "Katee Sackhoff",
+        "Giancarlo Esposito"
+      ]
+    },
+    {
+      "t": "CQLCM EP.14 - JOHN WICK 4, SCREAM VI, THE ETERNAL DAUGHTER & ELEKTRA",
+      "d": "2023-03-31",
+      "n": [
+        "Rob Bowman",
+        "Mr Personne",
+        "Découverte du Mr Personne"
+      ]
+    },
+    {
+      "t": "SJALTV EP.1 - THE LAST OF US",
+      "d": "2023-03-16",
+      "n": [
+        "Prime Vidéo",
+        "Pedro Pascal",
+        "Bella Ramsey",
+        "Anna Torv"
+      ]
+    },
+    {
+      "t": "CQLCM EP.13 - THE FABELMANS, ANT-MAN 3, TCHAIKOVSKI, WOLF HUNTING, ANIMALS + DUEL TO THE DEATH",
+      "d": "2023-03-02",
+      "n": [
+        "Steven Spielberg",
+        "Peyton Reed",
+        "Kirill Serebrennikov",
+        "Hong-seon Kim",
+        "Nabil Ben Yadir"
+      ]
+    },
+    {
+      "t": "CQLCM EP.12 - ASTÉRIX, KNOCK AT THE CABIN, AFTERSUN, LA MONTAGNE, BABYLON + LA GRAINE ET LE MULET",
+      "d": "2023-02-10",
+      "n": [
+        "Guillaume Canet",
+        "Night Shyamalan",
+        "Charlotte Wells",
+        "Thomas Salvador",
+        "Damien Chazelle"
+      ]
+    },
+    {
+      "t": "CQLCM EP.BONUS - AVATAR : LA VOIE DE L'EAU",
+      "d": "2022-12-23",
+      "n": [
+        "James Cameron"
+      ]
+    },
+    {
+      "t": "CQLCM EP.11 - ARMAGEDDON TIME, PACIFICTION, DE SANG-FROID & JOHN WOO (ACTION HK PART-1)",
+      "d": "2022-12-12",
+      "n": [
+        "James Gray",
+        "Albert Serra",
+        "Richard Brooks",
+        "Mr Personne"
+      ]
+    },
+    {
+      "t": "CQLCM EP.10 - SPECIAL HALLOWEEN - X (Ti West) & FOCUS SUR.. JOHN CARPENTER",
+      "d": "2022-10-30",
+      "n": [
+        "Ti West",
+        "John Carpenter",
+        "John Carpenter Les"
+      ]
+    },
+    {
+      "t": "CQLCM EP.9 - HALLOWEEN ENDS, DEAUVILLE ET SATAN (+ SANS FILTRE & NOVEMBRE)",
+      "d": "2022-10-25",
+      "n": [
+        "Thierry de Pinsun",
+        "Joël Séria",
+        "Mr Personne"
+      ]
+    },
+    {
+      "t": "CQLCM EP.8 - L'INCOMPRIS & SUR LA PLAGE (+ LEILA ET SES FRERES, NOPE ET 3000 ANS)",
+      "d": "2022-10-02",
+      "n": [
+        "Luigi Comencini",
+        "Mr Personne"
+      ]
+    },
+    {
+      "t": "CQLCM EP.7 - L'ÉTÉ DU DÉMON & BLOCKBUSTER D'ÉTÉ (+ THOR, DÉDALES, AS BESTAS & NUITS DE MASHHAD)",
+      "d": "2022-07-28",
+      "n": [
+        "Yoshitarô Nomura"
+      ]
+    },
+    {
+      "t": "CQLCM EP.6 - AU HASARD BALTHAZAR & MÉTACINÉMA (+ MEN, INCROYABLE MAIS VRAI, ELVIS,...)",
+      "d": "2022-06-29",
+      "n": [
+        "Robert Bresson"
+      ]
+    },
+    {
+      "t": "CQLCM EP.5 - MU ZAN E & OUBLIÉS DE CANNES (+DOCTOR STRANGE, THE NORTHMAN et PASSAGERS DE LA NUIT)",
+      "d": "2022-06-01",
+      "n": [
+        "Daisuke Yamanouchi",
+        "Louis Debaque",
+        "Samir Ardjoum",
+        "Microciné Revue"
+      ]
+    },
+    {
+      "t": "CQLCM EP.4 - IRREVERSIBLE & J-HORROR (+ABUELA, INEXORABLE et VORTEX)",
+      "d": "2022-04-29",
+      "n": [
+        "Gaspar Noé",
+        "Margaux Maekelberg"
+      ]
+    },
+    {
+      "t": "CQLCM EP.3 - LA 36ÈME CHAMBRE DE SHAOLIN & DYSTOPIE (+NOTRE-DAME, INFERNAL AFFAIRS et AMBULANCE)",
+      "d": "2022-03-30",
+      "n": [
+        "Liu Chia-liang"
+      ]
+    },
+    {
+      "t": "CQLCM EP.BONUS - THE BATMAN (de Matt Reeves)",
+      "d": "2022-03-09",
+      "n": [
+        "Matt Reeves",
+        "Nouvel Espoir",
+        "Cquoilecinema Instagram"
+      ]
+    },
+    {
+      "t": "CQLCM EP.2 - LA CHAIR ET LE SANG & L'IMPORTANCE DE LA MUSIQUE (+THE INNOCENTS, THE SOUVENIR et RED ROCKET)",
+      "d": "2022-02-23",
+      "n": [
+        "Paul Verhoeven"
+      ]
+    },
+    {
+      "t": "CQLCM EP.1 - KABOOM & LE PREMIER FILM (+ SCREAM, MACBETH et THE GREEN KNIGHT)",
+      "d": "2022-01-22",
+      "n": [
+        "Spectrum Films",
+        "Gregg Araki",
+        "Mr Personne"
+      ]
+    }
+  ]
 }

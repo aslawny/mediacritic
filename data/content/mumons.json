@@ -24,39 +24,455 @@
     "sciences",
     "vulgarisation"
   ],
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "episodes_recents": [
+    {
+      "titre": "[Trailer] Épisode 152 - La machine à broyer | Feat. Pascale Jamoulle et Manu Scordia",
+      "date": "2026-12-09",
+      "noms": [
+        "Manu Scordia",
+        "Pascale Jamoulle"
+      ],
+      "audio": "https://audio.ausha.co/QQKaJS9ql4Yr.mp3?t=1796640568",
+      "duree": 44
+    },
+    {
+      "titre": "Épisode 151 - Found in translation | Feat. Tiffany Jandrain, Laure Kazmierczak et Charlène Meyers",
+      "date": "2026-12-02",
+      "noms": [
+        "Tiffany Jandrain",
+        "Charlène Meyers",
+        "Laure Kazmierczak",
+        "Faculté de Traduction"
+      ],
+      "audio": "https://audio.ausha.co/JZx9WTazJzJa.mp3?t=1795519439",
+      "duree": 3190
+    },
     {
       "titre": "[Trailer] Épisode 151 - Found in translation | Feat. Tiffany Jandrain, Laure Kazmierczak et Charlène Meyers",
       "date": "2026-11-25",
+      "noms": [
+        "Tiffany Jandrain",
+        "Charlène Meyers",
+        "Laure Kazmierczak",
+        "Faculté de Traduction"
+      ],
       "audio": "https://audio.ausha.co/Od0V5UzjpJpz.mp3?t=1795507298",
       "duree": 43
     },
     {
       "titre": "Épisode 150 - La crise des opioïdes | Feat. Pierre Duez",
       "date": "2026-11-18",
+      "noms": [
+        "Pierre Duez",
+        "Purdue Pharma"
+      ],
       "audio": "https://audio.ausha.co/mEJg2hGqp1X3.mp3?t=1794823234",
       "duree": 2844
     },
     {
       "titre": "[Trailer] Épisode 150 - La crise des opioïdes | Feat. Pierre Duez",
       "date": "2026-11-11",
+      "noms": [
+        "Pierre Duez",
+        "Purdue Pharma"
+      ],
       "audio": "https://audio.ausha.co/a7QWxcxYppZ2.mp3?t=1794314532",
-      "duree": 44
-    },
-    {
-      "titre": "Épisode 149 - Le réseaux des tempêtes | Feat. Pablo Servigne",
-      "date": "2026-11-04",
-      "audio": "https://audio.ausha.co/Pd3VMU2OYGKR.mp3?t=1793292459",
-      "duree": 3815
-    },
-    {
-      "titre": "[Trailer] Épisode 149 - Le réseaux des tempêtes | Feat. Pablo Servigne",
-      "date": "2026-10-29",
-      "audio": "https://audio.ausha.co/v3Y1NTWnjlwQ.mp3?t=1793279868",
       "duree": 44
     }
   ],
-  "derniere_activite": "2026-11-25",
-  "frequence_jours": 7
+  "derniere_activite": "2026-12-09",
+  "frequence_jours": 7,
+  "passages": [
+    {
+      "t": "[Trailer] Épisode 152 - La machine à broyer | Feat. Pascale Jamoulle et Manu Scordia",
+      "d": "2026-12-09",
+      "n": [
+        "Pascale Jamoulle",
+        "Manu Scordia"
+      ]
+    },
+    {
+      "t": "Épisode 151 - Found in translation | Feat. Tiffany Jandrain, Laure Kazmierczak et Charlène Meyers",
+      "d": "2026-12-02",
+      "n": [
+        "Tiffany Jandrain",
+        "Laure Kazmierczak",
+        "Charlène Meyers",
+        "Faculté de Traduction"
+      ]
+    },
+    {
+      "t": "[Trailer] Épisode 151 - Found in translation | Feat. Tiffany Jandrain, Laure Kazmierczak et Charlène Meyers",
+      "d": "2026-11-25",
+      "n": [
+        "Tiffany Jandrain",
+        "Laure Kazmierczak",
+        "Charlène Meyers",
+        "Faculté de Traduction"
+      ]
+    },
+    {
+      "t": "Épisode 150 - La crise des opioïdes | Feat. Pierre Duez",
+      "d": "2026-11-18",
+      "n": [
+        "Pierre Duez",
+        "Purdue Pharma"
+      ]
+    },
+    {
+      "t": "[Trailer] Épisode 150 - La crise des opioïdes | Feat. Pierre Duez",
+      "d": "2026-11-11",
+      "n": [
+        "Pierre Duez",
+        "Purdue Pharma"
+      ]
+    },
+    {
+      "t": "Épisode 149 - Le réseaux des tempêtes | Feat. Pablo Servigne",
+      "d": "2026-11-04",
+      "n": [
+        "Pablo Servigne"
+      ]
+    },
+    {
+      "t": "[Trailer] Épisode 149 - Le réseaux des tempêtes | Feat. Pablo Servigne",
+      "d": "2026-10-29",
+      "n": [
+        "Pablo Servigne"
+      ]
+    },
+    {
+      "t": "Épisode 148 - Balade et cueillette de champignons | Feat. Sporophorus",
+      "d": "2026-10-28",
+      "n": [
+        "Davide Cascino"
+      ]
+    },
+    {
+      "t": "[Trailer] Épisode 148 - Balade et cueillette de champignons | Feat. Sporophorus",
+      "d": "2026-10-21",
+      "n": [
+        "Davide Cascino"
+      ]
+    },
+    {
+      "t": "Épisode 147 - Biologie prédictive et spéculative | Feat. Alexia Lourtie et Guillaume Caulier",
+      "d": "2026-10-14",
+      "n": [
+        "Alexia Lourtie",
+        "Guillaume Caulier"
+      ]
+    },
+    {
+      "t": "[Trailer] Épisode 147 - Biologie prédictive et spéculative | Feat. Alexia Lourtie et Guillaume Caulier",
+      "d": "2026-10-09",
+      "n": [
+        "Alexia Lourtie",
+        "Guillaume Caulier"
+      ]
+    },
+    {
+      "t": "Épisode 146 -Geographia | Feat. Jean Leveugle et Emmanuelle Vagnon",
+      "d": "2026-08-26",
+      "n": [
+        "Jean Leveugle",
+        "Emmanuelle Vagnon"
+      ]
+    },
+    {
+      "t": "[Trailer] Épisode 146 -Geographia | Feat. Jean Leveugle et Emmanuelle Vagnon",
+      "d": "2026-08-25",
+      "n": [
+        "Jean Leveugle",
+        "Emmanuelle Vagnon"
+      ]
+    },
+    {
+      "t": "Épisode 145 - Imitation game | Feat. Julie De Saedeleer",
+      "d": "2026-08-12",
+      "n": [
+        "Julie De Saedeleer",
+        "Alan Turing"
+      ]
+    },
+    {
+      "t": "[Trailer] Épisode 145 - Imitation game | Feat. Julie De Saedeleer",
+      "d": "2026-08-05",
+      "n": [
+        "Julie De Saedeleer",
+        "Alan Turing"
+      ]
+    },
+    {
+      "t": "Épisode 144 - Microbiote et Prix Francqui | Feat. Patrice Cani",
+      "d": "2026-07-29",
+      "n": [
+        "Prix Francqui",
+        "Patrice Cani",
+        "Prix Francqui-Collen",
+        "In Gut We Trust"
+      ]
+    },
+    {
+      "t": "[Trailer] Épisode 144 - Microbiote et Prix Francqui | Feat. Patrice Cani",
+      "d": "2026-07-22",
+      "n": [
+        "Prix Francqui",
+        "Patrice Cani",
+        "Prix Francqui-Collen",
+        "In Gut We Trust"
+      ]
+    },
+    {
+      "t": "Épisode 143 - L'élégance de la manipulation | Feat. Marwan Mery",
+      "d": "2026-07-17",
+      "n": [
+        "Marwan Mery"
+      ]
+    },
+    {
+      "t": "[Trailer] Épisode 143 - L'élégance de la manipulation | Feat. Marwan Mery",
+      "d": "2026-07-08",
+      "n": [
+        "Marwan Mery"
+      ]
+    },
+    {
+      "t": "Épisode 142 - Les émotions chez les animaux | Feat. Cervelle d'Oiseau",
+      "d": "2026-07-01",
+      "n": [
+        "Sébastien Moreau"
+      ]
+    },
+    {
+      "t": "[Trailer] Épisode 142 - Les émotions chez les animaux | Feat. Cervelle d'Oiseau",
+      "d": "2026-06-24",
+      "n": [
+        "Sébastien Moreau"
+      ]
+    },
+    {
+      "t": "Épisode 141 - L'état fragile | Feat. Florine Meunier",
+      "d": "2026-06-17",
+      "n": [
+        "Florine Meunier",
+        "Florine Meunier Quand",
+        "Fragile States Index"
+      ]
+    },
+    {
+      "t": "[Trailer] Épisode 141 - L'état fragile | Feat. Florine Meunier",
+      "d": "2026-06-10",
+      "n": [
+        "Florine Meunier"
+      ]
+    },
+    {
+      "t": "Épisode 140 - Les méchants du cinéma existent-ils vraiment | Feat. Samuel Leistedt",
+      "d": "2026-06-03",
+      "n": [
+        "Samuel Leistedt",
+        "Star Wars",
+        "Hannibal Lecter",
+        "Walter White",
+        "Palpatine Samuel"
+      ]
+    },
+    {
+      "t": "[Trailer] Épisode 140 - Les méchants du cinéma existent-ils vraiment ? | Feat. Samuel Leistedt PREROLL",
+      "d": "2026-05-28",
+      "n": [
+        "Samuel Leistedt",
+        "Hannibal Lecter",
+        "Walter White"
+      ]
+    },
+    {
+      "t": "Épisode 139 - Steampunk| Feat. Arthur Morgan",
+      "d": "2026-05-20",
+      "n": [
+        "Arthur Morgan",
+        "French Steampunk"
+      ]
+    },
+    {
+      "t": "[Trailer] Épisode 139 - Steampunk | Feat. Arthur Morgan",
+      "d": "2026-05-13",
+      "n": [
+        "Arthur Morgan",
+        "French Steampunk"
+      ]
+    },
+    {
+      "t": "Épisode 138 - Une autre histoire de la conquête spatiale | Feat. Irénée Régnauld",
+      "d": "2026-05-06",
+      "n": [
+        "Irénée Régnauld",
+        "Mouton Numérique",
+        "Walt Disney",
+        "Wernher von Braun"
+      ]
+    },
+    {
+      "t": "[Trailer] Épisode 138 - Une autre histoire de la conquête spatiale| Feat. Irénée Régnauld",
+      "d": "2026-04-29",
+      "n": [
+        "Irénée Régnauld",
+        "New Space"
+      ]
+    },
+    {
+      "t": "Épisode 137 - Intime et extime au théâtre | Feat. Marine Deregnoncourt",
+      "d": "2026-04-22",
+      "n": [
+        "Marine Deregnoncourt"
+      ]
+    },
+    {
+      "t": "[Trailer] Épisode 137 - Intime et extime au théâtre | Feat. Marine Deregnoncourt",
+      "d": "2026-04-15",
+      "n": [
+        "Marine Deregnoncourt"
+      ]
+    },
+    {
+      "t": "Épisode 136 - Coexistencia | Feat. Thomas Julienne",
+      "d": "2026-04-08",
+      "n": [
+        "Thomas Julienne"
+      ]
+    },
+    {
+      "t": "[Trailer] Épisode 136 - Coexistencia | Feat. Thomas Julienne",
+      "d": "2026-04-01",
+      "n": [
+        "Thomas Julienne",
+        "Découvre Coexistencia"
+      ]
+    },
+    {
+      "t": "Épisode 135 - La fonte des glaces (Mons en Lumières)",
+      "d": "2026-03-25",
+      "n": [
+        "Fleur Sizaire"
+      ]
+    },
+    {
+      "t": "Épisode 134 - Womenpreneur | Feat. Sana Afouaiz",
+      "d": "2026-03-11",
+      "n": [
+        "Sana Afouaiz",
+        "Invisible Women",
+        "Middle East"
+      ]
+    },
+    {
+      "t": "[Trailer] Épisode 134 - Womenpreneur | Feat. Sana Afouaiz",
+      "d": "2026-03-04",
+      "n": [
+        "Sana Afouaiz",
+        "Invisible Women",
+        "Middle East"
+      ]
+    },
+    {
+      "t": "[Trailer] Épisode 133 - Femmes et enfermement",
+      "d": "2026-02-18",
+      "n": [
+        "Journées du Matrimoine"
+      ]
+    },
+    {
+      "t": "Épisode 132 - Le football populaire | Feat. David Jamar",
+      "d": "2026-02-11",
+      "n": [
+        "David Jamar",
+        "Université de Mons",
+        "Christian Bromberger",
+        "Mickaël Correia"
+      ]
+    },
+    {
+      "t": "[Trailer] Épisode 132 - Le football populaire | Feat. David Jamar",
+      "d": "2026-02-04",
+      "n": [
+        "David Jamar",
+        "Université de Mons"
+      ]
+    },
+    {
+      "t": "Épisode 131 - Démocratie et technologie",
+      "d": "2026-01-28",
+      "n": [
+        "Irénée Regnauld"
+      ]
+    },
+    {
+      "t": "[Trailer] Épisode 131 - Démocratie et technologie",
+      "d": "2026-01-21",
+      "n": [
+        "Irénée Regnauld",
+        "Mouton Numérique"
+      ]
+    },
+    {
+      "t": "Épisode 130 - Décodage socio-politique d’Aujourd’hui, pour Demain ! Feat. Bruno Colmant",
+      "d": "2026-01-14",
+      "n": [
+        "Bruno Colmant",
+        "Bourse de Bruxelles",
+        "Chaire Ingénieur",
+        "Objectif Transition"
+      ]
+    },
+    {
+      "t": "[Trailer] Épisode 130 - Décodage socio-politique d’Aujourd’hui, pour Demain ! Feat. Bruno Colmant",
+      "d": "2026-01-12",
+      "n": [
+        "Bruno Colmant",
+        "Bourse de Bruxelles"
+      ]
+    },
+    {
+      "t": "Épisode 129 - Carlo Rovelli",
+      "d": "2025-12-17",
+      "n": [
+        "Carlo Rovelli",
+        "Université de Mons"
+      ]
+    },
+    {
+      "t": "[Trailer] Épisode 129 - Carlo Rovelli",
+      "d": "2025-12-15",
+      "n": [
+        "Carlo Rovelli",
+        "Université de Mons"
+      ]
+    },
+    {
+      "t": "Épisode 128 - Trezoors | Feat. Christian Dubrulle",
+      "d": "2025-12-03",
+      "n": [
+        "Christian Dubrulle",
+        "Fédération Wallonie-Bruxelles"
+      ]
+    },
+    {
+      "t": "[Trailer] Épisode 128 - Trezoors | Feat. Christian Dubrulle",
+      "d": "2025-12-01",
+      "n": [
+        "Christian Dubrulle"
+      ]
+    },
+    {
+      "t": "Épisode 127 - Les samuraïs | Feat. Nota Bene",
+      "d": "2025-11-19",
+      "n": [
+        "Nota Bene",
+        "Benjamin Brillaud",
+        "Assassin’s Creed"
+      ]
+    }
+  ]
 }

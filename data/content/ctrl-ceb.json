@@ -26,7 +26,7 @@
     "histoire"
   ],
   "addedAt": "2026-05-20",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "episodes_recents": [
     {
       "titre": "ZeratoR : Pionnier du streaming, serial entrepreneur, l'homme derrière le Z Event",
@@ -37,28 +37,79 @@
     {
       "titre": "MVL : Dans la tête du meilleur joueur d'échecs français",
       "date": "2026-04-21",
+      "noms": [
+        "Grand Maître",
+        "Champion du Monde de Blitz"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/698f7cf1d6c27a06bb7a4741/e/69e66b82738b0d0aa57b9799/media.mp3",
       "duree": 3108
     },
     {
       "titre": "Vernis Rouge : pianiste prodige, millions de streams, concerts complets… on plonge dans son mental.",
       "date": "2026-03-16",
+      "noms": [
+        "Vernis Rouge",
+        "Bande Organisée",
+        "Maison Mauboussin"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/698f7cf1d6c27a06bb7a4741/e/69b83f8a7ebe44dc8b1c99b1/media.mp3",
       "duree": 3056
     },
     {
       "titre": "apEX : Légende de l'esport et capitaine de la meilleure équipe de tous les temps, il nous dit tout !",
       "date": "2026-02-19",
+      "noms": [
+        "Counter Strike",
+        "Team Vitality"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/698f7cf1d6c27a06bb7a4741/e/699342762a42aa7d9bbfc79c/media.mp3",
       "duree": 3749
     },
     {
       "titre": "Bienvenue sur Ctrl Ceb",
       "date": "2026-02-12",
+      "noms": [
+        "Sébastien Debs"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/698f7cf1d6c27a06bb7a4741/e/698f90287301331f1f97f94c/media.mp3",
       "duree": 71
     }
   ],
   "derniere_activite": "2026-05-19",
-  "frequence_jours": 28
+  "frequence_jours": 28,
+  "passages": [
+    {
+      "t": "MVL : Dans la tête du meilleur joueur d'échecs français",
+      "d": "2026-04-21",
+      "n": [
+        "Grand Maître",
+        "Champion du Monde de Blitz"
+      ]
+    },
+    {
+      "t": "Vernis Rouge : pianiste prodige, millions de streams, concerts complets… on plonge dans son mental.",
+      "d": "2026-03-16",
+      "n": [
+        "Vernis Rouge",
+        "Bande Organisée",
+        "Maison Mauboussin"
+      ]
+    },
+    {
+      "t": "apEX : Légende de l'esport et capitaine de la meilleure équipe de tous les temps, il nous dit tout !",
+      "d": "2026-02-19",
+      "n": [
+        "Counter Strike",
+        "Team Vitality"
+      ]
+    },
+    {
+      "t": "Bienvenue sur Ctrl Ceb",
+      "d": "2026-02-12",
+      "n": [
+        "Ctrl Ceb",
+        "Sébastien Debs"
+      ]
+    }
+  ]
 }

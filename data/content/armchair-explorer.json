@@ -27,39 +27,629 @@
     "societe"
   ],
   "addedAt": "2026-05-16",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "episodes_recents": [
     {
-      "titre": "LONELY PLANET: Slovenia's Secret Side - Bear Tracking, River Swimming and the Slow Train South",
+      "titre": "LONELY PLANET: Winterapy in Québec: Igloofest, Ice Hotel and the Best Winter Adventures on Earth",
+      "date": "2026-12-03",
+      "noms": [
+        "In Québec",
+        "Québec City",
+        "In Antarctica"
+      ],
+      "audio": "https://episodes.captivate.fm/episode/c0d97374-a014-473a-9832-b8e5e1685325.mp3",
+      "duree": 2072
+    },
+    {
+      "titre": "IMMERSION:The Wonders of Arizona Road Trip (part 4): Moon Landings, Giant Meteor Craters and the World's First",
+      "date": "2026-11-26",
+      "noms": [
+        "Northern Arizona",
+        "International Dark Sky City",
+        "Milky Way",
+        "Meteor Crater",
+        "Lowell Observatory",
+        "Barringer Meteor Crater",
+        "One Giant Leap Hear",
+        "Staring Into"
+      ],
+      "audio": "https://episodes.captivate.fm/episode/67b2fcce-0724-4d35-9815-8c44db448aeb.mp3",
+      "duree": 1473
+    },
+    {
+      "titre": "LONELY PLANET: Slovenia's Secret Side - Bear Tracking, River Kayaking and the Slow Train South",
       "date": "2026-11-23",
+      "noms": [
+        "Slovenian Alps",
+        "Slovenia Green Capitals Escape",
+        "Bela Krajina",
+        "Aaron Millar",
+        "Lonely Planet's Slovenia",
+        "Armchair Explorer’s",
+        "Lonely Planet"
+      ],
       "audio": "https://episodes.captivate.fm/episode/d44bab79-c898-4422-9814-90316772d6d9.mp3",
       "duree": 2195
     },
     {
       "titre": "LONELY PLANET: Spanish Tapas Safari through Madrid, San Sebastián and Andalusia.",
       "date": "2026-11-16",
+      "noms": [
+        "Big Three",
+        "Basque Country",
+        "Aaron Millar",
+        "Daniel Beers Moreno",
+        "Fiona Dunlop",
+        "Lonely Planet",
+        "Old Madrid"
+      ],
       "audio": "https://episodes.captivate.fm/episode/62e11b78-b962-4846-8598-7656513ef3cd.mp3",
       "duree": 1810
     },
     {
       "titre": "IMMERSION: Wonders of Arizona Road Trip (Part 3) - Petrified Logs, Painted Deserts and a Landscape Turned to S",
       "date": "2026-11-09",
+      "noms": [
+        "Petrified Forest",
+        "Forest Turned",
+        "Rainbow Forest",
+        "Giant Logs Trail",
+        "Old Faithful",
+        "Crystal Forest Trail",
+        "Bill Parker",
+        "Costa Rica"
+      ],
       "audio": "https://episodes.captivate.fm/episode/65712d8b-595c-48ee-84ce-30324f475248.mp3",
       "duree": 1391
-    },
-    {
-      "titre": "ACCIDENTALLY WES ANDERSON: Night in the Asylum",
-      "date": "2026-11-02",
-      "audio": "https://episodes.captivate.fm/episode/8b0772cf-3e29-408b-b140-e7a8f4fd1d25.mp3",
-      "duree": 1301
-    },
-    {
-      "titre": "IMMERSION: Wonders of Arizona Road Trip (Part 2) - Navajo Climbing, Sky Islands & the Most Biodiverse Place in",
-      "date": "2026-10-26",
-      "audio": "https://episodes.captivate.fm/episode/e4af60e7-da00-458f-abef-6584da960e8e.mp3",
-      "duree": 1627
     }
   ],
-  "derniere_activite": "2026-11-23",
-  "frequence_jours": 6
+  "derniere_activite": "2026-12-03",
+  "frequence_jours": 7,
+  "passages": [
+    {
+      "t": "LONELY PLANET: Winterapy in Québec: Igloofest, Ice Hotel and the Best Winter Adventures on Earth",
+      "d": "2026-12-03",
+      "n": [
+        "Ice Hotel",
+        "Winter Adventures",
+        "In Québec",
+        "Québec City",
+        "In Antarctica"
+      ]
+    },
+    {
+      "t": "IMMERSION:The Wonders of Arizona Road Trip (part 4): Moon Landings, Giant Meteor Craters and the World's First",
+      "d": "2026-11-26",
+      "n": [
+        "Arizona Road Trip",
+        "Moon Landings",
+        "Giant Meteor Craters",
+        "World's First",
+        "Northern Arizona"
+      ]
+    },
+    {
+      "t": "LONELY PLANET: Slovenia's Secret Side - Bear Tracking, River Kayaking and the Slow Train South",
+      "d": "2026-11-23",
+      "n": [
+        "Slovenia's Secret Side",
+        "Bear Tracking",
+        "River Kayaking",
+        "Slow Train South",
+        "Slovenian Alps"
+      ]
+    },
+    {
+      "t": "LONELY PLANET: Spanish Tapas Safari through Madrid, San Sebastián and Andalusia.",
+      "d": "2026-11-16",
+      "n": [
+        "Spanish Tapas Safari",
+        "Big Three",
+        "Basque Country",
+        "Aaron Millar",
+        "Daniel Beers Moreno"
+      ]
+    },
+    {
+      "t": "IMMERSION: Wonders of Arizona Road Trip (Part 3) - Petrified Logs, Painted Deserts and a Landscape Turned to S",
+      "d": "2026-11-09",
+      "n": [
+        "Arizona Road Trip",
+        "Petrified Logs",
+        "Painted Deserts",
+        "Landscape Turned",
+        "Petrified Forest"
+      ]
+    },
+    {
+      "t": "ACCIDENTALLY WES ANDERSON: Night in the Asylum",
+      "d": "2026-11-02",
+      "n": [
+        "Wes Anderson",
+        "Royal Tenenbaums",
+        "Grand Hotel Budapest",
+        "Life Aquatic",
+        "Accidentally Wes Anderson"
+      ]
+    },
+    {
+      "t": "IMMERSION: Wonders of Arizona Road Trip (Part 2) - Navajo Climbing, Sky Islands & the Most Biodiverse Place in",
+      "d": "2026-10-26",
+      "n": [
+        "Arizona Road Trip",
+        "Navajo Climbing",
+        "Sky Islands",
+        "Most Biodiverse Place",
+        "North America"
+      ]
+    },
+    {
+      "t": "ADVENTURE: On Thin Ice - Hiking Siberia During the Invasion of Ukraine with Explorer Charlie Walker",
+      "d": "2026-10-20",
+      "n": [
+        "Thin Ice",
+        "Hiking Siberia During",
+        "Explorer Charlie Walker",
+        "Charlie Walker",
+        "Siberian Zimnik"
+      ]
+    },
+    {
+      "t": "IMMERSION: Wonders of Arizona Road Trip (Part 1) - Giant Saguaros, Cattle Penning & the Keeper of the Fire",
+      "d": "2026-10-13",
+      "n": [
+        "Arizona Road Trip",
+        "Giant Saguaros",
+        "Cattle Penning",
+        "Saguaro National Park",
+        "White Stallion Ranch"
+      ]
+    },
+    {
+      "t": "PATHWAYS SEASON 5: Seven Wonders, Siberia and a Story 10,000-years old",
+      "d": "2026-10-05",
+      "n": [
+        "Seven Wonders",
+        "Aaron Millar",
+        "Jason Paton",
+        "Armchair Explorer",
+        "Seven Wondersof Arizona"
+      ]
+    },
+    {
+      "t": "BUCKET LIST: Uluru - Australia's Wonder of the World",
+      "d": "2026-07-06",
+      "n": [
+        "Australia's Wonder",
+        "Smart Travel",
+        "Nerd Wallet",
+        "Follow Smart Travel",
+        "Australia's Northern Territory"
+      ]
+    },
+    {
+      "t": "CONNECTION: Wayfinding with Travel Writer Daniel Scheffler",
+      "d": "2026-06-25",
+      "n": [
+        "Travel Writer Daniel Scheffler",
+        "Smart Travel",
+        "Nerd Wallet",
+        "Follow Smart Travel",
+        "Daniel Scheffler"
+      ]
+    },
+    {
+      "t": "LONELY PLANET: New Hampshire Wild - the Live Free Road Trip",
+      "d": "2026-06-18",
+      "n": [
+        "New Hampshire Wild",
+        "Free Road Trip",
+        "Smart Travel",
+        "Nerd Wallet",
+        "Follow Smart Travel"
+      ]
+    },
+    {
+      "t": "LONELY PLANET: Beneath an Auroral Sky - Sailing Norway's Arctic Coast",
+      "d": "2026-06-12",
+      "n": [
+        "Auroral Sky",
+        "Sailing Norway's Arctic Coast",
+        "Smart Travel",
+        "Nerd Wallet",
+        "Follow Smart Travel"
+      ]
+    },
+    {
+      "t": "Life in the Deep Blue: Diving the World’s Oceans with Author and Photographer Pier Nirandara",
+      "d": "2026-06-07",
+      "n": [
+        "Deep Blue",
+        "World’s Oceans",
+        "Photographer Pier Nirandara",
+        "Smart Travel",
+        "Nerd Wallet"
+      ]
+    },
+    {
+      "t": "ADVENTURE: Kayak the Kwanza: the World-Record Paddle Down Angola’s Longest River",
+      "d": "2026-05-22",
+      "n": [
+        "World-Record Paddle Down Angola’s",
+        "Longest River",
+        "Smart Travel",
+        "Nerd Wallet",
+        "Follow Smart Travel"
+      ]
+    },
+    {
+      "t": "IMMERSION: Hog Heaven - On Location at the Sturgis Motorcycle Rally",
+      "d": "2026-05-14",
+      "n": [
+        "Hog Heaven",
+        "Sturgis Motorcycle Rally",
+        "Smart Travel",
+        "Nerd Wallet",
+        "Follow Smart Travel"
+      ]
+    },
+    {
+      "t": "DISCOVER: Into the Wild - A Road Trip Through Australia's Northern Territory",
+      "d": "2026-05-08",
+      "n": [
+        "Road Trip Through Australia's",
+        "Northern Territory",
+        "Smart Travel",
+        "Nerd Wallet",
+        "Follow Smart Travel"
+      ]
+    },
+    {
+      "t": "BUCKET LIST: The River Nevis Race - Scotland’s Extreme White-water Pool Floatie Race",
+      "d": "2026-05-02",
+      "n": [
+        "River Nevis Race",
+        "Scotland’s Extreme White-water Pool",
+        "Floatie Race",
+        "Smart Travel",
+        "Nerd Wallet"
+      ]
+    },
+    {
+      "t": "BEST OF EXPLORER: Arabia, a 5,000-mile Journey into the Heart of the Middle East with Explorer Levison Wood",
+      "d": "2026-04-23",
+      "n": [
+        "Middle East",
+        "Explorer Levison Wood",
+        "Smart Travel",
+        "Nerd Wallet",
+        "Follow Smart Travel"
+      ]
+    },
+    {
+      "t": "LONELY PLANET: The Aurora Chaser",
+      "d": "2026-04-16",
+      "n": [
+        "Aurora Chaser",
+        "Smart Travel",
+        "Nerd Wallet",
+        "Follow Smart Travel",
+        "Northern Lights"
+      ]
+    },
+    {
+      "t": "ADVENTURE: A Million Steps on Lava with Ricardo Kaljouw",
+      "d": "2026-04-09",
+      "n": [
+        "Million Steps",
+        "Ricardo Kaljouw",
+        "Smart Travel",
+        "Nerd Wallet",
+        "Follow Smart Travel"
+      ]
+    },
+    {
+      "t": "IMMERSION: A Life Underground: Into the Sacred Caves of the Black Hills",
+      "d": "2026-04-02",
+      "n": [
+        "Life Underground",
+        "Sacred Caves",
+        "Black Hills",
+        "Smart Travel",
+        "Nerd Wallet"
+      ]
+    },
+    {
+      "t": "BUCKET LIST: Hiking Italy’s Old Salt Road across the Apennine Mountains",
+      "d": "2026-03-26",
+      "n": [
+        "Hiking Italy’s Old Salt",
+        "Apennine Mountains",
+        "Smart Travel",
+        "Nerd Wallet",
+        "Follow Smart Travel"
+      ]
+    },
+    {
+      "t": "ADVENTURE: Kite-skiing Antarctica with Explorer Justin Packshaw",
+      "d": "2026-03-19",
+      "n": [
+        "Kite-skiing Antarctica",
+        "Explorer Justin Packshaw",
+        "Smart Travel",
+        "Nerd Wallet",
+        "Follow Smart Travel"
+      ]
+    },
+    {
+      "t": "PATHWAYS: Italy’s Old Salt Road, the River Nevis Race and A Million Steps on Lava",
+      "d": "2026-03-12",
+      "n": [
+        "Italy’s Old Salt Road",
+        "River Nevis Race",
+        "Million Steps",
+        "Smart Travel",
+        "Nerd Wallet"
+      ]
+    },
+    {
+      "t": "Season 4 Trailer - The Adventure is About to Begin!",
+      "d": "2026-03-09",
+      "n": [
+        "Smart Travel",
+        "Nerd Wallet",
+        "Follow Smart Travel",
+        "Armchair Explorer",
+        "Arctic Circle"
+      ]
+    },
+    {
+      "t": "Namibia Safari: From the Sossusvlei Dunes to the Skeleton Coast",
+      "d": "2025-12-04",
+      "n": [
+        "Namibia Safari",
+        "Sossusvlei Dunes",
+        "Skeleton Coast",
+        "Smart Travel",
+        "Nerd Wallet"
+      ]
+    },
+    {
+      "t": "Powwow Spirit in the Black Hills of South Dakota",
+      "d": "2025-11-21",
+      "n": [
+        "Powwow Spirit",
+        "Black Hills",
+        "South Dakota",
+        "Smart Travel",
+        "Nerd Wallet"
+      ]
+    },
+    {
+      "t": "CONNECTION: Ayahuasca Ceremonies, Inuit Hunters and Trekking in Papua New Guinea with Nature Writer Jay Griffi",
+      "d": "2025-11-13",
+      "n": [
+        "Ayahuasca Ceremonies",
+        "Inuit Hunters",
+        "Papua New Guinea",
+        "Nature Writer Jay Griffi",
+        "Smart Travel"
+      ]
+    },
+    {
+      "t": "Navajo Nation: Beside the Medicine Man’s Fire",
+      "d": "2025-11-04",
+      "n": [
+        "Navajo Nation",
+        "Medicine Man’s Fire",
+        "Native American",
+        "Golden Eagle",
+        "Native America"
+      ]
+    },
+    {
+      "t": "HALLOWEEN SPECIAL: Searching for Sasquatch in the Valleys of the Noble Beyond",
+      "d": "2025-10-28",
+      "n": [
+        "Noble Beyond",
+        "John Zada",
+        "Canada's First Nations",
+        "Heiltsuk Nation",
+        "British Columbia"
+      ]
+    },
+    {
+      "t": "Botswana Safari: From the Makgadikgadi Salt Pans to the Okavango Delta",
+      "d": "2025-10-22",
+      "n": [
+        "Botswana Safari",
+        "Makgadikgadi Salt Pans",
+        "Okavango Delta",
+        "Peter Allison",
+        "San Bushmen"
+      ]
+    },
+    {
+      "t": "BUCKET LIST: Kayaking with a Whale & Climbing Crater Lake National Park",
+      "d": "2025-10-16",
+      "n": [
+        "Climbing Crater Lake National",
+        "Crater Lake National Park",
+        "Bucket List",
+        "Hidden Trails",
+        "Armchair Productions"
+      ]
+    },
+    {
+      "t": "JANE GOODALL SPECIAL: Trekking with Chimpanzees and Mountain Gorillas",
+      "d": "2025-10-07",
+      "n": [
+        "Mountain Gorillas",
+        "Jane Goodall",
+        "Praveen Moman",
+        "Virunga Mountains",
+        "Kyambura Gorge"
+      ]
+    },
+    {
+      "t": "IMMERSION: Exploring Rocky Mountain National Park’s Living Lab",
+      "d": "2025-09-30",
+      "n": [
+        "Exploring Rocky Mountain National",
+        "Park’s Living Lab",
+        "Rocky Mountain",
+        "Living Laboratory",
+        "Rocky Mountain National Park"
+      ]
+    },
+    {
+      "t": "BEST OF EXPLORER: Land of the Thunder Dragon: Exploring Bhutan",
+      "d": "2025-09-22",
+      "n": [
+        "Thunder Dragon",
+        "Exploring Bhutan",
+        "Follow British Travel Writer",
+        "Year Emma Thomson",
+        "Druk Yul"
+      ]
+    },
+    {
+      "t": "CONNECTION: Life Lived Wild with Rick Ridgeway",
+      "d": "2025-09-15",
+      "n": [
+        "Life Lived Wild",
+        "Rick Ridgeway",
+        "Pacific Ocean",
+        "Tom Brokaw",
+        "Mount Rainier"
+      ]
+    },
+    {
+      "t": "PATHWAYS September: Desert Stars, Swiss Hikes and the Funniest Hot Air Balloon Crash of All Time",
+      "d": "2025-09-10",
+      "n": [
+        "Desert Stars",
+        "Swiss Hikes",
+        "Funniest Hot Air Balloon",
+        "All Time",
+        "Aaron Millar"
+      ]
+    },
+    {
+      "t": "BUCKET LIST: Stargazing with the Bedouin",
+      "d": "2025-09-01",
+      "n": [
+        "Bucket List",
+        "Saudi Arabia"
+      ]
+    },
+    {
+      "t": "RED BULL: Paragliding the Himalayas with Tom de Dorlodot",
+      "d": "2025-08-25",
+      "n": [
+        "Tom de Dorlodot",
+        "Red Bull",
+        "To Be Superhuman",
+        "Rob Pope",
+        "Armchair Explorer"
+      ]
+    },
+    {
+      "t": "CONNECTION: Real-world ‘Yellowstone’ Ranchers and Rodeo Legends at the Pendleton Roundup",
+      "d": "2025-08-19",
+      "n": [
+        "Yellowstone’ Ranchers",
+        "Rodeo Legends",
+        "Pendleton Roundup",
+        "Butch Knowles",
+        "Pro Rodeo Hall"
+      ]
+    },
+    {
+      "t": "CONNECTION: Living Adventurously with Alastair Humphreys",
+      "d": "2025-08-15",
+      "n": [
+        "Living Adventurously",
+        "Alastair Humphreys",
+        "Land’s End",
+        "South America"
+      ]
+    },
+    {
+      "t": "CONNECTION: The Lost Treasures of AlUla",
+      "d": "2025-08-04",
+      "n": [
+        "Lost Treasures",
+        "Saudi Arabia",
+        "Jonathan Wilson",
+        "Culture Administration Senior Manager",
+        "Royal Commission"
+      ]
+    },
+    {
+      "t": "IMMERSION: ‘We Will Never Fade:’ Protecting Native History at Tamástslikt",
+      "d": "2025-07-28",
+      "n": [
+        "We Will Never Fade",
+        "Protecting Native History",
+        "Oregon Trail",
+        "Bobbie Conner",
+        "Hidden Trails"
+      ]
+    },
+    {
+      "t": "ADVENTURE: Biking Around the World with a Mystery Illness",
+      "d": "2025-07-15",
+      "n": [
+        "Biking Around",
+        "Mystery Illness",
+        "Colorado Rockies",
+        "Follow Chris"
+      ]
+    },
+    {
+      "t": "PATHWAYS July: UFO Parking, Shark Attacks, and Biking Around the World",
+      "d": "2025-07-08",
+      "n": [
+        "Shark Attacks",
+        "Biking Around",
+        "Aaron Millar",
+        "Jason Paton",
+        "Armchair Explorer"
+      ]
+    },
+    {
+      "t": "BEST OF EXPLORER: Discovering South America's Hidden Wonders with Dylan Thuras",
+      "d": "2025-07-01",
+      "n": [
+        "Discovering South America's Hidden",
+        "Dylan Thuras",
+        "Follow Atlas Obscura",
+        "South America’s",
+        "Last Incan Bridge"
+      ]
+    },
+    {
+      "t": "CONNECTION: Guarding the Voiceless with Peter Heller",
+      "d": "2025-06-25",
+      "n": [
+        "Peter Heller",
+        "Academy Award-winning",
+        "Whale Warriors",
+        "Southern Ocean",
+        "Best-Selling Author Peter Heller"
+      ]
+    },
+    {
+      "t": "Let ‘er Buck! Broncos, Steers, Whiskey & Beer at the Pendleton Roundup",
+      "d": "2025-06-14",
+      "n": [
+        "Pendleton Roundup",
+        "Er Buck",
+        "Hidden Trails",
+        "Aaron Millar",
+        "Xtreme Bulls"
+      ]
+    }
+  ]
 }

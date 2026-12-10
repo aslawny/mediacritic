@@ -25,39 +25,515 @@
     "coulisses"
   ],
   "addedAt": "2026-10-08",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "episodes_recents": [
+    {
+      "titre": "S3 E7 ft Jeph Porter - Battlestar Galactica - A Measure of Salvation",
+      "date": "2026-12-03",
+      "noms": [
+        "Jeph Porter",
+        "Head Six",
+        "Battlestar Galactica",
+        "Reaction Videos",
+        "Sackhoff Show"
+      ],
+      "audio": "https://pscrb.fm/rss/p/episodes.captivate.fm/episode/f64c0455-53ad-4708-be3d-c4bc1cb901fe.mp3",
+      "duree": 2822
+    },
+    {
+      "titre": "S3 E6 ft James Callis - Battlestar Galactica - Torn",
+      "date": "2026-11-26",
+      "noms": [
+        "Happy Thanksgiving",
+        "James Callis",
+        "Cylon Basestar",
+        "Battlestar Galactica",
+        "Reaction Videos",
+        "Anne Cofell",
+        "Sackhoff Show"
+      ],
+      "audio": "https://pscrb.fm/rss/p/episodes.captivate.fm/episode/56062112-4db3-4841-aae3-5d828f13ad84.mp3",
+      "duree": 2773
+    },
     {
       "titre": "S3 E5 ft James Callis - Battlestar Galactica - Collaborators",
       "date": "2026-11-19",
+      "noms": [
+        "James Callis",
+        "Gaius Baltar",
+        "Cylon Basestar",
+        "Lucy Lawless",
+        "New Caprica",
+        "Battlestar Galactica",
+        "Reaction Videos",
+        "Sackhoff Show"
+      ],
       "audio": "https://pscrb.fm/rss/p/episodes.captivate.fm/episode/f1bdefc6-147d-47d5-89ea-7b590d4eaf1c.mp3",
       "duree": 3749
     },
     {
       "titre": "S3 E4 ft Kate Vernon - Battlestar Galactica - Exodus Pt. 2",
       "date": "2026-11-12",
+      "noms": [
+        "Kate Vernon",
+        "Adama Maneuver",
+        "Full Stop",
+        "Battlestar Galactica",
+        "Reaction Videos",
+        "Exodus Pt",
+        "Bradley Thompson",
+        "Sackhoff Show"
+      ],
       "audio": "https://pscrb.fm/rss/p/episodes.captivate.fm/episode/70632159-e165-4926-9f33-24f5c516f095.mp3",
       "duree": 3011
     },
     {
       "titre": "S3 E3 ft Kate Vernon - Battlestar Galactica - Exodus Pt. 1",
       "date": "2026-11-05",
+      "noms": [
+        "Kate Vernon",
+        "Ellen Tigh",
+        "Tigh Me Up",
+        "Tigh Me Down",
+        "Eddie James Olmos",
+        "Dinner Scene",
+        "Michael Hogan",
+        "Battlestar Galactica"
+      ],
       "audio": "https://pscrb.fm/rss/p/episodes.captivate.fm/episode/05b9e342-db2a-4f59-8c31-c59ffb0deb6d.mp3",
       "duree": 3758
-    },
-    {
-      "titre": "S3 E2 ft Ronald D. Moore & Terry Dresbach - Battlestar Galactica - Precipice",
-      "date": "2026-10-29",
-      "audio": "https://pscrb.fm/rss/p/episodes.captivate.fm/episode/559f70b9-55b5-467c-98f6-6a79d0f59b49.mp3",
-      "duree": 4204
-    },
-    {
-      "titre": "S3 E1 ft Ronald D. Moore - Battlestar Galactica - Occupation",
-      "date": "2026-10-22",
-      "audio": "https://pscrb.fm/rss/p/episodes.captivate.fm/episode/a7026c94-a67b-413b-a257-02ca7aa08eb6.mp3",
-      "duree": 3742
     }
   ],
-  "derniere_activite": "2026-11-19",
-  "frequence_jours": 7
+  "derniere_activite": "2026-12-03",
+  "frequence_jours": 7,
+  "passages": [
+    {
+      "t": "S3 E7 ft Jeph Porter - Battlestar Galactica - A Measure of Salvation",
+      "d": "2026-12-03",
+      "n": [
+        "Jeph Porter",
+        "Head Six"
+      ]
+    },
+    {
+      "t": "S3 E6 ft James Callis - Battlestar Galactica - Torn",
+      "d": "2026-11-26",
+      "n": [
+        "James Callis",
+        "Happy Thanksgiving",
+        "Cylon Basestar",
+        "Anne Cofell"
+      ]
+    },
+    {
+      "t": "S3 E5 ft James Callis - Battlestar Galactica - Collaborators",
+      "d": "2026-11-19",
+      "n": [
+        "James Callis",
+        "Gaius Baltar",
+        "Cylon Basestar",
+        "Lucy Lawless",
+        "New Caprica"
+      ]
+    },
+    {
+      "t": "S3 E4 ft Kate Vernon - Battlestar Galactica - Exodus Pt. 2",
+      "d": "2026-11-12",
+      "n": [
+        "Kate Vernon",
+        "Exodus Pt",
+        "Adama Maneuver",
+        "Full Stop",
+        "Bradley Thompson"
+      ]
+    },
+    {
+      "t": "S3 E3 ft Kate Vernon - Battlestar Galactica - Exodus Pt. 1",
+      "d": "2026-11-05",
+      "n": [
+        "Kate Vernon",
+        "Exodus Pt",
+        "Ellen Tigh",
+        "Tigh Me Up",
+        "Tigh Me Down"
+      ]
+    },
+    {
+      "t": "S3 E2 ft Ronald D. Moore & Terry Dresbach - Battlestar Galactica - Precipice",
+      "d": "2026-10-29",
+      "n": [
+        "Terry Dresbach",
+        "New Caprica",
+        "Sergio Mimica"
+      ]
+    },
+    {
+      "t": "S3 E1 ft Ronald D. Moore - Battlestar Galactica - Occupation",
+      "d": "2026-10-22",
+      "n": [
+        "Colonel Tigh",
+        "Sergio Mimica"
+      ]
+    },
+    {
+      "t": "The Resistance - Battlestar Galactica - Webisodes",
+      "d": "2026-10-20",
+      "n": [
+        "Bradley Thompson"
+      ]
+    },
+    {
+      "t": "Battlestar React-ica LIVE! ft Ronald D. Moore - Season 2 Reactions",
+      "d": "2026-10-15",
+      "n": [
+        "Battlestar React-ica",
+        "Pediatric Cancer Research",
+        "Robin Gadsby",
+        "Sam Day Foundation",
+        "Sam Day Foundation Info"
+      ]
+    },
+    {
+      "t": "S2 E20 Season Finale - Battlestar Galactica - Lay Down Your Burdens Pt. 2",
+      "d": "2026-10-08",
+      "n": [
+        "Season Finale",
+        "Lay Down Your Burdens",
+        "Michael Trucco",
+        "Anne Cofell Saunders"
+      ]
+    },
+    {
+      "t": "S2 E19 ft Grace Park - Battlestar Galactica - Lay Down Your Burdens Pt. 1",
+      "d": "2026-10-01",
+      "n": [
+        "Grace Park",
+        "Lay Down Your Burdens"
+      ]
+    },
+    {
+      "t": "S2 E18 ft Grace Park - Battlestar Galactica - Downloaded",
+      "d": "2026-09-24",
+      "n": [
+        "Grace Park",
+        "Like Katee",
+        "Bradley Thompson"
+      ]
+    },
+    {
+      "t": "S2 E17 - Battlestar Galactica - The Captain's Hand",
+      "d": "2026-09-17",
+      "n": [
+        "Captain's Hand",
+        "Sergio Mimica"
+      ]
+    },
+    {
+      "t": "S2 E16 - Battlestar Galactica - Sacrifice",
+      "d": "2026-09-10",
+      "n": [
+        "Ron Moore",
+        "Paul Campbell",
+        "Cylon Sympathizers",
+        "And Starbuck",
+        "Sacrifice Directed"
+      ]
+    },
+    {
+      "t": "S2 E15 - Battlestar Galactica - Scar",
+      "d": "2026-09-03",
+      "n": [
+        "Kara Thrace",
+        "Bradley Thompson"
+      ]
+    },
+    {
+      "t": "S2 E14 - Battlestar Galactica - Black Market",
+      "d": "2026-08-27",
+      "n": [
+        "Black Market",
+        "Kara Thrace"
+      ]
+    },
+    {
+      "t": "S2 E13 - Battlestar Galactica - Epiphanies",
+      "d": "2026-08-20",
+      "n": [
+        "Joel Anderson"
+      ]
+    },
+    {
+      "t": "S2 E12 ft Tricia Helfer - Battlestar Galactica - Resurrection Ship Pt. 2",
+      "d": "2026-08-13",
+      "n": [
+        "Tricia Helfer",
+        "Resurrection Ship Pt",
+        "Katee Sackhoff",
+        "Pegasus Trilogy",
+        "Michael Hogan"
+      ]
+    },
+    {
+      "t": "S2 E11 ft Tricia Helfer - Battlestar Galactica - Resurrection Ship Pt. 1",
+      "d": "2026-08-06",
+      "n": [
+        "Tricia Helfer",
+        "Resurrection Ship Pt",
+        "Admiral Cain",
+        "Commander Adama",
+        "Michael Hogan"
+      ]
+    },
+    {
+      "t": "S2 E10 ft Tricia Helfer - Battlestar Galactica - Pegasus",
+      "d": "2026-07-30",
+      "n": [
+        "Tricia Helfer",
+        "Michelle Forbes",
+        "Admiral Cain",
+        "Michael Hogan",
+        "Canadian Walk"
+      ]
+    },
+    {
+      "t": "S2 E9 - Battlestar Galactica - Flight of the Phoenix",
+      "d": "2026-07-23",
+      "n": [
+        "David Weddle"
+      ]
+    },
+    {
+      "t": "S2 E8 ft. Tahmoh Penikett - Battlestar Galactica - Final Cut",
+      "d": "2026-07-16",
+      "n": [
+        "Tahmoh Penikett",
+        "Final Cut"
+      ]
+    },
+    {
+      "t": "S2 E7 ft. Tahmoh Penikett - Battlestar Galactica - Home Pt. 2",
+      "d": "2026-07-09",
+      "n": [
+        "Tahmoh Penikett",
+        "Home Pt",
+        "Chief Tyrol",
+        "Sergio Mimica"
+      ]
+    },
+    {
+      "t": "S2 E6 - Battlestar Galactica - Home Pt. 1",
+      "d": "2026-07-02",
+      "n": [
+        "Home Pt",
+        "And Katee",
+        "Tom Zarek",
+        "Prophet Laura Roslin",
+        "Tigh Me Up"
+      ]
+    },
+    {
+      "t": "S2 E5 - Battlestar Galactica - The Farm - Ft. Aaron Douglas",
+      "d": "2026-06-25",
+      "n": [
+        "Aaron Douglas",
+        "Triple Banger",
+        "Michael Trucco's",
+        "Sam Anders"
+      ]
+    },
+    {
+      "t": "S2 E4 - Battlestar Galactica - Resistance - Ft. Aaron Douglas",
+      "d": "2026-06-18",
+      "n": [
+        "Aaron Douglas",
+        "Chief Tyrol",
+        "Toni Graphia"
+      ]
+    },
+    {
+      "t": "S2 E3 - Battlestar Galactica - Fragged - Ft. Tricia Helfer",
+      "d": "2026-06-11",
+      "n": [
+        "Tricia Helfer",
+        "Cylon Six",
+        "Sam Witwer",
+        "Cylon Centurions",
+        "Desperate Housewives"
+      ]
+    },
+    {
+      "t": "S2 E2 - Battlestar Galactica - Valley of Darkness - Ft. Tricia Helfer",
+      "d": "2026-06-04",
+      "n": [
+        "Tricia Helfer",
+        "David Weddle"
+      ]
+    },
+    {
+      "t": "S2 E1 - Battlestar Galactica - Scattered",
+      "d": "2026-05-28",
+      "n": [
+        "David Weddle"
+      ]
+    },
+    {
+      "t": "S1 E13 - Battlestar Galactica - Kobol's Last Gleaming Part 2",
+      "d": "2026-05-14",
+      "n": [
+        "Ron Moore"
+      ]
+    },
+    {
+      "t": "S1 E12 - Battlestar Galactica - Kobol's Last Gleaming Part 1",
+      "d": "2026-05-07",
+      "n": [
+        "Ron Moore"
+      ]
+    },
+    {
+      "t": "S1 E11 - Battlestar Galactica - Colonial Day",
+      "d": "2026-04-30",
+      "n": [
+        "Colonial Day"
+      ]
+    },
+    {
+      "t": "S1 E10 - Battlestar Galactica - Hand of God",
+      "d": "2026-04-23",
+      "n": [
+        "Bradley Thompson"
+      ]
+    },
+    {
+      "t": "S1 E9 - Battlestar Galactica - Tigh Me Up, Tigh Me Down",
+      "d": "2026-04-16",
+      "n": [
+        "Tigh Me Up",
+        "Tigh Me Down",
+        "Edward James"
+      ]
+    },
+    {
+      "t": "S1 E8 - Battlestar Galactica - Flesh and Bone",
+      "d": "2026-04-09",
+      "n": [
+        "Cylon Leoben",
+        "Kara Thrace",
+        "Callum Keith Rennie"
+      ]
+    },
+    {
+      "t": "S1 E7 - Battlestar Galactica - Six Degrees of Separation",
+      "d": "2026-04-02",
+      "n": [
+        "Six Degrees",
+        "James Callis",
+        "Cylon Six",
+        "Shelly Godfrey",
+        "Commander Adama"
+      ]
+    },
+    {
+      "t": "S1 E5 - Battlestar Galactica - You Can’t Go Home Again",
+      "d": "2026-03-20",
+      "n": [
+        "You Can’t Go Home",
+        "Cylon Raider What"
+      ]
+    },
+    {
+      "t": "S1 E4 - Battlestar Galactica - Act of Contrition",
+      "d": "2026-03-15",
+      "n": [
+        "Eddie Olmos"
+      ]
+    },
+    {
+      "t": "S1 E3 - Battlestar Galactica - Bastille Day",
+      "d": "2026-03-05",
+      "n": [
+        "Bastille Day",
+        "Richard Hatch"
+      ]
+    },
+    {
+      "t": "MS 2 - Battlestar Galactica - Miniseries Part 2",
+      "d": "2026-02-19",
+      "n": [
+        "Katee Sackhoff"
+      ]
+    },
+    {
+      "t": "MS 1 - Battlestar Galactica - Miniseries Part 1",
+      "d": "2026-02-05",
+      "n": [
+        "Katee Sackhoff"
+      ]
+    },
+    {
+      "t": "Katee Sackhoff Talks 2025 In Review and The Future of The Sackhoff Show!",
+      "d": "2025-12-30",
+      "n": [
+        "Katee Sackhoff Talks",
+        "In Review",
+        "Happy Holidays",
+        "Rabbit Grin Productions Mail",
+        "Sack Song"
+      ]
+    },
+    {
+      "t": "Neil deGrasse Tyson Answers Katee's Questions About the Universe",
+      "d": "2025-12-23",
+      "n": [
+        "Tyson Answers Katee's Questions",
+        "Hi Everyone",
+        "Just Visiting This Planet",
+        "Twenty-First Century",
+        "Further Scientific Adventures"
+      ]
+    },
+    {
+      "t": "Todd Stashwick Talks Star Trek: Picard, VisionQuest, 12 Monkeys, D&D and More",
+      "d": "2025-12-16",
+      "n": [
+        "Todd Stashwick Talks Star",
+        "Happy Tuesday",
+        "Happy Holidays",
+        "Todd Stashwick",
+        "Captain Liam Shaw"
+      ]
+    },
+    {
+      "t": "Katee Catches Up With Her TV Husband Michael Trucco",
+      "d": "2025-12-09",
+      "n": [
+        "Katee Catches Up With",
+        "Husband Michael Trucco",
+        "Michael Trucco",
+        "Sean Del Monte",
+        "Luke Leone"
+      ]
+    },
+    {
+      "t": "Skeet Ulrich on Scream, Riverdale and Five Nights At Freddy's 2",
+      "d": "2025-12-02",
+      "n": [
+        "Skeet Ulrich",
+        "Five Nights At Freddy's",
+        "Happy Tuesday",
+        "Billy Loomis",
+        "Chris Hooker"
+      ]
+    },
+    {
+      "t": "Holiday Cheer and High-Level Coverups",
+      "d": "2025-11-25",
+      "n": [
+        "Holiday Cheer",
+        "High-Level Coverups",
+        "Jeph Porter",
+        "Kristian Harloff"
+      ]
+    }
+  ]
 }

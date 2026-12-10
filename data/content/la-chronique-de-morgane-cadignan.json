@@ -24,7 +24,7 @@
     "comedie"
   ],
   "addedAt": "2026-06-03",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "avis_publics": {
     "source": "apple",
     "boutique": "fr",
@@ -50,5 +50,50 @@
         "texte": "Excellente nouvelle recrue chez Nagui. Drôle, piquante et dans le ton!"
       }
     ]
-  }
+  },
+  "episodes_recents": [
+    {
+      "titre": "Ivresse et probabilité",
+      "date": "2026-06-05",
+      "noms": [
+        "Morgane Cadignan"
+      ],
+      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/2743f6eb-5e33-42fd-8c00-a890bc9df99c/ef624dc2-265b-4b3a-80d1-369ecf663489/27766-05.06.2026-ITEMA_24539815-2026F41134S0156-NET_MFI_1109B24D-1B50-4774-9213-5E21B0A3A380-27-7657a13892547eb4fef041a47173816f.m4a",
+      "duree": 292
+    },
+    {
+      "titre": "Hélène de Troie",
+      "date": "2026-06-01",
+      "noms": [
+        "Morgane Cadignan"
+      ],
+      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/2743f6eb-5e33-42fd-8c00-a890bc9df99c/6b8f1118-56de-4a48-addc-173b10351523/15275-01.06.2026-ITEMA_24533801-2026F41134S0152-NET_MFI_E5D4F861-E876-41A3-9800-F15FA11FDB9C-27-10682696b3d78fa8775e9d3f9dd4f673.m4a",
+      "duree": 268
+    },
+    {
+      "titre": "Retrouvez tous les épisodes sur l’appli Radio France",
+      "date": "2026-06-01",
+      "audio": "https://media.radiofrance-podcast.net/podcast09/app_rf_promotion.mp3?stationId=1",
+      "duree": 12
+    }
+  ],
+  "passages": [
+    {
+      "t": "Ivresse et probabilité",
+      "d": "2026-06-05",
+      "n": [
+        "Morgane Cadignan"
+      ]
+    },
+    {
+      "t": "Hélène de Troie",
+      "d": "2026-06-01",
+      "n": [
+        "Hélène de Troie",
+        "Morgane Cadignan"
+      ]
+    }
+  ],
+  "derniere_activite": "2026-06-05",
+  "frequence_jours": 3
 }

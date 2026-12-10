@@ -25,39 +25,577 @@
     "sport"
   ],
   "addedAt": "2026-05-25",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "episodes_recents": [
     {
       "titre": "Les Rituels de Sarah Moon Howe - 12 novembre 2026",
       "date": "2026-11-12",
+      "noms": [
+        "Sarah Moon Howe",
+        "Complexe du Kangourou",
+        "Monsieur Jack",
+        "We Love Cinema"
+      ],
       "audio": "https://feeds.soundcloud.com/stream/2436907275-les-rituels-les-rituels-de-sarah-moon-howe.mp3",
       "duree": 1872
     },
     {
       "titre": "Les Rituels d'Arnaud Dufeys - 25 juin 2026",
       "date": "2026-06-25",
+      "noms": [
+        "Arnaud Dufeys",
+        "Charlotte Devillers",
+        "Myriem Akheddiou",
+        "We Love Cinema"
+      ],
       "audio": "https://feeds.soundcloud.com/stream/2346269132-les-rituels-les-rituels-darnaud-dufeys-25.mp3",
       "duree": 1548
     },
     {
       "titre": "Les Rituels de Micha Wald - 9 juin 2026",
       "date": "2026-06-09",
+      "noms": [
+        "Micha Wald",
+        "Critique de Cannes",
+        "Folles Aventures de Simon",
+        "Virginie Gourmel",
+        "We Love Cinema"
+      ],
       "audio": "https://feeds.soundcloud.com/stream/2336046026-les-rituels-les-rituels-de-micha-wald-9.mp3",
       "duree": 1983
     },
     {
       "titre": "Les Rituels de Vanja d'Alcantara - 29 avril 2026",
       "date": "2026-04-29",
+      "noms": [
+        "Olivier Adam",
+        "Cap Farewell",
+        "We Love Cinema"
+      ],
       "audio": "https://feeds.soundcloud.com/stream/2311389515-les-rituels-les-rituels-de-vanja.mp3",
       "duree": 1861
     },
     {
       "titre": "Les Rituels de Bérangère McNeese - 13 avril 2026",
       "date": "2026-04-13",
+      "noms": [
+        "Ivan Goldschmidt",
+        "Magritte du Meilleur",
+        "We Love Cine"
+      ],
       "audio": "https://feeds.soundcloud.com/stream/2301620132-les-rituels-les-rituels-de-be-range-re.mp3",
       "duree": 1982
     }
   ],
   "derniere_activite": "2026-11-12",
-  "frequence_jours": 40
+  "frequence_jours": 40,
+  "passages": [
+    {
+      "t": "Les Rituels de Sarah Moon Howe - 12 novembre 2026",
+      "d": "2026-11-12",
+      "n": [
+        "Rituels de Sarah Moon",
+        "Sarah Moon Howe",
+        "Complexe du Kangourou",
+        "Monsieur Jack",
+        "We Love Cinema"
+      ]
+    },
+    {
+      "t": "Les Rituels d'Arnaud Dufeys - 25 juin 2026",
+      "d": "2026-06-25",
+      "n": [
+        "Arnaud Dufeys",
+        "Charlotte Devillers",
+        "Myriem Akheddiou",
+        "We Love Cinema"
+      ]
+    },
+    {
+      "t": "Les Rituels de Micha Wald - 9 juin 2026",
+      "d": "2026-06-09",
+      "n": [
+        "Rituels de Micha Wald",
+        "Micha Wald",
+        "Critique de Cannes",
+        "Folles Aventures de Simon",
+        "Virginie Gourmel"
+      ]
+    },
+    {
+      "t": "Les Rituels de Vanja d'Alcantara - 29 avril 2026",
+      "d": "2026-04-29",
+      "n": [
+        "Rituels de Vanja",
+        "Olivier Adam",
+        "Cap Farewell",
+        "We Love Cinema"
+      ]
+    },
+    {
+      "t": "Les Rituels de Bérangère McNeese - 13 avril 2026",
+      "d": "2026-04-13",
+      "n": [
+        "Rituels de Be",
+        "Ivan Goldschmidt",
+        "Magritte du Meilleur",
+        "We Love Cine"
+      ]
+    },
+    {
+      "t": "Les Rituels de Valéry Carnoy - 30 mars 2026",
+      "d": "2026-03-30",
+      "n": [
+        "Rituels de Vale",
+        "Valéry Carnoy",
+        "Quinzaine des Cinéastes",
+        "We Love Cinema"
+      ]
+    },
+    {
+      "t": "Les Rituels de Marta Bergman - 8 février 2026",
+      "d": "2026-02-08",
+      "n": [
+        "Rituels de Marta Bergman",
+        "Marta Bergman",
+        "Rom de Roumanie",
+        "Visions du Réel",
+        "Dok Leipzig"
+      ]
+    },
+    {
+      "t": "Les Rituels d'Alexe Poukine - 16 décembre 2025",
+      "d": "2025-12-16",
+      "n": [
+        "Alexe Poukine",
+        "Petites Morts",
+        "Critique de Cannes",
+        "Pretty Woman",
+        "We Love Cinema"
+      ]
+    },
+    {
+      "t": "Les Rituels de Jawad Rhalib - 15 octobre 2025",
+      "d": "2025-10-15",
+      "n": [
+        "Rituels de Jawad Rhalib",
+        "Jawad Rhalib",
+        "Ken Loach",
+        "Prix du Meilleur",
+        "Festival du Film Panafricain de Ouagadougou"
+      ]
+    },
+    {
+      "t": "Les Rituels de Lucas Belvaux - 14 octobre 2025",
+      "d": "2025-10-14",
+      "n": [
+        "Rituels de Lucas Belvaux",
+        "Lucas Belvaux",
+        "Yves Boisset",
+        "Jean-Pierre Léaud",
+        "Ornella Mutti"
+      ]
+    },
+    {
+      "t": "Les Rituels de Luc Dardenne - 11 juin 2025",
+      "d": "2025-06-11",
+      "n": [
+        "Rituels de Luc Dardenne",
+        "Luc Dardenne",
+        "Quinzaine des Réalisateurs de Cannes",
+        "Prix du Scénario"
+      ]
+    },
+    {
+      "t": "Les Rituels de Michiel Blanchart - 27 mai 2025",
+      "d": "2025-05-27",
+      "n": [
+        "Rituels de Michiel Blanchart",
+        "Michiel Blanchart",
+        "Sam Raimi",
+        "Magritte du Cinéma"
+      ]
+    },
+    {
+      "t": "Les Rituels de Cattet et Forzani - 20 avril 2025",
+      "d": "2025-04-20",
+      "n": [
+        "Rituels de Cattet",
+        "Hélène Cattet",
+        "Bruno Forzani",
+        "Etrange Couleur des Larmes"
+      ]
+    },
+    {
+      "t": "Les Rituels de Cesar Díaz - 8 avril 2025",
+      "d": "2025-04-08",
+      "n": [
+        "Rituels de Cesar",
+        "Critique de Cannes",
+        "Berenice Bejo"
+      ]
+    },
+    {
+      "t": "Les Rituels de Benoit Mariage - 11 juin 2024",
+      "d": "2024-06-11",
+      "n": [
+        "Rituels de Benoit Mariage",
+        "Benoît Mariage",
+        "Critique de Cannes",
+        "Rayures du Zèbre"
+      ]
+    },
+    {
+      "t": "Les Rituels de Rosine Mbakam - 25 avril 2024",
+      "d": "2024-04-25",
+      "n": [
+        "Rituels de Rosine Mbakam",
+        "Rosine Mbakam",
+        "Deux Visages",
+        "Jolie Coiffure",
+        "Prières de Delphine"
+      ]
+    },
+    {
+      "t": "Les Rituels de Paloma Sermon-Daï - 4 avril 2024",
+      "d": "2024-04-04",
+      "n": [
+        "Rituels de Paloma Sermon-Daï",
+        "Paloma Sermon-Daï",
+        "Petit Samedi",
+        "Festival de Namur",
+        "Magritte du Meilleur"
+      ]
+    },
+    {
+      "t": "Les Rituels de Claude Schmitz - 28 mars 2024",
+      "d": "2024-03-28",
+      "n": [
+        "Rituels de Claude Schmitz",
+        "Claude Schmitz",
+        "Prix Jean Vigo",
+        "Braquer Poitiers",
+        "Autre Laurens"
+      ]
+    },
+    {
+      "t": "Les Rituels de Zeno Graton - 7 mars 2024",
+      "d": "2024-03-07",
+      "n": [
+        "Rituels de Zeno Graton",
+        "Zeno Graton",
+        "Magritte du Cinéma"
+      ]
+    },
+    {
+      "t": "Les Rituels de Delphine Girard - 20 février 2024",
+      "d": "2024-02-20",
+      "n": [
+        "Rituels de Delphine Girard",
+        "Delphine Girard"
+      ]
+    },
+    {
+      "t": "Les Rituels d'Ève Duchemin - 12 février 2024",
+      "d": "2024-02-12",
+      "n": [
+        "Ève Duchemin",
+        "Eve Duchemin",
+        "Temps Mort"
+      ]
+    },
+    {
+      "t": "Les Rituels de Valentina Maurel - 24 juillet 2023",
+      "d": "2023-07-24",
+      "n": [
+        "Rituels de Valentina Maurel",
+        "Costa Rica",
+        "Valentina Maurel"
+      ]
+    },
+    {
+      "t": "Les Rituels d'Emmanuel Marre - 13 juin 2023",
+      "d": "2023-06-13",
+      "n": [
+        "Emmanuel Marre",
+        "Prix Jean Vigo",
+        "Festival de Namur",
+        "Julie Lecoustre"
+      ]
+    },
+    {
+      "t": "Les Rituels de Véronique Jadin - 4 avril 2023",
+      "d": "2023-04-04",
+      "n": [
+        "Rituels de Ve",
+        "Véronique Jadin",
+        "Jacques Doillon",
+        "Olivier Smolders",
+        "Xavier Giannoli"
+      ]
+    },
+    {
+      "t": "Les Rituels D'Emmanuelle Nicot - 23 mars 2023",
+      "d": "2023-03-23",
+      "n": [
+        "Emmanuelle Nicot"
+      ]
+    },
+    {
+      "t": "Les Rituels de Stefan Liberski - 21 décembre 2022",
+      "d": "2022-12-21",
+      "n": [
+        "Rituels de Stefan Liberski",
+        "Bunker Paradise",
+        "Festival de Namur",
+        "Jean-Paul Dubois",
+        "Monsieur Tanner"
+      ]
+    },
+    {
+      "t": "Les Rituels de Frédéric Sojcher - 19 décembre 2022",
+      "d": "2022-12-19",
+      "n": [
+        "Rituels de Frédéric Sojcher",
+        "Frédéric Sojcher",
+        "Bertrand Blier",
+        "Serge Gainsbourg",
+        "Agnès Jaoui"
+      ]
+    },
+    {
+      "t": "Les Rituels de Géraldine Doignon - 6 décembre 2022",
+      "d": "2022-12-06",
+      "n": [
+        "Rituels de Géraldine Doignon",
+        "Géraldine Doignon",
+        "Jo Deseure",
+        "Yoann Blanc",
+        "Magritte du Meilleur"
+      ]
+    },
+    {
+      "t": "Les Rituels De Zoe Wittock - 28 septembre 2022",
+      "d": "2022-09-27",
+      "n": [
+        "Rituels De Zoe",
+        "American Film Institute",
+        "Zoé Wittock",
+        "Festival de Sundance"
+      ]
+    },
+    {
+      "t": "Les Rituels d'Olivier Pairoux - 13 septembre 2022",
+      "d": "2022-09-13",
+      "n": [
+        "Olivier Pairoux"
+      ]
+    },
+    {
+      "t": "Les Rituels de Solange Cicurel - 17 août 2022",
+      "d": "2022-08-17",
+      "n": [
+        "Rituels de Solange Cicurel",
+        "Solange Cicurel",
+        "Magritte du Meilleur"
+      ]
+    },
+    {
+      "t": "Les Rituels de Jean-Benoît Ugeux - 10 août 2022",
+      "d": "2022-08-10",
+      "n": [
+        "Rituels de Jean-Benoît Ugeux",
+        "Jean-Benoît Ugeux",
+        "Conservatoire Royal de Liège",
+        "Anne-Cécile Vandalem",
+        "Joachim Lafosse"
+      ]
+    },
+    {
+      "t": "Les Rituels d'Amélie van Elmbt - 28 juillet 2022",
+      "d": "2022-07-28",
+      "n": [
+        "Amélie van Elmbt",
+        "David Murgia",
+        "Alice de Lencquesaing",
+        "Festival de Cannes",
+        "Thomas Blanchard"
+      ]
+    },
+    {
+      "t": "Les Rituels d'Ann Sirot & Raphaël Balboni - 19 mai 2022",
+      "d": "2022-05-19",
+      "n": [
+        "Ann Sirot",
+        "Raphaël Balboni",
+        "Magritte du Cinéma"
+      ]
+    },
+    {
+      "t": "Les Rituels de Laura Wandel - 13 janvier 2022",
+      "d": "2022-01-13",
+      "n": [
+        "Rituels de Laura Wandel",
+        "Laura Wandel",
+        "Corps Étrangers",
+        "Festival de Cannes",
+        "Oscar du Meilleur"
+      ]
+    },
+    {
+      "t": "Les Rituels de Vania Leturcq - 28 décembre 2021",
+      "d": "2021-12-28",
+      "n": [
+        "Rituels de Vania Leturcq",
+        "Vania Leturcq",
+        "Année Prochaine",
+        "Prix Lumière du Meilleur",
+        "Anne Coesens"
+      ]
+    },
+    {
+      "t": "Les Rituels de Nabil Ben Yadir - 21 décembre 2021",
+      "d": "2021-12-21",
+      "n": [
+        "Rituels de Nabil Ben",
+        "Nabil Ben Yadir",
+        "Dode Hoek",
+        "Ishane Jarfi"
+      ]
+    },
+    {
+      "t": "Les Rituels de Jessica Woodworth - 1er avril 2021",
+      "d": "2021-04-01",
+      "n": [
+        "Rituels de Jessica Woodworth",
+        "Jessica Woodworth",
+        "Peter Brosens",
+        "Barefoot Emperor",
+        "Dino Buzatti"
+      ]
+    },
+    {
+      "t": "Lukas Dhont - Les Rituels - 17 mars 2021",
+      "d": "2021-03-17",
+      "n": [
+        "Lukas Dhont",
+        "Prix Fripresci",
+        "Victor Polster",
+        "Queer Palm",
+        "Angelo Tijssens"
+      ]
+    },
+    {
+      "t": "Les Rituels De David Lambert - 3 mars 2021",
+      "d": "2021-03-03",
+      "n": [
+        "Rituels De David",
+        "David Lambert",
+        "Bernard Bellefroid",
+        "Delphine Noëls",
+        "Guillaume Senez"
+      ]
+    },
+    {
+      "t": "Martine Doyen - Les Rituels - 11 Février 2021",
+      "d": "2021-02-11",
+      "n": [
+        "Martine Doyen",
+        "Hugo Claus",
+        "Critique de Cannes"
+      ]
+    },
+    {
+      "t": "Les Rituels d'Olivier Masset-Depasse - 27 janvier 2021",
+      "d": "2021-01-27",
+      "n": [
+        "Olivier Masset-Depasse",
+        "Barbara Abel",
+        "Anne Hathaway",
+        "Jessica Chastain"
+      ]
+    },
+    {
+      "t": "Les Rituels de Laurent Micheli - 13 janvier 2021",
+      "d": "2021-01-13",
+      "n": [
+        "Rituels de Laurent Micheli",
+        "Laurent Micheli",
+        "Even Lovers Get"
+      ]
+    },
+    {
+      "t": "Les Rituels de Marie Enthoven - 15 décembre 2020",
+      "d": "2020-12-15",
+      "n": [
+        "Rituels de Marie Enthoven",
+        "Marie Enthoven"
+      ]
+    },
+    {
+      "t": "Les Rituels de Xavier Seron - 3 décembre 2020",
+      "d": "2020-12-03",
+      "n": [
+        "Rituels de Xavier Seron",
+        "Xavier Seron",
+        "Magritte du Meilleur",
+        "Ours Noir",
+        "Méryl Fortunat-Rossi"
+      ]
+    },
+    {
+      "t": "Les Rituels d'Anne Paulicevich - 18 novembre 2020",
+      "d": "2020-11-18",
+      "n": [
+        "Anne Paulicevich",
+        "Tango Libre",
+        "Frédéric Fonteyne",
+        "Philippe Blasband",
+        "Magritte du Meilleur"
+      ]
+    },
+    {
+      "t": "Les Rituels de Stephan Streker - 4 novembre 2020",
+      "d": "2020-11-04",
+      "n": [
+        "Rituels de Stephan Streker",
+        "Stephan Streker",
+        "Serge Gainsbourg",
+        "Shadow Boxing",
+        "Michael Blanco"
+      ]
+    },
+    {
+      "t": "Les Rituels de Fien Troch - 27 août 2020",
+      "d": "2020-08-27",
+      "n": [
+        "Rituels de Fien Troch",
+        "Fien Troch",
+        "Prix Orizzonti",
+        "Mostra de Venise"
+      ]
+    },
+    {
+      "t": "Les Rituels de Samuel Tilman - 20 août 2020",
+      "d": "2020-08-20",
+      "n": [
+        "Rituels de Samuel Tilman",
+        "Magritte du Meilleur",
+        "Nuit Blanche",
+        "Samuel Tilman",
+        "Dernier Gaulois"
+      ]
+    },
+    {
+      "t": "Les Rituels de Rachel Lang - 29 juillet 2020",
+      "d": "2020-07-29",
+      "n": [
+        "Rituels de Rachel Lang",
+        "Rachel Lang",
+        "Navets Blancs",
+        "Baden Baden",
+        "Louis Garrel"
+      ]
+    }
+  ]
 }

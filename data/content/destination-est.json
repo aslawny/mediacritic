@@ -26,39 +26,430 @@
     "gastronomie",
     "cuisine"
   ],
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "episodes_recents": [
     {
       "titre": "L'histoire cachée de la Macédoine du Nord",
       "date": "2026-06-09",
+      "noms": [
+        "Nikola Gruevski",
+        "Macédoine du Nord",
+        "Alexandre le Grand"
+      ],
       "audio": "https://redirect.zencastr.com/r/episode/6a2778418f93457182e4b555/size/73593226/audio-files/5fad4ebc3030ee5a56ba28e8/70dad9ca-c6bb-4018-b13e-dbc0e550ebaf.mp3",
       "duree": 3035
     },
     {
       "titre": "L'histoire des Guerres de Yougoslavie (1991-1995)",
       "date": "2025-11-08",
+      "noms": [
+        "Seconde Guerre",
+        "Union Européenne"
+      ],
       "audio": "https://redirect.zencastr.com/r/episode/690f3bf1bd5668413fb930df/size/138427292/audio-files/5fad4ebc3030ee5a56ba28e8/847a5dcf-a26d-4c3c-b3ea-02c0505027e7.mp3",
       "duree": 5736
     },
     {
       "titre": "L'histoire du Lac d'Ohrid",
       "date": "2025-07-04",
+      "noms": [
+        "Destination Est",
+        "Macédoine du Nord"
+      ],
       "audio": "https://redirect.zencastr.com/r/episode/6867be5c21733833f5503d8f/size/65198110/audio-files/5fad4ebc3030ee5a56ba28e8/f7daf3b4-ab81-4861-b50b-593cbc496dd6.mp3",
       "duree": 2716
     },
     {
       "titre": "L'histoire complète d'un pays disparu : la Yougoslavie (1804-1991)",
       "date": "2024-09-16",
+      "noms": [
+        "Royaume des Serbes",
+        "Yougoslavie de Tito"
+      ],
       "audio": "https://redirect.zencastr.com/r/episode/66e868035dcfd8cb8ac3b552/size/87578031/audio-files/5fad4ebc3030ee5a56ba28e8/018216a4-ffa6-42e3-8268-649d9a80b076.mp3",
       "duree": 3615
     },
     {
       "titre": "#38 Destination Est avec Laurent Garnier !",
       "date": "2023-05-19",
+      "noms": [
+        "Destination Est",
+        "Laurent Garnier",
+        "Club Bassiani",
+        "French Touch",
+        "Retrouvez Laurent Garnier Site",
+        "Tours Et Puis S'en",
+        "Bazil Lamy Découvre"
+      ],
       "audio": "https://redirect.zencastr.com/r/episode/646524b5d8cffce86cd74def/size/121391197/audio-files/5fad4ebc3030ee5a56ba28e8/ca732034-0fd0-42ce-94bd-d1defbd614f4.mp3",
       "duree": 5058
     }
   ],
   "derniere_activite": "2026-06-09",
-  "frequence_jours": 27
+  "frequence_jours": 27,
+  "passages": [
+    {
+      "t": "L'histoire cachée de la Macédoine du Nord",
+      "d": "2026-06-09",
+      "n": [
+        "Macédoine du Nord",
+        "Nikola Gruevski",
+        "Alexandre le Grand"
+      ]
+    },
+    {
+      "t": "L'histoire des Guerres de Yougoslavie (1991-1995)",
+      "d": "2025-11-08",
+      "n": [
+        "L'histoire des Guerres de Yougoslavie",
+        "Seconde Guerre",
+        "Union Européenne"
+      ]
+    },
+    {
+      "t": "L'histoire du Lac d'Ohrid",
+      "d": "2025-07-04",
+      "n": [
+        "L'histoire du Lac",
+        "Macédoine du Nord"
+      ]
+    },
+    {
+      "t": "L'histoire complète d'un pays disparu : la Yougoslavie (1804-1991)",
+      "d": "2024-09-16",
+      "n": [
+        "Royaume des Serbes",
+        "Yougoslavie de Tito"
+      ]
+    },
+    {
+      "t": "#38 Destination Est avec Laurent Garnier !",
+      "d": "2023-05-19",
+      "n": [
+        "Laurent Garnier",
+        "Club Bassiani",
+        "French Touch",
+        "Retrouvez Laurent Garnier Site",
+        "Tours Et Puis S'en"
+      ]
+    },
+    {
+      "t": "#37 Destination Est - Le Kosovo avec Sébastien Gricourt 🇽🇰",
+      "d": "2023-05-05",
+      "n": [
+        "Sébastien Gricourt",
+        "Découvre le Kosovo"
+      ]
+    },
+    {
+      "t": "#36 Destination Est - Marine Leduc, journaliste en Roumanie 🇷🇴",
+      "d": "2023-04-28",
+      "n": [
+        "Marine Leduc",
+        "Europe Centrale",
+        "Globe Reporters",
+        "Instagram de Marine",
+        "Twitter de Marine"
+      ]
+    },
+    {
+      "t": "#35 Destination Est - Hors-série Live at SHARPE Festival 2022",
+      "d": "2023-04-20",
+      "n": [
+        "Music Festival",
+        "Media Director",
+        "Sharpe Festival",
+        "Nova Cvernovka",
+        "Tetyana Filevska"
+      ]
+    },
+    {
+      "t": "#34 Destination Est - Belgrade en Serbie avec Quentin 🇷🇸",
+      "d": "2023-04-18",
+      "n": [
+        "Dejan Ubovic",
+        "Musée des Années",
+        "Union Européenne",
+        "Instagram de Quentin",
+        "Découvre la Serbie"
+      ]
+    },
+    {
+      "t": "#33 Destination Est - Hors-Série Podcasthon avec Thomas Guégan de l'Association Huntington France",
+      "d": "2023-03-31",
+      "n": [
+        "Hors-Série Podcasthon",
+        "Thomas Guégan",
+        "Association Huntington France",
+        "Dr House",
+        "Huntington France"
+      ]
+    },
+    {
+      "t": "#32 Destination Est - Clément Thonneau fondateur d'Xplore Autrement nous raconte son projet \"Eurovélo\"",
+      "d": "2023-03-03",
+      "n": [
+        "Clément Thonneau",
+        "Xplore Autrement",
+        "Parti de La Rochelle",
+        "Instagram de Clément",
+        "Youtube de Clément"
+      ]
+    },
+    {
+      "t": "#31 Destination Est - Budapest en Hongrie avec Antoine 🇭🇺",
+      "d": "2023-01-17",
+      "n": [
+        "Jérémy Bigé",
+        "Budapest de Chico Buarque",
+        "Découvre la Hongrie"
+      ]
+    },
+    {
+      "t": "#30 Destination Est - Alexa BAKONY Director of Colors of Tobi 🇭🇺",
+      "d": "2022-12-29",
+      "n": [
+        "Discover Hungary"
+      ]
+    },
+    {
+      "t": "#29 Destination Est - Nijni Novgorod en Russie avec Flavie 🇷🇺",
+      "d": "2022-12-13",
+      "n": [
+        "Nijni Novgorod",
+        "Antoine Daniel"
+      ]
+    },
+    {
+      "t": "#28 Destination Est - Belgrade et Kvaka 22 avec Laura Ferrero 🇷🇸",
+      "d": "2022-11-21",
+      "n": [
+        "Laura Ferrero",
+        "Université Lyon",
+        "Université des Arts de Belgrade",
+        "Europe Creative",
+        "New Balkan Wife"
+      ]
+    },
+    {
+      "t": "#27 Destination Est - La Russie avec Charlotte (Merci Citron)",
+      "d": "2022-11-01",
+      "n": [
+        "Merci Citron",
+        "Henri Troyat",
+        "Groupe Peremotka",
+        "Soldatski Bal",
+        "Plavi Orkestar"
+      ]
+    },
+    {
+      "t": "#26 Destination Est - Wrocław en Pologne avec Lior 🇵🇱",
+      "d": "2022-10-18",
+      "n": [
+        "Merci Citron",
+        "Découvre la Pologne"
+      ]
+    },
+    {
+      "t": "#25 Destination Est - Eszter Décsy in Budapest 🇭🇺",
+      "d": "2022-09-20",
+      "n": [
+        "Eszter De",
+        "Discover Hungary",
+        "Woodstock Barbie"
+      ]
+    },
+    {
+      "t": "#24 Destination Est - Avec Tamas Kadar, CEO du Sziget Festival !",
+      "d": "2022-08-10",
+      "n": [
+        "Tamas Kadar",
+        "Sziget Festival",
+        "Découvre la Hongrie"
+      ]
+    },
+    {
+      "t": "#23 Destination Est - Avec Pierre-Yves Le Borgn' Député de la 7ème circonscription des Français de l'étranger ",
+      "d": "2022-06-20",
+      "n": [
+        "Pierre-Yves Le Borgn"
+      ]
+    },
+    {
+      "t": "🇷🇴 #22 Destination Est - La Roumanie avec Anaïs",
+      "d": "2022-06-08",
+      "n": [
+        "Centre Culturel Franco-Roumain",
+        "Découvre la Roumanie"
+      ]
+    },
+    {
+      "t": "🇸🇮 #21 Destination Est - MENT Ljubljana with Andraž Kajzer",
+      "d": "2022-05-18",
+      "n": [
+        "Discover Slovenia"
+      ]
+    },
+    {
+      "t": "🇨🇿 #20 Destination Est - Prague avec Marketa",
+      "d": "2022-05-03",
+      "n": [
+        "République Tchèque",
+        "Karel Gott",
+        "Découvre la République Tchèque"
+      ]
+    },
+    {
+      "t": "🇭🇺 #19 Destination Est - European Lab Budapest",
+      "d": "2022-02-04",
+      "n": [
+        "European Lab Budapest",
+        "European Lab",
+        "Eastern Europe",
+        "Laurent Bigarella",
+        "Aulonë Kadriu"
+      ]
+    },
+    {
+      "t": "🇺🇦 #18 Destination Est - Masha Kondakova : Inner Wars, le film sur la guerre du Donbass",
+      "d": "2021-12-13",
+      "n": [
+        "Masha Kondakova",
+        "Inner Wars",
+        "Festiwal Filmowy"
+      ]
+    },
+    {
+      "t": "🇨🇿 #17 Destination Est - Hors-série Nouvelle Prague 2021",
+      "d": "2021-12-06",
+      "n": [
+        "Hors-série Nouvelle Prague",
+        "Nouvelle Prague",
+        "European Music Market Accelerator",
+        "Creative Europe",
+        "European Union"
+      ]
+    },
+    {
+      "t": "🏃‍♂️ #16 Destination Est - Jérémy à travers les Balkans",
+      "d": "2021-11-22",
+      "n": [
+        "Macédoine du Nord",
+        "Alpes Dinariques",
+        "Via Dinarica",
+        "Jérémy Bigé",
+        "Nicolas Bouvier"
+      ]
+    },
+    {
+      "t": "🇷🇴 #15 Destination Est - Romain Dutter nous présente Goodbye Ceausescu",
+      "d": "2021-11-08",
+      "n": [
+        "Romain Dutter",
+        "Goodbye Ceausescu",
+        "Goodbye Ceausecu",
+        "Retrouvez Romain",
+        "Découvre la Roumanie"
+      ]
+    },
+    {
+      "t": "🇧🇦 #14 Destination Est - Sarajevo avec Henri",
+      "d": "2021-10-11",
+      "n": [
+        "Découvre la Bosnie-Herzégovine"
+      ]
+    },
+    {
+      "t": "🇷🇸 #12 Destination Est - La Šumadija avec Emilia",
+      "d": "2021-09-14",
+      "n": [
+        "Velvet Moon",
+        "Centre Paris Anim' Les",
+        "Découvre la Serbie"
+      ]
+    },
+    {
+      "t": "🇷🇸 #11 Destination Est - La Serbie avec Léa",
+      "d": "2021-09-10",
+      "n": [
+        "Découvre la Serbie"
+      ]
+    },
+    {
+      "t": "🇲🇰 #9 Destination Est - La Macédoine du Nord avec Julie",
+      "d": "2021-03-12",
+      "n": [
+        "Macédoine du Nord",
+        "Alliance Française de Tetovo",
+        "Découvre la Macédoine du Nord"
+      ]
+    },
+    {
+      "t": "🇺🇦 #8 Destination Est - L'Ukraine avec Adrien",
+      "d": "2021-02-26",
+      "n": [
+        "Mer Noire",
+        "Lysa Hora",
+        "Google Podc"
+      ]
+    },
+    {
+      "t": "🇷🇴 #7 Destination Est - Timișoara avec Anouk",
+      "d": "2021-02-19",
+      "n": [
+        "Capitale Européenne",
+        "Art Encounters",
+        "Découvre la Roumanie"
+      ]
+    },
+    {
+      "t": "🇷🇸 #6 Destination Est - La Voïvodine avec Jérôme",
+      "d": "2021-02-12",
+      "n": [
+        "Balkans Cat",
+        "Novi Sad",
+        "Europe Centrale",
+        "Est de Belgrade",
+        "Découvre la Serbie"
+      ]
+    },
+    {
+      "t": "🇽🇰 #5 Destination Est - Le Kosovo avec Doris",
+      "d": "2021-02-05",
+      "n": [
+        "Découvre le Kosovo"
+      ]
+    },
+    {
+      "t": "🇷🇺 #4 Destination Est - La Russie avec Grégoire",
+      "d": "2021-01-29",
+      "n": [
+        "Bol Festival",
+        "Découvre la Russie"
+      ]
+    },
+    {
+      "t": "🇷🇴 #3 Destination Est - La Roumanie avec Ninnog",
+      "d": "2021-01-22",
+      "n": [
+        "Monts Apuseni",
+        "Découvre la Roumanie"
+      ]
+    },
+    {
+      "t": "🇭🇺 #2 Destination Est - Budapest avec Julie",
+      "d": "2021-01-15",
+      "n": [
+        "Szimpla Kert",
+        "Découvre la Hongrie"
+      ]
+    },
+    {
+      "t": "🇱🇹 #1 Destination Est - La Lituanie avec Charlyne",
+      "d": "2021-01-07",
+      "n": [
+        "Découvre la Lituanie"
+      ]
+    }
+  ]
 }

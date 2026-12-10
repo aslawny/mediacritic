@@ -25,39 +25,415 @@
     "running"
   ],
   "addedAt": "2026-05-17",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "episodes_recents": [
     {
       "titre": "#31 - Lire ou courir ? La nuit ou le jour ?",
       "date": "2020-12-17",
+      "noms": [
+        "Vincent Gaudin",
+        "Jogging Bonito"
+      ],
       "audio": "https://stats.podcloud.fr/joggingbonito/numero-31-lire-ou-courir-la-nuit-ou-le-jour/enclosure.961087e5509e6d0abe5ed5eef35f136ded28e24d7ab2d0d557a99801e7318068.mp3?p=f",
       "duree": 5331
     },
     {
       "titre": "#30 - L'arrêt des corps, courir plus encore",
       "date": "2020-07-17",
+      "noms": [
+        "Chers Bonitos"
+      ],
       "audio": "https://stats.podcloud.fr/joggingbonito/numero-30-larret-des-corps-courir-plus-encore/enclosure.a44cfaa07d64869e8e0d6d25bcb8aed64e45c45ce883776aa0073068c6ae0b97.mp3?p=f",
       "duree": 11680
     },
     {
       "titre": "HS - JB Talk #3: Emma",
       "date": "2020-07-09",
+      "noms": [
+        "Jogging Bonito",
+        "Retrouvez Emma",
+        "Disco Medusae",
+        "Creative Commons",
+        "By Attribution",
+        "Californie du Sud"
+      ],
       "audio": "https://stats.podcloud.fr/joggingbonito/hs-jb-talk-numero-3-emma/enclosure.feb51421f22851da1e73a8c0e4be97cb7071c43e52aa394c9af7adf5fd96c23a.mp3?p=f",
       "duree": 3719
     },
     {
       "titre": "#29 - Courir loin des apparences",
       "date": "2020-06-22",
+      "noms": [
+        "Vidéo Ultra du Pas",
+        "Marcus Rentie",
+        "African American"
+      ],
       "audio": "https://stats.podcloud.fr/joggingbonito/numero-29-courir-loin-des-apparences/enclosure.a47f569dd036c6b7c5544ef8080c1607a4058a1ad3ac0ce1e64e012377796022.mp3?p=f",
       "duree": 5665
     },
     {
       "titre": "Des runners confinés, sous-entraînés, cultivés et fins gourmets",
       "date": "2020-04-23",
+      "noms": [
+        "Sirop de Jean-Yves",
+        "Cookies de Rémi",
+        "Girls' Last Tour",
+        "Voie du Tablier",
+        "Au Bord",
+        "Eau de Shi Nai'an",
+        "Terre Errante de Liu Cixin",
+        "Largo Winch"
+      ],
       "audio": "https://stats.podcloud.fr/joggingbonito/des-runners-confines-sous-entraines-cultives-et-fins-gourmets/enclosure.1269a0b2210a0107a4747c8ee2ae3609fe227b191e20a199bb86ea2d6dad09c5.mp3?p=f",
       "duree": 6125
     }
   ],
   "derniere_activite": "2020-12-17",
-  "frequence_jours": 38
+  "frequence_jours": 38,
+  "passages": [
+    {
+      "t": "#31 - Lire ou courir ? La nuit ou le jour ?",
+      "d": "2020-12-17",
+      "n": [
+        "Vincent Gaudin"
+      ]
+    },
+    {
+      "t": "#30 - L'arrêt des corps, courir plus encore",
+      "d": "2020-07-17",
+      "n": [
+        "Chers Bonitos"
+      ]
+    },
+    {
+      "t": "HS - JB Talk #3: Emma",
+      "d": "2020-07-09",
+      "n": [
+        "Retrouvez Emma",
+        "Disco Medusae",
+        "Creative Commons",
+        "By Attribution",
+        "Californie du Sud"
+      ]
+    },
+    {
+      "t": "#29 - Courir loin des apparences",
+      "d": "2020-06-22",
+      "n": [
+        "Vidéo Ultra du Pas",
+        "Marcus Rentie",
+        "African American"
+      ]
+    },
+    {
+      "t": "Des runners confinés, sous-entraînés, cultivés et fins gourmets",
+      "d": "2020-04-23",
+      "n": [
+        "Sirop de Jean-Yves",
+        "Cookies de Rémi",
+        "Girls' Last Tour",
+        "Voie du Tablier",
+        "Au Bord"
+      ]
+    },
+    {
+      "t": "#28 - De la course solidaire et une étude sur la performance",
+      "d": "2020-03-08",
+      "n": [
+        "Retrouvez Jean-Yves"
+      ]
+    },
+    {
+      "t": "#27 - Une organisation millimétrée",
+      "d": "2019-12-30",
+      "n": [
+        "L’accompagnateur De",
+        "Olivier Silberzahn",
+        "Vibe Mountain"
+      ]
+    },
+    {
+      "t": "#26 - La lenteur aurait-elle le vent en poupe ?",
+      "d": "2019-10-31",
+      "n": [
+        "Salut Les Bonitos",
+        "Noël de Marjy",
+        "Emir Ce",
+        "Graine de Courge",
+        "Quincy Jones"
+      ]
+    },
+    {
+      "t": "HS - JB Talk #1: Hélène",
+      "d": "2019-10-21",
+      "n": [
+        "Chers Bonitos"
+      ]
+    },
+    {
+      "t": "#25 Préparation improvisée pour groupes de runners",
+      "d": "2019-08-03",
+      "n": [
+        "Oyez Oyez",
+        "Creative Commons Attribution Noncommercial",
+        "Creative Commons",
+        "By Attribution"
+      ]
+    },
+    {
+      "t": "#24 - De la poudre aux yeux - Deuxième partie",
+      "d": "2019-06-29",
+      "n": [
+        "Clémence Calvin",
+        "Caster Semenya",
+        "Patrick Montel"
+      ]
+    },
+    {
+      "t": "#24 - De la poudre aux yeux - Première partie",
+      "d": "2019-06-21",
+      "n": [
+        "Affaire Clémence Calvin",
+        "Caster Semenya",
+        "Patrick Montel",
+        "Vidéos de Patrick Montel",
+        "Caster Semenyahttps"
+      ]
+    },
+    {
+      "t": "#23 Les communautés, ça craint - JOGGING BONITO LIVE PARIS 2019",
+      "d": "2019-04-18",
+      "n": [
+        "Rue Moret"
+      ]
+    },
+    {
+      "t": "Émission en public le 12 avril à Paris",
+      "d": "2019-04-07",
+      "n": [
+        "Bonitos Nous"
+      ]
+    },
+    {
+      "t": "#22 Courir avec un mental hors norme",
+      "d": "2019-03-12",
+      "n": [
+        "Chers Bonitos"
+      ]
+    },
+    {
+      "t": "#21 L'épisode cadeau ! Running et beau sapin entre copains",
+      "d": "2018-12-20",
+      "n": [
+        "Vincent Gaudin",
+        "Paul Marius",
+        "Steve Deagele",
+        "Xavier Deneux",
+        "Nicolas Guiheneuf"
+      ]
+    },
+    {
+      "t": "#20 Vie De Runner et Flemmite aiguë",
+      "d": "2018-11-29",
+      "n": [
+        "Vie De Runner",
+        "Menu Bonito",
+        "Runner La"
+      ]
+    },
+    {
+      "t": "#18 Des chiffres et des illusions",
+      "d": "2018-08-01",
+      "n": [
+        "Hermes House Band",
+        "Chronique David",
+        "Running Addict",
+        "Chronique Emir",
+        "Lapins Runners"
+      ]
+    },
+    {
+      "t": "#17 Je pense donc je cours : histoires de runners péripatéticiens, avec Xavier de Comme En Passant",
+      "d": "2018-07-10",
+      "n": [
+        "Xavier de Comme En Passant",
+        "Comme En Passant",
+        "Merci Xavier",
+        "Gilles Deleuze",
+        "Morning-warm-up-clip Nrwrecords"
+      ]
+    },
+    {
+      "t": "#16 Delirium Doloris : fatigue, sommeil, douleur, effort en trail et en course à pied",
+      "d": "2018-06-06",
+      "n": [
+        "Delirium Doloris"
+      ]
+    },
+    {
+      "t": "#15 Micheline aime courir et vous em...brasse !",
+      "d": "2018-05-10",
+      "n": [
+        "Courir Intelligent",
+        "Discord des Bonitos"
+      ]
+    },
+    {
+      "t": "#14 Réussite avortée",
+      "d": "2018-04-05",
+      "n": [
+        "Bonitos Un"
+      ]
+    },
+    {
+      "t": "Ask The Bonitos !",
+      "d": "2018-03-20",
+      "n": [
+        "Ask The Bonitos",
+        "Cher Bonito",
+        "Stacy Lattisaw"
+      ]
+    },
+    {
+      "t": "#13 Clubs boiteux, athlétos nerveux, bonitos nauséeux",
+      "d": "2018-03-01",
+      "n": [
+        "Tempo Run Club"
+      ]
+    },
+    {
+      "t": "#12 En 2018, OSEF du temps",
+      "d": "2018-01-31",
+      "n": [
+        "Gurren Vegan",
+        "Jeunes Pop de Podcastore",
+        "Paupiette Chaud",
+        "Henry Michel",
+        "Leonard de Vinci"
+      ]
+    },
+    {
+      "t": "#11 - JB Coaching : Joyeuse séance de VMA !",
+      "d": "2017-12-22",
+      "n": [
+        "Comme En Passant"
+      ]
+    },
+    {
+      "t": "#10 - Boogie, Boogie, c'est quoi un coureur ?",
+      "d": "2017-11-29",
+      "n": [
+        "Emir Je",
+        "David Recommandation",
+        "Comme En Passant"
+      ]
+    },
+    {
+      "t": "#9 - Running futile et désespérant",
+      "d": "2017-10-30",
+      "n": [
+        "Enorm In Form"
+      ]
+    },
+    {
+      "t": "#8 - e-commerce, GRP, UTMB, Marjy Superstar et QUIZ (YouTube Live)",
+      "d": "2017-09-17",
+      "n": [
+        "Marjy Superstar",
+        "Sainte Anne Dubndidu",
+        "Univers Running"
+      ]
+    },
+    {
+      "t": "#7.5 - Vous saurez tout sur les dessous d’Emir (et de Sylvain Court)",
+      "d": "2017-07-27",
+      "n": [
+        "Sylvain Court",
+        "Lapins Runners",
+        "Antoine Guillon",
+        "Cécile Vanier",
+        "Christophe Berg"
+      ]
+    },
+    {
+      "t": "#7 - On court pour des carottes bling-bling !",
+      "d": "2017-07-21",
+      "n": [
+        "Hell Do"
+      ]
+    },
+    {
+      "t": "#6.5 - Tétons ensanglantés : le mystère enfin résolu ?",
+      "d": "2017-06-18",
+      "n": [
+        "Karine Le Marchand Rémi",
+        "Mamelons Couple Coups",
+        "Marathon Joey",
+        "Justin Anniversaire",
+        "Pocket Casts"
+      ]
+    },
+    {
+      "t": "#6 - Macron en minimaliste",
+      "d": "2017-06-08",
+      "n": [
+        "Macron Président",
+        "Minimalisme Un",
+        "Pocket Casts",
+        "Jessie Ware"
+      ]
+    },
+    {
+      "t": "#5 - Adopte une montre GPS SM",
+      "d": "2017-04-22",
+      "n": [
+        "Marathon de Paris",
+        "Adopte Un Mec",
+        "Pocket Casts"
+      ]
+    },
+    {
+      "t": "HS Communiqué Dépress'",
+      "d": "2017-03-22",
+      "n": [
+        "Communiqué Dépress",
+        "Chers Bonitos",
+        "François Fillon",
+        "Corn Flakes",
+        "Supérette de Frelinghien Sachez"
+      ]
+    },
+    {
+      "t": "#4 - 50 nuances de gels énergétiques",
+      "d": "2017-02-26",
+      "n": [
+        "Pocket Casts"
+      ]
+    },
+    {
+      "t": "#3 - Restez motivés, nous ne sommes qu'en janvier",
+      "d": "2017-01-14",
+      "n": [
+        "Chers Bonitos",
+        "Pocket Casts"
+      ]
+    },
+    {
+      "t": "Jogging Bonito #1 - Un podcast par mois, pas plus !",
+      "d": "2016-11-14",
+      "n": [
+        "Chères Bonitas",
+        "Silence Le"
+      ]
+    },
+    {
+      "t": "Jogging Bonito #0 - Le pilote",
+      "d": "2016-10-12",
+      "n": [
+        "Chères Bonitas",
+        "Anne Dubndidu",
+        "Serge Aurier"
+      ]
+    }
+  ]
 }

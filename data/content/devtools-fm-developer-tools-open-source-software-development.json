@@ -25,39 +25,468 @@
     "numerique"
   ],
   "addedAt": "2026-06-27",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "episodes_recents": [
+    {
+      "titre": "Devin Jameson - Foldkit",
+      "date": "2026-11-30",
+      "noms": [
+        "Devin Jameson",
+        "Devin's Background",
+        "Elm Architecture",
+        "Scaling Foldkit",
+        "Effect Performance",
+        "Foldkit Is",
+        "Future Vision"
+      ],
+      "audio": "https://anchor.fm/s/dd6922b4/podcast/play/130351076/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-30%2F11b9d120-660f-0917-3712-459992a45f88.mp3",
+      "duree": 3063
+    },
     {
       "titre": "Josh Hobson - AG Studio",
       "date": "2026-11-16",
+      "noms": [
+        "Josh Hobson",
+        "Agent Framework",
+        "Studio Agent",
+        "Running Agent Harnesses",
+        "Will Dashboards Replace"
+      ],
       "audio": "https://anchor.fm/s/dd6922b4/podcast/play/129496582/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-15%2F9efc2a6a-1d3c-b374-6055-8fba4af886b0.mp3",
       "duree": 2746
     },
     {
       "titre": "Tarun Sachdeva - Traces",
       "date": "2026-11-02",
+      "noms": [
+        "Tarun Sachdeva",
+        "Claude Code",
+        "Tarun's Background",
+        "Traces Was",
+        "Git Commits",
+        "Traces Beyond",
+        "Data Culture",
+        "Closing Thoughts"
+      ],
       "audio": "https://anchor.fm/s/dd6922b4/podcast/play/128592272/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-2%2Fa8cdd5de-501a-eed3-58af-003539d9450e.mp3",
       "duree": 3177
     },
     {
       "titre": "Boris Tane - Polylane",
       "date": "2026-10-19",
+      "noms": [
+        "Boris Tane",
+        "Boris's Path",
+        "Bolt-On Tools",
+        "Memory Systems",
+        "Trajectory Analysis",
+        "Preview Environments",
+        "Status Pages",
+        "Uneven Future"
+      ],
       "audio": "https://anchor.fm/s/dd6922b4/podcast/play/127703396/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-19%2F20662c72-9afa-a798-814f-7a88d19c681c.mp3",
       "duree": 3202
     },
     {
       "titre": "Bobby Grayson - Deciduous",
       "date": "2026-09-28",
+      "noms": [
+        "Bobby Grayson",
+        "Claude Code"
+      ],
       "audio": "https://anchor.fm/s/dd6922b4/podcast/play/126402827/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-28%2F432794513-44100-2-b150f8eeda54d.m4a",
       "duree": 2888
-    },
-    {
-      "titre": "Scott Lanoue - CoMail",
-      "date": "2026-09-14",
-      "audio": "https://anchor.fm/s/dd6922b4/podcast/play/125703773/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-14%2F431846805-44100-2-f626bcf3b8f7f.m4a",
-      "duree": 2951
     }
   ],
-  "derniere_activite": "2026-11-16",
-  "frequence_jours": 13
+  "derniere_activite": "2026-11-30",
+  "frequence_jours": 14,
+  "passages": [
+    {
+      "t": "Devin Jameson - Foldkit",
+      "d": "2026-11-30",
+      "n": [
+        "Devin Jameson",
+        "Devin's Background",
+        "Elm Architecture",
+        "Scaling Foldkit",
+        "Effect Performance"
+      ]
+    },
+    {
+      "t": "Josh Hobson - AG Studio",
+      "d": "2026-11-16",
+      "n": [
+        "Josh Hobson",
+        "Agent Framework",
+        "Studio Agent",
+        "Running Agent Harnesses",
+        "Will Dashboards Replace"
+      ]
+    },
+    {
+      "t": "Tarun Sachdeva - Traces",
+      "d": "2026-11-02",
+      "n": [
+        "Tarun Sachdeva",
+        "Claude Code",
+        "Tarun's Background",
+        "Traces Was",
+        "Git Commits"
+      ]
+    },
+    {
+      "t": "Boris Tane - Polylane",
+      "d": "2026-10-19",
+      "n": [
+        "Boris Tane",
+        "Boris's Path",
+        "Bolt-On Tools",
+        "Memory Systems",
+        "Trajectory Analysis"
+      ]
+    },
+    {
+      "t": "Bobby Grayson - Deciduous",
+      "d": "2026-09-28",
+      "n": [
+        "Bobby Grayson",
+        "Claude Code"
+      ]
+    },
+    {
+      "t": "Scott Lanoue - CoMail",
+      "d": "2026-09-14",
+      "n": [
+        "Scott Lanoue"
+      ]
+    },
+    {
+      "t": "Jacob Miller - DiffUI",
+      "d": "2026-08-17",
+      "n": [
+        "Jacob Miller"
+      ]
+    },
+    {
+      "t": "Jacob Beckerman - Macro",
+      "d": "2026-06-22",
+      "n": [
+        "Jacob Beckerman"
+      ]
+    },
+    {
+      "t": "Rita Kozlov and Steve Faulkner - Cloudflare",
+      "d": "2026-06-08",
+      "n": [
+        "Rita Kozlov",
+        "Steve Faulkner"
+      ]
+    },
+    {
+      "t": "Jeff Dickey - Mise, HK, Fnox, and Aube",
+      "d": "2026-05-18",
+      "n": [
+        "Jeff Dickey"
+      ]
+    },
+    {
+      "t": "Sam Goodwin - Alchemy",
+      "d": "2026-05-11",
+      "n": [
+        "Sam Goodwin"
+      ]
+    },
+    {
+      "t": "Elio Struyf - Front Matter CMS, Demo Time",
+      "d": "2026-04-20",
+      "n": [
+        "Elio Struyf",
+        "Front Matter",
+        "Demo Time"
+      ]
+    },
+    {
+      "t": "Alem Tuzlak - Tanstack Dev Tools and Tanstack AI",
+      "d": "2026-04-06",
+      "n": [
+        "Alem Tuzlak",
+        "Tanstack Dev Tools"
+      ]
+    },
+    {
+      "t": "Paolo Ricciuti - Svelte, TMCP",
+      "d": "2026-03-23",
+      "n": [
+        "Paolo Ricciuti"
+      ]
+    },
+    {
+      "t": "Mark Erikson - Redux, Replay.io",
+      "d": "2026-03-16",
+      "n": [
+        "Mark Erikson"
+      ]
+    },
+    {
+      "t": "Jamon Holmgren - Infinite Red, Into the Dawn",
+      "d": "2026-03-02",
+      "n": [
+        "Jamon Holmgren",
+        "Infinite Red",
+        "React Native",
+        "Chain React"
+      ]
+    },
+    {
+      "t": "Joel Griffith - Browserless",
+      "d": "2026-02-16",
+      "n": [
+        "Joel Griffith"
+      ]
+    },
+    {
+      "t": "Dana Lawson - Netlify",
+      "d": "2026-02-09",
+      "n": [
+        "Dana Lawson",
+        "New Relic",
+        "Agent Runners",
+        "Agent Experience",
+        "Agent Experience Hub"
+      ]
+    },
+    {
+      "t": "Fabian Hiller - Valibot, Standard Schema, Formisch",
+      "d": "2026-02-02",
+      "n": [
+        "Fabian Hiller",
+        "Standard Schema"
+      ]
+    },
+    {
+      "t": "Salma Alam-Naylor - Nordcraft",
+      "d": "2026-01-26",
+      "n": [
+        "Salma Alam-Naylor",
+        "Developer Education"
+      ]
+    },
+    {
+      "t": "Peter van Hardenberg - Ink and Switch, Automerge",
+      "d": "2026-01-12",
+      "n": [
+        "Peter van Hardenberg",
+        "Local First Software",
+        "Conflict-Free Replicated Data Types",
+        "Key Hive"
+      ]
+    },
+    {
+      "t": "Jeppe Reinhold - Storybook Modernization",
+      "d": "2026-01-05",
+      "n": [
+        "Jeppe Reinhold",
+        "Storybook Modernization",
+        "Component Story Format"
+      ]
+    },
+    {
+      "t": "Mike Samuel - Temper",
+      "d": "2025-12-15",
+      "n": [
+        "Mike Samuel"
+      ]
+    },
+    {
+      "t": "Eric Seidel - Flutter, Shorebird",
+      "d": "2025-12-08",
+      "n": [
+        "Eric Seidel"
+      ]
+    },
+    {
+      "t": "Oliver Medhurst - Porffor - JavaScript Ahead of Time Compiler",
+      "d": "2025-10-20",
+      "n": [
+        "Oliver Medhurst",
+        "Time Compiler"
+      ]
+    },
+    {
+      "t": "Gabriel Nordeborn - Rescript",
+      "d": "2025-10-06",
+      "n": [
+        "Gabriel Nordeborn"
+      ]
+    },
+    {
+      "t": "Nathan Flurry - Rivet - The Future of Serverless is Stateful",
+      "d": "2025-09-28",
+      "n": [
+        "Nathan Flurry",
+        "Combinator Profile"
+      ]
+    },
+    {
+      "t": "Zoltan Kochan - PNPM and the Future of Package Management",
+      "d": "2025-09-21",
+      "n": [
+        "Zoltan Kochan",
+        "Package Management"
+      ]
+    },
+    {
+      "t": "Oleg Isonen, Bogdan Chadkin - Webstudio",
+      "d": "2025-09-07",
+      "n": [
+        "Oleg Isonen",
+        "Bogdan Chadkin"
+      ]
+    },
+    {
+      "t": "Adam Argyle - nerdy.dev - Modern CSS",
+      "d": "2025-08-25",
+      "n": [
+        "Adam Argyle",
+        "Working Group"
+      ]
+    },
+    {
+      "t": "Bereket Engida - Better-Auth",
+      "d": "2025-08-10",
+      "n": [
+        "Bereket Engida"
+      ]
+    },
+    {
+      "t": "Maxwell Brown - Effect.ts and Effectful Technologies",
+      "d": "2025-07-28",
+      "n": [
+        "Maxwell Brown",
+        "Effectful Technologies",
+        "Effect Website",
+        "Days Conference",
+        "Effect Workshop Materials"
+      ]
+    },
+    {
+      "t": "Maxim Fateev - Temporal",
+      "d": "2025-06-23",
+      "n": [
+        "Maxim Fateev",
+        "Durable Exectution"
+      ]
+    },
+    {
+      "t": "Dylan Piercey - Marko",
+      "d": "2025-06-16",
+      "n": [
+        "Dylan Piercey",
+        "Ebay's Marko"
+      ]
+    },
+    {
+      "t": "Peter Pistorius - Redwood SDK",
+      "d": "2025-06-02",
+      "n": [
+        "Peter Pistorius",
+        "React Server Components"
+      ]
+    },
+    {
+      "t": "Greg Sadetsky, Antonie Leclair - Disco",
+      "d": "2025-05-26",
+      "n": [
+        "Greg Sadetsky",
+        "Antonie Leclair",
+        "Antoine Leclair"
+      ]
+    },
+    {
+      "t": "Stepan Parunashvili - InstantDB",
+      "d": "2025-05-19",
+      "n": [
+        "Stepan Parunashvili"
+      ]
+    },
+    {
+      "t": "James Garbutt - e18e",
+      "d": "2025-05-12",
+      "n": [
+        "James Garbutt"
+      ]
+    },
+    {
+      "t": "Anirudh and Akshay from Tangled.sh and the Future of Decentralized Coding",
+      "d": "2025-05-05",
+      "n": [
+        "Decentralized Coding"
+      ]
+    },
+    {
+      "t": "Eli Mallon - Streamplace and the future of decentralized video streaming",
+      "d": "2025-04-28",
+      "n": [
+        "Eli Mallon"
+      ]
+    },
+    {
+      "t": "Zack Jackson - ByteDance, rspack, and the Future of Web Development",
+      "d": "2025-04-21",
+      "n": [
+        "Zack Jackson",
+        "Web Development",
+        "Zach Jackson",
+        "Module Federation"
+      ]
+    },
+    {
+      "t": "Sam Goodwin - Alchemy and the Next Generation of Infra as Code",
+      "d": "2025-04-14",
+      "n": [
+        "Sam Goodwin",
+        "Next Generation"
+      ]
+    },
+    {
+      "t": "Rodrigo Pombo - Code Hike and the Future of Content Authoring",
+      "d": "2025-04-07",
+      "n": [
+        "Rodrigo Pombo",
+        "Code Hike",
+        "Content Authoring"
+      ]
+    },
+    {
+      "t": "Antonio Scandurra - Atom, Zed and the Future of Text Editors",
+      "d": "2025-03-24",
+      "n": [
+        "Antonio Scandurra",
+        "Text Editors"
+      ]
+    },
+    {
+      "t": "Simen Svale - sanity.io",
+      "d": "2025-03-17",
+      "n": [
+        "Simen Svale"
+      ]
+    },
+    {
+      "t": "Charles Lowell - Frontside, Effection, and Structured Concurrency",
+      "d": "2025-03-10",
+      "n": [
+        "Charles Lowell",
+        "Structured Concurrency"
+      ]
+    },
+    {
+      "t": "Josh Comeau - Creating Delightful Developer Education",
+      "d": "2025-03-03",
+      "n": [
+        "Josh Comeau",
+        "Creating Delightful Developer Education"
+      ]
+    }
+  ]
 }

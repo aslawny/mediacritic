@@ -23,7 +23,7 @@
     "humour"
   ],
   "addedAt": "2026-08-11",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "avis_publics": {
     "epuise": true,
     "releve": "2026-11-22",
@@ -45,5 +45,72 @@
       "apple:mc/mosthelpful",
       "apple:mc/mostrecent"
     ]
-  }
+  },
+  "episodes_recents": [
+    {
+      "titre": "Je mérite pas mieux",
+      "date": "2026-12-01",
+      "noms": [
+        "Camille Lorente",
+        "Père Noël"
+      ],
+      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/4fb07042-9b26-47f0-b216-5410b57541bf/6aab93ab-444a-4513-a93e-f86e89aebeb5/26599-01.12.2026-ITEMA_24774741-2026F54138S0335-NET_MFI_97A3AC20-2288-4CB3-BF7F-05136CE9C80B-27-16e34480a3b810e6fb976eb8ae7a37f3.m4a",
+      "duree": 264
+    },
+    {
+      "titre": "Tata CamCam explique les choses",
+      "date": "2026-11-24",
+      "noms": [
+        "Camille Lorente",
+        "Camille Lorente Vous"
+      ],
+      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/4fb07042-9b26-47f0-b216-5410b57541bf/5041bbd6-fa34-40ff-b388-7871dca3830c/26599-24.11.2026-ITEMA_24765316-2026F54138S0328-NET_MFI_77128AF7-DC23-44FD-BF4A-8A65AD1361CD-27-9779ccd6fbf2f568ca7353700ee9ac9b.m4a",
+      "duree": 206
+    },
+    {
+      "titre": "Je fais ma soumise, par flemme",
+      "date": "2026-11-10",
+      "noms": [
+        "Camille Lorente"
+      ],
+      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/4fb07042-9b26-47f0-b216-5410b57541bf/62986f64-eb51-4400-8439-6ae21b2b5c92/26599-10.11.2026-ITEMA_24746460-2026F54138S0314-NET_MFI_9B833778-45F8-4195-9A60-23947C4CEF5C-27-2d358c5eb106c63028d62c9d98716e41.m4a",
+      "duree": 212
+    },
+    {
+      "titre": "Rien à foot de la Ligue 1",
+      "date": "2026-11-03",
+      "noms": [
+        "Camille Lorente"
+      ],
+      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/4fb07042-9b26-47f0-b216-5410b57541bf/eacbd7ff-d1f9-4bf3-9931-7c658032b77f/26599-03.11.2026-ITEMA_24737125-2026F54138S0307-NET_MFI_CB5A996D-AD87-42B8-B4CC-7C3A26B32A3B-27-a727b93c96cdc91c7402f9d44027631d.m4a",
+      "duree": 265
+    },
+    {
+      "titre": "Plus rien à perdre",
+      "date": "2026-10-27",
+      "noms": [
+        "Camille Lorente"
+      ],
+      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/4fb07042-9b26-47f0-b216-5410b57541bf/8098d83d-6536-4b42-8204-450ed97798a1/26599-27.10.2026-ITEMA_24728023-2026F54138S0300-NET_MFI_25D06EF1-8A7C-40CE-9FD9-F2B28E14ACB7-27-acc0d9f246801f2b356da3ff8b9b2dc4.m4a",
+      "duree": 217
+    }
+  ],
+  "passages": [
+    {
+      "t": "Je mérite pas mieux",
+      "d": "2026-12-01",
+      "n": [
+        "Père Noël"
+      ]
+    },
+    {
+      "t": "Tata CamCam explique les choses",
+      "d": "2026-11-24",
+      "n": [
+        "Camille Lorente Vous"
+      ]
+    }
+  ],
+  "derniere_activite": "2026-12-01",
+  "frequence_jours": 7
 }

@@ -23,11 +23,19 @@
     "musique"
   ],
   "addedAt": "2026-08-08",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "episodes_recents": [
     {
       "titre": "Les influences musicales d'un génie kaléidoscope (1/3)",
       "date": "2026-04-17",
+      "noms": [
+        "James Brown",
+        "Little Richard",
+        "Little Red Corvette",
+        "Purple Rain",
+        "Pop Life",
+        "Paisley Park"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/a368520f-7fa7-4802-8694-5cc6ef6ff82a.mp3?_=1776414225",
       "duree": 2186
     },
@@ -40,10 +48,34 @@
     {
       "titre": "\"Purple rain\", le tube qui va tout changer (3/3)",
       "date": "2026-04-17",
+      "noms": [
+        "Purple Rain"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/c70acb01-1d50-48f4-abd2-a1973f71e09f.mp3?_=1776414248",
       "duree": 1648
     }
   ],
   "derniere_activite": "2026-04-17",
-  "frequence_jours": 0
+  "frequence_jours": 0,
+  "passages": [
+    {
+      "t": "Les influences musicales d'un génie kaléidoscope (1/3)",
+      "d": "2026-04-17",
+      "n": [
+        "James Brown",
+        "Little Richard",
+        "Little Red Corvette",
+        "Purple Rain",
+        "Pop Life",
+        "Paisley Park"
+      ]
+    },
+    {
+      "t": "\"Purple rain\", le tube qui va tout changer (3/3)",
+      "d": "2026-04-17",
+      "n": [
+        "Purple Rain"
+      ]
+    }
+  ]
 }
