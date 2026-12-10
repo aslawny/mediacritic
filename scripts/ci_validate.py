@@ -574,6 +574,27 @@ for _m in _co:
     err(_m)
 if not _co:
     print("  ✓ consolidation : disposition, vignettes et bouton lune écrits dans les pages")
+# Consentement (10/12/2026) : Google Analytics ne se charge qu'apres « Accepter »
+# (assets/consentement.js). Aucune page ne doit recharger le chargeur en dur, et
+# toute page qui mesure (gtag) doit porter le bandeau. Voir charte.consentement().
+from charte import CONSENTEMENT_LIEN as _CSL  # noqa: E402
+_cs_dur, _cs_sans = [], []
+for _f in ROOT.rglob("*.html"):
+    if {".git", "node_modules", "scripts", "manifests"} & set(_f.relative_to(ROOT).parts):
+        continue
+    _t = _f.read_text(encoding="utf-8", errors="replace")
+    if "googletagmanager.com/gtag/js" in _t:
+        _cs_dur.append(_f.relative_to(ROOT).as_posix())
+    elif "gtag(" in _t and _CSL not in _t:
+        _cs_sans.append(_f.relative_to(ROOT).as_posix())
+if not (ROOT / "assets" / "consentement.js").exists():
+    err("consentement : assets/consentement.js absent")
+if _cs_dur:
+    err(f"consentement : {len(_cs_dur)} page(s) chargent Google Analytics sans consentement : {_cs_dur[:3]}")
+if _cs_sans:
+    err(f"consentement : {len(_cs_sans)} page(s) mesurent sans bandeau : {_cs_sans[:3]}")
+if not (_cs_dur or _cs_sans):
+    print("  ✓ consentement : Google Analytics chargé seulement après « Accepter » (bandeau sur toutes les pages mesurées)")
 # Rapport non bloquant : critique publiee mais pas encore traduite en anglais
 try:
     _en_pages = set(json.loads((ROOT / "i18n" / "en.json").read_text(encoding="utf-8")).get("pages", []))

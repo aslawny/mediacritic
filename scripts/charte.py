@@ -85,6 +85,34 @@ APP_BLOC = ('<!--mc-app--><link rel="manifest" href="/manifest.webmanifest" />'
             '<meta name="theme-color" content="#151515" media="(prefers-color-scheme: dark)" /><!--/mc-app-->')
 _RE_APP = re.compile(r"[ \t]*<!--mc-app-->.*?<!--/mc-app-->\n?"
                      r"|[ \t]*<link rel=\"apple-touch-icon\"[^>]*>\n?", re.S)
+# Consentement a la mesure d'audience (10/12/2026, decision de l'utilisateur).
+# Le chargeur de Google Analytics etait ecrit en dur dans chaque page et partait
+# sans rien demander, alors que les mentions legales promettent l'inverse. On
+# le RETIRE et on pose assets/consentement.js, qui ne le charge qu'apres
+# « Accepter ». Le petit script gtag('config') des pages reste : sans le
+# chargeur, il ne fait que remplir une file locale. ci_validate (§12) refuse
+# toute page qui recharge Analytics en dur.
+_RE_GA_CHARGEUR = re.compile(r'[ \t]*<script async src="https://www\.googletagmanager\.com/gtag/js\?id=[^"]*"></script>\r?\n?')
+CONSENTEMENT_LIEN = '<script defer src="/assets/consentement.js"></script>'
+_RE_CONSENTEMENT = re.compile(r"[ \t]*" + re.escape(CONSENTEMENT_LIEN) + r"\r?\n?")
+
+
+def consentement(html):
+    """Retire le chargeur de Google Analytics ; pose consentement.js avant
+    </head> sur toute page qui mesure son audience (gtag('config'...)).
+    Idempotent. Renvoie le html (inchange si la page ne mesure rien)."""
+    mesure = bool(_RE_GA_CHARGEUR.search(html)) or "gtag(" in html
+    html = _RE_GA_CHARGEUR.sub("", html)
+    html = _RE_CONSENTEMENT.sub("", html)
+    if mesure and html.count("</head>") == 1:
+        # Avant le bloc de la charte (mc-img … mc.css) : mc.css doit rester
+        # la derniere chose du <head> (ci_validate §9). Dans appliquer(), ce
+        # bloc est retire puis repose APRES cet appel : on tombe sur </head>.
+        ancre = "<!--mc-img-->" if html.count("<!--mc-img-->") == 1 else "</head>"
+        html = html.replace(ancre, CONSENTEMENT_LIEN + "\n" + ancre, 1)
+    return html
+
+
 _RE_CONSOLE = re.compile(r"[ \t]*<script>/\*mc-apparence\*/.*?</script>\n?"
                          r"|[ \t]*" + re.escape(CONSOLE_LIEN) + r"\n?", re.S)
 
@@ -472,6 +500,7 @@ def appliquer(html, actif=None, palette=None):
     html = _RE_IMG.sub("", html)
     if html.count("</head>") != 1:
         return orig, None
+    html = consentement(html)
     html = html.replace("</head>", IMG_BLOC + "\n" + APP_BLOC + "\n" + CONSOLE_BLOC + "\n" + CSS_LIEN + "\n</head>", 1)
     # Palette b : pages episodes et fiches, ou muted/muted2 ont le sens inverse.
     html = re.sub(r'(<html\b[^>]*?)\s+data-mc-pal="[^"]*"', r"\1", html, count=1)
