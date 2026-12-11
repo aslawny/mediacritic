@@ -30,14 +30,46 @@
   "updatedAt": "2026-05-16",
   "episodes_recents": [
     {
+      "titre": "The Twins Disrupting Broadcasting with AI",
+      "date": "2026-12-10",
+      "noms": [
+        "Phil Petitpont",
+        "Moments Lab",
+        "Amazon Ads"
+      ],
+      "audio": "https://audio.podigee-cdn.net/2675505-m-94ca0d63ccf5caad5c13280d18c763dd.mp3?source=feed",
+      "duree": 1857
+    },
+    {
+      "titre": "The Race to Reinvent Video with AI",
+      "date": "2026-12-03",
+      "noms": [
+        "Olivier Reynaud",
+        "Before Aive"
+      ],
+      "audio": "https://audio.podigee-cdn.net/2667656-m-e04e5dc8f9f372e799f2276ebf656c19.mp3?source=feed",
+      "duree": 2038
+    },
+    {
       "titre": "The Man Behind The World's Largest AV Show",
       "date": "2026-11-19",
+      "noms": [
+        "Mike Blackman",
+        "Managing Director",
+        "Integrated Systems Events",
+        "Integrated Systems Europe",
+        "Innovation Park"
+      ],
       "audio": "https://audio.podigee-cdn.net/2655104-m-6f2b95f24663506c96ccdc1ecc33f4ac.mp3?source=feed",
       "duree": 1751
     },
     {
       "titre": "Meet the Canva of AI Content",
       "date": "2026-11-12",
+      "noms": [
+        "Steven Bartlett",
+        "Fraser Bell"
+      ],
       "audio": "https://audio.podigee-cdn.net/2649399-m-d37a2eb287e97f23efdfd0560102f921.mp3?source=feed",
       "duree": 1734
     },
@@ -46,20 +78,493 @@
       "date": "2026-11-05",
       "audio": "https://audio.podigee-cdn.net/2642956-m-a78596d280ae72476f5a2e141221a527.mp3?source=feed",
       "duree": 1687
-    },
-    {
-      "titre": "Why Europe is Ahead on Impact",
-      "date": "2026-10-29",
-      "audio": "https://audio.podigee-cdn.net/2636612-m-810e23f068da57ca3147979dca2db84d.mp3?source=feed",
-      "duree": 2456
-    },
-    {
-      "titre": "How European BioTech is Changing Cancer Care",
-      "date": "2026-10-22",
-      "audio": "https://audio.podigee-cdn.net/2626257-m-53e4ada202d428a5047aecdd85a3b3bb.mp3?source=feed",
-      "duree": 2122
     }
   ],
-  "derniere_activite": "2026-11-19",
-  "frequence_jours": 6
+  "derniere_activite": "2026-12-10",
+  "frequence_jours": 7,
+  "passages": [
+    {
+      "t": "The Twins Disrupting Broadcasting with AI",
+      "d": "2026-12-10",
+      "n": [
+        "Twins Disrupting Broadcasting",
+        "Phil Petitpont",
+        "Moments Lab",
+        "Amazon Ads"
+      ]
+    },
+    {
+      "t": "The Race to Reinvent Video with AI",
+      "d": "2026-12-03",
+      "n": [
+        "Reinvent Video",
+        "Olivier Reynaud",
+        "Before Aive"
+      ]
+    },
+    {
+      "t": "The Man Behind The World's Largest AV Show",
+      "d": "2026-11-19",
+      "n": [
+        "Man Behind The",
+        "World's Largest",
+        "Mike Blackman",
+        "Managing Director",
+        "Integrated Systems Events"
+      ]
+    },
+    {
+      "t": "Meet the Canva of AI Content",
+      "d": "2026-11-12",
+      "n": [
+        "Steven Bartlett",
+        "Fraser Bell"
+      ]
+    },
+    {
+      "t": "Inside Europe's Bet on Drones",
+      "d": "2026-11-05",
+      "n": [
+        "Inside Europe's Bet"
+      ]
+    },
+    {
+      "t": "Why Europe is Ahead on Impact",
+      "d": "2026-10-29",
+      "n": [
+        "Jack Mardack",
+        "Chief Impact Officer",
+        "Impact Unleashed",
+        "Building Businesses That Scale",
+        "Positive Change"
+      ]
+    },
+    {
+      "t": "How European BioTech is Changing Cancer Care",
+      "d": "2026-10-22",
+      "n": [
+        "Changing Cancer Care",
+        "Muriel Bardor",
+        "Alga Biologics",
+        "Inna Menkova",
+        "Emily Fang"
+      ]
+    },
+    {
+      "t": "The Glasses Helping the Blind See",
+      "d": "2026-10-15",
+      "n": [
+        "Glasses Helping",
+        "Blind See",
+        "Cornel Amariei",
+        "Continental Automotive Systems"
+      ]
+    },
+    {
+      "t": "Where Podcasting Meets Venture Capital",
+      "d": "2026-10-08",
+      "n": [
+        "Where Podcasting Meets Venture",
+        "Paul Bonnet",
+        "General Partner",
+        "Harry Stebbings",
+        "America Merrill Lynch"
+      ]
+    },
+    {
+      "t": "Building a Defence Against Drones",
+      "d": "2026-10-06",
+      "n": [
+        "Defence Against Drones",
+        "Singapore Defence Tech Hackathon",
+        "Singapore Armed Forces",
+        "Vaikesh Manimaran"
+      ]
+    },
+    {
+      "t": "Controlling Robots with Your Brain",
+      "d": "2026-10-06",
+      "n": [
+        "Controlling Robots",
+        "Singapore Defence Tech Hackathon",
+        "Singapore Armed Forces",
+        "Wayne Lin"
+      ]
+    },
+    {
+      "t": "Inside the New DefenceTech Race",
+      "d": "2026-10-01",
+      "n": [
+        "Gary Ang",
+        "Defence Innovation",
+        "Defence Technology",
+        "For European"
+      ]
+    },
+    {
+      "t": "What Europe Can Learn from Asia",
+      "d": "2026-10-01",
+      "n": [
+        "Europe Can Learn",
+        "Professor Helmut Schönenberger",
+        "Technical University",
+        "Prof Schönenberger"
+      ]
+    },
+    {
+      "t": "Turning Research Into Billion-Dollar Startups",
+      "d": "2026-10-01",
+      "n": [
+        "Turning Research Into Billion-Dollar",
+        "Professor Benjamin Tee",
+        "Vice President",
+        "Ecosystem Building"
+      ]
+    },
+    {
+      "t": "From Google Glass to Dementia Care",
+      "d": "2026-10-01",
+      "n": [
+        "From Google Glass",
+        "Dementia Care",
+        "Babak Parviz",
+        "Google Glass"
+      ]
+    },
+    {
+      "t": "How to Win the Global AI Race",
+      "d": "2026-10-01",
+      "n": [
+        "Orna Berry",
+        "Technical Director",
+        "Google Cloud",
+        "Chief Scientist",
+        "Israel's Ministry"
+      ]
+    },
+    {
+      "t": "Can Singapore Build Global Tech Giants?",
+      "d": "2026-10-01",
+      "n": [
+        "Can Singapore Build Global",
+        "Tech Giants",
+        "Tan Sian Wee",
+        "Senior Vice President",
+        "National University"
+      ]
+    },
+    {
+      "t": "Why Ukraine is Europe's DefenceTech Lab",
+      "d": "2026-09-23",
+      "n": [
+        "Andreas Flodström",
+        "Norda Dynamics",
+        "Sine Engineering"
+      ]
+    },
+    {
+      "t": "The Shopify of Venture Capital",
+      "d": "2026-09-17",
+      "n": [
+        "Venture Capital",
+        "Patrick Ryan"
+      ]
+    },
+    {
+      "t": "How Europe is Helping Startups Succeed",
+      "d": "2026-09-09",
+      "n": [
+        "Helping Startups Succeed",
+        "Momchil Sabev",
+        "European Innovation Council",
+        "Executive Agency"
+      ]
+    },
+    {
+      "t": "Meet the World's Tallest Autonomous Robots",
+      "d": "2026-09-03",
+      "n": [
+        "World's Tallest Autonomous Robots",
+        "Oana Jinga",
+        "Chief Commercial",
+        "Product Officer"
+      ]
+    },
+    {
+      "t": "Can Bacteria Solve Fashion's Pollution Problem?",
+      "d": "2026-08-27",
+      "n": [
+        "Can Bacteria Solve Fashion's",
+        "Pollution Problem",
+        "Karin Fleck",
+        "Vienna Textile Lab"
+      ]
+    },
+    {
+      "t": "She Turned Plastic Waste Into Opportunity",
+      "d": "2026-08-20",
+      "n": [
+        "She Turned Plastic Waste",
+        "Into Opportunity",
+        "Angela Ivanova",
+        "Compostable Films"
+      ]
+    },
+    {
+      "t": "Enabling People. Not Replacing Them",
+      "d": "2026-08-13",
+      "n": [
+        "Enabling People",
+        "Not Replacing Them",
+        "Nikita Miller",
+        "Chief Product Officer"
+      ]
+    },
+    {
+      "t": "Spider Silk in BioTech",
+      "d": "2026-08-06",
+      "n": [
+        "Spider Silk",
+        "Jekaterina Romanova"
+      ]
+    },
+    {
+      "t": "How Europe can Win in Tech",
+      "d": "2026-07-29",
+      "n": [
+        "Tom Wehmeier",
+        "European Tech",
+        "For Tom",
+        "Atomico’s State"
+      ]
+    },
+    {
+      "t": "The Future of European Payments",
+      "d": "2026-07-23",
+      "n": [
+        "European Payments",
+        "Lena Hackelöer",
+        "Brite Payments",
+        "European Union"
+      ]
+    },
+    {
+      "t": "The Fund Selling Climate to Skeptics",
+      "d": "2026-07-16",
+      "n": [
+        "Fund Selling Climate",
+        "Tim Schumacher",
+        "General Partner",
+        "World Fund"
+      ]
+    },
+    {
+      "t": "Is the Office Era Over?",
+      "d": "2026-07-09",
+      "n": [
+        "Office Era Over"
+      ]
+    },
+    {
+      "t": "From Dining Table to $700M Exit",
+      "d": "2026-07-02",
+      "n": [
+        "From Dining Table",
+        "Jos White",
+        "Notion Capital"
+      ]
+    },
+    {
+      "t": "From Getting Scammed to Building a Unicorn",
+      "d": "2026-06-25",
+      "n": [
+        "From Getting Scammed",
+        "Tarek Müller"
+      ]
+    },
+    {
+      "t": "The Startup Turning Swamps Into Fashion Gold",
+      "d": "2026-06-18",
+      "n": [
+        "Startup Turning Swamps",
+        "Into Fashion Gold",
+        "Julian Ellis-Brown",
+        "Sheep Inc"
+      ]
+    },
+    {
+      "t": "The Airship Startup NATO is Backing",
+      "d": "2026-06-11",
+      "n": [
+        "Airship Startup",
+        "Janne Hietala"
+      ]
+    },
+    {
+      "t": "The Christmas Trip that Built BlaBlaCar",
+      "d": "2026-06-04",
+      "n": [
+        "Christmas Trip",
+        "Frédéric Mazzella"
+      ]
+    },
+    {
+      "t": "The Startup Freezing Humans For Tomorrow",
+      "d": "2026-05-28",
+      "n": [
+        "Startup Freezing Humans",
+        "For Tomorrow",
+        "Dr Emil Kendziorra",
+        "Dr Kendziorra"
+      ]
+    },
+    {
+      "t": "From MI6 to Startups",
+      "d": "2026-05-20",
+      "n": [
+        "Tyler Edwards"
+      ]
+    },
+    {
+      "t": "From 0 to $100M ARR",
+      "d": "2026-05-14",
+      "n": [
+        "Pieterjan Bouten",
+        "Managing Partner",
+        "Entourage Studio",
+        "Entourage Capital",
+        "Vlerick Entrepreneurship Academy"
+      ]
+    },
+    {
+      "t": "From Skype to Delivery Robots",
+      "d": "2026-04-23",
+      "n": [
+        "From Skype",
+        "Delivery Robots",
+        "Ahti Heinla",
+        "Starship Technologies"
+      ]
+    },
+    {
+      "t": "The Travel Startup that Beat Covid",
+      "d": "2026-04-16",
+      "n": [
+        "Travel Startup",
+        "Beat Covid",
+        "Patrick Andrae",
+        "Frankfurt Stock Exchange"
+      ]
+    },
+    {
+      "t": "How Factorial Became Barcelona's HRTech Unicorn",
+      "d": "2026-04-09",
+      "n": [
+        "Factorial Became Barcelona's",
+        "Jordi Romero",
+        "Key Points"
+      ]
+    },
+    {
+      "t": "Why Female Founders Are Still Overlooked",
+      "d": "2026-04-02",
+      "n": [
+        "Female Founders Are",
+        "Still Overlooked",
+        "Rupa Popat"
+      ]
+    },
+    {
+      "t": "Europe's Journey to Tech Autonomy",
+      "d": "2026-03-26",
+      "n": [
+        "Europe's Journey",
+        "Tech Autonomy",
+        "Jan Oberhauser",
+        "Key Points"
+      ]
+    },
+    {
+      "t": "Inside the Tech Hacking Brain Health",
+      "d": "2026-03-19",
+      "n": [
+        "Tech Hacking Brain Health",
+        "Ana Maiques",
+        "Key Points"
+      ]
+    },
+    {
+      "t": "Meet the startup turning e-waste into Millions",
+      "d": "2026-03-12",
+      "n": [
+        "Philipp Heltewig",
+        "Kilian Kaminski"
+      ]
+    },
+    {
+      "t": "AI and the Moral Question of our Time",
+      "d": "2026-03-05",
+      "n": [
+        "Moral Question",
+        "Philipp Heltewig",
+        "General Manager",
+        "Sascha Poggemann",
+        "Benjamin Mayr"
+      ]
+    },
+    {
+      "t": "How He Built a €1.1B Giant",
+      "d": "2026-02-26",
+      "n": [
+        "He Built",
+        "Enrico Giacomelli",
+        "Digital Transaction Management",
+        "Qualified Trust Service Provider",
+        "Latin America"
+      ]
+    },
+    {
+      "t": "Tackling Europe's Skills Crisis",
+      "d": "2026-02-19",
+      "n": [
+        "Tackling Europe's Skills Crisis",
+        "Davide Dattoli",
+        "Executive Chairman",
+        "Talent Garden",
+        "Venture Founder"
+      ]
+    },
+    {
+      "t": "The Unicorn Formula Behind 1,800 Startups",
+      "d": "2026-02-12",
+      "n": [
+        "Unicorn Formula Behind",
+        "Fridtjof Berge",
+        "Chief Business Officer",
+        "Harvard Business School",
+        "Silicon Valley"
+      ]
+    },
+    {
+      "t": "Food Waste is Worse Than You Think - Interview with Olio CEO & co-founder Tessa Clarke",
+      "d": "2026-02-05",
+      "n": [
+        "Food Waste",
+        "Worse Than You Think",
+        "Tessa Clarke",
+        "Compass Group",
+        "Key Points"
+      ]
+    },
+    {
+      "t": "Can Europe Scale with Values? - Interview with Personio co-founder & CEO Hanno Renner",
+      "d": "2026-01-29",
+      "n": [
+        "Can Europe Scale",
+        "Hanno Renner",
+        "Personio Foundation",
+        "Key Points"
+      ]
+    }
+  ]
 }

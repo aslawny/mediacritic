@@ -30,6 +30,9 @@
     {
       "titre": "The Weekly Summary - Podcast Edition with tvlachak",
       "date": "2022-01-02",
+      "noms": [
+        "Weekly Summary"
+      ],
       "audio": "https://anchor.fm/s/4eb77c14/podcast/play/45604969/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2022-0-2%2F240426269-44100-2-02415d50e4a07.mp3",
       "duree": 3642
     },
@@ -42,10 +45,31 @@
     {
       "titre": "Everything you wanted to know about Bitcoin but were afraid to ask",
       "date": "2021-06-14",
+      "noms": [
+        "Master Cool Cat",
+        "Blake Griffin"
+      ],
       "audio": "https://anchor.fm/s/4eb77c14/podcast/play/35438735/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2021-5-14%2F196688831-44100-2-83a7cdf899a85.mp3",
       "duree": 3688
     }
   ],
   "derniere_activite": "2022-01-02",
-  "frequence_jours": 161
+  "frequence_jours": 161,
+  "passages": [
+    {
+      "t": "The Weekly Summary - Podcast Edition with tvlachak",
+      "d": "2022-01-02",
+      "n": [
+        "Weekly Summary"
+      ]
+    },
+    {
+      "t": "Everything you wanted to know about Bitcoin but were afraid to ask",
+      "d": "2021-06-14",
+      "n": [
+        "Master Cool Cat",
+        "Blake Griffin"
+      ]
+    }
+  ]
 }

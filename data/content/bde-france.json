@@ -27,8 +27,21 @@
   "updatedAt": "2026-12-10",
   "episodes_recents": [
     {
+      "titre": "1 décembre 2026",
+      "date": "2026-12-01",
+      "video": "_zrf_wcdMBQ"
+    },
+    {
+      "titre": "1 décembre 2026",
+      "date": "2026-12-01",
+      "video": "t1HJHkQgOZg"
+    },
+    {
       "titre": "D600 + MC320 | Perforation et reliure métallique professionnelles 2:1 et 3:1 | BDE France",
       "date": "2026-11-19",
+      "noms": [
+        "France Description"
+      ],
       "video": "fyi6O3J6_gM"
     },
     {
@@ -40,21 +53,21 @@
       "titre": "2 décembre 2025",
       "date": "2025-12-02",
       "video": "OT4190Kv81A"
-    },
-    {
-      "titre": "3 octobre 2025",
-      "date": "2025-10-03",
-      "video": "FloREd3aAxc"
-    },
-    {
-      "titre": "Machine à œillets semi-automatique T4",
-      "date": "2025-09-15",
-      "video": "59o-fNOgoLA"
     }
   ],
-  "derniere_activite": "2026-11-19",
+  "derniere_activite": "2026-12-01",
   "frequence_jours": 42,
   "videos": [
+    {
+      "titre": "1 décembre 2026",
+      "date": "2026-12-01",
+      "video": "_zrf_wcdMBQ"
+    },
+    {
+      "titre": "1 décembre 2026",
+      "date": "2026-12-01",
+      "video": "t1HJHkQgOZg"
+    },
     {
       "titre": "D600 + MC320 | Perforation et reliure métallique professionnelles 2:1 et 3:1 | BDE France",
       "date": "2026-11-19",
@@ -119,16 +132,22 @@
       "titre": "332b raineuse à succion",
       "date": "2024-12-22",
       "video": "IFYidDs1Dt8"
+    }
+  ],
+  "passages": [
+    {
+      "t": "D600 + MC320 | Perforation et reliure métallique professionnelles 2:1 et 3:1 | BDE France",
+      "d": "2026-11-19",
+      "n": [
+        "France Description"
+      ]
     },
     {
-      "titre": "Raineuse automatique 332B ausjetech",
-      "date": "2024-12-19",
-      "video": "iEZW2IGDFQM"
-    },
-    {
-      "titre": "Auto creaser manuel 328 https://bdefrance.com/raineuse-semi-automatique-automatique/",
-      "date": "2024-06-11",
-      "video": "VbLv6nGA5oA"
+      "t": "https://www.bdefrance.com",
+      "d": "2025-04-04",
+      "n": [
+        "Corner Rounder"
+      ]
     }
   ]
 }

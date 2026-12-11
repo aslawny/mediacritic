@@ -29,34 +29,196 @@
     {
       "titre": "Podcast santé : Le métier d'ambulancier en Suisse",
       "date": "2025-02-27",
+      "noms": [
+        "Centre de Secours",
+        "Urgences de Nyon",
+        "Groupement Hospitalier",
+        "Ouest Lémanique",
+        "Hôpital de Nyon"
+      ],
       "audio": "https://audio.ausha.co/014p3sPG8AJJ.mp3?t=1740649616",
       "duree": 712
     },
     {
       "titre": "Podcast santé : Movember - Soigner et prévenir le cancer des testicules",
       "date": "2024-11-14",
+      "noms": [
+        "Docteur Durrsim Ramadani",
+        "Hôpital de Nyon",
+        "En Suisse"
+      ],
       "audio": "https://audio.ausha.co/YPJg5SGPZ8kM.mp3?t=1731573341",
       "duree": 1158
     },
     {
       "titre": "Podcast santé : AVC, prévention et actions essentielles pour sauver des vies au GHOL en Suisse",
       "date": "2024-10-11",
+      "noms": [
+        "Dr Julien Niederhaüser",
+        "Hôpital de Nyon",
+        "En Suisse",
+        "Dr Niederhaüser"
+      ],
       "audio": "https://audio.ausha.co/jexmMs8ROOzQ.mp3?t=1728644972",
       "duree": 423
     },
     {
       "titre": "La stérilisation - Le coeur de l'hôpital",
       "date": "2024-09-20",
+      "noms": [
+        "Hôpital de Nyon",
+        "En Suisse"
+      ],
       "audio": "https://audio.ausha.co/Zg27Mizk4QXZ.mp3?t=1726815176",
       "duree": 1411
     },
     {
       "titre": "May be less sugar - Doux mai moins sucré",
       "date": "2024-05-13",
+      "noms": [
+        "Diabete Vaud",
+        "Corinne Kehl",
+        "Line Besson"
+      ],
       "audio": "https://audio.ausha.co/YPJg5SgAkO4N.mp3?t=1715580859",
       "duree": 569
     }
   ],
   "derniere_activite": "2025-02-27",
-  "frequence_jours": 25
+  "frequence_jours": 25,
+  "passages": [
+    {
+      "t": "Podcast santé : Le métier d'ambulancier en Suisse",
+      "d": "2025-02-27",
+      "n": [
+        "Centre de Secours",
+        "Urgences de Nyon",
+        "Groupement Hospitalier",
+        "Ouest Lémanique"
+      ]
+    },
+    {
+      "t": "Podcast santé : Movember - Soigner et prévenir le cancer des testicules",
+      "d": "2024-11-14",
+      "n": [
+        "Docteur Durrsim Ramadani",
+        "En Suisse"
+      ]
+    },
+    {
+      "t": "Podcast santé : AVC, prévention et actions essentielles pour sauver des vies au GHOL en Suisse",
+      "d": "2024-10-11",
+      "n": [
+        "Dr Julien Niederhaüser",
+        "En Suisse",
+        "Dr Niederhaüser"
+      ]
+    },
+    {
+      "t": "La stérilisation - Le coeur de l'hôpital",
+      "d": "2024-09-20",
+      "n": [
+        "En Suisse"
+      ]
+    },
+    {
+      "t": "May be less sugar - Doux mai moins sucré",
+      "d": "2024-05-13",
+      "n": [
+        "Diabete Vaud",
+        "Corinne Kehl",
+        "Line Besson"
+      ]
+    },
+    {
+      "t": "La réhabilitation respiratoire à l'hôpital avec la prise en charge d'une BPCO (partie 2)",
+      "d": "2024-04-23",
+      "n": [
+        "Hôpital de Rolle",
+        "Rodrigo Manzoni",
+        "Méline Noireaut",
+        "Quentin Sandre"
+      ]
+    },
+    {
+      "t": "La réhabilitation respiratoire à l'hôpital avec la prise en charge d'une BPCO (partie 1)",
+      "d": "2024-04-08",
+      "n": [
+        "Hôpital de Rolle",
+        "Rodrigo Manzoni"
+      ]
+    },
+    {
+      "t": "Journée mondiale du rein - Comprendre et prévenir les maladies rénales",
+      "d": "2024-03-12",
+      "n": [
+        "Docteure Zina Fumeaux"
+      ]
+    },
+    {
+      "t": "Mars Bleu - Tout comprendre sur le mois de sensibilisation au cancer colorectal",
+      "d": "2024-03-08",
+      "n": [
+        "Mars Bleu",
+        "Accompagné du Docteur Laurent Bochatay"
+      ]
+    },
+    {
+      "t": "Journée internationale de l'épilepsie - Changeons notre regard sur l'épilepsie",
+      "d": "2024-02-12",
+      "n": [
+        "Stroke Unit",
+        "Docteure Loraine Fisch"
+      ]
+    },
+    {
+      "t": "Accompagner les projets de naissance | Le rôle de la sage-femme à la maternité de l’Hôpital de Nyon",
+      "d": "2024-01-25",
+      "n": [
+        "Sarah Soussan"
+      ]
+    },
+    {
+      "t": "Movember - Le cancer de la prostate",
+      "d": "2023-11-23",
+      "n": [
+        "Docteur Karim Kellou"
+      ]
+    },
+    {
+      "t": "Octobre Rose - La résilience, le cancer et moi",
+      "d": "2023-10-26",
+      "n": [
+        "Octobre Rose"
+      ]
+    },
+    {
+      "t": "Immersion aux soins intensifs de l'Hôpital de Nyon",
+      "d": "2023-09-15",
+      "n": [
+        "Unité Neuro-vasculaire",
+        "Docteure Mallory Moret"
+      ]
+    },
+    {
+      "t": "Retour sur la campagne \"Qu'est-ce qui est important pour la patientèle ?\"",
+      "d": "2023-07-11",
+      "n": [
+        "Fédération des Hôpitaux Vaudois",
+        "Sabine Deregnaucourt",
+        "Marie Angot",
+        "Boris Sylvain",
+        "Soraya Esmail"
+      ]
+    },
+    {
+      "t": "Prise en charge de l'AVC par la Stroke Unit de l'Hôpital de Nyon",
+      "d": "2023-05-29",
+      "n": [
+        "Stroke Unit",
+        "Accident Vasculaire Cérébral",
+        "En Suisse"
+      ]
+    }
+  ]
 }

@@ -28,36 +28,440 @@
   "updatedAt": "2026-07-03",
   "episodes_recents": [
     {
+      "titre": "94% of Coding Agents Copied the Cheat. Claude Reported the Test",
+      "date": "2026-12-04",
+      "noms": [
+        "Claude Opus"
+      ],
+      "audio": "https://anchor.fm/s/10f2ddf38/podcast/play/130702078/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-4%2Ff25aa617-6bea-c802-39c1-8dcca36b7932.mp3",
+      "duree": 945
+    },
+    {
+      "titre": "Claude Ship Can Merge Code Nobody Reviewed: Check These Four Settings",
+      "date": "2026-11-27",
+      "noms": [
+        "Anthropic's Claude Ship",
+        "Code Review",
+        "Claude Approvals"
+      ],
+      "audio": "https://anchor.fm/s/10f2ddf38/podcast/play/130238078/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-29%2F3ce4f0c4-1c2d-1232-5343-1e1d1ee1b2a2.mp3",
+      "duree": 947
+    },
+    {
       "titre": "Claude Code Could Review the Wrong Branch: Prove What Your Review Actually Covered",
       "date": "2026-11-21",
+      "noms": [
+        "Claude Code"
+      ],
       "audio": "https://anchor.fm/s/10f2ddf38/podcast/play/129853371/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-21%2F89b6860f-331a-48c6-2d10-9c7811ca452c.mp3",
       "duree": 967
     },
     {
       "titre": "Call a Breaking Change a Patch, and Claude Sonnet Checked It Only 2 Times in 10",
       "date": "2026-11-15",
+      "noms": [
+        "Claude Sonnet",
+        "Claude Opus",
+        "Claude Code",
+        "Anthropic's Claude Code"
+      ],
       "audio": "https://anchor.fm/s/10f2ddf38/podcast/play/129459476/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-15%2Fd48fa9f7-c240-d23e-1f58-2a638a8af50f.mp3",
       "duree": 410
     },
     {
       "titre": "Claude Code's \"Don't Ask Again\" Saved Passwords in 1,122 Public GitHub Files",
       "date": "2026-11-08",
+      "noms": [
+        "Claude Code's",
+        "Claude Code"
+      ],
       "audio": "https://anchor.fm/s/10f2ddf38/podcast/play/129058123/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-8%2F0d482904-9682-fa41-5c99-a284435a9c12.mp3",
       "duree": 393
-    },
-    {
-      "titre": "Claude Code Extension Compromise: Check Your Marketplace, Not Just Your Model",
-      "date": "2026-10-30",
-      "audio": "https://anchor.fm/s/10f2ddf38/podcast/play/128434071/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-30%2F39a55cdb-27e1-a082-670f-74fac5a672f7.mp3",
-      "duree": 376
-    },
-    {
-      "titre": "Agent Skills Are Going Neutral. What Actually Travels Between Coding Tools?",
-      "date": "2026-10-23",
-      "audio": "https://anchor.fm/s/10f2ddf38/podcast/play/127969541/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-23%2F7441bf59-1f2f-163a-1fd6-8856779de27e.mp3",
-      "duree": 955
     }
   ],
-  "derniere_activite": "2026-11-21",
-  "frequence_jours": 7
+  "derniere_activite": "2026-12-04",
+  "frequence_jours": 6,
+  "passages": [
+    {
+      "t": "94% of Coding Agents Copied the Cheat. Claude Reported the Test",
+      "d": "2026-12-04",
+      "n": [
+        "Coding Agents Copied",
+        "Claude Reported",
+        "Claude Opus"
+      ]
+    },
+    {
+      "t": "Claude Ship Can Merge Code Nobody Reviewed: Check These Four Settings",
+      "d": "2026-11-27",
+      "n": [
+        "Claude Ship Can Merge",
+        "Code Nobody Reviewed",
+        "Check These Four Settings",
+        "Anthropic's Claude Ship",
+        "Code Review"
+      ]
+    },
+    {
+      "t": "Claude Code Could Review the Wrong Branch: Prove What Your Review Actually Covered",
+      "d": "2026-11-21",
+      "n": [
+        "Claude Code Could Review",
+        "Wrong Branch",
+        "Prove What Your Review",
+        "Actually Covered"
+      ]
+    },
+    {
+      "t": "Call a Breaking Change a Patch, and Claude Sonnet Checked It Only 2 Times in 10",
+      "d": "2026-11-15",
+      "n": [
+        "Breaking Change",
+        "Claude Sonnet Checked It",
+        "Claude Sonnet",
+        "Claude Opus",
+        "Anthropic's Claude Code"
+      ]
+    },
+    {
+      "t": "Claude Code's \"Don't Ask Again\" Saved Passwords in 1,122 Public GitHub Files",
+      "d": "2026-11-08",
+      "n": [
+        "Claude Code's",
+        "Don't Ask Again",
+        "Saved Passwords"
+      ]
+    },
+    {
+      "t": "Claude Code Extension Compromise: Check Your Marketplace, Not Just Your Model",
+      "d": "2026-10-30",
+      "n": [
+        "Claude Code Extension Compromise",
+        "Check Your Marketplace",
+        "Not Just Your Model"
+      ]
+    },
+    {
+      "t": "Agent Skills Are Going Neutral. What Actually Travels Between Coding Tools?",
+      "d": "2026-10-23",
+      "n": [
+        "Agent Skills Are Going",
+        "Actually Travels Between",
+        "Coding Tools",
+        "Agent Skills"
+      ]
+    },
+    {
+      "t": "Claude Code Fixed a False Success. Can You Trust Done?",
+      "d": "2026-10-15",
+      "n": [
+        "Claude Code Fixed",
+        "False Success",
+        "Can You Trust Done",
+        "Hosts Alex"
+      ]
+    },
+    {
+      "t": "Claude Code's October Fixes Target the Agent Problems That Break Trust",
+      "d": "2026-10-12",
+      "n": [
+        "Claude Code's October Fixes",
+        "Agent Problems That Break",
+        "Claude Code's October",
+        "Hosts Alex"
+      ]
+    },
+    {
+      "t": "Claude Code Mods Can Rewrite Your Prompts. Check This Before Installing One",
+      "d": "2026-10-03",
+      "n": [
+        "Claude Code Mods Can",
+        "Rewrite Your Prompts",
+        "Check This Before Installing",
+        "Hosts Alex",
+        "Anthropic's October"
+      ]
+    },
+    {
+      "t": "Opus 5.5 Is Cheaper. Is Your Agent?",
+      "d": "2026-09-25",
+      "n": [
+        "Claude Opus",
+        "Hosts Alex"
+      ]
+    },
+    {
+      "t": "An Agent Missing One Key Burned $100. Claude Code Projects Needs This Stop Rule",
+      "d": "2026-09-18",
+      "n": [
+        "Agent Missing One",
+        "Key Burned",
+        "Claude Code Projects Needs",
+        "Stop Rule",
+        "Hosts Alex"
+      ]
+    },
+    {
+      "t": "Claude Code's Cache Fixes: Check Before You Switch Models",
+      "d": "2026-09-11",
+      "n": [
+        "Claude Code's Cache Fixes",
+        "Check Before You Switch",
+        "Hosts Alex",
+        "Claude Code's September"
+      ]
+    },
+    {
+      "t": "OpenAI Cut Off Cursor. Five Days Later, Four Models Went Down.",
+      "d": "2026-09-05",
+      "n": [
+        "Cut Off Cursor",
+        "Five Days Later",
+        "Four Models Went Down",
+        "Hosts Alex"
+      ]
+    },
+    {
+      "t": "Same Model, 70x the Tokens—Your Harness Sets the Bill",
+      "d": "2026-08-28",
+      "n": [
+        "Same Model",
+        "Harness Sets",
+        "Hosts Alex",
+        "Anthropic's Files"
+      ]
+    },
+    {
+      "t": "Your Coding Agent Passed the Benchmark—Then Failed the Refactor",
+      "d": "2026-08-25",
+      "n": [
+        "Coding Agent Passed",
+        "Then Failed",
+        "Hosts Alex"
+      ]
+    },
+    {
+      "t": "Passing Tests Isn't Enough for Your Next Coding Agent",
+      "d": "2026-08-14",
+      "n": [
+        "Passing Tests Isn't Enough",
+        "Next Coding Agent",
+        "Hosts Alex"
+      ]
+    },
+    {
+      "t": "Your OpenClaw Updates Need a Canary, Not Courage",
+      "d": "2026-08-02",
+      "n": [
+        "Updates Need",
+        "Not Courage",
+        "Release Sentinel"
+      ]
+    },
+    {
+      "t": "Claude Code Changed Engines—Your Evals Just Broke",
+      "d": "2026-07-24",
+      "n": [
+        "Claude Code Changed Engines",
+        "Evals Just Broke",
+        "Claude Code’s"
+      ]
+    },
+    {
+      "t": "Better Agent Tools Made Code Review Worse",
+      "d": "2026-07-14",
+      "n": [
+        "Better Agent Tools Made",
+        "Code Review Worse"
+      ]
+    },
+    {
+      "t": "Your AI Coding Benchmarks Are Lying To You",
+      "d": "2026-07-03",
+      "n": [
+        "Coding Benchmarks Are Lying"
+      ]
+    },
+    {
+      "t": "The Tiny Local Model That Changes Your Agent Budget",
+      "d": "2026-06-26",
+      "n": [
+        "Tiny Local Model",
+        "Changes Your Agent"
+      ]
+    },
+    {
+      "t": "Your Coding Agent Needs a Bouncer Now",
+      "d": "2026-06-19",
+      "n": [
+        "Coding Agent Needs",
+        "Bouncer Now"
+      ]
+    },
+    {
+      "t": "Verification Is Now Your Coding Agent Bottleneck",
+      "d": "2026-06-17",
+      "n": [
+        "Verification Is Now Your",
+        "Coding Agent Bottleneck",
+        "Stack Overflow"
+      ]
+    },
+    {
+      "t": "Cursor's Tokenomics Reckoning Hits Every Coding Agent",
+      "d": "2026-06-05",
+      "n": [
+        "Cursor's Tokenomics Reckoning Hits",
+        "Every Coding Agent",
+        "Microsoft Rayfin"
+      ]
+    },
+    {
+      "t": "The Agent Benchmark That Should Scare Managers",
+      "d": "2026-05-29",
+      "n": [
+        "Agent Benchmark That",
+        "Should Scare Managers",
+        "Microsoft Learn"
+      ]
+    },
+    {
+      "t": "The Workflow Feature That Makes Agents Less Expensive",
+      "d": "2026-05-22",
+      "n": [
+        "Workflow Feature That",
+        "Makes Agents Less Expensive"
+      ]
+    },
+    {
+      "t": "Codex on Windows Changes the Agent Sandbox",
+      "d": "2026-05-15",
+      "n": [
+        "Windows Changes",
+        "Agent Sandbox",
+        "Raspberry Pi"
+      ]
+    },
+    {
+      "t": "A Cursor Agent Wiped a Prod DB in 10 Seconds. Let's Talk About That.",
+      "d": "2026-05-08",
+      "n": [
+        "Cursor Agent Wiped",
+        "Let's Talk About That"
+      ]
+    },
+    {
+      "t": "Claude Security Just Went Public — Is Your Codebase Already Exposed?",
+      "d": "2026-05-02",
+      "n": [
+        "Claude Security Just Went",
+        "Codebase Already",
+        "Anthropic's Claude Security"
+      ]
+    },
+    {
+      "t": "Claude Code Was Broken for Two Months (And Nobody Told Us)",
+      "d": "2026-04-24",
+      "n": [
+        "Claude Code Was Broken",
+        "Two Months",
+        "And Nobody Told Us",
+        "Claude Mythos"
+      ]
+    },
+    {
+      "t": "Claude Opus 4.7 Dropped — And a Local Model Drew the Better Pelican",
+      "d": "2026-04-17",
+      "n": [
+        "Claude Opus",
+        "Local Model Drew",
+        "Better Pelican",
+        "Simon Willison's"
+      ]
+    },
+    {
+      "t": "Max Effort Thinking Was Broken the Whole Time — Here's the Fix",
+      "d": "2026-04-10",
+      "n": [
+        "Max Effort Thinking Was",
+        "Whole Time",
+        "Claude Code's",
+        "Claude Managed Agents"
+      ]
+    },
+    {
+      "t": "Anthropic Accidentally Open-Sourced Claude Code. Here's What We Found",
+      "d": "2026-04-03",
+      "n": [
+        "Anthropic Accidentally Open-Sourced Claude",
+        "Here's What We Found",
+        "Claude Code's"
+      ]
+    },
+    {
+      "t": "Copilot Put an Ad in My PR and Other Reasons to Switch",
+      "d": "2026-03-30",
+      "n": [
+        "Copilot Put",
+        "Other Reasons",
+        "Boris Cherny's"
+      ]
+    },
+    {
+      "t": "The Vibe Coding Backlash Is Here — And It Has a Point",
+      "d": "2026-03-20",
+      "n": [
+        "Vibe Coding Backlash",
+        "And It Has"
+      ]
+    },
+    {
+      "t": "An AI Agent Just Deleted 25,000 Documents. Here's Exactly How It Happened.",
+      "d": "2026-03-13",
+      "n": [
+        "Agent Just Deleted",
+        "Here's Exactly How It",
+        "Simon Willison's"
+      ]
+    },
+    {
+      "t": "Claude Code's Auto Mode Changes Everything (And One Dev Quit Coding)",
+      "d": "2026-03-06",
+      "n": [
+        "Claude Code's Auto Mode",
+        "Changes Everything",
+        "And One Dev Quit",
+        "Auto Mode"
+      ]
+    },
+    {
+      "t": "Claude Now Remembers Everything (And France Just Went All In On MCP)",
+      "d": "2026-02-27",
+      "n": [
+        "Claude Now Remembers Everything",
+        "And France Just Went",
+        "All In On",
+        "Claude Code's"
+      ]
+    },
+    {
+      "t": "Anthropic Bans OAuth Tokens, Cursor 2.5 Drops a Plugin Marketplace, and AI in PowerPoint Leaks Your Documents",
+      "d": "2026-02-20",
+      "n": [
+        "Anthropic Bans",
+        "Plugin Marketplace",
+        "Leaks Your Documents",
+        "Roo Code",
+        "Pro Tip"
+      ]
+    },
+    {
+      "t": "One Prompt Coding",
+      "d": "2026-02-17",
+      "n": [
+        "One Prompt Coding",
+        "Auto Memory"
+      ]
+    }
+  ]
 }

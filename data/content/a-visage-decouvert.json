@@ -28,36 +28,176 @@
   "updatedAt": "2026-08-20",
   "episodes_recents": [
     {
+      "titre": "Le RSSI doit-il tout réapprendre avec les agents IA ? Olivier Daloy",
+      "date": "2026-11-30",
+      "noms": [
+        "Sécurité des Systèmes",
+        "Olivier Daloy",
+        "Groupe de Thales",
+        "In Residence",
+        "Ecole Normale Supérieure",
+        "Vinci Executive Education",
+        "Télécom Paris",
+        "Zero Trust"
+      ],
+      "audio": "https://anchor.fm/s/114b6d8ec/podcast/play/130012362/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-25%2F437586396-44100-2-04317a05c2e268.mp3",
+      "duree": 3850
+    },
+    {
       "titre": "De la cybersécurité sur trois continents à la protection d’un département français : Vincent Grenod",
       "date": "2026-11-03",
+      "noms": [
+        "Vincent Grenod"
+      ],
       "audio": "https://anchor.fm/s/114b6d8ec/podcast/play/128161959/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-27%2F435092808-44100-2-beea85c482add.mp3",
       "duree": 3510
     },
     {
       "titre": "Agents IA et cybersécurité : l’IA va-t-elle remplacer les experts cyber ?",
       "date": "2026-10-27",
+      "noms": [
+        "Raphaël Marichez",
+        "Palo Alto Networks",
+        "Flavien Chervet",
+        "Celui de Raphaël Marichez",
+        "Regional Chief Security Officer",
+        "Europe du Sud",
+        "Vanina Paoli-Gagin",
+        "Hugging Face"
+      ],
       "audio": "https://anchor.fm/s/114b6d8ec/podcast/play/127941898/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-23%2F434804542-44100-2-1640d4954a2fb.mp3",
       "duree": 4598
     },
     {
       "titre": "Ancien banquier, il façonne aujourd’hui les lois de la cybersécurité française : Philippe Latombe",
       "date": "2026-10-13",
+      "noms": [
+        "Philippe Latombe",
+        "Crédit Agricole Atlantique Vendée"
+      ],
       "audio": "https://anchor.fm/s/114b6d8ec/podcast/play/127163483/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-9%2F433760847-44100-2-0694627bcd06a.mp3",
       "duree": 3629
     },
     {
       "titre": "Il a passé vingt ans à construire des systèmes, avant d'apprendre à les attaquer : Julien Metayer",
       "date": "2026-09-28",
+      "noms": [
+        "Julien Métayer",
+        "Voyage Privé",
+        "Digital Team",
+        "Red Teamer",
+        "Guardia Cybersecurity School"
+      ],
       "audio": "https://anchor.fm/s/114b6d8ec/podcast/play/126230501/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-24%2F432561514-44100-2-3da9bcbf803c3.mp3",
       "duree": 3640
-    },
-    {
-      "titre": "\"Père fondateur de la cyberdéfense française\" : le parcours hors-norme du vice-amiral d’escadre Arnaud Coustil",
-      "date": "2026-09-22",
-      "audio": "https://anchor.fm/s/114b6d8ec/podcast/play/125926768/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-18%2F432154379-44100-2-a23591651e5e.mp3",
-      "duree": 3431
     }
   ],
-  "derniere_activite": "2026-11-03",
-  "frequence_jours": 8
+  "derniere_activite": "2026-11-30",
+  "frequence_jours": 13,
+  "passages": [
+    {
+      "t": "Le RSSI doit-il tout réapprendre avec les agents IA ? Olivier Daloy",
+      "d": "2026-11-30",
+      "n": [
+        "Olivier Daloy",
+        "Sécurité des Systèmes",
+        "Groupe de Thales",
+        "In Residence",
+        "Ecole Normale Supérieure"
+      ]
+    },
+    {
+      "t": "De la cybersécurité sur trois continents à la protection d’un département français : Vincent Grenod",
+      "d": "2026-11-03",
+      "n": [
+        "Vincent Grenod"
+      ]
+    },
+    {
+      "t": "Agents IA et cybersécurité : l’IA va-t-elle remplacer les experts cyber ?",
+      "d": "2026-10-27",
+      "n": [
+        "Raphaël Marichez",
+        "Palo Alto Networks",
+        "Flavien Chervet",
+        "Celui de Raphaël Marichez",
+        "Regional Chief Security Officer"
+      ]
+    },
+    {
+      "t": "Ancien banquier, il façonne aujourd’hui les lois de la cybersécurité française : Philippe Latombe",
+      "d": "2026-10-13",
+      "n": [
+        "Philippe Latombe",
+        "Crédit Agricole Atlantique Vendée"
+      ]
+    },
+    {
+      "t": "Il a passé vingt ans à construire des systèmes, avant d'apprendre à les attaquer : Julien Metayer",
+      "d": "2026-09-28",
+      "n": [
+        "Julien Metayer",
+        "Julien Métayer",
+        "Voyage Privé",
+        "Digital Team",
+        "Red Teamer"
+      ]
+    },
+    {
+      "t": "\"Père fondateur de la cyberdéfense française\" : le parcours hors-norme du vice-amiral d’escadre Arnaud Coustil",
+      "d": "2026-09-22",
+      "n": [
+        "Arnaud Coustil",
+        "Arnaud Coustillière",
+        "État-major des Armées"
+      ]
+    },
+    {
+      "t": "Dix ans à observer la fraude se transformer : le parcours atypique de Jonathan Spedale",
+      "d": "2026-09-14",
+      "n": [
+        "Jonathan Spedale",
+        "Maison du Bitcoin",
+        "Rakuten France",
+        "Cyber Moustache",
+        "Osintera Verra"
+      ]
+    },
+    {
+      "t": "Il a vu naître la cybersécurité française et en a dirigé les plus grands acteurs : Jean-Claude Tapia",
+      "d": "2026-08-27",
+      "n": [
+        "Jean-Claude Tapia",
+        "Digital Security",
+        "Orange Cyberdefense",
+        "Atos Digital Security",
+        "Concordance Club"
+      ]
+    },
+    {
+      "t": "Comment devient-on responsable de la cybersécurité après plus de 25 ans de carrière dans les technologies et l",
+      "d": "2026-07-23",
+      "n": [
+        "Patrick Prosper"
+      ]
+    },
+    {
+      "t": "30 ans au service de la France : le général Patrick Touak dévoile les coulisses du COMCYBER MI",
+      "d": "2026-07-15",
+      "n": [
+        "Patrick Touak"
+      ]
+    },
+    {
+      "t": "Il a sécurisé le réseau de l'État français : le parcours hors-norme de Raphaël Marichez",
+      "d": "2026-07-09",
+      "n": [
+        "Raphaël Marichez",
+        "Réseau Interministériel",
+        "Aujourd'hui Regional Chief Security",
+        "Officer France",
+        "Europe du Sud"
+      ]
+    }
+  ]
 }

@@ -29,36 +29,535 @@
   "updatedAt": "2026-06-06",
   "episodes_recents": [
     {
+      "titre": "Peter Diederix - mehr als nur das Ticket Paradise in Schwabach",
+      "date": "2026-12-01",
+      "noms": [
+        "Peter Diederix"
+      ],
+      "audio": "https://anchor.fm/s/929bf3b0/podcast/play/130406606/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-30%2Fa0483e83-c7ec-d347-f03d-092d42824124.mp3",
+      "duree": 4051
+    },
+    {
       "titre": "Erik Schmauer und die Geschichte der Schwabacher Drei-S-Werke",
       "date": "2026-11-01",
+      "noms": [
+        "Schwabacher Goldschlägerstadt"
+      ],
       "audio": "https://anchor.fm/s/929bf3b0/podcast/play/128460081/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-30%2F855d9045-e93a-6818-30b1-1b7d9154e8a4.mp3",
       "duree": 5561
     },
     {
       "titre": "Maloka - Das nächste Kapitel in der Geschichte des Schwabacher Cafès - dimS",
       "date": "2026-10-18",
+      "noms": [
+        "Schwabacher Nachrichten von Gold",
+        "Standart Episoden"
+      ],
       "audio": "https://anchor.fm/s/929bf3b0/podcast/play/127649541/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-18%2F434406816-44100-2-7df2a38a81f57.mp3",
       "duree": 950
     },
     {
       "titre": "Marc Seubert - Hairlike, Haarschnitt, Stars und Schwabach",
       "date": "2026-09-30",
+      "noms": [
+        "Marc Seubert",
+        "Mittelfränkischen Kleinstadt",
+        "Schwabacher Goldschlägerstadt",
+        "Die Macht",
+        "Kein Eintrag"
+      ],
       "audio": "https://anchor.fm/s/929bf3b0/podcast/play/126194278/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-23%2F17ed0282-f39c-e452-b804-8b3e07a29965.mp3",
       "duree": 4788
     },
     {
       "titre": "Frank Schiesl der Weisenburger über seine Lebkuchen, den Glauben und die Vergangenheit",
       "date": "2026-09-01",
+      "noms": [
+        "Frank Schiesl",
+        "Die Macht"
+      ],
       "audio": "https://anchor.fm/s/929bf3b0/podcast/play/124608534/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-1%2Ff93b82b8-c7d3-2ae1-67ed-1ed51c25f598.mp3",
       "duree": 4417
-    },
-    {
-      "titre": "Harald Bergmann (Geschäftsführer Gewobau) macht Schwabach zur Heimat!",
-      "date": "2026-07-31",
-      "audio": "https://anchor.fm/s/929bf3b0/podcast/play/123583537/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-31%2F5498a493-2a0f-05b2-65d9-6e0f4e5e0ee7.mp3",
-      "duree": 6666
     }
   ],
-  "derniere_activite": "2026-11-01",
-  "frequence_jours": 30
+  "derniere_activite": "2026-12-01",
+  "frequence_jours": 30,
+  "passages": [
+    {
+      "t": "Peter Diederix - mehr als nur das Ticket Paradise in Schwabach",
+      "d": "2026-12-01",
+      "n": [
+        "Peter Diederix",
+        "Ticket Paradise"
+      ]
+    },
+    {
+      "t": "Erik Schmauer und die Geschichte der Schwabacher Drei-S-Werke",
+      "d": "2026-11-01",
+      "n": [
+        "Erik Schmauer",
+        "Schwabacher Drei",
+        "Schwabacher Goldschlägerstadt"
+      ]
+    },
+    {
+      "t": "Maloka - Das nächste Kapitel in der Geschichte des Schwabacher Cafès - dimS",
+      "d": "2026-10-18",
+      "n": [
+        "Geschichte des Schwabacher Cafès",
+        "Schwabacher Nachrichten von Gold",
+        "Standart Episoden"
+      ]
+    },
+    {
+      "t": "Marc Seubert - Hairlike, Haarschnitt, Stars und Schwabach",
+      "d": "2026-09-30",
+      "n": [
+        "Marc Seubert",
+        "Mittelfränkischen Kleinstadt",
+        "Schwabacher Goldschlägerstadt",
+        "Kein Eintrag"
+      ]
+    },
+    {
+      "t": "Frank Schiesl der Weisenburger über seine Lebkuchen, den Glauben und die Vergangenheit",
+      "d": "2026-09-01",
+      "n": [
+        "Frank Schiesl"
+      ]
+    },
+    {
+      "t": "Harald Bergmann (Geschäftsführer Gewobau) macht Schwabach zur Heimat!",
+      "d": "2026-07-31",
+      "n": [
+        "Harald Bergmann",
+        "Geschäftsführer Gewobau",
+        "Schwabacher Stadt-Sparkasse"
+      ]
+    },
+    {
+      "t": "Aline Bogner - von Samba und Tango, die Schwabacher Tanzschule Bogner",
+      "d": "2026-06-30",
+      "n": [
+        "Aline Bogner",
+        "Schwabacher Tanzschule Bogner",
+        "Der Interview-Gast",
+        "Traum Bürokauffrau",
+        "Harald Bogner"
+      ]
+    },
+    {
+      "t": "Klaus Neunhoeffer über 125 Jahre Geschichts und Heimatverein Schwabach und Umgebung",
+      "d": "2026-05-31",
+      "n": [
+        "Klaus Neunhoeffer",
+        "Jahre Geschichts",
+        "Heimatverein Schwabach",
+        "Adrian Bakalov",
+        "Vorsitzende des Geschichte"
+      ]
+    },
+    {
+      "t": "Uwe Feser - vom Schwabacher Kfz Mechaniker zu Deutschlands größtem Autohändler",
+      "d": "2026-04-30",
+      "n": [
+        "Uwe Feser",
+        "Schwabacher Kfz Mechaniker",
+        "Feser-Graf Gruppe",
+        "Autohandelsketten Deutschlands"
+      ]
+    },
+    {
+      "t": "Filip Gindila - Fehlinvestition, Kündigung und Krebs, wie der Schwabacher den Glauben nicht verlor",
+      "d": "2026-03-31",
+      "n": [
+        "Filip Gindila"
+      ]
+    },
+    {
+      "t": "Rainer Koch, vom Milch LKW aus Rohr zum Omnibus Unternehmen von Schwabach bis weit über die Grenzen hinaus",
+      "d": "2026-03-01",
+      "n": [
+        "Rainer Koch",
+        "Omnibus Unternehmen von Schwabach",
+        "Omnibus Koch Franken",
+        "Jahren Erfahrung"
+      ]
+    },
+    {
+      "t": "Wie die Schweizer Jonas und Talina zum Schwabacher Prinzenpaar wurden",
+      "d": "2026-02-01",
+      "n": [
+        "Schweizer Jonas",
+        "Schwabacher Prinzenpaar",
+        "Jahren Geschichte"
+      ]
+    },
+    {
+      "t": "Sebastian Meyer (AfD) - Schwabacher Oberbürgermeisterwahl 2026",
+      "d": "2026-01-30",
+      "n": [
+        "Sebastian Meyer",
+        "Schwabacher Oberbürgermeisterwahl",
+        "Kandidaten Sebastian Meyer",
+        "Der Marketingleiter"
+      ]
+    },
+    {
+      "t": "Peter Reiß (SPD) - Schwabacher Oberbürgermeisterwahl 2026",
+      "d": "2026-01-30",
+      "n": [
+        "Schwabacher Oberbürgermeisterwahl",
+        "Oberbürgermeister Peter",
+        "Starkes Signal",
+        "Luna Kino Schwabach",
+        "Dieses Ergebnis"
+      ]
+    },
+    {
+      "t": "Nadine Neumann (Bündnis 90 / die Grünen) - Schwabacher Oberbürgermeisterwahl 2026",
+      "d": "2026-01-30",
+      "n": [
+        "Nadine Neumann",
+        "Schwabacher Oberbürgermeisterwahl",
+        "Grünen Kandidatin Nadine Neumann",
+        "Der Grüne Kreisverband Schwabach",
+        "Stadträtin Nadine Neumann"
+      ]
+    },
+    {
+      "t": "Axel Rötschke (CSU) - Schwabacher Oberbürgermeisterwahl 2026",
+      "d": "2026-01-30",
+      "n": [
+        "Axel Rötschke",
+        "Schwabacher Oberbürgermeisterwahl",
+        "Kandidaten Axel",
+        "Stadtratsmitglied Axel Rötschke",
+        "Amt des Oberbürgermeisters"
+      ]
+    },
+    {
+      "t": "Alexander Schmidt (FREIE WÄHLER) - Schwabacher Oberbürgermeisterwahl 2026",
+      "d": "2026-01-30",
+      "n": [
+        "Alexander Schmidt",
+        "Schwabacher Oberbürgermeisterwahl",
+        "Kandidat Alexander Schmidt",
+        "Tradition des Neutralen Blocks Offenheit"
+      ]
+    },
+    {
+      "t": "Der Türmer von Schwabach - Michael Kummer",
+      "d": "2026-01-25",
+      "n": [
+        "Der Türmer von Schwabach",
+        "Michael Kummer",
+        "Der Geschichtsbeauftragte",
+        "Kirchengemeinde St",
+        "Martin Michael Kummer"
+      ]
+    },
+    {
+      "t": "Fabienne Erke über den Schritt zu Garngenuss und dem neuen, alten Wollladen",
+      "d": "2025-12-01",
+      "n": [
+        "Fabienne Erke"
+      ]
+    },
+    {
+      "t": "Fabienne Erke von Mexico in die Goldschlägerstadt Schwabach",
+      "d": "2025-12-01",
+      "n": [
+        "Fabienne Erke von Mexico",
+        "Goldschlägerstadt Schwabach"
+      ]
+    },
+    {
+      "t": "Michael Kummer - Geschichtsbeauftragter der evangelischen Kirche in Schwabach",
+      "d": "2025-11-09",
+      "n": [
+        "Michael Kummer",
+        "Der Geschichtsbeauftragte",
+        "Die Zuständigkeit"
+      ]
+    },
+    {
+      "t": "Horst Draxler, mit dem Sanitätshaus von Schwabach über Hilpoltstein",
+      "d": "2025-11-01",
+      "n": [
+        "Horst Draxler",
+        "Sanitätshaus von Schwabach",
+        "Die Firma Draxler",
+        "Versorgungsgebiet von Schwabach",
+        "Die Firma"
+      ]
+    },
+    {
+      "t": "Horst Draxler, wie ein Erlebnis in der Kindheit ihn zu Schwabachs größten Sanitätshaus werden lies.",
+      "d": "2025-11-01",
+      "n": [
+        "Horst Draxler",
+        "Die Firma Draxler",
+        "Versorgungsgebiet von Schwabach",
+        "Die Firma",
+        "Draxler Sanitätshaus"
+      ]
+    },
+    {
+      "t": "Wer steckt hinter dem Schwabacher Tagblatt und die Zukunft der Zeitung",
+      "d": "2025-10-01",
+      "n": [
+        "Schwabacher Tagblatt",
+        "Patrick Shaw",
+        "Jana Vogel",
+        "Arbeit des Schwabacher Tagblatts",
+        "Das Schwabacher Tagblatt"
+      ]
+    },
+    {
+      "t": "Das Schwabacher Tagblatt und die Vergangenheit",
+      "d": "2025-09-30",
+      "n": [
+        "Das Schwabacher Tagblatt",
+        "Patrick Shaw",
+        "Jana Vogel",
+        "Arbeit des Schwabacher Tagblatts",
+        "Region Schwabach"
+      ]
+    },
+    {
+      "t": "Lara Haferung über China Blattgold, Vergoldung und Goldmarie",
+      "d": "2025-09-01",
+      "n": [
+        "Lara Haferung",
+        "China Blattgold"
+      ]
+    },
+    {
+      "t": "Noris Blattgold in Schwabach, die Familie Haferung und derren Herzschlag - erzählt von Lara Haferung",
+      "d": "2025-08-31",
+      "n": [
+        "Noris Blattgold",
+        "Familie Haferung",
+        "Lara Haferung"
+      ]
+    },
+    {
+      "t": "Sigrun Alter, die Anfänge des Schwabacher Bestattungsinstituts und vielleicht das Ende?",
+      "d": "2025-08-15",
+      "n": [
+        "Sigrun Alter",
+        "Anfänge des Schwabacher Bestattungsinstituts",
+        "Ihrem Mann",
+        "Beruf Ihres Lebens"
+      ]
+    },
+    {
+      "t": "Sigrun Alter, die Leichenfrau und die große Liebe",
+      "d": "2025-07-31",
+      "n": [
+        "Sigrun Alter",
+        "Ihrem Mann",
+        "Beruf Ihres Lebens"
+      ]
+    },
+    {
+      "t": "Oli Hörauf´s Feuerspatzen Wagen ist ruiniert , die Abgabe des Biergartens im Parkbad und die Zukunft",
+      "d": "2025-07-01",
+      "n": [
+        "Oli Hörauf",
+        "Feuerspatzen Wagen",
+        "Abgabe des Biergartens"
+      ]
+    },
+    {
+      "t": "Oli Hörauf, die Erfindung der Feuerspatzen, das Schwabacher Parkpad und die große Liebe",
+      "d": "2025-06-30",
+      "n": [
+        "Oli Hörauf",
+        "Schwabacher Parkpad"
+      ]
+    },
+    {
+      "t": "Helmut Schmidt, der Bauernladen, etwas Eigenes und die Zukunft",
+      "d": "2025-06-14",
+      "n": [
+        "Helmut Schmidt",
+        "Der Bauernladen"
+      ]
+    },
+    {
+      "t": "Helmut Schmidt - von der Kindheit am Bauernhof zu den Anfängen in Schwabach",
+      "d": "2025-06-01",
+      "n": [
+        "Helmut Schmidt",
+        "Der Bauernladen"
+      ]
+    },
+    {
+      "t": "Tobias Hein über das Coaching bei THF, Podcasts und Schwabach",
+      "d": "2025-05-01",
+      "n": [
+        "Tobias Hein",
+        "Fitnesscoach Medical Fitness",
+        "Teil des Gesprächs"
+      ]
+    },
+    {
+      "t": "Tobias Hein über seine Kindheit in Schwabach, Metal Musik und die Schule",
+      "d": "2025-04-30",
+      "n": [
+        "Tobias Hein",
+        "Metal Musik",
+        "Fitnesscoach Medical Fitness",
+        "Teil des Gesprächs",
+        "Laufbahn des Fitnesstrainers"
+      ]
+    },
+    {
+      "t": "Christina Dietrich über die Übernahme und Zukunft der Malerwerkstatt & Fräulein Gold",
+      "d": "2025-04-14",
+      "n": [
+        "Christina Dietrich",
+        "Fräulein Gold",
+        "Die Malerwerkstatt Hanno Dietrich"
+      ]
+    },
+    {
+      "t": "Christina Dietrich von ihrer Kindheit unter Malern",
+      "d": "2025-03-31",
+      "n": [
+        "Christina Dietrich",
+        "Die Malerwerkstatt Hanno Dietrich"
+      ]
+    },
+    {
+      "t": "Peter Bucelski - Physiotherapie ist nicht nur Massieren",
+      "d": "2025-03-06",
+      "n": [
+        "Peter Bucelski",
+        "Die Arbeit"
+      ]
+    },
+    {
+      "t": "Peter Bucelski, Schwabach seine neue Heimat und Physiotherpie sein Berufswunsch",
+      "d": "2025-03-01",
+      "n": [
+        "Peter Bucelski",
+        "Die Arbeit"
+      ]
+    },
+    {
+      "t": "Werner Auer, der letzte Goldschläger aus Schwabach und das Glück im Unglück 2/2",
+      "d": "2025-02-14",
+      "n": [
+        "Werner Auer",
+        "Und Werner Auer",
+        "Gästen von Schwabach"
+      ]
+    },
+    {
+      "t": "Werner Auer über Kindheit und der Weg vom Masseur zum Schwabacher Goldschläger 1/2",
+      "d": "2025-01-30",
+      "n": [
+        "Werner Auer",
+        "Schwabacher Goldschläger",
+        "Werner Auer Masseur",
+        "Pro Woche",
+        "Kilogramm Gold"
+      ]
+    },
+    {
+      "t": "Bruno Fetzer, über die Werbe- und Stadtgemeinschaft Schwabach, Goldschlägerstadt und der Elfenbeinküste",
+      "d": "2025-01-15",
+      "n": [
+        "Bruno Fetzer",
+        "Stadtgemeinschaft Schwabach",
+        "Schwabacher Herrenmoden-Ladens",
+        "Jahre Mitglied",
+        "Goldene Bürgermedaille"
+      ]
+    },
+    {
+      "t": "Bruno Fetzer über seine Kindheit, Schule und der Anfang mit Arbeit und Ehrenämtern",
+      "d": "2024-12-31",
+      "n": [
+        "Bruno Fetzer",
+        "Schwabacher Herrenmoden-Ladens",
+        "Jahre Mitglied",
+        "Stadtgemeinschaft Schwabach",
+        "Goldene Bürgermedaille"
+      ]
+    },
+    {
+      "t": "Michael Christian und Simon Fischer von Aptos Film GmbH reden über Maschinenblut und den kommenden Film Willkü",
+      "d": "2024-10-04",
+      "n": [
+        "Michael Christian",
+        "Simon Fischer von Aptos Film",
+        "Film Willkü",
+        "Simon Fischer"
+      ]
+    },
+    {
+      "t": "Simon Fischer und Michael Christian, ihre Anfänge und die Gründung von Aptos 1/2",
+      "d": "2024-09-30",
+      "n": [
+        "Simon Fischer",
+        "Michael Christian",
+        "Gründung von Aptos"
+      ]
+    },
+    {
+      "t": "Manuel Mauer - Mach dir ein Bild vom bekannten Schwabacher Fotografen",
+      "d": "2024-09-01",
+      "n": [
+        "Manuel Mauer",
+        "Schwabacher Fotografen",
+        "Zukunftsvisionen des Fotografen"
+      ]
+    },
+    {
+      "t": "Hartmut Hetzelein über Bilderrahmen, die AWO Mittelfranken Süd und den Verkehrsverein Schwabach e.V.",
+      "d": "2024-07-31",
+      "n": [
+        "Hartmut Hetzelein",
+        "Mittelfranken Süd",
+        "Verkehrsverein Schwabach",
+        "Der Geschäftsinhaber",
+        "Stadtgemeinschaft Schwabach"
+      ]
+    },
+    {
+      "t": "Norbert Flecken über das Schwabacher Luna Kino und seine Höhen und Tiefen",
+      "d": "2024-06-30",
+      "n": [
+        "Norbert Flecken",
+        "Schwabacher Luna Kino",
+        "Programm Seit",
+        "Kinos Deutschlands",
+        "Denkmalschutz Rechnung"
+      ]
+    },
+    {
+      "t": "Vom Hulzkistla zur Spielerei Schwabach - Elle und Christian Dresel über den Spielzeugladen",
+      "d": "2024-05-31",
+      "n": [
+        "Vom Hulzkistla",
+        "Spielerei Schwabach",
+        "Christian Dresel",
+        "Hans Werner Flock",
+        "Gisi Flock"
+      ]
+    },
+    {
+      "t": "Mirjam Schall, das Ehlers-Danlos-Syndrom stoppt sie nicht vom Extremsport",
+      "d": "2024-04-30",
+      "n": [
+        "Mirjam Schall",
+        "Triathlon-Region Roth",
+        "Als Trainerin"
+      ]
+    }
+  ]
 }

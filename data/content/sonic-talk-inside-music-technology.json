@@ -30,36 +30,638 @@
   "updatedAt": "2026-12-10",
   "episodes_recents": [
     {
+      "titre": "TALK 920 - Retro Cassette - Tiny Piano",
+      "date": "2026-12-09",
+      "noms": [
+        "Aneek Thapar",
+        "Tarn Audio",
+        "Paulee Alex Bow",
+        "Magical Synth Adventurer",
+        "Charlie Clouser",
+        "Cherry Audio",
+        "Digital Waveform Generation System",
+        "Baby Audio"
+      ],
+      "audio": "https://pod.sonicstate.com/audio/@sonictalk/talk-920-retro-cassette-tiny-piano.mp3",
+      "duree": 4569
+    },
+    {
+      "titre": "TALK 919 - RAM Shortage",
+      "date": "2026-12-02",
+      "noms": [
+        "Rich Hilton",
+        "Ty Unwin",
+        "Media Composer",
+        "Gaz Williams",
+        "Rack Records Watch",
+        "Cherry Audio",
+        "Digital Waveform Generation System",
+        "Baby Audio"
+      ],
+      "audio": "https://pod.sonicstate.com/audio/@sonictalk/talk-919-ram-shortage.mp3",
+      "duree": 4019
+    },
+    {
       "titre": "TALK 918 - Pittsburgh SV-1v, 3d Printing",
       "date": "2026-11-25",
+      "noms": [
+        "Paulee Alex Bow",
+        "Magical Synth Adventurer",
+        "Richard Nicol",
+        "Pittsburgh Modular Watch",
+        "Cherry Audio",
+        "Digital Waveform Generation System",
+        "Baby Audio",
+        "Pittsburgh Modular"
+      ],
       "audio": "https://pod.sonicstate.com/audio/@sonictalk/talk-918-pittsburgh-sv-1v-3d-printing.mp3",
       "duree": 4131
     },
     {
       "titre": "TALK 917 - Browser DAWS",
       "date": "2026-11-18",
+      "noms": [
+        "Yoad Nevo",
+        "Devin Belanger",
+        "Cherry Audio Pentaphionic",
+        "Gleeman Pentaphonic",
+        "Cherry Audio’s Pentaphonic",
+        "Baby Audio",
+        "Inside The Hidden World",
+        "China’s Underground Synth Culture"
+      ],
       "audio": "https://pod.sonicstate.com/audio/@sonictalk/talk-917-browser-daws.mp3",
       "duree": 4017
     },
     {
       "titre": "TALK 916 - GForce Matrix 12 And more",
       "date": "2026-11-11",
+      "noms": [
+        "Dave Spiers",
+        "Gforce Software",
+        "Gaz Williams",
+        "Rack Records Rich Hilton",
+        "Chic Watch The",
+        "Cherry Audio Pentaphionic",
+        "Gleeman Pentaphonic",
+        "Cherry Audio’s Pentaphonic"
+      ],
       "audio": "https://pod.sonicstate.com/audio/@sonictalk/talk-916-gforce-matrix-12-and-more.mp3",
       "duree": 3633
-    },
-    {
-      "titre": "TALK 915 - Back From China",
-      "date": "2026-11-04",
-      "audio": "https://pod.sonicstate.com/audio/@sonictalk/talk-915-back-from-china.mp3",
-      "duree": 4397
-    },
-    {
-      "titre": "TALK 914 - Firmware Hacking",
-      "date": "2026-10-21",
-      "audio": "https://pod.sonicstate.com/audio/@sonictalk/talk-914-firmware-hacking.mp3",
-      "duree": 3398
     }
   ],
-  "derniere_activite": "2026-11-25",
-  "frequence_jours": 6
+  "derniere_activite": "2026-12-09",
+  "frequence_jours": 6,
+  "passages": [
+    {
+      "t": "TALK 920 - Retro Cassette - Tiny Piano",
+      "d": "2026-12-09",
+      "n": [
+        "Retro Cassette",
+        "Tiny Piano",
+        "Aneek Thapar",
+        "Tarn Audio",
+        "Paulee Alex Bow"
+      ]
+    },
+    {
+      "t": "TALK 919 - RAM Shortage",
+      "d": "2026-12-02",
+      "n": [
+        "Rich Hilton",
+        "Ty Unwin",
+        "Media Composer",
+        "Gaz Williams",
+        "Rack Records Watch"
+      ]
+    },
+    {
+      "t": "TALK 918 - Pittsburgh SV-1v, 3d Printing",
+      "d": "2026-11-25",
+      "n": [
+        "Paulee Alex Bow",
+        "Richard Nicol",
+        "Pittsburgh Modular Watch",
+        "Cherry Audio",
+        "Digital Waveform Generation System"
+      ]
+    },
+    {
+      "t": "TALK 917 - Browser DAWS",
+      "d": "2026-11-18",
+      "n": [
+        "Yoad Nevo",
+        "Devin Belanger",
+        "Cherry Audio Pentaphionic",
+        "Gleeman Pentaphonic",
+        "Cherry Audio’s Pentaphonic"
+      ]
+    },
+    {
+      "t": "TALK 916 - GForce Matrix 12 And more",
+      "d": "2026-11-11",
+      "n": [
+        "Dave Spiers",
+        "Gforce Software",
+        "Gaz Williams",
+        "Rack Records Rich Hilton",
+        "Chic Watch The"
+      ]
+    },
+    {
+      "t": "TALK 915 - Back From China",
+      "d": "2026-11-04",
+      "n": [
+        "Back From China",
+        "Paulee Alex Bow",
+        "Gaz Williams",
+        "Rack Records Richard Nicol",
+        "Pittsburgh Modular Watch"
+      ]
+    },
+    {
+      "t": "TALK 914 - Firmware Hacking",
+      "d": "2026-10-21",
+      "n": [
+        "Firmware Hacking",
+        "Paulee Alex Bow",
+        "Girts Ozolins",
+        "Erica Synths Watch",
+        "Cherry Audio Pentaphionic"
+      ]
+    },
+    {
+      "t": "TALK 913 Scanner, UVI And Sledgehammer",
+      "d": "2026-10-14",
+      "n": [
+        "And Sledgehammer",
+        "Paulee Alex Bow",
+        "Gaz Williams",
+        "Rack Records Watch",
+        "Cherry Audio Pentaphionic"
+      ]
+    },
+    {
+      "t": "TALK 912 - Live Tech And DMNO ON",
+      "d": "2026-10-07",
+      "n": [
+        "Tech And",
+        "Ty Unwin",
+        "Media Composer",
+        "Rob Puricelli",
+        "Pro Synth Network"
+      ]
+    },
+    {
+      "t": "TALK 911. -Relic Synth and OPMZ",
+      "d": "2026-09-30",
+      "n": [
+        "Relic Synth",
+        "Paulee Alex Bow",
+        "Rob Puricelli",
+        "Pro Synth Network",
+        "Matt Thomas"
+      ]
+    },
+    {
+      "t": "TALK 910 - Eventide H910",
+      "d": "2026-09-23",
+      "n": [
+        "Paulee Alex Bow",
+        "Charlie Clouser",
+        "Watch The",
+        "Cherry Audio Memorymode",
+        "Cherry Audio"
+      ]
+    },
+    {
+      "t": "TALK 909 - Guitars and DAWS",
+      "d": "2026-09-16",
+      "n": [
+        "Gaz Williams",
+        "Rack Records Watch The",
+        "Cherry Audio Memorymode",
+        "Cherry Audio",
+        "Baby Audio Subculture"
+      ]
+    },
+    {
+      "t": "TALK 908 - Roland Melody Flip and Human Response",
+      "d": "2026-09-09",
+      "n": [
+        "Roland Melody Flip",
+        "Human Response",
+        "Robin Vincent",
+        "Watch The",
+        "Cherry Audio Memorymode"
+      ]
+    },
+    {
+      "t": "TALK 907 - Polyend QWERTY",
+      "d": "2026-09-02",
+      "n": [
+        "Paulee Alex Bow",
+        "Watch The",
+        "Cherry Audio Memorymode",
+        "Cherry Audio",
+        "Baby Audio Subculture"
+      ]
+    },
+    {
+      "t": "TALK 906 - Memorymode 2 and more",
+      "d": "2026-08-26",
+      "n": [
+        "Paulee Alex Bow",
+        "Rich Hilton",
+        "Chic Watch The",
+        "Cherry Audio Memorymode",
+        "Cherry Audio"
+      ]
+    },
+    {
+      "t": "TALK 905 - Field Recording & Sysex",
+      "d": "2026-08-19",
+      "n": [
+        "Field Recording",
+        "Yoad Nevo",
+        "Richard Nicol",
+        "Pittsburgh Modular Watch The",
+        "Cherry Audio Celebrating"
+      ]
+    },
+    {
+      "t": "TALK 904 SV-2, MPE - William Orbit",
+      "d": "2026-08-12",
+      "n": [
+        "William Orbit",
+        "Devin Belanger",
+        "Paulee Alex Bow",
+        "Richard Nicol",
+        "Pittsburgh Modular Watch The"
+      ]
+    },
+    {
+      "t": "TALK 903 - KARST and Luxury Studios",
+      "d": "2026-08-05",
+      "n": [
+        "Luxury Studios",
+        "Tim Exile",
+        "Steve Hillier",
+        "Dubstar Watch The",
+        "Cherry Audio Celebrating"
+      ]
+    },
+    {
+      "t": "TALK 902 - Loopop 3D, Oak Sampler",
+      "d": "2026-07-29",
+      "n": [
+        "Oak Sampler",
+        "Paulee Alex Bow",
+        "Gaz Williams",
+        "Rack Records Watch The",
+        "Cherry Audio Celebrating"
+      ]
+    },
+    {
+      "t": "TALK 901 - SinTH2, Super*Saw",
+      "d": "2026-07-22",
+      "n": [
+        "Yoad Nevo",
+        "Watch The",
+        "Cherry Audio Celebrating",
+        "Launch Control",
+        "Win Circuit Happy Missing"
+      ]
+    },
+    {
+      "t": "TALK 900 - Akai S900 And more",
+      "d": "2026-07-15",
+      "n": [
+        "Richard Nicol",
+        "Pittsburgh Modular Paulee Alex",
+        "Ty Unwin",
+        "Media Composer",
+        "Watch The"
+      ]
+    },
+    {
+      "t": "TALK 899 - Cupid and Pysche",
+      "d": "2026-07-01",
+      "n": [
+        "Amanda Whiting Gerstle",
+        "Paulee Alex Bow",
+        "Rob Puricelli",
+        "Pro Synth Network",
+        "Watch The"
+      ]
+    },
+    {
+      "t": "TALK 898 - New MPC Gen2 - Flat Wound",
+      "d": "2026-06-24",
+      "n": [
+        "Flat Wound",
+        "Watch The",
+        "Paulee Alex Bow",
+        "Gaz Williams",
+        "Rack Records For"
+      ]
+    },
+    {
+      "t": "TALK 897 - Holiday Synths, GForce P5 and Cherry ESQ-1",
+      "d": "2026-06-17",
+      "n": [
+        "Holiday Synths",
+        "Guests Yoad Nevo",
+        "Paulee Alex Bow",
+        "Charlie Clouser",
+        "Watch The"
+      ]
+    },
+    {
+      "t": "TALK 896 - Juno 106 Day",
+      "d": "2026-06-10",
+      "n": [
+        "Guests Gaz Williams",
+        "Rack Records Steve Hillier",
+        "Dubstar Watch The",
+        "Cherry Audio",
+        "Launch Control"
+      ]
+    },
+    {
+      "t": "TALK 895 - Ableton SDK",
+      "d": "2026-06-03",
+      "n": [
+        "Guests Paulee Alex Bow",
+        "Matt Thomas",
+        "Cold War Synth Bunker",
+        "Watch The",
+        "Cherry Audio"
+      ]
+    },
+    {
+      "t": "TALK 894 - NI & InMusic, Soothe 3 & AI",
+      "d": "2026-05-27",
+      "n": [
+        "Guests Amanda Whiting Gerstle",
+        "Ty Unwin",
+        "Media Composer",
+        "Watch The",
+        "Cherry Audio"
+      ]
+    },
+    {
+      "t": "TALK 893 - More Superbooth and Devin Belanger",
+      "d": "2026-05-20",
+      "n": [
+        "More Superbooth",
+        "Devin Belanger",
+        "Guests Devin Belanger",
+        "Ty Unwin",
+        "Media Composer"
+      ]
+    },
+    {
+      "t": "SonicTALK 892 - Post Superbooth",
+      "d": "2026-05-13",
+      "n": [
+        "Post Superbooth",
+        "Guests Paulee Alex Bow",
+        "Gaz Williams",
+        "Rack Records Matt Hodson",
+        "Cherry Audio"
+      ]
+    },
+    {
+      "t": "TALK 891 - Vaporwave",
+      "d": "2026-04-29",
+      "n": [
+        "Guests Richard Nicol",
+        "Pittsburgh Modular Charles Chicky",
+        "Mix Engineer Paulee Alex",
+        "Launch Control",
+        "Win Sennheiser"
+      ]
+    },
+    {
+      "t": "midierror meets... David Frangioni - Producer, Drummer & Music Technologist",
+      "d": "2026-04-23",
+      "n": [
+        "David Frangioni",
+        "Music Technologist",
+        "Boston Producing Aerosmith",
+        "Joe Morello",
+        "Music Tehcnology"
+      ]
+    },
+    {
+      "t": "TALK 890 - Zebra 3, Synthfest France",
+      "d": "2026-04-22",
+      "n": [
+        "Synthfest France",
+        "Guests Rob Puricelli",
+        "Pro Synth Network",
+        "Paulee Alex Bow",
+        "Watch The"
+      ]
+    },
+    {
+      "t": "Beardyman Clåpp, Casio UVI Sounds",
+      "d": "2026-04-15",
+      "n": [
+        "Guests Gaz Williams",
+        "Rack Records Rich Hilton",
+        "Chic Richard Nicol",
+        "Pittsburgh Modular Watch",
+        "Launch Control"
+      ]
+    },
+    {
+      "t": "TALK 888 - Cherry Audio DS-2, Synthesthesia",
+      "d": "2026-04-08",
+      "n": [
+        "Cherry Audio",
+        "Guests Paulee Alex Bow",
+        "Yoad Nevo",
+        "Steve Hillier",
+        "Dubstar Watch The"
+      ]
+    },
+    {
+      "t": "TALK 887 - April Fools",
+      "d": "2026-04-01",
+      "n": [
+        "April Fools",
+        "Guests Paulee Alex Bow",
+        "Baby Audio From",
+        "Baby Audio’s",
+        "Sonic Talk"
+      ]
+    },
+    {
+      "t": "SonicTALK 886 - Akai MPC Sample",
+      "d": "2026-03-25",
+      "n": [
+        "Guests Rich Hilton",
+        "Chic Matt Thomas",
+        "Cold War Synth Bunker",
+        "Watch The",
+        "Baby Audio From"
+      ]
+    },
+    {
+      "t": "TALK 885 - Me, Chat and Magnolia",
+      "d": "2026-03-18",
+      "n": [
+        "Guests Nick Batt Host",
+        "Frap Tools Magnolia Synth",
+        "Baby Audio From",
+        "Baby Audio’s",
+        "Sonic Talk"
+      ]
+    },
+    {
+      "t": "SonicTALK 884 - Music Is Everything",
+      "d": "2026-03-11",
+      "n": [
+        "Music Is Everything",
+        "Guests Gaz Williams",
+        "Rack Records Yoad Nevo",
+        "Paulee Alex Bow",
+        "Watch The"
+      ]
+    },
+    {
+      "t": "SonicTALK 883 - Iridium MK2, Macbook Neo, DP/4",
+      "d": "2026-03-04",
+      "n": [
+        "Macbook Neo",
+        "Guests Gaz Williams",
+        "Rack Records Matt Thomas",
+        "Cold War Synth Bunker",
+        "Richard Nicol"
+      ]
+    },
+    {
+      "t": "SonicTALK 882 - Waldorf, Pure Data & Decent Sampler",
+      "d": "2026-02-25",
+      "n": [
+        "Pure Data",
+        "Decent Sampler",
+        "Guests Paulee Alex Bow",
+        "Baby Audio From",
+        "Baby Audio’s"
+      ]
+    },
+    {
+      "t": "SonicTALK 881 - Look Mum No Eurovision",
+      "d": "2026-02-18",
+      "n": [
+        "Look Mum No Eurovision",
+        "Guests Richard Nicol",
+        "Pittsburgh Modular Matt Thomas",
+        "Cold War Synth Bunker",
+        "Baby Audio From"
+      ]
+    },
+    {
+      "t": "SonicTALK 880 - SH-MAX, Snappy Snap Tilt EQ,",
+      "d": "2026-02-11",
+      "n": [
+        "Snappy Snap Tilt",
+        "Guests Gaz Williams",
+        "Rack Records Rich Hilton",
+        "Chic Watch",
+        "Baby Audio From"
+      ]
+    },
+    {
+      "t": "SonicTALK 879 - Strymon, Opera House Accoustics & more",
+      "d": "2026-02-04",
+      "n": [
+        "Opera House Accoustics",
+        "Guests Steve Hillier",
+        "Dubstar Rich Hilton",
+        "Chic Paulee Alex Bow",
+        "Baby Audio From"
+      ]
+    },
+    {
+      "t": "SonicTALK 878 - NAMM , Buchla & Friends, Native Instruments,",
+      "d": "2026-01-28",
+      "n": [
+        "Native Instruments",
+        "Guests Yoad Nevo",
+        "Paulee Alex Bow",
+        "Baby Audio From",
+        "Baby Audio’s"
+      ]
+    },
+    {
+      "t": "SonicTALK 877 - Leviasynth",
+      "d": "2026-01-21",
+      "n": [
+        "Guests Steve Hillier",
+        "Dubstar Rob Puricelli",
+        "Pro Synth Network",
+        "Master Assistant",
+        "Native Instruments Absynth"
+      ]
+    },
+    {
+      "t": "SonicTALK 876 - MPC XL Leak, Fender Studio One",
+      "d": "2026-01-14",
+      "n": [
+        "Fender Studio One",
+        "Guests Gaz Williams",
+        "Rack Records Rich Hilton",
+        "Chic For",
+        "Master Assistant"
+      ]
+    },
+    {
+      "t": "SonicTALK 875 - 2026 Predictions, Fatboy Slim",
+      "d": "2026-01-08",
+      "n": [
+        "Fatboy Slim",
+        "Guests Paulee Alex Bow",
+        "Richard Nicol",
+        "Pittsburgh Modular For",
+        "Master Assistant"
+      ]
+    },
+    {
+      "t": "SonicTALK- Steven Cowely Dua Lipa Playback Tech",
+      "d": "2025-12-31",
+      "n": [
+        "Steven Cowely Dua Lipa",
+        "Playback Tech",
+        "Guests Steven Cowley",
+        "Dua Lipa Tech",
+        "Master Assistant"
+      ]
+    },
+    {
+      "t": "SonicTALK 873 - Pigments 7, Classic Patches, 2025 Picks",
+      "d": "2025-12-17",
+      "n": [
+        "Classic Patches",
+        "Guests Paulee Alex Bow",
+        "Robin Vincent",
+        "Ty Unwin",
+        "Master Assistant"
+      ]
+    },
+    {
+      "t": "SonicTALK 872 - Nadia Struiwigh",
+      "d": "2025-12-10",
+      "n": [
+        "Nadia Struiwigh",
+        "Guests Nadia Struiwigh",
+        "Matt Hodson",
+        "Master Assistant",
+        "Native Instruments Absynth"
+      ]
+    }
+  ]
 }

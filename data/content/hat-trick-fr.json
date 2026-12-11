@@ -27,36 +27,331 @@
   "updatedAt": "2026-05-03",
   "episodes_recents": [
     {
+      "titre": "Rennes sort de la crise !",
+      "date": "2026-12-09",
+      "noms": [
+        "Journée de Ligue",
+        "Stade Rennais",
+        "Stade Brestois",
+        "Roazhon Park",
+        "Esteban Lepaul",
+        "Gros Match"
+      ],
+      "audio": "https://sphinx.acast.com/p/open/s/6910acc3a17ebcde88058f02/e/6b193c46bc5e8baa31b4c453/media.mp3",
+      "duree": 3664
+    },
+    {
+      "titre": "Monaco gagne enfin !",
+      "date": "2026-12-02",
+      "noms": [
+        "Journée de Ligue",
+        "Olympique Lyonnais",
+        "Groupama Stadium",
+        "Matthieu Louis-Jean",
+        "Coupe de France",
+        "Burger King",
+        "Hat Trick"
+      ],
+      "audio": "https://sphinx.acast.com/p/open/s/6910acc3a17ebcde88058f02/e/6b102c7fa34ae3b80c946f31/media.mp3",
+      "duree": 3592
+    },
+    {
       "titre": "OGCN - PSG, une victoire facile ?",
       "date": "2026-11-24",
+      "noms": [
+        "Equipe de France",
+        "Paris Saint-Germain",
+        "Désiré Doué",
+        "Let’s Go"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/6910acc3a17ebcde88058f02/e/6b059db6f09c10469dc426d3/media.mp3",
       "duree": 3409
     },
     {
       "titre": "L'OM remonte la pente !",
       "date": "2026-11-11",
+      "noms": [
+        "Farmer’s Trick"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/6910acc3a17ebcde88058f02/e/6af453d37d8d3d0264d32de1/media.mp3",
       "duree": 3627
     },
     {
       "titre": "In Michael Carrick we trust !",
       "date": "2026-11-05",
+      "noms": [
+        "Manchester United",
+        "Red Devils",
+        "Premier League",
+        "Aston Villa"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/6910acc3a17ebcde88058f02/e/6aecba67336014a5c7ce13a1/media.mp3",
       "duree": 4846
-    },
-    {
-      "titre": "Quel plafond pour l’AC Milan ?",
-      "date": "2026-11-03",
-      "audio": "https://sphinx.acast.com/p/open/s/6910acc3a17ebcde88058f02/e/6ae9ccf4f9f76ac191db58b8/media.mp3",
-      "duree": 2994
-    },
-    {
-      "titre": "Kylian Mbappé : Leader",
-      "date": "2026-10-27",
-      "audio": "https://sphinx.acast.com/p/open/s/6910acc3a17ebcde88058f02/e/6ae0c5a6bc00b969103acfaa/media.mp3",
-      "duree": 2316
     }
   ],
-  "derniere_activite": "2026-11-24",
-  "frequence_jours": 4
+  "derniere_activite": "2026-12-09",
+  "frequence_jours": 6,
+  "passages": [
+    {
+      "t": "Rennes sort de la crise !",
+      "d": "2026-12-09",
+      "n": [
+        "Journée de Ligue",
+        "Stade Rennais",
+        "Stade Brestois",
+        "Roazhon Park",
+        "Esteban Lepaul"
+      ]
+    },
+    {
+      "t": "Monaco gagne enfin !",
+      "d": "2026-12-02",
+      "n": [
+        "Journée de Ligue",
+        "Olympique Lyonnais",
+        "Groupama Stadium",
+        "Matthieu Louis-Jean",
+        "Coupe de France"
+      ]
+    },
+    {
+      "t": "OGCN - PSG, une victoire facile ?",
+      "d": "2026-11-24",
+      "n": [
+        "Equipe de France",
+        "Paris Saint-Germain",
+        "Désiré Doué",
+        "Let’s Go"
+      ]
+    },
+    {
+      "t": "L'OM remonte la pente !",
+      "d": "2026-11-11",
+      "n": [
+        "Farmer’s Trick"
+      ]
+    },
+    {
+      "t": "In Michael Carrick we trust !",
+      "d": "2026-11-05",
+      "n": [
+        "In Michael Carrick",
+        "Manchester United",
+        "Red Devils",
+        "Premier League",
+        "Aston Villa"
+      ]
+    },
+    {
+      "t": "Quel plafond pour l’AC Milan ?",
+      "d": "2026-11-03",
+      "n": [
+        "Geoffrey Moncada",
+        "Massimiliano Allegri",
+        "Ruben Amorim",
+        "Adrien Rabiot",
+        "Luka Modric"
+      ]
+    },
+    {
+      "t": "Kylian Mbappé : Leader",
+      "d": "2026-10-27",
+      "n": [
+        "Kylian Mbappé",
+        "Real Madrid",
+        "Equipe de France",
+        "Vinicius Jr"
+      ]
+    },
+    {
+      "t": "Objectif LDC pour le Bayern Munich !",
+      "d": "2026-10-20",
+      "n": [
+        "Bayern Munich",
+        "Vincent Kompany",
+        "Michael Olise",
+        "Harry Kane",
+        "Luis Diaz"
+      ]
+    },
+    {
+      "t": "Manchester City : Aucune inquiétude !",
+      "d": "2026-10-14",
+      "n": [
+        "Manchester City",
+        "Premier League",
+        "Erling Haaland",
+        "Enzo Maresca",
+        "Pep Guardiola"
+      ]
+    },
+    {
+      "t": "RC Lens : Faux départ !",
+      "d": "2026-10-09",
+      "n": [
+        "Pierre Sage",
+        "Crystal Palace",
+        "Dino Toppmoller",
+        "Yannick Cahuzac"
+      ]
+    },
+    {
+      "t": "Cristiano Ronaldo, la fin. (PARTIE 2)",
+      "d": "2026-10-07",
+      "n": [
+        "Cristiano Ronaldo"
+      ]
+    },
+    {
+      "t": "Monumental Messi !",
+      "d": "2026-10-07",
+      "n": [
+        "Monumental Messi",
+        "Lionel Messi",
+        "Stade Monumental"
+      ]
+    },
+    {
+      "t": "Ils vont le refaire...",
+      "d": "2026-10-05",
+      "n": [
+        "République Tchèque"
+      ]
+    },
+    {
+      "t": "Cristiano Ronaldo, la fin.",
+      "d": "2026-10-02",
+      "n": [
+        "Cristiano Ronaldo"
+      ]
+    },
+    {
+      "t": "Italia, svegliati !",
+      "d": "2026-09-30",
+      "n": [
+        "Roberto Mancini"
+      ]
+    },
+    {
+      "t": "Des surprises en Nations League !",
+      "d": "2026-09-28",
+      "n": [
+        "Nations League",
+        "Allemagne de Jurgen Klopp"
+      ]
+    },
+    {
+      "t": "Coup d’envoi pour Zidane avec les Bleus !",
+      "d": "2026-09-25",
+      "n": [
+        "Zinédine Zidane",
+        "Equipe de France"
+      ]
+    },
+    {
+      "t": "Women’s Champions League, c’est reparti !",
+      "d": "2026-09-23",
+      "n": [
+        "Women’s Champions League",
+        "Naomie Feller",
+        "Paris Saint-Germain",
+        "Klara Bühl",
+        "Bayern Munich"
+      ]
+    },
+    {
+      "t": "Manchester City remporte le derby, Arsenal déroule, Première victoire pour le PSG en Ligue 1...",
+      "d": "2026-09-14",
+      "n": [
+        "Manchester City"
+      ]
+    },
+    {
+      "t": "Vincent les bons pronos : Débrief de Fenerbahçe - OL !",
+      "d": "2026-08-20",
+      "n": [
+        "Débrief de Fenerbahçe"
+      ]
+    },
+    {
+      "t": "Xavi sélectionneur des Pays-Bas, Actu Ligue 1 et Barthez de retour en EDF !",
+      "d": "2026-08-14",
+      "n": [
+        "Actu Ligue"
+      ]
+    },
+    {
+      "t": "Gauthier Hein : \"L'OGC Nice était le choix n°1\"",
+      "d": "2026-08-13",
+      "n": [
+        "Gauthier Hein",
+        "Olivier Pantaloni"
+      ]
+    },
+    {
+      "t": "L'OL en LDC ?, Jeff Bezos va signer à Liverpool !",
+      "d": "2026-08-11",
+      "n": [
+        "Jeff Bezos"
+      ]
+    },
+    {
+      "t": "LE RETOUR DU FOOT ! et encore des matchs amicaux… (Ligue 2, Ligue 3, Eredivisie, Liga Portugal)",
+      "d": "2026-08-10",
+      "n": [
+        "Liga Portugal"
+      ]
+    },
+    {
+      "t": "Test",
+      "d": "2026-08-05",
+      "n": [
+        "Test Hébergé"
+      ]
+    },
+    {
+      "t": "Xabi Alonso focus sur Chelsea, Gonzalo Garcia signe à Fulham, L’OM n’arrive pas à dégraisser !",
+      "d": "2026-08-05",
+      "n": [
+        "Xabi Alonso",
+        "Gonzalo Garcia"
+      ]
+    },
+    {
+      "t": "Mercato, mal de dos et Jeff Bezos !",
+      "d": "2026-07-23",
+      "n": [
+        "Jeff Bezos"
+      ]
+    },
+    {
+      "t": "Les célébrations de l'Espagne, Coupe du Monde 2030, Zidane sélectionneur des Bleus...",
+      "d": "2026-07-21",
+      "n": [
+        "Actu Football"
+      ]
+    },
+    {
+      "t": "La dernière danse de Didier Deschamps (Preview France - Angleterre) !",
+      "d": "2026-07-18",
+      "n": [
+        "Didier Deschamps",
+        "Preview France"
+      ]
+    },
+    {
+      "t": "Jamais deux sans trois, l’Equipe de France éliminée par la Roja !",
+      "d": "2026-07-15",
+      "n": [
+        "Equipe de France"
+      ]
+    },
+    {
+      "t": "Demi-finales de Coupe du Monde, on va bien s’amuser !",
+      "d": "2026-07-13",
+      "n": [
+        "Demi-finales de Coupe du Monde"
+      ]
+    }
+  ]
 }

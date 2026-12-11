@@ -29,8 +29,16 @@
   "updatedAt": "2026-05-16",
   "episodes_recents": [
     {
+      "titre": "123 - IA, quand les métiers prennent la main",
+      "date": "2026-11-30",
+      "audio": "https://devapps.ms/File/Audio/Podcast-123-Quand-metiers-prennent-main.mp3"
+    },
+    {
       "titre": "122 - Copilot studio et Copilot Harness",
       "date": "2026-10-30",
+      "noms": [
+        "Copilot Studio"
+      ],
       "audio": "https://devapps.ms/File/Audio/Podcast-122-copilot-studio.mp3"
     },
     {
@@ -47,13 +55,206 @@
       "titre": "119 - Roadmap GitHub Copilot",
       "date": "2026-04-09",
       "audio": "https://devapps.ms/File/Audio/Podcast-119-roadmap-github-copilot.mp3"
-    },
-    {
-      "titre": "118 - Microsoft et AI, quelles solutions pour votre quotidien ?",
-      "date": "2026-03-16",
-      "audio": "https://devapps.ms/File/Audio/Podcast-118-IA.mp3"
     }
   ],
-  "derniere_activite": "2026-10-30",
-  "frequence_jours": 31
+  "derniere_activite": "2026-11-30",
+  "frequence_jours": 31,
+  "passages": [
+    {
+      "t": "122 - Copilot studio et Copilot Harness",
+      "d": "2026-10-30",
+      "n": [
+        "Copilot Harness",
+        "Copilot Studio"
+      ]
+    },
+    {
+      "t": "#111 - Épisode spécial Azure Fabric",
+      "d": "2025-06-16",
+      "n": [
+        "Azure Fabric",
+        "Arthur Caron",
+        "Microsoft Fabric"
+      ]
+    },
+    {
+      "t": "#110 - Enfin des tests que j'aime écrire",
+      "d": "2025-05-09",
+      "n": [
+        "Thomas Thiry"
+      ]
+    },
+    {
+      "t": "#108 Les dernières (r)évolutions de GitHub Copilot (1/2)",
+      "d": "2025-03-14",
+      "n": [
+        "Philippe Didiergeorges de Microsoft France"
+      ]
+    },
+    {
+      "t": "#107 Angular: l'épopée moderne",
+      "d": "2025-02-12",
+      "n": [
+        "Loïc Magnette"
+      ]
+    },
+    {
+      "t": "#106 FluentUI Blazor - Next Gen v5",
+      "d": "2025-01-17",
+      "n": [
+        "Next Gen"
+      ]
+    },
+    {
+      "t": "#105 GenAI pour les devs, à l'aide de Semantic Kernel",
+      "d": "2024-12-14",
+      "n": [
+        "Semantic Kernel"
+      ]
+    },
+    {
+      "t": "#97 Mensonges démasqués: l'IA analyse",
+      "d": "2023-11-14",
+      "n": [
+        "Alibek Jakupov"
+      ]
+    },
+    {
+      "t": "#96 Coding Clean et Safe avec ASP.NET Core 8",
+      "d": "2023-10-21",
+      "n": [
+        "Coding Clean",
+        "Anthony Giretti",
+        "Safe Rest Apis With",
+        "Net Core"
+      ]
+    },
+    {
+      "t": "#94 Développement avec Logic App et CI/CD Automation",
+      "d": "2023-07-11",
+      "n": [
+        "Logic App",
+        "Samir Khamlichi",
+        "Haythem Brigui",
+        "Logic App Standard",
+        "No Code"
+      ]
+    },
+    {
+      "t": "#93 Green Agile",
+      "d": "2023-06-12",
+      "n": [
+        "Green Agile",
+        "Gwénaëlle Hirrien",
+        "Coach Professionnel"
+      ]
+    },
+    {
+      "t": "#90 Dev Retro Gaming",
+      "d": "2023-04-08",
+      "n": [
+        "Dev Retro Gaming"
+      ]
+    },
+    {
+      "t": "#88 Comment faire un bon NuGet",
+      "d": "2022-12-04",
+      "n": [
+        "Gérald Barré"
+      ]
+    },
+    {
+      "t": "#87 Interconnexion Azure et AWS",
+      "d": "2022-11-11",
+      "n": [
+        "Interconnexion Azure",
+        "Philippe Paiola",
+        "Sébastien Stormacq"
+      ]
+    },
+    {
+      "t": "#86 .NET nanoFramework",
+      "d": "2022-10-31",
+      "n": [
+        "Laurent Ellerbach"
+      ]
+    },
+    {
+      "t": "#85 Infrastructure As Code",
+      "d": "2022-10-13",
+      "n": [
+        "Infrastructure As Code",
+        "Guy Barrette"
+      ]
+    },
+    {
+      "t": "#84 Architecture des app .NET",
+      "d": "2022-09-30",
+      "n": [
+        "Patrick Smacchia"
+      ]
+    },
+    {
+      "t": "#83 Développement Teams pas à pas (partie 2)",
+      "d": "2022-03-22",
+      "n": [
+        "Développement Teams",
+        "Microsoft Graph"
+      ]
+    },
+    {
+      "t": "#82 Développement Teams pas à pas",
+      "d": "2022-03-09",
+      "n": [
+        "Développement Teams",
+        "Alexis Conia",
+        "Microsoft Teams"
+      ]
+    },
+    {
+      "t": "#81 Conteneurs dans Azure App Service",
+      "d": "2022-01-11",
+      "n": [
+        "Azure App Service",
+        "Guy Barrette"
+      ]
+    },
+    {
+      "t": "#81 Conteneurs dans Azure App Service",
+      "d": "2022-01-11",
+      "n": [
+        "Azure App Service",
+        "Guy Barrette"
+      ]
+    },
+    {
+      "t": "#80 DotNet 6 et MAUI",
+      "d": "2021-11-18",
+      "n": [
+        "Olivier Dahan"
+      ]
+    },
+    {
+      "t": "#79 BenchmarkDotNet pour optimiser votre code",
+      "d": "2021-10-16",
+      "n": [
+        "Jérémy Jeanson"
+      ]
+    },
+    {
+      "t": "#78 Développez pour Teams",
+      "d": "2021-09-09",
+      "n": [
+        "Microsoft Teams"
+      ]
+    },
+    {
+      "t": "#75 Clean Code",
+      "d": "2021-03-17",
+      "n": [
+        "Clean Code",
+        "Bruno Barrette"
+      ]
+    }
+  ]
 }

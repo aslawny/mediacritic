@@ -30,6 +30,9 @@
     {
       "titre": "Épisode Spécial Halloween",
       "date": "2026-10-31",
+      "noms": [
+        "Halloween Mesdames"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/6a29242874e72c6295d7dfdc/e/6ae62356497ef148b867a4e8/media.mp3",
       "duree": 4985
     },
@@ -54,10 +57,50 @@
     {
       "titre": "Quand l'idylle devient toxique : comment partir au bout de 10 ans ? (2ème partie)",
       "date": "2026-07-21",
+      "noms": [
+        "Girls Boss"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/6a29242874e72c6295d7dfdc/e/6a5fb644e8340c0ebfd6e30d/media.mp3",
       "duree": 3975
     }
   ],
   "derniere_activite": "2026-10-31",
-  "frequence_jours": 14
+  "frequence_jours": 14,
+  "passages": [
+    {
+      "t": "Épisode Spécial Halloween",
+      "d": "2026-10-31",
+      "n": [
+        "Halloween Mesdames"
+      ]
+    },
+    {
+      "t": "Quand l'idylle devient toxique : comment partir au bout de 10 ans ? (2ème partie)",
+      "d": "2026-07-21",
+      "n": [
+        "Girls Boss"
+      ]
+    },
+    {
+      "t": "Quand l'idylle devient toxique : comment partir au bout de 10 ans ? (1ère partie)",
+      "d": "2026-07-21",
+      "n": [
+        "Grande Dame"
+      ]
+    },
+    {
+      "t": "Médiumnité et spiritualité : Marianne nous raconte son histoire",
+      "d": "2026-06-14",
+      "n": [
+        "Grande Dame"
+      ]
+    },
+    {
+      "t": "Devenir Maman : un an et demi après, on debriefe",
+      "d": "2026-06-14",
+      "n": [
+        "Devenir Maman"
+      ]
+    }
+  ]
 }

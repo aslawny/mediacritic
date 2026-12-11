@@ -29,36 +29,327 @@
   "updatedAt": "2026-06-15",
   "episodes_recents": [
     {
+      "titre": "Seljalandsfoss and Gljúfrabúi, Iceland: Behind the Waterfalls",
+      "date": "2026-12-08",
+      "audio": "https://anchor.fm/s/1121a8c8c/podcast/play/130466861/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-1%2F438118246-44100-2-06903ad2092af.mp3",
+      "duree": 1215
+    },
+    {
+      "titre": "Skógafoss, Iceland: An Ancient Sea Cliff, Double Rainbows and Þrasi’s Treasure",
+      "date": "2026-12-05",
+      "audio": "https://anchor.fm/s/1121a8c8c/podcast/play/130466826/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-1%2F438118338-44100-2-9590df47f57568.mp3",
+      "duree": 1262
+    },
+    {
+      "titre": "Vík í Mýrdal, Iceland: Borrowed Ground",
+      "date": "2026-12-02",
+      "noms": [
+        "North Atlantic",
+        "Iceland Explained"
+      ],
+      "audio": "https://anchor.fm/s/1121a8c8c/podcast/play/129443439/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-14%2F436738469-44100-2-c1f569454f9f98.mp3",
+      "duree": 1019
+    },
+    {
+      "titre": "Jökulsárlón and Diamond Beach, Iceland: Blue Ice, Atlantic Tides and a Vanishing Coast",
+      "date": "2026-11-29",
+      "noms": [
+        "Diamond Beach"
+      ],
+      "audio": "https://anchor.fm/s/1121a8c8c/podcast/play/129327354/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-12%2F436599354-44100-2-11c333d7a678.mp3",
+      "duree": 1254
+    },
+    {
       "titre": "Reynisfjara, Iceland: Black Sand, Sneaker Waves and the People Behind the Cliffs",
       "date": "2026-11-26",
+      "noms": [
+        "Fire Priest"
+      ],
       "audio": "https://anchor.fm/s/1121a8c8c/podcast/play/129327246/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-12%2F436596322-44100-2-1bceee0d19a56.mp3",
       "duree": 1225
-    },
-    {
-      "titre": "Heimaey, Westman Islands, Iceland: The 1973 Eruption and the Fight for the Harbor",
-      "date": "2026-11-23",
-      "audio": "https://anchor.fm/s/1121a8c8c/podcast/play/129327048/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-12%2F436599297-44100-2-a566e853a07f5.mp3",
-      "duree": 1217
-    },
-    {
-      "titre": "Iceland's 13 Yule Lads: Jólasveinar, Grýla and the Yule Cat",
-      "date": "2026-11-21",
-      "audio": "https://anchor.fm/s/1121a8c8c/podcast/play/129869479/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-21%2F437306973-44100-2-7b42a6aa08482.mp3",
-      "duree": 1445
-    },
-    {
-      "titre": "Surtsey, Iceland: How a Volcanic Island Became a Living Laboratory",
-      "date": "2026-11-20",
-      "audio": "https://anchor.fm/s/1121a8c8c/podcast/play/129326475/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-12%2F436599191-44100-2-ca4b690b47dc6.mp3",
-      "duree": 1394
-    },
-    {
-      "titre": "Dyrhólaey, Iceland: The Sea Arch, Storm Folklore and a Failed Harbor",
-      "date": "2026-11-17",
-      "audio": "https://anchor.fm/s/1121a8c8c/podcast/play/128892734/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-6%2F436022081-44100-2-462176326d1b2.mp3",
-      "duree": 1138
     }
   ],
-  "derniere_activite": "2026-11-26",
-  "frequence_jours": 3
+  "derniere_activite": "2026-12-08",
+  "frequence_jours": 3,
+  "passages": [
+    {
+      "t": "Skógafoss, Iceland: An Ancient Sea Cliff, Double Rainbows and Þrasi’s Treasure",
+      "d": "2026-12-05",
+      "n": [
+        "Ancient Sea Cliff",
+        "Double Rainbows"
+      ]
+    },
+    {
+      "t": "Vík í Mýrdal, Iceland: Borrowed Ground",
+      "d": "2026-12-02",
+      "n": [
+        "Borrowed Ground",
+        "North Atlantic"
+      ]
+    },
+    {
+      "t": "Jökulsárlón and Diamond Beach, Iceland: Blue Ice, Atlantic Tides and a Vanishing Coast",
+      "d": "2026-11-29",
+      "n": [
+        "Diamond Beach",
+        "Blue Ice",
+        "Atlantic Tides",
+        "Vanishing Coast"
+      ]
+    },
+    {
+      "t": "Reynisfjara, Iceland: Black Sand, Sneaker Waves and the People Behind the Cliffs",
+      "d": "2026-11-26",
+      "n": [
+        "Black Sand",
+        "Sneaker Waves",
+        "People Behind",
+        "Fire Priest"
+      ]
+    },
+    {
+      "t": "Heimaey, Westman Islands, Iceland: The 1973 Eruption and the Fight for the Harbor",
+      "d": "2026-11-23",
+      "n": [
+        "Westman Islands",
+        "Iceland's Westman Islands"
+      ]
+    },
+    {
+      "t": "Iceland's 13 Yule Lads: Jólasveinar, Grýla and the Yule Cat",
+      "d": "2026-11-21",
+      "n": [
+        "Yule Lads",
+        "Yule Cat",
+        "Christmas Eve"
+      ]
+    },
+    {
+      "t": "Surtsey, Iceland: How a Volcanic Island Became a Living Laboratory",
+      "d": "2026-11-20",
+      "n": [
+        "Volcanic Island Became",
+        "Living Laboratory",
+        "Iceland's Vestmannaeyjar",
+        "Brian Gratwicke"
+      ]
+    },
+    {
+      "t": "Dyrhólaey, Iceland: The Sea Arch, Storm Folklore and a Failed Harbor",
+      "d": "2026-11-17",
+      "n": [
+        "Sea Arch",
+        "Storm Folklore",
+        "Failed Harbor",
+        "North Atlantic",
+        "Fools' Canyon"
+      ]
+    },
+    {
+      "t": "Sky Lagoon & Kársnes, Iceland: Building Shelter on a Working Harbor",
+      "d": "2026-11-14",
+      "n": [
+        "Sky Lagoon",
+        "Building Shelter",
+        "Working Harbor",
+        "North Atlantic"
+      ]
+    },
+    {
+      "t": "Reykjavík, Iceland: Geothermal Heat, Iron Houses and Life in the North Atlantic",
+      "d": "2026-11-11",
+      "n": [
+        "Geothermal Heat",
+        "Iron Houses",
+        "North Atlantic",
+        "Keeping Iceland's"
+      ]
+    },
+    {
+      "t": "Laugarvatn, Iceland: Hot Springs, Cave Homes and Geothermal Bread",
+      "d": "2026-11-08",
+      "n": [
+        "Hot Springs",
+        "Cave Homes",
+        "Geothermal Bread"
+      ]
+    },
+    {
+      "t": "Reykjadalur, Iceland: Hot Springs, Thin Ground and Mountain Folklore",
+      "d": "2026-11-05",
+      "n": [
+        "Hot Springs",
+        "Thin Ground",
+        "Mountain Folklore",
+        "Nicole Rakowski"
+      ]
+    },
+    {
+      "t": "Hveragerði, Iceland: Geothermal Heat, Greenhouses and the Poets' Colony",
+      "d": "2026-11-02",
+      "n": [
+        "Geothermal Heat",
+        "Poets' Colony"
+      ]
+    },
+    {
+      "t": "Brúarfoss, Iceland: Blue Water, a Broken Bridge and Skálholt's Bishops",
+      "d": "2026-10-30",
+      "n": [
+        "Blue Water",
+        "Broken Bridge"
+      ]
+    },
+    {
+      "t": "Kerið, Iceland: A Collapsed Volcano, a Groundwater Lake and the Nykur",
+      "d": "2026-10-27",
+      "n": [
+        "Collapsed Volcano",
+        "Groundwater Lake",
+        "Iceland's Golden Circle"
+      ]
+    },
+    {
+      "t": "Selfoss, Iceland: The Bridge Collapse, Earthquake and Rebuilt Old Town",
+      "d": "2026-10-25",
+      "n": [
+        "Bridge Collapse",
+        "Rebuilt Old Town",
+        "Bobby Fischer’s"
+      ]
+    },
+    {
+      "t": "Gullfoss, Iceland: Sigríður's Court Case and the Farm Beside the Falls",
+      "d": "2026-10-24",
+      "n": [
+        "Court Case",
+        "Farm Beside",
+        "At Gullfoss"
+      ]
+    },
+    {
+      "t": "Öxarárfoss, Þingvellir, Iceland: A Diverted River and the Drowning Pool",
+      "d": "2026-10-23",
+      "n": [
+        "Diverted River",
+        "Drowning Pool",
+        "Grand Verdict",
+        "New Year's"
+      ]
+    },
+    {
+      "t": "Silfra, Þingvellir, Iceland: Clear Water, Cold Shock and the Long Glacier",
+      "d": "2026-10-22",
+      "n": [
+        "Clear Water",
+        "Cold Shock",
+        "Long Glacier",
+        "In Silfra",
+        "Troll Hair"
+      ]
+    },
+    {
+      "t": "Geysir & Strokkur, Iceland: Steam, Silica and Waiting in Haukadalur",
+      "d": "2026-10-21",
+      "n": [
+        "In Iceland's Haukadalur",
+        "From Laugarfjall"
+      ]
+    },
+    {
+      "t": "Thingvellir: Tectonic Plates, the Alþing and Iceland’s Law Rock",
+      "d": "2026-10-19",
+      "n": [
+        "Tectonic Plates",
+        "Iceland’s Law Rock",
+        "At Thingvellir",
+        "North American",
+        "Law Rock"
+      ]
+    },
+    {
+      "t": "Reykjanesbær, Iceland: Keflavík, Njarðvík and Hafnir Beyond the Airport",
+      "d": "2026-10-08",
+      "n": [
+        "Hafnir Beyond",
+        "At Hafnir",
+        "Nearby Hvalsneskirkja"
+      ]
+    },
+    {
+      "t": "Grindavík, Iceland: Rifting, Evacuation and Interrupted Life on Reykjanes",
+      "d": "2026-10-07",
+      "n": [
+        "Interrupted Life",
+        "Around Svartsengi"
+      ]
+    },
+    {
+      "t": "Suðurnesjabær, Iceland: Garður, Sandgerði and the Cold War Coast",
+      "d": "2026-10-06",
+      "n": [
+        "Cold War Coast",
+        "Outside Rockville Air Station",
+        "Little America",
+        "Cold War"
+      ]
+    },
+    {
+      "t": "Krýsuvík, Seltún and Kleifarvatn: Iceland’s Fracture Zone",
+      "d": "2026-07-30",
+      "n": [
+        "Iceland’s Fracture Zone",
+        "Iceland’s Reykjanes Peninsula",
+        "Into Kleifarvatn"
+      ]
+    },
+    {
+      "t": "Fagradalsfjall Aftermath, Iceland: Geldingadalir, Meradalir and Litli-Hrútur",
+      "d": "2026-07-22",
+      "n": [
+        "Fagradalsfjall Aftermath"
+      ]
+    },
+    {
+      "t": "Reykjanes Rift Trinity, Iceland: Bridge Between Continents, Stampar and Sandvík",
+      "d": "2026-07-20",
+      "n": [
+        "Reykjanes Rift Trinity",
+        "Bridge Between Continents",
+        "Iceland’s Reykjanes Peninsula",
+        "At Stampar"
+      ]
+    },
+    {
+      "t": "Reykjanesviti, Iceland: The Bronze Bird Staring at Eldey",
+      "d": "2026-06-06",
+      "n": [
+        "Bronze Bird Staring",
+        "Great Auks",
+        "Great Auk",
+        "North Atlantic"
+      ]
+    },
+    {
+      "t": "Gunnuhver, Iceland: The Ball of Yarn Trap - Gunna’s Ghost Beneath Reykjanes",
+      "d": "2026-06-04",
+      "n": [
+        "Yarn Trap",
+        "Gunna’s Ghost Beneath Reykjanes",
+        "Reykjanes Peninsula"
+      ]
+    },
+    {
+      "t": "Blue Lagoon The Industrial Accident Behind Iceland’s Most Famous Spa",
+      "d": "2026-06-03",
+      "n": [
+        "Blue Lagoon The Industrial",
+        "Accident Behind Iceland’s Most",
+        "Famous Spa",
+        "Blue Lagoon",
+        "Reykjanes Peninsula"
+      ]
+    }
+  ]
 }

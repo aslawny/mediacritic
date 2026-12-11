@@ -29,36 +29,638 @@
   "updatedAt": "2026-12-10",
   "episodes_recents": [
     {
+      "titre": "Emma Corrin",
+      "date": "2026-12-10",
+      "noms": [
+        "One Nightstand",
+        "Charlotte Owen",
+        "Emma Corrin",
+        "Emma Corrin’s One Nightstand",
+        "Jack Lowden",
+        "Olivia Colman",
+        "Rufus Sewell",
+        "Louis Partridge"
+      ],
+      "audio": "https://traffic.megaphone.fm/APO9146183690.mp3",
+      "duree": 2715
+    },
+    {
+      "titre": "Natalie Portman",
+      "date": "2026-12-07",
+      "noms": [
+        "One Nightstand",
+        "Charlotte Owen",
+        "Natalie Portman",
+        "Elena Ferrante’s",
+        "Lena Dunham’s",
+        "Good Sex",
+        "Natalie Portman’s One Nightstand",
+        "Feel Bad About My"
+      ],
+      "audio": "https://traffic.megaphone.fm/APO9339617382.mp3",
+      "duree": 2461
+    },
+    {
+      "titre": "Gemma Chan",
+      "date": "2026-12-04",
+      "noms": [
+        "One Nightstand",
+        "Charlotte Owen",
+        "Crazy Rich Asians",
+        "Gemma Chan",
+        "Five Star Weekend",
+        "Gemma Chan’s One Nightstand",
+        "His Dark Materials",
+        "Philip Pullman The Old"
+      ],
+      "audio": "https://traffic.megaphone.fm/APO5517955259.mp3",
+      "duree": 2527
+    },
+    {
+      "titre": "Madison Hu",
+      "date": "2026-12-01",
+      "noms": [
+        "One Nightstand",
+        "Charlotte Owen",
+        "Disney Channel",
+        "Madison Hu",
+        "Madison Hu’s One Nightstand",
+        "Julie Garner",
+        "Hudson Williams",
+        "Netflix’s The Altruists"
+      ],
+      "audio": "https://traffic.megaphone.fm/APO3310588016.mp3",
+      "duree": 3361
+    },
+    {
       "titre": "Rob Lowe",
       "date": "2026-11-24",
+      "noms": [
+        "One Nightstand",
+        "Charlotte Owen",
+        "Malibu Brat Pack",
+        "Rob Lowe",
+        "Joan Didion",
+        "Elmo’s Fire’s Billy Hicks",
+        "Rob Lowe’s One Nightstand",
+        "It Takes"
+      ],
       "audio": "https://traffic.megaphone.fm/APO4566925826.mp3",
       "duree": 2651
-    },
-    {
-      "titre": "Zazie Beetz",
-      "date": "2026-11-11",
-      "audio": "https://traffic.megaphone.fm/APO6346873140.mp3",
-      "duree": 3202
-    },
-    {
-      "titre": "Sophia Bush",
-      "date": "2026-10-27",
-      "audio": "https://traffic.megaphone.fm/APO5250265256.mp3",
-      "duree": 3842
-    },
-    {
-      "titre": "Daisy Edgar-Jones",
-      "date": "2026-10-16",
-      "audio": "https://traffic.megaphone.fm/APO4632917425.mp3",
-      "duree": 3160
-    },
-    {
-      "titre": "Kit Harington",
-      "date": "2026-09-29",
-      "audio": "https://traffic.megaphone.fm/APO1254066911.mp3",
-      "duree": 3163
     }
   ],
-  "derniere_activite": "2026-11-24",
-  "frequence_jours": 11
+  "derniere_activite": "2026-12-10",
+  "frequence_jours": 3,
+  "passages": [
+    {
+      "t": "Emma Corrin",
+      "d": "2026-12-10",
+      "n": [
+        "Emma Corrin",
+        "Emma Corrin’s One Nightstand",
+        "Jack Lowden",
+        "Olivia Colman",
+        "Rufus Sewell"
+      ]
+    },
+    {
+      "t": "Natalie Portman",
+      "d": "2026-12-07",
+      "n": [
+        "Natalie Portman",
+        "Elena Ferrante’s",
+        "Lena Dunham’s",
+        "Good Sex",
+        "Natalie Portman’s One Nightstand"
+      ]
+    },
+    {
+      "t": "Gemma Chan",
+      "d": "2026-12-04",
+      "n": [
+        "Gemma Chan",
+        "Crazy Rich Asians",
+        "Five Star Weekend",
+        "Gemma Chan’s One Nightstand",
+        "His Dark Materials"
+      ]
+    },
+    {
+      "t": "Madison Hu",
+      "d": "2026-12-01",
+      "n": [
+        "Madison Hu",
+        "Disney Channel",
+        "Madison Hu’s One Nightstand",
+        "Julie Garner",
+        "Hudson Williams"
+      ]
+    },
+    {
+      "t": "Rob Lowe",
+      "d": "2026-11-24",
+      "n": [
+        "Rob Lowe",
+        "Malibu Brat Pack",
+        "Joan Didion",
+        "Elmo’s Fire’s Billy Hicks",
+        "Rob Lowe’s One Nightstand"
+      ]
+    },
+    {
+      "t": "Zazie Beetz",
+      "d": "2026-11-11",
+      "n": [
+        "Zazie Beetz",
+        "John Steinbeck’s Cathy",
+        "Zazie Beetz’s One Nightstand",
+        "Yuval Noah",
+        "Stephen Graham"
+      ]
+    },
+    {
+      "t": "Sophia Bush",
+      "d": "2026-10-27",
+      "n": [
+        "Sophia Bush",
+        "Gloria Steinem",
+        "Sophia Bush’s One Nightstand",
+        "Tiny Beautiful Things",
+        "Cheryl Strayed"
+      ]
+    },
+    {
+      "t": "Daisy Edgar-Jones",
+      "d": "2026-10-16",
+      "n": [
+        "Daisy Edgar-Jones",
+        "Normal People",
+        "Paul Mescal",
+        "Perseus Jackson",
+        "Daisy Edgar-Jones’ One Nightstand"
+      ]
+    },
+    {
+      "t": "Kit Harington",
+      "d": "2026-09-29",
+      "n": [
+        "Kit Harington",
+        "Harry Potter",
+        "Kit Harington’s One Nightstand",
+        "Human Heart",
+        "Potter Series"
+      ]
+    },
+    {
+      "t": "Nick Robinson",
+      "d": "2026-09-26",
+      "n": [
+        "Nick Robinson",
+        "Raymond Carver",
+        "Nick Robinson’s One Nightstand",
+        "Where I'm Calling From",
+        "Selected Stories"
+      ]
+    },
+    {
+      "t": "Ethan Hawke",
+      "d": "2026-09-24",
+      "n": [
+        "Ethan Hawke",
+        "For Bustle’s",
+        "Strand Bookstore",
+        "Animal Family",
+        "Dave Eggers"
+      ]
+    },
+    {
+      "t": "Zoe Kazan",
+      "d": "2026-09-22",
+      "n": [
+        "Zoe Kazan",
+        "Toni Morrison",
+        "Florence Pugh",
+        "Zoe Kazan’s One Nightstand",
+        "John Steinbeck Who Will"
+      ]
+    },
+    {
+      "t": "Hasan Minhaj",
+      "d": "2026-09-18",
+      "n": [
+        "Hasan Minhaj",
+        "Judy Blume",
+        "Beverly Cleary",
+        "Craig David",
+        "Hasan Minhaj’s One Nightstand"
+      ]
+    },
+    {
+      "t": "Domhnall Gleeson",
+      "d": "2026-09-15",
+      "n": [
+        "Domhnall Gleeson",
+        "Roald Dahl’s",
+        "Never Let Me Go",
+        "About Time",
+        "Domhnall Gleeson’s One Nightstand"
+      ]
+    },
+    {
+      "t": "Carly Rae Jepsen",
+      "d": "2026-09-01",
+      "n": [
+        "Carly Rae Jepsen",
+        "Call Me Maybe",
+        "Hate About You",
+        "Lena Dunham",
+        "Carly Rae Jepsen’s One"
+      ]
+    },
+    {
+      "t": "D’Arcy Carden",
+      "d": "2026-08-18",
+      "n": [
+        "Arcy Carden",
+        "Kristen Bell",
+        "Arcy Carden’s One Nightstand",
+        "Good Girls Will Cry",
+        "Melissa Auf"
+      ]
+    },
+    {
+      "t": "Emmy Rossum",
+      "d": "2026-07-28",
+      "n": [
+        "Emmy Rossum",
+        "Real Housewives",
+        "Rhode Island",
+        "Emmy Rossum's One Nightstand",
+        "Half His Age"
+      ]
+    },
+    {
+      "t": "John Leguizamo",
+      "d": "2026-07-07",
+      "n": [
+        "John Leguizamo",
+        "Tony Award",
+        "Tom Holland",
+        "Baz Luhrmann's",
+        "John Leguizamo’s One Nightstand"
+      ]
+    },
+    {
+      "t": "Ana Gasteyer",
+      "d": "2026-06-02",
+      "n": [
+        "Ana Gasteyer",
+        "Mean Girls",
+        "Tina Fey",
+        "Lindsay Lohan",
+        "Ana Gasteyer’s One Nightstand"
+      ]
+    },
+    {
+      "t": "Lewis Pullman",
+      "d": "2026-05-13",
+      "n": [
+        "Lewis Pullman",
+        "Top Gun",
+        "Outer Range",
+        "Bill Pullman",
+        "Remarkably Bright Creatures"
+      ]
+    },
+    {
+      "t": "Julia Louis-Dreyfus",
+      "d": "2026-05-05",
+      "n": [
+        "Julia Louis-Dreyfus",
+        "Julia Louis-Dreyfus’s One Nightstand",
+        "Olive Kitteridge",
+        "Elizabeth Strout The Nickel",
+        "Colson Whitehead Small Things"
+      ]
+    },
+    {
+      "t": "Colman Domingo",
+      "d": "2026-04-28",
+      "n": [
+        "Colman Domingo",
+        "Steven Spielberg",
+        "Colman Domingo’s One Nightstand",
+        "Garson Kanin",
+        "Theater Kid"
+      ]
+    },
+    {
+      "t": "Elizabeth Banks",
+      "d": "2026-04-14",
+      "n": [
+        "Elizabeth Banks",
+        "Colson Whitehead",
+        "Effie Trinkets",
+        "Matthew Macfadyen",
+        "Elizabeth Banks’s One Nightstand"
+      ]
+    },
+    {
+      "t": "Caitriona Balfe",
+      "d": "2026-03-31",
+      "n": [
+        "Caitriona Balfe",
+        "Daphne du Maurier",
+        "Caitriona Balfe’s One Nightstand",
+        "Soldier Sailor",
+        "Claire Kilroy"
+      ]
+    },
+    {
+      "t": "Viola Davis",
+      "d": "2026-03-17",
+      "n": [
+        "Viola Davis",
+        "New York Times No",
+        "Richard Wright",
+        "August Wilson",
+        "Viola Davis’ One Nightstand"
+      ]
+    },
+    {
+      "t": "Daniel Radcliffe",
+      "d": "2026-03-10",
+      "n": [
+        "Daniel Radcliffe",
+        "Harry Potter",
+        "Daniel Radcliffe’s One Nightstand",
+        "Madeline Miller The Surgeon",
+        "Simon Winchester How"
+      ]
+    },
+    {
+      "t": "Lisa Rinna",
+      "d": "2026-03-03",
+      "n": [
+        "Lisa Rinna",
+        "Lisa Rinna’s One Nightstand",
+        "Rhonda Byrne The Road",
+        "Less Traveled",
+        "Positive Thinking"
+      ]
+    },
+    {
+      "t": "Jennifer Garner",
+      "d": "2026-02-24",
+      "n": [
+        "Jennifer Garner",
+        "Little Women",
+        "Judy Greer",
+        "Jennifer Garner’s One Nightstand",
+        "Louisa May Alcott Charlotte’s"
+      ]
+    },
+    {
+      "t": "Jennette McCurdy",
+      "d": "2026-01-27",
+      "n": [
+        "New York Times",
+        "I’m Glad My Mom",
+        "Fireworks Every Night",
+        "Children By Tom",
+        "Talented Mr"
+      ]
+    },
+    {
+      "t": "Felicity Jones",
+      "d": "2025-12-16",
+      "n": [
+        "Felicity Jones",
+        "Brummie Felicity Jones",
+        "Virginia Woolf",
+        "Worst Witch",
+        "Jyn Erso’s"
+      ]
+    },
+    {
+      "t": "Jessie Buckley",
+      "d": "2025-12-09",
+      "n": [
+        "Jessie Buckley",
+        "Christian Bale",
+        "Maggie Gyllenhaal's The Bride",
+        "Jean Rhys",
+        "Jessie Buckley's One Nightstand"
+      ]
+    },
+    {
+      "t": "Elizabeth Olsen",
+      "d": "2025-11-25",
+      "n": [
+        "Elizabeth Olsen",
+        "Marvel’s Scarlet Witch",
+        "Elizabeth Olsen’s One Nightstand",
+        "We Cease",
+        "Understand The World"
+      ]
+    },
+    {
+      "t": "Haley Lu Richardson",
+      "d": "2025-11-18",
+      "n": [
+        "Haley Lu Richardson",
+        "White Lotus",
+        "Taylor Swift",
+        "Haley Lu Richardson’s One",
+        "Lisa Taddeo"
+      ]
+    },
+    {
+      "t": "Allison Williams",
+      "d": "2025-11-11",
+      "n": [
+        "Allison Williams",
+        "Samantha Leach",
+        "Homer’s Odyssey",
+        "Lena Dunham",
+        "Allison Williams’ One Nightstand"
+      ]
+    },
+    {
+      "t": "Penn Badgley",
+      "d": "2025-11-04",
+      "n": [
+        "Penn Badgley",
+        "Penn Badley",
+        "James Baldwin",
+        "Joe Goldberg’s",
+        "Fire Next Time"
+      ]
+    },
+    {
+      "t": "Judd Apatow",
+      "d": "2025-10-28",
+      "n": [
+        "Judd Apatow",
+        "Samantha Leach",
+        "Steve Martin",
+        "Judd Apatow’s One Nightstand",
+        "Born Standing Up"
+      ]
+    },
+    {
+      "t": "Lena Waithe",
+      "d": "2025-10-24",
+      "n": [
+        "Lena Waithe",
+        "Emmy Award-winning",
+        "Issa Rae",
+        "Lena Waithe’s One Nightstand",
+        "Sky Full"
+      ]
+    },
+    {
+      "t": "Mindy Kaling",
+      "d": "2025-10-21",
+      "n": [
+        "Mindy Kaling",
+        "Steve Carrell",
+        "Mindy Kaling's One Nightstand",
+        "Serial Killer",
+        "Not Suitable"
+      ]
+    },
+    {
+      "t": "Lukas Gage",
+      "d": "2025-10-14",
+      "n": [
+        "Lukas Gage",
+        "Samantha Leach",
+        "Wrote This",
+        "Julia Fox’s Down",
+        "Jennifer Coolidge"
+      ]
+    },
+    {
+      "t": "Jesse Williams",
+      "d": "2025-10-03",
+      "n": [
+        "Jesse Williams",
+        "Samantha Leach",
+        "Hotel Costiera",
+        "Tory Burch",
+        "Malidoma Patrice"
+      ]
+    },
+    {
+      "t": "Brittany Snow",
+      "d": "2025-09-30",
+      "n": [
+        "Brittany Snow",
+        "Hunting Wives",
+        "September Letters",
+        "Magical Thinking",
+        "Untethered Soul"
+      ]
+    },
+    {
+      "t": "Jay Ellis",
+      "d": "2025-09-16",
+      "n": [
+        "Jay Ellis",
+        "Bell Hooks",
+        "Chain-Gang All-Star",
+        "Nana Kwame Adjei",
+        "About Love"
+      ]
+    },
+    {
+      "t": "Issa Rae",
+      "d": "2025-09-10",
+      "n": [
+        "Issa Rae",
+        "Should Be Smarter",
+        "Be Disliked",
+        "Free Yourself",
+        "Change Your Life"
+      ]
+    },
+    {
+      "t": "Zosia Mamet",
+      "d": "2025-08-20",
+      "n": [
+        "Zosia Mamet",
+        "David Sedaris",
+        "Jane Austen",
+        "Slow Days",
+        "Fast Company"
+      ]
+    },
+    {
+      "t": "Justine Lupe",
+      "d": "2025-07-29",
+      "n": [
+        "Justine Lupe",
+        "Nobody Wants This",
+        "Timothy Simons",
+        "Hundred Years",
+        "Brilliant Friend Neapolitan Novels"
+      ]
+    },
+    {
+      "t": "Michelle Zauner",
+      "d": "2025-06-26",
+      "n": [
+        "Michelle Zauner",
+        "Japanese Breakfast",
+        "Crying In",
+        "Infinite Jest",
+        "David Foster Wallace Anagrams"
+      ]
+    },
+    {
+      "t": "Celine Song",
+      "d": "2025-06-13",
+      "n": [
+        "Celine Song",
+        "Past Lives",
+        "Oscar-nominee Celine Song",
+        "Person Be",
+        "Razor's Edge"
+      ]
+    },
+    {
+      "t": "Tommy Dorfman",
+      "d": "2025-05-26",
+      "n": [
+        "Tommy Dorfman",
+        "Reasons Why",
+        "Running With Scissors",
+        "Through Clear Water",
+        "Pool Painted Black"
+      ]
+    },
+    {
+      "t": "Tinx",
+      "d": "2025-05-05",
+      "n": [
+        "New York Times",
+        "Sun Also Rises",
+        "Vanity Fair Diaries",
+        "Wedding People",
+        "Little Life"
+      ]
+    },
+    {
+      "t": "Sarah Jessica Parker",
+      "d": "2025-04-29",
+      "n": [
+        "Sarah Jessica Parker",
+        "Booker Prize",
+        "Sam Leach",
+        "These Days",
+        "Bee Sting"
+      ]
+    }
+  ]
 }

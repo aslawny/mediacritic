@@ -40,12 +40,18 @@
     {
       "titre": "Tu préfères? avec Teddy Férent",
       "date": "2022-12-03",
+      "noms": [
+        "Teddy Férent"
+      ],
       "audio": "https://anchor.fm/s/6d92bb1c/podcast/play/61566043/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-11-2%2Fb79ccbdd-bb04-5afc-87ee-32bd55c5038b.mp3",
       "duree": 2552
     },
     {
       "titre": "Message du Père Noël - Calendrier de l'avent",
       "date": "2022-12-01",
+      "noms": [
+        "Père Noël"
+      ],
       "audio": "https://anchor.fm/s/6d92bb1c/podcast/play/61469963/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-10-30%2F300266459-44100-2-991ada4f84c.m4a",
       "duree": 252
     },
@@ -57,5 +63,73 @@
     }
   ],
   "derniere_activite": "2022-12-21",
-  "frequence_jours": 17
+  "frequence_jours": 17,
+  "passages": [
+    {
+      "t": "Tu préfères? avec Teddy Férent",
+      "d": "2022-12-03",
+      "n": [
+        "Teddy Férent"
+      ]
+    },
+    {
+      "t": "Message du Père Noël - Calendrier de l'avent",
+      "d": "2022-12-01",
+      "n": [
+        "Message du Père Noël",
+        "Père Noël"
+      ]
+    },
+    {
+      "t": "Le meilleur endroit à Bruxelles",
+      "d": "2022-09-26",
+      "n": [
+        "Parc Cinquantenaire",
+        "Place Poelart",
+        "Manneken Pis",
+        "Mont des Arts",
+        "Regis Canon"
+      ]
+    },
+    {
+      "t": "Le numérique responsable - Hors série #1",
+      "d": "2022-04-19",
+      "n": [
+        "Jules Delcon"
+      ]
+    },
+    {
+      "t": "Episode 1er avril: Ketchup vs Mayonnaise (feat Babor Lelefan)",
+      "d": "2022-04-01",
+      "n": [
+        "Babor Lelefan"
+      ]
+    },
+    {
+      "t": "Apple vs Google",
+      "d": "2022-02-23",
+      "n": [
+        "Patrick Beja",
+        "Stratégie Apple",
+        "Stratégie Google",
+        "Conclusion Stratégie",
+        "Apple Store"
+      ]
+    },
+    {
+      "t": "Romains vs Vikings",
+      "d": "2021-12-01",
+      "n": [
+        "Empire Romain"
+      ]
+    },
+    {
+      "t": "Star Wars vs Harry Potter",
+      "d": "2021-09-29",
+      "n": [
+        "Star Wars",
+        "Harry Potter"
+      ]
+    }
+  ]
 }

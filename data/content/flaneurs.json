@@ -31,18 +31,30 @@
     {
       "titre": "[Place] Parvis Notre-Dame",
       "date": "2026-01-31",
+      "noms": [
+        "Ville Lumière",
+        "Parvis Notre-Dame"
+      ],
       "audio": "https://anchor.fm/s/10946fc80/podcast/play/114807140/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-0-31%2F533210e8-e4f2-5011-a537-834ed44b5e7d.mp3",
       "duree": 667
     },
     {
       "titre": "[Quartier] Montmartre",
       "date": "2025-10-09",
+      "noms": [
+        "Maison Rose",
+        "Amélie Poulain",
+        "Place des Abbesses"
+      ],
       "audio": "https://anchor.fm/s/10946fc80/podcast/play/109441761/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-9%2F04a56214-4751-df11-f38c-86ac80f639f7.mp3",
       "duree": 2024
     },
     {
       "titre": "[Place] Palais Royal",
       "date": "2025-09-20",
+      "noms": [
+        "Palais Royal"
+      ],
       "audio": "https://anchor.fm/s/10946fc80/podcast/play/108206549/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-8-16%2Fbd6d178f-49ca-403d-f7c3-dcdcc68a9bdb.mp3",
       "duree": 693
     },
@@ -60,5 +72,31 @@
     }
   ],
   "derniere_activite": "2026-01-31",
-  "frequence_jours": 19
+  "frequence_jours": 19,
+  "passages": [
+    {
+      "t": "[Place] Parvis Notre-Dame",
+      "d": "2026-01-31",
+      "n": [
+        "Parvis Notre-Dame",
+        "Ville Lumière"
+      ]
+    },
+    {
+      "t": "[Quartier] Montmartre",
+      "d": "2025-10-09",
+      "n": [
+        "Maison Rose",
+        "Amélie Poulain",
+        "Place des Abbesses"
+      ]
+    },
+    {
+      "t": "[Place] Palais Royal",
+      "d": "2025-09-20",
+      "n": [
+        "Palais Royal"
+      ]
+    }
+  ]
 }

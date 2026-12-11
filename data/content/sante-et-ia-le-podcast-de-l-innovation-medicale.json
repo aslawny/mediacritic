@@ -30,36 +30,143 @@
   "updatedAt": "2026-12-10",
   "episodes_recents": [
     {
+      "titre": "Comment rentabiliser son abonnement ChatGPT avec une seule tâche ? Le pari de l’IA proactive",
+      "date": "2026-12-09",
+      "noms": [
+        "Dr Lounes"
+      ],
+      "audio": "https://anchor.fm/s/1063e7770/podcast/play/130995548/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-9%2F91942200-627b-cfec-4025-02d09cdaff3e.mp3",
+      "duree": 388
+    },
+    {
+      "titre": "IA en médecine : la fracture est-elle vraiment une question de génération ?",
+      "date": "2026-11-30",
+      "noms": [
+        "Dr Lounes"
+      ],
+      "audio": "https://anchor.fm/s/1063e7770/podcast/play/130051024/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-25%2Fc41fb5ae-6c9c-4b19-b39a-10275d92e488.mp3",
+      "duree": 429
+    },
+    {
       "titre": "ChatGPT dans les logiciels de santé : que peuvent faire les agents IA ?",
       "date": "2026-11-21",
+      "noms": [
+        "Dr Lounes"
+      ],
       "audio": "https://anchor.fm/s/1063e7770/podcast/play/129831496/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-20%2Fe825db5b-f290-e019-ecb1-2837fda82906.mp3",
       "duree": 429
     },
     {
       "titre": "Gemini à l’hôpital : ce que Google promet aux soignants",
       "date": "2026-11-14",
+      "noms": [
+        "Oracle Health",
+        "Dr Lounes"
+      ],
       "audio": "https://anchor.fm/s/1063e7770/podcast/play/129393838/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2Fd794ab3d-0803-8740-ec54-a0765456b109.mp3",
       "duree": 440
     },
     {
       "titre": "OpenEvidence Learn : l’IA se lance dans la formation médicale",
       "date": "2026-11-05",
+      "noms": [
+        "Dr Lounes"
+      ],
       "audio": "https://anchor.fm/s/1063e7770/podcast/play/128840931/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-5%2F045c2083-4fea-d7b5-2aa3-63c69e38e7ae.mp3",
       "duree": 422
-    },
-    {
-      "titre": "Agents IA au cabinet : impôts, compta, contrats… que déléguer ?",
-      "date": "2026-10-18",
-      "audio": "https://anchor.fm/s/1063e7770/podcast/play/127684138/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-18%2Fefd979c3-d82f-b430-d604-06c56ac3c7c0.mp3",
-      "duree": 534
-    },
-    {
-      "titre": "IA médicale : quand les modèles évoluent plus vite que les essais cliniques",
-      "date": "2026-08-25",
-      "audio": "https://anchor.fm/s/1063e7770/podcast/play/124706471/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-7-25%2Fb0eb0f91-6014-ddd0-9264-978a492451ba.mp3",
-      "duree": 509
     }
   ],
-  "derniere_activite": "2026-11-21",
-  "frequence_jours": 17
+  "derniere_activite": "2026-12-09",
+  "frequence_jours": 9,
+  "passages": [
+    {
+      "t": "Gemini à l’hôpital : ce que Google promet aux soignants",
+      "d": "2026-11-14",
+      "n": [
+        "Oracle Health"
+      ]
+    },
+    {
+      "t": "Agents IA au cabinet : impôts, compta, contrats… que déléguer ?",
+      "d": "2026-10-18",
+      "n": [
+        "Claude Cowork",
+        "Muse de Meta",
+        "Small Busines"
+      ]
+    },
+    {
+      "t": "IA médicale : quand les modèles évoluent plus vite que les essais cliniques",
+      "d": "2026-08-25",
+      "n": [
+        "Nature Medicine",
+        "Digital Medicine"
+      ]
+    },
+    {
+      "t": "Téléconsultation : l’IA de Google fait-elle vraiment mieux que les médecins ?",
+      "d": "2026-08-13",
+      "n": [
+        "Google Research",
+        "Découvrir Elliacare"
+      ]
+    },
+    {
+      "t": "Le Secret Dévoilé pour Choisir son IA -Santé en 2026",
+      "d": "2026-07-17",
+      "n": [
+        "Secret Dévoilé"
+      ]
+    },
+    {
+      "t": "La start-up du coin de table et le tsunami du Vibe Coding",
+      "d": "2025-12-20",
+      "n": [
+        "Vibe Coding"
+      ]
+    },
+    {
+      "t": "L’IA en santé : est-ce qu’on en fait trop… ou pas assez ?",
+      "d": "2025-10-26",
+      "n": [
+        "Découvrir Elliacare"
+      ]
+    },
+    {
+      "t": "ChatGPT ≠ GPT-5 ≠ Perplexity : comprendre enfin la différence",
+      "d": "2025-09-08",
+      "n": [
+        "Découvrir Elliacare"
+      ]
+    },
+    {
+      "t": "IA et Automatisation en Santé : Opportunités, Risques et Bonnes Pratiques",
+      "d": "2025-08-30",
+      "n": [
+        "Bonnes Pratiques"
+      ]
+    },
+    {
+      "t": "IA Santé – Système RAG : Adieu ChatGPT, bonjour la souveraineté ?",
+      "d": "2025-07-05",
+      "n": [
+        "Retrieval-Augmented Generation"
+      ]
+    },
+    {
+      "t": "IA générative en santé : hallucinations, symptômes et traitements",
+      "d": "2025-06-30",
+      "n": [
+        "Retrieval Augmented Generation"
+      ]
+    },
+    {
+      "t": "IA Générative en Santé : Révolution Clinique ou Illusion Numérique ?",
+      "d": "2025-06-16",
+      "n": [
+        "Révolution Clinique",
+        "Illusion Numérique"
+      ]
+    }
+  ]
 }

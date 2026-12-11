@@ -104,25 +104,29 @@
   "derniere_activite": "2026-10-29",
   "frequence_jours": 120,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-10",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mosthelpful",
+    "releve": "2026-12-11",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "Roch Voisine94",
+        "titre": "Histoire de duo",
+        "texte": "Il y a Tango et Cash, Placid et Muzo, Bouvard et Pécuchet, Simon et Garfunkel, Émile et Images, Véronique et Davina, Breton et Soupault, Sheila et Ringo, Pierre et Gilles… et il y a Winston et Fonz. Trop rares au goût de la majorité silencieuse. On en redemande. Cheers."
+      },
+      {
+        "note": 5,
+        "auteur": "lepseus",
+        "titre": "A écouter",
+        "texte": "Podcast à écouter pour découvrir l'avis de nos 2 amis sur des jeux qui sont un peu passés de mode, ce qui permet de les jouer pas trop cher et d'avoir un peu de retours de la communauté. Le tout, très bien produit dans une très bonne ambiance... Bref, au top"
+      },
+      {
+        "note": 5,
+        "auteur": "barbour lyon",
+        "titre": "Reculer pour mieux juger",
+        "texte": "Analyser le jeu après que le train de la jupe c est ce que propose cette excellente émission, à l instar de fin du Game le débat autour des jeux se fait dans la bonne humeur mais avec une vrai réflexion. Bravo"
+      }
     ]
   },
   "passages": [

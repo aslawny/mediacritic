@@ -31,17 +31,61 @@
   "episodes_recents": [
     {
       "titre": "002 - Git Push - Programmation événementielle (event driven) en Java et Agile Fall",
-      "date": "2022-02-17"
+      "date": "2022-02-17",
+      "noms": [
+        "Agile Fall",
+        "Alexandre Bouchard",
+        "Thierry Luu Huu"
+      ],
+      "audio": "https://podcast.applio.ca/media/2022-02-17-002-Git-Push-Event-driven-et-agile-fall.mp3",
+      "duree": 2463
     },
     {
       "titre": "001 - Git Push - Tester c'est douter",
-      "date": "2022-01-28"
+      "date": "2022-01-28",
+      "noms": [
+        "Louis-Philip Grenier"
+      ],
+      "audio": "https://podcast.applio.ca/media/2022-01-28-001-Git-Push-Tester-cest-douter.mp3",
+      "duree": 3248
     },
     {
       "titre": "Promo podcast Git Push",
-      "date": "2022-01-07"
+      "date": "2022-01-07",
+      "noms": [
+        "Git Push"
+      ],
+      "audio": "https://podcast.applio.ca/media/2022-01-07-Git-push-autopromo-1.mp3",
+      "duree": 22
     }
   ],
   "derniere_activite": "2022-02-17",
-  "frequence_jours": 20
+  "frequence_jours": 20,
+  "passages": [
+    {
+      "t": "002 - Git Push - Programmation événementielle (event driven) en Java et Agile Fall",
+      "d": "2022-02-17",
+      "n": [
+        "Git Push",
+        "Agile Fall",
+        "Alexandre Bouchard",
+        "Thierry Luu Huu"
+      ]
+    },
+    {
+      "t": "001 - Git Push - Tester c'est douter",
+      "d": "2022-01-28",
+      "n": [
+        "Git Push",
+        "Louis-Philip Grenier"
+      ]
+    },
+    {
+      "t": "Promo podcast Git Push",
+      "d": "2022-01-07",
+      "n": [
+        "Git Push"
+      ]
+    }
+  ]
 }

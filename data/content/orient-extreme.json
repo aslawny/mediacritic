@@ -27,36 +27,367 @@
   "updatedAt": "2026-08-07",
   "episodes_recents": [
     {
+      "titre": "Madagascar à travers l’objectif : s’émerveiller devant la beauté de la création",
+      "date": "2026-12-03",
+      "noms": [
+        "Loys Duponchel"
+      ],
+      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/bc762518-6154-471d-9ddc-bed4decf4ad7.mp3?_=1796220233",
+      "duree": 1586
+    },
+    {
       "titre": "Au Cambodge, quand le handicap devient un chemin vers Dieu",
       "date": "2026-11-26",
+      "noms": [
+        "Phnom Penh",
+        "Blanche Audebert",
+        "Missions Étrangères de Paris"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/8bc56d19-5c54-4636-825d-bf387200b634.mp3?_=1795689391",
       "duree": 1536
     },
     {
       "titre": "La mort et l’au-delà en Chine : à la rencontre des mondes invisibles",
       "date": "2026-11-19",
+      "noms": [
+        "Vincent Goossaert"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/b14db091-c405-4ea7-8d62-7fc4d2d971d1.mp3?_=1795014090",
       "duree": 1565
     },
     {
       "titre": "Kosa Pan au royaume de Louis XIV : quand le Siam envoyait son premier ambassadeur en France",
       "date": "2026-11-12",
+      "noms": [
+        "Kosa Pan",
+        "Roi Soleil",
+        "Missions Étrangères de Paris",
+        "Thissana Weerakietsoontorn"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/be415ec3-f2f9-4969-a76f-27cfd66e4658.mp3?_=1794397872",
       "duree": 1560
     },
     {
       "titre": "À vélo de Marseille à la Mongolie : à la rencontre des visages de l’Église",
       "date": "2026-11-05",
+      "noms": [
+        "Louis-Xavier Durieux"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/a5422a87-2930-4690-ba49-56cbfbed11a3.mp3?_=1793882539",
       "duree": 1566
-    },
-    {
-      "titre": "En Malaisie, une infirmière au service des réfugiés birmans : soigner par amour",
-      "date": "2026-10-29",
-      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/cf7b4217-5dd4-4d81-bd4c-32ce31d64ff2.mp3?_=1793178954",
-      "duree": 1544
     }
   ],
-  "derniere_activite": "2026-11-26",
-  "frequence_jours": 7
+  "derniere_activite": "2026-12-03",
+  "frequence_jours": 7,
+  "passages": [
+    {
+      "t": "Madagascar à travers l’objectif : s’émerveiller devant la beauté de la création",
+      "d": "2026-12-03",
+      "n": [
+        "Loys Duponchel"
+      ]
+    },
+    {
+      "t": "Au Cambodge, quand le handicap devient un chemin vers Dieu",
+      "d": "2026-11-26",
+      "n": [
+        "Au Cambodge",
+        "Phnom Penh",
+        "Blanche Audebert",
+        "Missions Étrangères de Paris"
+      ]
+    },
+    {
+      "t": "La mort et l’au-delà en Chine : à la rencontre des mondes invisibles",
+      "d": "2026-11-19",
+      "n": [
+        "Vincent Goossaert"
+      ]
+    },
+    {
+      "t": "Kosa Pan au royaume de Louis XIV : quand le Siam envoyait son premier ambassadeur en France",
+      "d": "2026-11-12",
+      "n": [
+        "Kosa Pan",
+        "Roi Soleil",
+        "Missions Étrangères de Paris",
+        "Thissana Weerakietsoontorn"
+      ]
+    },
+    {
+      "t": "À vélo de Marseille à la Mongolie : à la rencontre des visages de l’Église",
+      "d": "2026-11-05",
+      "n": [
+        "Louis-Xavier Durieux"
+      ]
+    },
+    {
+      "t": "En Malaisie, une infirmière au service des réfugiés birmans : soigner par amour",
+      "d": "2026-10-29",
+      "n": [
+        "En Malaisie",
+        "Victorine Fournier",
+        "Call To Serve"
+      ]
+    },
+    {
+      "t": "À Madagascar, annoncer l’Évangile au cœur d’une culture profondément vivante",
+      "d": "2026-10-22",
+      "n": [
+        "Missions Étrangères de Paris",
+        "Père Édouard Thomé de Charaix"
+      ]
+    },
+    {
+      "t": "Monseigneur Jean-Claude Miche : un évêque missionnaire face aux dilemmes de la colonisation",
+      "d": "2026-10-15",
+      "n": [
+        "Monseigneur Jean-Claude Miche",
+        "Parti des Vosges",
+        "Jean-Claude Miche",
+        "Vincent Chrétienne",
+        "Père Vincent Chrétienne"
+      ]
+    },
+    {
+      "t": "Saint André Kim Taegon : le premier prêtre coréen, une vie donnée jusqu’au martyre",
+      "d": "2026-10-08",
+      "n": [
+        "Saint André Kim Taegon",
+        "André Kim Taegon",
+        "Père André Kujong",
+        "Père André Kujong Kang"
+      ]
+    },
+    {
+      "t": "En Inde, une oasis de paix où le handicap devient une force",
+      "d": "2026-10-01",
+      "n": [
+        "En Inde",
+        "Louise Lucas",
+        "Missions Étrangères de Paris"
+      ]
+    },
+    {
+      "t": "De Paris à Hanoï en stop : une aventure humaine et spirituelle sur les chemins de la Providence",
+      "d": "2026-09-24",
+      "n": [
+        "Parti de Paris",
+        "Quentin Huet"
+      ]
+    },
+    {
+      "t": "La découverte de la présence de Dieu dans les petits bonheurs du quotidien",
+      "d": "2026-09-17",
+      "n": [
+        "Quiterie Porteu"
+      ]
+    },
+    {
+      "t": "ShelterBuddies : reconstruire des maisons et découvrir la force de l’hospitalité",
+      "d": "2026-09-10",
+      "n": [
+        "Côme Gaillard"
+      ]
+    },
+    {
+      "t": "The Little Red Bees : un projet missionnaire chrétien au cœur du chemin de Saint-Jacques de Compostelle",
+      "d": "2026-09-03",
+      "n": [
+        "Little Red Bees",
+        "Saint-Jacques de Compostelle",
+        "Sophia Wang",
+        "Little Red"
+      ]
+    },
+    {
+      "t": "Un couple édifiant de sainteté au coeur de Nagasaki",
+      "d": "2026-06-28",
+      "n": [
+        "Midori Nagai"
+      ]
+    },
+    {
+      "t": "Le rôle fondateur des MEP dans l'expansion du christianisme en Corée",
+      "d": "2026-06-07",
+      "n": [
+        "Corée du Sud",
+        "Journées Mondiales"
+      ]
+    },
+    {
+      "t": "Cieux nouveaux et terre nouvelle, une exposition pour méditer sur l'éternité",
+      "d": "2026-05-31",
+      "n": [
+        "Azénor Chalmel",
+        "Junseok Moi"
+      ]
+    },
+    {
+      "t": "Quel rôle peut jouer la culture dans le processus de réunification des 2 Corée?",
+      "d": "2026-05-25",
+      "n": [
+        "Sophie Rochefort"
+      ]
+    },
+    {
+      "t": "Éducation au Japon et protection de l’enfance : face aux défis de la jeunesse",
+      "d": "2026-05-10",
+      "n": [
+        "Anne Lise"
+      ]
+    },
+    {
+      "t": "Remonter le temps jusqu'aux origines des Missions Etrangères de Paris",
+      "d": "2026-05-04",
+      "n": [
+        "Missions Etrangères de Paris",
+        "Françoise Fauconnet"
+      ]
+    },
+    {
+      "t": "Ad Extra, la référence médiatique pour connaitre l'actualité en Asie",
+      "d": "2026-04-27",
+      "n": [
+        "Ad Extra"
+      ]
+    },
+    {
+      "t": "Confucius contre Aristote, un choc entre la pensée occidentale et orientale",
+      "d": "2026-04-19",
+      "n": [
+        "Guilhem Golfin",
+        "Gilles Baud"
+      ]
+    },
+    {
+      "t": "Marcel Van, apôtre de l'Amour et missionnaire caché",
+      "d": "2026-03-29",
+      "n": [
+        "Marcel Van",
+        "Sainte Thérèse"
+      ]
+    },
+    {
+      "t": "La passionnante culture et histoire cambodgienne à travers des romans français",
+      "d": "2026-03-08",
+      "n": [
+        "Phnom Penh"
+      ]
+    },
+    {
+      "t": "L’homme qui voulait rencontrer les Khmers rouges",
+      "d": "2026-02-15",
+      "n": [
+        "Jean François"
+      ]
+    },
+    {
+      "t": "Les représentations inédites de la Sainte Vierge Marie en Asie",
+      "d": "2026-02-08",
+      "n": [
+        "Sainte Vierge Marie"
+      ]
+    },
+    {
+      "t": "Notre Dame de Vailankani, quand le Ciel descend sur Terre",
+      "d": "2026-02-01",
+      "n": [
+        "Dame de Vailankani",
+        "Sainte Vierge"
+      ]
+    },
+    {
+      "t": "Partir à l'aventure au coeur de l'Inde et faire l'expérience du volontariat",
+      "d": "2026-01-25",
+      "n": [
+        "Père Laurent Bissara",
+        "Missions Étrangères de Paris"
+      ]
+    },
+    {
+      "t": "La dissuasion nucléaire en Asie du Sud-Est, mythe ou réalité?",
+      "d": "2026-01-18",
+      "n": [
+        "Asie du Sud-Est"
+      ]
+    },
+    {
+      "t": "Satoko Kitahara, la Sainte Mère Teresa japonaise",
+      "d": "2026-01-11",
+      "n": [
+        "Satoko Kitahara",
+        "Sainte Mère Teresa",
+        "Hubert de Mestier"
+      ]
+    },
+    {
+      "t": "Régimes dictatoriaux d'Asie, quelles perspectives ?",
+      "d": "2026-01-04",
+      "n": [
+        "Corée du Nord"
+      ]
+    },
+    {
+      "t": "Quand Noël prend des couleurs uniques à Madagascar",
+      "d": "2025-12-21",
+      "n": [
+        "Père Bertrand"
+      ]
+    },
+    {
+      "t": "La représentation artistique de la Vierge Marie en Asie",
+      "d": "2025-12-14",
+      "n": [
+        "Vierge Marie",
+        "Sainte Vierge",
+        "En Asie"
+      ]
+    },
+    {
+      "t": "Une plongée à travers l’immensité des steppes d'Asie centrale",
+      "d": "2025-11-30",
+      "n": [
+        "Diane Angleys",
+        "Anna Robinson"
+      ]
+    },
+    {
+      "t": "Bao Dai, dernier empereur du Vietnam et figure historique passionnante",
+      "d": "2025-11-24",
+      "n": [
+        "Bao Dai"
+      ]
+    },
+    {
+      "t": "Madagascar,une crise politique en parallèle du développement",
+      "d": "2025-11-09",
+      "n": [
+        "Cardinal Désiré"
+      ]
+    },
+    {
+      "t": "L'Asie centrale, un géant méconnu, avec Michael Levystone",
+      "d": "2025-10-27",
+      "n": [
+        "Michael Levystone"
+      ]
+    },
+    {
+      "t": "Mgr Van Thuan, un signe pour notre temps",
+      "d": "2025-10-20",
+      "n": [
+        "Mgr Van Thuan",
+        "Mgr Thuan"
+      ]
+    },
+    {
+      "t": "St Carlo Acutis, une puissante source d'inspiration pour le monde asiatique",
+      "d": "2025-10-12",
+      "n": [
+        "St Carlo Acutis",
+        "Saint Carlo Acutis"
+      ]
+    }
+  ]
 }

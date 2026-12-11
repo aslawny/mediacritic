@@ -82,25 +82,29 @@
   "derniere_activite": "2024-03-05",
   "frequence_jours": 27,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-10",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mosthelpful",
+    "releve": "2026-12-11",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "Josiie14",
+        "titre": "Une pépite",
+        "texte": "Premier épisode captivant grâce à un hôte et une invitée passionnant.es et passionné.es ! Un voyage dans l’histoire de la cocaïne avec un regard moderne et féministe sur la société de l’époque. J’ai hâte d’écouter la suite ! Bravo !"
+      },
+      {
+        "note": 5,
+        "auteur": "Inès Gayrard",
+        "titre": "Excellent",
+        "texte": "C’est un podcast pour les curieux et les amateurs de contenu qualitatif. Merci pour ces interventions et ce format dignes d’intérêt ! Je me languis à chaque fois des nouveaux épisodes, et je suis chaque fois séduite."
+      },
+      {
+        "note": 5,
+        "auteur": "Anouchka22",
+        "titre": "Belle découverte",
+        "texte": "Ce podcast est une vraie pépite, je n’ai pas d’attirance particulière pour l’histoire mais les sujets sont passionnants et il y a beaucoup de pédagogie. De quoi assouvir sa curiosité."
+      }
     ]
   },
   "passages": [

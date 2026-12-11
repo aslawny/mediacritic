@@ -36,6 +36,9 @@
     {
       "titre": "À l'hôpital",
       "date": "2023-05-25",
+      "noms": [
+        "Mamie Violette"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/74159c51-22d8-441a-8678-540fa198241a.mp3?_=1685028398",
       "duree": 232
     },
@@ -48,16 +51,52 @@
     {
       "titre": "Sécu & mutuelles : le duo gagnant",
       "date": "2022-04-01",
+      "noms": [
+        "Apivia Macif Mutuelle"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/c440f3de-760f-402e-9fd2-cd03c678618a.mp3?_=1648822883",
       "duree": 256
     },
     {
       "titre": "C'est quoi une mutuelle ?",
       "date": "2022-04-01",
+      "noms": [
+        "Apivia Macif Mutuelle"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/96a01f00-b338-4ebd-9421-e07869500edd.mp3?_=1648822684",
       "duree": 272
     }
   ],
   "derniere_activite": "2024-10-18",
-  "frequence_jours": 0
+  "frequence_jours": 0,
+  "passages": [
+    {
+      "t": "À l'hôpital",
+      "d": "2023-05-25",
+      "n": [
+        "Mamie Violette"
+      ]
+    },
+    {
+      "t": "Sécu & mutuelles : le duo gagnant",
+      "d": "2022-04-01",
+      "n": [
+        "Apivia Macif Mutuelle"
+      ]
+    },
+    {
+      "t": "C'est quoi une mutuelle ?",
+      "d": "2022-04-01",
+      "n": [
+        "Apivia Macif Mutuelle"
+      ]
+    },
+    {
+      "t": "C'est quoi la sécu ?",
+      "d": "2022-04-01",
+      "n": [
+        "Apivia Macif Mutuelle"
+      ]
+    }
+  ]
 }

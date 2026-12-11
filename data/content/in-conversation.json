@@ -28,36 +28,631 @@
   "updatedAt": "2026-06-15",
   "episodes_recents": [
     {
+      "titre": "Alexandra Flood: A place in the sun",
+      "date": "2026-12-02",
+      "noms": [
+        "Alexandra Flood",
+        "Vienna Philharmonic",
+        "Vienna Volksoper",
+        "Opera Australia",
+        "Magic Flute",
+        "Christopher Lawrence",
+        "Queensland Song",
+        "Puccini’s La Bohème"
+      ],
+      "audio": "https://anchor.fm/s/3e8e6c94/podcast/play/129495679/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-15%2Fd3856ef2-e564-bcdc-ecbf-10917f109cb4.mp3",
+      "duree": 2968
+    },
+    {
       "titre": "Karin Schaupp: Karin’s gift",
       "date": "2026-11-25",
+      "noms": [
+        "Karin Schaupp",
+        "Australian Festival",
+        "Chamber Music",
+        "David Williamson's Lottie's Gift",
+        "Peaceful Australian Guitar Solos"
+      ],
       "audio": "https://anchor.fm/s/3e8e6c94/podcast/play/129018976/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-7%2F91fac26f-1937-52ef-d543-a3a607a14869.mp3",
       "duree": 3239
     },
     {
       "titre": "Alexander Sitkovetsky: Disagreeing agreeably",
       "date": "2026-11-18",
+      "noms": [
+        "Alexander Sitkovetsky",
+        "Yehudi Menuhin",
+        "Leopoldinum Orchestra",
+        "Australian Festival",
+        "Chamber Music",
+        "Sitkovetsky Trio"
+      ],
       "audio": "https://anchor.fm/s/3e8e6c94/podcast/play/129018660/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-7%2F11ea2e48-37e7-fcab-fe11-fefafa7e2a35.mp3",
       "duree": 3340
     },
     {
       "titre": "Vatche Jambazian: Music without a recipe",
       "date": "2026-11-11",
+      "noms": [
+        "Vatche Jambazian",
+        "Omega Ensemble",
+        "Trout Quintet",
+        "Sydney Conservatorium",
+        "New York's Juilliard School",
+        "John Adams",
+        "John Cage",
+        "Bowral Autumn Music Festival"
+      ],
       "audio": "https://anchor.fm/s/3e8e6c94/podcast/play/128551798/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-1%2F16293de8-1326-106b-de2c-92ce7e8899bb.mp3",
       "duree": 2914
     },
     {
       "titre": "Lloyd Van't Hoff: A road less orchestral",
       "date": "2026-11-04",
+      "noms": [
+        "Lloyd Van’t Hoff",
+        "Australian Festival",
+        "Chamber Music",
+        "Charters Towers",
+        "Young Performer",
+        "Arcadia Winds",
+        "Lisa Moore",
+        "Crux Duo"
+      ],
       "audio": "https://anchor.fm/s/3e8e6c94/podcast/play/128525274/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-1%2F92add018-e6f9-4689-2dca-a915d05cbfe1.mp3",
       "duree": 3037
-    },
-    {
-      "titre": "Alexander Krichel: The beauty of no solution",
-      "date": "2026-10-28",
-      "audio": "https://anchor.fm/s/3e8e6c94/podcast/play/128217886/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-27%2F7ad25463-3d2d-3049-8960-4e0c02fef58f.mp3",
-      "duree": 2529
     }
   ],
-  "derniere_activite": "2026-11-25",
-  "frequence_jours": 7
+  "derniere_activite": "2026-12-02",
+  "frequence_jours": 7,
+  "passages": [
+    {
+      "t": "Alexandra Flood: A place in the sun",
+      "d": "2026-12-02",
+      "n": [
+        "Alexandra Flood",
+        "Vienna Philharmonic",
+        "Vienna Volksoper",
+        "Opera Australia",
+        "Magic Flute"
+      ]
+    },
+    {
+      "t": "Karin Schaupp: Karin’s gift",
+      "d": "2026-11-25",
+      "n": [
+        "Karin Schaupp",
+        "Australian Festival",
+        "Chamber Music",
+        "David Williamson's Lottie's Gift",
+        "Peaceful Australian Guitar Solos"
+      ]
+    },
+    {
+      "t": "Alexander Sitkovetsky: Disagreeing agreeably",
+      "d": "2026-11-18",
+      "n": [
+        "Alexander Sitkovetsky",
+        "Yehudi Menuhin",
+        "Leopoldinum Orchestra",
+        "Australian Festival",
+        "Chamber Music"
+      ]
+    },
+    {
+      "t": "Vatche Jambazian: Music without a recipe",
+      "d": "2026-11-11",
+      "n": [
+        "Vatche Jambazian",
+        "Omega Ensemble",
+        "Trout Quintet",
+        "Sydney Conservatorium",
+        "New York's Juilliard School"
+      ]
+    },
+    {
+      "t": "Lloyd Van't Hoff: A road less orchestral",
+      "d": "2026-11-04",
+      "n": [
+        "Lloyd Van't Hoff",
+        "Lloyd Van’t Hoff",
+        "Australian Festival",
+        "Chamber Music",
+        "Charters Towers"
+      ]
+    },
+    {
+      "t": "Alexander Krichel: The beauty of no solution",
+      "d": "2026-10-28",
+      "n": [
+        "Alexander Krichel",
+        "Vladimir Krainev",
+        "Rachmaninoff’s Second Piano Concerto",
+        "Australian Festival",
+        "Chamber Music"
+      ]
+    },
+    {
+      "t": "Christopher Lawrence: Somebody is listening",
+      "d": "2026-10-21",
+      "n": [
+        "Christopher Lawrence",
+        "Nat King Cole",
+        "Leonard Bernstein",
+        "Renaissance Tours",
+        "Diemen's Band"
+      ]
+    },
+    {
+      "t": "Bomsori Kim: Sound of spring",
+      "d": "2026-10-14",
+      "n": [
+        "Bomsori Kim",
+        "South Korean",
+        "Sydney Symphony Orchestra",
+        "Tchaikovsky’s Violin Concerto"
+      ]
+    },
+    {
+      "t": "Pieter Wispelwey: The inner dialogue",
+      "d": "2026-10-07",
+      "n": [
+        "Pieter Wispelwey",
+        "Bach’s Cello Suites",
+        "Benjamin Britten’s",
+        "Anner Bylsma",
+        "Alfred Deller"
+      ]
+    },
+    {
+      "t": "Pekka Kuusisto: Genre optional",
+      "d": "2026-09-30",
+      "n": [
+        "Pekka Kuusisto",
+        "Australian Chamber Orchestra’s Legends",
+        "Sibelius Competition",
+        "Gabriel Kahane",
+        "Australian Chamber Orchestra"
+      ]
+    },
+    {
+      "t": "Simon Phillips: On the edge of our seats",
+      "d": "2026-09-23",
+      "n": [
+        "Simon Phillips",
+        "In Sydney",
+        "Steven Moffat’s The Unfriend",
+        "Sydney Theatre Company",
+        "Muriel’s Wedding"
+      ]
+    },
+    {
+      "t": "Andrew O'Connor: Bass transformations",
+      "d": "2026-09-16",
+      "n": [
+        "Bass-baritone Andrew",
+        "Diemen’s Band",
+        "German Baroque",
+        "Brooke Shelley",
+        "Alice Chance"
+      ]
+    },
+    {
+      "t": "Stephen Layton MBE: Let the music take off",
+      "d": "2026-09-09",
+      "n": [
+        "Stephen Layton",
+        "In Sydney",
+        "Sydney Symphony Orchestra",
+        "Sydney Philharmonia Choirs",
+        "Mozart’s Requiem"
+      ]
+    },
+    {
+      "t": "Claire Edwardes OAM: The revolutionary in me",
+      "d": "2026-09-02",
+      "n": [
+        "Claire Edwardes",
+        "Percussionist Claire Edwardes",
+        "Ensemble Offspring",
+        "Ensemble Offspring’s",
+        "First Nations"
+      ]
+    },
+    {
+      "t": "Nathaniel Parker: He's just an ordinary man",
+      "d": "2026-08-26",
+      "n": [
+        "Nathaniel Parker",
+        "Olivier Award-winning British",
+        "Royal Shakespeare Company",
+        "Dustin Hoffman",
+        "Wolf Hall"
+      ]
+    },
+    {
+      "t": "Sir Howard Panter: Let him entertain you",
+      "d": "2026-08-19",
+      "n": [
+        "Sir Howard Panter",
+        "Trafalgar Entertainment",
+        "Sydney's Theatre Royal",
+        "Jersey Boys",
+        "Lehman Trilogy"
+      ]
+    },
+    {
+      "t": "Alexander Briger AO: Bringing it home",
+      "d": "2026-08-12",
+      "n": [
+        "Alexander Briger",
+        "Conductor Alexander Briger",
+        "Australian World Orchestra",
+        "Sir Charles Mackerras",
+        "Pierre Boulez"
+      ]
+    },
+    {
+      "t": "Håkan Hardenberger: One lifetime is not enough",
+      "d": "2026-08-05",
+      "n": [
+        "In Sydney",
+        "Sydney Symphony Orchestra",
+        "Gruber’s Aerial Trumpet Concerto",
+        "Mark-Anthony Turnage",
+        "Brett Dean"
+      ]
+    },
+    {
+      "t": "Arve Henriksen: Collecting sounds",
+      "d": "2026-07-29",
+      "n": [
+        "Arve Henriksen",
+        "Australian Chamber Orchestra",
+        "From Winter's Stillness",
+        "Trio Mediæval",
+        "Jan Garbarek"
+      ]
+    },
+    {
+      "t": "Gemma Nha: More than a glow up",
+      "d": "2026-07-22",
+      "n": [
+        "Gemma Nha",
+        "Katy Perry",
+        "Voice Kids",
+        "Sydney Conservatorium",
+        "Performing Arts Vienna"
+      ]
+    },
+    {
+      "t": "Tahu Matheson: The real power of opera",
+      "d": "2026-07-15",
+      "n": [
+        "Tahu Matheson",
+        "Opera Australia Head",
+        "Music Tahu Matheson",
+        "In Conversation",
+        "Drover's Wife"
+      ]
+    },
+    {
+      "t": "Benjamin Beilman: Songs without words",
+      "d": "2026-07-08",
+      "n": [
+        "Benjamin Beilman",
+        "In Conversation",
+        "Mendelssohn's Violin Concerto",
+        "Sydney Symphony Orchestra",
+        "Curtis Institute"
+      ]
+    },
+    {
+      "t": "Emma Pearson: Passion is the smell of an oily rag",
+      "d": "2026-07-01",
+      "n": [
+        "Emma Pearson",
+        "New Zealand",
+        "Hessisches Staatstheater Wiesbaden",
+        "Hanna Glawari",
+        "Merry Widow"
+      ]
+    },
+    {
+      "t": "Renato Dolcini: The musician's voice",
+      "d": "2026-06-24",
+      "n": [
+        "Renato Dolcini",
+        "William Christie",
+        "Sir John Eliot Gardiner",
+        "Giovanni Antonini",
+        "Cecilia Bartoli"
+      ]
+    },
+    {
+      "t": "Lawrence Power: Accidental violist",
+      "d": "2026-06-17",
+      "n": [
+        "Lawrence Power",
+        "In Conversation",
+        "Australian Chamber Orchestra’s Isles",
+        "British Isles",
+        "Jonny Greenwood"
+      ]
+    },
+    {
+      "t": "Andrew Bevis: Some people got it",
+      "d": "2026-06-10",
+      "n": [
+        "Andrew Bevis",
+        "London’s West End",
+        "Rocky Horror",
+        "Jerry Springer",
+        "Michael Dorsey"
+      ]
+    },
+    {
+      "t": "Stefan Dohr: Soul of the orchestra",
+      "d": "2026-06-03",
+      "n": [
+        "Stefan Dohr",
+        "Principal Horn",
+        "Berlin Philharmonic",
+        "Claudio Abbado",
+        "Sir Simon Rattle"
+      ]
+    },
+    {
+      "t": "Madeleine Easton: For the love of Bach",
+      "d": "2026-05-27",
+      "n": [
+        "Madeleine Easton",
+        "English Baroque Soloists",
+        "Orchestre Révolutionnaire",
+        "Sir John Eliot Gardiner",
+        "Bach Akademie Australia"
+      ]
+    },
+    {
+      "t": "Dale Barltrop: A chamber concertmaster",
+      "d": "2026-05-20",
+      "n": [
+        "Dale Barltrop",
+        "Melbourne Symphony Orchestra",
+        "Vancouver Symphony Orchestra",
+        "Australian World Orchestra",
+        "Australian Chamber Orchestra"
+      ]
+    },
+    {
+      "t": "Blazey Best: Yours sincerely, a jobbing actor",
+      "d": "2026-05-13",
+      "n": [
+        "Sydney Theatre Company",
+        "Wild Duck",
+        "Glass Menagerie",
+        "Sydney Theatre Awards",
+        "Miracle City"
+      ]
+    },
+    {
+      "t": "Suzy Eddie Izzard: That is the question",
+      "d": "2026-05-06",
+      "n": [
+        "Suzy Eddie Izzard",
+        "Eddie Izzard",
+        "Comedy Store",
+        "Ambassador Theatre",
+        "West End"
+      ]
+    },
+    {
+      "t": "Lynn Ahrens: Writing people's hearts",
+      "d": "2026-04-29",
+      "n": [
+        "Lynn Ahrens",
+        "Stephen Flaherty",
+        "No Importance",
+        "Academy Awards",
+        "Golden Globes"
+      ]
+    },
+    {
+      "t": "Pamela Rabe AM: Diving into the music of language",
+      "d": "2026-04-22",
+      "n": [
+        "Pamela Rabe",
+        "Private Lives",
+        "Glass Menagerie",
+        "Osage County",
+        "Joan Fergusson"
+      ]
+    },
+    {
+      "t": "Sir Donald Runnicles: In an ocean of music",
+      "d": "2026-04-15",
+      "n": [
+        "Sir Donald Runnicles",
+        "Deutsche Oper Berlin",
+        "Scottish Symphony Orchestra",
+        "Sydney Symphony Orchestra",
+        "Grand Teton Music Festival"
+      ]
+    },
+    {
+      "t": "Alan Menken: A whole new world",
+      "d": "2026-04-08",
+      "n": [
+        "Alan Menken",
+        "Walt Disney",
+        "Disney Renaissance",
+        "Little Mermaid",
+        "Little Shop"
+      ]
+    },
+    {
+      "t": "Sheridan Harbridge: Awards for disobedience",
+      "d": "2026-04-01",
+      "n": [
+        "Sheridan Harbridge",
+        "Brilliant Career",
+        "Miles Franklin",
+        "Suzie Miller’s Prima Facie",
+        "Chrissy Amphlett"
+      ]
+    },
+    {
+      "t": "Sam Weller: The infinite possibilities of sound",
+      "d": "2026-03-25",
+      "n": [
+        "Sam Weller",
+        "Rotterdam Philharmonic",
+        "Dutch Radio Philharmonic",
+        "West Australian",
+        "Queensland Symphony Orchestras"
+      ]
+    },
+    {
+      "t": "Jarrod Draper: Knowing who you are",
+      "d": "2026-03-18",
+      "n": [
+        "Jarrod Draper",
+        "Andrew Lloyd Webber’s The",
+        "Handa Opera",
+        "Sydney Harbour",
+        "Stephen Sondheim"
+      ]
+    },
+    {
+      "t": "Lauren Fagan: The making of an international soprano",
+      "d": "2026-03-11",
+      "n": [
+        "Lauren Fagan",
+        "Canadian Opera Company",
+        "Scottish Opera",
+        "Glyndebourne Festival",
+        "Opernhaus Zürich"
+      ]
+    },
+    {
+      "t": "Simone Lamsma: At home in music",
+      "d": "2026-03-04",
+      "n": [
+        "Simone Lamsma",
+        "London Philharmonics",
+        "Royal Concertgebouw",
+        "Vienna Symphony",
+        "Jukka-Pekka Sarasate"
+      ]
+    },
+    {
+      "t": "Andrea Battistoni: Music as a second language",
+      "d": "2026-02-25",
+      "n": [
+        "Andrea Battistoni",
+        "Covent Garden",
+        "Deutsche Oper Berlin",
+        "Teatro Regio di Torino",
+        "Tokyo Philharmonic Orchestra"
+      ]
+    },
+    {
+      "t": "Rupert Noffs: He’s just a Broadway baby",
+      "d": "2026-02-18",
+      "n": [
+        "Rupert Noffs",
+        "Bob Downe’s",
+        "Choose Bob",
+        "Ridiculous Years",
+        "Old Friends Sing Sondheim"
+      ]
+    },
+    {
+      "t": "Mitchell Butel: Curating the space for difference",
+      "d": "2026-02-11",
+      "n": [
+        "Mitchell Butel",
+        "Sydney Theare Company",
+        "Six Degrees",
+        "State Theatre Company",
+        "South Australia"
+      ]
+    },
+    {
+      "t": "Dejan Lazic: Kicking goals in every key",
+      "d": "2026-02-04",
+      "n": [
+        "Dejan Lazic",
+        "Chicago Symphony",
+        "London Philharmonic",
+        "Royal Concertgebouw",
+        "Tokyo Symphony"
+      ]
+    },
+    {
+      "t": "David Elton: Shaping sound",
+      "d": "2026-01-28",
+      "n": [
+        "David Elton",
+        "Sydney Symphony Orchestra",
+        "Lachlan Skipworth",
+        "Omega Ensemble",
+        "United States"
+      ]
+    },
+    {
+      "t": "Margaret Plummer: Viennese fairy tales",
+      "d": "2026-01-21",
+      "n": [
+        "Margaret Plummer",
+        "Vienna-based Australian",
+        "Vienna State Opera",
+        "Vienna Philharmonic",
+        "Tasmanian Symphony Orchestra"
+      ]
+    },
+    {
+      "t": "Caroline O'Connor AM: Putting it all together",
+      "d": "2026-01-14",
+      "n": [
+        "West End",
+        "Baz Luhrmann’s",
+        "Moulin Rouge",
+        "From Helpmann-winning",
+        "Judy Garland"
+      ]
+    },
+    {
+      "t": "Andrew McFarlane: The boy next door",
+      "d": "2026-01-07",
+      "n": [
+        "In Conversation",
+        "Patrol Boat",
+        "Flying Doctors",
+        "Glass Menagerie",
+        "Who’s Afraid"
+      ]
+    },
+    {
+      "t": "Winsome Evans OAM BEM: Renaissance woman",
+      "d": "2025-12-17",
+      "n": [
+        "Winsome Evans",
+        "Simon Moore",
+        "Renaissance Players",
+        "Sydney University"
+      ]
+    },
+    {
+      "t": "Kris Nelson: Creating future facing festivals",
+      "d": "2025-12-10",
+      "n": [
+        "Kris Nelson",
+        "New Year",
+        "Sydney Festival",
+        "Simon Moore",
+        "Festival Director Kris Nelson"
+      ]
+    }
+  ]
 }

@@ -28,18 +28,29 @@
     {
       "titre": "Alexandre Pasteur",
       "date": "2026-03-21",
+      "noms": [
+        "Alexandre Pasteur"
+      ],
       "audio": "https://anchor.fm/s/f1a099d8/podcast/play/117228052/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-20%2F79d71296-7faa-a57d-6770-625dafc73444.m4a",
       "duree": 2395
     },
     {
       "titre": "David Astorga",
       "date": "2026-01-18",
+      "noms": [
+        "Ultimate Fighting Championship",
+        "David Astorga"
+      ],
       "audio": "https://anchor.fm/s/f1a099d8/podcast/play/114167721/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-0-18%2Fa93162ef-8f1d-40a4-6463-cfc4a5386b6e.m4a",
       "duree": 7099
     },
     {
       "titre": "Jean-René Godart",
       "date": "2025-11-03",
+      "noms": [
+        "Patrick Chêne",
+        "Jean-René Godart"
+      ],
       "audio": "https://anchor.fm/s/f1a099d8/podcast/play/110609166/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-10-3%2F21512488-abb0-45f1-aeda-e06842f74ba8.m4a",
       "duree": 1162
     },
@@ -57,5 +68,52 @@
     }
   ],
   "derniere_activite": "2026-03-21",
-  "frequence_jours": 61
+  "frequence_jours": 61,
+  "passages": [
+    {
+      "t": "Alexandre Pasteur",
+      "d": "2026-03-21",
+      "n": [
+        "Alexandre Pasteur"
+      ]
+    },
+    {
+      "t": "David Astorga",
+      "d": "2026-01-18",
+      "n": [
+        "David Astorga",
+        "Ultimate Fighting Championship"
+      ]
+    },
+    {
+      "t": "Jean-René Godart",
+      "d": "2025-11-03",
+      "n": [
+        "Jean-René Godart",
+        "Patrick Chêne"
+      ]
+    },
+    {
+      "t": "Christian Ledan",
+      "d": "2024-04-12",
+      "n": [
+        "Christian Ledan"
+      ]
+    },
+    {
+      "t": "David Cozette",
+      "d": "2024-02-29",
+      "n": [
+        "David Cozette"
+      ]
+    },
+    {
+      "t": "Edmond Dehorter",
+      "d": "2024-02-10",
+      "n": [
+        "Edmond Dehorter",
+        "Jeux Olympiques de Paris"
+      ]
+    }
+  ]
 }

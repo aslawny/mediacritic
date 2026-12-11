@@ -30,24 +30,37 @@
     {
       "titre": "Chapter Four: The Body",
       "date": "2020-12-14",
+      "noms": [
+        "Chapter Four"
+      ],
       "audio": "https://anchor.fm/s/3f948a88/podcast/play/23935263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-12-14%2Fcdf52d4046643913bc1c957d03c2671f.m4a",
       "duree": 2147
     },
     {
       "titre": "Chapter Three: Holly Jolly",
       "date": "2020-12-07",
+      "noms": [
+        "Holly Jolly",
+        "Hawkins Lab"
+      ],
       "audio": "https://anchor.fm/s/3f948a88/podcast/play/23512380/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-12-07%2Fab1e0f56bcb54b8e175392ea9aeec42f.m4a",
       "duree": 2640
     },
     {
       "titre": "Chapter Two: The Weirdo on Maple Street",
       "date": "2020-11-30",
+      "noms": [
+        "Maple Street"
+      ],
       "audio": "https://anchor.fm/s/3f948a88/podcast/play/23038235/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-11-30%2Fb26de9660711850ae4e0cc86e97e347b.m4a",
       "duree": 3150
     },
     {
       "titre": "Chapter One: The Vanishing of Will Byers",
       "date": "2020-11-23",
+      "noms": [
+        "Will Byers"
+      ],
       "audio": "https://anchor.fm/s/3f948a88/podcast/play/22964807/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-11-23%2F7d668fad1adcced7aaf87f767bde7626.m4a",
       "duree": 3086
     },
@@ -59,5 +72,46 @@
     }
   ],
   "derniere_activite": "2020-12-14",
-  "frequence_jours": 6
+  "frequence_jours": 6,
+  "passages": [
+    {
+      "t": "Chapter Four: The Body",
+      "d": "2020-12-14",
+      "n": [
+        "Chapter Four"
+      ]
+    },
+    {
+      "t": "Chapter Three: Holly Jolly",
+      "d": "2020-12-07",
+      "n": [
+        "Chapter Three",
+        "Holly Jolly",
+        "Hawkins Lab"
+      ]
+    },
+    {
+      "t": "Chapter Two: The Weirdo on Maple Street",
+      "d": "2020-11-30",
+      "n": [
+        "Chapter Two",
+        "Maple Street"
+      ]
+    },
+    {
+      "t": "Chapter One: The Vanishing of Will Byers",
+      "d": "2020-11-23",
+      "n": [
+        "Chapter One",
+        "Will Byers"
+      ]
+    },
+    {
+      "t": "Stranger Peeps: A Podcast About Stranger Things (Trailer)",
+      "d": "2020-11-17",
+      "n": [
+        "Stranger Peeps"
+      ]
+    }
+  ]
 }

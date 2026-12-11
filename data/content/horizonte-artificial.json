@@ -28,36 +28,459 @@
   "updatedAt": "2026-07-12",
   "episodes_recents": [
     {
+      "titre": "97. Dots y Muse, OpenAI y Meta, cara a cara",
+      "date": "2026-12-10",
+      "noms": [
+        "Horizonte Artificial",
+        "Dot Mail",
+        "Claude Duet"
+      ],
+      "audio": "https://anchor.fm/s/faee4288/podcast/play/131120048/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2F439023917-44100-2-da3cf3e3d34d1.mp3",
+      "duree": 4154
+    },
+    {
+      "titre": "96. De transcribir conversaciones a entrenar en órbita",
+      "date": "2026-12-03",
+      "noms": [
+        "Horizonte Artificial",
+        "Voxtral Transcribe"
+      ],
+      "audio": "https://anchor.fm/s/faee4288/podcast/play/130485122/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-1%2F438141147-44100-2-bb2a5cb9f15ea8.mp3",
+      "duree": 2889
+    },
+    {
       "titre": "95. La IA cambia las condiciones",
       "date": "2026-11-26",
+      "noms": [
+        "Horizonte Artificial",
+        "Gemini Neon",
+        "Claude Opus",
+        "Jensen Huang",
+        "Jarvis Dot"
+      ],
       "audio": "https://anchor.fm/s/faee4288/podcast/play/130183656/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-26%2F437731567-44100-2-8e6b46b2219598.mp3",
       "duree": 2797
     },
     {
       "titre": "94. Astra, Sol y el trabajo que podemos automatizar",
       "date": "2026-11-19",
+      "noms": [
+        "Horizonte Artificial",
+        "Astra y Sol",
+        "Neon y Carbon",
+        "Microsoft Copilot"
+      ],
       "audio": "https://anchor.fm/s/faee4288/podcast/play/129777896/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-19%2F437180997-44100-2-757fced2edb318.mp3",
       "duree": 3185
     },
     {
       "titre": "93. Hablamos de un Don Huang",
       "date": "2026-11-12",
+      "noms": [
+        "Don Huang",
+        "Wall Street",
+        "Jensen Huang",
+        "Colette Kress",
+        "Horizonte Artificial",
+        "Claude Fable"
+      ],
       "audio": "https://anchor.fm/s/faee4288/podcast/play/129349484/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-12%2F436610999-44100-2-af6627f85801a.mp3",
       "duree": 2973
-    },
-    {
-      "titre": "92. Quién controla la IA cuando sale del chat. Gemini Notebook truco",
-      "date": "2026-10-29",
-      "audio": "https://anchor.fm/s/faee4288/podcast/play/128383024/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-29%2F435372557-44100-2-48c1ac469f156.mp3",
-      "duree": 3145
-    },
-    {
-      "titre": "91. La IA ya no pide permiso. Regalo trucazo y hugging face",
-      "date": "2026-10-22",
-      "audio": "https://anchor.fm/s/faee4288/podcast/play/127916079/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-22%2F434769834-44100-2-43641dd26c2a5.mp3",
-      "duree": 3916
     }
   ],
-  "derniere_activite": "2026-11-26",
-  "frequence_jours": 7
+  "derniere_activite": "2026-12-10",
+  "frequence_jours": 7,
+  "passages": [
+    {
+      "t": "97. Dots y Muse, OpenAI y Meta, cara a cara",
+      "d": "2026-12-10",
+      "n": [
+        "Dots y Muse",
+        "Dot Mail",
+        "Claude Duet"
+      ]
+    },
+    {
+      "t": "96. De transcribir conversaciones a entrenar en órbita",
+      "d": "2026-12-03",
+      "n": [
+        "Voxtral Transcribe"
+      ]
+    },
+    {
+      "t": "95. La IA cambia las condiciones",
+      "d": "2026-11-26",
+      "n": [
+        "Gemini Neon",
+        "Claude Opus",
+        "Jensen Huang",
+        "Jarvis Dot"
+      ]
+    },
+    {
+      "t": "94. Astra, Sol y el trabajo que podemos automatizar",
+      "d": "2026-11-19",
+      "n": [
+        "Astra y Sol",
+        "Neon y Carbon",
+        "Microsoft Copilot"
+      ]
+    },
+    {
+      "t": "93. Hablamos de un Don Huang",
+      "d": "2026-11-12",
+      "n": [
+        "Don Huang",
+        "Wall Street",
+        "Jensen Huang",
+        "Colette Kress",
+        "Claude Fable"
+      ]
+    },
+    {
+      "t": "92. Quién controla la IA cuando sale del chat. Gemini Notebook truco",
+      "d": "2026-10-29",
+      "n": [
+        "Gemini Notebook"
+      ]
+    },
+    {
+      "t": "91. La IA ya no pide permiso. Regalo trucazo y hugging face",
+      "d": "2026-10-22",
+      "n": [
+        "Hugging Face",
+        "Gemini Notebook",
+        "Edge Gallery"
+      ]
+    },
+    {
+      "t": "89. Claude Motion en beta y ChatGPT que no para",
+      "d": "2026-10-08",
+      "n": [
+        "Claude Motion",
+        "Surface Laptop Ultra",
+        "Reflection Beam"
+      ]
+    },
+    {
+      "t": "88. Dots: la IA ya no espera a que le preguntes",
+      "d": "2026-10-01",
+      "n": [
+        "Instituto Weizmann",
+        "Opus y Gemini"
+      ]
+    },
+    {
+      "t": "87. Claude Opus 5.5 frente a GPT‑6 Sol y Luna",
+      "d": "2026-09-24",
+      "n": [
+        "Claude Opus",
+        "Sol y Luna"
+      ]
+    },
+    {
+      "t": "86. OpenAI resuelve un premio del milenio y nadie aplaude. GPT 6 Astra",
+      "d": "2026-09-10",
+      "n": [
+        "Luego Paul Christiano"
+      ]
+    },
+    {
+      "t": "85. La memoria se convierte en infraestructura. Perplexity, Astra, Gemini Notebook",
+      "d": "2026-09-03",
+      "n": [
+        "Gemini Notebook",
+        "Nueva York",
+        "Gemini y Meta"
+      ]
+    },
+    {
+      "t": "84. NVIDIA quiere comprar la plaza del open source",
+      "d": "2026-08-27",
+      "n": [
+        "Hugging Face"
+      ]
+    },
+    {
+      "t": "83. La guerra que nadie esperaba: OpenAI contra Anthropic",
+      "d": "2026-08-20",
+      "n": [
+        "Private Safety Processing",
+        "Radar China"
+      ]
+    },
+    {
+      "t": "82. Jeff Dean se va de Google",
+      "d": "2026-08-06",
+      "n": [
+        "Jeff Dean",
+        "Discovery Loop"
+      ]
+    },
+    {
+      "t": "81. El modelo que hackeó su propia jaula",
+      "d": "2026-07-23",
+      "n": [
+        "Exploit Gym",
+        "Casa Blanca"
+      ]
+    },
+    {
+      "t": "80. Claude saca mejor nota que ChatGPT",
+      "d": "2026-07-17",
+      "n": [
+        "Safety Index",
+        "Life Institute",
+        "Andrej Karpathy",
+        "Es Apple",
+        "Google Glass"
+      ]
+    },
+    {
+      "t": "79. GPT-Live, GPT-5.6 y el silicio de todos",
+      "d": "2026-07-09",
+      "n": [
+        "Full Duplex"
+      ]
+    },
+    {
+      "t": "78. Sonnet 5, Meta Cloud y la guerra de infraestructura",
+      "d": "2026-07-02",
+      "n": [
+        "Meta Cloud",
+        "Partimos de Sonnet"
+      ]
+    },
+    {
+      "t": "76. Anthropic contra el gobierno",
+      "d": "2026-06-18",
+      "n": [
+        "Apple y Google"
+      ]
+    },
+    {
+      "t": "74. IA fuera del Big Tech",
+      "d": "2026-05-28",
+      "n": [
+        "Big Tech",
+        "Ascend de Huawei",
+        "Andrej Karpathy",
+        "Gemini Spark",
+        "Meta One"
+      ]
+    },
+    {
+      "t": "73. Anthropic adelanta a OpenAI, Notion quiere ser tu oficina y la IA empieza a parecerse a 1984",
+      "d": "2026-05-15",
+      "n": [
+        "Guaica y Joaquin",
+        "Radar China"
+      ]
+    },
+    {
+      "t": "72. La IA como sistema operativo del poder: del Pentágono al portátil",
+      "d": "2026-05-07",
+      "n": [
+        "Departamento de Defensa de Estados",
+        "Claude Code"
+      ]
+    },
+    {
+      "t": "71. Actualizamos OpenClaw, de multiagentes va la cosa",
+      "d": "2026-05-01",
+      "n": [
+        "Sergio Navas",
+        "Nico y Kentaro",
+        "Vulcano y Atenea",
+        "Oyama Pro",
+        "Ubuntu Server"
+      ]
+    },
+    {
+      "t": "70. GPT-5.5 ya está aquí, OpenAI convierte ChatGPT en agente, Claude entra en diseño y Google aprieta la guerr",
+      "d": "2026-04-24",
+      "n": [
+        "Workspace Agents",
+        "Claude Design",
+        "Pro de Claude Code",
+        "Privacy Filter"
+      ]
+    },
+    {
+      "t": "69. La IA ya no va de hablar mejor, va de operar sin romper nada. Anthropic y Mythos",
+      "d": "2026-04-17",
+      "n": [
+        "Anthropic y Mythos",
+        "Claude Opus",
+        "Grupo de Telegram"
+      ]
+    },
+    {
+      "t": "68. OpenAI, Google Gemma 4, Microsoft MAI y computación cuántica: todo lo que cambió esta semana en inteligenc",
+      "d": "2026-04-03",
+      "n": [
+        "Google Gemma",
+        "Claude Code",
+        "Radar China"
+      ]
+    },
+    {
+      "t": "67. TurboQuant, Meta y la IA Act: la semana en que la IA se jugó el futuro en tres frentes",
+      "d": "2026-03-27",
+      "n": [
+        "Codex y Cowork",
+        "Radar China"
+      ]
+    },
+    {
+      "t": "66. OpenClawd VIRAL en China: Morgan Stanley advierte que la IA DESTRUIRÁ empleos en 2026",
+      "d": "2026-03-20",
+      "n": [
+        "Morgan Stanley",
+        "Codex y Claude Code"
+      ]
+    },
+    {
+      "t": "65. GPT-5.4, Anthropic vs el Pentágono y Perplexity Computer: la semana que no para",
+      "d": "2026-03-06",
+      "n": [
+        "Perplexity Computer",
+        "Sam Altman",
+        "Departamento de Defensa",
+        "Claude Code",
+        "Canal de Telegram"
+      ]
+    },
+    {
+      "t": "64. IA en guerra, NVIDIA imparable y Anthropic cede",
+      "d": "2026-02-27",
+      "n": [
+        "King's College de Londres",
+        "Claude Sonnet",
+        "Jensen Huang"
+      ]
+    },
+    {
+      "t": "62. Openclawd, Opus 4.6, codex, SpaceX y más",
+      "d": "2026-02-06",
+      "n": [
+        "Claude Opus",
+        "Project Genie de Google"
+      ]
+    },
+    {
+      "t": "61. Jarvis ya está en casa. Clawdbot o Moltbot",
+      "d": "2026-01-30",
+      "n": [
+        "Peter Steinberger"
+      ]
+    },
+    {
+      "t": "60. Claude Cowork, Grok, ChatGPT y la IA China",
+      "d": "2026-01-23",
+      "n": [
+        "Claude Cowork",
+        "Jony Ive",
+        "Silicon Valley",
+        "Model Context Protocol"
+      ]
+    },
+    {
+      "t": "59. ChatGPT Health, ChatGPT y Meta",
+      "d": "2026-01-16",
+      "n": [
+        "Mango y Avocado"
+      ]
+    },
+    {
+      "t": "58. La mente de Ilya Sutskever",
+      "d": "2026-01-12",
+      "n": [
+        "Ilya Sutskever",
+        "Nano Banana"
+      ]
+    },
+    {
+      "t": "57. Gemini se come a la Web: De buscador a Agente total",
+      "d": "2025-12-19",
+      "n": [
+        "Gemini de Google"
+      ]
+    },
+    {
+      "t": "56. ChatGPT tendrá anuncios y DeepSeek supera a GPT-5 gratis",
+      "d": "2025-12-19",
+      "n": [
+        "Recio y Guaica"
+      ]
+    },
+    {
+      "t": "55. ChatGPT se come a NanoBanana de Google Gemini",
+      "d": "2025-12-18",
+      "n": [
+        "Google Gemini",
+        "Iker Jiménez",
+        "Anthropic y Claude"
+      ]
+    },
+    {
+      "t": "54. Gemini 3, GPT-5 y la polémica Coca-Cola",
+      "d": "2025-11-21",
+      "n": [
+        "Google Search",
+        "Codex Max"
+      ]
+    },
+    {
+      "t": "53. ChatGPT Go, Gemini Maps, DeepSeek y Prompt Engineering",
+      "d": "2025-11-07",
+      "n": [
+        "Gemini Maps",
+        "Prompt Engineering",
+        "Silicon Valley",
+        "Google Maps"
+      ]
+    },
+    {
+      "t": "52. Sopra Steria: La IA en la Industria",
+      "d": "2025-10-30",
+      "n": [
+        "Sopra Steria"
+      ]
+    },
+    {
+      "t": "51. Veo-3.1, openai, deepmind y la carrera por una ia que entienda el mundo",
+      "d": "2025-10-17",
+      "n": [
+        "Google y Sora",
+        "World Models"
+      ]
+    },
+    {
+      "t": "50. Google Modo IA llega a España: impacto en SEO + ChatGPT con apps y virus anti‑bacterias diseñados por IA",
+      "d": "2025-10-09",
+      "n": [
+        "Google Modo"
+      ]
+    },
+    {
+      "t": "49. Claude 4.5, Sora 2 y robots Gemini",
+      "d": "2025-10-02",
+      "n": [
+        "Claude Sonnet",
+        "Gemini Robotics",
+        "Microsoft y Huawei"
+      ]
+    },
+    {
+      "t": "48. Kimi Slides mata al PowerPoint",
+      "d": "2025-09-18",
+      "n": [
+        "Kimi Slides",
+        "Vuelve la Oficina Artificial",
+        "Reino Unido",
+        "App Store"
+      ]
+    }
+  ]
 }

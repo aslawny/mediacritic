@@ -88,25 +88,29 @@
   "derniere_activite": "2026-12-03",
   "frequence_jours": 7,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-11",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "ca",
+    "tri": "mosthelpful",
+    "releve": "2026-12-11",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "Jaaburger172937101",
+        "titre": "Realness",
+        "texte": "J'ai récemment commencé à écouter votre podcast et je suis tellement heureuse de cette découverte. J'adore votre relation, vos rires et anecdotes. J'aime aussi énormément la façon tellement simple et décomplexée de poser des questions inhabituelles à vos invités.…"
+      },
+      {
+        "note": 1,
+        "auteur": "utero77",
+        "titre": "Confused",
+        "texte": "Woman funnier than the man! And shes not supposed to be! I wouldnt pay a dime to see this guy"
+      },
+      {
+        "note": 5,
+        "auteur": "sanghysar",
+        "titre": "Moments préférés sur la route",
+        "texte": "Découvert et téléchargé ces épisodes pour la longue route au départ, maintenant je les écoute et réécoute fréquemment. Vraiment drôles et informatifs à la fois. Sujets variés et les invités sont à l’aise d’aller plus intimement dans leurs histoires.."
+      }
     ]
   },
   "passages": [

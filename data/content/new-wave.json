@@ -30,36 +30,431 @@
   "updatedAt": "2026-12-10",
   "episodes_recents": [
     {
+      "titre": "Level 42 : derrière \"Lessons in Love\", un virage musical qui ne faisait pas l’unanimité",
+      "date": "2026-12-10",
+      "noms": [
+        "Mark King",
+        "New Wave",
+        "Gabrielle Davroy",
+        "Jean-Yves Louis"
+      ],
+      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/5960431d-44a8-4fd4-8d32-251430b0ab8d.mp3?_=1796907330",
+      "duree": 267
+    },
+    {
+      "titre": "The Associates : trop raffinés pour le punk, trop extravagants pour la pop",
+      "date": "2026-12-03",
+      "noms": [
+        "Alan Rankine",
+        "Party Fears Two",
+        "New Wave",
+        "Gabrielle Davroy",
+        "Jean-Yves Louis"
+      ],
+      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/3d8c7ccf-1a1e-4177-9837-0e27ea7eb13b.mp3?_=1796302333",
+      "duree": 217
+    },
+    {
       "titre": "Icehouse : comment \"Hey Little Girl\" a fait entrer la new wave australienne dans les charts européens",
       "date": "2026-11-26",
+      "noms": [
+        "En Australie",
+        "Roxy Music",
+        "Brian Eno",
+        "Hey Little Girl",
+        "Iva Davies",
+        "New Wave",
+        "Gabrielle Davroy",
+        "Jean-Yves Louis"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/b0350018-d4fc-4bba-ae4b-05299e90d8b2.mp3?_=1795697534",
       "duree": 207
     },
     {
       "titre": "ABC : comment David Bowie a changé la vie de Martin Fry",
       "date": "2026-11-19",
+      "noms": [
+        "Direction Manchester",
+        "Martin Fry",
+        "Roxy Music",
+        "New Wave",
+        "Gabrielle Davroy",
+        "Jean-Yves Louis"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/6ae25829-5e02-4b35-885c-ac119800611a.mp3?_=1795093664",
       "duree": 295
     },
     {
       "titre": "Cock Robin : comment \"The Promise You Made\" a conquis l’Europe",
       "date": "2026-11-12",
+      "noms": [
+        "En Californie",
+        "Cock Robin",
+        "Promise You Made",
+        "New Wave",
+        "Gabrielle Davroy",
+        "Jean-Yves Louis"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/19271115-98ab-478b-8e45-7285376ff79f.mp3?_=1794487930",
       "duree": 233
-    },
-    {
-      "titre": "Fra Lippo Lippi : de la new wave norvégienne au succès inattendu de \"Shouldn't Have to Be Like That\"",
-      "date": "2026-11-05",
-      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/d94fcca1-969e-4019-894c-84cf7ac51e00.mp3?_=1793883323",
-      "duree": 216
-    },
-    {
-      "titre": "The Romantics : comment le rock de Detroit s’est transformé en new wave avec \"Talking In Your Sleep\"",
-      "date": "2026-10-29",
-      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/743a6a5d-758d-4de2-8495-12fe704c3a18.mp3?_=1793278333",
-      "duree": 246
     }
   ],
-  "derniere_activite": "2026-11-26",
-  "frequence_jours": 7
+  "derniere_activite": "2026-12-10",
+  "frequence_jours": 7,
+  "passages": [
+    {
+      "t": "Level 42 : derrière \"Lessons in Love\", un virage musical qui ne faisait pas l’unanimité",
+      "d": "2026-12-10",
+      "n": [
+        "Mark King"
+      ]
+    },
+    {
+      "t": "The Associates : trop raffinés pour le punk, trop extravagants pour la pop",
+      "d": "2026-12-03",
+      "n": [
+        "Alan Rankine",
+        "Party Fears Two"
+      ]
+    },
+    {
+      "t": "Icehouse : comment \"Hey Little Girl\" a fait entrer la new wave australienne dans les charts européens",
+      "d": "2026-11-26",
+      "n": [
+        "Hey Little Girl",
+        "En Australie",
+        "Roxy Music",
+        "Brian Eno",
+        "Iva Davies"
+      ]
+    },
+    {
+      "t": "ABC : comment David Bowie a changé la vie de Martin Fry",
+      "d": "2026-11-19",
+      "n": [
+        "David Bowie",
+        "Martin Fry",
+        "Direction Manchester",
+        "Roxy Music"
+      ]
+    },
+    {
+      "t": "Cock Robin : comment \"The Promise You Made\" a conquis l’Europe",
+      "d": "2026-11-12",
+      "n": [
+        "Cock Robin",
+        "Promise You Made",
+        "En Californie"
+      ]
+    },
+    {
+      "t": "Fra Lippo Lippi : de la new wave norvégienne au succès inattendu de \"Shouldn't Have to Be Like That\"",
+      "d": "2026-11-05",
+      "n": [
+        "Fra Lippo Lippi",
+        "Shouldn't Have",
+        "Be Like That"
+      ]
+    },
+    {
+      "t": "The Romantics : comment le rock de Detroit s’est transformé en new wave avec \"Talking In Your Sleep\"",
+      "d": "2026-10-29",
+      "n": [
+        "Talking In Your Sleep",
+        "Alice Cooper"
+      ]
+    },
+    {
+      "t": "Taxi Girl : comment \"Cherchez le garçon\" a propulsé la cold wave française dans les hit-parades",
+      "d": "2026-10-22",
+      "n": [
+        "Taxi Girl"
+      ]
+    },
+    {
+      "t": "Talking Heads : pourquoi \"Burning Down the House\" n’a pas vraiment de sens caché",
+      "d": "2026-10-15",
+      "n": [
+        "Talking Heads",
+        "Burning Down",
+        "David Byrne"
+      ]
+    },
+    {
+      "t": "Split Enz : comment une blague de coiffeurs a fini par produire un tube mondial",
+      "d": "2026-10-08",
+      "n": [
+        "Split Enz",
+        "Got You"
+      ]
+    },
+    {
+      "t": "Vous aimez A-ha et Depeche Mode ? Il est temps de redécouvrir New Musik",
+      "d": "2026-09-26",
+      "n": [
+        "Depeche Mode",
+        "New Musik"
+      ]
+    },
+    {
+      "t": "Tom Tom Club et \"Wordy Rappinghood\" : new wave, proto-rap et Gorillaz — l'histoire d'un morceau visionnaire",
+      "d": "2026-09-24",
+      "n": [
+        "Tom Tom Club",
+        "Wordy Rappinghood",
+        "Talking Heads"
+      ]
+    },
+    {
+      "t": "Quelque part entre Devo, Nina Hagen et Martha & The Muffins, voici les Slits",
+      "d": "2026-09-17",
+      "n": [
+        "Nina Hagen",
+        "Marvin Gaye",
+        "Heard It Through",
+        "Cut des Slits"
+      ]
+    },
+    {
+      "t": "Green Gartside et Scritti Politti : du post-punk militant à la new wave avec \"Wood Beez\"",
+      "d": "2026-09-10",
+      "n": [
+        "Green Gartside",
+        "Scritti Politti",
+        "Wood Beez"
+      ]
+    },
+    {
+      "t": "The Thompson Twins : de Tintin au Billboard Hot 100, le voyage le plus improbable de la new wave",
+      "d": "2026-09-03",
+      "n": [
+        "Thompson Twins",
+        "Billboard Hot",
+        "Duran Duran",
+        "Hold Me Now"
+      ]
+    },
+    {
+      "t": "Spandau Ballet \"True\" : une déclaration d'amour, un manifeste musical, une révolution",
+      "d": "2026-08-27",
+      "n": [
+        "Spandau Ballet",
+        "Ziggy Stardust",
+        "Marvin Gaye",
+        "Tony Hadley"
+      ]
+    },
+    {
+      "t": "C’était encore l'époque de la guerre froide : la New Wave face à l'angoisse nucléaire, un véritable moteur cré",
+      "d": "2026-06-25",
+      "n": [
+        "Docteur Folamour"
+      ]
+    },
+    {
+      "t": "Duran Duran, les Nouveaux Romantiques survivants de la New Wave, l’irrésistible ascension des rois du synth-po",
+      "d": "2026-06-18",
+      "n": [
+        "Duran Duran",
+        "Nouveaux Romantiques",
+        "Jean-Claude Forrest",
+        "Nouveaux Romatiques"
+      ]
+    },
+    {
+      "t": "\"Blue Monday\" l'hymne des clubs, le succès mondial de New Order après le drame de Joy Division",
+      "d": "2026-06-11",
+      "n": [
+        "Blue Monday",
+        "New Order",
+        "Joy Division",
+        "Ian Curtis"
+      ]
+    },
+    {
+      "t": "Et chez nos voisins français, qu’est ce qui s’est passé ? Quel a été l’impact de la new wave ?",
+      "d": "2026-06-04",
+      "n": [
+        "François Mitterrand",
+        "Depuis Rennes"
+      ]
+    },
+    {
+      "t": "Yazoo avec le titre \"Don't Go\"",
+      "d": "2026-05-28",
+      "n": [
+        "Don't Go"
+      ]
+    },
+    {
+      "t": "Fiction Factory, groupe de new wave écossais qui a marqué les années 80 : son succès fulgurant et éphémère",
+      "d": "2026-05-21",
+      "n": [
+        "Fiction Factory",
+        "Feels Like",
+        "Warped Wheel Out",
+        "Kevin Patterson"
+      ]
+    },
+    {
+      "t": "Flash and the Pan : Vanda et Young, deux géants modestes derrière de nombreux tubes planétaires !",
+      "d": "2026-05-14",
+      "n": [
+        "Harry Vanda",
+        "Georges Young",
+        "Men At Work"
+      ]
+    },
+    {
+      "t": "\"Video Killed The Radio Stars\" où quand la voix se fait synthétique et hypnotique",
+      "d": "2026-04-16",
+      "n": [
+        "Frankie Goes To Hollywood",
+        "Lipps Inc"
+      ]
+    },
+    {
+      "t": "Blondie, du Punk aux bases de la New Wave : \"Heart of Glass\" fusion entre énergie pop-rock et rythmes synthéti",
+      "d": "2026-04-09",
+      "n": [
+        "Après Bow Wow Wow",
+        "Debbie Harry"
+      ]
+    },
+    {
+      "t": "Altered Images : \"Happy Birthday\" étincelle pétillante et acidulée de la New Wave écossaise",
+      "d": "2026-04-02",
+      "n": [
+        "Altered Images",
+        "Happy Birthday",
+        "Clare Grogan"
+      ]
+    },
+    {
+      "t": "Talk Talk : \"Such a Shame\" bien plus qu’un simple morceau synth-pop, et si le hasard décidait de son destin ?",
+      "d": "2026-03-26",
+      "n": [
+        "Talk Talk",
+        "Après Duran Duran",
+        "Mister Mister",
+        "Mark Hollis"
+      ]
+    },
+    {
+      "t": "Boy George, le flamboyant New Romantic, figure marquante de la New Wave par son style révolutionnaire et ses t",
+      "d": "2026-03-19",
+      "n": [
+        "Boy George",
+        "New Romantic"
+      ]
+    },
+    {
+      "t": "Nacht Und Nebel : Patrick Nebel, un destin tragique de la New Wave belge",
+      "d": "2026-03-12",
+      "n": [
+        "Nacht Und Nebel",
+        "Patrick Nebel",
+        "Jimi Hendrix",
+        "Kurt Cobain"
+      ]
+    },
+    {
+      "t": "Jah Wobble, le bassiste pionnier avant-gardiste de la New Wave post-punk dub expérimental",
+      "d": "2026-03-05",
+      "n": [
+        "Jah Wobble",
+        "Duran Duran",
+        "Depeche Mode",
+        "Billy Idol",
+        "John Lydon"
+      ]
+    },
+    {
+      "t": "New Wave, tout est dans la tenue : une esthétique où le look est primordial",
+      "d": "2026-02-26",
+      "n": [
+        "Laroche Valmont",
+        "Jack Sparrow"
+      ]
+    },
+    {
+      "t": "Quand la New Wave rêve d'Extrème-Orient, avec China Crisis, Wang Chung..., ou encore Japan",
+      "d": "2026-02-19",
+      "n": [
+        "China Crisis",
+        "Wang Chung",
+        "Roxy Music",
+        "Ryuichi Sakamoto",
+        "Yellow Magic Orchestra"
+      ]
+    },
+    {
+      "t": "Made in Germany : D.A.F. le groupe qui occupe une place toute particulière dans l’histoire de la new wave",
+      "d": "2026-02-12",
+      "n": [
+        "Die Toten Hosen",
+        "Electronic Body Music"
+      ]
+    },
+    {
+      "t": "\"I Won’t Let You Down\" le tube emblématique de Ph.D. porté par la voix de Jim Diamond",
+      "d": "2026-02-05",
+      "n": [
+        "Won’t Let You Down",
+        "Jim Diamond",
+        "Simon Phillips",
+        "Tony Hymas",
+        "Won't Let You Down"
+      ]
+    },
+    {
+      "t": "Liaisons Dangereuses, de Dusseldorf à Detroit de la new wave en mutation",
+      "d": "2026-01-29",
+      "n": [
+        "Liaisons Dangereuses",
+        "Paul Ward",
+        "Sven Van Hees",
+        "Depuis Anvers",
+        "Nitzer Ebb"
+      ]
+    },
+    {
+      "t": "Heaven 17, une leçon de style New Wave, toujours d’actualité !",
+      "d": "2026-01-22",
+      "n": [
+        "Orange Mécanique",
+        "Glenn Gregory",
+        "Martyn Ware",
+        "Ian Craig Marsh",
+        "Human League"
+      ]
+    },
+    {
+      "t": "Oingo Boingo, un mélange éclectique et excentrique de new wave, art rock, ska, punk, pop, et jazz, made in USA",
+      "d": "2026-01-15",
+      "n": [
+        "Oingo Boingo"
+      ]
+    },
+    {
+      "t": "Quand la New Wave a transformé la playlist des fêtes de Noël : boîtes à rythmes, synthétiseurs et toujours des",
+      "d": "2025-12-18",
+      "n": [
+        "Ho Ho Ho",
+        "Mariah Carrey",
+        "Christmas Wrapping"
+      ]
+    },
+    {
+      "t": "Peter Baumann, ex-Tangerine Dream, le maestro des synthés figure de la New Wave allemande",
+      "d": "2025-12-11",
+      "n": [
+        "Peter Baumann",
+        "Tangerine Dream",
+        "Repeat Repeat",
+        "Robert Palmer",
+        "Jan Hammer"
+      ]
+    }
+  ]
 }

@@ -28,36 +28,531 @@
   "updatedAt": "2026-12-10",
   "episodes_recents": [
     {
-      "titre": "Sursum Corda ! du 19 novembre 2026 : « Autorité et Bien Commun »",
-      "date": "2026-11-26",
-      "audio": "https://media.rc.fr/file/RadioCourtoisie/radiocourtoisie/2026/11/2026-11-19-Sursum-Corda.mp3",
-      "duree": 1619
+      "titre": "Sursum Corda ! du 10 décembre 2026 : « La loi morale »",
+      "date": "2026-12-10",
+      "noms": [
+        "L’abbé Matthieu Raffray",
+        "L’article Sursum Corda"
+      ],
+      "audio": "https://media.rc.fr/file/RadioCourtoisie/radiocourtoisie/2026/12/2026-12-10-Sursum-corda.mp3",
+      "duree": 1649
     },
     {
-      "titre": "En toute bonne foi du 22 novembre 2026 : « Frôler la mort pour voir la vie autrement avec Bruno Dellinger, res",
-      "date": "2026-11-22",
-      "audio": "https://media.rc.fr/file/RadioCourtoisie/radiocourtoisie/2026/11/7JwFYC5o-2026-11-22-En-toute-bonne-foi-BOB12.mp3",
-      "duree": 1555
+      "titre": "En toute bonne foi du 6 décembre 2026 : « Et Notre-Dame accosta en France, un fil d’or dans la trame de notre ",
+      "date": "2026-12-06",
+      "noms": [
+        "France Andrieux",
+        "Sarah Bonacchi",
+        "Catherine Hars Et Notre-Dame",
+        "L’article En"
+      ],
+      "audio": "https://media.rc.fr/file/RadioCourtoisie/radiocourtoisie/2026/12/2026-12-06-En-toute-bonne-foi-BOB14.mp3",
+      "duree": 1527
     },
     {
-      "titre": "Liturgie et musique sacrée du 22 novembre 2026 : « Michel Richard de Lalande – Te Deum laudamus »",
-      "date": "2026-11-22",
-      "audio": "https://media.rc.fr/file/RadioCourtoisie/radiocourtoisie/2026/11/2026-11-22-Liturgie-et-musique-sacree-BOB11.mp3",
-      "duree": 3392
+      "titre": "Liturgie et musique sacrée du 6 décembre 2026 : « Saint-Nicolas »",
+      "date": "2026-12-06",
+      "noms": [
+        "Henri Adam de Villiers",
+        "L’article Liturgie"
+      ],
+      "audio": "https://media.rc.fr/file/RadioCourtoisie/radiocourtoisie/2026/12/2026-12-06-Liturgie-et-musique-sacree.mp3",
+      "duree": 3439
     },
     {
-      "titre": "Libre journal de lumière de l’espérance du 22 novembre 2026 : « Sauver les abbayes pour faire rayonner la Créa",
-      "date": "2026-11-22",
-      "audio": "https://media.rc.fr/file/RadioCourtoisie/radiocourtoisie/2026/11/2026-11-22-Lumiere-de-l-esperance-BOB30.mp3",
-      "duree": 5250
+      "titre": "Chant grégorien du 6 décembre 2026 : « Deuxième dimanche de l’Avent et fête de l’Immaculée Conception »",
+      "date": "2026-12-06",
+      "noms": [
+        "Patrick Banken",
+        "Immaculée Conception",
+        "L’article Chant"
+      ],
+      "audio": "https://media.rc.fr/file/RadioCourtoisie/radiocourtoisie/2026/12/2026-12-06-Chant-gregorien.mp3",
+      "duree": 3450
     },
     {
-      "titre": "Chant grégorien du 22 novembre 2026 : « Vingt-sixième et dernier dimanche après la Pentecôte »",
-      "date": "2026-11-22",
-      "audio": "https://media.rc.fr/file/RadioCourtoisie/radiocourtoisie/2026/11/2026-11-22-Chant-gregorien.mp3",
-      "duree": 3441
+      "titre": "Libre journal de la France fidèle du 5 décembre 2026 : « Jésus avait-il la pleine conscience d’être Dieu ? ave",
+      "date": "2026-12-05",
+      "noms": [
+        "Philippe Richard",
+        "Jean-Christian Petitfils",
+        "L’article Libre"
+      ],
+      "audio": "https://media.rc.fr/file/RadioCourtoisie/radiocourtoisie/2026/12/2026-12-05-France-fidele-BOB54.mp3",
+      "duree": 5274
     }
   ],
-  "derniere_activite": "2026-11-26",
-  "frequence_jours": 0
+  "derniere_activite": "2026-12-10",
+  "frequence_jours": 0,
+  "passages": [
+    {
+      "t": "Sursum Corda ! du 10 décembre 2026 : « La loi morale »",
+      "d": "2026-12-10",
+      "n": [
+        "Sursum Corda",
+        "L’abbé Matthieu Raffray",
+        "L’article Sursum Corda"
+      ]
+    },
+    {
+      "t": "En toute bonne foi du 6 décembre 2026 : « Et Notre-Dame accosta en France, un fil d’or dans la trame de notre ",
+      "d": "2026-12-06",
+      "n": [
+        "France Andrieux",
+        "Sarah Bonacchi",
+        "Catherine Hars Et Notre-Dame",
+        "L’article En"
+      ]
+    },
+    {
+      "t": "Liturgie et musique sacrée du 6 décembre 2026 : « Saint-Nicolas »",
+      "d": "2026-12-06",
+      "n": [
+        "Henri Adam de Villiers",
+        "L’article Liturgie"
+      ]
+    },
+    {
+      "t": "Chant grégorien du 6 décembre 2026 : « Deuxième dimanche de l’Avent et fête de l’Immaculée Conception »",
+      "d": "2026-12-06",
+      "n": [
+        "Immaculée Conception",
+        "Patrick Banken",
+        "L’article Chant"
+      ]
+    },
+    {
+      "t": "Libre journal de la France fidèle du 5 décembre 2026 : « Jésus avait-il la pleine conscience d’être Dieu ? ave",
+      "d": "2026-12-05",
+      "n": [
+        "Philippe Richard",
+        "Jean-Christian Petitfils",
+        "L’article Libre"
+      ]
+    },
+    {
+      "t": "Sursum Corda ! du 3 décembre 2026 : « La justice sociale »",
+      "d": "2026-12-03",
+      "n": [
+        "Sursum Corda",
+        "L’abbé Matthieu Raffray",
+        "L’article Sursum Corda"
+      ]
+    },
+    {
+      "t": "Libre journal des traditions du 3 décembre 2026 : « La faveur des Lumières pour le viol… Un moment culturel ou",
+      "d": "2026-12-03",
+      "n": [
+        "L’abbé Alain Lorans",
+        "Xavier Martin",
+        "Claire Legrier",
+        "Hubert le Roux",
+        "L’article Libre"
+      ]
+    },
+    {
+      "t": "En toute bonne foi du 22 novembre 2026 : « Frôler la mort pour voir la vie autrement avec Bruno Dellinger, res",
+      "d": "2026-11-29",
+      "n": [
+        "Bruno Dellinger",
+        "France Andrieux",
+        "L’article En"
+      ]
+    },
+    {
+      "t": "Chant grégorien du 29 novembre 2026 : « Premier dimanche de l’Avent : chants des matines et des laudes puis de",
+      "d": "2026-11-29",
+      "n": [
+        "Patrick Banken",
+        "L’article Chant"
+      ]
+    },
+    {
+      "t": "Sursum Corda ! du 19 novembre 2026 : « Autorité et Bien Commun »",
+      "d": "2026-11-26",
+      "n": [
+        "Sursum Corda",
+        "Bien Commun",
+        "L’abbé Matthieu Raffray",
+        "L’article Sursum Corda"
+      ]
+    },
+    {
+      "t": "Liturgie et musique sacrée du 22 novembre 2026 : « Michel Richard de Lalande – Te Deum laudamus »",
+      "d": "2026-11-22",
+      "n": [
+        "Michel Richard de Lalande",
+        "Te Deum",
+        "Henri Adam de Villiers",
+        "L’article Liturgie"
+      ]
+    },
+    {
+      "t": "Libre journal de lumière de l’espérance du 22 novembre 2026 : « Sauver les abbayes pour faire rayonner la Créa",
+      "d": "2026-11-22",
+      "n": [
+        "Olivier Figueras",
+        "Jeanne Smits",
+        "Patrice Valantin",
+        "Irvin Sauver",
+        "L’article Libre"
+      ]
+    },
+    {
+      "t": "Chant grégorien du 22 novembre 2026 : « Vingt-sixième et dernier dimanche après la Pentecôte »",
+      "d": "2026-11-22",
+      "n": [
+        "Patrick Banken",
+        "L’article Chant"
+      ]
+    },
+    {
+      "t": "Libre journal de Benjamin Blanchard 1/2 du 21 novembre 2026 : « À la découverte des Églises d’Orient : la Russ",
+      "d": "2026-11-21",
+      "n": [
+        "Benjamin Blanchard",
+        "Henri Adam de Villiers",
+        "Schola Sainte Cécile",
+        "L’article Libre"
+      ]
+    },
+    {
+      "t": "Libre journal des traditions du 19 novembre 2026 : « Sauver ou périr ; Au service du sacerdoce paroissial, hui",
+      "d": "2026-11-19",
+      "n": [
+        "L’abbé Alain Lorans",
+        "Capitaine Caval",
+        "Vincent Ossadzow",
+        "Monseigneur Athanasius Schneider",
+        "L’article Libre"
+      ]
+    },
+    {
+      "t": "RCmag du 16 novembre 2026 : « Planter une graine sur TikTok et Instagram : le parcours d’un jeune converti dev",
+      "d": "2026-11-16",
+      "n": [
+        "Jean-Etienne Pauzat"
+      ]
+    },
+    {
+      "t": "En toute bonne foi du 15 novembre 2026 : « Révélation spirituelle et analyse scientifique : convergences et li",
+      "d": "2026-11-15",
+      "n": [
+        "France Andrieux",
+        "Arnaud-Aaron Upinsky",
+        "L’article En"
+      ]
+    },
+    {
+      "t": "Chant grégorien du 15 novembre 2026 : « Messe des Défunts en ce mois de novembre consacré aux âmes du purgatoi",
+      "d": "2026-11-15",
+      "n": [
+        "Messe des Défunts",
+        "Patrick Banken",
+        "L’article Chant"
+      ]
+    },
+    {
+      "t": "Sursum Corda ! du 12 novembre 2026 : « La vie en société »",
+      "d": "2026-11-12",
+      "n": [
+        "Sursum Corda",
+        "L’abbé Matthieu Raffray",
+        "L’article Sursum Corda"
+      ]
+    },
+    {
+      "t": "En toute bonne foi du 8 novembre 2026 : « Révélation spirituelle et analyse scientifique : convergences et lim",
+      "d": "2026-11-08",
+      "n": [
+        "France Andrieux",
+        "Arnaud-Aaron Upinsky",
+        "L’article En"
+      ]
+    },
+    {
+      "t": "Chant grégorien du 8 novembre 2026 : « Vingt-quatrième dimanche après la Pentecôte et Messe de la Dédicace d’u",
+      "d": "2026-11-08",
+      "n": [
+        "Patrick Banken",
+        "L’article Chant"
+      ]
+    },
+    {
+      "t": "Libre journal de la France fidèle du 7 novembre 2026 : « Vie ordinaire et extraordinaire de Manuella Katz »",
+      "d": "2026-11-07",
+      "n": [
+        "Manuella Katz",
+        "Philippe Richard",
+        "Matreselva Vie",
+        "L’article Libre"
+      ]
+    },
+    {
+      "t": "Sursum Corda ! du 5 novembre 2026 : « Péchés mortels et véniels »",
+      "d": "2026-11-05",
+      "n": [
+        "Sursum Corda",
+        "L’abbé Matthieu Raffray",
+        "L’article Sursum Corda"
+      ]
+    },
+    {
+      "t": "Libre journal des traditions du 5 novembre 2026 : « Un spectacle son et lumière pour les 800 ans du couronneme",
+      "d": "2026-11-05",
+      "n": [
+        "L’abbé Alain Lorans",
+        "Marie Legrier",
+        "L’article Libre",
+        "Saint Louis",
+        "Patrick Malvezin"
+      ]
+    },
+    {
+      "t": "En toute bonne foi du 1er novembre 2026 : « Vivre la séparation dans le deuil, dans l’ardeur de l’Espérance av",
+      "d": "2026-11-01",
+      "n": [
+        "France Andrieux",
+        "Frédéric Dannery",
+        "L’article En"
+      ]
+    },
+    {
+      "t": "Chant grégorien du 1er novembre 2026 : « Fête de tous les saints ou Toussaint »",
+      "d": "2026-11-01",
+      "n": [
+        "Patrick Banken",
+        "L’article Chant"
+      ]
+    },
+    {
+      "t": "Libre journal de Charles-Henri d’Elloy – Le bal des facétieux du 29 octobre 2026 : « Les fins dernières, avec ",
+      "d": "2026-10-29",
+      "n": [
+        "Abbé Jean-Pierre Herman",
+        "Institut du Bon Pasteur",
+        "Courtalain Les",
+        "L’article Libre",
+        "Jean-Pierre Herman"
+      ]
+    },
+    {
+      "t": "Sursum Corda ! du 29 octobre 2026 : « Le péché »",
+      "d": "2026-10-29",
+      "n": [
+        "Sursum Corda",
+        "L’abbé Matthieu Raffray",
+        "L’article Sursum Corda"
+      ]
+    },
+    {
+      "t": "En toute bonne foi du 25 octobre 2026 : « Les trésors du patrimoine spirituel mayennais, fondements du catholi",
+      "d": "2026-10-25",
+      "n": [
+        "France Andrieux",
+        "L’article En"
+      ]
+    },
+    {
+      "t": "Chant grégorien du 25 octobre 2026 : « Fête de Notre-Seigneur Jésus-Christ Roi en ce dernier dimanche d’octobr",
+      "d": "2026-10-25",
+      "n": [
+        "Fête de Notre-Seigneur Jésus-Christ Roi",
+        "Patrick Banken",
+        "L’article Chant"
+      ]
+    },
+    {
+      "t": "Libre journal de Benjamin Blanchard 1/2 du 24 octobre 2026 : « À la découverte des Églises d’Orient : la Russi",
+      "d": "2026-10-24",
+      "n": [
+        "Benjamin Blanchard",
+        "Henri Adam de Villiers",
+        "Schola Sainte Cécile",
+        "L’article Libre"
+      ]
+    },
+    {
+      "t": "Libre journal des traditions du 22 octobre 2026 : « Les vertus du chef et les vertus cardinales, avec Arnaud J",
+      "d": "2026-10-22",
+      "n": [
+        "L’abbé Alain Lorans",
+        "Arnaud Judoce",
+        "Stanislas von Mellenthin",
+        "L’article Libre",
+        "Joseph de Tonquédec"
+      ]
+    },
+    {
+      "t": "Sursum Corda ! du 22 octobre 2026 : « Les dons du Saint-Esprit »",
+      "d": "2026-10-22",
+      "n": [
+        "Sursum Corda",
+        "L’abbé Matthieu Raffray",
+        "L’article Sursum Corda"
+      ]
+    },
+    {
+      "t": "En toute bonne foi du 18 octobre 2026 : « Les trésors du patrimoine spirituel mayennais, fondements du catholi",
+      "d": "2026-10-18",
+      "n": [
+        "France Andrieux",
+        "L’article En"
+      ]
+    },
+    {
+      "t": "Libre journal de lumière de l’espérance du 28 janvier 2018 : « Comment être chrétien dans un monde qui ne l’es",
+      "d": "2026-10-18",
+      "n": [
+        "Rémi Fontaine",
+        "Christophe Eoche-Duval",
+        "Julien Langella",
+        "Denis Sureau",
+        "L’article Libre"
+      ]
+    },
+    {
+      "t": "Chant grégorien du 18 octobre 2026 : « Vingt-et-unième dimanche après la Pentecôte et fête de saint Luc »",
+      "d": "2026-10-18",
+      "n": [
+        "Patrick Banken",
+        "L’article Chant"
+      ]
+    },
+    {
+      "t": "Libre journal de chrétienté du 15 octobre 2026 : « Le vingtième anniversaire de l’Institut du Bon Pasteur, ave",
+      "d": "2026-10-15",
+      "n": [
+        "Institut du Bon Pasteur",
+        "L’abbé Guillaume de Tanoüarn",
+        "Philippe Laguérie",
+        "Pedro Gubitoso",
+        "L’article Libre"
+      ]
+    },
+    {
+      "t": "Sursum Corda ! du 15 octobre 2026 : « Les vertus théologales »",
+      "d": "2026-10-15",
+      "n": [
+        "Sursum Corda",
+        "L’abbé Matthieu Raffray",
+        "L’article Sursum Corda"
+      ]
+    },
+    {
+      "t": "En toute bonne foi du 11 octobre 2026 : « Saint Charbel, il y a encore tant à dire ! Avec Patrizia Cattaneo »",
+      "d": "2026-10-11",
+      "n": [
+        "Saint Charbel",
+        "Patrizia Cattaneo",
+        "France Andrieux",
+        "L’article En"
+      ]
+    },
+    {
+      "t": "Chant grégorien du 11 octobre 2026 : « Vingtième dimanche après la Pentecôte et chants marials divers en ce mo",
+      "d": "2026-10-11",
+      "n": [
+        "Patrick Banken",
+        "L’article Chant"
+      ]
+    },
+    {
+      "t": "Libre journal de la France fidèle du 10 octobre 2026 : « Les miracles eucharistiques avec Mathieu Lavagna »",
+      "d": "2026-10-10",
+      "n": [
+        "Mathieu Lavagna",
+        "Philippe Richard",
+        "L’article Libre"
+      ]
+    },
+    {
+      "t": "Sursum Corda ! du 8 octobre 2026 : « Les vertus morales »",
+      "d": "2026-10-08",
+      "n": [
+        "Sursum Corda",
+        "L’abbé Matthieu Raffray",
+        "L’article Sursum Corda"
+      ]
+    },
+    {
+      "t": "Libre journal des traditions du 8 octobre 2026 : « Le pèlerinage de Lourdes 2026, avec l’abbé Gonzague Peignot",
+      "d": "2026-10-08",
+      "n": [
+        "Gonzague Peignot",
+        "L’abbé Alain Lorans",
+        "L’abbé Gonzague Peignot",
+        "Fraternité Saint-Pie",
+        "Joseph Boulangé"
+      ]
+    },
+    {
+      "t": "Chant grégorien du 4 octobre 2026 : « Solennité de la fête du Saint Rosaire du 7 octobre faite le premier dima",
+      "d": "2026-10-04",
+      "n": [
+        "Saint Rosaire",
+        "Patrick Banken",
+        "L’article Chant"
+      ]
+    },
+    {
+      "t": "Sursum Corda ! du 1er octobre 2026 : « La conscience morale »",
+      "d": "2026-10-01",
+      "n": [
+        "Sursum Corda",
+        "L’abbé Matthieu Raffray",
+        "L’article Sursum Corda"
+      ]
+    },
+    {
+      "t": "Au fil des pages du 30 septembre 2026 : « Des esprits coriaces pour la défense de l’Occident, avec Philippe Bo",
+      "d": "2026-09-30",
+      "n": [
+        "Philippe Bo",
+        "Benoît Mancheron",
+        "Philippe Bornet",
+        "Daniel Cosculluela",
+        "Alain de Peretti"
+      ]
+    },
+    {
+      "t": "Libre journal de l’occident du 29 septembre 2026 : « La visite du Pape en France »",
+      "d": "2026-09-29",
+      "n": [
+        "François-Xavier Gicquel",
+        "Jean Vallier",
+        "Orient L’abbé Marin Cottard",
+        "L’article Libre"
+      ]
+    },
+    {
+      "t": "Liturgie et musique sacrée du 27 septembre 2026 : « Il se fit un silence dans le ciel, tandis que le dragon en",
+      "d": "2026-09-27",
+      "n": [
+        "Henri Adam de Villiers",
+        "L’article Liturgie",
+        "Michel Archange"
+      ]
+    },
+    {
+      "t": "Libre journal de lumière de l’espérance du 27 septembre 2026 : « Léon XIV en France : c’est la vérité qui rend",
+      "d": "2026-09-27",
+      "n": [
+        "Jeanne Smits",
+        "Marc Guelfucci",
+        "Reynald Sécher",
+        "L’article Libre",
+        "Jumelage de La Chapelle Basse-Mer"
+      ]
+    },
+    {
+      "t": "Chant grégorien du 27 septembre 2026 : « Solennité de la fête de sainte Thérèse de Lisieux et dix-huitième dim",
+      "d": "2026-09-27",
+      "n": [
+        "Thérèse de Lisieux",
+        "Patrick Banken",
+        "L’article Chant"
+      ]
+    }
+  ]
 }

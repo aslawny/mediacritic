@@ -32,34 +32,104 @@
     {
       "titre": "La traversée de l'Europe et de la Scandinavie à vélo",
       "date": "2026-06-15",
+      "noms": [
+        "Florent Mounier",
+        "Fabrik Audio",
+        "Aventuriers du Dérailleur"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/69c104bb62f6c66afe8c83c4/e/69c15c64d832f1da93ba2be0/media.mp3",
       "duree": 1368
     },
     {
       "titre": "Traversée de l'Europe à vélo : France - Iran",
       "date": "2026-06-01",
+      "noms": [
+        "Pékin Sans Stress",
+        "Editions Anacaona"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/69c104bb62f6c66afe8c83c4/e/69c10a4c1861d127d5970f20/media.mp3",
       "duree": 2530
     },
     {
       "titre": "La traversée des Etats-Unis en vélo couché : Montréal-Miami",
       "date": "2026-05-18",
+      "noms": [
+        "Départ de Montréal",
+        "Fabrik Audio",
+        "Florent Mounier",
+        "Aventuriers du Dérailleur"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/69c104bb62f6c66afe8c83c4/e/69c1096362f6c66afe8df06f/media.mp3",
       "duree": 1476
     },
     {
       "titre": "Ténérife en VTT",
       "date": "2026-05-04",
+      "noms": [
+        "Vincent Montani",
+        "Allibert Trekking",
+        "Aventuriers du Dérailleur",
+        "Florent Mounier"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/69c104bb62f6c66afe8c83c4/e/69c10876007cdcf83faa962f/media.mp3",
       "duree": 1248
     },
     {
       "titre": "La traversée à vélo et à pied de l'Australie par David",
       "date": "2026-04-20",
+      "noms": [
+        "David Debrincat",
+        "Mont Blanc",
+        "Horizon Rouge",
+        "Aventuriers du Dérailleur",
+        "Fabrik Audio",
+        "Florent Mounier"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/69c104bb62f6c66afe8c83c4/e/69c107d81a160b44db86d2ec/media.mp3",
       "duree": 1103
     }
   ],
   "derniere_activite": "2026-06-15",
-  "frequence_jours": 14
+  "frequence_jours": 14,
+  "passages": [
+    {
+      "t": "Traversée de l'Europe à vélo : France - Iran",
+      "d": "2026-06-01",
+      "n": [
+        "Pékin Sans Stress",
+        "Editions Anacaona"
+      ]
+    },
+    {
+      "t": "La traversée des Etats-Unis en vélo couché : Montréal-Miami",
+      "d": "2026-05-18",
+      "n": [
+        "Départ de Montréal"
+      ]
+    },
+    {
+      "t": "Ténérife en VTT",
+      "d": "2026-05-04",
+      "n": [
+        "Vincent Montani",
+        "Allibert Trekking"
+      ]
+    },
+    {
+      "t": "La traversée à vélo et à pied de l'Australie par David",
+      "d": "2026-04-20",
+      "n": [
+        "David Debrincat",
+        "Mont Blanc",
+        "Horizon Rouge"
+      ]
+    },
+    {
+      "t": "Le premier tour du monde sur un vélo en bois",
+      "d": "2026-03-23",
+      "n": [
+        "Giorgio Fouarge"
+      ]
+    }
+  ]
 }

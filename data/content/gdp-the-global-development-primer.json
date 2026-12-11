@@ -27,36 +27,623 @@
   "updatedAt": "2026-05-17",
   "episodes_recents": [
     {
+      "titre": "From Red Dresses to Memory Stones: Multimedia Activism and Gender-Based Violence",
+      "date": "2026-12-08",
+      "noms": [
+        "Nicolette Little",
+        "Technology Studies",
+        "Gender Studies",
+        "Feminist Collaboratory",
+        "Data Visualization Centre",
+        "From Red Dresses",
+        "Memory Stones",
+        "Multimedia Activism"
+      ],
+      "audio": "https://anchor.fm/s/f9bab68/podcast/play/130619412/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-3%2F2d05b41a-c13d-4f8a-0e3e-7bf14fba38d6.m4a",
+      "duree": 1519
+    },
+    {
+      "titre": "Everyone Gets Their Day: Report of the Independent International Commission of Inquiry on the Occupied Palesti",
+      "date": "2026-12-01",
+      "noms": [
+        "Independent International Commission",
+        "Occupied Palestinian Territory",
+        "East Jerusalem",
+        "General Assembly",
+        "West Bank",
+        "Yellow Line",
+        "Palestinian Authority"
+      ],
+      "audio": "https://anchor.fm/s/f9bab68/podcast/play/130420716/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-1%2Fc61463d7-ab13-9bc9-0159-4216d40107b8.m4a",
+      "duree": 1582
+    },
+    {
       "titre": "The Triple NEXUS: A way forward through a fractured development landscape",
       "date": "2026-11-25",
+      "noms": [
+        "Nilofar Kayhan",
+        "Resilience Advisor",
+        "International Crisis Group",
+        "Border Consortium",
+        "Strategic Initiative",
+        "Plan Canada’s Humanitarian Unit",
+        "International Development",
+        "Political Science"
+      ],
       "audio": "https://anchor.fm/s/f9bab68/podcast/play/130059591/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-25%2F9d94e00f-6bfe-cc92-a40c-f853bf59a5f5.m4a",
       "duree": 1620
     },
     {
       "titre": "Divided We Fall: How to Resist Polarizing Pressures",
       "date": "2026-11-17",
+      "noms": [
+        "Donald Trump's White House",
+        "Max Cameron",
+        "Elbows Up",
+        "Political Science",
+        "Public Policy",
+        "Global Affairs",
+        "Democratic Institutions",
+        "Future Legislators"
+      ],
       "audio": "https://anchor.fm/s/f9bab68/podcast/play/129614477/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-17%2Fd7135f03-cf5b-539c-e880-3c100c1fcd95.m4a",
       "duree": 1819
     },
     {
       "titre": "There's something brewing: The land and life of coffee in Guatemala.",
       "date": "2026-11-03",
+      "noms": [
+        "World Neighbors",
+        "Tim Prewitt",
+        "Timothy Prewitt",
+        "Chief Executive Officer",
+        "Latin America",
+        "Hunger Project",
+        "Fulbright Fellow",
+        "World Economic Forum"
+      ],
       "audio": "https://anchor.fm/s/f9bab68/podcast/play/128716028/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-3%2Fcd36315c-f7fb-4011-dc99-e290b57bb250.m4a",
       "duree": 1260
-    },
-    {
-      "titre": "No More Tanks! The future of humanitarian innovation in Ukraine",
-      "date": "2026-10-27",
-      "audio": "https://anchor.fm/s/f9bab68/podcast/play/127730392/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-19%2F046510e2-4b74-a1d4-1db0-e93f68bcb61f.m4a",
-      "duree": 1564
-    },
-    {
-      "titre": "Make Adbusters Great Again: Why MAGA Republicans want you to have less.",
-      "date": "2026-10-20",
-      "audio": "https://anchor.fm/s/f9bab68/podcast/play/127589614/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-16%2Fbbffeb61-9d89-1991-ff07-943c2a812464.m4a",
-      "duree": 1652
     }
   ],
-  "derniere_activite": "2026-11-25",
-  "frequence_jours": 11
+  "derniere_activite": "2026-12-08",
+  "frequence_jours": 7,
+  "passages": [
+    {
+      "t": "From Red Dresses to Memory Stones: Multimedia Activism and Gender-Based Violence",
+      "d": "2026-12-08",
+      "n": [
+        "From Red Dresses",
+        "Memory Stones",
+        "Multimedia Activism",
+        "Gender-Based Violence",
+        "Nicolette Little"
+      ]
+    },
+    {
+      "t": "Everyone Gets Their Day: Report of the Independent International Commission of Inquiry on the Occupied Palesti",
+      "d": "2026-12-01",
+      "n": [
+        "Everyone Gets Their Day",
+        "Independent International Commission",
+        "Occupied Palesti",
+        "Occupied Palestinian Territory",
+        "East Jerusalem"
+      ]
+    },
+    {
+      "t": "The Triple NEXUS: A way forward through a fractured development landscape",
+      "d": "2026-11-25",
+      "n": [
+        "Nilofar Kayhan",
+        "Resilience Advisor",
+        "International Crisis Group",
+        "Border Consortium",
+        "Strategic Initiative"
+      ]
+    },
+    {
+      "t": "Divided We Fall: How to Resist Polarizing Pressures",
+      "d": "2026-11-17",
+      "n": [
+        "Divided We Fall",
+        "Resist Polarizing Pressures",
+        "Donald Trump's White House",
+        "Max Cameron",
+        "Elbows Up"
+      ]
+    },
+    {
+      "t": "There's something brewing: The land and life of coffee in Guatemala.",
+      "d": "2026-11-03",
+      "n": [
+        "World Neighbors",
+        "Tim Prewitt",
+        "Timothy Prewitt",
+        "Chief Executive Officer",
+        "Latin America"
+      ]
+    },
+    {
+      "t": "No More Tanks! The future of humanitarian innovation in Ukraine",
+      "d": "2026-10-27",
+      "n": [
+        "No More Tanks",
+        "Yuriy Boyechko",
+        "Defiant Hope",
+        "Ordinary Lives",
+        "Extraordinary Courage"
+      ]
+    },
+    {
+      "t": "Make Adbusters Great Again: Why MAGA Republicans want you to have less.",
+      "d": "2026-10-20",
+      "n": [
+        "Make Adbusters Great Again",
+        "Did Donald Trump",
+        "Trump's Republicans",
+        "Slow Growth",
+        "Anders Hayden"
+      ]
+    },
+    {
+      "t": "Development in the Era of Rupture",
+      "d": "2026-05-13",
+      "n": [
+        "Canadian Association",
+        "International Development Practitioners Conference",
+        "Keynote Address",
+        "Senior Fellow",
+        "Defence Policy"
+      ]
+    },
+    {
+      "t": "Can international research centres be a means to a more sustainable and inclusive world?",
+      "d": "2026-05-01",
+      "n": [
+        "International Development Research",
+        "Global Development",
+        "Vice President",
+        "Strategy Regions",
+        "Maggie Gorman Vélez"
+      ]
+    },
+    {
+      "t": "No Good Can Come From This: Why is Trump isolating Cuba from the World?",
+      "d": "2026-03-17",
+      "n": [
+        "No Good Can Come",
+        "From This",
+        "Donald Trump",
+        "John Kirk",
+        "Latin American Studies"
+      ]
+    },
+    {
+      "t": "Say \"ayo\" to the Fund for Armenian Relief.",
+      "d": "2026-03-10",
+      "n": [
+        "Armenian Relief",
+        "Global Development",
+        "Bree Carriglio",
+        "Executive Director",
+        "Institutional Marketing"
+      ]
+    },
+    {
+      "t": "The School in the Market & The Market for Schools",
+      "d": "2026-02-12",
+      "n": [
+        "Irene Pritzker",
+        "Agbogbloshie Market",
+        "Paulina’s Queensland School",
+        "Paulina Nlando",
+        "But Paulina"
+      ]
+    },
+    {
+      "t": "The Whole World is Unimpressed: What now for Development?",
+      "d": "2026-01-22",
+      "n": [
+        "Whole World",
+        "Elon Musk",
+        "Donald Trump",
+        "Kate Schecter",
+        "World Neighbors"
+      ]
+    },
+    {
+      "t": "This is the most feared podcast in Texas",
+      "d": "2026-01-15",
+      "n": [
+        "Plato's Symposium",
+        "Eli Diamond",
+        "Dalhousie University",
+        "King's College",
+        "Nova Scotia"
+      ]
+    },
+    {
+      "t": "Is there a future in Global Development?",
+      "d": "2025-10-27",
+      "n": [
+        "Global Development",
+        "Dennis Vega",
+        "Acting Deputy Administrator",
+        "Interim President",
+        "Chief Operating Officer"
+      ]
+    },
+    {
+      "t": "What's all the Buzz about Bees and Sanctions?",
+      "d": "2025-09-24",
+      "n": [
+        "Alex Pedersen",
+        "Limestone Beekeepers’ Guild",
+        "Kingston Ontario",
+        "Science Rendezvous"
+      ]
+    },
+    {
+      "t": "How Academia Resembles a Drug Gang",
+      "d": "2025-08-28",
+      "n": [
+        "Academia Resembles",
+        "Drug Gang",
+        "Lefty Ruggiero",
+        "Al Pacino",
+        "Donnie Brasco"
+      ]
+    },
+    {
+      "t": "Is Development Destroyed? Not so fast!",
+      "d": "2025-07-08",
+      "n": [
+        "Development Destroyed",
+        "World Neighbors",
+        "Oklahoma City",
+        "World Neighbors’s"
+      ]
+    },
+    {
+      "t": "89 Seconds to Midnight or: Iran's Big Beautiful Bomb",
+      "d": "2025-07-02",
+      "n": [
+        "Iran's Big Beautiful Bomb",
+        "General Jack Ripper",
+        "Stanley Kubrick's Dr",
+        "Richard Nephew",
+        "Global Anti-Corruption"
+      ]
+    },
+    {
+      "t": "Today I saw a revolution",
+      "d": "2025-06-18",
+      "n": [
+        "Professor Badiul Majumdar",
+        "Cathy Burke",
+        "Hunger Project",
+        "South Asia",
+        "Latin America"
+      ]
+    },
+    {
+      "t": "Thriving Through the Great Crash",
+      "d": "2025-04-15",
+      "n": [
+        "Thriving Through",
+        "Great Crash",
+        "Trump's Whitehouse",
+        "Adam Sneyd",
+        "Associate Professor"
+      ]
+    },
+    {
+      "t": "The Front Line of Hope And The Last Line of Sovereignty: Praise for Civilian Defense.",
+      "d": "2025-04-08",
+      "n": [
+        "Front Line",
+        "Hope And The Last",
+        "Civilian Defense",
+        "Or Focus",
+        "In Ukraine"
+      ]
+    },
+    {
+      "t": "The Empire Strikes Back: When Imperialists have the presidency.",
+      "d": "2025-04-01",
+      "n": [
+        "Empire Strikes Back",
+        "Supply Management",
+        "Overnight Canada",
+        "Adam Sneyd",
+        "Associate Professor"
+      ]
+    },
+    {
+      "t": "The Day Development Died",
+      "d": "2025-03-25",
+      "n": [
+        "Day Development Died",
+        "But February",
+        "Donald Trump",
+        "Miss American Pie",
+        "Adam Sneyd"
+      ]
+    },
+    {
+      "t": "What is holding Human Development Back? The Fog of Misperception.",
+      "d": "2024-05-14",
+      "n": [
+        "Human Development Back",
+        "Global Development",
+        "Human Development Report",
+        "Human Development Report Office",
+        "Programme Support"
+      ]
+    },
+    {
+      "t": "India's greatest strength and toughest challenge: Diversity",
+      "d": "2024-05-08",
+      "n": [
+        "As India's",
+        "Srijana Karki",
+        "World Neighbors",
+        "Regional Director",
+        "South Asia"
+      ]
+    },
+    {
+      "t": "It's Gone Off the Rails: The Global Sustainability Crisis.",
+      "d": "2024-04-30",
+      "n": [
+        "It's Gone Off",
+        "Global Sustainability Crisis",
+        "Sustainable Development Goals",
+        "Middle East",
+        "Oliver Schwank"
+      ]
+    },
+    {
+      "t": "Meet your New Neighbours: Why Cities Need More Help for Migration and Climate Crises",
+      "d": "2024-04-23",
+      "n": [
+        "New Neighbours",
+        "Cities Need More",
+        "Climate Crises",
+        "Vittoria Zanuso",
+        "Executive Director"
+      ]
+    },
+    {
+      "t": "Send in the Clowns: Why Vladimir Putin Fears Comedians.",
+      "d": "2024-04-02",
+      "n": [
+        "Vladimir Putin Fears",
+        "Russian Opposition Leader Aleksei",
+        "Vladimir Putin",
+        "Ukrainian President Volodymyr Zelensky",
+        "Kyle Hickey"
+      ]
+    },
+    {
+      "t": "Right Now, We Need You: A Story of Advocacy From a Father and Son Living with Autism",
+      "d": "2024-03-26",
+      "n": [
+        "Right Now",
+        "We Need You",
+        "Advocacy From",
+        "Honourable Mike Lake",
+        "Mike Lake"
+      ]
+    },
+    {
+      "t": "Live with the Tension: Rethinking Development Politics",
+      "d": "2024-03-19",
+      "n": [
+        "Rethinking Development Politics",
+        "Global Development Projects",
+        "Global Development Theories",
+        "Ilan Kapoor",
+        "Gavin Fridell"
+      ]
+    },
+    {
+      "t": "Soledad: What life is like for imprisoned asylum seekers in the United States",
+      "d": "2024-03-12",
+      "n": [
+        "United States",
+        "Peabody Award Winner Lisa",
+        "Central America",
+        "Eloy Detention Facility",
+        "Lisa Molomot"
+      ]
+    },
+    {
+      "t": "Is Development Dead? Far from it: Get Ready For A New Era of Global Development Education",
+      "d": "2024-03-05",
+      "n": [
+        "Development Dead",
+        "Get Ready For",
+        "New Era",
+        "Global Development Education",
+        "Global Development Studies"
+      ]
+    },
+    {
+      "t": "The \"Multilateralverse\": What Multilateral firms do for development, and how you can join them.",
+      "d": "2024-02-27",
+      "n": [
+        "Asian Development Bank",
+        "Sam Tumiwa",
+        "Asian Development Bank's",
+        "North America",
+        "United States"
+      ]
+    },
+    {
+      "t": "To the bankers: Better community-based savings and financing could lead to a more peaceful planet.",
+      "d": "2024-02-20",
+      "n": [
+        "Middle East",
+        "Kate Schecter",
+        "World Neighbors",
+        "Latin America",
+        "American International Health Alliance"
+      ]
+    },
+    {
+      "t": "Think getting your grandparents connected to new technology is tricky? Try 3.7 billion people. Digitalization ",
+      "d": "2024-02-13",
+      "n": [
+        "Canadian Association",
+        "International Development Professionals",
+        "Norman Patterson School",
+        "International Affairs",
+        "Carleton University"
+      ]
+    },
+    {
+      "t": "Special Feature: Why Ukraine Is Running Low On Ammunition & Support on the Bill Kelly Podcast.",
+      "d": "2024-02-06",
+      "n": [
+        "Ukraine Is Running",
+        "Low On Ammunition",
+        "United States",
+        "Bill Kelly",
+        "Hamilton Tiger-Cats"
+      ]
+    },
+    {
+      "t": "El miedo en el medio del mundo: Gang Violence Takes Ecuador.",
+      "d": "2024-01-30",
+      "n": [
+        "Gang Violence Takes Ecuador",
+        "Maria Gabriela Palacio",
+        "Assistant Professor",
+        "Development Studies",
+        "Latin American Studies Programme"
+      ]
+    },
+    {
+      "t": "So you want to work in Global Development? Here's how.",
+      "d": "2024-01-23",
+      "n": [
+        "Global Development",
+        "Gretchen Villegas",
+        "Latin America",
+        "United State"
+      ]
+    },
+    {
+      "t": "Scaling Up Development: Why it is mission critical.",
+      "d": "2024-01-16",
+      "n": [
+        "Scaling Up Development",
+        "Scaling Up Development Impact",
+        "Isabel Guererro",
+        "Siddhant Gokhale",
+        "Jossie Fahsbender"
+      ]
+    },
+    {
+      "t": "The Scarcest Resource in the Middle East is Trust: How Water Management Could be a building block towards peac",
+      "d": "2023-11-02",
+      "n": [
+        "Scarcest Resource",
+        "Middle East",
+        "Water Management Could",
+        "Clive Lipchin",
+        "Arava Institute"
+      ]
+    },
+    {
+      "t": "A burger with a side order of methane: The Staggering Consequences of Animal Industrial Agriculture",
+      "d": "2023-10-24",
+      "n": [
+        "Staggering Consequences",
+        "Animal Industrial Agriculture",
+        "World Bank",
+        "Industrial Agriculture",
+        "Paris Climate Commitment"
+      ]
+    },
+    {
+      "t": "Why Humanitarian Hurt is Being Used as a Military Tactic in Gaza.",
+      "d": "2023-10-17",
+      "n": [
+        "Humanitarian Hurt",
+        "Being Used",
+        "Military Tactic",
+        "Gaza Strip",
+        "As Israel"
+      ]
+    },
+    {
+      "t": "The Deep Digital Divide & Frugal Innovation",
+      "d": "2023-10-10",
+      "n": [
+        "Deep Digital Divide",
+        "Frugal Innovation",
+        "As Anir Chowdhury",
+        "Anir Chowdhury",
+        "Policy Advisor"
+      ]
+    },
+    {
+      "t": "Striking Today & Voting Tomorrow: How Youth Activists are tackling the climate crisis.",
+      "d": "2023-10-03",
+      "n": [
+        "Striking Today",
+        "Voting Tomorrow",
+        "Youth Activists",
+        "Howard Zinn",
+        "Iman Mannathukkaren"
+      ]
+    },
+    {
+      "t": "🇰🇵\"Kim Jong Gone\"? Pursuing human rights and doing research in North Korea. 🇰🇵",
+      "d": "2023-10-02",
+      "n": [
+        "Kim Jong Gone",
+        "North Korea",
+        "In April",
+        "Kim Jong Un",
+        "Greg Scarlatoiu"
+      ]
+    },
+    {
+      "t": "Who is trying to help? The Commitment to Global Development Index.",
+      "d": "2023-09-26",
+      "n": [
+        "Global Development Index",
+        "Sustainable Development Goals",
+        "United Nations General Assembly",
+        "Gross National Income",
+        "United States"
+      ]
+    },
+    {
+      "t": "Development Beyond Brexit: Furthering Global Britain in East Africa.",
+      "d": "2023-09-19",
+      "n": [
+        "Development Beyond Brexit",
+        "Furthering Global Britain",
+        "East Africa",
+        "United Kingdom",
+        "Simon Rynn"
+      ]
+    },
+    {
+      "t": "Why The Vegas Buffet, Isn't The Way: Digging into the hunger project.",
+      "d": "2023-09-12",
+      "n": [
+        "Vegas Buffet",
+        "Isn't The Way",
+        "Tim Prewitt",
+        "Hunger Project",
+        "In Uganda"
+      ]
+    }
+  ]
 }

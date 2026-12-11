@@ -27,36 +27,431 @@
   "updatedAt": "2026-06-03",
   "episodes_recents": [
     {
+      "titre": "Fender Telecaster 1966-Rick Parfitt-Status Quo",
+      "date": "2026-12-04",
+      "noms": [
+        "Fender Telecaster",
+        "Rick Parfitt-Status Quo"
+      ],
+      "audio": "https://api.octopus.saooti.com/podcast/download/3187470.mp3?origin=rss&slug=itunes.apple.com",
+      "duree": 361
+    },
+    {
       "titre": "Basse Aria Pro II - Cliff Burton - Metallica",
       "date": "2026-11-26",
+      "noms": [
+        "Basse Aria Pro",
+        "Cliff Burton"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/3123599.mp3?origin=rss&slug=itunes.apple.com",
       "duree": 539
     },
     {
       "titre": "Basse Warwick Buzzard-John Entwilstle -The Who",
       "date": "2026-11-24",
+      "noms": [
+        "Basse Warwick Buzzard-John Entwilstle"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/3038565.mp3?origin=rss&slug=itunes.apple.com",
       "duree": 293
     },
     {
       "titre": "Fender Telecaster Red Dog-Mike de Tom Petty ant The Heartbreakers (11/11/26)",
       "date": "2026-11-11",
+      "noms": [
+        "Fender Telecaster Red Dog-Mike",
+        "Tom Petty"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/2974171.mp3?origin=rss&slug=itunes.apple.com",
       "duree": 331
     },
     {
       "titre": "Ibanez Iceman 1979 de Steve Miller (04/11/26)",
       "date": "2026-11-04",
+      "noms": [
+        "Ibanez Iceman",
+        "Steve Miller"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/2930433.mp3?origin=rss&slug=itunes.apple.com",
       "duree": 383
-    },
-    {
-      "titre": "Fender jazz bass shell pink de Flea (29/10/26)",
-      "date": "2026-10-28",
-      "audio": "https://api.octopus.saooti.com/podcast/download/2880721.mp3?origin=rss&slug=itunes.apple.com",
-      "duree": 451
     }
   ],
-  "derniere_activite": "2026-11-26",
-  "frequence_jours": 7
+  "derniere_activite": "2026-12-04",
+  "frequence_jours": 7,
+  "passages": [
+    {
+      "t": "Fender Telecaster 1966-Rick Parfitt-Status Quo",
+      "d": "2026-12-04",
+      "n": [
+        "Fender Telecaster",
+        "Rick Parfitt-Status Quo"
+      ]
+    },
+    {
+      "t": "Basse Aria Pro II - Cliff Burton - Metallica",
+      "d": "2026-11-26",
+      "n": [
+        "Basse Aria Pro",
+        "Cliff Burton"
+      ]
+    },
+    {
+      "t": "Basse Warwick Buzzard-John Entwilstle -The Who",
+      "d": "2026-11-24",
+      "n": [
+        "Basse Warwick Buzzard-John Entwilstle"
+      ]
+    },
+    {
+      "t": "Fender Telecaster Red Dog-Mike de Tom Petty ant The Heartbreakers (11/11/26)",
+      "d": "2026-11-11",
+      "n": [
+        "Fender Telecaster Red Dog-Mike",
+        "Tom Petty"
+      ]
+    },
+    {
+      "t": "Ibanez Iceman 1979 de Steve Miller (04/11/26)",
+      "d": "2026-11-04",
+      "n": [
+        "Ibanez Iceman",
+        "Steve Miller"
+      ]
+    },
+    {
+      "t": "Fender Stratocaster de Bob Dylan (23/10/26)",
+      "d": "2026-10-23",
+      "n": [
+        "Fender Stratocaster de Bob Dylan"
+      ]
+    },
+    {
+      "t": "Les Paul Custom 1959 de Robert Fripp (16/10/26)",
+      "d": "2026-10-16",
+      "n": [
+        "Paul Custom",
+        "Robert Fripp"
+      ]
+    },
+    {
+      "t": "Yamaha SG Buddha Carlos Santana 06/10/2026",
+      "d": "2026-10-06",
+      "n": [
+        "Buddha Carlos Santana"
+      ]
+    },
+    {
+      "t": "Fender Telecaster Custom Shery Crow (29/09/2026)",
+      "d": "2026-09-29",
+      "n": [
+        "Fender Telecaster Custom Shery"
+      ]
+    },
+    {
+      "t": "Fender ElectricXII / Jimmy Page / Led Zeppelin (22/09/2026)",
+      "d": "2026-09-22",
+      "n": [
+        "Jimmy Page",
+        "Led Zeppelin"
+      ]
+    },
+    {
+      "t": "Marshall 1959 Super Lead 100 Plexi-Jimi Hendrix (15/09/2026)",
+      "d": "2026-09-15",
+      "n": [
+        "Super Lead",
+        "Plexi-Jimi Hendrix"
+      ]
+    },
+    {
+      "t": "Mitchell MM 100 / Dolly Parton (08/09/2026)",
+      "d": "2026-09-08",
+      "n": [
+        "Dolly Parton"
+      ]
+    },
+    {
+      "t": "Bill Lewis 24 frettes - David Gilmour - Pink Floyd (01/09/26)",
+      "d": "2026-09-01",
+      "n": [
+        "Bill Lewis",
+        "David Gilmour",
+        "Pink Floyd"
+      ]
+    },
+    {
+      "t": "Gibson ES 335 - Alvin Lee -Ten Years After (30/06/26)",
+      "d": "2026-06-30",
+      "n": [
+        "Alvin Lee",
+        "Ten Years After"
+      ]
+    },
+    {
+      "t": "Fender Bat Strat / Billy Corgan / The Smashing Pumpkins (23/06/26)",
+      "d": "2026-06-23",
+      "n": [
+        "Fender Bat Strat",
+        "Billy Corgan",
+        "Smashing Pumpkins"
+      ]
+    },
+    {
+      "t": "Gibson Ripper Basse / Kris Novoselic / Nirvana (16/06/26)",
+      "d": "2026-06-16",
+      "n": [
+        "Gibson Ripper Basse",
+        "Kris Novoselic"
+      ]
+    },
+    {
+      "t": "PGM Moon / Stratocaster rouge / Steve Lukather Toto (09/06/26)",
+      "d": "2026-06-09",
+      "n": [
+        "Steve Lukather Toto"
+      ]
+    },
+    {
+      "t": "Fender Warmorth Burned Strat - Joe Perry - Aerosmith (020625)",
+      "d": "2026-06-02",
+      "n": [
+        "Fender Warmorth Burned Strat",
+        "Joe Perry"
+      ]
+    },
+    {
+      "t": "Gibson Flying V - Rudolf Shenker - Scorpions (26/05/26)",
+      "d": "2026-05-26",
+      "n": [
+        "Gibson Flying",
+        "Rudolf Shenker"
+      ]
+    },
+    {
+      "t": "Hagstrom Fantomen - Ghost (19/05/26)",
+      "d": "2026-05-19",
+      "n": [
+        "Hagstrom Fantomen"
+      ]
+    },
+    {
+      "t": "Basse Music Man StingRay John Deacon Queen (12/05/26)",
+      "d": "2026-05-12",
+      "n": [
+        "Basse Music Man",
+        "John Deacon Queen"
+      ]
+    },
+    {
+      "t": "Hagstrom Vicking II Elvis Presley Comeback 68 (05/05/2026)",
+      "d": "2026-05-05",
+      "n": [
+        "Hagstrom Vicking",
+        "Elvis Presley Comeback"
+      ]
+    },
+    {
+      "t": "Gibson ES335 Eric Clapton Cream - 28/04/26",
+      "d": "2026-04-28",
+      "n": [
+        "Eric Clapton Cream"
+      ]
+    },
+    {
+      "t": "Framus acoustique 1965 Jacques Dutronc - 21/04/26",
+      "d": "2026-04-21",
+      "n": [
+        "Jacques Dutronc"
+      ]
+    },
+    {
+      "t": "Gibson Les Paul Custom Budokan Ace frehley Kiss - 14/04/26",
+      "d": "2026-04-14",
+      "n": [
+        "Gibson Les Paul Custom",
+        "Budokan Ace"
+      ]
+    },
+    {
+      "t": "Fender Esquire 1962 Miror Disc Syd Barrett Pink Floyd - 01/04/26",
+      "d": "2026-04-01",
+      "n": [
+        "Fender Esquire",
+        "Miror Disc Syd Barrett",
+        "Pink Floyd"
+      ]
+    },
+    {
+      "t": "Kay k6533 Value Leader Seven Nation Army White Stripes - 24/03/26",
+      "d": "2026-03-24",
+      "n": [
+        "Value Leader Seven Nation",
+        "Army White Stripes"
+      ]
+    },
+    {
+      "t": "Fender Precision Ghost Town The Specials - 16/03/26",
+      "d": "2026-03-16",
+      "n": [
+        "Fender Precision Ghost Town"
+      ]
+    },
+    {
+      "t": "Gibson ES125 George Thorogood - 10/03/26",
+      "d": "2026-03-10",
+      "n": [
+        "George Thorogood"
+      ]
+    },
+    {
+      "t": "Gibson Les Paul Alpine White The Edge U2 - 03/03/26",
+      "d": "2026-03-03",
+      "n": [
+        "Gibson Les Paul Alpine",
+        "White The Edge"
+      ]
+    },
+    {
+      "t": "Muddywood Billy Gibbons ZZ Top - 24/02/26",
+      "d": "2026-02-24",
+      "n": [
+        "Muddywood Billy Gibbons"
+      ]
+    },
+    {
+      "t": "Marshall Stack Peter Townshend The Who - 17/02/26",
+      "d": "2026-02-17",
+      "n": [
+        "Marshall Stack Peter Townshend"
+      ]
+    },
+    {
+      "t": "Gibson Goldtop 1952 Carl Perkins - 10/02/26",
+      "d": "2026-02-10",
+      "n": [
+        "Gibson Goldtop",
+        "Carl Perkins"
+      ]
+    },
+    {
+      "t": "Fender Télécaster Sendero Luminoso Tom Morello RATM - 03/02/26",
+      "d": "2026-02-03",
+      "n": [
+        "Fender Télécaster Sendero Luminoso",
+        "Tom Morello"
+      ]
+    },
+    {
+      "t": "Fender bass Precision Dee Ramone The Ramones - 27/01/26",
+      "d": "2026-01-27",
+      "n": [
+        "Precision Dee Ramone The"
+      ]
+    },
+    {
+      "t": "Gibson Les Paul Bigsby Keith Richards The Rolling Stones - 20/01/26",
+      "d": "2026-01-20",
+      "n": [
+        "Gibson Les Paul Bigsby",
+        "Keith Richards The Rolling"
+      ]
+    },
+    {
+      "t": "Gibson Les Paul Bigsby Keith Richards The Rolling Stones - 20/01/26",
+      "d": "2026-01-20",
+      "n": [
+        "Gibson Les Paul Bigsby",
+        "Keith Richards The Rolling"
+      ]
+    },
+    {
+      "t": "Blue Strat Warmoth Rivers Cuomo Weezer - 13/01/26",
+      "d": "2026-01-13",
+      "n": [
+        "Blue Strat Warmoth Rivers",
+        "Cuomo Weezer"
+      ]
+    },
+    {
+      "t": "Blue Strat Warmoth Rivers Cuomo Weezer - 13/01/26",
+      "d": "2026-01-13",
+      "n": [
+        "Blue Strat Warmoth Rivers",
+        "Cuomo Weezer"
+      ]
+    },
+    {
+      "t": "Gibson Les Paul Lucy-George Harrison - 07/01/26",
+      "d": "2026-01-07",
+      "n": [
+        "Gibson Les Paul Lucy-George"
+      ]
+    },
+    {
+      "t": "Sitar Danelectro Redbone - 16/12/25",
+      "d": "2025-12-16",
+      "n": [
+        "Sitar Danelectro Redbone"
+      ]
+    },
+    {
+      "t": "Squier Venus Courtney Love - 09/12/25",
+      "d": "2025-12-09",
+      "n": [
+        "Squier Venus Courtney Love"
+      ]
+    },
+    {
+      "t": "Gibson J 160 E John Lennon The Beatles - 03/12/25",
+      "d": "2025-12-03",
+      "n": [
+        "John Lennon The Beatles"
+      ]
+    },
+    {
+      "t": "Sting Ray Marylin Gail Ann Dorsey David Bowie - 25/11/25",
+      "d": "2025-11-25",
+      "n": [
+        "Sting Ray Marylin Gail",
+        "Ann Dorsey David Bowie"
+      ]
+    },
+    {
+      "t": "Sting Ray Marylin Gail Ann Dorsey David Bowie - 25/11/25",
+      "d": "2025-11-25",
+      "n": [
+        "Sting Ray Marylin Gail",
+        "Ann Dorsey David Bowie"
+      ]
+    },
+    {
+      "t": "Airline 3 P 1962 Joey Burns Calexico - 18/11/25",
+      "d": "2025-11-18",
+      "n": [
+        "Joey Burns Calexico"
+      ]
+    },
+    {
+      "t": "Gibson ES295 Geordie Walker Killing Joke - 11/11/25",
+      "d": "2025-11-11",
+      "n": [
+        "Geordie Walker Killing Joke"
+      ]
+    },
+    {
+      "t": "Gibson ES295 Geordie Walker Killing Joke - 11/11/25",
+      "d": "2025-11-11",
+      "n": [
+        "Geordie Walker Killing Joke"
+      ]
+    },
+    {
+      "t": "Fender Basse Precision Paul Simonon The Clash - 04/11/25",
+      "d": "2025-11-04",
+      "n": [
+        "Fender Basse Precision Paul",
+        "Simonon The Clash"
+      ]
+    }
+  ]
 }

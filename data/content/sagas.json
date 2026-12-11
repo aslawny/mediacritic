@@ -38,12 +38,19 @@
     {
       "titre": "Le Seigneur des Annales, chef-d’œuvre ou Disneyland de la fantasy ?",
       "date": "2025-05-21",
+      "noms": [
+        "Seigneur des Anneaux",
+        "Peter Jackson"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/775a4cdf-2dfa-4af9-a7e9-20d239bf89b1.mp3?_=1747835237",
       "duree": 5286
     },
     {
       "titre": "Indiana Jones, et le cimetière de l'infini",
       "date": "2025-03-25",
+      "noms": [
+        "Indiana Jones"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/feb81fd4-cd72-4f1d-ae6c-5180f1f55d3d.mp3?_=1742910981",
       "duree": 4633
     },
@@ -56,10 +63,46 @@
     {
       "titre": "Alien, simple et longue agonie cosmique?",
       "date": "2025-01-08",
+      "noms": [
+        "Ridley Scott"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/a79b79a6-f3e9-42d7-a629-6b471ff4bfb6.mp3?_=1736332465",
       "duree": 3791
     }
   ],
   "derniere_activite": "2025-07-22",
-  "frequence_jours": 42
+  "frequence_jours": 42,
+  "passages": [
+    {
+      "t": "Le Seigneur des Annales, chef-d’œuvre ou Disneyland de la fantasy ?",
+      "d": "2025-05-21",
+      "n": [
+        "Seigneur des Annales",
+        "Seigneur des Anneaux",
+        "Peter Jackson"
+      ]
+    },
+    {
+      "t": "Indiana Jones, et le cimetière de l'infini",
+      "d": "2025-03-25",
+      "n": [
+        "Indiana Jones"
+      ]
+    },
+    {
+      "t": "Alien, simple et longue agonie cosmique?",
+      "d": "2025-01-08",
+      "n": [
+        "Ridley Scott"
+      ]
+    },
+    {
+      "t": "Star Wars : d’Ewoks à Jar Jar Binks, la chute de l’Empire du mac Mickey ?",
+      "d": "2024-12-10",
+      "n": [
+        "Star Wars",
+        "Jar Jar Binks"
+      ]
+    }
+  ]
 }

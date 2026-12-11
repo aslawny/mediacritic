@@ -27,36 +27,471 @@
   "updatedAt": "2026-05-03",
   "episodes_recents": [
     {
+      "titre": "L’histoire de l’humanité à travers la mer",
+      "date": "2026-12-01",
+      "noms": [
+        "Christian Grataloup",
+        "Paris Cité",
+        "Jean de Préneuf"
+      ],
+      "audio": "https://phenix.fm/wp-content/uploads/2026/12/cpf-261201.mp3",
+      "duree": 2959
+    },
+    {
+      "titre": "Procès fictif : Crise sanitaire, Quelles responsabilités ?",
+      "date": "2026-11-17",
+      "noms": [
+        "Amandine Cayol"
+      ],
+      "audio": "https://phenix.fm/wp-content/uploads/2026/12/cpf-261117.mp3",
+      "duree": 1834
+    },
+    {
       "titre": "La misopédie : domination adulte et mépris des enfants",
       "date": "2026-11-10",
+      "noms": [
+        "En France",
+        "Cécile Kovacshazy"
+      ],
       "audio": "https://phenix.fm/wp-content/uploads/2026/11/cpf-261110.mp3",
       "duree": 3062
     },
     {
       "titre": "La pauvreté chez les enfants",
       "date": "2026-11-03",
+      "noms": [
+        "En France"
+      ],
       "audio": "https://phenix.fm/wp-content/uploads/2026/11/cpf-les-enfants-pauvres-ok.mp3",
       "duree": 2827
     },
     {
       "titre": "Les Vikings et les satellites",
       "date": "2026-10-27",
+      "noms": [
+        "Théâtre des Cordes",
+        "Frédéric Ferrer"
+      ],
       "audio": "https://phenix.fm/wp-content/uploads/2026/11/cpf-261027.mp3",
       "duree": 1885
-    },
-    {
-      "titre": "L’alimentation antique vue par les auteurs grecs: entre normes et transgressions",
-      "date": "2026-10-20",
-      "audio": "https://phenix.fm/wp-content/uploads/2026/11/cpf-261020.mp3",
-      "duree": 3097
-    },
-    {
-      "titre": "Warmandie : le changement climatique en Normandie",
-      "date": "2026-10-13",
-      "audio": "https://phenix.fm/wp-content/uploads/2026/10/cpf-261006.mp3",
-      "duree": 2439
     }
   ],
-  "derniere_activite": "2026-11-10",
-  "frequence_jours": 7
+  "derniere_activite": "2026-12-01",
+  "frequence_jours": 7,
+  "passages": [
+    {
+      "t": "L’histoire de l’humanité à travers la mer",
+      "d": "2026-12-01",
+      "n": [
+        "Christian Grataloup",
+        "Paris Cité",
+        "Jean de Préneuf"
+      ]
+    },
+    {
+      "t": "Procès fictif : Crise sanitaire, Quelles responsabilités ?",
+      "d": "2026-11-17",
+      "n": [
+        "Amandine Cayol"
+      ]
+    },
+    {
+      "t": "La misopédie : domination adulte et mépris des enfants",
+      "d": "2026-11-10",
+      "n": [
+        "En France",
+        "Cécile Kovacshazy"
+      ]
+    },
+    {
+      "t": "La pauvreté chez les enfants",
+      "d": "2026-11-03",
+      "n": [
+        "En France"
+      ]
+    },
+    {
+      "t": "Les Vikings et les satellites",
+      "d": "2026-10-27",
+      "n": [
+        "Théâtre des Cordes",
+        "Frédéric Ferrer"
+      ]
+    },
+    {
+      "t": "L’alimentation antique vue par les auteurs grecs: entre normes et transgressions",
+      "d": "2026-10-20",
+      "n": [
+        "Tiphaine Haziza Pour"
+      ]
+    },
+    {
+      "t": "Warmandie : le changement climatique en Normandie",
+      "d": "2026-10-13",
+      "n": [
+        "Rémi Leborgne",
+        "Maxime Lemoigne"
+      ]
+    },
+    {
+      "t": "Run Sep 2026 : course solidaire face à la sclérose en plaques",
+      "d": "2026-10-06",
+      "n": [
+        "Run Sep",
+        "Team Run Sep",
+        "France Sclérose",
+        "Gilles Defer"
+      ]
+    },
+    {
+      "t": "Fête de la science 2026 et recherches sur le vieillissement",
+      "d": "2026-09-29",
+      "n": [
+        "Guillaume Dupuy",
+        "Julie Gonneaud"
+      ]
+    },
+    {
+      "t": "Artificialisation du littoral Normand : conséquences et solutions",
+      "d": "2026-09-22",
+      "n": [
+        "Adrien Guillemette"
+      ]
+    },
+    {
+      "t": "Septembre Turquoise: comment se protéger des cancers gynécologiques?",
+      "d": "2026-09-15",
+      "n": [
+        "Septembre Turquoise",
+        "Octobre Rose",
+        "Roman Rouzier",
+        "François Baclesse"
+      ]
+    },
+    {
+      "t": "Déconstruire le mythe de Pénélope",
+      "d": "2026-05-19",
+      "n": [
+        "Université de Caen"
+      ]
+    },
+    {
+      "t": "La médiation animale: comment ça fonctionne?",
+      "d": "2026-05-12",
+      "n": [
+        "Université de Rennes",
+        "Université Caen Normandie"
+      ]
+    },
+    {
+      "t": "Tchernobyl : 40 ans après",
+      "d": "2026-05-05",
+      "n": [
+        "Frédérick Lemarchand",
+        "Université de Caen Normandie"
+      ]
+    },
+    {
+      "t": "Les addictions",
+      "d": "2026-04-28",
+      "n": [
+        "Caen Normandie"
+      ]
+    },
+    {
+      "t": "Programme LUCIDE : la vulgarisation scientifique à travers le théâtre",
+      "d": "2026-04-14",
+      "n": [
+        "Lutte Contre",
+        "Sciences Humaines",
+        "Caen Normandie"
+      ]
+    },
+    {
+      "t": "Masculinisme : qui sont les hommes qui adhèrent à cette idéologie?",
+      "d": "2026-04-07",
+      "n": [
+        "En France"
+      ]
+    },
+    {
+      "t": "Programme LUCIDE: comment évaluer l’expertise de nos sources d’informations?",
+      "d": "2026-03-24",
+      "n": [
+        "Sciences Humaines",
+        "Caen Normandie",
+        "Virginie Bagneux",
+        "Conseil Scientifique",
+        "Christophe Michel"
+      ]
+    },
+    {
+      "t": "Débrancher la ville avec Guillaume Ethier",
+      "d": "2026-03-17",
+      "n": [
+        "Guillaume Ethier",
+        "Chantiers Communs",
+        "Territoires Pionniers",
+        "Ville Analogique",
+        "Felix Pareja"
+      ]
+    },
+    {
+      "t": "Les dynamiques de groupe au collège",
+      "d": "2026-03-10",
+      "n": [
+        "Laury-Anne Debuine",
+        "Université de Caen"
+      ]
+    },
+    {
+      "t": "Récompenser la recherche en Normandie: le concours Têtes Chercheuses",
+      "d": "2026-03-03",
+      "n": [
+        "Têtes Chercheuses",
+        "Fondation Musée Schlumberger",
+        "Université de Caen Normandie",
+        "François Millet",
+        "Christophe de Ceunynck"
+      ]
+    },
+    {
+      "t": "Cybersécurité: sensibiliser et former à la gestion de crise",
+      "d": "2026-02-17",
+      "n": [
+        "Université de Caen",
+        "Agence Régionale",
+        "Sarah Porcher",
+        "Université de Caen Normandie",
+        "Laura Plaut-Reina"
+      ]
+    },
+    {
+      "t": "L’inactivité physique: un enjeu de santé publique",
+      "d": "2026-02-10",
+      "n": [
+        "Antoine Desvergée",
+        "Médecine Physique",
+        "Maison Sport Santé de Caen"
+      ]
+    },
+    {
+      "t": "Programme LUCIDE : des clés pour développer son esprit critique",
+      "d": "2026-02-03",
+      "n": [
+        "Sciences Humaines",
+        "Caen Normandie",
+        "Virginie Bagneux",
+        "Conseil Scientifique",
+        "Education Nationale"
+      ]
+    },
+    {
+      "t": "L’ingénierie tissulaire : du cartilage humain à partir de pommes",
+      "d": "2026-01-27",
+      "n": [
+        "Karim Boumedienne"
+      ]
+    },
+    {
+      "t": "Conscientiser l’apprentissage: un programme éducatif, métacognitif et inclusif",
+      "d": "2026-01-20",
+      "n": [
+        "Odran Guilbert"
+      ]
+    },
+    {
+      "t": "Le Green gap",
+      "d": "2026-01-13",
+      "n": [
+        "Cécile Sénémeaud",
+        "Université de Caen",
+        "Laboratoire de Psychologie Caen Normandie",
+        "Olivier Codou",
+        "Boris Vallée"
+      ]
+    },
+    {
+      "t": "Les polluants éternels",
+      "d": "2026-01-06",
+      "n": [
+        "Pierre Labadie",
+        "Xavier Le Coutour"
+      ]
+    },
+    {
+      "t": "AVC: les avancées de la recherche",
+      "d": "2025-12-16",
+      "n": [
+        "Audrey Picot"
+      ]
+    },
+    {
+      "t": "Fact-checking et théories du complot",
+      "d": "2025-12-09",
+      "n": [
+        "Elsa Jaubert",
+        "Vassili Rivron",
+        "Centre de Recherche Risques"
+      ]
+    },
+    {
+      "t": "La permaculture: un mode de vie durable et autonome",
+      "d": "2025-12-02",
+      "n": [
+        "Raphaëlle Birot",
+        "Lila Hervé Gruyer",
+        "Ferme du Bec Hellouin",
+        "Yoann Faivre",
+        "Vives Terres"
+      ]
+    },
+    {
+      "t": "Genre et santé: les biais sexistes dans l’accès aux soins",
+      "d": "2025-11-25",
+      "n": [
+        "Marie-Morgane Le Moël",
+        "Solenne Le Hen",
+        "Dr Marion Rousseau"
+      ]
+    },
+    {
+      "t": "Vers un futur désirable: la vision low-tech de Corentin de Chatelperron",
+      "d": "2025-11-18",
+      "n": [
+        "Corentin de Chatelperron",
+        "Low Tech Lab",
+        "Biosphère Expérience",
+        "Caroline Pultz"
+      ]
+    },
+    {
+      "t": "La qualité de l’air en Normandie",
+      "d": "2025-11-11",
+      "n": [
+        "Matthieu Primaux"
+      ]
+    },
+    {
+      "t": "Programme 13-Novembre: 10 ans de recherche sur le stress post-traumatique",
+      "d": "2025-11-04",
+      "n": [
+        "Francis Eustache",
+        "Denis Peschanski"
+      ]
+    },
+    {
+      "t": "L’intelligence artificielle au service de la médecine",
+      "d": "2025-10-28",
+      "n": [
+        "Aurélien Corroyer-Dulmont",
+        "Centre François Baclesse de Caen",
+        "Digital Data",
+        "Convention Nationale des Centres"
+      ]
+    },
+    {
+      "t": "FÊNO: la Normandie, terre de médiation scientifique",
+      "d": "2025-10-21",
+      "n": [
+        "Atrium de Rouen",
+        "Planète Sciences Normandie"
+      ]
+    },
+    {
+      "t": "Biennale d’architecture et d’urbanisme: construire demain",
+      "d": "2025-10-14",
+      "n": [
+        "Paul Blotin",
+        "Jean-Michel Buron",
+        "Olivier Cantat"
+      ]
+    },
+    {
+      "t": "La vulgarisation scientifique à travers la littérature jeunesse",
+      "d": "2025-10-07",
+      "n": [
+        "Claire Lecoeuvre"
+      ]
+    },
+    {
+      "t": "Fête de la science 2025",
+      "d": "2025-09-30",
+      "n": [
+        "Guillaume Dupuy",
+        "Marylou Vernel",
+        "Université de Caen",
+        "Amandine Cayol"
+      ]
+    },
+    {
+      "t": "Culture et psychologie : l’approche transculturelle de la santé mentale",
+      "d": "2025-05-27",
+      "n": [
+        "Frédérique Briens-Fouqué",
+        "Dream-lab Canva"
+      ]
+    },
+    {
+      "t": "Empreintes, voix, ADN : comment fonctionne la biométrie ?",
+      "d": "2025-05-20",
+      "n": [
+        "Christophe Rosenberger",
+        "Adobe Stock"
+      ]
+    },
+    {
+      "t": "La bourse et les krachs boursiers",
+      "d": "2025-05-13",
+      "n": [
+        "Donald Trump",
+        "Jean-Sébastien Pentecôte",
+        "Université de Caen"
+      ]
+    },
+    {
+      "t": "L’histoire de l’Internet",
+      "d": "2025-05-06",
+      "n": [
+        "Hervé Le Crosnier"
+      ]
+    },
+    {
+      "t": "Les attaques de Trump contre la science",
+      "d": "2025-04-29",
+      "n": [
+        "Donald Trump",
+        "Isabelle Lebon",
+        "Nadège Roche-Labarbe"
+      ]
+    },
+    {
+      "t": "Le plastique",
+      "d": "2025-04-22",
+      "n": [
+        "Julie Amand",
+        "Arnaud Rioual",
+        "Romane Gallanti",
+        "Adobe Stock"
+      ]
+    },
+    {
+      "t": "Les sciences cognitives pour l’éducation",
+      "d": "2025-04-15",
+      "n": [
+        "Sandrine Rossi",
+        "Laboratoire de Psychologie Caen Normandie",
+        "Adobe Stock"
+      ]
+    },
+    {
+      "t": "L’obésité",
+      "d": "2025-04-08",
+      "n": [
+        "Véronique Savey",
+        "Centre Spécialisé",
+        "Adobe Stock"
+      ]
+    }
+  ]
 }

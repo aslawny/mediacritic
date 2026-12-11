@@ -84,25 +84,23 @@
   "derniere_activite": "2026-11-22",
   "frequence_jours": 43,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-11",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mostrecent",
+    "releve": "2026-12-11",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "Bananasplitsaresoyummy",
+        "titre": "Soupe à la saucisse",
+        "texte": "J’ai noté cet épisode 5 étoiles car il est -selon moi- riche et doux, comme une bonne soupe. Merci!"
+      },
+      {
+        "note": 5,
+        "auteur": "rorororororororororororoquatre",
+        "titre": "+ d'épisodes svpppp",
+        "texte": "Votre podcast est super ! Parfait combo entre discussions entre amies et documentation. Merci !"
+      }
     ]
   },
   "passages": [

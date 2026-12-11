@@ -28,36 +28,588 @@
   "updatedAt": "2026-08-02",
   "episodes_recents": [
     {
+      "titre": "How AI is changing software delivery with Atlassian’s Head of Teamwork Lab",
+      "date": "2026-12-04",
+      "noms": [
+        "Molly Sands",
+        "Atlassian’s Teamwork Lab",
+        "Eirini Kalliamvakou",
+        "Meet Molly Sands",
+        "Inside Atlassian’s",
+        "Measurement Framework",
+        "Inside Atlassian"
+      ],
+      "audio": "https://anchor.fm/s/1116ee148/podcast/play/130461518/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-1%2F438109900-44100-2-c7271218ca6a28.mp3",
+      "duree": 3045
+    },
+    {
+      "titre": "Where does the time gained from using AI really go? | Nathan Hunt (Snowflake)",
+      "date": "2026-11-27",
+      "noms": [
+        "Engineering Enablement",
+        "Distinguished Scientist",
+        "Eirini Kalliamvakou",
+        "Nathan Hunt",
+        "Principal Software Engineer",
+        "Introducing Nathan Hunt"
+      ],
+      "audio": "https://anchor.fm/s/1116ee148/podcast/play/129913862/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-22%2F437366729-44100-2-2ec4ec90c0265.mp3",
+      "duree": 2505
+    },
+    {
       "titre": "Inside the DevEx Metrics Compass with André Meyer",
       "date": "2026-11-12",
+      "noms": [
+        "Engineering Enablement",
+        "Brian Houck",
+        "André Meyer",
+        "Metrics Compass",
+        "André's Today Was",
+        "Good Day",
+        "André's Good Day"
+      ],
       "audio": "https://anchor.fm/s/1116ee148/podcast/play/129142696/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-9%2F436336269-44100-2-68a7a6d43f096.mp3",
       "duree": 2762
     },
     {
       "titre": "Roblox’s approach to tripling AI code review acceptance rates",
       "date": "2026-10-30",
+      "noms": [
+        "Engineering Enablement",
+        "Brian Houck",
+        "Andrew Swerdlow"
+      ],
       "audio": "https://anchor.fm/s/1116ee148/podcast/play/127852955/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-21%2F434684106-44100-2-e58fad7ce77ff.mp3",
       "duree": 3295
     },
     {
       "titre": "The CAFE(S) framework: Improving AI agent effectiveness",
       "date": "2026-10-16",
+      "noms": [
+        "Engineering Enablement",
+        "Brian Houck",
+        "Max Kanat-Alexander",
+        "Capital One",
+        "Eirini Kalliamvakou",
+        "Margaret-Anne Storey"
+      ],
       "audio": "https://anchor.fm/s/1116ee148/podcast/play/127474575/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-14%2F434169651-44100-2-0d8c41cd31286.mp3",
       "duree": 2360
-    },
-    {
-      "titre": "How Meta reduced diff authoring time by 40%",
-      "date": "2026-10-02",
-      "audio": "https://anchor.fm/s/1116ee148/podcast/play/126443880/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-28%2F432850442-44100-2-a27ccad50180d.mp3",
-      "duree": 2815
-    },
-    {
-      "titre": "How Okta sets guardrails and context for AI agents",
-      "date": "2026-09-11",
-      "audio": "https://anchor.fm/s/1116ee148/podcast/play/125484854/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-9%2F431556002-44100-2-c57eb5729ed18.mp3",
-      "duree": 2255
     }
   ],
-  "derniere_activite": "2026-11-12",
-  "frequence_jours": 13
+  "derniere_activite": "2026-12-04",
+  "frequence_jours": 14,
+  "passages": [
+    {
+      "t": "How AI is changing software delivery with Atlassian’s Head of Teamwork Lab",
+      "d": "2026-12-04",
+      "n": [
+        "Atlassian’s Head",
+        "Teamwork Lab",
+        "Molly Sands",
+        "Atlassian’s Teamwork Lab",
+        "Eirini Kalliamvakou"
+      ]
+    },
+    {
+      "t": "Where does the time gained from using AI really go? | Nathan Hunt (Snowflake)",
+      "d": "2026-11-27",
+      "n": [
+        "Nathan Hunt",
+        "Engineering Enablement",
+        "Distinguished Scientist",
+        "Eirini Kalliamvakou",
+        "Principal Software Engineer"
+      ]
+    },
+    {
+      "t": "Inside the DevEx Metrics Compass with André Meyer",
+      "d": "2026-11-12",
+      "n": [
+        "Metrics Compass",
+        "André Meyer",
+        "Engineering Enablement",
+        "Brian Houck",
+        "André's Today Was"
+      ]
+    },
+    {
+      "t": "Roblox’s approach to tripling AI code review acceptance rates",
+      "d": "2026-10-30",
+      "n": [
+        "Engineering Enablement",
+        "Brian Houck",
+        "Andrew Swerdlow"
+      ]
+    },
+    {
+      "t": "The CAFE(S) framework: Improving AI agent effectiveness",
+      "d": "2026-10-16",
+      "n": [
+        "Engineering Enablement",
+        "Brian Houck",
+        "Max Kanat-Alexander",
+        "Capital One",
+        "Eirini Kalliamvakou"
+      ]
+    },
+    {
+      "t": "How Meta reduced diff authoring time by 40%",
+      "d": "2026-10-02",
+      "n": [
+        "Moritz Beller",
+        "Brian Houck",
+        "Developer Productivity",
+        "Observational Dose-Response Analysis",
+        "From Technical Debt"
+      ]
+    },
+    {
+      "t": "How Okta sets guardrails and context for AI agents",
+      "d": "2026-09-11",
+      "n": [
+        "Engineering Enablement",
+        "Robert Lucero",
+        "Chief Architect",
+        "Brian Houck",
+        "Meet Robert Lucero"
+      ]
+    },
+    {
+      "t": "Code Quality & AI Readiness at Capital One",
+      "d": "2026-08-26",
+      "n": [
+        "Code Quality",
+        "Capital One",
+        "Max Kanat-Alexander",
+        "Executive Distinguished Engineer",
+        "Engineering Enablement"
+      ]
+    },
+    {
+      "t": "AI in engineering: Q2 2026 benchmarks & research readout",
+      "d": "2026-08-14",
+      "n": [
+        "Engineering Enablement",
+        "Brian Houck",
+        "Distinguished Scientist",
+        "Justin Reock",
+        "Impact Report"
+      ]
+    },
+    {
+      "t": "How Microsoft sees engineering bottlenecks changing with AI",
+      "d": "2026-08-07",
+      "n": [
+        "Tim Bozarth",
+        "Corporate Vice President",
+        "Microsoft's Engineering Thrive",
+        "Engineering Enablement",
+        "Brian Houck"
+      ]
+    },
+    {
+      "t": "Research briefing with Brian Houck: Measuring AI agents and revisiting the Core 4",
+      "d": "2026-07-24",
+      "n": [
+        "Brian Houck",
+        "Justin Reock",
+        "Distinguished Scientist"
+      ]
+    },
+    {
+      "t": "Adopting the product operating model at Priceline",
+      "d": "2026-07-10",
+      "n": [
+        "Sejal Amin",
+        "Chief Technology Officer",
+        "Pedro Gutierrez",
+        "Senior Director",
+        "Software Engineering"
+      ]
+    },
+    {
+      "t": "AI and engineering productivity: Debating the headlines",
+      "d": "2026-06-29",
+      "n": [
+        "Rafe Colburn",
+        "Chief Product",
+        "Technology Officer",
+        "Jesse Adametz",
+        "Senior Director"
+      ]
+    },
+    {
+      "t": "From PR throughput to product velocity: How Dropbox is rethinking productivity in the agentic era",
+      "d": "2026-06-29",
+      "n": [
+        "Uma Namasivayam",
+        "Senior Director",
+        "Engineering Productivity",
+        "Developer Experience Index",
+        "Productivity Framework"
+      ]
+    },
+    {
+      "t": "2x the power users: How structured AI training scaled developer productivity",
+      "d": "2026-06-29",
+      "n": [
+        "Michael Redding",
+        "Principal Product Manager",
+        "Jeff Davis",
+        "Core Infrastructure"
+      ]
+    },
+    {
+      "t": "The future of engineering at Nationwide, Comcast, TD, and HPE",
+      "d": "2026-06-22",
+      "n": [
+        "Rebecca Fitzhugh",
+        "Lead Principal Engineer",
+        "Nidhi Allipuram",
+        "Vice President",
+        "Enterprise Developer Experience"
+      ]
+    },
+    {
+      "t": "Uber’s journey of measuring AI impact on developer productivity",
+      "d": "2026-06-22",
+      "n": [
+        "Uber's Ty Smith",
+        "Abhishek Tibrewal",
+        "Ty Smith",
+        "Steve Yegge’s"
+      ]
+    },
+    {
+      "t": "Beyond the CLI: Agentic AI for async workloads and non-developers",
+      "d": "2026-06-22",
+      "n": [
+        "Christopher Sanson",
+        "Product Lead",
+        "Developer Experience",
+        "Madison Capps",
+        "Engineering Manager"
+      ]
+    },
+    {
+      "t": "Prioritization as code: An AI-supported framework for platform engineering (Eleanor Millman and Mina Tawadrous",
+      "d": "2026-06-15",
+      "n": [
+        "Eleanor Millman",
+        "Mina Tawadrous",
+        "Senior Staff Product Manager",
+        "Associate Director",
+        "Product Management"
+      ]
+    },
+    {
+      "t": "Augmented, accelerated, autonomized: How Vanguard is embedding AI across the product lifecycle (Kelly Anne Pip",
+      "d": "2026-06-15",
+      "n": [
+        "Kelly Anne Pip",
+        "Kelly Anne Pipe",
+        "Developer Experience",
+        "Nicole Scribner",
+        "Chief Technology Office"
+      ]
+    },
+    {
+      "t": "Doubling the productivity of your engineering team using AI (Brian Scanlan)",
+      "d": "2026-06-15",
+      "n": [
+        "Brian Scanlan",
+        "Senior Principal Systems Engineer",
+        "Claude Code"
+      ]
+    },
+    {
+      "t": "From AI experiments to organizational shift: Lessons from Mercari’s transformation (Michael Galloway and Sneha",
+      "d": "2026-06-15",
+      "n": [
+        "Michael Galloway",
+        "Platform Engineering",
+        "Snehal Shinde",
+        "Performance Engineering"
+      ]
+    },
+    {
+      "t": "Designing the AI‑native engineering organization with 1Password, Microsoft and Atlassian",
+      "d": "2026-06-08",
+      "n": [
+        "Abi Noda",
+        "Tim Bozarth",
+        "Corporate Vice President",
+        "Nancy Wang",
+        "Taroon Mandhana"
+      ]
+    },
+    {
+      "t": "Mapping the new SDLC at BNY: Codifying AI into every step of the delivery lifecycle (Jason Valentino)",
+      "d": "2026-06-08",
+      "n": [
+        "Jason Valentino",
+        "Software Engineering Strategy"
+      ]
+    },
+    {
+      "t": "The current impact of AI on engineering velocity: What 400 companies are seeing (Abi Noda & Brian Houck)",
+      "d": "2026-06-08",
+      "n": [
+        "Abi Noda",
+        "Brian Houck"
+      ]
+    },
+    {
+      "t": "Beyond AI tools: Evolving software engineering organizations for the agentic era",
+      "d": "2026-06-08",
+      "n": [
+        "Jennifer St Pierre",
+        "Senior Vice President",
+        "Developer Experience",
+        "Dell Technologies",
+        "Dell’s Infrastructure Solutions Group"
+      ]
+    },
+    {
+      "t": "Assumptions as code: SiriusXM’s approach to platform prioritization",
+      "d": "2026-04-10",
+      "n": [
+        "Eleanor Millman",
+        "Senior Staff Product Manager",
+        "Mina Tawadrous",
+        "Associate Director",
+        "Platform Engineering"
+      ]
+    },
+    {
+      "t": "Measuring AI impact, assessing readiness, and new data trends",
+      "d": "2026-04-03",
+      "n": [
+        "Engineering Enablement",
+        "Jesse Adametz",
+        "Abi Noda"
+      ]
+    },
+    {
+      "t": "Scaling developer experience across 1,000 engineers at Dropbox",
+      "d": "2026-02-06",
+      "n": [
+        "Laura Tacho",
+        "Uma Namasivayam",
+        "Senior Director",
+        "Engineering Productivity",
+        "Measuring Engineering Performanc"
+      ]
+    },
+    {
+      "t": "AI and productivity: A year-in-review with Microsoft, Google, and GitHub researchers",
+      "d": "2025-12-29",
+      "n": [
+        "Engineering Enablement",
+        "Laura Tacho",
+        "Brian Houck",
+        "Collin Green",
+        "Ciera Jaspan"
+      ]
+    },
+    {
+      "t": "Running data-driven evaluations of AI engineering tools",
+      "d": "2025-12-12",
+      "n": [
+        "Engineering Enablement",
+        "Laura Tacho",
+        "Abi Noda",
+        "Measurement Framework",
+        "Measuring Engineering Performance"
+      ]
+    },
+    {
+      "t": "DORA’s 2025 research on the impact of AI",
+      "d": "2025-11-21",
+      "n": [
+        "Nathen Harvey",
+        "Engineering Enablement",
+        "Laura Tacho",
+        "Measuring Engineering Performance"
+      ]
+    },
+    {
+      "t": "How Monzo runs data-driven AI experimentation",
+      "d": "2025-10-31",
+      "n": [
+        "Engineering Enablement",
+        "Laura Tacho",
+        "Fabien Deshayes",
+        "Monzo Bank",
+        "Measuring Engineering Performance"
+      ]
+    },
+    {
+      "t": "Planning your 2026 AI tooling budget: guidance for engineering leaders",
+      "d": "2025-10-17",
+      "n": [
+        "Engineering Enablement",
+        "Laura Tacho",
+        "Abi Noda",
+        "Measuring Engineering Performance"
+      ]
+    },
+    {
+      "t": "The evolving role of DevProd teams in the AI era",
+      "d": "2025-09-26",
+      "n": [
+        "Abi Noda",
+        "Laura Tacho",
+        "Measuring Engineering Performance"
+      ]
+    },
+    {
+      "t": "Lessons from Twilio’s multi-year platform consolidation",
+      "d": "2025-09-12",
+      "n": [
+        "Laura Tacho",
+        "Jesse Adametz",
+        "Senior Engineering Leader",
+        "Developer Platform",
+        "Measuring Engineering Performance"
+      ]
+    },
+    {
+      "t": "Driving enterprise-wide AI tool adoption",
+      "d": "2025-09-05",
+      "n": [
+        "Engineering Enablement",
+        "Laura Tacho",
+        "Bruno Passos",
+        "Product Lead",
+        "Developer Experience"
+      ]
+    },
+    {
+      "t": "Measuring AI code assistants and agents with the AI Measurement Framework",
+      "d": "2025-08-15",
+      "n": [
+        "Measurement Framework",
+        "Engineering Enablement",
+        "Laura Tacho",
+        "Abi Noda"
+      ]
+    },
+    {
+      "t": "How to cut through the hype and measure AI’s real impact (Live from LeadDev London)",
+      "d": "2025-08-08",
+      "n": [
+        "Engineering Enablement",
+        "Laura Tacho",
+        "Measurement Framework",
+        "Software Engineering"
+      ]
+    },
+    {
+      "t": "Unpacking METR’s findings: Does AI slow developers down?",
+      "d": "2025-08-01",
+      "n": [
+        "Engineering Enablement",
+        "Abi Noda",
+        "Quentin Anthony",
+        "Model Training"
+      ]
+    },
+    {
+      "t": "CarGurus’ journey building a developer portal and increasing AI adoption",
+      "d": "2025-07-11",
+      "n": [
+        "Abi Noda",
+        "Frank Fodera",
+        "Developer Experience",
+        "Internal Developer Portals",
+        "Productivity Framework Internal Developer"
+      ]
+    },
+    {
+      "t": "Snowflake’s playbook for operational excellence",
+      "d": "2025-06-20",
+      "n": [
+        "Abi Noda",
+        "Gilad Turbahn",
+        "Developer Productivity",
+        "Amy Yuan",
+        "Customer Advisory Boards"
+      ]
+    },
+    {
+      "t": "The biggest obstacles preventing GenAI adoption — and how to overcome them",
+      "d": "2025-06-06",
+      "n": [
+        "Abi Noda",
+        "Laura Tacho",
+        "Manifesto Says",
+        "Now Mandatory For All"
+      ]
+    },
+    {
+      "t": "DORA’s latest research on AI impact",
+      "d": "2025-05-23",
+      "n": [
+        "Abi Noda",
+        "Professor Divulges Strategies"
+      ]
+    },
+    {
+      "t": "Setting targets for developer productivity metrics",
+      "d": "2025-05-09",
+      "n": [
+        "Abi Noda",
+        "Laura Tacho",
+        "Goodhart’s Law"
+      ]
+    },
+    {
+      "t": "The AI adoption playbook: Lessons from Microsoft's internal strategy",
+      "d": "2025-04-18",
+      "n": [
+        "Brian Houck",
+        "Abi Noda"
+      ]
+    },
+    {
+      "t": "Gene Kim on developer experience and AI engineering",
+      "d": "2025-04-04",
+      "n": [
+        "Gene Kim",
+        "Toyota Production",
+        "Option Value",
+        "Where Gene’s"
+      ]
+    },
+    {
+      "t": "Getting Airbnb’s Platform team to drive more impact: Reorganizing, defining strategy, and metrics",
+      "d": "2025-03-07",
+      "n": [
+        "Getting Airbnb’s Platform",
+        "Airbnb Developer Productivity",
+        "Anna Sulkina",
+        "Data Scientists",
+        "Airbnb Tech"
+      ]
+    },
+    {
+      "t": "You have developer productivity metrics. Now what?",
+      "d": "2025-02-22",
+      "n": [
+        "Abi Noda",
+        "Laura Tacho"
+      ]
+    },
+    {
+      "t": "Leveraging sentiment data, driving org-wide action, and executive engagement",
+      "d": "2025-01-31",
+      "n": [
+        "David Betts",
+        "Find David",
+        "Jeff Lawson"
+      ]
+    }
+  ]
 }

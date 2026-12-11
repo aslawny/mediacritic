@@ -65,25 +65,29 @@
   "derniere_activite": "2026-12-04",
   "frequence_jours": 7,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-11",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "ca",
+    "tri": "mostrecent",
+    "releve": "2026-12-11",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "Applelow13",
+        "titre": "À mi-chemin entre La Sphère et Les Années Lumières.",
+        "texte": "Sujets très intéressants, variés et bien rendu par une équipe de qualité. Concept très interessant où on utilise la technologie d’aujourd’hui pour répondre aux questions contemporaines de monsieur et madame tout le monde.…"
+      },
+      {
+        "note": 1,
+        "auteur": "Daniel Cournoyer OG",
+        "titre": "Liste partielle d’épisodes",
+        "texte": "Malheureusement une autre émission victime de l’obsession de nous faire télécharger une autre application pour écouter l’intégralité des épisodes, ce qui devrait être un choix et non une obligation.…"
+      },
+      {
+        "note": 5,
+        "auteur": "Peachy🍑Jess",
+        "titre": "Super balado",
+        "texte": "Des sujets diversifiés qui permettent d’en apprendre plus sur le monde qui nous entoure. Le fait que les sujets abordés soient bien encadrés dans le temps empêche les invités ou l’hôte de trop divaguer et j’aime ça; l’info donnée est pertinente tout en restant complet mais concis…"
+      }
     ]
   },
   "passages": [

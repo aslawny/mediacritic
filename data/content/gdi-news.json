@@ -28,36 +28,426 @@
   "updatedAt": "2026-05-17",
   "episodes_recents": [
     {
+      "titre": "#219 - Journalisme ou recherche des clics?",
+      "date": "2026-11-29",
+      "noms": [
+        "Retour de Jensen Huang",
+        "Critique de Fire Emblem",
+        "Fortune's Weave"
+      ],
+      "audio": "https://anchor.fm/s/de038368/podcast/play/130289143/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-29%2F377830d4-66ec-b35c-3500-0ff063bba48c.mp3",
+      "duree": 3605
+    },
+    {
       "titre": "#218 - Le triomphe de GTA VI!",
       "date": "2026-11-23",
+      "noms": [
+        "Grand Theft Auto",
+        "Game Awards"
+      ],
       "audio": "https://anchor.fm/s/de038368/podcast/play/129927392/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-23%2F9b322956-5422-5a99-d3b6-263b8ae6aedf.mp3",
       "duree": 3692
     },
     {
       "titre": "#217 - Les gagnants des Golden Joystick Awards!",
       "date": "2026-11-15",
+      "noms": [
+        "Golden Joystick Awards"
+      ],
       "audio": "https://anchor.fm/s/de038368/podcast/play/129460315/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-15%2F4f604fe4-1c5f-a342-d0bc-23ee0e92097f.mp3",
       "duree": 2713
     },
     {
       "titre": "#216 - On peut prendre le c*ca!",
       "date": "2026-11-09",
+      "noms": [
+        "South Park",
+        "Elder Scrolls"
+      ],
       "audio": "https://anchor.fm/s/de038368/podcast/play/129078090/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-9%2F426b2ac4-2f26-560d-1ee1-1f9425b8f523.mp3",
       "duree": 2258
     },
     {
       "titre": "#215 - De retour du Japon!",
       "date": "2026-10-31",
+      "noms": [
+        "Nintendo Indie World",
+        "Fin de Bioware",
+        "Décès de Patrick Stewart"
+      ],
       "audio": "https://anchor.fm/s/de038368/podcast/play/128531040/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-1%2F07d6db34-6dfc-1b1c-c6d8-5bf15f3df48c.mp3",
       "duree": 2425
-    },
-    {
-      "titre": "#214 - Un trio IA Big Mac, s'il vous plait!",
-      "date": "2026-10-10",
-      "audio": "https://anchor.fm/s/de038368/podcast/play/127270770/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-10%2Fd1ca1c64-4a44-9b0d-e1d6-457e90fd36d7.mp3",
-      "duree": 2322
     }
   ],
-  "derniere_activite": "2026-11-23",
-  "frequence_jours": 7
+  "derniere_activite": "2026-11-29",
+  "frequence_jours": 7,
+  "passages": [
+    {
+      "t": "#219 - Journalisme ou recherche des clics?",
+      "d": "2026-11-29",
+      "n": [
+        "Retour de Jensen Huang",
+        "Critique de Fire Emblem",
+        "Fortune's Weave"
+      ]
+    },
+    {
+      "t": "#218 - Le triomphe de GTA VI!",
+      "d": "2026-11-23",
+      "n": [
+        "Grand Theft Auto",
+        "Game Awards"
+      ]
+    },
+    {
+      "t": "#217 - Les gagnants des Golden Joystick Awards!",
+      "d": "2026-11-15",
+      "n": [
+        "Golden Joystick Awards"
+      ]
+    },
+    {
+      "t": "#216 - On peut prendre le c*ca!",
+      "d": "2026-11-09",
+      "n": [
+        "South Park",
+        "Elder Scrolls"
+      ]
+    },
+    {
+      "t": "#215 - De retour du Japon!",
+      "d": "2026-10-31",
+      "n": [
+        "Nintendo Indie World",
+        "Fin de Bioware",
+        "Décès de Patrick Stewart"
+      ]
+    },
+    {
+      "t": "#214 - Un trio IA Big Mac, s'il vous plait!",
+      "d": "2026-10-10",
+      "n": [
+        "Big Mac",
+        "Fin de Rainbow Six Mobile",
+        "Supermarket Simulator"
+      ]
+    },
+    {
+      "t": "#213 - Jouons au détective avec l'IA!",
+      "d": "2026-10-03",
+      "n": [
+        "Brevet de Microsoft",
+        "Golden Joystick Awards",
+        "Mass Effect"
+      ]
+    },
+    {
+      "t": "#211 - Nouveau StarCraft! Nouveau Warcraft!",
+      "d": "2026-09-19",
+      "n": [
+        "Nouveau Warcraft",
+        "Tokyo Game Show"
+      ]
+    },
+    {
+      "t": "#210 - Du gameplay pour Ocarina of Time!",
+      "d": "2026-09-12",
+      "n": [
+        "Nintendo Direct"
+      ]
+    },
+    {
+      "t": "#209 - Un State of Play sans disques?",
+      "d": "2026-09-06",
+      "n": [
+        "Google Play"
+      ]
+    },
+    {
+      "t": "#208 - Les annonces du Gamescom!",
+      "d": "2026-08-30",
+      "n": [
+        "Japanese Journey"
+      ]
+    },
+    {
+      "t": "#207 - Une autre fuite de GTA VI!",
+      "d": "2026-08-23",
+      "n": [
+        "Horizon Hunters Gathering",
+        "Clair Obscur"
+      ]
+    },
+    {
+      "t": "#206 - Rentables, les jeux vidéos sans crédits d'impôt?",
+      "d": "2026-08-16",
+      "n": [
+        "Google Earth"
+      ]
+    },
+    {
+      "t": "#205 - Marvel de retour à SDCC!",
+      "d": "2026-08-02",
+      "n": [
+        "Annonces du Comic-Con de San Diego",
+        "Mario Kart Tour"
+      ]
+    },
+    {
+      "t": "#204 - Palworld sort un jeu de cartes!",
+      "d": "2026-07-25",
+      "n": [
+        "Mario Kart",
+        "Madeira Games Summit"
+      ]
+    },
+    {
+      "t": "#201 - Précommandes, hausses de prix, mises à pied, IA",
+      "d": "2026-06-27",
+      "n": [
+        "Steam Machine"
+      ]
+    },
+    {
+      "t": "#199 - C'est confirmé pour Ocarina of Time!",
+      "d": "2026-06-14",
+      "n": [
+        "Nintendo Direct",
+        "Xbox Games Showcase"
+      ]
+    },
+    {
+      "t": "#198 - Les annonces jeux vidéos de juin!",
+      "d": "2026-06-06",
+      "n": [
+        "Summer Game Fest",
+        "Steam Deck",
+        "Protect Our Games Act"
+      ]
+    },
+    {
+      "t": "#197 - Paralives compétitionne The Sims!",
+      "d": "2026-05-30",
+      "n": [
+        "Sortie de Paralives",
+        "Plantation Simulator"
+      ]
+    },
+    {
+      "t": "#196 - L'IA se fait huer à l'université!",
+      "d": "2026-05-23",
+      "n": [
+        "Eric Schmidt",
+        "Seigneur des Anneaux"
+      ]
+    },
+    {
+      "t": "#195 - Mariage entre Discord et Game Pass!",
+      "d": "2026-05-16",
+      "n": [
+        "Game Pass",
+        "Annonce de Black Flag Resynced",
+        "Discord Nitro",
+        "Super Nintendo"
+      ]
+    },
+    {
+      "t": "#194 - Star Fox est de retour!",
+      "d": "2026-05-09",
+      "n": [
+        "Star Fox",
+        "Critique de Pokémon Legends"
+      ]
+    },
+    {
+      "t": "#193 - Soutien massif pour Bicolline",
+      "d": "2026-05-02",
+      "n": [
+        "Manifeste de Palantir"
+      ]
+    },
+    {
+      "t": "#192 - La Game Pass baisse de prix!",
+      "d": "2026-04-26",
+      "n": [
+        "Game Pass",
+        "Elden Ring",
+        "Amazon Luna"
+      ]
+    },
+    {
+      "t": "#191 - Rockstar fait beaucoup d'argent!",
+      "d": "2026-04-18",
+      "n": [
+        "Final Fantasy"
+      ]
+    },
+    {
+      "t": "#190 - Les meilleurs poissons d'avril!",
+      "d": "2026-04-04",
+      "n": [
+        "Ex Voto",
+        "Critique de Alarmo"
+      ]
+    },
+    {
+      "t": "#189 - Bientôt 820$ pour une PS5!!!",
+      "d": "2026-03-28",
+      "n": [
+        "Partner Direct"
+      ]
+    },
+    {
+      "t": "#188 - DLSS5 crée la controverse!",
+      "d": "2026-03-21",
+      "n": [
+        "Arabie Saoudite"
+      ]
+    },
+    {
+      "t": "#187 - L'IA ne peut pas critiquer un jeu!",
+      "d": "2026-03-15",
+      "n": [
+        "Mario Day"
+      ]
+    },
+    {
+      "t": "#186 - R.I.P Highguard 2026-2026",
+      "d": "2026-03-08",
+      "n": [
+        "Fin de Highguard",
+        "Project Helix"
+      ]
+    },
+    {
+      "t": "#185 - Un nouveau Pokémon!",
+      "d": "2026-03-02",
+      "n": [
+        "Pokémon Presents",
+        "Bluepoint Games",
+        "Full Circle",
+        "Super Metroid"
+      ]
+    },
+    {
+      "t": "#184 - La RAM cause des délais!",
+      "d": "2026-02-22",
+      "n": [
+        "Départ de Phil Spencer"
+      ]
+    },
+    {
+      "t": "#182 - Overwatch perd son 2!",
+      "d": "2026-02-08",
+      "n": [
+        "Play Nice",
+        "Nintendo Direct",
+        "Haunted Chocolatier"
+      ]
+    },
+    {
+      "t": "#181 - Des mondes ouverts générés par IA!",
+      "d": "2026-02-01",
+      "n": [
+        "Sortie de Highguard",
+        "Début du Six Invitational",
+        "Google Genie",
+        "Clair Obscur"
+      ]
+    },
+    {
+      "t": "#180 - Restructuration chez Ubisoft",
+      "d": "2026-01-25",
+      "n": [
+        "Xbox Developer Direct",
+        "Clair Obscur"
+      ]
+    },
+    {
+      "t": "#179 - Nouvelle année, nouvelles mises à pied...",
+      "d": "2026-01-19",
+      "n": [
+        "Awesome Games Done Quick"
+      ]
+    },
+    {
+      "t": "#178 - De l'IA dans la tech et le dénudement",
+      "d": "2026-01-11",
+      "n": [
+        "Taku Manga Lounge",
+        "Warner Bros"
+      ]
+    },
+    {
+      "t": "#177 - Excel est un e-sport!",
+      "d": "2026-01-05",
+      "n": [
+        "Face des Internets"
+      ]
+    },
+    {
+      "t": "#176 - Mes meilleurs jeux en 2025!",
+      "d": "2025-12-29",
+      "n": [
+        "Clair Obscur",
+        "Décès de Vince Zampella",
+        "Metroid Prime",
+        "Game Awards"
+      ]
+    },
+    {
+      "t": "#175 - De l'IA sur Disney+ bientôt...",
+      "d": "2025-12-21",
+      "n": [
+        "Half-Life Alyx"
+      ]
+    },
+    {
+      "t": "#174 - Les \"Clair Obscur\" Awards 2025!",
+      "d": "2025-12-14",
+      "n": [
+        "Clair Obscur",
+        "Game Awards",
+        "Warner Bros",
+        "Pax Romana"
+      ]
+    },
+    {
+      "t": "#173 - Nintendo achète un studio!",
+      "d": "2025-12-01",
+      "n": [
+        "Bandai Namco Singapour",
+        "Sunset Overdrive"
+      ]
+    },
+    {
+      "t": "#172 - Et les gagnants / nominés sont...",
+      "d": "2025-11-24",
+      "n": [
+        "Golden Joystick Awards",
+        "Game Awards",
+        "Xbox Partner Preview"
+      ]
+    },
+    {
+      "t": "#171 - Au revoir, O-Taku Manga Lounge...",
+      "d": "2025-11-16",
+      "n": [
+        "Taku Manga Lounge",
+        "Super Mario Galaxy",
+        "Play Japan",
+        "Steam Machine",
+        "Steam Frame"
+      ]
+    },
+    {
+      "t": "#170 - 2 critiques de jeu! (avec Moonllita)",
+      "d": "2025-11-09",
+      "n": [
+        "Clair Obscur",
+        "Stellar Blade",
+        "Square Enix"
+      ]
+    }
+  ]
 }

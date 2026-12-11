@@ -98,25 +98,29 @@
   "derniere_activite": "2026-12-03",
   "frequence_jours": 14,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-11",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mosthelpful",
+    "releve": "2026-12-11",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "Elle au Parfum",
+        "titre": "La douceur de l’écoute",
+        "texte": "J’ai écouté plusieurs de tes podcasts, et j’ai eu la chance également d’être interviewée. La douceur et la bienveillance sont omniprésentes et c’est ce qui rend tes podcasts si passionnants. Merci pour ce que tu apportes et ces mises en lumière autour de l’olfaction."
+      },
+      {
+        "note": 5,
+        "auteur": "vans303",
+        "titre": "Un moment de douceur et d’intelligence !",
+        "texte": "J’ai écouté quelques uns de vos podcasts sur la route des vacances et j'ai vraiment adoré ! Les personnes et les thèmes sont passionnants, j'ai à la fois appris mais aussi passé un très bon moment, on sent beaucoup de bienveillance, bravo pour ça"
+      },
+      {
+        "note": 5,
+        "auteur": "VeroniqueRe",
+        "titre": "4* Veronique Remblière Fondatrice de Isotta parfums",
+        "texte": "Une très belle rencontre, merci à Anne-Laure qui avec son écoute sincère et son insatiable curiosité sur les odeurs m’a permis, ainsi qu’aux autres invités interviewés, de partager sur un sujet qui nous passionne."
+      }
     ]
   },
   "passages": [

@@ -28,24 +28,44 @@
     {
       "titre": "EDN Podcast Episode 6",
       "date": "2019-04-09",
+      "noms": [
+        "Sam Ansel",
+        "Gouldian Finch",
+        "Second Sky Festival"
+      ],
       "audio": "https://anchor.fm/s/968bb28/podcast/play/2890927/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2019-3-9%2F12603395-44100-2-854f826549d6.mp3",
       "duree": 1601
     },
     {
       "titre": "EDN Podcast Episode 5",
       "date": "2019-03-27",
+      "noms": [
+        "Sam Ansel",
+        "Second Sky",
+        "Kayzo Unleashed",
+        "Bill Graham"
+      ],
       "audio": "https://anchor.fm/s/968bb28/podcast/play/2761309/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2019-2-27%2F11980278-44100-2-3e09d693f5fe2.mp3",
       "duree": 1610
     },
     {
       "titre": "EDN Podcast Episode 4",
       "date": "2019-03-11",
+      "noms": [
+        "Porter Robinson Music Festival",
+        "Subdocta's New",
+        "Smoking Weed",
+        "Lets Not Scare Ya"
+      ],
       "audio": "https://anchor.fm/s/968bb28/podcast/play/2617052/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2019-2-11%2F11166141-44100-2-8c9370fde3814.mp3",
       "duree": 1322
     },
     {
       "titre": "EDN Podcast Episode 3",
       "date": "2019-03-04",
+      "noms": [
+        "Porter Robinson"
+      ],
       "audio": "https://anchor.fm/s/968bb28/podcast/play/2549507/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2019-2-4%2F10809994-44100-2-079467fab1254.mp3",
       "duree": 1946
     },
@@ -57,5 +77,41 @@
     }
   ],
   "derniere_activite": "2019-04-09",
-  "frequence_jours": 8
+  "frequence_jours": 8,
+  "passages": [
+    {
+      "t": "EDN Podcast Episode 6",
+      "d": "2019-04-09",
+      "n": [
+        "Gouldian Finch",
+        "Second Sky Festival"
+      ]
+    },
+    {
+      "t": "EDN Podcast Episode 5",
+      "d": "2019-03-27",
+      "n": [
+        "Second Sky",
+        "Kayzo Unleashed",
+        "Bill Graham"
+      ]
+    },
+    {
+      "t": "EDN Podcast Episode 4",
+      "d": "2019-03-11",
+      "n": [
+        "Porter Robinson Music Festival",
+        "Subdocta's New",
+        "Smoking Weed",
+        "Lets Not Scare Ya"
+      ]
+    },
+    {
+      "t": "EDN Podcast Episode 3",
+      "d": "2019-03-04",
+      "n": [
+        "Porter Robinson"
+      ]
+    }
+  ]
 }
