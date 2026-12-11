@@ -51,7 +51,10 @@
       'border:2px solid #f2f0eb;background:transparent;color:#f2f0eb}' +
       '.mc-cs button.mc-cs-oui{background:#f2f0eb;color:#141414}' +
       '.mc-cs button:focus-visible{outline:3px solid #ff7a45;outline-offset:2px}' +
-      'html.mc-app .mc-cs{bottom:calc(76px + env(safe-area-inset-bottom,0px))}';
+      'html.mc-app .mc-cs{bottom:calc(76px + env(safe-area-inset-bottom,0px))}' +
+      // Recherche ouverte (assets/recherche.js) : le bandeau s'efface le temps
+      // de la recherche et revient à la fermeture (10/12/2026).
+      'html.rq-ouvert .mc-cs{display:none}';
     d.head.appendChild(st);
   }
 
