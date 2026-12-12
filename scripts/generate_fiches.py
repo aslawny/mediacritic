@@ -660,6 +660,27 @@ def bloc_criteres(review):
     return '<div class="crit-bloc">%s</div>' % "".join(out)
 
 
+def _charger_sujets():
+    """« Ils en parlent » (12/12/2026) : fiche -> sujets dont une page /sujets/
+    cite ses épisodes. Écrit par generate_sujets.py, qui tourne APRÈS ce script :
+    la fiche reprend l'index de la nuit précédente (stable, pas de lastmod en yo-yo)."""
+    try:
+        return json.loads((ROOT / "data" / "sujets_fiches.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+
+
+SUJETS_FICHES = _charger_sujets()
+
+
+def ligne_sujets(slug):
+    l = [x for x in SUJETS_FICHES.get(slug or "", []) if (ROOT / "sujets" / (x[1] + ".html")).exists()]
+    if not l:
+        return ""
+    return ('<p class="ep-aussi ep-sujets">Ils en parlent aussi : %s · <a href="/sujets/index.html">tous les sujets</a></p>'
+            % " · ".join('<a href="/sujets/%s.html">%s</a>' % (h(sl), h(n)) for n, sl in l))
+
+
 def ligne_aussi(slug, e):
     """« Teddy Riner » aussi chez : A · B · C (01/12/2026). Chaque lien est
     prouve par un episode reel de l'autre emission (titre en infobulle)."""
@@ -736,8 +757,8 @@ def bloc_episodes(data):
     intro = '<p>%s.</p>' % h(" — ".join(meta)) if meta else ""
     lecteur = ecoute.donnees(lisibles) + tous + (ecoute.SCRIPT if (lisibles or tous) else "")
     titre = "Derniers contenus publiés" if (eps or meta) else "Épisodes"
-    return ('  <div class="card"><h2>%s</h2>%s%s%s</div>'
-            % (titre, intro, liste, lecteur))
+    return ('  <div class="card"><h2>%s</h2>%s%s%s%s</div>'
+            % (titre, intro, liste, ligne_sujets(data.get("slug")) if liste else "", lecteur))
 
 
 def bloc_presse(data):
