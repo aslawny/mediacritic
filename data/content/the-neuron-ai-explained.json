@@ -28,36 +28,593 @@
   "updatedAt": "2026-07-30",
   "episodes_recents": [
     {
+      "titre": "Trainium4: Why AWS Builds Its Own AI Chips",
+      "date": "2026-12-09",
+      "noms": [
+        "Corey Noles",
+        "Ron Diamant",
+        "Chief Trainium Architect",
+        "Follow The Neuron",
+        "Neuron Kernel Interface",
+        "Ron Diamant’s"
+      ],
+      "audio": "https://anchor.fm/s/f51d3fd0/podcast/play/131025476/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-9%2F438891861-44100-2-3cd0712ceea5e.mp3",
+      "duree": 866
+    },
+    {
+      "titre": "Who Gets to Build Their Own AI? Hugging Face’s Jeff Boudier",
+      "date": "2026-12-07",
+      "noms": [
+        "Jeff Boudier",
+        "Hugging Face’s",
+        "Corey Noles"
+      ],
+      "audio": "https://anchor.fm/s/f51d3fd0/podcast/play/130880723/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F438687268-44100-2-e4406a95ff1988.mp3",
+      "duree": 1653
+    },
+    {
+      "titre": "AI Can Write Code Faster Than Humans Can Review It",
+      "date": "2026-12-02",
+      "noms": [
+        "Thomas Dohmke",
+        "Idan Plotnik",
+        "Article Links"
+      ],
+      "audio": "https://anchor.fm/s/f51d3fd0/podcast/play/130521456/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-2%2F438193623-44100-2-4a20c5776f521.mp3",
+      "duree": 2711
+    },
+    {
+      "titre": "What’s Next for AI? | A Candid Conversation with The Neuron in San Francisco",
+      "date": "2026-11-30",
+      "noms": [
+        "Corey Noles",
+        "Bubble Snort",
+        "Follow The Neuron",
+        "Alumni Ventures"
+      ],
+      "audio": "https://anchor.fm/s/f51d3fd0/podcast/play/130395767/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-30%2F438022359-44100-2-24691c75a12d7.mp3",
+      "duree": 1836
+    },
+    {
       "titre": "BONUS: Jensen Huang RETURNS & Did AI Just Solve Riemann ? | AI News & Rumors LIVE",
       "date": "2026-11-27",
+      "noms": [
+        "Jensen Huang",
+        "Riemann Hypothesis",
+        "Join Corey Noles",
+        "Week Ahead",
+        "Levent Alpöge"
+      ],
       "audio": "https://anchor.fm/s/f51d3fd0/podcast/play/130216398/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-27%2F437775465-44100-2-97edb0b7d3a8.mp3",
       "duree": 3607
-    },
-    {
-      "titre": "Inside Microsoft’s AI Strategy: GitHub, Copilot and Azure",
-      "date": "2026-11-25",
-      "audio": "https://anchor.fm/s/f51d3fd0/podcast/play/130107240/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-25%2F437625724-44100-2-b35c7b786b1618.mp3",
-      "duree": 5303
-    },
-    {
-      "titre": "Pika Enact: Can You Direct AI Video While It Plays?",
-      "date": "2026-11-18",
-      "audio": "https://anchor.fm/s/f51d3fd0/podcast/play/129696787/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-18%2F437071333-44100-2-916b43d6970998.mp3",
-      "duree": 2714
-    },
-    {
-      "titre": "BONUS: LIVE: Can We Patch Fast Enough? AI Is Finding Flaws Faster Than Ever",
-      "date": "2026-11-13",
-      "audio": "https://anchor.fm/s/f51d3fd0/podcast/play/129381113/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436653517-44100-2-b3712e3a3ac198.mp3",
-      "duree": 6504
-    },
-    {
-      "titre": "AI Changed More in 4 Years Than You Remember",
-      "date": "2026-11-11",
-      "audio": "https://anchor.fm/s/f51d3fd0/podcast/play/129264686/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-11%2F436500328-44100-2-1e5a98d047fe18.mp3",
-      "duree": 4723
     }
   ],
-  "derniere_activite": "2026-11-27",
-  "frequence_jours": 5
+  "derniere_activite": "2026-12-09",
+  "frequence_jours": 4,
+  "passages": [
+    {
+      "t": "Trainium4: Why AWS Builds Its Own AI Chips",
+      "d": "2026-12-09",
+      "n": [
+        "Builds Its Own",
+        "Corey Noles",
+        "Ron Diamant",
+        "Chief Trainium Architect",
+        "Follow The Neuron"
+      ]
+    },
+    {
+      "t": "Who Gets to Build Their Own AI? Hugging Face’s Jeff Boudier",
+      "d": "2026-12-07",
+      "n": [
+        "Build Their Own",
+        "Hugging Face’s Jeff Boudier",
+        "Jeff Boudier",
+        "Hugging Face’s",
+        "Corey Noles"
+      ]
+    },
+    {
+      "t": "AI Can Write Code Faster Than Humans Can Review It",
+      "d": "2026-12-02",
+      "n": [
+        "Can Write Code Faster",
+        "Than Humans Can Review",
+        "Thomas Dohmke",
+        "Idan Plotnik",
+        "Article Links"
+      ]
+    },
+    {
+      "t": "What’s Next for AI? | A Candid Conversation with The Neuron in San Francisco",
+      "d": "2026-11-30",
+      "n": [
+        "What’s Next",
+        "Candid Conversation",
+        "Corey Noles",
+        "Bubble Snort",
+        "Follow The Neuron"
+      ]
+    },
+    {
+      "t": "BONUS: Jensen Huang RETURNS & Did AI Just Solve Riemann ? | AI News & Rumors LIVE",
+      "d": "2026-11-27",
+      "n": [
+        "Jensen Huang",
+        "Just Solve Riemann",
+        "Riemann Hypothesis",
+        "Join Corey Noles",
+        "Week Ahead"
+      ]
+    },
+    {
+      "t": "Inside Microsoft’s AI Strategy: GitHub, Copilot and Azure",
+      "d": "2026-11-25",
+      "n": [
+        "Inside Microsoft’s",
+        "At Microsoft Ignite",
+        "Corey Noles",
+        "Kyle Daigle",
+        "Sergey Fayfer"
+      ]
+    },
+    {
+      "t": "Pika Enact: Can You Direct AI Video While It Plays?",
+      "d": "2026-11-18",
+      "n": [
+        "Pika Enact",
+        "Can You Direct",
+        "Video While It Plays",
+        "Demi Guo",
+        "Matan Cohen-Grumi"
+      ]
+    },
+    {
+      "t": "BONUS: LIVE: Can We Patch Fast Enough? AI Is Finding Flaws Faster Than Ever",
+      "d": "2026-11-13",
+      "n": [
+        "Can We Patch Fast",
+        "Finding Flaws Faster",
+        "Than Ever",
+        "Neuron's Corey Noles",
+        "Mark Stockley"
+      ]
+    },
+    {
+      "t": "AI Changed More in 4 Years Than You Remember",
+      "d": "2026-11-11",
+      "n": [
+        "Changed More",
+        "Years Than You Remember"
+      ]
+    },
+    {
+      "t": "Napster Is an AI Company Now. Seriously.",
+      "d": "2026-11-04",
+      "n": [
+        "Napster Is",
+        "Company Now",
+        "John Acunto",
+        "Microsoft Azure",
+        "Scaling Out Superintelligence"
+      ]
+    },
+    {
+      "t": "Robots That Learn Jobs by Watching You",
+      "d": "2026-10-28",
+      "n": [
+        "Robots That Learn Jobs",
+        "Watching You",
+        "Standard Bots",
+        "Evan Beard",
+        "Relevant Article Links"
+      ]
+    },
+    {
+      "t": "Can Living Neurons Make AI 5x Faster?",
+      "d": "2026-10-21",
+      "n": [
+        "Can Living Neurons Make",
+        "Neurosurgeon-scientists Alex Ksendzovsky",
+        "Jon Pomeraniec",
+        "Biological Computing Company",
+        "Relevant Article Links"
+      ]
+    },
+    {
+      "t": "BONUS: LIVE: Everything that Happened in AI This Week",
+      "d": "2026-10-16",
+      "n": [
+        "Claude Sonnet",
+        "Fei-Fei Li’s World Labs",
+        "Muse Code",
+        "Business Agent"
+      ]
+    },
+    {
+      "t": "What If Apps Didn’t Need Code?",
+      "d": "2026-10-14",
+      "n": [
+        "If Apps Didn’t",
+        "Need Code",
+        "Anastasis Germanidis",
+        "Relevant Article Links",
+        "Runway Solaris"
+      ]
+    },
+    {
+      "t": "BONUS: OpenAI DevDay 2026 LIVE WATCH PARTY: Reacting to Every Big Announcement",
+      "d": "2026-10-09",
+      "n": [
+        "Every Big Announcement",
+        "Join Grant Harvey",
+        "Corey Noles"
+      ]
+    },
+    {
+      "t": "Can AI Help Cure Genetic Disease?",
+      "d": "2026-10-08",
+      "n": [
+        "Help Cure Genetic Disease",
+        "Mammoth Biosciences",
+        "Trevor Martin",
+        "Productivity Index",
+        "Scaling Out Superintelligence"
+      ]
+    },
+    {
+      "t": "BONUS: GPT-6 Sol vs Claude Opus 5.5 LIVE: Which AI Model Is Better?",
+      "d": "2026-10-02",
+      "n": [
+        "Claude Opus",
+        "Model Is Better",
+        "Join Grant Harvey",
+        "Corey Noles",
+        "Claude Fable"
+      ]
+    },
+    {
+      "t": "How Hume AI Is Teaching Voice Systems to Understand More Than Words",
+      "d": "2026-09-30",
+      "n": [
+        "Teaching Voice Systems",
+        "Understand More Than Words",
+        "Andrew Ettinger",
+        "Corey Noles",
+        "Grant Harvey"
+      ]
+    },
+    {
+      "t": "BONUS: OpenClaw 2.0 with Chief Architect Vincent Koc",
+      "d": "2026-09-25",
+      "n": [
+        "Chief Architect Vincent Koc",
+        "Vincent Koc",
+        "Chief Architect"
+      ]
+    },
+    {
+      "t": "Inside CoreWeave’s AI Infrastructure With Chen Goldberg",
+      "d": "2026-09-23",
+      "n": [
+        "Infrastructure With Chen Goldberg",
+        "Chen Goldberg",
+        "Executive Vice President",
+        "Vera Rubin",
+        "Scaling Out Superintelligence"
+      ]
+    },
+    {
+      "t": "BONUS: A Beginner’s Guide to GitHub, LIVE with Cassidy Williams",
+      "d": "2026-09-18",
+      "n": [
+        "Beginner’s Guide",
+        "Cassidy Williams",
+        "Neuron’s Grant Harvey",
+        "Corey Noles",
+        "Hit Notify Me"
+      ]
+    },
+    {
+      "t": "GPT-6 Astra One-Shot Demos",
+      "d": "2026-09-16",
+      "n": [
+        "Astra One-Shot Demos",
+        "Cat Doom",
+        "Dell Technologies"
+      ]
+    },
+    {
+      "t": "BONUS: Apple’s AI Era Starts Now? Meta’s Free AI Agent + OpenAI’s $1M Math Fight",
+      "d": "2026-09-11",
+      "n": [
+        "Era Starts Now",
+        "Meta’s Free",
+        "Math Fight",
+        "John Ternus’s",
+        "Apple Intelligence"
+      ]
+    },
+    {
+      "t": "OpenAI Astra, Local AI, and the Hardware Race",
+      "d": "2026-09-09",
+      "n": [
+        "Hardware Race",
+        "Corey Noles",
+        "Grant Harvey",
+        "Google’s Gemini",
+        "Mac Studio"
+      ]
+    },
+    {
+      "t": "BONUS: Claude Fable 5.1 LIVE: Testing Anthropic’s New AI Agent",
+      "d": "2026-09-04",
+      "n": [
+        "Claude Fable",
+        "Testing Anthropic’s New",
+        "Can Fable",
+        "Every’s Fable",
+        "Vibe Check"
+      ]
+    },
+    {
+      "t": "Where Does AI Agent Security Actually Live?",
+      "d": "2026-08-28",
+      "n": [
+        "Where Does",
+        "Noam Schwartz",
+        "Dell Technologies"
+      ]
+    },
+    {
+      "t": "BONUS: AI Tool Roundup: What’s Actually Worth Trying?",
+      "d": "2026-08-21",
+      "n": [
+        "Tool Roundup",
+        "What’s Actually Worth Trying",
+        "So Thursday",
+        "Unsloth Studio",
+        "Cursor Origin"
+      ]
+    },
+    {
+      "t": "This AI model will run the economy in 2030 w/ Alexandre Pasquiou",
+      "d": "2026-08-19",
+      "n": [
+        "Alexandre Pasquiou"
+      ]
+    },
+    {
+      "t": "BONUS: Learn Video Prompting for TOTAL Beginners w/ NEW LTX-2.5 + LTX Team",
+      "d": "2026-08-14",
+      "n": [
+        "Learn Video Prompting",
+        "Join The Neuron",
+        "Hugging Face"
+      ]
+    },
+    {
+      "t": "AI Can Now Write DNA. What Does This Promise, And What Could Go Wrong? With Eric Nguyen, co-founder and CEO of",
+      "d": "2026-08-12",
+      "n": [
+        "Can Now Write",
+        "Does This Promise",
+        "And What Could Go",
+        "With Eric Nguyen",
+        "Radical Numerics"
+      ]
+    },
+    {
+      "t": "BONUS: How to Use AI Agents for Total Beginners: A Crash Course w/ Agent Builder James McAulay",
+      "d": "2026-08-07",
+      "n": [
+        "Total Beginners",
+        "Crash Course",
+        "Agent Builder James",
+        "Agent Accelerator",
+        "Through The Agent Accelerator"
+      ]
+    },
+    {
+      "t": "AI Agents Are About to Move Off the Cloud. Here’s What Changes",
+      "d": "2026-08-05",
+      "n": [
+        "Agents Are About",
+        "Move Off",
+        "Here’s What Changes",
+        "Olena Zhu",
+        "Intel’s Client Computing Group"
+      ]
+    },
+    {
+      "t": "BONUS: How to Publish Your AI-Built App to the App Store",
+      "d": "2026-07-31",
+      "n": [
+        "Publish Your",
+        "Built App",
+        "App Store",
+        "Join Corey Noles",
+        "Grant Harvey"
+      ]
+    },
+    {
+      "t": "AI Can Build It, But Can AI Ship It?",
+      "d": "2026-07-29",
+      "n": [
+        "Can Build It",
+        "But Can",
+        "Ship It",
+        "Corey Noles",
+        "Grant Harvey"
+      ]
+    },
+    {
+      "t": "BONUS: We Built 15+ Apps With AI. Here’s What Actually Worked",
+      "d": "2026-07-24",
+      "n": [
+        "We Built",
+        "Apps With",
+        "Here’s What Actually Worked",
+        "Join Grant Harvey",
+        "Corey Noles"
+      ]
+    },
+    {
+      "t": "Will AI Robots Perform Surgery Better Than Humans?",
+      "d": "2026-07-22",
+      "n": [
+        "Robots Perform Surgery Better",
+        "Than Humans",
+        "Mathias Unberath",
+        "Inner Logic",
+        "Grant Harvey"
+      ]
+    },
+    {
+      "t": "BONUS: AI Agents Are Here. Now What?",
+      "d": "2026-07-17",
+      "n": [
+        "Agents Are Here",
+        "Now What",
+        "Bryan Goode",
+        "Corporate Vice President",
+        "Business Applications Marketing"
+      ]
+    },
+    {
+      "t": "Inside the Hidden Geometry of AI",
+      "d": "2026-07-15",
+      "n": [
+        "Hidden Geometry",
+        "Corey Noles",
+        "Grant Harvey",
+        "Eric Ho",
+        "Neuron Academy"
+      ]
+    },
+    {
+      "t": "AI That Rides Along With Truck Drivers",
+      "d": "2026-07-13",
+      "n": [
+        "Rides Along With",
+        "Truck Drivers",
+        "Samsara Cofounder",
+        "John Bicket",
+        "Samsara Beyond"
+      ]
+    },
+    {
+      "t": "BONUS: GPT-5.6 Sol Goes Live: Must-Try Use Cases We’re Testing Live",
+      "d": "2026-07-10",
+      "n": [
+        "Must-Try Use Cases We’re",
+        "Join Grant Harvey",
+        "Corey Noles",
+        "Using Ultra",
+        "Testing Sol"
+      ]
+    },
+    {
+      "t": "ComfyUI Proves AI Art Is Not Zero Effort",
+      "d": "2026-07-08",
+      "n": [
+        "Art Is Not Zero",
+        "Corey Noles",
+        "Grant Harvey",
+        "Yannik Marek",
+        "Neuron Academy"
+      ]
+    },
+    {
+      "t": "BONUS: Government Banning AI Fallout: China, the economy, what's at risk, and what you should do.",
+      "d": "2026-07-03",
+      "n": [
+        "Government Banning",
+        "Silicon Valley"
+      ]
+    },
+    {
+      "t": "Can AI Agents Learn From Expert Corrections?",
+      "d": "2026-07-01",
+      "n": [
+        "Agents Learn From Expert",
+        "Thrive Holdings",
+        "John de Wasseige",
+        "Arthur Fernandes Araujo"
+      ]
+    },
+    {
+      "t": "BONUS: Humanoid Robots Need More Than Servo Motors: Here's What",
+      "d": "2026-06-26",
+      "n": [
+        "Humanoid Robots Need More",
+        "Than Servo Motors",
+        "Here's What",
+        "Nikita Rudin",
+        "Flexion Robotics"
+      ]
+    },
+    {
+      "t": "HP Built an AI That Fixes Your Computer Before It Breaks",
+      "d": "2026-06-24",
+      "n": [
+        "Fixes Your Computer",
+        "Before It Breaks",
+        "Larry Meadows",
+        "Product Strategy",
+        "Workforce Experience Platform"
+      ]
+    },
+    {
+      "t": "BONUS: AI Skills vs Agents vs GPTs: Which One Do I Use?",
+      "d": "2026-06-19",
+      "n": [
+        "Which One Do",
+        "You'll Learn",
+        "Google Gemini Gems"
+      ]
+    },
+    {
+      "t": "Why Frontier AI Still Sees Like a Toddler, w/ Andrew Dai",
+      "d": "2026-06-17",
+      "n": [
+        "Still Sees Like",
+        "Andrew Dai",
+        "Google Brain",
+        "Dell Technologies"
+      ]
+    },
+    {
+      "t": "BONUS: Scott Hanselman Showcases Engineering with AI LIVE from Microsoft Build 2026",
+      "d": "2026-06-12",
+      "n": [
+        "Scott Hanselman Showcases Engineering",
+        "Microsoft Build",
+        "Corey Noles",
+        "Scott Hanselman",
+        "Baby Smash"
+      ]
+    },
+    {
+      "t": "Mustafa Suleyman on Microsoft’s Humanist Superintelligence Bet",
+      "d": "2026-06-10",
+      "n": [
+        "Mustafa Suleyman",
+        "Microsoft’s Humanist Superintelligence Bet",
+        "Corey Noles",
+        "Microsoft Build",
+        "Humanist Superintelligence"
+      ]
+    },
+    {
+      "t": "BONUS: New GPT Memory Feature, GPT-5.6 Rumors, Hermes Desktop Agent, New Codex Plugins, MAI-2.5 Image, Etc.",
+      "d": "2026-06-05",
+      "n": [
+        "Memory Feature",
+        "Hermes Desktop Agent",
+        "New Codex Plugins",
+        "Hermes Desktop"
+      ]
+    }
+  ]
 }

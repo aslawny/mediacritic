@@ -29,36 +29,495 @@
   "updatedAt": "2026-05-03",
   "episodes_recents": [
     {
+      "titre": "Jean-Philippe Tanguy, invité du Grand Jury",
+      "date": "2026-12-06",
+      "noms": [
+        "Jean-Philippe Tanguy",
+        "Grand Jury",
+        "Public Sénat",
+        "Olivier Bost",
+        "Perrine Tarneaud de Public Sénat"
+      ],
+      "audio": "https://sphinx.acast.com/p/open/s/677d2d933888e2bd7ec7535d/e/6b15578e211ae0db46b0fb6d/media.mp3",
+      "duree": 3279
+    },
+    {
+      "titre": "Hervé Morin, invité du Grand Jury",
+      "date": "2026-11-29",
+      "noms": [
+        "Hervé Morin",
+        "David Lisnard",
+        "Grand Jury",
+        "Public Sénat",
+        "Olivier Bost",
+        "Perrine Tarneaud de Public Sénat"
+      ],
+      "audio": "https://sphinx.acast.com/p/open/s/677d2d933888e2bd7ec7535d/e/6b0c4bde1318d7444c85e438/media.mp3",
+      "duree": 3311
+    },
+    {
       "titre": "Gabriel Zucman et Agnès Verdier-Molinié, invités du Grand Jury",
       "date": "2026-11-22",
+      "noms": [
+        "Gabriel Zucman",
+        "Agnès Verdier-Molinié",
+        "Grand Jury",
+        "Public Sénat",
+        "Olivier Bost",
+        "Perrine Tarneaud de Public Sénat"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/677d2d933888e2bd7ec7535d/e/6b02e7d7c2063ef63008729a/media.mp3",
       "duree": 3276
     },
     {
       "titre": "Éric Trappier, invité du Grand Jury",
       "date": "2026-11-15",
+      "noms": [
+        "Éric Trappier",
+        "Grand Jury",
+        "Public Sénat",
+        "Olivier Bost",
+        "Perrine Tarneaud de Public Sénat"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/677d2d933888e2bd7ec7535d/e/6af9a75d28531eda459e7da0/media.mp3",
       "duree": 3127
     },
     {
       "titre": "Jean-Noël Barrot, invité du Grand Jury",
       "date": "2026-11-08",
+      "noms": [
+        "Jean-Noël Barrot",
+        "Grand Jury",
+        "Public Sénat",
+        "Olivier Bost",
+        "Perrine Tarneaud de Public Sénat"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/677d2d933888e2bd7ec7535d/e/6af06dd5baaf18ccf9453678/media.mp3",
       "duree": 3040
-    },
-    {
-      "titre": "Natacha Polony, invitée du Grand Jury",
-      "date": "2026-11-01",
-      "audio": "https://sphinx.acast.com/p/open/s/677d2d933888e2bd7ec7535d/e/6ae73c44b478422f91c4a555/media.mp3",
-      "duree": 3199
-    },
-    {
-      "titre": "Olivier Faure, invité du Grand Jury",
-      "date": "2026-10-25",
-      "audio": "https://sphinx.acast.com/p/open/s/677d2d933888e2bd7ec7535d/e/6ade02d6fe64430a93c4b9ca/media.mp3",
-      "duree": 3186
     }
   ],
-  "derniere_activite": "2026-11-22",
-  "frequence_jours": 7
+  "derniere_activite": "2026-12-06",
+  "frequence_jours": 7,
+  "passages": [
+    {
+      "t": "Jean-Philippe Tanguy, invité du Grand Jury",
+      "d": "2026-12-06",
+      "n": [
+        "Jean-Philippe Tanguy",
+        "Perrine Tarneaud de Public Sénat"
+      ]
+    },
+    {
+      "t": "Hervé Morin, invité du Grand Jury",
+      "d": "2026-11-29",
+      "n": [
+        "Hervé Morin",
+        "David Lisnard",
+        "Perrine Tarneaud de Public Sénat"
+      ]
+    },
+    {
+      "t": "Gabriel Zucman et Agnès Verdier-Molinié, invités du Grand Jury",
+      "d": "2026-11-22",
+      "n": [
+        "Gabriel Zucman",
+        "Agnès Verdier-Molinié",
+        "Perrine Tarneaud de Public Sénat"
+      ]
+    },
+    {
+      "t": "Éric Trappier, invité du Grand Jury",
+      "d": "2026-11-15",
+      "n": [
+        "Éric Trappier",
+        "Perrine Tarneaud de Public Sénat"
+      ]
+    },
+    {
+      "t": "Jean-Noël Barrot, invité du Grand Jury",
+      "d": "2026-11-08",
+      "n": [
+        "Jean-Noël Barrot",
+        "Perrine Tarneaud de Public Sénat"
+      ]
+    },
+    {
+      "t": "Natacha Polony, invitée du Grand Jury",
+      "d": "2026-11-01",
+      "n": [
+        "Natacha Polony",
+        "Tâm Tran Huy de Public"
+      ]
+    },
+    {
+      "t": "Olivier Faure, invité du Grand Jury",
+      "d": "2026-10-25",
+      "n": [
+        "Olivier Faure",
+        "Perrine Tarneaud de Public Sénat"
+      ]
+    },
+    {
+      "t": "Sébastien Chenu, invité du Grand Jury",
+      "d": "2026-10-17",
+      "n": [
+        "Sébastien Chenu",
+        "Rassemblement National",
+        "Perrine Tarneaud de Public Sénat"
+      ]
+    },
+    {
+      "t": "David Amiel et Jean-Michel Blanquer, invités du Grand Jury",
+      "d": "2026-10-11",
+      "n": [
+        "David Amiel",
+        "Jean-Michel Blanquer",
+        "Stéphane Duguet de Public Sénat"
+      ]
+    },
+    {
+      "t": "Clémence Guetté, invitée du Grand Jury",
+      "d": "2026-10-04",
+      "n": [
+        "Clémence Guetté",
+        "Steve Jourdin de Public Sénat"
+      ]
+    },
+    {
+      "t": "Louis Aliot, invité du Grand Jury",
+      "d": "2026-09-20",
+      "n": [
+        "Louis Aliot",
+        "Premier Vice-Président",
+        "Quentin Calmet de Public Sénat"
+      ]
+    },
+    {
+      "t": "Bruno Le Maire, invité du Grand Jury",
+      "d": "2026-09-13",
+      "n": [
+        "Bruno Le Maire",
+        "Steve Jourdin de Public Sénat"
+      ]
+    },
+    {
+      "t": "Maud Bregeon, invitée du Grand Jury",
+      "d": "2026-09-06",
+      "n": [
+        "Maud Bregeon",
+        "Perrine Tarneaud de Public Sénat"
+      ]
+    },
+    {
+      "t": "Manuel Bompard, invité du Grand Jury",
+      "d": "2026-08-30",
+      "n": [
+        "Manuel Bompard",
+        "Steve Jourdin de Public Sénat"
+      ]
+    },
+    {
+      "t": "Emmanuel Grégoire, invité du Grand Jury",
+      "d": "2026-07-04",
+      "n": [
+        "Emmanuel Grégoire",
+        "Perrine Tarneaud de Public Sénat"
+      ]
+    },
+    {
+      "t": "Sébastien Chenu, invité du Grand Jury",
+      "d": "2026-06-28",
+      "n": [
+        "Sébastien Chenu",
+        "Rassemblement National"
+      ]
+    },
+    {
+      "t": "Manuel Bompard, invité du Grand Jury",
+      "d": "2026-06-20",
+      "n": [
+        "Manuel Bompard"
+      ]
+    },
+    {
+      "t": "Lyhanna : la justice en question",
+      "d": "2026-06-13",
+      "n": [
+        "Andréa Bescond",
+        "Rémy Heitz",
+        "Perrine Tarneaud de Public Sénat"
+      ]
+    },
+    {
+      "t": "Jean-Noël Barrot, invité du Grand Jury",
+      "d": "2026-06-06",
+      "n": [
+        "Jean-Noël Barrot",
+        "Perrine Tarneaud de Public Sénat"
+      ]
+    },
+    {
+      "t": "Raphaël Glucksmann, invité du Grand Jury",
+      "d": "2026-05-30",
+      "n": [
+        "Raphaël Glucksmann",
+        "Place Publique"
+      ]
+    },
+    {
+      "t": "Mathilde Panot, invitée du Grand Jury",
+      "d": "2026-05-23",
+      "n": [
+        "Mathilde Panot",
+        "Assemblée Nationale"
+      ]
+    },
+    {
+      "t": "Laure Beccuau, invitée du Grand Jury",
+      "d": "2026-05-16",
+      "n": [
+        "Laure Beccuau",
+        "Perrine Tarneaud de Public Sénat"
+      ]
+    },
+    {
+      "t": "Elisabeth Borne, invitée du Grand Jury",
+      "d": "2026-05-09",
+      "n": [
+        "Elisabeth Borne"
+      ]
+    },
+    {
+      "t": "Eric Zemmour, invité du Grand Jury",
+      "d": "2026-05-02",
+      "n": [
+        "Eric Zemmour"
+      ]
+    },
+    {
+      "t": "Marine Tondelier, invitée du Grand Jury",
+      "d": "2026-04-26",
+      "n": [
+        "Marine Tondelier"
+      ]
+    },
+    {
+      "t": "Marine Tondelier, invitée du Grand Jury",
+      "d": "2026-04-25",
+      "n": [
+        "Marine Tondelier"
+      ]
+    },
+    {
+      "t": "Sébastien Chenu, invité du Grand Jury",
+      "d": "2026-04-18",
+      "n": [
+        "Sébastien Chenu",
+        "Rassemblement National"
+      ]
+    },
+    {
+      "t": "François-Xavier Bellamy, invité du Grand Jury",
+      "d": "2026-04-11",
+      "n": [
+        "François-Xavier Bellamy"
+      ]
+    },
+    {
+      "t": "Dominique de Villepin, invité du Grand Jury",
+      "d": "2026-03-28",
+      "n": [
+        "Dominique de Villepin"
+      ]
+    },
+    {
+      "t": "Thierry Breton, invité du Grand Jury",
+      "d": "2026-03-28",
+      "n": [
+        "Thierry Breton"
+      ]
+    },
+    {
+      "t": "Maud Bregeon, invitée du Grand Jury",
+      "d": "2026-02-28",
+      "n": [
+        "Maud Bregeon"
+      ]
+    },
+    {
+      "t": "Manuel Bompard, invité du Grand Jury",
+      "d": "2026-02-21",
+      "n": [
+        "Manuel Bompard"
+      ]
+    },
+    {
+      "t": "Gérald Darmanin, invité du Grand Jury",
+      "d": "2026-02-14",
+      "n": [
+        "Gérald Darmanin"
+      ]
+    },
+    {
+      "t": "Rachida Dati, invitée du Grand Jury",
+      "d": "2026-01-31",
+      "n": [
+        "Rachida Dati"
+      ]
+    },
+    {
+      "t": "Alice Rufo, invitée du Grand Jury",
+      "d": "2026-01-24",
+      "n": [
+        "Alice Rufo"
+      ]
+    },
+    {
+      "t": "L'invité du Grand Jury : Michel Barnier",
+      "d": "2026-01-10",
+      "n": [
+        "L'invité du Grand Jury",
+        "Michel Barnier"
+      ]
+    },
+    {
+      "t": "L'invité du Grand Jury : Sébastien Martin",
+      "d": "2025-12-13",
+      "n": [
+        "L'invité du Grand Jury",
+        "Sébastien Martin"
+      ]
+    },
+    {
+      "t": "L'invité du Grand Jury : Robert Ménard",
+      "d": "2025-10-04",
+      "n": [
+        "L'invité du Grand Jury",
+        "Robert Ménard"
+      ]
+    },
+    {
+      "t": "L'invité du Grand Jury : Boris Vallaud",
+      "d": "2025-09-20",
+      "n": [
+        "L'invité du Grand Jury",
+        "Boris Vallaud"
+      ]
+    },
+    {
+      "t": "L'invitée du Grand Jury : Marine Tondelier",
+      "d": "2025-09-18",
+      "n": [
+        "L'invitée du Grand Jury",
+        "Marine Tondelier"
+      ]
+    },
+    {
+      "t": "L'invité du Grand Jury : Manuel Valls",
+      "d": "2025-09-07",
+      "n": [
+        "L'invité du Grand Jury",
+        "Manuel Valls"
+      ]
+    },
+    {
+      "t": "L'invité du Grand Jury : François Bayrou",
+      "d": "2025-06-28",
+      "n": [
+        "L'invité du Grand Jury",
+        "François Bayrou",
+        "Paris Première",
+        "Perrine Tarneaud",
+        "Pauline Buisson"
+      ]
+    },
+    {
+      "t": "L'invitée du Grand Jury : Amélie de Montchalin",
+      "d": "2025-06-21",
+      "n": [
+        "L'invitée du Grand Jury",
+        "Amélie de Montchalin",
+        "Paris Première",
+        "Perrine Tarneaud",
+        "Pauline Buisson"
+      ]
+    },
+    {
+      "t": "L'invité du Grand Jury : Éric Coquerel",
+      "d": "2025-06-07",
+      "n": [
+        "L'invité du Grand Jury",
+        "Éric Coquerel",
+        "Paris Première",
+        "Perrine Tarneaud",
+        "Pauline Buisson"
+      ]
+    },
+    {
+      "t": "L'invité du Grand Jury : Manuel Bompard",
+      "d": "2025-05-24",
+      "n": [
+        "L'invité du Grand Jury",
+        "Manuel Bompard",
+        "Paris Première",
+        "Perrine Tarneaud",
+        "Pauline Buisson"
+      ]
+    },
+    {
+      "t": "L'invité du Grand jury : Eric Zemmour",
+      "d": "2025-05-17",
+      "n": [
+        "L'invité du Grand",
+        "Eric Zemmour",
+        "Paris Première",
+        "Perrine Tarneaud",
+        "Pauline Buisson"
+      ]
+    },
+    {
+      "t": "L'invitée du Grand Jury : Aurore Bergé",
+      "d": "2025-05-03",
+      "n": [
+        "L'invitée du Grand Jury",
+        "Aurore Bergé",
+        "Paris Première",
+        "Perrine Tarneaud",
+        "Pauline Buisson"
+      ]
+    },
+    {
+      "t": "L'invité du Grand Jury : Alain Minc",
+      "d": "2025-04-19",
+      "n": [
+        "L'invité du Grand Jury",
+        "Alain Minc",
+        "Paris Première",
+        "Perrine Tarneaud",
+        "Pauline Buisson"
+      ]
+    },
+    {
+      "t": "L'invitée du Grand Jury : Sophie Primas",
+      "d": "2025-04-13",
+      "n": [
+        "L'invitée du Grand Jury",
+        "Sophie Primas",
+        "Paris Première",
+        "Perrine Tarneaud",
+        "Pauline Buisson"
+      ]
+    },
+    {
+      "t": "L'invité du Grand Jury : Louis Aliot",
+      "d": "2025-04-05",
+      "n": [
+        "L'invité du Grand Jury",
+        "Louis Aliot",
+        "Paris Première",
+        "Perrine Tarneaud",
+        "Pauline Buisson"
+      ]
+    }
+  ]
 }

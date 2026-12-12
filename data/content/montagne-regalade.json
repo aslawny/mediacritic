@@ -30,34 +30,80 @@
     {
       "titre": "LA LÉGENDE DE PYRÈNE ET HERCULE",
       "date": "2023-11-17",
+      "noms": [
+        "Denis Dupont",
+        "Montagne Régalade"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/402223.mp3?origin=rss&slug=itunes.apple.com",
       "duree": 265
     },
     {
       "titre": "L'HISTOIRE DES BORNES FRONTIÈRES DES PYRÉNÉES",
       "date": "2023-06-07",
+      "noms": [
+        "Denis Dupont",
+        "Montagne Régalade"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/243441.mp3?origin=rss&slug=itunes.apple.com",
       "duree": 495
     },
     {
       "titre": "LE BOIS DES PYRÉNÉES POUR LA MARINE ROYALE DE LOUIS XIV",
       "date": "2023-05-12",
+      "noms": [
+        "Roi de France",
+        "Denis Dupont",
+        "Montagne Régalade"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/220027.mp3?origin=rss&slug=itunes.apple.com",
       "duree": 296
     },
     {
       "titre": "HISTOIRE DE LA CONTREBANDE DANS LES PYRENEES",
       "date": "2023-04-14",
+      "noms": [
+        "Denis Dupont",
+        "Montagne Régalade"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/189099.mp3?origin=rss&slug=itunes.apple.com",
       "duree": 291
     },
     {
       "titre": "Une histoire d'amour déterminante dans le traité des Pyrénées",
       "date": "2023-03-15",
+      "noms": [
+        "Royaume de France",
+        "Denis Dupont",
+        "Montagne Régalade"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/164350.mp3?origin=rss&slug=itunes.apple.com",
       "duree": 291
     }
   ],
   "derniere_activite": "2023-11-17",
-  "frequence_jours": 27
+  "frequence_jours": 27,
+  "passages": [
+    {
+      "t": "LE BOIS DES PYRÉNÉES POUR LA MARINE ROYALE DE LOUIS XIV",
+      "d": "2023-05-12",
+      "n": [
+        "Roi de France"
+      ]
+    },
+    {
+      "t": "Une histoire d'amour déterminante dans le traité des Pyrénées",
+      "d": "2023-03-15",
+      "n": [
+        "Royaume de France"
+      ]
+    },
+    {
+      "t": "L'OURS DES MONTAGNES ET DES VILLAGES - ENTRE TRADITION ET RÉALITÉ",
+      "d": "2023-02-03",
+      "n": [
+        "Pays Catalan",
+        "Frédéric Bonet"
+      ]
+    }
+  ]
 }

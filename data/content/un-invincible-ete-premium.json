@@ -28,14 +28,26 @@
   "updatedAt": "2026-09-29",
   "episodes_recents": [
     {
+      "titre": "Newsletter - Faire du lien",
+      "date": "2026-12-06",
+      "audio": "https://sphinx.acast.com/p/open/s/6ab238dd9def0199cce12324/e/6b12b24e3cd1cb09e1876f9e/media.mp3",
+      "duree": 678
+    },
+    {
       "titre": "Plog #3 : rentabiliser les heures creuses",
       "date": "2026-11-22",
+      "noms": [
+        "Dame Fanny"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/6ab238dd9def0199cce12324/e/6b00215673381802b4dfef4c/media.mp3",
       "duree": 1513
     },
     {
       "titre": "Plog #2 : festival, épreuves, Macron explosion",
       "date": "2026-10-26",
+      "noms": [
+        "Revolution Will Not"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/6ab238dd9def0199cce12324/e/6adf7b33b50147298bb8aa89/media.mp3",
       "duree": 2202
     },
@@ -48,16 +60,36 @@
     {
       "titre": "Plog #1 : réunions commerciales, Minuscule trésor (avec Élodie Shanta)",
       "date": "2026-09-27",
+      "noms": [
+        "Élodie Shanta"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/6ab238dd9def0199cce12324/e/6ab511efc974afb154063fa7/media.mp3",
       "duree": 1226
-    },
-    {
-      "titre": "Teaser - Un invincible été, le plog",
-      "date": "2026-09-23",
-      "audio": "https://sphinx.acast.com/p/open/s/6ab238dd9def0199cce12324/e/6ab381de68ec5641e26a5363/media.mp3",
-      "duree": 150
     }
   ],
-  "derniere_activite": "2026-11-22",
-  "frequence_jours": 22
+  "derniere_activite": "2026-12-06",
+  "frequence_jours": 14,
+  "passages": [
+    {
+      "t": "Plog #3 : rentabiliser les heures creuses",
+      "d": "2026-11-22",
+      "n": [
+        "Dame Fanny"
+      ]
+    },
+    {
+      "t": "Plog #2 : festival, épreuves, Macron explosion",
+      "d": "2026-10-26",
+      "n": [
+        "Revolution Will Not"
+      ]
+    },
+    {
+      "t": "Plog #1 : réunions commerciales, Minuscule trésor (avec Élodie Shanta)",
+      "d": "2026-09-27",
+      "n": [
+        "Élodie Shanta"
+      ]
+    }
+  ]
 }

@@ -32,34 +32,583 @@
     {
       "titre": "Puissance Nouvelles #2",
       "date": "2021-04-21",
+      "noms": [
+        "Puissance Maximale",
+        "Nouvelles Geek",
+        "Resident Evil",
+        "Expérience Bière"
+      ],
       "audio": "https://baladoquebec.ca/media/puissance-maximale/puissance-nouvelles-2.mp3",
       "duree": 5803
     },
     {
       "titre": "Puissance St-Patrick",
       "date": "2021-03-17",
+      "noms": [
+        "Puissance Maximale",
+        "Nouvelles Geek",
+        "Expérience Bière",
+        "Fiddle-De-Dee Teknoaxe",
+        "Irish Tin Whistle Allez"
+      ],
       "audio": "https://baladoquebec.ca/media/puissance-maximale/puissance-st-patrick.mp3",
       "duree": 4126
     },
     {
       "titre": "Puissance Valheim",
       "date": "2021-02-24",
+      "noms": [
+        "Puissance Maximale",
+        "Nouvelles Geek",
+        "Expérience Bière",
+        "Mother Told Me"
+      ],
       "audio": "https://baladoquebec.ca/media/puissance-maximale/puissance-valheim.mp3",
       "duree": 6558
     },
     {
       "titre": "Puissance News",
       "date": "2021-02-03",
+      "noms": [
+        "Puissance Maximale",
+        "Nouvelles Geek",
+        "Expérience Bière",
+        "Wind Rose",
+        "Diggy Diggy Hole",
+        "Dance Remix"
+      ],
       "audio": "https://baladoquebec.ca/media/puissance-maximale/puissance-news.mp3",
       "duree": 6263
     },
     {
       "titre": "2021-01-22 - Puissance Nano",
       "date": "2021-01-24",
+      "noms": [
+        "Puissance Nano"
+      ],
       "audio": "https://baladoquebec.ca/media/puissance-maximale/2021-01-22-puissance-nano.mp3",
       "duree": 7133
     }
   ],
   "derniere_activite": "2021-04-21",
-  "frequence_jours": 10
+  "frequence_jours": 10,
+  "passages": [
+    {
+      "t": "Puissance Nouvelles #2",
+      "d": "2021-04-21",
+      "n": [
+        "Puissance Nouvelles",
+        "Nouvelles Geek",
+        "Resident Evil"
+      ]
+    },
+    {
+      "t": "Puissance St-Patrick",
+      "d": "2021-03-17",
+      "n": [
+        "Puissance St-Patrick",
+        "Nouvelles Geek",
+        "Fiddle-De-Dee Teknoaxe",
+        "Irish Tin Whistle Allez"
+      ]
+    },
+    {
+      "t": "Puissance Valheim",
+      "d": "2021-02-24",
+      "n": [
+        "Puissance Valheim",
+        "Nouvelles Geek",
+        "Mother Told Me"
+      ]
+    },
+    {
+      "t": "Puissance News",
+      "d": "2021-02-03",
+      "n": [
+        "Puissance News",
+        "Nouvelles Geek",
+        "Wind Rose",
+        "Diggy Diggy Hole",
+        "Dance Remix"
+      ]
+    },
+    {
+      "t": "2021-01-22 - Puissance Nano",
+      "d": "2021-01-24",
+      "n": [
+        "Puissance Nano"
+      ]
+    },
+    {
+      "t": "Puissance Survie",
+      "d": "2021-01-19",
+      "n": [
+        "Puissance Survie",
+        "Nouvelles Geek",
+        "Fall Out Boy",
+        "No Copyright Music"
+      ]
+    },
+    {
+      "t": "2021-01-15 - Puissance Nano",
+      "d": "2021-01-15",
+      "n": [
+        "Puissance Nano",
+        "Manga Lounge",
+        "Stéphane Goulet",
+        "Arcade Québec",
+        "Marcel Leblond"
+      ]
+    },
+    {
+      "t": "Puissance 2021",
+      "d": "2021-01-12",
+      "n": [
+        "Manga Lounge",
+        "Nouvelles Geek",
+        "Keyboard Man",
+        "Pokemon Center Theme",
+        "Lofi Hip Hop"
+      ]
+    },
+    {
+      "t": "Puissance Nowel",
+      "d": "2020-12-08",
+      "n": [
+        "Puissance Nowel",
+        "Carl de La Game",
+        "Trover Save",
+        "Universe Un"
+      ]
+    },
+    {
+      "t": "Puissance Valhalla",
+      "d": "2020-12-01",
+      "n": [
+        "Puissance Valhalla",
+        "Carl de La Game",
+        "Assassin's Creed Valhalla",
+        "Fates Closed",
+        "Star Wars Main Title"
+      ]
+    },
+    {
+      "t": "Puissance Imprévu",
+      "d": "2020-11-13",
+      "n": [
+        "Puissance Imprévu",
+        "Campus Ubisoft de Montréal",
+        "Walking Dead",
+        "Carl de La Game",
+        "Night Shade Allez"
+      ]
+    },
+    {
+      "t": "Puissance Legion",
+      "d": "2020-11-10",
+      "n": [
+        "Puissance Legion",
+        "Carl de La Game",
+        "Watch Dogs",
+        "Pokémon Remix"
+      ]
+    },
+    {
+      "t": "Puissance Genshin",
+      "d": "2020-11-04",
+      "n": [
+        "Puissance Genshin",
+        "Genshin Impact",
+        "Carl de La Game",
+        "What's Wrong Allez"
+      ]
+    },
+    {
+      "t": "Puissance Oculus",
+      "d": "2020-10-25",
+      "n": [
+        "Puissance Oculus",
+        "Carl de La Game",
+        "Oculus Quest",
+        "Origin Reprise",
+        "Music Pack"
+      ]
+    },
+    {
+      "t": "Puissance ARM",
+      "d": "2020-09-21",
+      "n": [
+        "Carl de La Game",
+        "Vincent Langlois",
+        "Rule The World Allez"
+      ]
+    },
+    {
+      "t": "Puissance Culture",
+      "d": "2020-08-26",
+      "n": [
+        "Puissance Culture",
+        "Cabinet Mysteriis",
+        "Games People Play",
+        "Carl de La Game",
+        "Mad Moon Falling"
+      ]
+    },
+    {
+      "t": "Puissance Intel",
+      "d": "2020-08-20",
+      "n": [
+        "Puissance Intel",
+        "Carl Trépannier de La Game",
+        "Chronique Bières",
+        "Music Pack"
+      ]
+    },
+    {
+      "t": "Puissance Logitech",
+      "d": "2020-08-12",
+      "n": [
+        "Puissance Logitech",
+        "Carl Trépannier de La Game",
+        "What's Wrong Allez"
+      ]
+    },
+    {
+      "t": "Puissance X",
+      "d": "2020-07-29",
+      "n": [
+        "Carl Trépannier de La Game",
+        "Xbox Games Showcase de Microsoft",
+        "Daft Punk",
+        "Do Harder Be Faster"
+      ]
+    },
+    {
+      "t": "Puissance Samouraï",
+      "d": "2020-07-21",
+      "n": [
+        "Puissance Samouraï",
+        "Carl Trépannier de La Game",
+        "Edda Hayes",
+        "Official Imagine Dragons"
+      ]
+    },
+    {
+      "t": "Puissance Nano - PS5 V.S. Xbox X",
+      "d": "2020-07-17",
+      "n": [
+        "Puissance Nano",
+        "Carl Trépannier",
+        "Laura Brehm",
+        "We'll Meet Again Allez"
+      ]
+    },
+    {
+      "t": "Puissance Nano - Coup de gueule Cinéma",
+      "d": "2020-07-16",
+      "n": [
+        "Puissance Nano",
+        "Michael Michaud"
+      ]
+    },
+    {
+      "t": "Puissance Nano - Playbook 2 & Sonic le film",
+      "d": "2020-07-15",
+      "n": [
+        "Puissance Nano",
+        "Vincent Langlois Un",
+        "Living Tombstone",
+        "Alastor's Game",
+        "Hazbin Hotel Song"
+      ]
+    },
+    {
+      "t": "Puissance UbiForward",
+      "d": "2020-07-14",
+      "n": [
+        "Carl Trépannier de La Game",
+        "Ubisoft Forward",
+        "No No No Allez"
+      ]
+    },
+    {
+      "t": "Puissance LanETS",
+      "d": "2020-02-21",
+      "n": [
+        "Carl Trépanier de La Game",
+        "Google Play",
+        "Jingle Expérience Bière",
+        "Simply Me",
+        "Deoxys Beats"
+      ]
+    },
+    {
+      "t": "Puissance Portail",
+      "d": "2020-01-14",
+      "n": [
+        "Puissance Portail",
+        "Carl Trépannier de La Game",
+        "Google Play",
+        "Jingle Expérience Bière",
+        "Simply Me"
+      ]
+    },
+    {
+      "t": "Puissance 2020",
+      "d": "2020-01-07",
+      "n": [
+        "Google Play",
+        "Jingle Expérience Bière",
+        "Simply Me",
+        "Deoxys Beats",
+        "Creative Commons Attribution"
+      ]
+    },
+    {
+      "t": "Puissance Playbook (Version révisé)",
+      "d": "2019-12-03",
+      "n": [
+        "Puissance Playbook",
+        "Vincent Langlois",
+        "Game Awards",
+        "Stéphane Goulet",
+        "Arcade Quebec"
+      ]
+    },
+    {
+      "t": "Puissance Nano - Extra de l'épisode Puissance Console du 26 novembre",
+      "d": "2019-11-29",
+      "n": [
+        "Puissance Nano",
+        "Puissance Console",
+        "Marie-Claude Bourdonnais"
+      ]
+    },
+    {
+      "t": "Puissance Console",
+      "d": "2019-11-26",
+      "n": [
+        "Puissance Console",
+        "Carl Trépanier",
+        "Puissance Maximale Outro",
+        "Puissance Minimale Bientôt",
+        "Google Play"
+      ]
+    },
+    {
+      "t": "Puissance Nano - Extra de l'épisode Puissance Phénix du 22 et 25 novembre",
+      "d": "2019-11-26",
+      "n": [
+        "Puissance Nano",
+        "Puissance Phénix",
+        "Origin Acces",
+        "Xbox Gamepass",
+        "Stéphane Goulet"
+      ]
+    },
+    {
+      "t": "Puissance Phénix - Partie 2",
+      "d": "2019-11-25",
+      "n": [
+        "Puissance Phénix",
+        "Carl Trépannier de La Game",
+        "Sook Média",
+        "L'antre du Geek",
+        "Bar Le Globe"
+      ]
+    },
+    {
+      "t": "Puissance Phénix - Partie 1",
+      "d": "2019-11-22",
+      "n": [
+        "Puissance Phénix",
+        "Tourisme Geek",
+        "Diego La Manna",
+        "Chronique Cinéma",
+        "Michael Michaud"
+      ]
+    },
+    {
+      "t": "Puissance Maximale - 2014-10-24",
+      "d": "2017-05-31",
+      "n": [
+        "Dépanneur Tout-Près",
+        "Louis-Étienne Desgagnés",
+        "Trois Lys",
+        "Apple Lossless Audio",
+        "Columbia Peaks"
+      ]
+    },
+    {
+      "t": "Puissance Maximale - Emission du 1er octobre 2014",
+      "d": "2014-10-02",
+      "n": [
+        "Puissance Hyrule",
+        "Diego La Manna",
+        "Andrew Castegan",
+        "Hyrule Warriors",
+        "Item Tile"
+      ]
+    },
+    {
+      "t": "Puissance Maximale - Emission du 24 septembre 2014",
+      "d": "2014-09-29",
+      "n": [
+        "Puissance Trois Lys",
+        "Dépanneur Tout-Près",
+        "Louis-Étienne Desgagnés",
+        "Trois Lys",
+        "Item Tile"
+      ]
+    },
+    {
+      "t": "Puissance Maximale - Emission du 17 septembre 2014",
+      "d": "2014-09-19",
+      "n": [
+        "Puissance Sécurité",
+        "Pierre-Luc Pelletier",
+        "Home Depot",
+        "Julien Mathern",
+        "Last Man"
+      ]
+    },
+    {
+      "t": "Puissance Maximale - Emission du 10 septembre 2014",
+      "d": "2014-09-11",
+      "n": [
+        "Puissance Nippone",
+        "Chantal Campagna",
+        "Mel Gosselin",
+        "Jacky Salaberry",
+        "Maxime Girard"
+      ]
+    },
+    {
+      "t": "Puissance Maximale - Emission du 3 septembre 2014",
+      "d": "2014-09-04",
+      "n": [
+        "Puissance Anniversaire",
+        "Vincent Langlois",
+        "Christian Lacroix",
+        "Item Tile",
+        "Ogg Vorbis"
+      ]
+    },
+    {
+      "t": "Puissance Maximale - Emission du 27 aout 2014",
+      "d": "2014-09-04",
+      "n": [
+        "Puissance Coquin",
+        "Éric Lajeunesse",
+        "Sorachi Ale",
+        "Dunham Et Pit Caribou",
+        "Trois Mousquetaires"
+      ]
+    },
+    {
+      "t": "Puissance Maximale - Emission du 20 août 2014",
+      "d": "2014-08-25",
+      "n": [
+        "Puissance Super Dinosaur",
+        "Pierre-Luc Pelletier",
+        "Original Sin",
+        "Valiant Hearts",
+        "Great War"
+      ]
+    },
+    {
+      "t": "Puissance Maximale - Emission du 13 août 2014",
+      "d": "2014-08-14",
+      "n": [
+        "Puissance Gamescom",
+        "Robin Williams",
+        "Smash Up",
+        "Ogg Vorbis"
+      ]
+    },
+    {
+      "t": "Puissance Maximale - Emission du 6 août 2014",
+      "d": "2014-08-09",
+      "n": [
+        "Puissance Comic-con Québec",
+        "Diego La Manna",
+        "Éric Lajeunesse",
+        "Ogg Vorbis"
+      ]
+    },
+    {
+      "t": "Emission du 30 juillet 2014",
+      "d": "2014-07-31",
+      "n": [
+        "Puissance Luduc Piquanté",
+        "Hot Pepper Gaming",
+        "Ogg Vorbis"
+      ]
+    },
+    {
+      "t": "Puissance Maximale - Emission du 23 juillet 2014",
+      "d": "2014-07-24",
+      "n": [
+        "Puissance Batman",
+        "Pierre-Luc Pelletier",
+        "Julien Mathern",
+        "Mononc’ Serge",
+        "Keine Lust"
+      ]
+    },
+    {
+      "t": "Puissance Maximale - Emission du 16 juillet 2014",
+      "d": "2014-07-18",
+      "n": [
+        "Charles Aznavour",
+        "Sex Wolf",
+        "Dance Laury Dance",
+        "Now That's What",
+        "Call Polka"
+      ]
+    },
+    {
+      "t": "Puissance Maximale - Emission du 9 juillet 2014",
+      "d": "2014-07-13",
+      "n": [
+        "Puissance Patates",
+        "Chantal Campagna",
+        "Geekfest Québec",
+        "Diego La Manna",
+        "Ogg Vorbis"
+      ]
+    },
+    {
+      "t": "Puissance Maximale - Emission speciale Geekfest Qc",
+      "d": "2014-07-09",
+      "n": [
+        "Geekfest Qc",
+        "Puissance Geekfest Québec Veuillez",
+        "Gabriel Gaudette",
+        "Ogg Vorbis"
+      ]
+    },
+    {
+      "t": "Puissance Maximale - Emission du 25 juin 2014",
+      "d": "2014-06-26",
+      "n": [
+        "Puissance Cartes",
+        "Pierre-Luc Pelletier",
+        "Watch Dogs",
+        "Louis-Étienne Desgagnés",
+        "Ogg Vorbis"
+      ]
+    },
+    {
+      "t": "Puissance Maximale - Emission du 18 juin 2014",
+      "d": "2014-06-20",
+      "n": [
+        "Puissance Cornichons",
+        "Julien Mathern",
+        "Chantal Campagna",
+        "New Order",
+        "Ogg Vorbis"
+      ]
+    }
+  ]
 }

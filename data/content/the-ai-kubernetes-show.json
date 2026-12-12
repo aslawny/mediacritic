@@ -30,34 +30,349 @@
     {
       "titre": "Is It Easier to Write a Vulnerability Than to Find One?",
       "date": "2026-09-23",
+      "noms": [
+        "Kathleen Goeschel",
+        "Principal Product Security Engineer",
+        "Red Hat"
+      ],
       "audio": "https://anchor.fm/s/10c349b3c/podcast/play/126200947/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-23%2F432519919-44100-2-18a43563d0cbb.mp3",
       "duree": 2305
     },
     {
       "titre": "Durable Execution for AI Agents in Kubernetes",
       "date": "2026-09-09",
+      "noms": [
+        "Mark Fussell",
+        "Kubernetes Show",
+        "Distributed Application Runtime",
+        "William Morgan"
+      ],
       "audio": "https://anchor.fm/s/10c349b3c/podcast/play/125465415/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-9%2F431529929-44100-2-2e375bc086e3b.mp3",
       "duree": 2656
     },
     {
       "titre": "Matt Barker (BoltMCP) on SPIFFE, AI Agent Identity, and Kubernetes",
       "date": "2026-08-26",
+      "noms": [
+        "Matt Barker",
+        "William Morgan"
+      ],
       "audio": "https://anchor.fm/s/10c349b3c/podcast/play/124762254/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-7-26%2F430578587-44100-2-524d1c19ad6dc.mp3",
       "duree": 2804
     },
     {
       "titre": "Disaggregated Inference on Kubernetes",
       "date": "2026-08-12",
+      "noms": [
+        "Morgan Foster",
+        "Gateway Working Group",
+        "Red Hat's Office",
+        "William Morgan",
+        "Apple Music"
+      ],
       "audio": "https://anchor.fm/s/10c349b3c/podcast/play/124129197/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-7-12%2F429713375-44100-2-83ff99ca2635a.mp3",
       "duree": 3395
     },
     {
       "titre": "The State of Cloud Native AI and What’s Still Evolving",
       "date": "2026-07-29",
+      "noms": [
+        "William Morgan",
+        "Ron Petty",
+        "Model Context Protocol's"
+      ],
       "audio": "https://anchor.fm/s/10c349b3c/podcast/play/123457954/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-29%2F428802023-44100-2-077823ad2c227.mp3",
       "duree": 2899
     }
   ],
   "derniere_activite": "2026-09-23",
-  "frequence_jours": 14
+  "frequence_jours": 14,
+  "passages": [
+    {
+      "t": "Is It Easier to Write a Vulnerability Than to Find One?",
+      "d": "2026-09-23",
+      "n": [
+        "It Easier",
+        "Vulnerability Than",
+        "Find One",
+        "Kathleen Goeschel",
+        "Principal Product Security Engineer"
+      ]
+    },
+    {
+      "t": "Durable Execution for AI Agents in Kubernetes",
+      "d": "2026-09-09",
+      "n": [
+        "Durable Execution",
+        "Mark Fussell",
+        "Distributed Application Runtime",
+        "William Morgan"
+      ]
+    },
+    {
+      "t": "Matt Barker (BoltMCP) on SPIFFE, AI Agent Identity, and Kubernetes",
+      "d": "2026-08-26",
+      "n": [
+        "Matt Barker",
+        "Agent Identity",
+        "William Morgan"
+      ]
+    },
+    {
+      "t": "Disaggregated Inference on Kubernetes",
+      "d": "2026-08-12",
+      "n": [
+        "Disaggregated Inference",
+        "Morgan Foster",
+        "Gateway Working Group",
+        "Red Hat's Office",
+        "William Morgan"
+      ]
+    },
+    {
+      "t": "The State of Cloud Native AI and What’s Still Evolving",
+      "d": "2026-07-29",
+      "n": [
+        "Cloud Native",
+        "What’s Still Evolving",
+        "William Morgan",
+        "Ron Petty",
+        "Model Context Protocol's"
+      ]
+    },
+    {
+      "t": "Treat Testing as a Platform Service on Kubernetes",
+      "d": "2026-07-15",
+      "n": [
+        "Treat Testing",
+        "Platform Service",
+        "Ole Lensmar",
+        "William Morgan"
+      ]
+    },
+    {
+      "t": "LLM Inference on Kubernetes: New Primitives, Real Challenges",
+      "d": "2026-07-01",
+      "n": [
+        "New Primitives",
+        "Real Challenges"
+      ]
+    },
+    {
+      "t": "Running Multi-agent AI on Kubernetes: Lessons from Imagine Learning",
+      "d": "2026-06-17",
+      "n": [
+        "Running Multi-agent",
+        "Imagine Learning",
+        "Blake Romano",
+        "Staff Software Engineer",
+        "Software Development Kit"
+      ]
+    },
+    {
+      "t": "AI Agents Security: Guardrails & Production on Kubernetes",
+      "d": "2026-06-03",
+      "n": [
+        "Agents Security"
+      ]
+    },
+    {
+      "t": "Platform Engineering & Kubernetes: Guardrails For AI Code",
+      "d": "2026-05-20",
+      "n": [
+        "Platform Engineering",
+        "Guardrails For"
+      ]
+    },
+    {
+      "t": "One Dependency Away: Supply Chain Security in the Age of AI",
+      "d": "2026-05-06",
+      "n": [
+        "One Dependency Away",
+        "Supply Chain Security"
+      ]
+    },
+    {
+      "t": "Moving from Single Agents to AI Agent Fleets",
+      "d": "2026-01-14",
+      "n": [
+        "Single Agents",
+        "Agent Fleets",
+        "Ramiro Berrelleza"
+      ]
+    },
+    {
+      "t": "Why Testing and Validation are the Unsolved AI Code Challenges",
+      "d": "2026-01-14",
+      "n": [
+        "Code Challenges",
+        "Grant Miller"
+      ]
+    },
+    {
+      "t": "AI: Bubble or Bug? A CTO’s Perspective on Engineering in the AI Era",
+      "d": "2026-01-14",
+      "n": [
+        "Dinesh Majrekar"
+      ]
+    },
+    {
+      "t": "Maintaining DevOps Integrity in the Age of AI Velocity",
+      "d": "2026-01-07",
+      "n": [
+        "Principal Platform Engineer Ahmed",
+        "Ahmed Bebars",
+        "Large Language Model"
+      ]
+    },
+    {
+      "t": "AI's Double-Edged Sword: The Technical Imperative and the Path to Accessibility",
+      "d": "2026-01-07",
+      "n": [
+        "Double-Edged Sword",
+        "Technical Imperative",
+        "Tech Lead Chris Khanoyan",
+        "Chris Khanoyan",
+        "Booz Allen"
+      ]
+    },
+    {
+      "t": "The AI Tug-of-War: Bridging the Divide Between Platform Engineering and Data Science",
+      "d": "2026-01-07",
+      "n": [
+        "Divide Between Platform Engineering",
+        "Data Science",
+        "Keith Maddox",
+        "Working Group",
+        "Low Rank Adaptation"
+      ]
+    },
+    {
+      "t": "Platform Engineering, AI, and the Two Faces of Cloud Native Sustainability",
+      "d": "2025-12-30",
+      "n": [
+        "Platform Engineering",
+        "Two Faces",
+        "Cloud Native Sustainability",
+        "Co-Chair Faseela"
+      ]
+    },
+    {
+      "t": "Stop Bolting on Security: The Key to Reliable AI Agent Systems",
+      "d": "2025-12-30",
+      "n": [
+        "Stop Bolting",
+        "Agent Systems",
+        "Marina Moore",
+        "Tag Security",
+        "Securing Autonomous"
+      ]
+    },
+    {
+      "t": "Agentic AI Security on Kubernetes: Understanding Payload Routing and Defense-in-Depth",
+      "d": "2025-12-24",
+      "n": [
+        "Understanding Payload Routing",
+        "Join Buoyant Tech Evangelist",
+        "Red Hat's Shane Utt",
+        "Gateway Working Group",
+        "Kubernetes Networking"
+      ]
+    },
+    {
+      "t": "The Engineering Mindset for AI: From Automation to Guardrails",
+      "d": "2025-12-24",
+      "n": [
+        "Engineering Mindset",
+        "From Automation",
+        "Rob Koch",
+        "Slalom Build",
+        "Hearing Working Group Co-Chair"
+      ]
+    },
+    {
+      "t": "Comcast's Platform Engineering: Guardrails and Scale in the Age of AI",
+      "d": "2025-12-17",
+      "n": [
+        "Comcast's Platform Engineering",
+        "Comcast Platform",
+        "Engineer Curtis Cook",
+        "Platform Engineering",
+        "Curtis Cook"
+      ]
+    },
+    {
+      "t": "How Linkerd is Adapting for Stateful AI Workloads",
+      "d": "2025-12-17",
+      "n": [
+        "Oliver Gould",
+        "Model Context Protocol",
+        "Key Learnings"
+      ]
+    },
+    {
+      "t": "Navigating the AI Era at Bloomberg",
+      "d": "2025-12-17",
+      "n": [
+        "Bloomberg's Alexa Griffith",
+        "Senior Software Engineer Alexa",
+        "Model Garden"
+      ]
+    },
+    {
+      "t": "Enterprise, Open Source, and AI: A Guide to Thriving at the Intersection",
+      "d": "2025-12-10",
+      "n": [
+        "Open Source",
+        "Troy Connor",
+        "Senior Software Engineer"
+      ]
+    },
+    {
+      "t": "The Overdelegation Trap: The Call for AI Training, DevX, and Creativity",
+      "d": "2025-12-10",
+      "n": [
+        "Overdelegation Trap",
+        "Diana Todea",
+        "Developer Experience Engineer",
+        "Victoria Metrics",
+        "Neurodiversity Working Group"
+      ]
+    },
+    {
+      "t": "OpenSSF CTO on AI, Open Source Security, and the Human Element",
+      "d": "2025-12-10",
+      "n": [
+        "Open Source Security",
+        "Human Element",
+        "Linux Foundation Chief Security",
+        "Architect Christopher Robinson"
+      ]
+    },
+    {
+      "t": "Platform Engineering's AI and Observability Playbook",
+      "d": "2025-12-03",
+      "n": [
+        "Platform Engineering's",
+        "Observability Playbook"
+      ]
+    },
+    {
+      "t": "Will Prompt Engineering Be the Next Programming Language?",
+      "d": "2025-12-03",
+      "n": [
+        "Will Prompt Engineering Be",
+        "Next Programming Language"
+      ]
+    },
+    {
+      "t": "WebAssembly, Fuzz Testing, and the Agentic Future",
+      "d": "2025-11-28",
+      "n": [
+        "Fuzz Testing",
+        "Agentic Future",
+        "Bailey Hayes"
+      ]
+    }
+  ]
 }

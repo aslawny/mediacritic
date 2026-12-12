@@ -36,12 +36,21 @@
     {
       "titre": "[TRAVEL GUIDE] - L'Hôtel des horlogers",
       "date": "2025-08-13",
+      "noms": [
+        "Hôtel des Horlogers",
+        "Catherine Sofia Hébergé"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/64bfdd16-0d90-4d76-b23c-82888be87e56.mp3?_=1754824516",
       "duree": 1628
     },
     {
       "titre": "[TRAVEL GUIDE] : Le couvent de Pozzo",
       "date": "2024-12-13",
+      "noms": [
+        "Cap Corse",
+        "Couvent de Pozzo",
+        "Emmanuelle Picon"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/0ee49503-8a08-4db0-9598-bfaca6102124.mp3?_=1734121318",
       "duree": 1173
     },
@@ -54,10 +63,71 @@
     {
       "titre": "[TRAVEL GUIDE] La Butte à Plouider par le chef à l'étoile verte Nicolas Conraux (Finistère)",
       "date": "2024-08-19",
+      "noms": [
+        "Hôtel La Butte Dans",
+        "Hélène Hébergé"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/a1c8e8f5-c4d9-486b-b816-c0826a1c8370.mp3?_=1724076649",
       "duree": 1451
     }
   ],
   "derniere_activite": "2026-08-05",
-  "frequence_jours": 23
+  "frequence_jours": 23,
+  "passages": [
+    {
+      "t": "[TRAVEL GUIDE] - L'Hôtel des horlogers",
+      "d": "2025-08-13",
+      "n": [
+        "Hôtel des Horlogers",
+        "Catherine Sofia Hébergé"
+      ]
+    },
+    {
+      "t": "[TRAVEL GUIDE] : Le couvent de Pozzo",
+      "d": "2024-12-13",
+      "n": [
+        "Cap Corse",
+        "Couvent de Pozzo",
+        "Emmanuelle Picon"
+      ]
+    },
+    {
+      "t": "[TRAVEL GUIDE] Maison Glaz sur la presqu’île de Gavres",
+      "d": "2024-09-11",
+      "n": [
+        "Maison Glaz"
+      ]
+    },
+    {
+      "t": "[TRAVEL GUIDE] La Butte à Plouider par le chef à l'étoile verte Nicolas Conraux (Finistère)",
+      "d": "2024-08-19",
+      "n": [
+        "Nicolas Conraux",
+        "Hôtel La Butte Dans"
+      ]
+    },
+    {
+      "t": "[TRAVEL GUIDE] Le Mas Re.Source (Gard)",
+      "d": "2024-08-19",
+      "n": [
+        "Découverte du Mas Re",
+        "Source Pour",
+        "Chemin du Terme"
+      ]
+    },
+    {
+      "t": "[TRAVEL GUIDE] Le Domaine L'Ostalas (Tarn & Garonne)",
+      "d": "2024-08-19",
+      "n": [
+        "Contacter Brigitte"
+      ]
+    },
+    {
+      "t": "TRAVEL GUIDE Où est le beau ? - Présentation & Lancement",
+      "d": "2024-08-19",
+      "n": [
+        "Hélène Liens"
+      ]
+    }
+  ]
 }

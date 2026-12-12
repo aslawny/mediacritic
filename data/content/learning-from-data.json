@@ -30,34 +30,364 @@
     {
       "titre": "#37 - Numérique et transformation des institutions",
       "date": "2024-06-18",
+      "noms": [
+        "Antoine Geissbühler",
+        "Faculté de Médecine"
+      ],
       "audio": "https://feeds.soundcloud.com/stream/1850829930-user-842727938-lfd37_ag.mp3",
       "duree": 5586
     },
     {
       "titre": "#36 - Physique et intelligence artificielle",
       "date": "2024-05-27",
+      "noms": [
+        "Tobias Golling",
+        "Faculté des Sciences"
+      ],
       "audio": "https://feeds.soundcloud.com/stream/1831504752-user-842727938-36-physique-et-intelligence-artificielle.mp3",
       "duree": 4013
     },
     {
       "titre": "#35 - Science informatique et qualité de vie",
       "date": "2024-04-16",
+      "noms": [
+        "Katarzyna Wac",
+        "Geneva School",
+        "Centre Universitaire"
+      ],
       "audio": "https://feeds.soundcloud.com/stream/1801504447-user-842727938-lfd35_kw.mp3",
       "duree": 5207
     },
     {
       "titre": "#34 - Data science et vie associative",
       "date": "2024-03-19",
+      "noms": [
+        "Vestin Hategekimana",
+        "David Munoz"
+      ],
       "audio": "https://feeds.soundcloud.com/stream/1778973276-user-842727938-lfd34-vhdm.mp3",
       "duree": 4473
     },
     {
       "titre": "#33 - Systèmes bio-inspirés et service à la recherche",
       "date": "2024-02-20",
+      "noms": [
+        "Pierre-Yves Burgi",
+        "Information Scientifique",
+        "Division Système"
+      ],
       "audio": "https://feeds.soundcloud.com/stream/1752454404-user-842727938-lfd33_pyb.mp3",
       "duree": 4853
     }
   ],
   "derniere_activite": "2024-06-18",
-  "frequence_jours": 28
+  "frequence_jours": 28,
+  "passages": [
+    {
+      "t": "#37 - Numérique et transformation des institutions",
+      "d": "2024-06-18",
+      "n": [
+        "Antoine Geissbühler",
+        "Faculté de Médecine"
+      ]
+    },
+    {
+      "t": "#36 - Physique et intelligence artificielle",
+      "d": "2024-05-27",
+      "n": [
+        "Tobias Golling",
+        "Faculté des Sciences"
+      ]
+    },
+    {
+      "t": "#35 - Science informatique et qualité de vie",
+      "d": "2024-04-16",
+      "n": [
+        "Katarzyna Wac",
+        "Geneva School",
+        "Centre Universitaire"
+      ]
+    },
+    {
+      "t": "#34 - Data science et vie associative",
+      "d": "2024-03-19",
+      "n": [
+        "Vestin Hategekimana",
+        "David Munoz"
+      ]
+    },
+    {
+      "t": "#33 - Systèmes bio-inspirés et service à la recherche",
+      "d": "2024-02-20",
+      "n": [
+        "Pierre-Yves Burgi",
+        "Information Scientifique",
+        "Division Système"
+      ]
+    },
+    {
+      "t": "#32 - Médecine et sémantique",
+      "d": "2024-01-16",
+      "n": [
+        "Christophe Gaudet-Blavignac",
+        "Division des Sciences",
+        "Information Médicale",
+        "Université de Genève",
+        "Hôpitaux Universitaires de Genève"
+      ]
+    },
+    {
+      "t": "#31 - Santé globale et données géospatiales",
+      "d": "2023-12-19",
+      "n": [
+        "Nicolas Ray",
+        "Professeur Professeur",
+        "Institut de Santé Globale",
+        "Université de Genève",
+        "Information Géographiques"
+      ]
+    },
+    {
+      "t": "#30 Neurosciences et cognition sociale",
+      "d": "2023-11-21",
+      "n": [
+        "Nicolas Burra",
+        "Université de Genève"
+      ]
+    },
+    {
+      "t": "#29 Sciences de l'éducation et sonification des données",
+      "d": "2023-10-17",
+      "n": [
+        "Eric Sanchez"
+      ]
+    },
+    {
+      "t": "#28 Sciences computationnelles et interdisciplinarité",
+      "d": "2023-09-19",
+      "n": [
+        "Bastien Chopard"
+      ]
+    },
+    {
+      "t": "#27 Science & Technology Studies et transformation numérique",
+      "d": "2023-06-20",
+      "n": [
+        "Technology Studies",
+        "Nicolas Baya-Laffite"
+      ]
+    },
+    {
+      "t": "#26 Bioinformatique et soutien à l'analyse",
+      "d": "2023-05-16",
+      "n": [
+        "Julien Prados",
+        "Faculté de Médecine"
+      ]
+    },
+    {
+      "t": "#25 Statistique et économétrie",
+      "d": "2023-04-18",
+      "n": [
+        "Stefan Sperlich",
+        "Geneva School"
+      ]
+    },
+    {
+      "t": "#24 Humanités numériques et philologie",
+      "d": "2023-03-21",
+      "n": [
+        "Simon Gabay",
+        "Faculté des Lettres"
+      ]
+    },
+    {
+      "t": "#23 Science citoyenne et science ouverte",
+      "d": "2023-02-21",
+      "n": [
+        "François Grey",
+        "Geneva School"
+      ]
+    },
+    {
+      "t": "#22 Statistique appliquée et interdisciplinarité",
+      "d": "2023-01-17",
+      "n": [
+        "Marta Pittavino",
+        "Geneva School"
+      ]
+    },
+    {
+      "t": "#21 Humanités médicales et numériques",
+      "d": "2022-12-20",
+      "n": [
+        "Radu Suciu",
+        "Université de Genève"
+      ]
+    },
+    {
+      "t": "#20 Système d'information et science des services",
+      "d": "2022-11-15",
+      "n": [
+        "Giovanna Di Marzo Serugendo",
+        "Faculté des Sciences"
+      ]
+    },
+    {
+      "t": "#19 Diplomatie computationnelle et régimes complexes",
+      "d": "2022-10-18",
+      "n": [
+        "Didier Wernli",
+        "Global Studies Institute"
+      ]
+    },
+    {
+      "t": "#18 Sciences de la Terre et volcanologie quantitative",
+      "d": "2022-09-20",
+      "n": [
+        "Luca Caricchi",
+        "Département des Sciences"
+      ]
+    },
+    {
+      "t": "#17 Socio-démographie et algorithmes amoureux",
+      "d": "2022-06-21",
+      "n": [
+        "Gina Potarca",
+        "Université de Genève"
+      ]
+    },
+    {
+      "t": "#16 Linguistique computationnelle et langage naturel",
+      "d": "2022-05-17",
+      "n": [
+        "Paola Merlo",
+        "Faculté des Lettres",
+        "Université de Genève"
+      ]
+    },
+    {
+      "t": "#15 Histoire des sciences et historicité du Big Data",
+      "d": "2022-04-19",
+      "n": [
+        "Big Data",
+        "Bruno Strasser",
+        "Faculté des Sciences",
+        "Université de Genève"
+      ]
+    },
+    {
+      "t": "#14 Sciences sociales computationnelles et cyber-risques",
+      "d": "2022-03-15",
+      "n": [
+        "Thomas Maillart",
+        "Geneva School"
+      ]
+    },
+    {
+      "t": "#13 Etudes asiatiques et objets techniques",
+      "d": "2022-02-15",
+      "n": [
+        "Basile Zimmermann",
+        "Institut Confucius"
+      ]
+    },
+    {
+      "t": "#12 Sciences sociales et approches quali-quantitatives",
+      "d": "2022-01-18",
+      "n": [
+        "Tommaso Venturini"
+      ]
+    },
+    {
+      "t": "#11 Sciences médicales et web sémantique",
+      "d": "2021-12-21",
+      "n": [
+        "Douglas Teodoro",
+        "Natural Language Processing",
+        "Machine Learning"
+      ]
+    },
+    {
+      "t": "#10 Education genre et algorithmes",
+      "d": "2021-11-16",
+      "n": [
+        "Isabelle Collet"
+      ]
+    },
+    {
+      "t": "#9 Physique corpusculaire et grand collisionneur de hadrons",
+      "d": "2021-10-19",
+      "n": [
+        "Anna Sfyrla"
+      ]
+    },
+    {
+      "t": "#8 Sciences informatiques et informatique scientifique",
+      "d": "2021-09-21",
+      "n": [
+        "Jean-Luc Falcone",
+        "Scientific Computing Support"
+      ]
+    },
+    {
+      "t": "#7 Astronomie et simulations numériques",
+      "d": "2021-06-15",
+      "n": [
+        "Anne Verhamme"
+      ]
+    },
+    {
+      "t": "#6 Sciences politiques et démocratie numérique",
+      "d": "2021-05-18",
+      "n": [
+        "Jérôme Duberry",
+        "Global Studies Institute"
+      ]
+    },
+    {
+      "t": "#5 Sciences de l'environnement et données géospatiales",
+      "d": "2021-04-20",
+      "n": [
+        "Gregory Giuliani",
+        "Institut des Sciences",
+        "Land Change Science"
+      ]
+    },
+    {
+      "t": "#4 Sciences statistiques et approches computationnelles",
+      "d": "2021-03-15",
+      "n": [
+        "Maria-Pia Victoria-Feser",
+        "Geneva School"
+      ]
+    },
+    {
+      "t": "#3 Droit du numérique et protection des données",
+      "d": "2021-02-16",
+      "n": [
+        "Yaniv Benhamou",
+        "Faculté de Droit",
+        "Université de Genève"
+      ]
+    },
+    {
+      "t": "#2 Intelligence artificielle et coût computationnel",
+      "d": "2021-01-19",
+      "n": [
+        "François Fleuret",
+        "Faculté des Sciences",
+        "Université de Genève"
+      ]
+    },
+    {
+      "t": "#1 Humanités numériques et étude des avant-gardes",
+      "d": "2020-12-04",
+      "n": [
+        "Béatrice Joyeux-Prunel",
+        "Faculté des Lettres",
+        "Université de Genève"
+      ]
+    }
+  ]
 }

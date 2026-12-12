@@ -27,36 +27,556 @@
   "updatedAt": "2026-07-21",
   "episodes_recents": [
     {
+      "titre": "308: Gwen Hoy - Ranching Profitably in the Flint Hills",
+      "date": "2026-12-07",
+      "noms": [
+        "Flint Hills",
+        "Resources Mentioned",
+        "Ranching Returns",
+        "John Haskell",
+        "For Ranching Returns"
+      ],
+      "audio": "https://anchor.fm/s/4b110d3c/podcast/play/130829116/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F438619241-44100-2-cbbd5506c8622.mp3",
+      "duree": 4970
+    },
+    {
+      "titre": "307: Mackenzie Burnett - Giving Every Ranch a CFO",
+      "date": "2026-11-30",
+      "noms": [
+        "Resources Mentioned",
+        "High Output Management",
+        "For Ranching Returns",
+        "Paul Mitchell"
+      ],
+      "audio": "https://anchor.fm/s/4b110d3c/podcast/play/130341295/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-30%2F437947619-44100-2-b97c6347cf116.mp3",
+      "duree": 4547
+    },
+    {
       "titre": "306: Taylor and Elizabeth Morical - Building a Ranch with No Off Ranch Income",
       "date": "2026-11-23",
+      "noms": [
+        "Elizabeths North Dakota",
+        "Resources Mentioned",
+        "Dakota Grazing Lands",
+        "John Haskell",
+        "For Ranching Returns"
+      ],
       "audio": "https://anchor.fm/s/4b110d3c/podcast/play/129930139/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-23%2F437389814-44100-2-32afcb133d407.mp3",
       "duree": 5356
     },
     {
       "titre": "305: Loren Poncia - Scaling a Profitable Ranch Business",
       "date": "2026-11-16",
+      "noms": [
+        "Resourced Mentioned",
+        "Highly Effective",
+        "Win Friends",
+        "For Ranching Returns"
+      ],
       "audio": "https://anchor.fm/s/4b110d3c/podcast/play/129514722/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-16%2F436831287-44100-2-a226133bef734.mp3",
       "duree": 4169
     },
     {
       "titre": "304: Tristan Miller, John Gutzman, Trevor Burian - Farming With a Side Business",
       "date": "2026-11-09",
+      "noms": [
+        "John Haskell",
+        "For Ranching Returns"
+      ],
       "audio": "https://anchor.fm/s/4b110d3c/podcast/play/129024461/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-8%2F436190174-44100-2-6b33cdfa4ddf4.mp3",
       "duree": 5034
-    },
-    {
-      "titre": "303: Brandon Shirah - Profitable Ranching in the Southeast",
-      "date": "2026-11-02",
-      "audio": "https://anchor.fm/s/4b110d3c/podcast/play/128581857/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-1%2F435622033-44100-2-374919966e4f9.mp3",
-      "duree": 4527
-    },
-    {
-      "titre": "302: Matt Feldhaus - What's New With Ranching Sodak",
-      "date": "2026-10-26",
-      "audio": "https://anchor.fm/s/4b110d3c/podcast/play/128069879/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-25%2F434974840-44100-2-5ee38470be2a7.mp3",
-      "duree": 4402
     }
   ],
-  "derniere_activite": "2026-11-23",
-  "frequence_jours": 7
+  "derniere_activite": "2026-12-07",
+  "frequence_jours": 7,
+  "passages": [
+    {
+      "t": "308: Gwen Hoy - Ranching Profitably in the Flint Hills",
+      "d": "2026-12-07",
+      "n": [
+        "Gwen Hoy",
+        "Ranching Profitably",
+        "Flint Hills",
+        "Ranching Returns"
+      ]
+    },
+    {
+      "t": "307: Mackenzie Burnett - Giving Every Ranch a CFO",
+      "d": "2026-11-30",
+      "n": [
+        "Mackenzie Burnett",
+        "Giving Every Ranch",
+        "High Output Management",
+        "Paul Mitchell"
+      ]
+    },
+    {
+      "t": "306: Taylor and Elizabeth Morical - Building a Ranch with No Off Ranch Income",
+      "d": "2026-11-23",
+      "n": [
+        "Elizabeth Morical",
+        "No Off Ranch Income",
+        "Elizabeths North Dakota",
+        "Dakota Grazing Lands"
+      ]
+    },
+    {
+      "t": "305: Loren Poncia - Scaling a Profitable Ranch Business",
+      "d": "2026-11-16",
+      "n": [
+        "Loren Poncia",
+        "Profitable Ranch Business",
+        "Resourced Mentioned",
+        "Highly Effective",
+        "Win Friends"
+      ]
+    },
+    {
+      "t": "304: Tristan Miller, John Gutzman, Trevor Burian - Farming With a Side Business",
+      "d": "2026-11-09",
+      "n": [
+        "Tristan Miller",
+        "John Gutzman",
+        "Trevor Burian",
+        "Farming With",
+        "Side Business"
+      ]
+    },
+    {
+      "t": "303: Brandon Shirah - Profitable Ranching in the Southeast",
+      "d": "2026-11-02",
+      "n": [
+        "Brandon Shirah",
+        "Profitable Ranching",
+        "Pharo Cattle Company"
+      ]
+    },
+    {
+      "t": "302: Matt Feldhaus - What's New With Ranching Sodak",
+      "d": "2026-10-26",
+      "n": [
+        "Matt Feldhaus",
+        "What's New With Ranching",
+        "Ranching Returns"
+      ]
+    },
+    {
+      "t": "301: Tom Cotter - Cattle and Crop Integration",
+      "d": "2026-10-19",
+      "n": [
+        "Tom Cotter",
+        "Crop Integration",
+        "Southern Minnesota",
+        "Soil Health",
+        "Paul Mitchell"
+      ]
+    },
+    {
+      "t": "300: Zach and Kacie - Moving Home but Starting from Scratch",
+      "d": "2026-10-12",
+      "n": [
+        "Moving Home",
+        "Resourced Mentioned",
+        "Manitoba Forage",
+        "Grasslands Conference"
+      ]
+    },
+    {
+      "t": "299: Josh Tranel - Diversified Midwestern Farm",
+      "d": "2026-10-05",
+      "n": [
+        "Josh Tranel",
+        "Diversified Midwestern Farm",
+        "Tranel Iowa State",
+        "Manitoba Forage",
+        "Grasslands Conference"
+      ]
+    },
+    {
+      "t": "298: Jason Fradette - Building a Ranch",
+      "d": "2026-09-28",
+      "n": [
+        "Jason Fradette",
+        "Ranching Returns",
+        "Manitoba Forage",
+        "Grasslands Conference"
+      ]
+    },
+    {
+      "t": "297: Eamon O'Toole - Running on Grass",
+      "d": "2026-09-21",
+      "n": [
+        "Logan Pribbeno",
+        "Resourced Mentioned",
+        "Manitoba Forage",
+        "Grasslands Conference"
+      ]
+    },
+    {
+      "t": "296: Ross MacDonald - Building a First Generation Ranch",
+      "d": "2026-09-14",
+      "n": [
+        "First Generation Ranch",
+        "Pharo Cattle Company Canadian",
+        "Let My People Go"
+      ]
+    },
+    {
+      "t": "295 (Bonus): Haley Potter - How to Use AI in Ranching",
+      "d": "2026-09-10",
+      "n": [
+        "Haley Potter"
+      ]
+    },
+    {
+      "t": "294: Colleen Withers - Ranching in Eastern Oregon",
+      "d": "2026-09-07",
+      "n": [
+        "Colleen Withers",
+        "Eastern Oregon"
+      ]
+    },
+    {
+      "t": "293: Blake and Ida Jane Allen - Building a First Gen Ranch",
+      "d": "2026-08-31",
+      "n": [
+        "Ida Jane Allen",
+        "First Gen Ranch",
+        "Ida Jane",
+        "Advice From",
+        "Old Cattleman"
+      ]
+    },
+    {
+      "t": "292: Eric Bailey - Difference Between Value and Marketing in Cattle Inputs",
+      "d": "2026-08-24",
+      "n": [
+        "Eric Bailey",
+        "Difference Between Value",
+        "Cattle Inputs"
+      ]
+    },
+    {
+      "t": "291: Dr. Rebekah Hartfield - Buying Vet Clinics and Ranches",
+      "d": "2026-08-17",
+      "n": [
+        "Rebekah Hartfield",
+        "Buying Vet Clinics",
+        "Bottom Line Conference",
+        "Kit Pharo",
+        "Grant Harder"
+      ]
+    },
+    {
+      "t": "290: Aaron and Erin Pape - First Generation Profitable Farm",
+      "d": "2026-08-10",
+      "n": [
+        "Erin Pape",
+        "First Generation Profitable Farm",
+        "Grassworks Grazing",
+        "Paul Mitchell",
+        "Bottom Line Conference"
+      ]
+    },
+    {
+      "t": "289: Brett Mcrae - Expanding a Profitable Farm and Ranch",
+      "d": "2026-08-03",
+      "n": [
+        "Brett Mcrae",
+        "Profitable Farm",
+        "Forage Roundup Working Cows",
+        "Truth About Ag Ranchenomics",
+        "Sweaty Startup Buy Back"
+      ]
+    },
+    {
+      "t": "288: Dennis O'Callaghan - Doubling Production and Maximizing Profit!",
+      "d": "2026-07-27",
+      "n": [
+        "Doubling Production",
+        "Maximizing Profit",
+        "New Zealand",
+        "Lamb New",
+        "Bottom Line Conference"
+      ]
+    },
+    {
+      "t": "287: Lloyd Calvert - Ranching in the Mountains",
+      "d": "2026-07-20",
+      "n": [
+        "Lloyd Calvert",
+        "High Lonesome",
+        "Ranching Returns",
+        "Bottom Line Conference",
+        "Kit Pharo"
+      ]
+    },
+    {
+      "t": "286: James Paul Bailey - Cattle Ranching and Chicken Farming",
+      "d": "2026-07-13",
+      "n": [
+        "James Paul Bailey",
+        "Cattle Ranching",
+        "Chicken Farming",
+        "James Paul",
+        "Pharo Cattle Company"
+      ]
+    },
+    {
+      "t": "285: Tyson Langland - Running a Profitable Ranch",
+      "d": "2026-07-06",
+      "n": [
+        "Tyson Langland",
+        "Profitable Ranch",
+        "South Dakota Grasslands",
+        "Dakota Soil Health",
+        "Nation Ranching For"
+      ]
+    },
+    {
+      "t": "284: Brian Munger, Wally Olson, John Haskell - Sell/Buy Q&A",
+      "d": "2026-06-29",
+      "n": [
+        "Brian Munger",
+        "Wally Olson"
+      ]
+    },
+    {
+      "t": "283: Nevil Speer - Beef Demand is Real",
+      "d": "2026-06-22",
+      "n": [
+        "Nevil Speer",
+        "Beef Demand"
+      ]
+    },
+    {
+      "t": "282: Charles Rohla - Silvopasture Explained",
+      "d": "2026-06-15",
+      "n": [
+        "Charles Rohla",
+        "Silvopasture Explained",
+        "Noble Research Institute"
+      ]
+    },
+    {
+      "t": "281: Todd Churchill - The Business of Ranching",
+      "d": "2026-06-08",
+      "n": [
+        "Todd Churchill",
+        "Knowledge Rich Ranching",
+        "Paul Mitchell"
+      ]
+    },
+    {
+      "t": "280: Joe Gardiner - Cover Crops for Farm and Ranch Profitability",
+      "d": "2026-06-01",
+      "n": [
+        "Joe Gardiner",
+        "Cover Crops",
+        "Ranch Profitability",
+        "Cal Hardage Go Fund",
+        "Right Knowledge Rich"
+      ]
+    },
+    {
+      "t": "279: Michael Detweiler - Cows and Water Buffalo on a Missouri Ranch",
+      "d": "2026-05-25",
+      "n": [
+        "Michael Detweiler",
+        "Water Buffalo",
+        "Missouri Ranch",
+        "Again Hope"
+      ]
+    },
+    {
+      "t": "278: Grant Harder - Sell/Buy Marketing Success",
+      "d": "2026-05-18",
+      "n": [
+        "Grant Harder",
+        "Buy Marketing Success",
+        "Old Cattleman",
+        "Rich Ranching"
+      ]
+    },
+    {
+      "t": "277: Hayden and Taylor Sievers - Lifestyle by Design",
+      "d": "2026-05-11",
+      "n": [
+        "Taylor Sievers",
+        "Blumen Farm",
+        "Cat Writes",
+        "I'd Known"
+      ]
+    },
+    {
+      "t": "276: Cory and Jennilee Bird - How Virtual Fence Improved Their Ranch",
+      "d": "2026-05-04",
+      "n": [
+        "Jennilee Bird",
+        "Virtual Fence Improved",
+        "Their Ranch",
+        "Paul Mitchell"
+      ]
+    },
+    {
+      "t": "275: Glenn Elzinga - Building Alderspring Ranch",
+      "d": "2026-04-27",
+      "n": [
+        "Glenn Elzinga",
+        "Building Alderspring Ranch",
+        "Alderspring Ranch"
+      ]
+    },
+    {
+      "t": "274: Jarod Kiggans -Creative Financing as a First Gen Rancher",
+      "d": "2026-04-20",
+      "n": [
+        "Jarod Kiggans",
+        "Creative Financing",
+        "First Gen Rancher",
+        "Greg Judy",
+        "Cattle Company Newsletters"
+      ]
+    },
+    {
+      "t": "273: Michael Mendel - Finding Success in a Diverse, Multi Family Farm",
+      "d": "2026-04-13",
+      "n": [
+        "Michael Mendel",
+        "Finding Success",
+        "Multi Family Farm",
+        "Paul Mitchell"
+      ]
+    },
+    {
+      "t": "272: Kit Pharo - Kit Addresses Low Input Critics",
+      "d": "2026-04-06",
+      "n": [
+        "Kit Pharo",
+        "Kit Addresses Low Input",
+        "Terminal Selection"
+      ]
+    },
+    {
+      "t": "271: Dylan Enger - Growing a Family Ranch",
+      "d": "2026-03-30",
+      "n": [
+        "Dylan Enger",
+        "Family Ranch"
+      ]
+    },
+    {
+      "t": "270: Tristen Miller - Building Businesses and a Farm",
+      "d": "2026-03-23",
+      "n": [
+        "Tristen Miller",
+        "Building Businesses",
+        "Ranching Returns",
+        "Paul Mitchell"
+      ]
+    },
+    {
+      "t": "269: PJ Budler - What Makes a Profitable Cow",
+      "d": "2026-03-16",
+      "n": [
+        "Profitable Cow",
+        "Yuval Noah"
+      ]
+    },
+    {
+      "t": "268: Dallas Dodson - Building a Profitable Ranch",
+      "d": "2026-03-09",
+      "n": [
+        "Dallas Dodson",
+        "Profitable Ranch"
+      ]
+    },
+    {
+      "t": "267: Tristan Swartz - Doing it Wrong Dairy",
+      "d": "2026-03-02",
+      "n": [
+        "Tristan Swartz",
+        "Wrong Dairy",
+        "Tristan Swarts",
+        "Common Sense Livestock Feeding"
+      ]
+    },
+    {
+      "t": "266: Joe Pokay and Hugh Aljoe - Cutting Inputs on 13,500 Acres",
+      "d": "2026-02-23",
+      "n": [
+        "Joe Pokay",
+        "Hugh Aljoe",
+        "Cutting Inputs",
+        "Noble Research Institute",
+        "Today Joe Pokay"
+      ]
+    },
+    {
+      "t": "265: Harry Cope - Missouri Grazing Farm",
+      "d": "2026-02-16",
+      "n": [
+        "Harry Cope",
+        "Missouri Grazing Farm",
+        "Win Friends",
+        "Paul Mitchell"
+      ]
+    },
+    {
+      "t": "264: Dallas Simmonds - From 40,000 Acres to 0",
+      "d": "2026-02-09",
+      "n": [
+        "Dallas Simmonds",
+        "Launching Pad"
+      ]
+    },
+    {
+      "t": "263: Dallas Mount - Succession, Debt, People, Investing",
+      "d": "2026-02-02",
+      "n": [
+        "Dallas Mount",
+        "Executive Link",
+        "Profit School",
+        "Matthew Grimes"
+      ]
+    },
+    {
+      "t": "262: Jesse Nelson - Regenerative Crop and Livestock in Idaho",
+      "d": "2026-01-26",
+      "n": [
+        "Jesse Nelson",
+        "Regenerative Crop",
+        "Better Way"
+      ]
+    },
+    {
+      "t": "261: Dr. Tom Roskos - Farmer and Veterinarian Discusses Animal Health",
+      "d": "2026-01-19",
+      "n": [
+        "Tom Roskos",
+        "Veterinarian Discusses Animal Health",
+        "Ranching Returns",
+        "Poor Dad",
+        "Paul Mitchell"
+      ]
+    },
+    {
+      "t": "260: Matthew Grimes - Scaling Low Input Sheep Production",
+      "d": "2026-01-12",
+      "n": [
+        "Matthew Grimes",
+        "Scaling Low Input Sheep",
+        "Highly Effective",
+        "Paul Mitchell"
+      ]
+    },
+    {
+      "t": "259: Jamie Hamilton - First Generation Full Time Farmer",
+      "d": "2026-01-05",
+      "n": [
+        "Jamie Hamilton",
+        "First Generation Full Time"
+      ]
+    }
+  ]
 }

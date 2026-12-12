@@ -30,12 +30,21 @@
     {
       "titre": "The Cloud Show Podcast #HS06 | Du DBA au Cloud Architect avec Eric DUQUESNOY",
       "date": "2026-10-07",
+      "noms": [
+        "Database Administrator",
+        "Cloud Architect",
+        "Cloud Ses",
+        "Silicon Chalet"
+      ],
       "audio": "https://anchor.fm/s/10ce010fc/podcast/play/127042149/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-7%2F433606986-44100-2-96577700992a.mp3",
       "duree": 7459
     },
     {
       "titre": "The Cloud Show Podcast #HS05 De Data Scientist à Expert en Cyber de l'IA avec Fabien CELLIER",
       "date": "2026-09-14",
+      "noms": [
+        "Chronos Consortium"
+      ],
       "audio": "https://anchor.fm/s/10ce010fc/podcast/play/125704876/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-14%2F431848357-44100-2-fbbf4b457b144.mp3",
       "duree": 3920
     },
@@ -59,5 +68,106 @@
     }
   ],
   "derniere_activite": "2026-10-07",
-  "frequence_jours": 20
+  "frequence_jours": 20,
+  "passages": [
+    {
+      "t": "The Cloud Show Podcast #HS06 | Du DBA au Cloud Architect avec Eric DUQUESNOY",
+      "d": "2026-10-07",
+      "n": [
+        "Cloud Architect",
+        "Database Administrator",
+        "Cloud Ses",
+        "Silicon Chalet"
+      ]
+    },
+    {
+      "t": "The Cloud Show Podcast #HS05 De Data Scientist à Expert en Cyber de l'IA avec Fabien CELLIER",
+      "d": "2026-09-14",
+      "n": [
+        "Data Scientist",
+        "Chronos Consortium"
+      ]
+    },
+    {
+      "t": "The Cloud Show Podcast #HS04 | De Data Engineer à Entrepreneur avec Anthony TINSON",
+      "d": "2026-07-30",
+      "n": [
+        "Data Engineer",
+        "Tech Lead Data Engineering",
+        "Schneider Electric",
+        "Retrouvez Anthony"
+      ]
+    },
+    {
+      "t": "The Cloud Show Podcast #S1E8 | Le Stockage",
+      "d": "2026-07-01",
+      "n": [
+        "Google Drive",
+        "Accompagné de Guillaume"
+      ]
+    },
+    {
+      "t": "The Cloud Show Podcast #HS03 | De Ing Sys à Cloud Sec Architect avec Matthieu Gaillard-Midol",
+      "d": "2026-06-02",
+      "n": [
+        "Ing Sys",
+        "Cloud Sec Architect",
+        "Matthieu Gaillard-Midol",
+        "Microsoft Certified Trainer"
+      ]
+    },
+    {
+      "t": "The Cloud Show Podcast #S1E7 | Les Machines Virtuelles",
+      "d": "2026-05-19",
+      "n": [
+        "Machines Virtuelles",
+        "Machine Virtuelle",
+        "Accompagné de Guillaume"
+      ]
+    },
+    {
+      "t": "The Cloud Show Podcast #HS02 | De Administrateur Sys à Architecte Cloud avec Christophe MARIE",
+      "d": "2026-04-28",
+      "n": [
+        "Administrateur Sys",
+        "Architecte Cloud",
+        "Architectes Cloud"
+      ]
+    },
+    {
+      "t": "The Cloud Show Podcast #S1E5 | Région et Zone de disponibilité : Pourquoi c’est important ?",
+      "d": "2026-03-09",
+      "n": [
+        "Zones de Disponibilité"
+      ]
+    },
+    {
+      "t": "The Cloud Show Podcast #HS01 | De Dev Full Stack à Architecte Cloud avec Guillaume Bonhommeau",
+      "d": "2026-03-04",
+      "n": [
+        "Dev Full Stack",
+        "Architecte Cloud",
+        "Guillaume Bonhommeau",
+        "Chalet Azure",
+        "Architectes Cloud"
+      ]
+    },
+    {
+      "t": "The Cloud Show Podcast #S1E4 | À quoi ressemble vraiment un Data Center Cloud ?",
+      "d": "2026-02-25",
+      "n": [
+        "Data Center Cloud",
+        "Amazon Web Services",
+        "Microsoft Azure",
+        "Google Cloud"
+      ]
+    },
+    {
+      "t": "The Cloud Show Podcast #S1E3 | Cloud Public, Privé ou Hybride ?",
+      "d": "2026-02-11",
+      "n": [
+        "Cloud Public"
+      ]
+    }
+  ]
 }

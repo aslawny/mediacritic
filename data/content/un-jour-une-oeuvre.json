@@ -31,18 +31,31 @@
     {
       "titre": "#12 Le commissaire est bon enfant",
       "date": "2022-05-23",
+      "noms": [
+        "Georges Courteline",
+        "Mme Floche"
+      ],
       "audio": "https://sphinx.acast.com/p/acast/s/colisee/e/628b83748109c10016aaf101/media.mp3",
       "duree": 1285
     },
     {
       "titre": "#11 Boule de Suif",
       "date": "2022-05-23",
+      "noms": [
+        "Boule de Suif",
+        "Guy de Maupassant"
+      ],
       "audio": "https://sphinx.acast.com/p/acast/s/colisee/e/628b83d6c1f41f001342cb52/media.mp3",
       "duree": 1796
     },
     {
       "titre": "#10 Le crapaud blanc",
       "date": "2022-05-23",
+      "noms": [
+        "Eugène Mouton",
+        "Amans Carcanague",
+        "Crapaud Blanc"
+      ],
       "audio": "https://sphinx.acast.com/p/acast/s/colisee/e/628b83164b3d6f0012a8d037/media.mp3",
       "duree": 1593
     },
@@ -55,10 +68,103 @@
     {
       "titre": "#8 Un cœur simple, Récit de vie",
       "date": "2021-06-02",
+      "noms": [
+        "Gustave Flaubert",
+        "Mme Aubain"
+      ],
       "audio": "https://sphinx.acast.com/colisee/-8unc-ursimple/media.mp3",
       "duree": 1996
     }
   ],
   "derniere_activite": "2022-05-23",
-  "frequence_jours": 0
+  "frequence_jours": 0,
+  "passages": [
+    {
+      "t": "#12 Le commissaire est bon enfant",
+      "d": "2022-05-23",
+      "n": [
+        "Georges Courteline",
+        "Mme Floche"
+      ]
+    },
+    {
+      "t": "#11 Boule de Suif",
+      "d": "2022-05-23",
+      "n": [
+        "Boule de Suif",
+        "Guy de Maupassant"
+      ]
+    },
+    {
+      "t": "#10 Le crapaud blanc",
+      "d": "2022-05-23",
+      "n": [
+        "Eugène Mouton",
+        "Amans Carcanague",
+        "Crapaud Blanc"
+      ]
+    },
+    {
+      "t": "#8 Un cœur simple, Récit de vie",
+      "d": "2021-06-02",
+      "n": [
+        "Gustave Flaubert",
+        "Mme Aubain"
+      ]
+    },
+    {
+      "t": "#7 Le Fantôme de Canterville, Comédie",
+      "d": "2021-06-02",
+      "n": [
+        "Fantôme de Canterville",
+        "Oscar Wilde",
+        "Sir Simon"
+      ]
+    },
+    {
+      "t": "#6 Pierre et Jean, Récit de vie",
+      "d": "2021-06-02",
+      "n": [
+        "Guy de Maupassant"
+      ]
+    },
+    {
+      "t": "#5 Pêcheur d’Islande, Évasion",
+      "d": "2021-06-02",
+      "n": [
+        "Gaud Mével",
+        "Yann Gaos",
+        "Pierre Loti"
+      ]
+    },
+    {
+      "t": "#4 Tartarin de Tarascon, Comédie",
+      "d": "2021-06-02",
+      "n": [
+        "Tartarin de Tarascon",
+        "Alphonse Daudet"
+      ]
+    },
+    {
+      "t": "#3 Ali baba et les 40 voleurs, Évasion",
+      "d": "2021-06-02",
+      "n": [
+        "Ali Baba"
+      ]
+    },
+    {
+      "t": "#2 Mais n’te promène donc pas toute nue, Comédie",
+      "d": "2021-06-02",
+      "n": [
+        "Georges Feydeau"
+      ]
+    },
+    {
+      "t": "#1 Paul et Virginie, Évasion",
+      "d": "2021-06-02",
+      "n": [
+        "Jacques-Henri Bernardin de Saint-Pierre"
+      ]
+    }
+  ]
 }

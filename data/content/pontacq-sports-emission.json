@@ -27,8 +27,15 @@
   "updatedAt": "2026-05-03",
   "episodes_recents": [
     {
+      "titre": "Pontacq Sports - « La photo dans le sport » - Lundi 30 novembre 2026",
+      "date": "2026-11-30"
+    },
+    {
       "titre": "Pontacq Sports - « Tennis de table » - Lundi 16 novembre 2026",
-      "date": "2026-11-16"
+      "date": "2026-11-16",
+      "noms": [
+        "Section Paloise Tennis de Table"
+      ]
     },
     {
       "titre": "Pontacq Sports - « La formation chez les jeunes » - Lundi 02 novembre 2026",
@@ -36,17 +43,57 @@
     },
     {
       "titre": "Pontacq Sports - « Le sport pendant et après la maladie - Octobre rose » - Lundi 19 octobre 2026",
-      "date": "2026-10-19"
+      "date": "2026-10-19",
+      "noms": [
+        "Association Miralutz"
+      ]
     },
     {
       "titre": "Pontacq Sports - Spéciale « Badminton » avec le Badminton Club Pontacquais - Lundi 05 octobre 2026",
-      "date": "2026-10-05"
-    },
-    {
-      "titre": "Pontacq Sports - Spéciale « Arbitrage » avec Florent Nabonne, arbitre - Lundi 21 septembre 2026",
-      "date": "2026-09-21"
+      "date": "2026-10-05",
+      "noms": [
+        "Président du Badminton Club Pontacquais"
+      ]
     }
   ],
-  "derniere_activite": "2026-11-16",
-  "frequence_jours": 14
+  "derniere_activite": "2026-11-30",
+  "frequence_jours": 14,
+  "passages": [
+    {
+      "t": "Pontacq Sports - « Tennis de table » - Lundi 16 novembre 2026",
+      "d": "2026-11-16",
+      "n": [
+        "Section Paloise Tennis de Table"
+      ]
+    },
+    {
+      "t": "Pontacq Sports - « Le sport pendant et après la maladie - Octobre rose » - Lundi 19 octobre 2026",
+      "d": "2026-10-19",
+      "n": [
+        "Association Miralutz"
+      ]
+    },
+    {
+      "t": "Pontacq Sports - Spéciale « Badminton » avec le Badminton Club Pontacquais - Lundi 05 octobre 2026",
+      "d": "2026-10-05",
+      "n": [
+        "Badminton Club Pontacquais",
+        "Président du Badminton Club Pontacquais"
+      ]
+    },
+    {
+      "t": "Pontacq Sports - Spéciale « Arbitrage » avec Florent Nabonne, arbitre - Lundi 21 septembre 2026",
+      "d": "2026-09-21",
+      "n": [
+        "Florent Nabonne"
+      ]
+    },
+    {
+      "t": "Pontacq Sports - Spéciale « Sports & Réseaux » avec Val Liénard, footballeur et créateur de contenu - Lundi 07",
+      "d": "2026-09-07",
+      "n": [
+        "Val Liénard"
+      ]
+    }
+  ]
 }

@@ -28,36 +28,580 @@
   "updatedAt": "2026-05-23",
   "episodes_recents": [
     {
+      "titre": "Head of Model Training: A Primer On Key Concepts In AI Research | Charlie O’Neill",
+      "date": "2026-12-07",
+      "noms": [
+        "Enterprise Ready",
+        "Google Antigravity"
+      ],
+      "audio": "https://anchor.fm/s/106346b90/podcast/play/130720302/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-5%2F438465168-44100-2-6935cb7264cb6.mp3",
+      "duree": 4205
+    },
+    {
+      "titre": "Ex-OpenAI Eng Lead: Building Sora, IG’s Algorithm, Career Growth & Promos",
+      "date": "2026-11-30",
+      "noms": [
+        "Thomas Dimson",
+        "Enterprise Ready",
+        "Early Instagram"
+      ],
+      "audio": "https://anchor.fm/s/106346b90/podcast/play/130279183/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-28%2F437862152-44100-2-4683f6b0fdfc1.mp3",
+      "duree": 8120
+    },
+    {
       "titre": "Alan Kay: Steve Jobs, Xerox PARC, Marijuana",
       "date": "2026-11-23",
+      "noms": [
+        "Steve Jobs",
+        "Alan Kay",
+        "Turing Award",
+        "Enterprise Ready",
+        "Xerox Parc",
+        "Steve Jobs Xerox Parc"
+      ],
       "audio": "https://anchor.fm/s/106346b90/podcast/play/129816407/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-20%2F437233796-44100-2-3d19d1a82f3cd8.mp3",
       "duree": 3939
     },
     {
       "titre": "How Two First-Timers Created the World’s Most Popular Processor | Steve Furber",
       "date": "2026-11-16",
+      "noms": [
+        "Steve Furber",
+        "Sophie Wilson",
+        "Enterprise Ready"
+      ],
       "audio": "https://anchor.fm/s/106346b90/podcast/play/129446274/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-14%2F436741870-44100-2-e65e8988c44738.mp3",
       "duree": 3338
     },
     {
       "titre": "Nobel Prize Winner: AI’s Impact On Drug Discovery And Biology | Venki Ramakrishnan",
       "date": "2026-11-09",
+      "noms": [
+        "Venki Ramakrishnan",
+        "Nobel Prize",
+        "Demis Hassabis' Isomorphic Labs",
+        "Enterprise Ready"
+      ],
       "audio": "https://anchor.fm/s/106346b90/podcast/play/128901561/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-6%2F436031837-44100-2-6aa368ddbd7c48.mp3",
       "duree": 2559
-    },
-    {
-      "titre": "Microsoft Distinguished Eng: Why And How To Port Your Entire Codebase to Rust | Stephen Toub",
-      "date": "2026-11-02",
-      "audio": "https://anchor.fm/s/106346b90/podcast/play/128473545/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-31%2F435486041-44100-2-cd5e35a126f4e.mp3",
-      "duree": 4916
-    },
-    {
-      "titre": "Brian Kernighan: Inside Bell Labs, The Best Programmer, Why C Won",
-      "date": "2026-10-26",
-      "audio": "https://anchor.fm/s/106346b90/podcast/play/128074590/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-25%2F434976545-44100-2-71112f8412489.mp3",
-      "duree": 5318
     }
   ],
-  "derniere_activite": "2026-11-23",
-  "frequence_jours": 7
+  "derniere_activite": "2026-12-07",
+  "frequence_jours": 7,
+  "passages": [
+    {
+      "t": "Head of Model Training: A Primer On Key Concepts In AI Research | Charlie O’Neill",
+      "d": "2026-12-07",
+      "n": [
+        "Model Training",
+        "Primer On Key Concepts",
+        "Google Antigravity"
+      ]
+    },
+    {
+      "t": "Ex-OpenAI Eng Lead: Building Sora, IG’s Algorithm, Career Growth & Promos",
+      "d": "2026-11-30",
+      "n": [
+        "Eng Lead",
+        "Building Sora",
+        "Career Growth",
+        "Thomas Dimson",
+        "Early Instagram"
+      ]
+    },
+    {
+      "t": "Alan Kay: Steve Jobs, Xerox PARC, Marijuana",
+      "d": "2026-11-23",
+      "n": [
+        "Alan Kay",
+        "Steve Jobs",
+        "Turing Award",
+        "Xerox Parc",
+        "Steve Jobs Xerox Parc"
+      ]
+    },
+    {
+      "t": "How Two First-Timers Created the World’s Most Popular Processor | Steve Furber",
+      "d": "2026-11-16",
+      "n": [
+        "Two First-Timers Created",
+        "World’s Most Popular Processor",
+        "Steve Furber",
+        "Sophie Wilson"
+      ]
+    },
+    {
+      "t": "Nobel Prize Winner: AI’s Impact On Drug Discovery And Biology | Venki Ramakrishnan",
+      "d": "2026-11-09",
+      "n": [
+        "Nobel Prize Winner",
+        "Impact On Drug Discovery",
+        "And Biology",
+        "Venki Ramakrishnan",
+        "Nobel Prize"
+      ]
+    },
+    {
+      "t": "Microsoft Distinguished Eng: Why And How To Port Your Entire Codebase to Rust | Stephen Toub",
+      "d": "2026-11-02",
+      "n": [
+        "Microsoft Distinguished Eng",
+        "And How To",
+        "Port Your Entire Codebase",
+        "Stephen Toub",
+        "Distinguished Engineer"
+      ]
+    },
+    {
+      "t": "Brian Kernighan: Inside Bell Labs, The Best Programmer, Why C Won",
+      "d": "2026-10-26",
+      "n": [
+        "Brian Kernighan",
+        "Inside Bell Labs",
+        "Bell Labs",
+        "Hello World",
+        "Grace Emlen"
+      ]
+    },
+    {
+      "t": "The Story Behind Creating DNS | Paul Mockapetris",
+      "d": "2026-10-19",
+      "n": [
+        "Story Behind Creating",
+        "Paul Mockapetris",
+        "Domain Name System"
+      ]
+    },
+    {
+      "t": "Scott Aaronson: The Mathocalypse, Will Intelligence Matter Anymore?",
+      "d": "2026-10-12",
+      "n": [
+        "Scott Aaronson",
+        "Will Intelligence Matter Anymore"
+      ]
+    },
+    {
+      "t": "Neetcode: Google vs Amazon, Programming Interviews, Quitting Big Tech",
+      "d": "2026-10-05",
+      "n": [
+        "Programming Interviews",
+        "Quitting Big Tech",
+        "Quitting Amazon",
+        "Testing Neetcode"
+      ]
+    },
+    {
+      "t": "Amazon VP: Questions On Corporate Politics But They Get Increasingly Darker | Ethan Evans",
+      "d": "2026-09-28",
+      "n": [
+        "Questions On Corporate Politics",
+        "But They Get Increasingly",
+        "Ethan Evans",
+        "Jeff Bezos"
+      ]
+    },
+    {
+      "t": "OpenAI & Meta Distinguished Eng (IC9): The Psychology Behind Tech Career Peaks | Philip Su",
+      "d": "2026-09-21",
+      "n": [
+        "Meta Distinguished Eng",
+        "Psychology Behind Tech",
+        "Career Peaks",
+        "Philip Su",
+        "Distinguished Engineer"
+      ]
+    },
+    {
+      "t": "Casey Muratori: Surprises In Computer History And Where Bad Code Comes From",
+      "d": "2026-09-14",
+      "n": [
+        "Casey Muratori",
+        "Surprises In Computer History",
+        "And Where Bad Code",
+        "Comes From"
+      ]
+    },
+    {
+      "t": "How Anthropic Builds And How Engineering Will Change Soon | Thariq Shihipar",
+      "d": "2026-09-07",
+      "n": [
+        "Anthropic Builds And",
+        "Engineering Will Change",
+        "Thariq Shihipar",
+        "Anthropic’s Claude Code"
+      ]
+    },
+    {
+      "t": "Creator of Scala: Comparing Languages And How AI Will Impact Them | Martin Odersky",
+      "d": "2026-08-31",
+      "n": [
+        "Comparing Languages And How",
+        "Will Impact Them",
+        "Martin Odersky"
+      ]
+    },
+    {
+      "t": "Sergey Levine: Current State of Humanoid Robotics, China & Future Predictions",
+      "d": "2026-08-24",
+      "n": [
+        "Sergey Levine",
+        "Current State",
+        "Humanoid Robotics",
+        "Future Predictions",
+        "Physical Intelligence"
+      ]
+    },
+    {
+      "t": "Creator of TypeScript: 10x Faster Typescript, Why AI Won't Replace SWEs | Anders Hejlsberg",
+      "d": "2026-08-17",
+      "n": [
+        "Faster Typescript",
+        "Won't Replace",
+        "Anders Hejlsberg"
+      ]
+    },
+    {
+      "t": "Creator of Lean: Handwritten Math Will Change Dramatically | Leonardo de Moura",
+      "d": "2026-08-10",
+      "n": [
+        "Handwritten Math Will Change",
+        "Leonardo de Moura"
+      ]
+    },
+    {
+      "t": "Creator of Lua: Scripting, Programming Languages, Predictions | Roberto Ierusalimschy",
+      "d": "2026-08-03",
+      "n": [
+        "Programming Languages",
+        "Roberto Ierusalimschy",
+        "Comparing Lua",
+        "Compiling Python"
+      ]
+    },
+    {
+      "t": "Turing Award Winner: Early AI, LLM Predictions, Causality | Judea Pearl",
+      "d": "2026-07-27",
+      "n": [
+        "Turing Award Winner",
+        "Judea Pearl",
+        "Turing Award"
+      ]
+    },
+    {
+      "t": "Creator of OCaml: Functional Programming, Formal Verification, Programming Languages | Xavier Leroy",
+      "d": "2026-07-20",
+      "n": [
+        "Functional Programming",
+        "Formal Verification",
+        "Programming Languages",
+        "Xavier Leroy",
+        "Famous Rob Pike"
+      ]
+    },
+    {
+      "t": "Turing Award Winner: TPU vs GPU vs CPU, Computer Architecture, RISC vs CISC | David Patterson",
+      "d": "2026-07-13",
+      "n": [
+        "Turing Award Winner",
+        "Computer Architecture",
+        "David Patterson",
+        "Turing Award",
+        "David Patterson's"
+      ]
+    },
+    {
+      "t": "Turing Award Winner: NSA, Public Key Cryptography, Crypto Wars | Martin Hellman",
+      "d": "2026-07-06",
+      "n": [
+        "Turing Award Winner",
+        "Public Key Cryptography",
+        "Crypto Wars",
+        "Martin Hellman",
+        "Turing Award"
+      ]
+    },
+    {
+      "t": "MIT Complexity Theorist: Why You Can Do Better Than “Optimal” On Leetcode & SAT | Ryan Williams",
+      "d": "2026-06-29",
+      "n": [
+        "Complexity Theorist",
+        "You Can Do",
+        "Better Than",
+        "Ryan Williams",
+        "Gödel Prize"
+      ]
+    },
+    {
+      "t": "OpenAI Eng & Dev Tools Founder: How Software Engineering Is Changing | Charlie Marsh",
+      "d": "2026-06-22",
+      "n": [
+        "Dev Tools Founder",
+        "Software Engineering Is",
+        "Charlie Marsh",
+        "Hacker News"
+      ]
+    },
+    {
+      "t": "Google DeepMind Pre-Training Lead: How To Land a Job at a Frontier Lab | Vlad Feinberg",
+      "d": "2026-06-15",
+      "n": [
+        "Pre-Training Lead",
+        "To Land",
+        "Frontier Lab",
+        "Vlad Feinberg",
+        "Jeff Dean"
+      ]
+    },
+    {
+      "t": "Co-Creator of Haskell: Functional Programming, Thinking in Types, Useless Languages | Simon Jones",
+      "d": "2026-06-08",
+      "n": [
+        "Functional Programming",
+        "Useless Languages",
+        "Simon Jones",
+        "Simon Peyton Jones"
+      ]
+    },
+    {
+      "t": "Turing Award Winner: P vs NP, Zero-Knowledge Proofs, Quantum Computation | Avi Wigderson",
+      "d": "2026-06-01",
+      "n": [
+        "Turing Award Winner",
+        "Zero-Knowledge Proofs",
+        "Quantum Computation",
+        "Avi Wigderson",
+        "Turing Award"
+      ]
+    },
+    {
+      "t": "Dropbox’s Former Most Senior Eng: Building Great Systems and Advice for the AI Era | James Cowling",
+      "d": "2026-05-25",
+      "n": [
+        "Dropbox’s Former Most Senior",
+        "Building Great Systems",
+        "James Cowling",
+        "Senior Staff"
+      ]
+    },
+    {
+      "t": "Creator of C++: Bell Labs, Negative Overhead Abstraction, Mistakes | Bjarne Stroustrup",
+      "d": "2026-05-18",
+      "n": [
+        "Bell Labs",
+        "Negative Overhead Abstraction",
+        "Bjarne Stroustrup"
+      ]
+    },
+    {
+      "t": "Harvard Professor: CS50, What Matters More Than CS, Lecturing Well | David J Malan",
+      "d": "2026-05-11",
+      "n": [
+        "Harvard Professor",
+        "Matters More Than",
+        "Lecturing Well",
+        "David Malan"
+      ]
+    },
+    {
+      "t": "PyTorch Eng Director: Promo Hacking, Industry Shifts, Regrets | John Myles White",
+      "d": "2026-05-04",
+      "n": [
+        "Eng Director",
+        "Promo Hacking",
+        "Industry Shifts",
+        "John Myles White",
+        "Meta Superintelligence Labs"
+      ]
+    },
+    {
+      "t": "Turing Award Winner: Data Abstraction, Dijkstra, Distributed Systems | Barbara Liskov",
+      "d": "2026-04-27",
+      "n": [
+        "Turing Award Winner",
+        "Data Abstraction",
+        "Distributed Systems",
+        "Barbara Liskov",
+        "Turing Award"
+      ]
+    },
+    {
+      "t": "Turing Award Winner: Postgres, Disagreeing with Google, Future Problems | Mike Stonebraker",
+      "d": "2026-04-20",
+      "n": [
+        "Turing Award Winner",
+        "Future Problems",
+        "Mike Stonebraker",
+        "Turing Award",
+        "Enterprise Benchmark"
+      ]
+    },
+    {
+      "t": "AWS Distinguished Eng: Learning From 3000 Incidents And How Engineering Is Changing | Marc Brooker",
+      "d": "2026-04-13",
+      "n": [
+        "Distinguished Eng",
+        "Learning From",
+        "Incidents And How Engineering",
+        "Marc Brooker"
+      ]
+    },
+    {
+      "t": "Ex-Head of Eng at Instagram: Career Regrets and Learnings | James Everingham",
+      "d": "2026-04-06",
+      "n": [
+        "Career Regrets",
+        "James Everingham",
+        "Joining Instagram",
+        "Leading Cryptocurrency"
+      ]
+    },
+    {
+      "t": "Retired Amazon VP: How Corporate Politics Work And How To Win | Ethan Evans",
+      "d": "2026-03-30",
+      "n": [
+        "Retired Amazon",
+        "Corporate Politics Work",
+        "And How To Win",
+        "Ethan Evans"
+      ]
+    },
+    {
+      "t": "The Co-Creator of Kubernetes On Convincing Google, Building It, and Scaling for LLMs",
+      "d": "2026-03-23",
+      "n": [
+        "Kubernetes On Convincing Google",
+        "Building It",
+        "Brendan Burns",
+        "Scaling Kubernetes"
+      ]
+    },
+    {
+      "t": "Meta Hiring Lead On Behind The Scenes of Senior+ Eng Hiring",
+      "d": "2026-03-16",
+      "n": [
+        "Meta Hiring Lead On",
+        "Behind The Scenes",
+        "Eng Hiring",
+        "Hello Interview's Website",
+        "Senior Manager"
+      ]
+    },
+    {
+      "t": "OpenAI Codex Tech Lead On How His Career Grew And How He Uses Codex | Michael Bolin",
+      "d": "2026-03-09",
+      "n": [
+        "Codex Tech Lead On",
+        "His Career Grew",
+        "And How He Uses",
+        "Michael Bolin",
+        "Overhauling Facebook's"
+      ]
+    },
+    {
+      "t": "Distinguished Eng On Stack Ranking, Competing with Bezos, Regrets | Bryan Cantrill",
+      "d": "2026-03-02",
+      "n": [
+        "Distinguished Eng On Stack",
+        "Bryan Cantrill",
+        "Sun Microsystems",
+        "Oxide Computer Company",
+        "Personal Website"
+      ]
+    },
+    {
+      "t": "Turing Award Winner On Thinking Clearly, Paxos vs Raft, Working With Dijkstra | Leslie Lamport",
+      "d": "2026-02-23",
+      "n": [
+        "Turing Award Winner On",
+        "Thinking Clearly",
+        "Working With Dijkstra",
+        "Leslie Lamport",
+        "Turing Award"
+      ]
+    },
+    {
+      "t": "Retired Netflix Engineering Director On Regrets, Video Engineering, Hiring Stories",
+      "d": "2026-02-16",
+      "n": [
+        "Retired Netflix Engineering Director",
+        "Video Engineering",
+        "Hiring Stories",
+        "David Ronca",
+        "Personal Website"
+      ]
+    },
+    {
+      "t": "Meta Distinguished Eng (IC9) On Influencing Engs, Failures, and Learnings",
+      "d": "2026-02-09",
+      "n": [
+        "Meta Distinguished Eng",
+        "Influencing Engs",
+        "Adam Ernst",
+        "Distinguished Engineer",
+        "Senior Staff"
+      ]
+    },
+    {
+      "t": "Instagram Principal Eng (IC8) On Building IG Stories, 1 Promo Per Half, Small Teams",
+      "d": "2026-02-02",
+      "n": [
+        "Instagram Principal Eng",
+        "Promo Per Half",
+        "Small Teams",
+        "Ryan Olson",
+        "Instagram Stories"
+      ]
+    },
+    {
+      "t": "Honest Big Tech Layoff Story After 25 Year Career",
+      "d": "2026-01-30",
+      "n": [
+        "Honest Big Tech Layoff",
+        "Story After",
+        "Year Career",
+        "Asian Dad Energy"
+      ]
+    },
+    {
+      "t": "Ex-Citadel Quant and AI Researcher On Breaking In, Tech vs Finance Careers",
+      "d": "2026-01-26",
+      "n": [
+        "Ex-Citadel Quant",
+        "Researcher On Breaking In",
+        "Finance Careers",
+        "Nimit Sohoni"
+      ]
+    },
+    {
+      "t": "Meta Senior Staff (IC7) Eng's Honest Demotion Story",
+      "d": "2026-01-23",
+      "n": [
+        "Meta Senior Staff",
+        "Eng's Honest Demotion Story",
+        "Senior Staff"
+      ]
+    },
+    {
+      "t": "Airbnb Staff Eng on How To Not Get Stuck at Senior and Untold Rules of Calibrations",
+      "d": "2026-01-19",
+      "n": [
+        "Airbnb Staff Eng",
+        "To Not Get",
+        "Untold Rules",
+        "Laurent Charignon",
+        "Joining Airbnb"
+      ]
+    },
+    {
+      "t": "New Grad to Principal Engineer (IC8) at Meta (Career Story)",
+      "d": "2026-01-12",
+      "n": [
+        "New Grad",
+        "Principal Engineer",
+        "Career Story",
+        "Adrien Friggeri",
+        "Personal Website"
+      ]
+    }
+  ]
 }

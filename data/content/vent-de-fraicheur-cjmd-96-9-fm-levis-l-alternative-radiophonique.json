@@ -27,6 +27,33 @@
   "updatedAt": "2026-05-03",
   "episodes_recents": [
     {
+      "titre": "Vent de Fraîcheur - Bertrand Godin | Conduite hivernale",
+      "date": "2026-12-08",
+      "noms": [
+        "Bertrand Godin"
+      ],
+      "audio": "https://sphinx.acast.com/p/open/s/632b3c7b93ae6c00138cf243/e/6b18973b19ad8002ab0b6265/media.mp3",
+      "duree": 1250
+    },
+    {
+      "titre": "Vent de Fraicheur - 6 décembre 2026",
+      "date": "2026-12-06",
+      "noms": [
+        "Vent de Fraîcheur"
+      ],
+      "audio": "https://sphinx.acast.com/p/open/s/632b3c7b93ae6c00138cf243/e/6b15a76974e9ebcc86974ecc/media.mp3",
+      "duree": 6535
+    },
+    {
+      "titre": "Vent de Fraicheur - 29 novembre 2026",
+      "date": "2026-11-29",
+      "noms": [
+        "Vent de Fraîcheur"
+      ],
+      "audio": "https://sphinx.acast.com/p/open/s/632b3c7b93ae6c00138cf243/e/6b0c6ce5c4211262153c9270/media.mp3",
+      "duree": 6310
+    },
+    {
       "titre": "Vent de Fraicheur - 22 novembre 2026",
       "date": "2026-11-22",
       "audio": "https://sphinx.acast.com/p/open/s/632b3c7b93ae6c00138cf243/e/6b03321598701522402c588a/media.mp3",
@@ -35,28 +62,364 @@
     {
       "titre": "Vent de Fraîcheur du 15 novembre 2026",
       "date": "2026-11-15",
+      "noms": [
+        "Vent de Fraîcheur"
+      ],
       "audio": "https://sphinx.acast.com/p/open/s/632b3c7b93ae6c00138cf243/e/6af9f7fe7d5cb93e7da2c093/media.mp3",
       "duree": 7197
-    },
-    {
-      "titre": "Vent de Fraicheur - 8 novembre 2026",
-      "date": "2026-11-08",
-      "audio": "https://sphinx.acast.com/p/open/s/632b3c7b93ae6c00138cf243/e/6af0bd6db68b03091eb6da68/media.mp3",
-      "duree": 6553
-    },
-    {
-      "titre": "Vent de Fraicheur - 1 novembre 2026",
-      "date": "2026-11-01",
-      "audio": "https://sphinx.acast.com/p/open/s/632b3c7b93ae6c00138cf243/e/6ae782eac89efe5866cd3fdd/media.mp3",
-      "duree": 6236
-    },
-    {
-      "titre": "Vent de Fraîcheur du 25 octobre 2026",
-      "date": "2026-10-25",
-      "audio": "https://sphinx.acast.com/p/open/s/632b3c7b93ae6c00138cf243/e/6ade3a7c296f30f8e3a706bf/media.mp3",
-      "duree": 7198
     }
   ],
-  "derniere_activite": "2026-11-22",
-  "frequence_jours": 7
+  "derniere_activite": "2026-12-08",
+  "frequence_jours": 7,
+  "passages": [
+    {
+      "t": "Vent de Fraîcheur - Bertrand Godin | Conduite hivernale",
+      "d": "2026-12-08",
+      "n": [
+        "Vent de Fraîcheur",
+        "Bertrand Godin"
+      ]
+    },
+    {
+      "t": "Vent de Fraicheur - 6 décembre 2026",
+      "d": "2026-12-06",
+      "n": [
+        "Vent de Fraîcheur"
+      ]
+    },
+    {
+      "t": "Vent de Fraicheur - 29 novembre 2026",
+      "d": "2026-11-29",
+      "n": [
+        "Vent de Fraîcheur"
+      ]
+    },
+    {
+      "t": "Vent de Fraîcheur du 15 novembre 2026",
+      "d": "2026-11-15",
+      "n": [
+        "Vent de Fraîcheur"
+      ]
+    },
+    {
+      "t": "Vent de Fraicheur - 8 novembre 2026",
+      "d": "2026-11-08",
+      "n": [
+        "Vent de Fraîcheur"
+      ]
+    },
+    {
+      "t": "Vent de Fraicheur - 1 novembre 2026",
+      "d": "2026-11-01",
+      "n": [
+        "Vent de Fraîcheur"
+      ]
+    },
+    {
+      "t": "Vent de Fraîcheur du 25 octobre 2026",
+      "d": "2026-10-25",
+      "n": [
+        "Vent de Fraîcheur"
+      ]
+    },
+    {
+      "t": "Vent de Fraîcheur du 18 octobre 2026",
+      "d": "2026-10-18",
+      "n": [
+        "Vent de Fraîcheur"
+      ]
+    },
+    {
+      "t": "Vent de Fraicheur - 11 octobre 2026",
+      "d": "2026-10-11",
+      "n": [
+        "Vent de Fraîcheur"
+      ]
+    },
+    {
+      "t": "Vent de Fraicheur - 4 octobre 2026",
+      "d": "2026-10-04",
+      "n": [
+        "Vent de Fraîcheur"
+      ]
+    },
+    {
+      "t": "Vent de Fraicheur - 27 septembre 2026",
+      "d": "2026-09-27",
+      "n": [
+        "Vent de Fraîcheur"
+      ]
+    },
+    {
+      "t": "Vent de Fraîcheur du 20 septembre 2026",
+      "d": "2026-09-20",
+      "n": [
+        "Vent de Fraîcheur"
+      ]
+    },
+    {
+      "t": "Vent de Fraîcheur du 13 septembre 2026",
+      "d": "2026-09-13",
+      "n": [
+        "Vent de Fraîcheur"
+      ]
+    },
+    {
+      "t": "Institut canadien de recherches scientifiques en médecines complémentaires et alternatives",
+      "d": "2026-06-23",
+      "n": [
+        "Michael de Tudor"
+      ]
+    },
+    {
+      "t": "l'Institut canadien de recherches scientifiques en médecines complémentaires et alternatives",
+      "d": "2026-06-23",
+      "n": [
+        "Animateur Inconnu Hébergé"
+      ]
+    },
+    {
+      "t": "La pyramide de mon destin",
+      "d": "2026-06-23",
+      "n": [
+        "Manon Poulin",
+        "Gabriel Poulin",
+        "Mickaël de Tudor"
+      ]
+    },
+    {
+      "t": "La pyramide de mon destin",
+      "d": "2026-06-23",
+      "n": [
+        "Manon Poulin",
+        "Gabriel Poulin",
+        "Mickaël de Tudor"
+      ]
+    },
+    {
+      "t": "Vendre en été : Utilisons les neurosciences pour s'aider !",
+      "d": "2026-06-23",
+      "n": [
+        "Manon Poulin",
+        "Stéphane Boutin"
+      ]
+    },
+    {
+      "t": "Vent de Fraîcheur du 21 juin 2026 (Pige de secours)",
+      "d": "2026-06-21",
+      "n": [
+        "Vent de Fraîcheur"
+      ]
+    },
+    {
+      "t": "Vent de Fraîcheur du 14 juin 2026 (Pige de secours)",
+      "d": "2026-06-14",
+      "n": [
+        "Vent de Fraîcheur"
+      ]
+    },
+    {
+      "t": "Vent de Fraicheur - 7 juin 2026",
+      "d": "2026-06-07",
+      "n": [
+        "Manon Hébergé"
+      ]
+    },
+    {
+      "t": "Vent de Fraicheur - 31 mai 2026",
+      "d": "2026-05-31",
+      "n": [
+        "Manon Hébergé"
+      ]
+    },
+    {
+      "t": "Vent de Fraicheur - 24 mai 2026",
+      "d": "2026-05-24",
+      "n": [
+        "Manon Hébergé"
+      ]
+    },
+    {
+      "t": "Vent de Fraicheur - 17 mai 2026",
+      "d": "2026-05-17",
+      "n": [
+        "Manon Hébergé"
+      ]
+    },
+    {
+      "t": "Vent de Fraicheur - 10 mai 2026",
+      "d": "2026-05-10",
+      "n": [
+        "Manon Hébergé"
+      ]
+    },
+    {
+      "t": "Vent de Fraicheur - 3 mai 2026",
+      "d": "2026-05-03",
+      "n": [
+        "Manon Hébergé"
+      ]
+    },
+    {
+      "t": "Vent de Fraicheur - 26 avril 2026",
+      "d": "2026-04-26",
+      "n": [
+        "Manon Hébergé"
+      ]
+    },
+    {
+      "t": "Vent de Fraicheur - 19 avril 2026",
+      "d": "2026-04-19",
+      "n": [
+        "Manon Hébergé"
+      ]
+    },
+    {
+      "t": "Vent de Fraicheur - 12 avril 2026",
+      "d": "2026-04-12",
+      "n": [
+        "Manon Hébergé"
+      ]
+    },
+    {
+      "t": "Ce que tu tolères te coûte trop cher",
+      "d": "2026-04-07",
+      "n": [
+        "Vent Fraîcheur"
+      ]
+    },
+    {
+      "t": "Le genre d'événement qui te fait sortir de chez toi",
+      "d": "2026-04-07",
+      "n": [
+        "Marie-Claude Cyr",
+        "Événements de Marie",
+        "Salon de Pâques",
+        "Salon Bien-être",
+        "Hôtel Universel"
+      ]
+    },
+    {
+      "t": "Quand la douleur devient une mission",
+      "d": "2026-04-07",
+      "n": [
+        "Josée Bernier",
+        "Centre Holistique Harmonie",
+        "Manoir Breakey",
+        "Spinal Flow",
+        "Josée Bernierhttp"
+      ]
+    },
+    {
+      "t": "Vent de Fraicheur - 29 mars 2026",
+      "d": "2026-03-29",
+      "n": [
+        "Manon Hébergé"
+      ]
+    },
+    {
+      "t": "Vent de Fraicheur - 15 mars 2026",
+      "d": "2026-03-15",
+      "n": [
+        "Manon Hébergé"
+      ]
+    },
+    {
+      "t": "Vent de Fraicheur - 8 mars 2026",
+      "d": "2026-03-08",
+      "n": [
+        "Manon Hébergé"
+      ]
+    },
+    {
+      "t": "Vent de Fraicheur - 1 mars 2026",
+      "d": "2026-03-01",
+      "n": [
+        "Manon Hébergé"
+      ]
+    },
+    {
+      "t": "Vent de Fraicheur - 22 février 2026",
+      "d": "2026-02-22",
+      "n": [
+        "Manon Hébergé"
+      ]
+    },
+    {
+      "t": "Parler de sexualité sans tabou",
+      "d": "2026-02-16",
+      "n": [
+        "Caroline Simon"
+      ]
+    },
+    {
+      "t": "Le Ramadan vu de l'intérieur",
+      "d": "2026-02-16",
+      "n": [
+        "Découvrez le Ramadan",
+        "Arwa Beji"
+      ]
+    },
+    {
+      "t": "Comprendre ne suffit plus",
+      "d": "2026-02-16",
+      "n": [
+        "Manon Poulin"
+      ]
+    },
+    {
+      "t": "Vendre en 2026, ce que vous devez savoir",
+      "d": "2026-02-16",
+      "n": [
+        "Stéphane Boutin"
+      ]
+    },
+    {
+      "t": "Vent de Fraicheur - 15 février 2026",
+      "d": "2026-02-15",
+      "n": [
+        "Manon Hébergé"
+      ]
+    },
+    {
+      "t": "Attendre ne règle pas ce qui se répète",
+      "d": "2026-02-08",
+      "n": [
+        "Manon Poulin",
+        "Culpabilité Féminine"
+      ]
+    },
+    {
+      "t": "Le courage de prendre sa place",
+      "d": "2026-02-08",
+      "n": [
+        "Jennifer Maltais"
+      ]
+    },
+    {
+      "t": "Réussir en jardinage",
+      "d": "2026-02-08",
+      "n": [
+        "Marielle Demers"
+      ]
+    },
+    {
+      "t": "Des lieux de rencontres humaines",
+      "d": "2026-02-08",
+      "n": [
+        "Marie-Claude Cyr",
+        "Vent de Fraîcheur",
+        "Salon Bien-être Santé Beauté",
+        "Événements de Marie",
+        "Salon de Pâques"
+      ]
+    },
+    {
+      "t": "Vent de Fraicheur - 8 février 2026",
+      "d": "2026-02-08",
+      "n": [
+        "Manon Hébergé"
+      ]
+    }
+  ]
 }

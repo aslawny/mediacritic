@@ -37,6 +37,11 @@
     {
       "titre": "Épisode 3: A la poursuite du soleil",
       "date": "2025-04-06",
+      "noms": [
+        "Pu Luong",
+        "Ninh Binh",
+        "Dang Khoa Tour"
+      ],
       "audio": "https://anchor.fm/s/fe1f72ec/podcast/play/100901197/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-3-6%2F397900692-44100-2-0045e9009d294.m4a",
       "duree": 1975
     },
@@ -49,10 +54,31 @@
     {
       "titre": "Épisode 1: Hanoï - impénétrable",
       "date": "2025-03-24",
+      "noms": [
+        "Départ de Bruxelles"
+      ],
       "audio": "https://anchor.fm/s/fe1f72ec/podcast/play/100302112/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-2-24%2F397140715-44100-2-cfa7c52347b04.m4a",
       "duree": 1722
     }
   ],
   "derniere_activite": "2025-04-15",
-  "frequence_jours": 6
+  "frequence_jours": 6,
+  "passages": [
+    {
+      "t": "Épisode 3: A la poursuite du soleil",
+      "d": "2025-04-06",
+      "n": [
+        "Pu Luong",
+        "Ninh Binh",
+        "Dang Khoa Tour"
+      ]
+    },
+    {
+      "t": "Épisode 1: Hanoï - impénétrable",
+      "d": "2025-03-24",
+      "n": [
+        "Départ de Bruxelles"
+      ]
+    }
+  ]
 }

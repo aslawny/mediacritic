@@ -29,36 +29,633 @@
   "updatedAt": "2026-06-15",
   "episodes_recents": [
     {
+      "titre": "113: The Enzymes / Trenchmouth + GEE TEE",
+      "date": "2026-12-08",
+      "noms": [
+        "Cookie Monster’s",
+        "Big Tears",
+        "Sick Thoughts",
+        "Punk This Week",
+        "Ruinous Media",
+        "Baby Tyler Band",
+        "Waylon Thornton",
+        "Tyler Nickell"
+      ],
+      "audio": "https://episodes.captivate.fm/episode/89b9f164-da7c-491e-ab99-8a6c2b427562.mp3",
+      "duree": 4541
+    },
+    {
+      "titre": "112: OBI Strip + Kitty Litter",
+      "date": "2026-12-01",
+      "noms": [
+        "Punk This Week",
+        "Papa Thread",
+        "Kitty Litter",
+        "Werewolf Jones",
+        "Owl Talons",
+        "Ruinous Media",
+        "Baby Tyler Band",
+        "Waylon Thornton"
+      ],
+      "audio": "https://episodes.captivate.fm/episode/249b6164-1d58-4961-936c-dc517f8befdb.mp3",
+      "duree": 4227
+    },
+    {
       "titre": "111: DeStructos + Constant Insult",
       "date": "2026-11-24",
+      "noms": [
+        "Ravin’ Red",
+        "Constant Insult",
+        "Night Terror",
+        "Woollen Kits",
+        "Punk This Week",
+        "Ruinous Media",
+        "Baby Tyler Band",
+        "Waylon Thornton"
+      ],
       "audio": "https://episodes.captivate.fm/episode/f45f9a67-00fb-49f6-aa29-0a60b3abf88e.mp3",
       "duree": 4420
     },
     {
       "titre": "110: Soup Activists + AG Plaste",
       "date": "2026-11-17",
+      "noms": [
+        "After Heather",
+        "Punk Night",
+        "Matt Johnson",
+        "Manchester Orchestra’s",
+        "Soup Activists",
+        "Science Man",
+        "Raw Heads",
+        "Billy Childish"
+      ],
       "audio": "https://episodes.captivate.fm/episode/9e4bd3a0-e50e-49d3-8e26-e387b1730aaf.mp3",
       "duree": 5028
     },
     {
       "titre": "109: Twisted Teens + United Stare",
       "date": "2026-11-10",
+      "noms": [
+        "Punk Night",
+        "Baby Tyler",
+        "Twisted Teens",
+        "United Stare",
+        "Straw Man Army",
+        "Jake King",
+        "Punk This Week",
+        "Ruinous Media"
+      ],
       "audio": "https://episodes.captivate.fm/episode/115501c4-fd9b-4967-98bc-7dd8ec75cf47.mp3",
       "duree": 5196
-    },
-    {
-      "titre": "108: SEDUCTIVE + Yuasa-Exide",
-      "date": "2026-11-03",
-      "audio": "https://episodes.captivate.fm/episode/83269fa6-a766-4715-9991-17f6f7bdf5ec.mp3",
-      "duree": 4931
-    },
-    {
-      "titre": "107: Billiam + Waifish",
-      "date": "2026-10-27",
-      "audio": "https://episodes.captivate.fm/episode/92c20bd7-41d1-4ec1-b100-19e37240afa7.mp3",
-      "duree": 5683
     }
   ],
-  "derniere_activite": "2026-11-24",
-  "frequence_jours": 6
+  "derniere_activite": "2026-12-08",
+  "frequence_jours": 7,
+  "passages": [
+    {
+      "t": "113: The Enzymes / Trenchmouth + GEE TEE",
+      "d": "2026-12-08",
+      "n": [
+        "Cookie Monster’s",
+        "Big Tears",
+        "Sick Thoughts",
+        "Waylon Thornton",
+        "Tyler Nickell"
+      ]
+    },
+    {
+      "t": "112: OBI Strip + Kitty Litter",
+      "d": "2026-12-01",
+      "n": [
+        "Kitty Litter",
+        "Papa Thread",
+        "Werewolf Jones",
+        "Owl Talons",
+        "Waylon Thornton"
+      ]
+    },
+    {
+      "t": "111: DeStructos + Constant Insult",
+      "d": "2026-11-24",
+      "n": [
+        "Constant Insult",
+        "Ravin’ Red",
+        "Night Terror",
+        "Woollen Kits",
+        "Waylon Thornton"
+      ]
+    },
+    {
+      "t": "110: Soup Activists + AG Plaste",
+      "d": "2026-11-17",
+      "n": [
+        "Soup Activists",
+        "After Heather",
+        "Punk Night",
+        "Matt Johnson",
+        "Manchester Orchestra’s"
+      ]
+    },
+    {
+      "t": "109: Twisted Teens + United Stare",
+      "d": "2026-11-10",
+      "n": [
+        "Twisted Teens",
+        "United Stare",
+        "Punk Night",
+        "Baby Tyler",
+        "Straw Man Army"
+      ]
+    },
+    {
+      "t": "108: SEDUCTIVE + Yuasa-Exide",
+      "d": "2026-11-03",
+      "n": [
+        "Kit Kat Count",
+        "Nuits Blanche",
+        "Cult Crime",
+        "Killing Blow",
+        "Show Me Mary"
+      ]
+    },
+    {
+      "t": "107: Billiam + Waifish",
+      "d": "2026-10-27",
+      "n": [
+        "New Orleans",
+        "Twisted Teens Hit",
+        "Big Time",
+        "Fuck School",
+        "Public Acid"
+      ]
+    },
+    {
+      "t": "106: Covenant Eye + Visual Learner",
+      "d": "2026-10-21",
+      "n": [
+        "Covenant Eye",
+        "Visual Learner",
+        "Thurston Moore",
+        "Six Flags Fright Fest",
+        "Olivia Rodrigo’s"
+      ]
+    },
+    {
+      "t": "105: Retail Simps + Tramhaus",
+      "d": "2026-10-13",
+      "n": [
+        "Retail Simps",
+        "Aaron Cometbus",
+        "Iron Lung",
+        "Bolt Ons",
+        "Waylon Thornton"
+      ]
+    },
+    {
+      "t": "104: Baby Tyler + Able Baker",
+      "d": "2026-10-06",
+      "n": [
+        "Baby Tyler",
+        "Able Baker",
+        "Bizza Shapes",
+        "Absolute Unit",
+        "Salmon Sisters"
+      ]
+    },
+    {
+      "t": "103: Gilla Band + CRV",
+      "d": "2026-09-29",
+      "n": [
+        "Gilla Band",
+        "Original Boston Baked Beans",
+        "Brain Tourniquet",
+        "Milk St",
+        "Nose Hair"
+      ]
+    },
+    {
+      "t": "102: Perennial + Eraser",
+      "d": "2026-09-22",
+      "n": [
+        "Riot Fest",
+        "Uranium Club",
+        "Cherry Cheeks",
+        "Citric Dummies",
+        "Fugitive Bubble"
+      ]
+    },
+    {
+      "t": "101: Lack + Unity",
+      "d": "2026-09-15",
+      "n": [
+        "Candy Corn Pumpkins Minesweeper",
+        "Bed Maker",
+        "Hung Kong",
+        "Cuarto Oscuro",
+        "Waylon Thornton"
+      ]
+    },
+    {
+      "t": "100: Tense + 1-800+MIKEY",
+      "d": "2026-09-08",
+      "n": [
+        "Spread Joy",
+        "Loose Lips",
+        "Dirty Secret",
+        "Snout Fever",
+        "Labor Day Sale"
+      ]
+    },
+    {
+      "t": "99: Ty Segall + Totalitär",
+      "d": "2026-09-01",
+      "n": [
+        "Ty Segall",
+        "Geriatric Punk Rocker",
+        "Kurralta Park",
+        "No Magic",
+        "Wine Lips"
+      ]
+    },
+    {
+      "t": "98: Plum + Guiding Light",
+      "d": "2026-08-25",
+      "n": [
+        "Guiding Light",
+        "Alan Schilke’s",
+        "Cedar Point",
+        "Sweeping Promises",
+        "Black Marble"
+      ]
+    },
+    {
+      "t": "97: Sweeping Promises + xray xeroxx",
+      "d": "2026-08-19",
+      "n": [
+        "Sweeping Promises",
+        "Jolly Rancher",
+        "American Football",
+        "Terror Management Band",
+        "Evil Island"
+      ]
+    },
+    {
+      "t": "96: Useless Eaters + Kariah",
+      "d": "2026-08-11",
+      "n": [
+        "Useless Eaters",
+        "Green River",
+        "Mopar Stars",
+        "Sistema de Entretenimiento",
+        "Mallory Hawk"
+      ]
+    },
+    {
+      "t": "see/saw jukebox 13: Sweeping Promises",
+      "d": "2026-08-04",
+      "n": [
+        "Sweeping Promises",
+        "Nina Corcoran",
+        "Evan Minsker",
+        "You Say",
+        "Lira Mondal"
+      ]
+    },
+    {
+      "t": "95: Dog Date + Mesh",
+      "d": "2026-07-28",
+      "n": [
+        "Dog Date",
+        "Featuring Dog Date",
+        "Vida Ruim",
+        "Cel Ray",
+        "Falcon Crust"
+      ]
+    },
+    {
+      "t": "94: Cry Cyclops + Cold Comfort",
+      "d": "2026-07-21",
+      "n": [
+        "Cry Cyclops",
+        "Cold Comfort",
+        "Face Off",
+        "Super Cola",
+        "Twisted Teens"
+      ]
+    },
+    {
+      "t": "93: Twisted Teens + The Carp",
+      "d": "2026-07-14",
+      "n": [
+        "Twisted Teens",
+        "Vital Stress",
+        "Matt Mitchell’s Twisted Teens",
+        "Paste Magazine",
+        "Florida Water Blues"
+      ]
+    },
+    {
+      "t": "92: Overlooked Favorites + The Ritornello Form + Hot Load",
+      "d": "2026-07-08",
+      "n": [
+        "Overlooked Favorites",
+        "Ritornello Form",
+        "Hot Load",
+        "Independence Day",
+        "Grey Matter"
+      ]
+    },
+    {
+      "t": "91: Fiddlehead + Alien Nosejob",
+      "d": "2026-06-30",
+      "n": [
+        "Alien Nosejob",
+        "David Anthony’s",
+        "Consensus Madness",
+        "Old Yeller",
+        "Girl Trouble"
+      ]
+    },
+    {
+      "t": "90: Roberta Lips + Non Plus Temps",
+      "d": "2026-06-23",
+      "n": [
+        "Roberta Lips",
+        "Non Plus Temps",
+        "As Midwestern",
+        "Sky Bar",
+        "Sky Bar Challenge"
+      ]
+    },
+    {
+      "t": "89: Buckets + Cherry Cheeks",
+      "d": "2026-06-16",
+      "n": [
+        "Cherry Cheeks",
+        "Doom Oreos",
+        "Miles Davis",
+        "Victor Von Doom",
+        "Reveal Yourself"
+      ]
+    },
+    {
+      "t": "88: Gimic + Edging",
+      "d": "2026-06-09",
+      "n": [
+        "Cracker Jacks",
+        "New England-exclusive",
+        "Pleasure Cube",
+        "Waylon Thornton",
+        "Tyler Nickell"
+      ]
+    },
+    {
+      "t": "87: Eddy Current Suppression Ring + Hillsboro",
+      "d": "2026-06-02",
+      "n": [
+        "Eddy Current Suppression Ring",
+        "Concrete Lawn",
+        "Waylon Thornton",
+        "Tyler Nickell",
+        "Find Punk This Week"
+      ]
+    },
+    {
+      "t": "86: Marbled Eye + FILM",
+      "d": "2026-05-26",
+      "n": [
+        "Marbled Eye",
+        "Jacket Burner",
+        "Piper Maru",
+        "Waylon Thornton",
+        "Tyler Nickell"
+      ]
+    },
+    {
+      "t": "85: PINKLIDS + Prisonnier du Temps",
+      "d": "2026-05-19",
+      "n": [
+        "Prisonnier du Temps",
+        "Robber Robber",
+        "Prisonnier Du Temps",
+        "Edna Mode",
+        "God Entered My Body"
+      ]
+    },
+    {
+      "t": "84: Cola + T-Models",
+      "d": "2026-05-12",
+      "n": [
+        "Reno’s Rotary Club",
+        "Fiona Slide",
+        "Automatic Lovers",
+        "King Automatic",
+        "Waylon Thornton"
+      ]
+    },
+    {
+      "t": "83: No Peeling + Heathen Axe",
+      "d": "2026-05-06",
+      "n": [
+        "No Peeling",
+        "Heathen Axe",
+        "Max Rebo",
+        "George Lucas",
+        "John Dwyer’s"
+      ]
+    },
+    {
+      "t": "82: Assembly + Subtle Turnhips",
+      "d": "2026-04-28",
+      "n": [
+        "Subtle Turnhips",
+        "Vampire Crawlers",
+        "Animal Crossing",
+        "Fül Coverage",
+        "Waylon Thornton"
+      ]
+    },
+    {
+      "t": "81: Media Puzzle + Choncy",
+      "d": "2026-04-21",
+      "n": [
+        "Media Puzzle",
+        "Reek Minds",
+        "American Football",
+        "Prince Daddy",
+        "Winston Hightower"
+      ]
+    },
+    {
+      "t": "80: Clubhouse + Tórax y las Extremidades",
+      "d": "2026-04-14",
+      "n": [
+        "No Terry Cashman",
+        "Detroit Tigers",
+        "Touché Amoré",
+        "Las Extremidades",
+        "Basic Income"
+      ]
+    },
+    {
+      "t": "79: Brainwash Victims + Pretty Baby",
+      "d": "2026-04-07",
+      "n": [
+        "Brainwash Victims",
+        "Pretty Baby",
+        "Pepper-flavored Peep",
+        "Reese’s Easter",
+        "Charlotte Hornets"
+      ]
+    },
+    {
+      "t": "78: Hedge + Censer + Stuck",
+      "d": "2026-03-31",
+      "n": [
+        "Mother Nature",
+        "Waylon Thornton",
+        "Tyler Nickell",
+        "Find Nina Corcoran"
+      ]
+    },
+    {
+      "t": "77: Suitor + Hedge Burners",
+      "d": "2026-03-24",
+      "n": [
+        "Hedge Burners",
+        "Pop Tarts",
+        "Caries Company",
+        "Amor Muerte y Leonora",
+        "Trance Bill"
+      ]
+    },
+    {
+      "t": "see/saw radio 70: the sleaze",
+      "d": "2026-03-23",
+      "n": [
+        "Evan Minsker's"
+      ]
+    },
+    {
+      "t": "76: 2m8o + Top Shortage",
+      "d": "2026-03-17",
+      "n": [
+        "Top Shortage",
+        "Gooey Cookie",
+        "Chris Fleming",
+        "Ismatic Guru",
+        "Waylon Thornton"
+      ]
+    },
+    {
+      "t": "75: Fugazi + Pura Manía",
+      "d": "2026-03-10",
+      "n": [
+        "Steve Albini",
+        "Yankee Bastard",
+        "Reek Minds",
+        "West Virginia",
+        "Odd Hours"
+      ]
+    },
+    {
+      "t": "74: Landowner + Station Model Violence",
+      "d": "2026-03-03",
+      "n": [
+        "Station Model Violence",
+        "King Slender",
+        "Die Knöpf",
+        "Waylon Thornton",
+        "Tyler Nickell"
+      ]
+    },
+    {
+      "t": "73: Institute + hotbrothers",
+      "d": "2026-02-24",
+      "n": [
+        "End Press",
+        "Ritual Cross’ David Anthony",
+        "Personal Style",
+        "Mod Lang",
+        "Twisted Teens’ Blame"
+      ]
+    },
+    {
+      "t": "72: Twisted Teens + Jacques Grêle",
+      "d": "2026-02-17",
+      "n": [
+        "Twisted Teens",
+        "Jacques Grêle",
+        "Fausses Fuites",
+        "Angel Girl",
+        "Ozzie Hair"
+      ]
+    },
+    {
+      "t": "71: Ritual Cross + Zero Sum (with David Anthony)",
+      "d": "2026-02-10",
+      "n": [
+        "Ritual Cross",
+        "Zero Sum",
+        "David Anthony",
+        "Super Bowl",
+        "Muppet Show"
+      ]
+    },
+    {
+      "t": "70: indirekt grell + En Kernaghan band",
+      "d": "2026-02-03",
+      "n": [
+        "En Kernaghan",
+        "After Evan",
+        "Tom Morello’s First Avenue",
+        "Bruce Springsteen",
+        "En Kernaghan Band"
+      ]
+    },
+    {
+      "t": "69: PLANT + Smetti Subito",
+      "d": "2026-01-27",
+      "n": [
+        "Smetti Subito",
+        "Puck This Week",
+        "Grunge Frasier",
+        "Kelsey Grammer",
+        "Twilight Imperium"
+      ]
+    },
+    {
+      "t": "68: GYLT + DBR",
+      "d": "2026-01-20",
+      "n": [
+        "Joe Plummer",
+        "Tour Stories",
+        "Poor Girl",
+        "Fuckin’ Warheads",
+        "Waylon Thornton"
+      ]
+    },
+    {
+      "t": "67: Winged Wheel + Bungee Jumpers",
+      "d": "2026-01-13",
+      "n": [
+        "Winged Wheel",
+        "Bungee Jumpers",
+        "Six Going",
+        "Ritual Disorder",
+        "Waylon Thornton"
+      ]
+    },
+    {
+      "t": "66: Slut Intent + Fog Lamp",
+      "d": "2026-01-06",
+      "n": [
+        "Slut Intent",
+        "Fog Lamp",
+        "Happy New Year",
+        "Taco Bell-related",
+        "National Photo Committee"
+      ]
+    }
+  ]
 }

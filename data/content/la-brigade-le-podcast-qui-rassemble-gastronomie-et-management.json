@@ -30,12 +30,19 @@
     {
       "titre": "EPISODE 5 - Killian Guillotin : gérer l’échec d'un collègue sans plomber toute la brigade",
       "date": "2025-03-25",
+      "noms": [
+        "Killian Guillotin"
+      ],
       "audio": "https://audio.ausha.co/QQ9Vrfg5AWar.mp3?t=1742890354",
       "duree": 2673
     },
     {
       "titre": "EPISODE 4 - Les confidences croustillantes d'un ancien Executive Pastry chef sur le dessous des cuisines des é",
       "date": "2024-11-04",
+      "noms": [
+        "Jérôme Béraudo",
+        "Executive Pastry Chef"
+      ],
       "audio": "https://audio.ausha.co/RdjNpiLP79AK.mp3?t=1730730713",
       "duree": 2914
     },
@@ -48,16 +55,75 @@
     {
       "titre": "EPISODE 3 - LA BRIGADE : Jean \"le chien fou, le chien jaune!\"",
       "date": "2024-06-20",
+      "noms": [
+        "Chien Fou",
+        "Chien Jaune"
+      ],
       "audio": "https://audio.ausha.co/XLwxWT4nYWxL.mp3?t=1718881049",
       "duree": 1852
     },
     {
       "titre": "EPISODE 2 - LA BRIGADE - Au petit jardin, pas de problème de recrutement !",
       "date": "2024-06-20",
+      "noms": [
+        "Clément Gueudré",
+        "Petit Jardin",
+        "Benjamin Egret"
+      ],
       "audio": "https://audio.ausha.co/jzL6OU4XvqZR.mp3?t=1718881004",
       "duree": 2027
     }
   ],
   "derniere_activite": "2025-03-25",
-  "frequence_jours": 0
+  "frequence_jours": 0,
+  "passages": [
+    {
+      "t": "EPISODE 5 - Killian Guillotin : gérer l’échec d'un collègue sans plomber toute la brigade",
+      "d": "2025-03-25",
+      "n": [
+        "Killian Guillotin"
+      ]
+    },
+    {
+      "t": "EPISODE 4 - Les confidences croustillantes d'un ancien Executive Pastry chef sur le dessous des cuisines des é",
+      "d": "2024-11-04",
+      "n": [
+        "Executive Pastry",
+        "Jérôme Béraudo",
+        "Executive Pastry Chef"
+      ]
+    },
+    {
+      "t": "Bande Annonce : La Brigade",
+      "d": "2024-06-21",
+      "n": [
+        "Bande Annonce"
+      ]
+    },
+    {
+      "t": "EPISODE 3 - LA BRIGADE : Jean \"le chien fou, le chien jaune!\"",
+      "d": "2024-06-20",
+      "n": [
+        "Chien Fou",
+        "Chien Jaune"
+      ]
+    },
+    {
+      "t": "EPISODE 2 - LA BRIGADE - Au petit jardin, pas de problème de recrutement !",
+      "d": "2024-06-20",
+      "n": [
+        "Clément Gueudré",
+        "Petit Jardin",
+        "Benjamin Egret"
+      ]
+    },
+    {
+      "t": "EPISODE 1 - LA BRIGADE - Traiteur Grand, le maillon fort de la chaîne",
+      "d": "2024-06-20",
+      "n": [
+        "Traiteur Grand",
+        "Groupe Traiteur Grand"
+      ]
+    }
+  ]
 }

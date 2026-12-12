@@ -77,25 +77,23 @@
   "derniere_activite": "2026-11-25",
   "frequence_jours": 7,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-11",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mostrecent",
+    "releve": "2026-12-12",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "patchooka",
+        "titre": "De rien… mais si ! Merci",
+        "texte": "En voilà un podcast agréable qui permet d’appréhender des sujets variés de la finance, de la réussite et du business sans prétention ni condescendance. C’est agréable à écouter et on apprends en écoutant ! Donc merciiii !"
+      },
+      {
+        "note": 5,
+        "auteur": "nanoudu350535",
+        "titre": "Plein de supers conseils invest’",
+        "texte": "J’aime beaucoup le côté très cash des interviews et je repars toujours avec de bons conseils pratiques à mettre en place. En tout cas, ça ouvre clairement les chakras de l’investissement 🤩"
+      }
     ]
   },
   "passages": [

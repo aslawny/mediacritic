@@ -31,6 +31,11 @@
     {
       "titre": "Le jour où la façade du Grand Théâtre de Nîmes s’est retrouvée sur une aire d’autoroute",
       "date": "2026-04-02",
+      "noms": [
+        "L’aire de Caissargues",
+        "Grand Théâtre de Nîmes",
+        "Antoine Meunier"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/cf821ab2-88ce-429c-8c5f-cec4b4f0478e.mp3?_=1775137648",
       "duree": 284
     },
@@ -43,22 +48,76 @@
     {
       "titre": "L’affaire du collier de la reine",
       "date": "2025-04-23",
+      "noms": [
+        "Baron de Breteuil",
+        "Maison du Roi"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/ee25f51e-906e-4c9d-ad74-077b866f3209.mp3?_=1745413469",
       "duree": 267
     },
     {
       "titre": "Le tournage de La Guerre des boutons",
       "date": "2023-09-06",
+      "noms": [
+        "Entre Chartres",
+        "Yves Robert"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/571ffffe-3511-402e-8034-7b89e49951a7.mp3?_=1693993045",
       "duree": 284
     },
     {
       "titre": "Le jour où Châteaudun a résisté à l’ennemi",
       "date": "2023-05-03",
+      "noms": [
+        "L’histoire de Châteaudun"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/ed39c21f-ae09-4703-b25a-ec4887cd5bf5.mp3?_=1683120780",
       "duree": 170
     }
   ],
   "derniere_activite": "2026-04-02",
-  "frequence_jours": 125
+  "frequence_jours": 125,
+  "passages": [
+    {
+      "t": "Le jour où la façade du Grand Théâtre de Nîmes s’est retrouvée sur une aire d’autoroute",
+      "d": "2026-04-02",
+      "n": [
+        "Grand Théâtre de Nîmes",
+        "L’aire de Caissargues",
+        "Antoine Meunier"
+      ]
+    },
+    {
+      "t": "L’affaire du collier de la reine",
+      "d": "2025-04-23",
+      "n": [
+        "Baron de Breteuil",
+        "Maison du Roi"
+      ]
+    },
+    {
+      "t": "Le tournage de La Guerre des boutons",
+      "d": "2023-09-06",
+      "n": [
+        "Entre Chartres",
+        "Yves Robert"
+      ]
+    },
+    {
+      "t": "Le jour où Châteaudun a résisté à l’ennemi",
+      "d": "2023-05-03",
+      "n": [
+        "L’histoire de Châteaudun"
+      ]
+    },
+    {
+      "t": "Bonneval, Henri IV... et les femmes",
+      "d": "2023-05-03",
+      "n": [
+        "En Eure-et-Loir",
+        "Marguerite de Valois",
+        "Reine Margot"
+      ]
+    }
+  ]
 }

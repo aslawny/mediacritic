@@ -29,36 +29,572 @@
   "updatedAt": "2026-06-30",
   "episodes_recents": [
     {
+      "titre": "From numbers to actions: using restaurant data on the floor",
+      "date": "2026-12-04",
+      "noms": [
+        "Gabriella Gomes Branco",
+        "Bart Claus",
+        "Follow The Future",
+        "After The Table"
+      ],
+      "audio": "https://anchor.fm/s/10480bf24/podcast/play/130665776/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-4%2F438389251-44100-2-ace9234b3986d.mp3",
+      "duree": 2350
+    },
+    {
+      "titre": "The emotional cost of working in hospitality | Roundtable",
+      "date": "2026-11-30",
+      "noms": [
+        "Keith Dickey",
+        "Mental Wellness",
+        "Joost de Graaf",
+        "Cindy Kasanmoeseni",
+        "Corendon Hotels",
+        "Bertrand Audrin",
+        "Hospitality Business School",
+        "Kevin Fleming"
+      ],
+      "audio": "https://anchor.fm/s/10480bf24/podcast/play/130351829/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-30%2F437975638-44100-2-b45ef6c10d3e88.mp3",
+      "duree": 3005
+    },
+    {
       "titre": "Can franchising be done differently? The case for a fixed fee",
       "date": "2026-11-18",
+      "noms": [
+        "Gabriella Gomes Branco",
+        "Rick Bekkema",
+        "Follow The Future"
+      ],
       "audio": "https://anchor.fm/s/10480bf24/podcast/play/129685023/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-18%2F437054077-44100-2-06a8854717d58.mp3",
       "duree": 2904
     },
     {
       "titre": "The Hotel Room as a Container for Recovery | Q Hospitality, Nuance & YouMind",
       "date": "2026-10-28",
+      "noms": [
+        "Arjan Eikelenboom",
+        "Sarah Walker",
+        "Nuance Interior Design",
+        "Wouter Dekker",
+        "Hospitality Group",
+        "Keith Dickey",
+        "Mental Wellness",
+        "Sustainable Stay"
+      ],
       "audio": "https://anchor.fm/s/10480bf24/podcast/play/128307269/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-28%2F435272806-44100-2-415b530f28708.mp3",
       "duree": 2841
     },
     {
       "titre": "Biologically combative: when hotel design works against the guest",
       "date": "2026-10-13",
+      "noms": [
+        "Mental Wellness",
+        "Sustainable Stay",
+        "Arjan Eikelenboom",
+        "Rod Eggleston",
+        "Delta Air Lines",
+        "Henri Munyengango",
+        "Keith Dickey",
+        "Follow The Future"
+      ],
       "audio": "https://anchor.fm/s/10480bf24/podcast/play/127417782/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-13%2F434092858-44100-2-5972ababaaf83.mp3",
       "duree": 3191
-    },
-    {
-      "titre": "How a hybrid lease creates hotel value: the Tivoli Oriente case",
-      "date": "2026-09-24",
-      "audio": "https://anchor.fm/s/10480bf24/podcast/play/126210511/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-23%2F432534881-44100-2-d1837c918588a.mp3",
-      "duree": 1787
-    },
-    {
-      "titre": "Sleep as a KPI: what hotels get wrong about guest recovery",
-      "date": "2026-08-20",
-      "audio": "https://anchor.fm/s/10480bf24/podcast/play/124481199/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-7-20%2F430194768-44100-2-556a72192cc6e.mp3",
-      "duree": 3498
     }
   ],
-  "derniere_activite": "2026-11-18",
-  "frequence_jours": 15
+  "derniere_activite": "2026-12-04",
+  "frequence_jours": 15,
+  "passages": [
+    {
+      "t": "From numbers to actions: using restaurant data on the floor",
+      "d": "2026-12-04",
+      "n": [
+        "Gabriella Gomes Branco",
+        "Bart Claus",
+        "After The Table"
+      ]
+    },
+    {
+      "t": "The emotional cost of working in hospitality | Roundtable",
+      "d": "2026-11-30",
+      "n": [
+        "Keith Dickey",
+        "Mental Wellness",
+        "Joost de Graaf",
+        "Cindy Kasanmoeseni",
+        "Corendon Hotels"
+      ]
+    },
+    {
+      "t": "Can franchising be done differently? The case for a fixed fee",
+      "d": "2026-11-18",
+      "n": [
+        "Gabriella Gomes Branco",
+        "Rick Bekkema"
+      ]
+    },
+    {
+      "t": "The Hotel Room as a Container for Recovery | Q Hospitality, Nuance & YouMind",
+      "d": "2026-10-28",
+      "n": [
+        "Hotel Room",
+        "Arjan Eikelenboom",
+        "Sarah Walker",
+        "Nuance Interior Design",
+        "Wouter Dekker"
+      ]
+    },
+    {
+      "t": "Biologically combative: when hotel design works against the guest",
+      "d": "2026-10-13",
+      "n": [
+        "Mental Wellness",
+        "Sustainable Stay",
+        "Arjan Eikelenboom",
+        "Rod Eggleston",
+        "Delta Air Lines"
+      ]
+    },
+    {
+      "t": "How a hybrid lease creates hotel value: the Tivoli Oriente case",
+      "d": "2026-09-24",
+      "n": [
+        "Tivoli Oriente",
+        "Adrian Flück",
+        "Invesco Real Estate",
+        "Minor Hotels",
+        "Inside Hotel Asset Management"
+      ]
+    },
+    {
+      "t": "Sleep as a KPI: what hotels get wrong about guest recovery",
+      "d": "2026-08-20",
+      "n": [
+        "Mental Wellness",
+        "Sustainable Stay",
+        "Arjan Eikelenboom",
+        "Leisure Alchemy",
+        "Javier Suarez"
+      ]
+    },
+    {
+      "t": "Responding to adversity: resilience, leadership, and purpose",
+      "d": "2026-08-19",
+      "n": [
+        "Mohamed Massaquoi",
+        "Unscripted Hospitality"
+      ]
+    },
+    {
+      "t": "From 1.7 to 4 million EBITDA | Capital Hospitality Europe",
+      "d": "2026-07-21",
+      "n": [
+        "Capital Hospitality Europe",
+        "Pierre-Louis Bellanger",
+        "Maxime des Monstiers",
+        "Luc Boschmans",
+        "Baie des Anges"
+      ]
+    },
+    {
+      "t": "Maximising hotel value over the holding period",
+      "d": "2026-07-20",
+      "n": [
+        "Rastko Djordjevic",
+        "Managing Director",
+        "Asset Management",
+        "Luc Boschmans",
+        "Inside Hotel Asset Management"
+      ]
+    },
+    {
+      "t": "Reposition with the exit in mind",
+      "d": "2026-07-16",
+      "n": [
+        "Luc Boschmans",
+        "Emmanuel Dissez",
+        "Schroders Hotels",
+        "Dario Filippone",
+        "Schroders Capital"
+      ]
+    },
+    {
+      "t": "Pricing strategy, revenue teams, and where AI actually helps",
+      "d": "2026-06-29",
+      "n": [
+        "Roz Hunter",
+        "Charles Pinard",
+        "Revenue Playbook"
+      ]
+    },
+    {
+      "t": "Reposition before rebrand: a Brussels hotel asset case",
+      "d": "2026-06-28",
+      "n": [
+        "Luc Boschmans",
+        "Sophie Richard",
+        "Brussels Midi",
+        "Inside Hotel Asset Management"
+      ]
+    },
+    {
+      "t": "Sustainability in hotel operations: what works and what fails",
+      "d": "2026-06-24",
+      "n": [
+        "Cesar Wurm",
+        "Gavin Fraser",
+        "Remco Groenhuijzen",
+        "Chrys Filimegkas",
+        "Eric Van Lambalgen"
+      ]
+    },
+    {
+      "t": "Occupancy first, ADR second: revenue management for independents",
+      "d": "2026-06-22",
+      "n": [
+        "Tim Boersma",
+        "Rogier Ensel",
+        "Revenue Playbook"
+      ]
+    },
+    {
+      "t": "Independents hotels vs chains in 2026: who wins?",
+      "d": "2026-06-16",
+      "n": [
+        "Balve Bains",
+        "Panagiotis Kalogeridis"
+      ]
+    },
+    {
+      "t": "Closing the AI gap in hospitality's talent pipeline",
+      "d": "2026-06-12",
+      "n": [
+        "Brian Hicks",
+        "Michael Goldrich",
+        "Mike Gamble",
+        "Next Gen Hospitality"
+      ]
+    },
+    {
+      "t": "Mental wellness in hospitality: the nervous system layer",
+      "d": "2026-06-11",
+      "n": [
+        "Arjan Eikelenboom",
+        "Keith Dickey",
+        "Simone Puorto",
+        "Javier Suarez",
+        "Sustainable Stay"
+      ]
+    },
+    {
+      "t": "Inside the Netherlands' first AI restaurant",
+      "d": "2026-06-09",
+      "n": [
+        "Gabriella Gomes Branco",
+        "Robin Vromans",
+        "After The Table"
+      ]
+    },
+    {
+      "t": "Hospitality that gives back more than it takes",
+      "d": "2026-06-05",
+      "n": [
+        "Anemoon Schepel",
+        "Anastasia Ivanushkina",
+        "Hotelschool Den Haag",
+        "Next Gen Hospitality"
+      ]
+    },
+    {
+      "t": "The GM who builds future GMs",
+      "d": "2026-06-04",
+      "n": [
+        "Dieter Schmitz",
+        "General Manager",
+        "Cesar Wurm",
+        "Unscripted Hospitality"
+      ]
+    },
+    {
+      "t": "Experiment, Fail, Win: How Great Leaders Adapt in Hospitality",
+      "d": "2026-04-21",
+      "n": [
+        "Great Leaders Adapt",
+        "Brian Hicks",
+        "Florian Ilgen",
+        "Americas Commercial Strategy Conference"
+      ]
+    },
+    {
+      "t": "The Contact Center is Not a Cost, it's a Conversion Engine",
+      "d": "2026-04-20",
+      "n": [
+        "Contact Center",
+        "Conversion Engine",
+        "Anita Travis",
+        "Outrigger Hospitality",
+        "Megan Becker"
+      ]
+    },
+    {
+      "t": "Michelin Chef Rethinks Hospitality in Bali",
+      "d": "2026-04-09",
+      "n": [
+        "Michelin Chef Rethinks Hospitality",
+        "Syrco Bakker",
+        "Pure Sea",
+        "After The Table"
+      ]
+    },
+    {
+      "t": "Revenue Management Belongs in the Center",
+      "d": "2026-04-06",
+      "n": [
+        "Revenue Management Belongs",
+        "Visions Hotels",
+        "Host Tim Boersma",
+        "Revenue Playbook"
+      ]
+    },
+    {
+      "t": "What Hospitality Candidates Really Want (Dutch)",
+      "d": "2026-04-06",
+      "n": [
+        "Hospitality Candidates Really",
+        "Kim Loman",
+        "Hospitality Recruiters"
+      ]
+    },
+    {
+      "t": "Why HR Belongs in the Boardroom",
+      "d": "2026-04-05",
+      "n": [
+        "Nicole Bon",
+        "Director People"
+      ]
+    },
+    {
+      "t": "Hotels Need Leaders, Not More Systems",
+      "d": "2026-03-15",
+      "n": [
+        "Hotels Need Leaders",
+        "Not More Systems",
+        "Clare Anna Gamon",
+        "London Rock Partners"
+      ]
+    },
+    {
+      "t": "Revenue is commercial leadership, not just pricing (Dutch)",
+      "d": "2026-03-10",
+      "n": [
+        "Niek Kollau",
+        "Follow Revenue Management Playbook",
+        "Revenue Playbook"
+      ]
+    },
+    {
+      "t": "The Ripple Effect of Real Leadership",
+      "d": "2026-02-25",
+      "n": [
+        "Ripple Effect",
+        "Real Leadership",
+        "Stuart Brown",
+        "Executive Director",
+        "Inspire Brands Foundation"
+      ]
+    },
+    {
+      "t": "How all-day brunch became a scalable concept",
+      "d": "2026-02-23",
+      "n": [
+        "Michiel Huisman",
+        "After The Table"
+      ]
+    },
+    {
+      "t": "F&B tends come and go, but this concept stays",
+      "d": "2026-02-23",
+      "n": [
+        "Jeroen de Pauw",
+        "Canape Abero",
+        "After The Table"
+      ]
+    },
+    {
+      "t": "The bottle behind the sustainable stay",
+      "d": "2026-02-20",
+      "n": [
+        "Bart Willems",
+        "Bottle Up",
+        "Sustainable Stay"
+      ]
+    },
+    {
+      "t": "Making Talent Development Stick In Hospitality",
+      "d": "2026-01-29",
+      "n": [
+        "Making Talent Development Stick",
+        "In Hospitality",
+        "Marcel Petzold",
+        "Talent Development",
+        "Shared Services"
+      ]
+    },
+    {
+      "t": "Hospitality careers aren’t a straight line",
+      "d": "2026-01-26",
+      "n": [
+        "Tarji Carter",
+        "Franchise Player",
+        "Franchise Game",
+        "Unscripted Hospitality"
+      ]
+    },
+    {
+      "t": "Purpose Over Process: Leading Luxury Hospitality",
+      "d": "2026-01-21",
+      "n": [
+        "Purpose Over Process",
+        "Leading Luxury Hospitality",
+        "Yaron Jansen",
+        "Host Emma Wunderink"
+      ]
+    },
+    {
+      "t": "The Underrated Power of Great Receptionists",
+      "d": "2026-01-12",
+      "n": [
+        "Underrated Power",
+        "Great Receptionists",
+        "Emma Wunderink",
+        "Cohesive Consultancy",
+        "Sofitel Legend de Grand Amsterdam"
+      ]
+    },
+    {
+      "t": "The Pricing Mindset Shift Holding Hotels Back",
+      "d": "2026-01-01",
+      "n": [
+        "Pricing Mindset Shift",
+        "Holding Hotels Back",
+        "Tim Boersma",
+        "Revenue Manager",
+        "Revenue Playbook"
+      ]
+    },
+    {
+      "t": "Life, Travel, and the Human Connection with Sarah Dandashy",
+      "d": "2025-12-23",
+      "n": [
+        "Human Connection",
+        "Sarah Dandashy",
+        "Cesar Wurm",
+        "Good Morning Hospitality",
+        "Unscripted Hospitality"
+      ]
+    },
+    {
+      "t": "Regenerative Hospitality & Wellbeing (Roundtable)",
+      "d": "2025-12-07",
+      "n": [
+        "Regenerative Hospitality",
+        "Fenna Hofmeester",
+        "Emma Müller",
+        "Hotelschool The Hague",
+        "Anemoon Schepel"
+      ]
+    },
+    {
+      "t": "Intent Over Attention: Direct Bookings For Hotels via TikTok",
+      "d": "2025-12-06",
+      "n": [
+        "Intent Over Attention",
+        "Direct Bookings For Hotels",
+        "Serge Berezhnoy",
+        "Host Alon Shkuri",
+        "Google Maps"
+      ]
+    },
+    {
+      "t": "Hiring isn’t your only problem",
+      "d": "2025-12-02",
+      "n": [
+        "Heather Dwyer",
+        "Dwyer Consulting",
+        "Cesar Wurm"
+      ]
+    },
+    {
+      "t": "How Beaumier Redefines Luxury Hotels",
+      "d": "2025-11-18",
+      "n": [
+        "Beaumier Redefines Luxury",
+        "Billy Skelli Cohen"
+      ]
+    },
+    {
+      "t": "Smith Travel Research: Unlocking Hotel Data Power",
+      "d": "2025-11-13",
+      "n": [
+        "Smith Travel Research",
+        "Unlocking Hotel Data Power",
+        "Host Cesar Wurm",
+        "Revenue Playbook"
+      ]
+    },
+    {
+      "t": "Wellness Is The New Luxury Playbook",
+      "d": "2025-10-27",
+      "n": [
+        "Wellness Is The New",
+        "Luxury Playbook",
+        "Patrick Fernandes",
+        "Alchemy Wellness Resorts",
+        "Executive Managing Director"
+      ]
+    },
+    {
+      "t": "Designing trust into the travel journey",
+      "d": "2025-10-23",
+      "n": [
+        "Fly Fairly",
+        "Travel Commerce Unfiltered"
+      ]
+    },
+    {
+      "t": "Lead hospitality with empathy and generosity",
+      "d": "2025-10-23",
+      "n": [
+        "Steve Fortunato",
+        "Fig House",
+        "Santa Cruz",
+        "Host Mindset"
+      ]
+    },
+    {
+      "t": "Using hospitality to transform train travel",
+      "d": "2025-10-23",
+      "n": [
+        "Patrick Goddard",
+        "Brightline Trains Florida",
+        "Unscripted Hospitality"
+      ]
+    },
+    {
+      "t": "From snackbar to smart hotel chain (Dutch)",
+      "d": "2025-10-16",
+      "n": [
+        "Jordi De",
+        "Nova Curaçao"
+      ]
+    },
+    {
+      "t": "Make Your Hostel Irresistible On OTAs",
+      "d": "2025-10-16",
+      "n": [
+        "Make Your Hostel Irresistible",
+        "Guest Khalifa Saqer",
+        "Host Gabriella Gomes Branco",
+        "Go Direct"
+      ]
+    }
+  ]
 }

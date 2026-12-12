@@ -28,22 +28,55 @@
     {
       "titre": "100 amis - Musique générique",
       "date": "2017-05-24",
+      "noms": [
+        "Thomas Gauthier"
+      ],
       "audio": "http://dts.podtrac.com/redirect.mp3/feeds.soundcloud.com/stream/324333876-sexeetdrame-100-amis-musique-generique.mp3",
       "duree": 123
     },
     {
       "titre": "Sexe et drame - Ep01 - Trump, Daft punk et explosion",
       "date": "2016-10-13",
+      "noms": [
+        "Daft Punk"
+      ],
       "audio": "http://dts.podtrac.com/redirect.mp3/feeds.soundcloud.com/stream/287498899-sexeetdrame-sexe-et-drame-ep01-trump-daft-punk-et-explosion.mp3",
       "duree": 590
     },
     {
       "titre": "Sexe et drame - Épisode 0 : Cyprien, Portugal et Tour Eiffel",
       "date": "2016-10-09",
+      "noms": [
+        "Youtuber Cyprien"
+      ],
       "audio": "http://dts.podtrac.com/redirect.mp3/feeds.soundcloud.com/stream/286791428-sexeetdrame-sexe-et-drame-episode-0.mp3",
       "duree": 829
     }
   ],
   "derniere_activite": "2017-05-24",
-  "frequence_jours": 223
+  "frequence_jours": 223,
+  "passages": [
+    {
+      "t": "100 amis - Musique générique",
+      "d": "2017-05-24",
+      "n": [
+        "Thomas Gauthier"
+      ]
+    },
+    {
+      "t": "Sexe et drame - Ep01 - Trump, Daft punk et explosion",
+      "d": "2016-10-13",
+      "n": [
+        "Daft Punk"
+      ]
+    },
+    {
+      "t": "Sexe et drame - Épisode 0 : Cyprien, Portugal et Tour Eiffel",
+      "d": "2016-10-09",
+      "n": [
+        "Tour Eiffel",
+        "Youtuber Cyprien"
+      ]
+    }
+  ]
 }

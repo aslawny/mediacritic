@@ -28,6 +28,9 @@
     {
       "titre": "Pourquoi j'ai pris le large?",
       "date": "2021-09-05",
+      "noms": [
+        "Aujourd'hui Cynthia"
+      ],
       "audio": "https://anchor.fm/s/5e20dda8/podcast/play/39851502/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-8-5%2F3136daa1-784e-9ed2-7d5e-0ea0083f63b7.mp3",
       "duree": 3630
     },
@@ -40,6 +43,9 @@
     {
       "titre": "D'ici et d'ailleurs",
       "date": "2021-07-11",
+      "noms": [
+        "Comorienne Elles"
+      ],
       "audio": "https://anchor.fm/s/5e20dda8/podcast/play/37064507/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-6-11%2F06c7d690-c2ac-8ee5-995c-e020ba32031d.mp3",
       "duree": 4758
     },
@@ -57,5 +63,29 @@
     }
   ],
   "derniere_activite": "2021-09-05",
-  "frequence_jours": 14
+  "frequence_jours": 14,
+  "passages": [
+    {
+      "t": "Pourquoi j'ai pris le large?",
+      "d": "2021-09-05",
+      "n": [
+        "Aujourd'hui Cynthia"
+      ]
+    },
+    {
+      "t": "D'ici et d'ailleurs",
+      "d": "2021-07-11",
+      "n": [
+        "Comorienne Elles"
+      ]
+    },
+    {
+      "t": "Bande d'annonce",
+      "d": "2021-06-06",
+      "n": [
+        "Amusement Sérieux",
+        "Franck Odilon"
+      ]
+    }
+  ]
 }

@@ -32,18 +32,30 @@
     {
       "titre": "PV-PJ EP: 5 (DMC ✖ UBISOFT ✖ 28 ANS PLUS TARD)",
       "date": "2026-01-26",
+      "noms": [
+        "Ans Plus Tard Le"
+      ],
       "audio": "https://audio.ausha.co/wN1Jms47a3Lq.mp3?t=1769443181",
       "duree": 5440
     },
     {
       "titre": "PV-PJ EP: 4 (DARKSIDERS ✖ RESIDENT EVIL 9 ✖ A COMPANY MAN)",
       "date": "2026-01-19",
+      "noms": [
+        "Resident Evil",
+        "Company Man"
+      ],
       "audio": "https://audio.ausha.co/wN1Jms83jd3J.mp3?t=1768835157",
       "duree": 4650
     },
     {
       "titre": "PV-PJ EP: 3 (DEVIL MAY CRY 4 ✖ CLAIR OBSCUR 33 ✖ RUN AND KILL)",
       "date": "2026-01-12",
+      "noms": [
+        "Parlons Jeux",
+        "Claire Obscure",
+        "Kill de Billy Tang"
+      ],
       "audio": "https://audio.ausha.co/BMng5asNR6K3.mp3?t=1768220300",
       "duree": 5168
     },
@@ -56,10 +68,46 @@
     {
       "titre": "Les avis frauduleux de JVONE sur la Steam Machine (c’est gênant…)",
       "date": "2025-12-03",
+      "noms": [
+        "Steam Machine"
+      ],
       "audio": "https://audio.ausha.co/7P2xluedpAWl.mp3?t=1764752657",
       "duree": 3537
     }
   ],
   "derniere_activite": "2026-01-26",
-  "frequence_jours": 7
+  "frequence_jours": 7,
+  "passages": [
+    {
+      "t": "PV-PJ EP: 5 (DMC ✖ UBISOFT ✖ 28 ANS PLUS TARD)",
+      "d": "2026-01-26",
+      "n": [
+        "Ans Plus Tard Le"
+      ]
+    },
+    {
+      "t": "PV-PJ EP: 4 (DARKSIDERS ✖ RESIDENT EVIL 9 ✖ A COMPANY MAN)",
+      "d": "2026-01-19",
+      "n": [
+        "Resident Evil",
+        "Company Man"
+      ]
+    },
+    {
+      "t": "PV-PJ EP: 3 (DEVIL MAY CRY 4 ✖ CLAIR OBSCUR 33 ✖ RUN AND KILL)",
+      "d": "2026-01-12",
+      "n": [
+        "Parlons Jeux",
+        "Claire Obscure",
+        "Kill de Billy Tang"
+      ]
+    },
+    {
+      "t": "Les avis frauduleux de JVONE sur la Steam Machine (c’est gênant…)",
+      "d": "2025-12-03",
+      "n": [
+        "Steam Machine"
+      ]
+    }
+  ]
 }

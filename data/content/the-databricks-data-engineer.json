@@ -28,8 +28,30 @@
   "updatedAt": "2026-07-24",
   "episodes_recents": [
     {
+      "titre": "Why a decade of good Databricks pipelines can add up to almost nothing",
+      "date": "2026-12-07",
+      "noms": [
+        "Unity Catalog"
+      ],
+      "audio": "https://anchor.fm/s/110cfe0fc/podcast/play/129911797/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-22%2F51430284-cbc8-4d51-3ae5-d67ae5c2be92.mp3",
+      "duree": 659
+    },
+    {
+      "titre": "AI Agents on Databricks in 2026 - What Actually Landed and What's Still a Demo",
+      "date": "2026-11-30",
+      "noms": [
+        "Genie Code",
+        "Lakeflow Designer"
+      ],
+      "audio": "https://anchor.fm/s/110cfe0fc/podcast/play/128636930/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-2%2Fe6955662-fa1e-9514-f632-50341c22c282.mp3",
+      "duree": 619
+    },
+    {
       "titre": "The four layers of a Databricks decision: data, compute, contract, and who gets paged",
       "date": "2026-11-23",
+      "noms": [
+        "Follow The Databricks Data"
+      ],
       "audio": "https://anchor.fm/s/110cfe0fc/podcast/play/128636892/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-2%2Fa545ad39-8e57-a828-7edb-487478aa22d5.mp3",
       "duree": 648
     },
@@ -42,22 +64,170 @@
     {
       "titre": "Medallion architecture vs. reality - when your Databricks bronze, silver and gold are just folders",
       "date": "2026-11-09",
+      "noms": [
+        "Follow The Databricks Data"
+      ],
       "audio": "https://anchor.fm/s/110cfe0fc/podcast/play/128636775/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-2%2F2f44aecb-26e4-940b-db4c-2743b064f52e.mp3",
       "duree": 736
-    },
-    {
-      "titre": "How the always-sure Databricks engineer caps their own promotion (and never sees it)",
-      "date": "2026-11-02",
-      "audio": "https://anchor.fm/s/110cfe0fc/podcast/play/127706898/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-19%2Fcb6a380b-fbce-6cda-1f75-54ea71633b84.mp3",
-      "duree": 656
-    },
-    {
-      "titre": "Two Databricks jobs, one Delta table, same moment: 3 endings (and the 1 that needs a human)",
-      "date": "2026-10-26",
-      "audio": "https://anchor.fm/s/110cfe0fc/podcast/play/126516150/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-29%2Fb6b794f3-5b33-ca8f-9240-82a8f99a247b.mp3",
-      "duree": 701
     }
   ],
-  "derniere_activite": "2026-11-23",
-  "frequence_jours": 7
+  "derniere_activite": "2026-12-07",
+  "frequence_jours": 7,
+  "passages": [
+    {
+      "t": "Why a decade of good Databricks pipelines can add up to almost nothing",
+      "d": "2026-12-07",
+      "n": [
+        "Unity Catalog"
+      ]
+    },
+    {
+      "t": "AI Agents on Databricks in 2026 - What Actually Landed and What's Still a Demo",
+      "d": "2026-11-30",
+      "n": [
+        "Actually Landed",
+        "What's Still",
+        "Genie Code",
+        "Lakeflow Designer"
+      ]
+    },
+    {
+      "t": "How the always-sure Databricks engineer caps their own promotion (and never sees it)",
+      "d": "2026-11-02",
+      "n": [
+        "Liquid Clustering"
+      ]
+    },
+    {
+      "t": "Two Databricks jobs, one Delta table, same moment: 3 endings (and the 1 that needs a human)",
+      "d": "2026-10-26",
+      "n": [
+        "Two Databricks"
+      ]
+    },
+    {
+      "t": "Unity Catalog Can't Manufacture Trust: Your Most-Read Databricks Table Might Be the Least Trusted",
+      "d": "2026-10-19",
+      "n": [
+        "Unity Catalog Can't Manufacture",
+        "Most-Read Databricks Table",
+        "Might Be",
+        "Least Trusted",
+        "Unity Catalog"
+      ]
+    },
+    {
+      "t": "Your Databricks director: what they fear, why they fund the duller proposal, what gets yours through",
+      "d": "2026-10-12",
+      "n": [
+        "Auto Loader"
+      ]
+    },
+    {
+      "t": "Can You Reach Senior Databricks Engineer Without Ever Leading an Architecture Review?",
+      "d": "2026-09-28",
+      "n": [
+        "Can You Reach Senior",
+        "Databricks Engineer Without Ever",
+        "Architecture Review"
+      ]
+    },
+    {
+      "t": "Build the platform or use the platform: the two Databricks data engineer tracks nobody names",
+      "d": "2026-08-04",
+      "n": [
+        "Two Databricks"
+      ]
+    },
+    {
+      "t": "Why Unity Catalog exists: the Databricks governance chaos it was built to end",
+      "d": "2026-07-27",
+      "n": [
+        "Unity Catalog",
+        "Before Unity Catalog"
+      ]
+    },
+    {
+      "t": "Why Databricks Built Delta Lake When Parquet Was Already Good Enough",
+      "d": "2026-07-13",
+      "n": [
+        "Databricks Built Delta",
+        "Lake When Parquet Was",
+        "Already Good Enough"
+      ]
+    },
+    {
+      "t": "How Photon actually makes your Databricks queries faster (and when it silently doesn't)",
+      "d": "2026-06-29",
+      "n": [
+        "Most Databricks"
+      ]
+    },
+    {
+      "t": "The Spark Shuffle is baggage claim: why your job waits instead of computes (and more workers won't fix it)",
+      "d": "2026-06-15",
+      "n": [
+        "Spark Shuffle"
+      ]
+    },
+    {
+      "t": "4 habits that quietly turn your Databricks Delta Lake into a swamp",
+      "d": "2026-05-26",
+      "n": [
+        "Databricks Delta Lake"
+      ]
+    },
+    {
+      "t": "Liquid Clustering vs Z-Ordering: 4 questions that decide",
+      "d": "2026-05-18",
+      "n": [
+        "Liquid Clustering",
+        "Two Delta"
+      ]
+    },
+    {
+      "t": "The Databricks data engineer in 2026 - the four shifts that just changed your job",
+      "d": "2026-04-27",
+      "n": [
+        "Where Unity Catalog"
+      ]
+    },
+    {
+      "t": "9 Behaviors Quietly Killing Your Promotion To Senior Databricks Data Engineer",
+      "d": "2026-04-20",
+      "n": [
+        "Behaviors Quietly Killing Your",
+        "Promotion To Senior Databricks",
+        "Data Engineer"
+      ]
+    },
+    {
+      "t": "The Dashboard Theater: What Databricks Engineers Build That Nobody Opens",
+      "d": "2026-04-13",
+      "n": [
+        "Dashboard Theater",
+        "Databricks Engineers Build",
+        "Nobody Opens"
+      ]
+    },
+    {
+      "t": "The Preparation Gap: What Interviewers Actually Evaluate in Databricks Data Engineers",
+      "d": "2026-04-06",
+      "n": [
+        "Preparation Gap",
+        "Interviewers Actually Evaluate",
+        "Databricks Data Engineers",
+        "Adaptive Query Execution",
+        "Delta Lake"
+      ]
+    },
+    {
+      "t": "The Invisible Engineer: Why Your Best Work Gets the Least Recognition",
+      "d": "2026-03-30",
+      "n": [
+        "Invisible Engineer",
+        "Least Recognition"
+      ]
+    }
+  ]
 }

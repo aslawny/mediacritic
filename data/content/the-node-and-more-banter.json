@@ -28,6 +28,24 @@
   "updatedAt": "2026-05-20",
   "episodes_recents": [
     {
+      "titre": "Peer-to-Peer Is Not Crypto: Why AI Agents Need It (with David Mark Clements)",
+      "date": "2026-12-09",
+      "noms": [
+        "David Mark Clements"
+      ],
+      "audio": "https://anchor.fm/s/10623bd40/podcast/play/130969757/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-8%2F438811727-44100-2-14ba213de0d24.mp3",
+      "duree": 1942
+    },
+    {
+      "titre": "Eliminate Infrastructure? Peer-to-Peer Apps in JavaScript (with David Mark Clements)",
+      "date": "2026-12-02",
+      "noms": [
+        "David Mark Clements"
+      ],
+      "audio": "https://anchor.fm/s/10623bd40/podcast/play/130401176/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-30%2F438024898-44100-2-05675af2d231a8.mp3",
+      "duree": 2244
+    },
+    {
       "titre": "SQLite Is Just a File: Porting Litestream to Node.js",
       "date": "2026-11-25",
       "audio": "https://anchor.fm/s/10623bd40/podcast/play/129767068/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-19%2F437165967-44100-2-44154a19b2a4c8.mp3",
@@ -42,22 +60,428 @@
     {
       "titre": "Dependencies Are Not the Problem",
       "date": "2026-11-11",
+      "noms": [
+        "Jarred Sumner",
+        "Matteo Collina",
+        "Luca Maraschi"
+      ],
       "audio": "https://anchor.fm/s/10623bd40/podcast/play/129204669/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-10%2F436416680-44100-2-0fbcf5c1e28218.mp3",
       "duree": 1963
-    },
-    {
-      "titre": "From OpenAPI to AI Agent: Building a Production MCP Server, End to End (with Roberto Bianchi)",
-      "date": "2026-11-04",
-      "audio": "https://anchor.fm/s/10623bd40/podcast/play/128706667/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-3%2F435785273-44100-2-1040c6b8f4f79.mp3",
-      "duree": 2113
-    },
-    {
-      "titre": "What Deno Gave Node.js",
-      "date": "2026-10-28",
-      "audio": "https://anchor.fm/s/10623bd40/podcast/play/127902603/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-22%2F434751469-44100-2-9291d483ba8c2.mp3",
-      "duree": 1652
     }
   ],
-  "derniere_activite": "2026-11-25",
-  "frequence_jours": 7
+  "derniere_activite": "2026-12-09",
+  "frequence_jours": 7,
+  "passages": [
+    {
+      "t": "Peer-to-Peer Is Not Crypto: Why AI Agents Need It (with David Mark Clements)",
+      "d": "2026-12-09",
+      "n": [
+        "Peer-to-Peer Is Not Crypto",
+        "Agents Need It",
+        "David Mark Clements"
+      ]
+    },
+    {
+      "t": "Eliminate Infrastructure? Peer-to-Peer Apps in JavaScript (with David Mark Clements)",
+      "d": "2026-12-02",
+      "n": [
+        "Eliminate Infrastructure",
+        "Peer-to-Peer Apps",
+        "David Mark Clements"
+      ]
+    },
+    {
+      "t": "SQLite Is Just a File: Porting Litestream to Node.js",
+      "d": "2026-11-25",
+      "n": [
+        "Porting Litestream"
+      ]
+    },
+    {
+      "t": "One Agent Is Easy. Ten Is a Management Problem",
+      "d": "2026-11-18",
+      "n": [
+        "One Agent Is Easy",
+        "Management Problem"
+      ]
+    },
+    {
+      "t": "Dependencies Are Not the Problem",
+      "d": "2026-11-11",
+      "n": [
+        "Dependencies Are Not",
+        "Jarred Sumner"
+      ]
+    },
+    {
+      "t": "From OpenAPI to AI Agent: Building a Production MCP Server, End to End (with Roberto Bianchi)",
+      "d": "2026-11-04",
+      "n": [
+        "Roberto Bianchi",
+        "Staff Software Engineer"
+      ]
+    },
+    {
+      "t": "What Deno Gave Node.js",
+      "d": "2026-10-28",
+      "n": [
+        "Deno Gave Node"
+      ]
+    },
+    {
+      "t": "No, we should not distribute TypeScript files",
+      "d": "2026-10-21",
+      "n": [
+        "Jarred Sumner’s"
+      ]
+    },
+    {
+      "t": "NodeConf EU Came Back. Nobody Mentioned AI.",
+      "d": "2026-10-14",
+      "n": [
+        "Came Back",
+        "Nobody Mentioned",
+        "Foreign Function Interface",
+        "Garbage Collector"
+      ]
+    },
+    {
+      "t": "Do You Still Read Code Written by AI?",
+      "d": "2026-10-07",
+      "n": [
+        "Do You Still Read",
+        "Code Written"
+      ]
+    },
+    {
+      "t": "The Sandbox Was Fine. JavaScript Wasn't",
+      "d": "2026-09-30",
+      "n": [
+        "Sandbox Was Fine",
+        "Codex Desktop"
+      ]
+    },
+    {
+      "t": "State Without a Landlord",
+      "d": "2026-09-23",
+      "n": [
+        "State Without"
+      ]
+    },
+    {
+      "t": "Imagine a world where npm...",
+      "d": "2026-09-16",
+      "n": [
+        "Just Luca Maraschi"
+      ]
+    },
+    {
+      "t": "The HTTP/2 Bugs Hiding in Plain Sight",
+      "d": "2026-09-09",
+      "n": [
+        "Bugs Hiding",
+        "Plain Sight",
+        "Edge Ingress Controller"
+      ]
+    },
+    {
+      "t": "Will AI Kill the Framework?",
+      "d": "2026-09-02",
+      "n": [
+        "Event-Loop Utilization"
+      ]
+    },
+    {
+      "t": "Every Week the Same Spike. Every Week Your Autoscaler Is Surprised.",
+      "d": "2026-08-26",
+      "n": [
+        "Every Week",
+        "Same Spike",
+        "Every Week Your Autoscaler",
+        "Every Friday",
+        "Ivan Tymoshenko"
+      ]
+    },
+    {
+      "t": "Who Gets to Decide When You Can Use AI?",
+      "d": "2026-08-19",
+      "n": [
+        "Decide When You Can",
+        "So Matteo",
+        "Dwarf Star",
+        "Salvatore Sanfilippo's"
+      ]
+    },
+    {
+      "t": "Should You Block the Event Loop?",
+      "d": "2026-08-12",
+      "n": [
+        "Should You Block",
+        "Event Loop",
+        "Every Node",
+        "Event Loop Utilization"
+      ]
+    },
+    {
+      "t": "Nitro Builds the Server. Who Runs the Fleet?",
+      "d": "2026-08-05",
+      "n": [
+        "Nitro Builds",
+        "But Nitro",
+        "Paolo Insogna",
+        "Principal Software Engineer",
+        "Event Loop Utilization"
+      ]
+    },
+    {
+      "t": "Your Bug Fix Will Never Reach the Runs That Need It",
+      "d": "2026-07-29",
+      "n": [
+        "Bug Fix Will",
+        "Never Reach",
+        "Runs That Need It",
+        "Workflow Upgrade Risk"
+      ]
+    },
+    {
+      "t": "Are Your AI Agents Really Production Ready?",
+      "d": "2026-07-22",
+      "n": [
+        "Agents Really Production Ready",
+        "Paolo Insogna",
+        "Principal Software Engineer"
+      ]
+    },
+    {
+      "t": "Is AI Saving Open Source Or Just Using It?",
+      "d": "2026-07-15",
+      "n": [
+        "Saving Open Source Or",
+        "Just Using It",
+        "Claude Code's",
+        "Project Gla"
+      ]
+    },
+    {
+      "t": "Your Node.js Gateway It's Doing Twice the Work",
+      "d": "2026-07-08",
+      "n": [
+        "Gateway It's Doing Twice",
+        "Paolo Insogna",
+        "Principal Software Engineer",
+        "Platformatic Gateway"
+      ]
+    },
+    {
+      "t": "How Do You Build Skew Protection? Let's unpack it",
+      "d": "2026-07-01",
+      "n": [
+        "Do You Build",
+        "Skew Protection"
+      ]
+    },
+    {
+      "t": "Why Shipping Fast Breaks Your Users (and How to Stop It)",
+      "d": "2026-06-24",
+      "n": [
+        "Shipping Fast Breaks",
+        "Stop It"
+      ]
+    },
+    {
+      "t": "How Do We Scale Rate Limiting in Node.js?",
+      "d": "2026-06-03",
+      "n": [
+        "Do We Scale",
+        "Rate Limiting"
+      ]
+    },
+    {
+      "t": "Requests, Limits, and the Throttling Trap: K8s Resources for Node.js",
+      "d": "2026-05-27",
+      "n": [
+        "Throttling Trap"
+      ]
+    },
+    {
+      "t": "Should We Rewrite Node.js in Rust?",
+      "d": "2026-05-20",
+      "n": [
+        "Should We Rewrite Node",
+        "Bun Zig-to-Rust"
+      ]
+    },
+    {
+      "t": "We Ran DOOM in a Node.js Terminal. Now There's No Excuse for Your Legacy Native Code (with Paolo Insogna)",
+      "d": "2026-05-13",
+      "n": [
+        "Now There's No Excuse",
+        "Legacy Native Code",
+        "Paolo Insogna",
+        "Node Collaborator Summit",
+        "Principal Software Engineer"
+      ]
+    },
+    {
+      "t": "Predictive Autoscaling for Node.js: Why Reactive Systems Are Costing You More Than You Think",
+      "d": "2026-05-06",
+      "n": [
+        "Predictive Autoscaling",
+        "Reactive Systems Are",
+        "Costing You More Than",
+        "You Think",
+        "Intelligent Command Center"
+      ]
+    },
+    {
+      "t": "Sandboxing Ai Agents in Kubernetes: Why Regina Uses eBPF and Not a VM",
+      "d": "2026-04-29",
+      "n": [
+        "Sandboxing Ai Agents",
+        "Regina Uses"
+      ]
+    },
+    {
+      "t": "Ai Agents, Kubernetes, and the Sandbox That Now Runs Inside Your Cluster",
+      "d": "2026-04-22",
+      "n": [
+        "Ai Agents",
+        "Sandbox That Now Runs",
+        "Inside Your Cluster",
+        "Mac Mini",
+        "From Regina"
+      ]
+    },
+    {
+      "t": "TanStack Start, AI, and Performance: Rethinking Full-Stack Architecture (with Tanner Linsley)",
+      "d": "2026-04-15",
+      "n": [
+        "Rethinking Full-Stack Architecture",
+        "Tanner Linsley"
+      ]
+    },
+    {
+      "t": "Skills, Agents & the Setup That Actually Works for AI-assisted JS Development",
+      "d": "2026-04-08",
+      "n": [
+        "Setup That Actually Works",
+        "Agent Skills",
+        "Claude Code"
+      ]
+    },
+    {
+      "t": "Bringing @workflow to your Kubernetes",
+      "d": "2026-04-01",
+      "n": [
+        "From Workflow",
+        "Platformatic World"
+      ]
+    },
+    {
+      "t": "Node.js VFS: Unlocking Dynamic Code, Testing, and Multi-Tenancy",
+      "d": "2026-03-25",
+      "n": [
+        "Unlocking Dynamic Code",
+        "Virtual File System"
+      ]
+    },
+    {
+      "t": "Why Node.js Is the Critical Enabler for AI Applications",
+      "d": "2026-03-18",
+      "n": [
+        "Critical Enabler"
+      ]
+    },
+    {
+      "t": "Kubernetes Finally Gets Vercel-Style Deployment Safety",
+      "d": "2026-03-11",
+      "n": [
+        "Kubernetes Finally Gets Vercel-Style",
+        "Deployment Safety",
+        "Skew Protection",
+        "Platformatic's Intelligent Command Center"
+      ]
+    },
+    {
+      "t": "From Black Box to Transparent: Building Auditable AI Apps",
+      "d": "2026-03-04",
+      "n": [
+        "From Black Box",
+        "Building Auditable"
+      ]
+    },
+    {
+      "t": "Double the Density. Half the Memory (with James Snell)",
+      "d": "2026-02-25",
+      "n": [
+        "James Snell",
+        "Principal System Engineer",
+        "Technical Steering Committee"
+      ]
+    },
+    {
+      "t": "Caching in the Enterprise: Why Most Companies Aren’t Doing It",
+      "d": "2026-02-18",
+      "n": [
+        "Most Companies Aren’t",
+        "Doing It"
+      ]
+    },
+    {
+      "t": "HTTP, Queues, Actors: Watt Keeps Node.js Running Smoothly",
+      "d": "2026-02-11",
+      "n": [
+        "Watt Keeps Node",
+        "Running Smoothly",
+        "Platformatic Watt"
+      ]
+    },
+    {
+      "t": "Scaling Node.js with the Right Signals: ELU, Kafka, and Kubernetes",
+      "d": "2026-02-04",
+      "n": [
+        "Scaling Node",
+        "Right Signals",
+        "Event Loop Utilization"
+      ]
+    },
+    {
+      "t": "GraphQL in the Enterprise: Debunking the Myths About Its 'Niche' Problem",
+      "d": "2026-01-28",
+      "n": [
+        "Myths About Its",
+        "Niche' Problem",
+        "Join Luca Maraschi"
+      ]
+    },
+    {
+      "t": "When Recursion Crashes Your App: The Async Hooks DoS Nobody Expected",
+      "d": "2026-01-21",
+      "n": [
+        "Recursion Crashes Your",
+        "Async Hooks",
+        "Nobody Expected",
+        "React Server Components"
+      ]
+    },
+    {
+      "t": "Inside the React RCE: What the Flight Vulnerability Really Reveals",
+      "d": "2025-12-17",
+      "n": [
+        "Flight Vulnerability Really Reveals",
+        "React Server Functions",
+        "React Flight Protocol",
+        "React Flight",
+        "Flight Protocol"
+      ]
+    },
+    {
+      "t": "The Node.js (R)evolution started - AWS just made it official",
+      "d": "2025-12-10",
+      "n": [
+        "Running Node",
+        "Lambda Managed Instances"
+      ]
+    }
+  ]
 }

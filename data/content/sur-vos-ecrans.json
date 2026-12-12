@@ -28,36 +28,403 @@
   "updatedAt": "2026-10-08",
   "episodes_recents": [
     {
+      "titre": "PRIMITIVE WAR - LE NANAR AVEC DES DINOSAURES",
+      "date": "2026-12-11",
+      "noms": [
+        "Frédéric Bonet",
+        "Luke Spark",
+        "Amazon Prime Video"
+      ],
+      "audio": "https://api.octopus.saooti.com/podcast/download/3206435.mp3?origin=rss",
+      "duree": 200
+    },
+    {
+      "titre": "UN NOËL SANS FIN - LA PURGE DE NOËL",
+      "date": "2026-12-04",
+      "noms": [
+        "Frédéric Bonet",
+        "Philippe Dajoux"
+      ],
+      "audio": "https://api.octopus.saooti.com/podcast/download/3187289.mp3?origin=rss",
+      "duree": 207
+    },
+    {
+      "titre": "BEFOREIGNERS - LES VIKINGS DU PASSÉ REVIENNENT EN NORVÈGE",
+      "date": "2026-12-01",
+      "noms": [
+        "Frédéric Bonet",
+        "Jens Lien",
+        "Amazon Prime Video"
+      ],
+      "audio": "https://api.octopus.saooti.com/podcast/download/3174191.mp3?origin=rss",
+      "duree": 281
+    },
+    {
       "titre": "LES ANNEAUX DE POUVOIR - LA SÉRIE QUE PERSONNE NE REGARDE",
       "date": "2026-11-27",
+      "noms": [
+        "Frédéric Bonet",
+        "Patrick Mc Kay",
+        "Amazon Prime Video"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/3132392.mp3?origin=rss",
       "duree": 287
     },
     {
       "titre": "ELDORADO - L'AFFAIRE DES AVIONS RENIFLEURS",
       "date": "2026-11-24",
+      "noms": [
+        "Frédéric Bonet",
+        "Louis Farge"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/3099075.mp3?origin=rss",
       "duree": 197
-    },
-    {
-      "titre": "LA COMTESSE DE MONTE-CRISTO - LA VERSION FÉMININE",
-      "date": "2026-11-20",
-      "audio": "https://api.octopus.saooti.com/podcast/download/3046013.mp3?origin=rss",
-      "duree": 227
-    },
-    {
-      "titre": "HEARTLAND - UN THRILLER COUNTRY",
-      "date": "2026-11-17",
-      "audio": "https://api.octopus.saooti.com/podcast/download/3026247.mp3?origin=rss",
-      "duree": 163
-    },
-    {
-      "titre": "IL FAUT BRÛLER MAMAN - UNE COMÉDIE POUSSIVE",
-      "date": "2026-11-13",
-      "audio": "https://api.octopus.saooti.com/podcast/download/2990477.mp3?origin=rss",
-      "duree": 218
     }
   ],
-  "derniere_activite": "2026-11-27",
-  "frequence_jours": 3
+  "derniere_activite": "2026-12-11",
+  "frequence_jours": 4,
+  "passages": [
+    {
+      "t": "PRIMITIVE WAR - LE NANAR AVEC DES DINOSAURES",
+      "d": "2026-12-11",
+      "n": [
+        "Luke Spark",
+        "Amazon Prime Video"
+      ]
+    },
+    {
+      "t": "UN NOËL SANS FIN - LA PURGE DE NOËL",
+      "d": "2026-12-04",
+      "n": [
+        "Philippe Dajoux"
+      ]
+    },
+    {
+      "t": "BEFOREIGNERS - LES VIKINGS DU PASSÉ REVIENNENT EN NORVÈGE",
+      "d": "2026-12-01",
+      "n": [
+        "Jens Lien",
+        "Amazon Prime Video"
+      ]
+    },
+    {
+      "t": "LES ANNEAUX DE POUVOIR - LA SÉRIE QUE PERSONNE NE REGARDE",
+      "d": "2026-11-27",
+      "n": [
+        "Patrick Mc Kay",
+        "Amazon Prime Video"
+      ]
+    },
+    {
+      "t": "ELDORADO - L'AFFAIRE DES AVIONS RENIFLEURS",
+      "d": "2026-11-24",
+      "n": [
+        "Louis Farge"
+      ]
+    },
+    {
+      "t": "LA COMTESSE DE MONTE-CRISTO - LA VERSION FÉMININE",
+      "d": "2026-11-20",
+      "n": [
+        "Djibril Glissant"
+      ]
+    },
+    {
+      "t": "HEARTLAND - UN THRILLER COUNTRY",
+      "d": "2026-11-17",
+      "n": [
+        "Shana Feste"
+      ]
+    },
+    {
+      "t": "IL FAUT BRÛLER MAMAN - UNE COMÉDIE POUSSIVE",
+      "d": "2026-11-13",
+      "n": [
+        "Albert Dupontel"
+      ]
+    },
+    {
+      "t": "CHRONIQUE ARCTIQUE 2 - LE RETOUR DE LA SÉRIE GLACÉE",
+      "d": "2026-11-10",
+      "n": [
+        "Stacey Aglok",
+        "Alethea Arnaquq-Baril"
+      ]
+    },
+    {
+      "t": "GODZILLA MINUS ZERO - ENFIN DU VRAI CINÉMA",
+      "d": "2026-11-06",
+      "n": [
+        "Takashi Yamazaki"
+      ]
+    },
+    {
+      "t": "CARRIE - L'ADAPTATION MODERNE DE CARRIE AU BAL DU DIABLE",
+      "d": "2026-10-30",
+      "n": [
+        "Mike Flanagan",
+        "Amazon Prime Video"
+      ]
+    },
+    {
+      "t": "LE CHARLES - UN THRILLER AÉRONAVAL",
+      "d": "2026-10-27",
+      "n": [
+        "Henri Debeurme",
+        "Mathilde Arnaud",
+        "Julien Despaux",
+        "Amazon Prime Video"
+      ]
+    },
+    {
+      "t": "SACRIFICE - UN THRILLER ÉCOLOGISTE",
+      "d": "2026-10-23",
+      "n": [
+        "Romain Gavras"
+      ]
+    },
+    {
+      "t": "ENGLOUTI - UN THRILLER GASTRIQUE",
+      "d": "2026-10-20",
+      "n": [
+        "Brian Duffield"
+      ]
+    },
+    {
+      "t": "FAUSSE NOTE - LE NOUVEAU FILM D'ALEXANDRE ARCADY",
+      "d": "2026-10-09",
+      "n": [
+        "Alexandre Arcady"
+      ]
+    },
+    {
+      "t": "KACKEN SUR SEUM - DE PIZZAÏOLO À RAPPEUR",
+      "d": "2026-10-02",
+      "n": [
+        "Alex Schaad"
+      ]
+    },
+    {
+      "t": "LE PROBLÈME FINAL - LE SHERCLOCK HOLMES ESPAGNOL",
+      "d": "2026-09-29",
+      "n": [
+        "Felix Viscarret"
+      ]
+    },
+    {
+      "t": "HUNGRY - QUAND C'EST PAS DU CROCO C'EST DE L'HIPPO",
+      "d": "2026-09-25",
+      "n": [
+        "James Nunn"
+      ]
+    },
+    {
+      "t": "L'HISTOIRE DE LIZZIE BORDEN - LA NOUVELLE SÉRIE D'HORREUR",
+      "d": "2026-09-22",
+      "n": [
+        "Ryan Murphy",
+        "Ian Brennan",
+        "Max Winkler"
+      ]
+    },
+    {
+      "t": "DIX POUR CENT LE FILM - OÙ SONT LES 90 % RESTANTS ?",
+      "d": "2026-09-15",
+      "n": [
+        "Emilie Noblet"
+      ]
+    },
+    {
+      "t": "LEUR VÉRITÉ - UN THRILLER INTIMISTE IBÉRIQUE",
+      "d": "2026-09-10",
+      "n": [
+        "Roger Gual"
+      ]
+    },
+    {
+      "t": "THE LAST SUNRISE - LA DERNIÈRE ROMANCE DE L'ÉTÉ",
+      "d": "2026-09-08",
+      "n": [
+        "Carlson Young",
+        "Amazon Prime Video"
+      ]
+    },
+    {
+      "t": "BOX 234 - UN THRILLER SIMPLE ET EFFICACE",
+      "d": "2026-09-01",
+      "n": [
+        "Andy Tennant",
+        "Amazon Prime Video"
+      ]
+    },
+    {
+      "t": "BLOOD SACRIFICE - UN THRILLER NORDIQUE TROP CLASSIQUE",
+      "d": "2026-08-27",
+      "n": [
+        "Kristoffer Nyholm"
+      ]
+    },
+    {
+      "t": "LA CAPTURA - L'ARRESTATION DU CHEF DE CARTEL \"EL CHAPO\"",
+      "d": "2026-08-25",
+      "n": [
+        "Chava Cartas"
+      ]
+    },
+    {
+      "t": "BACK TO BUSINESS - UNE COMÉDIE D'ACTION OUBLIABLE",
+      "d": "2026-08-20",
+      "n": [
+        "Jonathan Eusebio"
+      ]
+    },
+    {
+      "t": "STERLING POINT - LA ROMANCE DE L'ÉTÉ",
+      "d": "2026-08-18",
+      "n": [
+        "Megan Park",
+        "Amazon Prime Video"
+      ]
+    },
+    {
+      "t": "LE DERNIER REFUGE - LA PLUIE N'EST PAS VOTRE AMIE",
+      "d": "2026-08-13",
+      "n": [
+        "Louis Leterrier"
+      ]
+    },
+    {
+      "t": "1670 SAISON 3 - ENCORE MEILLEURE QUE LES PRÉCÉDENTES",
+      "d": "2026-08-11",
+      "n": [
+        "Maciej Buchwald"
+      ]
+    },
+    {
+      "t": "LES SPÉCIALISTES - AVEC EUX, MIEUX VAUT REMBOURSER SES DETTES",
+      "d": "2026-08-06",
+      "n": [
+        "Guy Ritchie",
+        "Amazon Prime Video"
+      ]
+    },
+    {
+      "t": "L'ATTENTAT DU VOL PAN AM 103 - UNE MINI-SÉRIE PASSIONANTE",
+      "d": "2026-08-04",
+      "n": [
+        "Michael Keillor"
+      ]
+    },
+    {
+      "t": "LES MAÎTRES DE L'UNIVERS - LE RETOUR DE MUSCLOR ET SKELETOR",
+      "d": "2026-07-30",
+      "n": [
+        "Travis Knight",
+        "Amazon Prime Video"
+      ]
+    },
+    {
+      "t": "GIGN - UNE SÉRIE SUR LE CORPS D'ÉLITE DE LA GENDARMERIE",
+      "d": "2026-07-28",
+      "n": [
+        "Julien Leclercq"
+      ]
+    },
+    {
+      "t": "SANDOKAN - UNE BONNE SÉRIE À L'ANCIENNE",
+      "d": "2026-07-23",
+      "n": [
+        "Jan Maria Michelini",
+        "Nicola Abbatangelo",
+        "Amazon Prime Video"
+      ]
+    },
+    {
+      "t": "RIDE OR DIE - LA SÉRIE PÉPITE DE L'ÉTÉ",
+      "d": "2026-07-21",
+      "n": [
+        "Tessa Coates",
+        "Amazon Prime Video"
+      ]
+    },
+    {
+      "t": "L'ODYSSÉE - UN FILM DÉJÀ DANS LA LÉGENDE DU CINÉMA",
+      "d": "2026-07-16",
+      "n": [
+        "Christopher Nolan"
+      ]
+    },
+    {
+      "t": "OVER YOUR DEAD BODY - UNE COMÉDIE HORRIFIQUE HILARANTE",
+      "d": "2026-07-14",
+      "n": [
+        "Jorma Taccone",
+        "Amazon Prime Video"
+      ]
+    },
+    {
+      "t": "EVIL DEAD BURN - LE RETOUR DE LA SAGA CULTE",
+      "d": "2026-07-09",
+      "n": [
+        "Nouvelle Zélande"
+      ]
+    },
+    {
+      "t": "LES MOUTONS DÉTECTIVES - UNE COMÉDIE PASTORALE",
+      "d": "2026-07-07",
+      "n": [
+        "Kyle Balda",
+        "Amazon Prime Video"
+      ]
+    },
+    {
+      "t": "ENOLA HOLMES 3 - UNE FRANCHISE QUI S'ESSOUFFLE",
+      "d": "2026-07-02",
+      "n": [
+        "Philipp Barantini"
+      ]
+    },
+    {
+      "t": "PER ASPERA AD ASTRA - UNE PÉPITE DE SCIENCE-FICTION CHINOISE",
+      "d": "2026-06-30",
+      "n": [
+        "Han Yan"
+      ]
+    },
+    {
+      "t": "MES HOMMES D'ACTION - UNE PÉPITE D'HUMOUR SUD CORÉENNE",
+      "d": "2026-06-25",
+      "n": [
+        "Gyu Tae"
+      ]
+    },
+    {
+      "t": "MEURTRE MODE D'EMPLOI 2 - UNE SUITE PAS NÉCESSAIRE",
+      "d": "2026-06-23",
+      "n": [
+        "Poppy Cogan"
+      ]
+    },
+    {
+      "t": "BACKROOMS - UN FILM SUR LES GARDE-MEUBLES ?",
+      "d": "2026-06-18",
+      "n": [
+        "Kane Parsons"
+      ]
+    },
+    {
+      "t": "LES COULEURS DU MAL : NOIR - UN THRILLER POLONAIS SOMBRE",
+      "d": "2026-06-16",
+      "n": [
+        "Adrian Panek"
+      ]
+    },
+    {
+      "t": "DISCLOSURE DAY : STEVEN SPIELBERG N'Y ARRIVE PLUS",
+      "d": "2026-06-11",
+      "n": [
+        "Steven Spielberg"
+      ]
+    }
+  ]
 }

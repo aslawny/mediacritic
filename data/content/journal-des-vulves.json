@@ -46,6 +46,9 @@
     {
       "titre": "Journal d'une survivante.",
       "date": "2022-01-04",
+      "noms": [
+        "Ovaires The Rainbow"
+      ],
       "audio": "https://anchor.fm/s/7616df20/podcast/play/45401102/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-11-28%2Fc234f5af-2556-7c6a-4dfd-561eb88f1040.mp3",
       "duree": 3005
     },
@@ -58,10 +61,29 @@
     {
       "titre": "Journal d'une excisée.",
       "date": "2021-11-29",
+      "noms": [
+        "Planning Familial"
+      ],
       "audio": "https://anchor.fm/s/7616df20/podcast/play/43933307/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-10-26%2Ffd99b697-33fb-cbb6-f66c-8d59daaeac2f.mp3",
       "duree": 1985
     }
   ],
   "derniere_activite": "2022-04-05",
-  "frequence_jours": 20
+  "frequence_jours": 20,
+  "passages": [
+    {
+      "t": "Journal d'une survivante.",
+      "d": "2022-01-04",
+      "n": [
+        "Ovaires The Rainbow"
+      ]
+    },
+    {
+      "t": "Journal d'une excisée.",
+      "d": "2021-11-29",
+      "n": [
+        "Planning Familial"
+      ]
+    }
+  ]
 }

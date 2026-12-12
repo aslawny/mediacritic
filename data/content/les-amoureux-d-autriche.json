@@ -33,11 +33,18 @@
     },
     {
       "titre": "Vienne tendance",
-      "date": "2011-11-10"
+      "date": "2011-11-10",
+      "noms": [
+        "Plexus Solaire"
+      ]
     },
     {
       "titre": "L'Autriche: la culture au coeur",
-      "date": "2011-11-03"
+      "date": "2011-11-03",
+      "noms": [
+        "Dominique Meyer",
+        "Orchestre Philharmonique de Vienne"
+      ]
     },
     {
       "titre": "Ambiance méridionale à Graz",
@@ -45,9 +52,39 @@
     },
     {
       "titre": "Passion Nature, Autriche",
-      "date": "2011-09-13"
+      "date": "2011-09-13",
+      "noms": [
+        "Forêt Viennoise",
+        "Suivez Natalie"
+      ]
     }
   ],
   "derniere_activite": "2011-11-10",
-  "frequence_jours": 0
+  "frequence_jours": 0,
+  "passages": [
+    {
+      "t": "Passion Nature, Autriche",
+      "d": "2011-09-13",
+      "n": [
+        "Passion Nature",
+        "Forêt Viennoise",
+        "Suivez Natalie"
+      ]
+    },
+    {
+      "t": "L'Autriche: la culture au coeur",
+      "d": "2011-11-03",
+      "n": [
+        "Dominique Meyer",
+        "Orchestre Philharmonique de Vienne"
+      ]
+    },
+    {
+      "t": "Vienne tendance",
+      "d": "2011-11-10",
+      "n": [
+        "Plexus Solaire"
+      ]
+    }
+  ]
 }

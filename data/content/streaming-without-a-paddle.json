@@ -29,36 +29,570 @@
   "updatedAt": "2026-05-17",
   "episodes_recents": [
     {
+      "titre": "Ep. 201 Review of \"The Man with the Bag\" a Prime Video Original",
+      "date": "2026-12-11",
+      "noms": [
+        "Prime Video",
+        "Arnold Schwarzenegger",
+        "Alan Ritchson",
+        "Christmas Eve",
+        "Elf Swizzle",
+        "Million New York",
+        "Christmas Classic"
+      ],
+      "audio": "https://anchor.fm/s/b71155c8/podcast/play/131162712/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2F3413be42-962f-f2c4-9a23-3191038fb35e.mp3",
+      "duree": 2526
+    },
+    {
+      "titre": "Ep. 200 Review of \"Guarding Stars\" a Netflix Original",
+      "date": "2026-12-04",
+      "noms": [
+        "Netflix Holiday Romantic Comedy",
+        "Guarding Stars",
+        "Jack Stapleton",
+        "Hannah Brooks",
+        "Streaming Without"
+      ],
+      "audio": "https://anchor.fm/s/b71155c8/podcast/play/130674657/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-4%2Fb7a7f4c4-01d7-8676-5208-d22061380b55.mp3",
+      "duree": 2784
+    },
+    {
       "titre": "Ep. 199 Review of \"12 Dates of Christmas\" Hulu / Disney + Original",
       "date": "2026-11-27",
+      "noms": [
+        "Lucy Hale",
+        "Penelope Ann Miller",
+        "Kahyun Kim",
+        "Ultimately Mr"
+      ],
       "audio": "https://anchor.fm/s/b71155c8/podcast/play/130217600/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-27%2F62b77f3b-2f13-4169-ff6d-8784efff78d2.mp3",
       "duree": 2443
     },
     {
       "titre": "Ep. 198 Review of \"Misty Green\" a Netflix Original",
       "date": "2026-11-20",
+      "noms": [
+        "Chris Rock",
+        "Emmy Award",
+        "Misty Green"
+      ],
       "audio": "https://anchor.fm/s/b71155c8/podcast/play/129809600/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-20%2F38986f86-4fbe-0ba1-7bd0-8415ef1d0055.mp3",
       "duree": 1820
     },
     {
       "titre": "Ep. 197 Review of \"A Dog's Perfect Christmas\" a Netflix Original",
       "date": "2026-11-13",
+      "noms": [
+        "Dog's Perfect Christmas",
+        "Dennis Quaid",
+        "Thomas Haden Church",
+        "Brooke Lena Johnson",
+        "Milo Ventimiglia",
+        "Mary Steenburgen"
+      ],
       "audio": "https://anchor.fm/s/b71155c8/podcast/play/129384148/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2Ff101e715-d68a-f8a6-ba7f-83568f36998e.mp3",
       "duree": 1915
-    },
-    {
-      "titre": "Ep. 196 Review of \"The Invite\" a HBO Max Presentation",
-      "date": "2026-11-06",
-      "audio": "https://anchor.fm/s/b71155c8/podcast/play/128931807/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-6%2F64d35984-6ca4-d056-4805-5a9dad21fc67.mp3",
-      "duree": 1911
-    },
-    {
-      "titre": "Ep. 195 Review of \"BACKROOMS\" a HBO Acquisition",
-      "date": "2026-10-30",
-      "audio": "https://anchor.fm/s/b71155c8/podcast/play/128426566/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-30%2F8eaa11bb-d199-f496-9f66-a7081aa5a0ce.mp3",
-      "duree": 1673
     }
   ],
-  "derniere_activite": "2026-11-27",
-  "frequence_jours": 6
+  "derniere_activite": "2026-12-11",
+  "frequence_jours": 6,
+  "passages": [
+    {
+      "t": "Ep. 201 Review of \"The Man with the Bag\" a Prime Video Original",
+      "d": "2026-12-11",
+      "n": [
+        "Prime Video Original",
+        "Prime Video",
+        "Arnold Schwarzenegger",
+        "Alan Ritchson",
+        "Christmas Eve"
+      ]
+    },
+    {
+      "t": "Ep. 200 Review of \"Guarding Stars\" a Netflix Original",
+      "d": "2026-12-04",
+      "n": [
+        "Guarding Stars",
+        "Netflix Original",
+        "Netflix Holiday Romantic Comedy",
+        "Jack Stapleton",
+        "Hannah Brooks"
+      ]
+    },
+    {
+      "t": "Ep. 199 Review of \"12 Dates of Christmas\" Hulu / Disney + Original",
+      "d": "2026-11-27",
+      "n": [
+        "Lucy Hale",
+        "Penelope Ann Miller",
+        "Kahyun Kim",
+        "Ultimately Mr"
+      ]
+    },
+    {
+      "t": "Ep. 198 Review of \"Misty Green\" a Netflix Original",
+      "d": "2026-11-20",
+      "n": [
+        "Misty Green",
+        "Netflix Original",
+        "Chris Rock",
+        "Emmy Award"
+      ]
+    },
+    {
+      "t": "Ep. 197 Review of \"A Dog's Perfect Christmas\" a Netflix Original",
+      "d": "2026-11-13",
+      "n": [
+        "Dog's Perfect Christmas",
+        "Netflix Original",
+        "Dennis Quaid",
+        "Thomas Haden Church",
+        "Brooke Lena Johnson"
+      ]
+    },
+    {
+      "t": "Ep. 196 Review of \"The Invite\" a HBO Max Presentation",
+      "d": "2026-11-06",
+      "n": [
+        "Max Presentation",
+        "Starring Olivia Wilde",
+        "Penélope Cruz",
+        "Seth Rogan",
+        "Edward Norton"
+      ]
+    },
+    {
+      "t": "Ep. 195 Review of \"BACKROOMS\" a HBO Acquisition",
+      "d": "2026-10-30",
+      "n": [
+        "Chiwetel Ejiofor"
+      ]
+    },
+    {
+      "t": "Ep. 194 Review of \"Clown Panic\" a HULU Original Documentary",
+      "d": "2026-10-23",
+      "n": [
+        "Clown Panic",
+        "Original Documentary",
+        "Ed Perkins"
+      ]
+    },
+    {
+      "t": "Ep. 193 Review of \"Matchbox: The Movie\" an Apple TV Original",
+      "d": "2026-10-16",
+      "n": [
+        "John Cena",
+        "Jessica Biel",
+        "Arturo Castro",
+        "Sam Richardson"
+      ]
+    },
+    {
+      "t": "Ep. 192 Review of \"Send Help\" a Hulu Acquisition",
+      "d": "2026-10-09",
+      "n": [
+        "Send Help",
+        "Hulu Acquisition",
+        "There Linda",
+        "Sam Raimi"
+      ]
+    },
+    {
+      "t": "Ep. 191 Review of \"PITFALL\" a Prime Video Acquisition",
+      "d": "2026-10-02",
+      "n": [
+        "Prime Video Acquisition",
+        "Prime Video"
+      ]
+    },
+    {
+      "t": "Ep. 190 Review of \"Call My Agent\" a Netflix Original",
+      "d": "2026-09-25",
+      "n": [
+        "Call My Agent",
+        "Netflix Original"
+      ]
+    },
+    {
+      "t": "Ep. 189 Review of \"The Runner\" a Prime Video Original",
+      "d": "2026-09-18",
+      "n": [
+        "Prime Video Original",
+        "Gal Gadot",
+        "Prime Video",
+        "Damian Lewis"
+      ]
+    },
+    {
+      "t": "Ep. 188 Review of \"MAYDAY\" an Apple TV Original",
+      "d": "2026-09-11",
+      "n": [
+        "Kenneth Branagh",
+        "Ryan Reynolds",
+        "Cold War Russia",
+        "Troy Brennan",
+        "Nikolai Ustinov"
+      ]
+    },
+    {
+      "t": "Ep. 187 Review of \"The Whisper Man\" a Netflix Original",
+      "d": "2026-09-04",
+      "n": [
+        "Whisper Man",
+        "Netflix Original",
+        "Adam Scott",
+        "Michelle Monaghan",
+        "Robert De Niro"
+      ]
+    },
+    {
+      "t": "Ep. 186 Review of \"Good Fortune\" a Prime Video Acquisition",
+      "d": "2026-08-28",
+      "n": [
+        "Good Fortune",
+        "Prime Video Acquisition",
+        "Streaming Without",
+        "Aziz Ansari",
+        "Keanu Reeves"
+      ]
+    },
+    {
+      "t": "Ep. 185 Review of \"Don't Say Good Luck\" a Netflix Original",
+      "d": "2026-08-21",
+      "n": [
+        "Don't Say Good Luck",
+        "Netflix Original",
+        "Adam Sandler",
+        "Sunny Sandler",
+        "Melanie Lynskey"
+      ]
+    },
+    {
+      "t": "Ep. 184 Review of \"The Last House\" a Netflix Original",
+      "d": "2026-08-14",
+      "n": [
+        "Last House",
+        "Netflix Original"
+      ]
+    },
+    {
+      "t": "Ep. 183 Review of \"The Dink\" an Apple TV Original",
+      "d": "2026-08-07",
+      "n": [
+        "Jake Johnson",
+        "Mary Steenburgen",
+        "Ed Harris",
+        "Aaron Chen",
+        "Lynne Marie"
+      ]
+    },
+    {
+      "t": "Ep. 182 Review of \"Masters of the Universe\" a Prime Video Original",
+      "d": "2026-07-31",
+      "n": [
+        "Prime Video Original",
+        "Comic Universe",
+        "Gray Skull"
+      ]
+    },
+    {
+      "t": "Ep. 181 Review of \"NEVER CHANGE\" a HULU Original",
+      "d": "2026-07-24",
+      "n": [
+        "Never Change",
+        "John Reynolds",
+        "Sofia Black",
+        "Jo Firestone",
+        "Gary Richardson"
+      ]
+    },
+    {
+      "t": "Ep. 180 Review of \"Enola Holmes 3\" a Netflix Original",
+      "d": "2026-07-17",
+      "n": [
+        "Enola Holmes",
+        "Netflix Original",
+        "Netflix Enola Holmes",
+        "Millie Bobby Brown",
+        "Henry Cavill"
+      ]
+    },
+    {
+      "t": "Ep. 179 Review of \"Roommates\" & \"In the Hand of Dante\"",
+      "d": "2026-07-10",
+      "n": [
+        "Sadie Sandler",
+        "Chloe East"
+      ]
+    },
+    {
+      "t": "Ep. 178 Review of \"Little Brother\" - a Netflix Original",
+      "d": "2026-07-03",
+      "n": [
+        "Little Brother",
+        "Netflix Original",
+        "John Cena",
+        "Eric André",
+        "Michelle Monaghan"
+      ]
+    },
+    {
+      "t": "Ep. 177 Review of \"Voicemails for Isabelle\"",
+      "d": "2026-06-26",
+      "n": [
+        "Zoey Deutch",
+        "Nick Robinson"
+      ]
+    },
+    {
+      "t": "Ep. 176 Review of \"They Will Kill You\" - HBO Max Presentation",
+      "d": "2026-06-19",
+      "n": [
+        "They Will Kill You",
+        "Max Presentation",
+        "Zazie Beetz",
+        "Patricia Arquette",
+        "Heather Graham"
+      ]
+    },
+    {
+      "t": "Ep. 175 Review of \"OFFICE ROMANCE\" a Netflix Original Movie",
+      "d": "2026-06-12",
+      "n": [
+        "Netflix Original Movie",
+        "Netflix Rom",
+        "Office Romance",
+        "Jennifer Lopez",
+        "Brett Goldstein"
+      ]
+    },
+    {
+      "t": "Ep. 174 Review of \"SWAPPED\" - Netflix Animation Original",
+      "d": "2026-06-05",
+      "n": [
+        "Netflix Animation Original",
+        "Juno Temple",
+        "Tracy Morgan",
+        "After Ollie"
+      ]
+    },
+    {
+      "t": "Ep. 1`73 a Review of \"Ladies First\" - Netflix Original Feature",
+      "d": "2026-05-29",
+      "n": [
+        "Ladies First",
+        "Netflix Original Feature",
+        "Sacha Baron Cohen",
+        "Rosamund Pike",
+        "Creative Director"
+      ]
+    },
+    {
+      "t": "Ep. 172 a Review of \"The Punisher: One Last Kill\" - Disney + Original",
+      "d": "2026-05-22",
+      "n": [
+        "One Last Kill",
+        "Frank Castle",
+        "Jon Bernthal",
+        "Judith Light"
+      ]
+    },
+    {
+      "t": "Ep. 171 a Review of \"Remarkably Bright Creatures\" a Netflix Original",
+      "d": "2026-05-15",
+      "n": [
+        "Remarkably Bright Creatures",
+        "Netflix Original",
+        "Sally Field",
+        "Lewis Pullman"
+      ]
+    },
+    {
+      "t": "Ep. 170 a review of \"APEX\" - Netflix Original",
+      "d": "2026-05-08",
+      "n": [
+        "Netflix Original",
+        "Charlize Theron",
+        "Taron Egerton"
+      ]
+    },
+    {
+      "t": "Ep. 169 \"THRASH\" - Netflix Original",
+      "d": "2026-05-01",
+      "n": [
+        "Netflix Original"
+      ]
+    },
+    {
+      "t": "Ep. 168 \"BALLSUP\" - Prime Video Original Review",
+      "d": "2026-04-24",
+      "n": [
+        "Prime Video Original Review",
+        "Prime Video",
+        "Mark Wahlberg",
+        "Paul Walter Hauser",
+        "Brazilian World Cup"
+      ]
+    },
+    {
+      "t": "Ep. 167 \"OUTCOME\" - Apple TV Original",
+      "d": "2026-04-17",
+      "n": [
+        "Keanu Reeves",
+        "Jonah Hill",
+        "Cameron Diaz",
+        "Matt Bomer"
+      ]
+    },
+    {
+      "t": "Ep. 166 \"Pizza Movie\" - Hulu Original",
+      "d": "2026-04-10",
+      "n": [
+        "Pizza Movie",
+        "Hulu Original",
+        "Gaten Matarazzo",
+        "Stranger Things",
+        "Sean Giambrone"
+      ]
+    },
+    {
+      "t": "Ep. 165 \"MERCY\" - Prime Video Original",
+      "d": "2026-03-27",
+      "n": [
+        "Prime Video Original",
+        "Streaming Without",
+        "Paddle' Andrew",
+        "Chris Pratt",
+        "Rebecca Ferguson Prime Video"
+      ]
+    },
+    {
+      "t": "Ep. 164 \"The Bluff\" - Prime Video Original",
+      "d": "2026-03-20",
+      "n": [
+        "Prime Video Original",
+        "Prime Video",
+        "Priyanka Chopra",
+        "Karl Urban"
+      ]
+    },
+    {
+      "t": "Ep. 163 \"WAR MACHINE\" - Netflix Original",
+      "d": "2026-03-13",
+      "n": [
+        "Netflix Original",
+        "Alan Ritchson",
+        "Army Ranger School"
+      ]
+    },
+    {
+      "t": "Ep. 162 \"In The Blink of an Eye\" - Disney / Hulu Original",
+      "d": "2026-03-06",
+      "n": [
+        "In The Blink",
+        "Hulu Original",
+        "Hulu Sci-Fi Drama",
+        "Rashida Jones",
+        "Jorge Vargas"
+      ]
+    },
+    {
+      "t": "Ep. 161 \"Bugonia\" - Peacock Presentation",
+      "d": "2026-02-27",
+      "n": [
+        "Peacock Presentation",
+        "Academy Award",
+        "Jesse Plemons",
+        "Emma Stone Sci-Fi",
+        "Emma Stone"
+      ]
+    },
+    {
+      "t": "Ep. 160 \"Eternity\" - Apple TV Original",
+      "d": "2026-02-20",
+      "n": [
+        "Miles Teller",
+        "Elizabeth Olsen",
+        "Callum Turner",
+        "As Larry"
+      ]
+    },
+    {
+      "t": "Ep. 159 \"Smashing Machine\" - HBO Max Presentation",
+      "d": "2026-02-13",
+      "n": [
+        "Smashing Machine",
+        "Max Presentation",
+        "Emily Blunt",
+        "Mark Kerr's"
+      ]
+    },
+    {
+      "t": "Ep. 158 \"The Wrecking Crew\" - Prime Video Original",
+      "d": "2026-02-06",
+      "n": [
+        "Wrecking Crew",
+        "Prime Video Original",
+        "Prime Video"
+      ]
+    },
+    {
+      "t": "Ep. 157 \"Frankenstein\" - Netflix Original",
+      "d": "2026-02-02",
+      "n": [
+        "Netflix Original",
+        "Jacob Elordi",
+        "Oscar Isaac",
+        "Christoph Waltz",
+        "Mia Goth"
+      ]
+    },
+    {
+      "t": "Ep. 156 \"The Rip\" - A Netflix Original",
+      "d": "2026-01-26",
+      "n": [
+        "Netflix Original",
+        "Matt Damon",
+        "Co-starring Sasha Calle",
+        "Teyana Taylor",
+        "Steven Yeun"
+      ]
+    },
+    {
+      "t": "Ep. 155 - \"People We Meet on Vacation\" - a Netflix Original",
+      "d": "2026-01-19",
+      "n": [
+        "People We Meet",
+        "Netflix Original",
+        "Emily Bader",
+        "Tom Blyth"
+      ]
+    },
+    {
+      "t": "Ep. 154(Podcast) - \"MERV\" - A Prime Video Original",
+      "d": "2026-01-12",
+      "n": [
+        "Prime Video Original",
+        "Charlie Cox",
+        "Zooey Deschenel"
+      ]
+    },
+    {
+      "t": "Ep. 153(Podcast) - \"The Great Flood\" - A Netflix Original",
+      "d": "2026-01-05",
+      "n": [
+        "Great Flood",
+        "Netflix Original",
+        "Netflix South Korean"
+      ]
+    },
+    {
+      "t": "Ep. 152(Podcast) - \"2025 Year In Review\" - a SWAP Original",
+      "d": "2025-12-29",
+      "n": [
+        "Year In Review",
+        "Streaming Without"
+      ]
+    }
+  ]
 }

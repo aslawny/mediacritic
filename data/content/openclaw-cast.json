@@ -28,6 +28,18 @@
   "updatedAt": "2026-05-28",
   "episodes_recents": [
     {
+      "titre": "OpenClaw Can Wake Your Local Model. Will the Morning Job Finish?",
+      "date": "2026-12-11",
+      "audio": "https://anchor.fm/s/10f77d9e4/podcast/play/131165281/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2F0223f835-ca1c-5be6-d2be-c51ac267ca06.mp3",
+      "duree": 1123
+    },
+    {
+      "titre": "OpenClaw Can Run on Postgres Now. Most Home Setups Should Say No",
+      "date": "2026-12-04",
+      "audio": "https://anchor.fm/s/10f77d9e4/podcast/play/130704241/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-4%2F79662cd6-864a-aa5d-66fb-e46a483c6370.mp3",
+      "duree": 933
+    },
+    {
       "titre": "Removed From Your OpenClaw Discord Allowlist, Still Let In: The Fix",
       "date": "2026-11-27",
       "audio": "https://anchor.fm/s/10f77d9e4/podcast/play/130238239/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-27%2F6990c02f-c3b3-d6a4-a928-68df089986d7.mp3",
@@ -44,20 +56,359 @@
       "date": "2026-11-15",
       "audio": "https://anchor.fm/s/10f77d9e4/podcast/play/129459634/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-15%2Fabdff002-e016-ffad-eef7-012d4ac871a8.mp3",
       "duree": 976
-    },
-    {
-      "titre": "New Models Now Reach OpenClaw Without an Update: What Changes for Your Gateway",
-      "date": "2026-11-08",
-      "audio": "https://anchor.fm/s/10f77d9e4/podcast/play/129066426/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-8%2F080770bb-3579-5a4f-e0a7-f880644a2aeb.mp3",
-      "duree": 369
-    },
-    {
-      "titre": "OpenClaw's Workspace Fix: Test the Tool Route You Use",
-      "date": "2026-10-30",
-      "audio": "https://anchor.fm/s/10f77d9e4/podcast/play/128444790/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-30%2F34601e2e-1329-01fd-8934-a5df9be7e92a.mp3",
-      "duree": 489
     }
   ],
-  "derniere_activite": "2026-11-27",
-  "frequence_jours": 7
+  "derniere_activite": "2026-12-11",
+  "frequence_jours": 6,
+  "passages": [
+    {
+      "t": "OpenClaw Can Wake Your Local Model. Will the Morning Job Finish?",
+      "d": "2026-12-11",
+      "n": [
+        "Can Wake Your Local",
+        "Morning Job Finish"
+      ]
+    },
+    {
+      "t": "OpenClaw Can Run on Postgres Now. Most Home Setups Should Say No",
+      "d": "2026-12-04",
+      "n": [
+        "Can Run",
+        "Postgres Now",
+        "Most Home Setups Should"
+      ]
+    },
+    {
+      "t": "Removed From Your OpenClaw Discord Allowlist, Still Let In: The Fix",
+      "d": "2026-11-27",
+      "n": [
+        "Removed From Your",
+        "Discord Allowlist",
+        "Still Let In"
+      ]
+    },
+    {
+      "t": "An Interrupted OpenClaw Update Can Leave Its Package Missing: What the New Fix Protects",
+      "d": "2026-11-21",
+      "n": [
+        "Update Can Leave Its",
+        "Package Missing",
+        "New Fix Protects"
+      ]
+    },
+    {
+      "t": "OpenClaw Stops Calling a Silent Tool Failure a Success: How to Check Your Agent Really Finished",
+      "d": "2026-11-15",
+      "n": [
+        "Stops Calling",
+        "Silent Tool Failure",
+        "Check Your Agent Really"
+      ]
+    },
+    {
+      "t": "New Models Now Reach OpenClaw Without an Update: What Changes for Your Gateway",
+      "d": "2026-11-08",
+      "n": [
+        "New Models Now Reach"
+      ]
+    },
+    {
+      "t": "OpenClaw's Workspace Fix: Test the Tool Route You Use",
+      "d": "2026-10-30",
+      "n": [
+        "Workspace Fix",
+        "Tool Route You Use",
+        "Includes Skill",
+        "We're Automating This"
+      ]
+    },
+    {
+      "t": "OpenClaw's Update Can Refuse Your Node Version. Check This First",
+      "d": "2026-10-23",
+      "n": [
+        "Update Can Refuse Your",
+        "Node Version",
+        "Check This First"
+      ]
+    },
+    {
+      "t": "OpenClaw's New Release Has an Older Version Number",
+      "d": "2026-10-15",
+      "n": [
+        "New Release Has",
+        "Older Version Number",
+        "Hosts Cleo"
+      ]
+    },
+    {
+      "t": "OpenClaw 2026.10.2 Fixes Upgrades, Lost Replies, and Secret Leaks",
+      "d": "2026-10-12",
+      "n": [
+        "Fixes Upgrades",
+        "Lost Replies",
+        "Secret Leaks",
+        "Hosts Cleo"
+      ]
+    },
+    {
+      "t": "OpenClaw Enterprise Is for Pilots: 4 Checks Before an Agent Touches Your Files",
+      "d": "2026-10-03",
+      "n": [
+        "Enterprise Is",
+        "Checks Before",
+        "Agent Touches Your Files",
+        "Hosts Cleo"
+      ]
+    },
+    {
+      "t": "OpenClaw's Mac Update Broke. What Does Rollback Really Save?",
+      "d": "2026-09-25",
+      "n": [
+        "Mac Update Broke",
+        "Does Rollback Really",
+        "Hosts Cleo"
+      ]
+    },
+    {
+      "t": "OpenAI's Agents Left Notes for Their Future Selves. Your OpenClaw Does Too.",
+      "d": "2026-09-18",
+      "n": [
+        "Agents Left Notes",
+        "Their Future Selves",
+        "Does Too",
+        "Hosts Cleo"
+      ]
+    },
+    {
+      "t": "OpenClaw's New Share Link Includes Your Future Messages",
+      "d": "2026-09-11",
+      "n": [
+        "New Share Link Includes",
+        "Future Messages",
+        "Hosts Cleo",
+        "Skill Workshop"
+      ]
+    },
+    {
+      "t": "OpenClaw 2.0's Repair Command Deletes What It Doesn't Recognize",
+      "d": "2026-09-05",
+      "n": [
+        "Repair Command Deletes What",
+        "It Doesn't Recognize",
+        "Hosts Cleo"
+      ]
+    },
+    {
+      "t": "Your Agent Read a Blocked Attack—Then Ran It",
+      "d": "2026-08-28",
+      "n": [
+        "Agent Read",
+        "Blocked Attack",
+        "Then Ran It",
+        "Hosts Cleo"
+      ]
+    },
+    {
+      "t": "One Runaway AI Agent Can Spend Past Your Budget",
+      "d": "2026-08-25",
+      "n": [
+        "One Runaway",
+        "Agent Can Spend Past",
+        "Hosts Cleo",
+        "Agent Budget Breaker"
+      ]
+    },
+    {
+      "t": "Two AI Agents Can Turn Your Server Against Itself",
+      "d": "2026-08-14",
+      "n": [
+        "Agents Can Turn Your",
+        "Server Against Itself",
+        "Controlled Anthropic",
+        "Task Lease Guard"
+      ]
+    },
+    {
+      "t": "Your OpenClaw Updates Need a Canary, Not Courage",
+      "d": "2026-08-02",
+      "n": [
+        "Updates Need",
+        "Not Courage",
+        "Release Sentinel"
+      ]
+    },
+    {
+      "t": "Your OpenClaw Cron Jobs Can Reschedule Themselves",
+      "d": "2026-07-24",
+      "n": [
+        "Cron Jobs Can Reschedule",
+        "Cadence Guard"
+      ]
+    },
+    {
+      "t": "OpenClaw 2026.7.1 Fixes the Control-Room Problem",
+      "d": "2026-07-14",
+      "n": [
+        "Control-Room Problem"
+      ]
+    },
+    {
+      "t": "The Tiny Local Model That Changes Your Agent Budget",
+      "d": "2026-06-26",
+      "n": [
+        "Tiny Local Model",
+        "Changes Your Agent"
+      ]
+    },
+    {
+      "t": "Let Your Agent Search Without Snooping",
+      "d": "2026-06-19",
+      "n": [
+        "Let Your Agent Search",
+        "Without Snooping"
+      ]
+    },
+    {
+      "t": "Microsoft Built the Sandbox Agents Desperately Needed",
+      "d": "2026-06-05",
+      "n": [
+        "Microsoft Built",
+        "Sandbox Agents Desperately Needed"
+      ]
+    },
+    {
+      "t": "The Agent Receipt That Prevents Automation Disasters",
+      "d": "2026-05-29",
+      "n": [
+        "Agent Receipt That",
+        "Prevents Automation Disasters"
+      ]
+    },
+    {
+      "t": "The Memory Problem Breaking Real AI Automations",
+      "d": "2026-05-22",
+      "n": [
+        "Memory Problem Breaking"
+      ]
+    },
+    {
+      "t": "Cut OpenClaw Boot Tokens by 43 Percent",
+      "d": "2026-05-16",
+      "n": [
+        "Boot Tokens"
+      ]
+    },
+    {
+      "t": "OpenClaw Just Got Stable Releases — Is There Any Reason to Use Hermes Now?",
+      "d": "2026-05-08",
+      "n": [
+        "Just Got Stable Releases",
+        "There Any Reason",
+        "Use Hermes Now"
+      ]
+    },
+    {
+      "t": "The Release That Broke Everything — And What the Community Actually Wants",
+      "d": "2026-05-05",
+      "n": [
+        "Release That Broke",
+        "And What",
+        "Community Actually Wants"
+      ]
+    },
+    {
+      "t": "The OpenClaw Community's \"Don't Give Up\" Post Hit Different This Week",
+      "d": "2026-04-24",
+      "n": [
+        "Don't Give Up",
+        "Post Hit Different This"
+      ]
+    },
+    {
+      "t": "My OpenClaw Texted My Ex — And Other Things That Happened This Week",
+      "d": "2026-04-17",
+      "n": [
+        "Texted My Ex",
+        "And Other Things That",
+        "Happened This Week",
+        "Open Claw Cast"
+      ]
+    },
+    {
+      "t": "The Local LLM That Actually Works With OpenClaw (And the Cost-Killing Setup Nobody Talks About)",
+      "d": "2026-04-10",
+      "n": [
+        "Actually Works With",
+        "Cost-Killing Setup Nobody Talks",
+        "Claude Code"
+      ]
+    },
+    {
+      "t": "88 Million Tokens, $40, and the Workspace Compiler Saving Everyone's Money",
+      "d": "2026-04-03",
+      "n": [
+        "Million Tokens",
+        "Workspace Compiler Saving Everyone's",
+        "Raspberry Pi"
+      ]
+    },
+    {
+      "t": "The OpenClaw Setup Guy Serving 10+ NYC Clients Revealed Everything",
+      "d": "2026-03-30",
+      "n": [
+        "Setup Guy Serving",
+        "Clients Revealed Everything"
+      ]
+    },
+    {
+      "t": "OpenClaw Just Unlocked 800 New Tools in One Update — Here's What That Actually Means",
+      "d": "2026-03-20",
+      "n": [
+        "Just Unlocked",
+        "New Tools",
+        "One Update",
+        "Here's What That Actually",
+        "Claude Code"
+      ]
+    },
+    {
+      "t": "The OpenClaw Stock Bot That Blew Up a Portfolio — And What the Community Learned",
+      "d": "2026-03-13",
+      "n": [
+        "Stock Bot That Blew",
+        "And What",
+        "Community Learned",
+        "Mac Mini"
+      ]
+    },
+    {
+      "t": "The AI Agent That Thinks While You Sleep",
+      "d": "2026-03-06",
+      "n": [
+        "Agent That Thinks While",
+        "You Sleep",
+        "Open Claw Cast"
+      ]
+    },
+    {
+      "t": "The Email Nuke, the Secrets Vault, and Your AI's Soul",
+      "d": "2026-02-27",
+      "n": [
+        "Email Nuke",
+        "Secrets Vault",
+        "Open Claw Cast"
+      ]
+    },
+    {
+      "t": "The Token Bonfire: How One Cron Job Ate Everything",
+      "d": "2026-02-24",
+      "n": [
+        "Token Bonfire",
+        "One Cron Job",
+        "Ate Everything",
+        "Open Claw Cast",
+        "Apple Watch"
+      ]
+    }
+  ]
 }

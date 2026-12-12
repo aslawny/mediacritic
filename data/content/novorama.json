@@ -26,31 +26,633 @@
   "updatedAt": "2026-09-17",
   "episodes_recents": [
     {
+      "titre": "Novorama du 7 Decembre 2026 avec KOKOKO! en interview aux TransMusicales",
+      "date": "2026-12-07",
+      "noms": [
+        "Plasticine Paul",
+        "Planta Industrial",
+        "Bazo Banga Phantom Touch",
+        "Alarm Clock Its Sunday",
+        "Private Agenda",
+        "Feather Valérian",
+        "Feels Like Home Dual",
+        "Turn This Round Eden"
+      ],
+      "audio": "https://radio-campus-paris.podcasts.another.cloud/podcasts/novorama-du-7-decembre-2026-avec-ko-2026-12-07-FXRivA0P.mp3"
+    },
+    {
+      "titre": "Novorama du 30 novembre 2026",
+      "date": "2026-11-30",
+      "noms": [
+        "Lovers Rocketship",
+        "Thao Nguyen",
+        "Fossils Thao Nguyen",
+        "Catch As Catch Can",
+        "Neko Case Ex",
+        "Sleep Ex",
+        "Even Real",
+        "Model Citizen Clinic"
+      ],
+      "audio": "https://radio-campus-paris.podcasts.another.cloud/podcasts/novorama-du-30-novembre-2026-11-25-aYj5jitR.mp3"
+    },
+    {
       "titre": "Novorama du 23 Novembre 2026 - spéciale Trans Musicales / Bars En trans",
       "date": "2026-11-23",
+      "noms": [
+        "Magi Merlin",
+        "Casablanca Drivers",
+        "Est Vilaine",
+        "Pobuvai Na Dni Jersey",
+        "Cut Face",
+        "Tomorrow's Echo Brother Wallace",
+        "Electric Love",
+        "Mokili Azizam"
+      ],
       "audio": "https://radio-campus-paris.podcasts.another.cloud/podcasts/novorama-du-23-novembre-2026-spec-2026-11-23-6RciIcVE.mp3"
     },
     {
       "titre": "Novorama du 16 Novembre 2026",
       "date": "2026-11-16",
+      "noms": [
+        "Sen Morimoto",
+        "Leave It All Behind",
+        "Chewing Gum Michael Nau",
+        "New Slack Michael Nau",
+        "Popfly Claud",
+        "Reach Claud",
+        "Owe You Paper Jam",
+        "Ojos De Luneta Paper"
+      ],
       "audio": "https://radio-campus-paris.podcasts.another.cloud/podcasts/novorama-du-16-novembre-2026-2026-11-16-Oz1ahzlt.mp3"
     },
     {
       "titre": "Novorama du 9 Novembre 2026",
       "date": "2026-11-09",
+      "noms": [
+        "Jacques Greene",
+        "Jonah Yano",
+        "Ensemble Gayance",
+        "Podjab Dummy",
+        "Touch The Perfect Speed",
+        "Ella Thompson",
+        "Weakness Ella Thompson",
+        "Known Stranger Mireal"
+      ],
       "audio": "https://radio-campus-paris.podcasts.another.cloud/podcasts/novorama-du-9-novembre-2026-2026-11-09-CnY10ySn.mp3"
-    },
-    {
-      "titre": "Novorama du 2 Novembre avec interview de Thomas Prunier (Pont Neuf Records)",
-      "date": "2026-11-02",
-      "audio": "https://radio-campus-paris.podcasts.another.cloud/podcasts/novorama-du-2-novembre-avec-intervi-2026-11-02-mpTtElIP.mp3"
-    },
-    {
-      "titre": "Novorama du 26 octobre 2026",
-      "date": "2026-10-26",
-      "audio": "https://radio-campus-paris.podcasts.another.cloud/podcasts/novorama-du-26-octobre-2026-2026-10-26-qH0oMET5.mp3"
     }
   ],
-  "derniere_activite": "2026-11-23",
-  "frequence_jours": 7
+  "derniere_activite": "2026-12-07",
+  "frequence_jours": 7,
+  "passages": [
+    {
+      "t": "Novorama du 7 Decembre 2026 avec KOKOKO! en interview aux TransMusicales",
+      "d": "2026-12-07",
+      "n": [
+        "Plasticine Paul",
+        "Planta Industrial",
+        "Bazo Banga Phantom Touch",
+        "Alarm Clock Its Sunday",
+        "Private Agenda"
+      ]
+    },
+    {
+      "t": "Novorama du 30 novembre 2026",
+      "d": "2026-11-30",
+      "n": [
+        "Lovers Rocketship",
+        "Thao Nguyen",
+        "Fossils Thao Nguyen",
+        "Catch As Catch Can",
+        "Neko Case Ex"
+      ]
+    },
+    {
+      "t": "Novorama du 23 Novembre 2026 - spéciale Trans Musicales / Bars En trans",
+      "d": "2026-11-23",
+      "n": [
+        "Trans Musicales",
+        "Bars En",
+        "Magi Merlin",
+        "Casablanca Drivers",
+        "Est Vilaine"
+      ]
+    },
+    {
+      "t": "Novorama du 16 Novembre 2026",
+      "d": "2026-11-16",
+      "n": [
+        "Sen Morimoto",
+        "Leave It All Behind",
+        "Chewing Gum Michael Nau",
+        "New Slack Michael Nau",
+        "Popfly Claud"
+      ]
+    },
+    {
+      "t": "Novorama du 9 Novembre 2026",
+      "d": "2026-11-09",
+      "n": [
+        "Jacques Greene",
+        "Jonah Yano",
+        "Ensemble Gayance",
+        "Podjab Dummy",
+        "Touch The Perfect Speed"
+      ]
+    },
+    {
+      "t": "Novorama du 2 Novembre avec interview de Thomas Prunier (Pont Neuf Records)",
+      "d": "2026-11-02",
+      "n": [
+        "Thomas Prunier",
+        "Pont Neuf Records",
+        "Panda Bear",
+        "Every Single Weekend",
+        "Girl Ultra"
+      ]
+    },
+    {
+      "t": "Novorama du 26 octobre 2026",
+      "d": "2026-10-26",
+      "n": [
+        "Ignition Kaitlyn Aurelia Smith",
+        "Kaitlyn Aurelia Smith",
+        "I'm Just Being Honest",
+        "Vanishing Twin",
+        "Sugar Stone Vanishing Twin"
+      ]
+    },
+    {
+      "t": "Novorama du 19 octobre 2026",
+      "d": "2026-10-19",
+      "n": [
+        "Leon Bridges",
+        "Happyness Anytime Leon Bridges",
+        "Illusion Bullion",
+        "Roo Bullion",
+        "Damnations Benny Sings"
+      ]
+    },
+    {
+      "t": "Novorama du 12 octobre 2026",
+      "d": "2026-10-12",
+      "n": [
+        "Out Into Us Son",
+        "Endlessly Frankie Rose",
+        "Can’t Be Wrong Frankie",
+        "Olo Ibibio Sound Machine",
+        "You Want To"
+      ]
+    },
+    {
+      "t": "Novorama du 5 octobre 2026",
+      "d": "2026-10-04",
+      "n": [
+        "James Ellis Ford",
+        "People Just Don’t Know",
+        "Ever After Zzzahara",
+        "Speedracer Zzzahara",
+        "Rainy Day Hovvdy"
+      ]
+    },
+    {
+      "t": "Novorama du 28 septembre 2026",
+      "d": "2026-09-28",
+      "n": [
+        "Nicole Miglis",
+        "Shokoufeh Corto",
+        "Blind Yeo",
+        "Tomorrow Blind Yeo",
+        "Hour Glass"
+      ]
+    },
+    {
+      "t": "Novorama du 21 septembre 2026",
+      "d": "2026-09-21",
+      "n": [
+        "Lockup Overmono",
+        "Knight In Shining Prada",
+        "Giving You Up Beacon",
+        "Hang On",
+        "Some Things Never Change"
+      ]
+    },
+    {
+      "t": "Novorama 14 sept 2026 - Nouveautés Été 2026 (2eme partie)",
+      "d": "2026-09-13",
+      "n": [
+        "Nouveautés Été",
+        "You Running From",
+        "Panda Bear",
+        "Graveyard Tone Ranger",
+        "Drive Ebbb"
+      ]
+    },
+    {
+      "t": "Novorama 7 sept 2026 - Nouveautés Été 2026 (1ere partie)",
+      "d": "2026-09-07",
+      "n": [
+        "Nouveautés Été",
+        "Philipp Johann Thimm",
+        "Red Door Pearl",
+        "Wide Awake Hair Control",
+        "Seeing In The Dark"
+      ]
+    },
+    {
+      "t": "Retrospective Novorama 1er semestre 2026",
+      "d": "2026-06-29",
+      "n": [
+        "Retrospective Novorama",
+        "Mojo Fcukers",
+        "James Blake",
+        "Make Something Up Daphni",
+        "Waiting So Long Thundercat"
+      ]
+    },
+    {
+      "t": "Novorama du 22 juin 2026",
+      "d": "2026-06-22",
+      "n": [
+        "Deny La Sécurité",
+        "Détour Boards",
+        "Turning The Page Mouse",
+        "Rock Curry Mouse",
+        "Hallo Shiva Tim Tincher"
+      ]
+    },
+    {
+      "t": "Novorama du 15 juin 2026",
+      "d": "2026-06-15",
+      "n": [
+        "Matias Aguayo",
+        "Sentimientos Encontraos Matias Aguayo",
+        "Roll Odd Beholder",
+        "Internet Famous Odd Beholder",
+        "Drive Feeble"
+      ]
+    },
+    {
+      "t": "Novorama du 8 juin 2026 avec Rubin Steiner en interview",
+      "d": "2026-06-08",
+      "n": [
+        "Rubin Steiner",
+        "Thee Marloes",
+        "I'm Just",
+        "Girl Thee Marloes",
+        "Hotel Malibu Hyd"
+      ]
+    },
+    {
+      "t": "Novorama du 1er Juin 2026",
+      "d": "2026-06-01",
+      "n": [
+        "Genesis Owusu",
+        "Life Keeps Going Genesis",
+        "Ladyhawke Telehealth",
+        "Telehealth Shuffle Telehealth",
+        "Dua Saleh"
+      ]
+    },
+    {
+      "t": "Novorama du 25 mai 2026",
+      "d": "2026-05-25",
+      "n": [
+        "Chinese American Bear",
+        "No No Yeah Yeah",
+        "Forever Lover",
+        "Lemon Twigs",
+        "Just Can't Get Over"
+      ]
+    },
+    {
+      "t": "Novorama du 18 mai 2026",
+      "d": "2026-05-18",
+      "n": [
+        "Nu Genea",
+        "Acelera Nu Genea",
+        "Onenon Pigeon",
+        "Black James Dean Pigeon",
+        "Miami Maya Hawke"
+      ]
+    },
+    {
+      "t": "Novorama du 11 mai 2026",
+      "d": "2026-05-11",
+      "n": [
+        "Miss Grit",
+        "Tourist Mind Miss Grit",
+        "Won’t Count On You",
+        "Rachel Lime",
+        "Jangdan Rachel Lime"
+      ]
+    },
+    {
+      "t": "Novorama du 4 mai 2026",
+      "d": "2026-05-04",
+      "n": [
+        "Silk Scarf Tiga",
+        "Honey Dijon",
+        "Like It Hot",
+        "Greentea Peng",
+        "Jacob Lusk"
+      ]
+    },
+    {
+      "t": "Novorama du 27 avril 2026 avec 21Lab en interview",
+      "d": "2026-04-27",
+      "n": [
+        "Beatback Fcukers",
+        "Like That Pictish Trail",
+        "Pictish Trail",
+        "Sorry Eyes Hannah Lew",
+        "Sunday Hannah Lew"
+      ]
+    },
+    {
+      "t": "Novorama du 20 avril 2026 avec Boreal en interview",
+      "d": "2026-04-20",
+      "n": [
+        "Thing We Call",
+        "Channel Tres",
+        "No More Lies",
+        "Tame Impala",
+        "Arlo Parks"
+      ]
+    },
+    {
+      "t": "Novorama du 13 avril 2026 avec Chien Méchant en interview",
+      "d": "2026-04-12",
+      "n": [
+        "Chien Méchant",
+        "Bell Miner",
+        "Watching The Moon Paula",
+        "Party Line Paula Kelley",
+        "Static Courtney Barnett"
+      ]
+    },
+    {
+      "t": "Novorama du 6 avril 2026",
+      "d": "2026-04-06",
+      "n": [
+        "Avalon Emerson",
+        "Happy Birthday Avalon Emerson",
+        "God Damn",
+        "Shy One",
+        "Can Tell"
+      ]
+    },
+    {
+      "t": "Novorama 20 ans d'interviews Electro avec Laurent Garnier, Etienne de Crecy, Chloé, Irène Dresel et Rone",
+      "d": "2026-03-30",
+      "n": [
+        "Laurent Garnier",
+        "Etienne de Crecy",
+        "Irène Dresel",
+        "Odyssée Maison",
+        "Dan Diamond"
+      ]
+    },
+    {
+      "t": "Novorama du 23 Mars 2026",
+      "d": "2026-03-23",
+      "n": [
+        "James Blake",
+        "Days Go By Alexis",
+        "Lola Kirke Alexis Taylor",
+        "Green Gartside The Notwist",
+        "Teeth The Notwist"
+      ]
+    },
+    {
+      "t": "Novorama du 16 Mars 2026 avec Sunrom en interview",
+      "d": "2026-03-16",
+      "n": [
+        "Memory Be",
+        "Blade Waterbaby",
+        "Call Neighbourly",
+        "Walking Talking Neighbourly",
+        "We’ll Burn That Bridge"
+      ]
+    },
+    {
+      "t": "Novorama du 9 Mars 2026",
+      "d": "2026-03-09",
+      "n": [
+        "Moon Cave",
+        "Asha Puthli",
+        "Bobby Womack",
+        "Dave Jolicoeur",
+        "Jalen Ngonda"
+      ]
+    },
+    {
+      "t": "Novorama du 2 Mars 2026",
+      "d": "2026-03-02",
+      "n": [
+        "Altin Gün",
+        "Neredesin Sen Altin Gün",
+        "Yüze Peaches",
+        "No Lube So Rude",
+        "Whatcha Gonna Do About"
+      ]
+    },
+    {
+      "t": "Novorama du 23 fevrier 2026",
+      "d": "2026-02-23",
+      "n": [
+        "Bruno Pernadas",
+        "Steady Grace Bruno Pernadas",
+        "Luke Temple",
+        "Hungry Animal Luke Temple",
+        "Bed Time For Eddy"
+      ]
+    },
+    {
+      "t": "Novorama du 16 fevrier 2026",
+      "d": "2026-02-16",
+      "n": [
+        "Wax Tailor",
+        "No Dawn To Wake",
+        "Waiting So Long",
+        "Good Night Baby Dina",
+        "Människobarn Dina Ögon"
+      ]
+    },
+    {
+      "t": "Novorama du 9 fevrier 2026",
+      "d": "2026-02-09",
+      "n": [
+        "Atlas Mountains",
+        "Peaux Miroirs Feat",
+        "David Numwami Kula Shaker",
+        "Lucky Number Kula Shaker",
+        "Dust Beneath Our Feet"
+      ]
+    },
+    {
+      "t": "Novorama du 2 fevrier 2026",
+      "d": "2026-02-02",
+      "n": [
+        "Story Ends",
+        "In Search",
+        "Spirit Adapter",
+        "Send Hen Hoose Collective",
+        "Wipe Out Hen Hoose"
+      ]
+    },
+    {
+      "t": "Novorama du 26 janvier 2026",
+      "d": "2026-01-27",
+      "n": [
+        "Sleaford Mods",
+        "Good Life",
+        "No Touch",
+        "Sue Tompkins",
+        "Dry Cleaning"
+      ]
+    },
+    {
+      "t": "Novorama 20 ans d'interviews Pop avec Melody Echo Chamber, Thurston Moore, St. Vincent, Jehnny Beth, Christine",
+      "d": "2026-01-19",
+      "n": [
+        "Melody Echo Chamber",
+        "Thurston Moore",
+        "Jehnny Beth",
+        "Some Time Alone",
+        "Alone John"
+      ]
+    },
+    {
+      "t": "Novorama du 12 Janvier - Espoirs 2026",
+      "d": "2026-01-12",
+      "n": [
+        "Olive Jones",
+        "Kingdom Ear",
+        "Real Life",
+        "Dive Mackeeper",
+        "Yours Thais Sala"
+      ]
+    },
+    {
+      "t": "Novorama du 5 Janvier 2026",
+      "d": "2026-01-04",
+      "n": [
+        "Impossible Dreamers",
+        "Spin Dorvin Borman",
+        "Steel Gunmoll",
+        "Fuck Everything Up Stalagmite",
+        "Break The Cycle Mini"
+      ]
+    },
+    {
+      "t": "Novorama du 29 decembre 2025 - NYE mixtape spéciale",
+      "d": "2025-12-29",
+      "n": [
+        "Daniel Maloso",
+        "Shera Dj Pope",
+        "Merty St Michaels",
+        "Boogie Bruthaz",
+        "Gledd Emi Ömar"
+      ]
+    },
+    {
+      "t": "Novorama retrospective janvier - juin 2025",
+      "d": "2025-12-22",
+      "n": [
+        "Elettra Jasmine",
+        "You Are The Morning",
+        "Sophia Kennedy",
+        "Imaginary Friend Oklou",
+        "Harvest Sky"
+      ]
+    },
+    {
+      "t": "Novorama retrospective juillet - décembre 2025",
+      "d": "2025-12-15",
+      "n": [
+        "Cid Rim",
+        "Yes Pickle",
+        "Massive Everything Barry Can't",
+        "Still Riding Yasmine Hamdan",
+        "Shmaali Say She She"
+      ]
+    },
+    {
+      "t": "Novorama du 8 décembre 2025",
+      "d": "2025-12-08",
+      "n": [
+        "Take Control Ikonika",
+        "Sense Seeker",
+        "Jimi Tenor",
+        "Looking For The Sunshine",
+        "Shine All Night"
+      ]
+    },
+    {
+      "t": "Novorama du 1er décembre 2025",
+      "d": "2025-12-01",
+      "n": [
+        "Math Equation Austra",
+        "Fallen Cloud Nusantara Beat",
+        "Ke Masa Lu Nusantara",
+        "Pantai Pictish Trail",
+        "Pictish Trail"
+      ]
+    },
+    {
+      "t": "Novorama du 24 novembre 2025",
+      "d": "2025-11-24",
+      "n": [
+        "Echoes Sorry",
+        "Jetplane Insecure Men",
+        "Cleaning Bricks Insecure Men",
+        "Alien Midlake",
+        "Calling Midlake"
+      ]
+    },
+    {
+      "t": "Novorama du 17 Novembre 2025",
+      "d": "2025-11-17",
+      "n": [
+        "George Clinton",
+        "Home Safe",
+        "Yamê Crayon",
+        "Zéfire Daniel Avery",
+        "Cecile Believe Daniel Avery"
+      ]
+    },
+    {
+      "t": "Novorama du 10 Novembre 2025 avec Mira Ló en interview",
+      "d": "2025-11-10",
+      "n": [
+        "Mozart Estate",
+        "Here Mozart Estate",
+        "Glorious Chorus The Lemonheads",
+        "Marauders Hannah Jadagu",
+        "Doing Now Hannah Jadagu"
+      ]
+    },
+    {
+      "t": "Novorama du 3 novembre 2025",
+      "d": "2025-11-03",
+      "n": [
+        "Polaris Soulwax",
+        "Run Free Tame Impala",
+        "No Reply Tame Impala",
+        "After Thought Sudan Archives",
+        "Sudan Archives"
+      ]
+    },
+    {
+      "t": "Novorama du 27 octobre 2025",
+      "d": "2025-10-27",
+      "n": [
+        "Narrow In",
+        "Daudi Matsiko",
+        "Moment Lorelle Meets",
+        "Recordar Lorelle Meets",
+        "Stay Together Club"
+      ]
+    }
+  ]
 }

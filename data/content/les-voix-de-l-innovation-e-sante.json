@@ -29,12 +29,29 @@
     {
       "titre": "Podcast : données de santé et qualité de vie des greffés rénaux",
       "date": "2021-07-20",
+      "noms": [
+        "Health Data Hub",
+        "Professeur Pierre Marquet",
+        "Jean-Luc Le Coz",
+        "Jan-Marc Charrel",
+        "France Rein",
+        "Agence de Biomédecine",
+        "Assurance Maladie"
+      ],
       "audio": "https://anchor.fm/s/6433142c/podcast/play/37534557/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-6-20%2F206746361-44100-2-ffa2383459e6f.m4a",
       "duree": 734
     },
     {
       "titre": "Souveraineté des données de santé",
       "date": "2021-07-16",
+      "noms": [
+        "Michel Van Den Berghe",
+        "Orange Cyberdefense",
+        "Thierry Berthier",
+        "Saint Cyr",
+        "Vincent Templier",
+        "Est Herault Sud Aveyron"
+      ],
       "audio": "https://anchor.fm/s/6433142c/podcast/play/37327916/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-6-16%2F205841331-44100-2-4aba6790fed13.m4a",
       "duree": 1135
     },
@@ -46,5 +63,32 @@
     }
   ],
   "derniere_activite": "2021-07-20",
-  "frequence_jours": 3
+  "frequence_jours": 3,
+  "passages": [
+    {
+      "t": "Podcast : données de santé et qualité de vie des greffés rénaux",
+      "d": "2021-07-20",
+      "n": [
+        "Health Data Hub",
+        "Professeur Pierre Marquet",
+        "Jean-Luc Le Coz",
+        "Jan-Marc Charrel",
+        "France Rein",
+        "Agence de Biomédecine",
+        "Assurance Maladie"
+      ]
+    },
+    {
+      "t": "Souveraineté des données de santé",
+      "d": "2021-07-16",
+      "n": [
+        "Michel Van Den Berghe",
+        "Orange Cyberdefense",
+        "Thierry Berthier",
+        "Saint Cyr",
+        "Vincent Templier",
+        "Est Herault Sud Aveyron"
+      ]
+    }
+  ]
 }

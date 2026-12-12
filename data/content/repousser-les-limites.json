@@ -30,36 +30,525 @@
   "updatedAt": "2026-05-17",
   "episodes_recents": [
     {
+      "titre": "#270 - Sébastien Guévin Francoeur - Sportif d’endurance et rémission d’un cancer depuis seulement 3 mois",
+      "date": "2026-12-08",
+      "noms": [
+        "Fan Mail Sébastien",
+        "Félix Guèvremont",
+        "Cowboys Fringuants",
+        "Karl Tremblay"
+      ],
+      "audio": "https://www.buzzsprout.com/1806087/episodes/20239936-270-sebastien-guevin-francoeur-sportif-d-endurance-et-remission-d-un-cancer-depuis-seulement-3-mois.mp3",
+      "duree": 3616
+    },
+    {
+      "titre": "#269 - Kerry Coolen - Running 5 times 100 miles in row in 4 months in Quebec",
+      "date": "2026-12-01",
+      "noms": [
+        "Fan Mail Kerry",
+        "Quebec Mega Traill",
+        "Ultra-Trail des Chic-Chocs",
+        "Bromont Ultra"
+      ],
+      "audio": "https://www.buzzsprout.com/1806087/episodes/20205090-269-kerry-coolen-running-5-times-100-miles-in-row-in-4-months-in-quebec.mp3",
+      "duree": 5639
+    },
+    {
       "titre": "#268 - Rémi Letendre - SOO 200 miles, gagner Mrsq 100km et aucun DNF malgré ses blessures",
       "date": "2026-11-24",
+      "noms": [
+        "Fan Mail Rémi",
+        "Bromont Ultra",
+        "Canadaman de Mégantic"
+      ],
       "audio": "https://www.buzzsprout.com/1806087/episodes/20172386-268-remi-letendre-soo-200-miles-gagner-mrsq-100km-et-aucun-dnf-malgre-ses-blessures.mp3",
       "duree": 5508
     },
     {
       "titre": "#267 - Anabelle Guay - Aventurière, conférencière et doctorante en psychologie",
       "date": "2026-11-17",
+      "noms": [
+        "Fan Mail Anabelle",
+        "Préparation Mentale",
+        "Vélo Sherbrooke"
+      ],
       "audio": "https://www.buzzsprout.com/1806087/episodes/20136466-267-anabelle-guay-aventuriere-conferenciere-et-doctorante-en-psychologie.mp3",
       "duree": 3228
     },
     {
       "titre": "#266 - Constance Fournier - Courir 80km en sentier après une aventure qui a changée sa vie",
       "date": "2026-11-10",
+      "noms": [
+        "Fan Mail Constance",
+        "Maxime Lamarche"
+      ],
       "audio": "https://www.buzzsprout.com/1806087/episodes/20100784-266-constance-fournier-courir-80km-en-sentier-apres-une-aventure-qui-a-changee-sa-vie.mp3",
       "duree": 3642
-    },
-    {
-      "titre": "#265 - David Robitaille - Fondateur de Ti-train va Rouyn, un fier abitibien qui nous vend bien son coin",
-      "date": "2026-11-03",
-      "audio": "https://www.buzzsprout.com/1806087/episodes/20064507-265-david-robitaille-fondateur-de-ti-train-va-rouyn-un-fier-abitibien-qui-nous-vend-bien-son-coin.mp3",
-      "duree": 6093
-    },
-    {
-      "titre": "#264 - Élisa Morin - Pro runner pour Brooks trailrunning team, son approche coaching et bien plus",
-      "date": "2026-10-27",
-      "audio": "https://www.buzzsprout.com/1806087/episodes/20025671-264-elisa-morin-pro-runner-pour-brooks-trailrunning-team-son-approche-coaching-et-bien-plus.mp3",
-      "duree": 3619
     }
   ],
-  "derniere_activite": "2026-11-24",
-  "frequence_jours": 7
+  "derniere_activite": "2026-12-08",
+  "frequence_jours": 7,
+  "passages": [
+    {
+      "t": "#270 - Sébastien Guévin Francoeur - Sportif d’endurance et rémission d’un cancer depuis seulement 3 mois",
+      "d": "2026-12-08",
+      "n": [
+        "Sébastien Guévin Francoeur",
+        "Fan Mail Sébastien",
+        "Félix Guèvremont",
+        "Cowboys Fringuants",
+        "Karl Tremblay"
+      ]
+    },
+    {
+      "t": "#269 - Kerry Coolen - Running 5 times 100 miles in row in 4 months in Quebec",
+      "d": "2026-12-01",
+      "n": [
+        "Kerry Coolen",
+        "Fan Mail Kerry",
+        "Quebec Mega Traill",
+        "Ultra-Trail des Chic-Chocs",
+        "Bromont Ultra"
+      ]
+    },
+    {
+      "t": "#268 - Rémi Letendre - SOO 200 miles, gagner Mrsq 100km et aucun DNF malgré ses blessures",
+      "d": "2026-11-24",
+      "n": [
+        "Rémi Letendre",
+        "Fan Mail Rémi",
+        "Bromont Ultra",
+        "Canadaman de Mégantic"
+      ]
+    },
+    {
+      "t": "#267 - Anabelle Guay - Aventurière, conférencière et doctorante en psychologie",
+      "d": "2026-11-17",
+      "n": [
+        "Anabelle Guay",
+        "Fan Mail Anabelle",
+        "Préparation Mentale",
+        "Vélo Sherbrooke"
+      ]
+    },
+    {
+      "t": "#266 - Constance Fournier - Courir 80km en sentier après une aventure qui a changée sa vie",
+      "d": "2026-11-10",
+      "n": [
+        "Constance Fournier",
+        "Fan Mail Constance",
+        "Maxime Lamarche"
+      ]
+    },
+    {
+      "t": "#265 - David Robitaille - Fondateur de Ti-train va Rouyn, un fier abitibien qui nous vend bien son coin",
+      "d": "2026-11-03",
+      "n": [
+        "David Robitaille",
+        "Fondateur de Ti-train",
+        "Fan Mail David"
+      ]
+    },
+    {
+      "t": "#264 - Élisa Morin - Pro runner pour Brooks trailrunning team, son approche coaching et bien plus",
+      "d": "2026-10-27",
+      "n": [
+        "Élisa Morin",
+        "Fan Mail Élisa",
+        "Sunapee Scrumble",
+        "Québec Mega Trail"
+      ]
+    },
+    {
+      "t": "#263 - Sarah-Maude Caron - Physio, coureuse, hyrox, gym et volleyball: le sport nourri sa vie",
+      "d": "2026-10-20",
+      "n": [
+        "Sarah-Maude Caron",
+        "Fan Mail Sarah-Maude"
+      ]
+    },
+    {
+      "t": "#262 - William Ryan - Elixyr Endurance, son projet sideline de course et son parcours sportif",
+      "d": "2026-10-13",
+      "n": [
+        "William Ryan",
+        "Elixyr Endurance",
+        "Fan Mail"
+      ]
+    },
+    {
+      "t": "#261 - Julien Lachance - Gagner le Vermont100km, trans rockies … et nostalgie de l’histoire du trail du Québec",
+      "d": "2026-10-06",
+      "n": [
+        "Julien Lachance",
+        "Fan Mail Julien"
+      ]
+    },
+    {
+      "t": "#260 - Vincent Ravary - Solide saison malgré un Dnf récent: conversation courageuse",
+      "d": "2026-09-29",
+      "n": [
+        "Vincent Ravary",
+        "Fan Mail Vincent"
+      ]
+    },
+    {
+      "t": "#259 - Alex Breton - Ancien militaire, marathonien et progression rapide pour terminer dernier au 170km de l’U",
+      "d": "2026-09-22",
+      "n": [
+        "Alex Breton",
+        "Fan Mail Alex"
+      ]
+    },
+    {
+      "t": "#258 - J-F Dussault solo - Mon approche de Coaching et mes projets du moment",
+      "d": "2026-09-18",
+      "n": [
+        "Fan Mail Cet",
+        "Elixyr Endurance"
+      ]
+    },
+    {
+      "t": "#257 - Andrée-ann Pinard - 5 enfants et trouver l’énergie pour courir des 100 miles: Wow!",
+      "d": "2026-09-15",
+      "n": [
+        "Andrée-ann Pinard",
+        "Fan Mail Andrée-Ann",
+        "Costa Rica"
+      ]
+    },
+    {
+      "t": "#256 - Sandra Auger - Gagner une Backyard Ultra: quelques mois après avoir donner naissance",
+      "d": "2026-09-08",
+      "n": [
+        "Sandra Auger",
+        "Backyard Ultra",
+        "Fan Mail Sandra"
+      ]
+    },
+    {
+      "t": "#255 - Jeff Emond - Finisher du Divide 200 et toute la préparation, dont un premier Dnf et podium",
+      "d": "2026-09-01",
+      "n": [
+        "Jeff Emond",
+        "Finisher du Divide",
+        "Fan Mail Jeff"
+      ]
+    },
+    {
+      "t": "#254 - Daniel Des Rosiers - Le tout premier organisateur d’ultra-trail au Québec",
+      "d": "2026-08-25",
+      "n": [
+        "Daniel Des Rosiers",
+        "Fan Mail Daniel",
+        "Jay Challenge",
+        "Au Vermont"
+      ]
+    },
+    {
+      "t": "#253 - Alicia St-Amant - Coach de Zumba, de yoga, au Club de trail de Bromont et Cardio Plein Air",
+      "d": "2026-08-18",
+      "n": [
+        "Alicia St-Amant",
+        "Coach de Zumba",
+        "Cardio Plein Air",
+        "Fan Mail Alicia",
+        "Club de Trail de Bromont"
+      ]
+    },
+    {
+      "t": "#252 - Audrey Larroquette - Fondatrice et directrice du Club de Trail de Bromont depuis 14 ans",
+      "d": "2026-08-11",
+      "n": [
+        "Audrey Larroquette",
+        "Club de Trail de Bromont",
+        "Fan Mail Audrey"
+      ]
+    },
+    {
+      "t": "#251 - Gilles Poulin - Courir des 100 miles, lancer le Bromont Ultra, lever des fonds …",
+      "d": "2026-08-04",
+      "n": [
+        "Gilles Poulin",
+        "Bromont Ultra",
+        "Fan Mail Gilles",
+        "Samuel Tousignant"
+      ]
+    },
+    {
+      "t": "#250 - Jacques Tetreault - Ski alpin, vélo, course en sentier et directeur de course du Bromont Ultra",
+      "d": "2026-07-28",
+      "n": [
+        "Jacques Tetreault",
+        "Bromont Ultra",
+        "Fan Mail Jacques"
+      ]
+    },
+    {
+      "t": "#249 - Claudia Morin - Guérir son cancer grâce à la course à pied, sa détermination et son mindset positif",
+      "d": "2026-07-21",
+      "n": [
+        "Claudia Morin",
+        "Fan Mail Claudia"
+      ]
+    },
+    {
+      "t": "#248 - Manuel Cabral - Le sport a transformé sa vie: il a fait 8 marathons en 8 jours de suite …",
+      "d": "2026-07-14",
+      "n": [
+        "Manuel Cabral",
+        "Fan Mail Manuel"
+      ]
+    },
+    {
+      "t": "#247 - Samuel Tousignant - Ancien champion de kickboxing, Vipassana, coaching et trailrunning",
+      "d": "2026-07-07",
+      "n": [
+        "Samuel Tousignant",
+        "Fan Mail",
+        "Trail Pro Forma"
+      ]
+    },
+    {
+      "t": "#246 - Stéphanie Simpson et Sandra Lafontaine - L’endurance au féminin",
+      "d": "2026-06-30",
+      "n": [
+        "Stéphanie Simpson",
+        "Sandra Lafontaine",
+        "Fan Mail Stéphanie"
+      ]
+    },
+    {
+      "t": "#245 - Marie-Ève Cabot - Canadian Death Race, courir dans les prairies et beaucoup de volume",
+      "d": "2026-06-23",
+      "n": [
+        "Marie-Ève Cabot",
+        "Canadian Death Race",
+        "Fan Mail Marie-Ève"
+      ]
+    },
+    {
+      "t": "#244 - Jessee Chouinard - Maintenir un équilibre entre les ultra-marathons et alimenter cette passion",
+      "d": "2026-06-16",
+      "n": [
+        "Jessee Chouinard",
+        "Fan Mail Jessee"
+      ]
+    },
+    {
+      "t": "#243 - J-F Dussault - Laurence et Steve - Les 5 ans du podcast et mon évolution au travers tout ça",
+      "d": "2026-06-09",
+      "n": [
+        "Fan Mail Moi-même",
+        "Coach Professionnel Certifié"
+      ]
+    },
+    {
+      "t": "#242 - Steve Litalien - Couru 2 marathons, coach certifié en PNL et co-animateur de notre nouveau podcast",
+      "d": "2026-06-02",
+      "n": [
+        "Steve Litalien",
+        "Fan Mail Steve",
+        "Intention Positive"
+      ]
+    },
+    {
+      "t": "241 - Maïté Brunelle - Ski en sport étude à marathonienne pendant ses études en médecine",
+      "d": "2026-05-26",
+      "n": [
+        "Maïté Brunelle",
+        "Fan Mail Maïté",
+        "Chantal Bédard"
+      ]
+    },
+    {
+      "t": "#240 - Jocelyn Corbeil - Skimo, Utmb, PTL, Canadaman, Raid d’aventure, Pierra Menta et l’apnée",
+      "d": "2026-05-19",
+      "n": [
+        "Jocelyn Corbeil",
+        "Pierra Menta",
+        "Fan Mail Jocelyn",
+        "Raid Aventure"
+      ]
+    },
+    {
+      "t": "#239 - Line Pelletier - Retour en force après un pépin de santé: Swiss Peak 643km pour une belle cause",
+      "d": "2026-05-12",
+      "n": [
+        "Line Pelletier",
+        "Swiss Peak",
+        "Fan Mail Line",
+        "Helene Dumais"
+      ]
+    },
+    {
+      "t": "#238 - Gabriel Rancourt - GR20 avec son gars et Tour Divide 4400km à vélo en 26 jours",
+      "d": "2026-05-05",
+      "n": [
+        "Gabriel Rancourt",
+        "Tour Divide",
+        "Fan Mail Gabriel"
+      ]
+    },
+    {
+      "t": "#237 - Dom Royer - Passionné de course à pied, Coach et sur une lancée de marathon en moins de 3h …",
+      "d": "2026-04-28",
+      "n": [
+        "Dom Royer",
+        "Fan Mail Dom"
+      ]
+    },
+    {
+      "t": "#236 - Guy Arcand - Courir 80km à 67 ans dans le plaisir, coach au club de trail qui a guéri une addiction ave",
+      "d": "2026-04-21",
+      "n": [
+        "Guy Arcand",
+        "Fan Mail Guy",
+        "Club de Trail de Bromont",
+        "Bromont Ultra"
+      ]
+    },
+    {
+      "t": "#235 - Sophie Limoges - Gagnante du Canadian Death Race en 2009 et ancienne coureuse pour Team North Face",
+      "d": "2026-04-14",
+      "n": [
+        "Sophie Limoges",
+        "Gagnante du Canadian Death Race",
+        "Team North Face",
+        "Fan Mail Sophie",
+        "Dan Desrosiers"
+      ]
+    },
+    {
+      "t": "#234 - Hélène Dumais - Infinitus 888km, Survival Run Nicaragua et son approche de coaching",
+      "d": "2026-04-07",
+      "n": [
+        "Hélène Dumais",
+        "Survival Run Nicaragua",
+        "Fan Mail Hélène",
+        "Dan Desrosiers",
+        "Ultimate Xc"
+      ]
+    },
+    {
+      "t": "#233 - Mélanie Duclos - Co-organisatrice du défi Daniel Lequin et passionnée de course à pied",
+      "d": "2026-03-31",
+      "n": [
+        "Mélanie Duclos",
+        "Daniel Lequin",
+        "Fan Mail Mélanie",
+        "Grand Club"
+      ]
+    },
+    {
+      "t": "#232 - Isabelle Racette - De retour en piste avec son Marathon de Boston et bien plus à venir",
+      "d": "2026-03-24",
+      "n": [
+        "Isabelle Racette",
+        "Marathon de Boston",
+        "Fan Mail Isabelle",
+        "Mathieu Fortin"
+      ]
+    },
+    {
+      "t": "#231 - Pierre-Luc Fortin - Ultra lala podcast, Infinitus, Tor des géants et repas infusé à froid sur la Long T",
+      "d": "2026-03-17",
+      "n": [
+        "Pierre-Luc Fortin",
+        "Fan Mail Pierre-Luc",
+        "Bromont Ultra"
+      ]
+    },
+    {
+      "t": "#230 - Cléo Ascher - Courir dans le plaisir et des défis: aventure de 200km à Hawaï",
+      "d": "2026-03-10",
+      "n": [
+        "Cléo Ascher",
+        "Fan Mail Cléo"
+      ]
+    },
+    {
+      "t": "#229 - Félix Guèvremont - Courses Nature, sa nouvelle course à Orford, son nouveau triathlon Yamaska …",
+      "d": "2026-03-03",
+      "n": [
+        "Félix Guèvremont",
+        "Courses Nature",
+        "Fan Mail Félix",
+        "Course Nature",
+        "Mont Orford"
+      ]
+    },
+    {
+      "t": "#228 - Émilie Arsenault - Marathon des sables, courir sur la muraille de Chine et toujours dans le plaisir",
+      "d": "2026-02-24",
+      "n": [
+        "Émilie Arsenault",
+        "Fan Mail Émilie",
+        "Énergie Cardio"
+      ]
+    },
+    {
+      "t": "#227 - Denis Gallico - Investisseur immobilier et coureur d’endurance: des vases communicants",
+      "d": "2026-02-17",
+      "n": [
+        "Denis Gallico",
+        "Fan Mail Denis",
+        "Bromont Ultra"
+      ]
+    },
+    {
+      "t": "#226 - Mathieu Doyon - Ancien champion de boxe, coureur de backyard et de trail pas mal crinqué",
+      "d": "2026-02-10",
+      "n": [
+        "Mathieu Doyon",
+        "Fan Mail Mathieu"
+      ]
+    },
+    {
+      "t": "#225 - Nancy Dion - Nouvelle coureuse de trail en pleine progression",
+      "d": "2026-02-03",
+      "n": [
+        "Nancy Dion",
+        "Fan Mail Nancy",
+        "Owl’s Head"
+      ]
+    },
+    {
+      "t": "#224 - Laurence Thériault - 14 marathons, une récup de blessure et enseignante de Pilates",
+      "d": "2026-01-27",
+      "n": [
+        "Laurence Thériault",
+        "Fan Mail Laurence"
+      ]
+    },
+    {
+      "t": "#223 - P A Beaulieu - Gagnant de Cacouna 2025, physio et maintenant co-directeur de l’Ultra-trail des Chic-Cho",
+      "d": "2026-01-20",
+      "n": [
+        "Gagnant de Cacouna",
+        "Ultra-trail des Chic-Cho",
+        "Fan Mail",
+        "Alerte Concours",
+        "Ultra-Trail des Chic-Chocs"
+      ]
+    },
+    {
+      "t": "#222 - Eric Mcgee - Une saison avec des Dnf, une récup de blessure et des plans un peu cowboy",
+      "d": "2026-01-13",
+      "n": [
+        "Eric Mcgee",
+        "Fan Mail Eric",
+        "Triple Couronnes de Destination Trails"
+      ]
+    },
+    {
+      "t": "#221 - David Grenier - Gravel Bike d’endurance et d’aventure: la ride à Dave",
+      "d": "2026-01-06",
+      "n": [
+        "David Grenier",
+        "Gravel Bike",
+        "Fan Mail David"
+      ]
+    }
+  ]
 }

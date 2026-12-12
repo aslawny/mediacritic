@@ -30,36 +30,551 @@
   "updatedAt": "2026-05-28",
   "episodes_recents": [
     {
+      "titre": "S09-EP13- L'itinérance s'invite à la balado",
+      "date": "2026-12-05",
+      "noms": [
+        "Squat Basse-ville",
+        "Véronique Girard",
+        "Marie-Noëlle Béland",
+        "Emmanuelle Carreau",
+        "Babyboo Plante",
+        "Laura Chartrand du Collectif",
+        "Action Communautaire Autonome"
+      ],
+      "audio": "https://2.gum.fm/op3.dev/e/pdst.fm/e/dts.podtrac.com/redirect.mp3/media.transistor.fm/95344522/ac22e56d.mp3",
+      "duree": 7880
+    },
+    {
+      "titre": "S09-EP12- Un pipeline de désinformation pour le Québec",
+      "date": "2026-11-28",
+      "noms": [
+        "Helen Faradji",
+        "Villeneuve de Yan Lanoutelle Turgeon",
+        "Nathan Fielder",
+        "Lance Oppenheim",
+        "Louis Couillard",
+        "Octave Savoie-Lortie"
+      ],
+      "audio": "https://2.gum.fm/op3.dev/e/pdst.fm/e/dts.podtrac.com/redirect.mp3/media.transistor.fm/2e8f3a8e/78c252c1.mp3",
+      "duree": 6500
+    },
+    {
       "titre": "S09-EP11- Les centres de données au Québec: Sherbrooke refuse !",
       "date": "2026-11-21",
+      "noms": [
+        "Sherbrooke Refuse",
+        "Morgan Mouton",
+        "Émile Pronovost",
+        "Karine Tremblay",
+        "Silicon Valley"
+      ],
       "audio": "https://2.gum.fm/op3.dev/e/pdst.fm/e/dts.podtrac.com/redirect.mp3/media.transistor.fm/2ac88fda/156e1bfc.mp3",
       "duree": 7291
     },
     {
       "titre": "S09-EP10- Les grands médias font-ils du journalisme de combat ?",
       "date": "2026-11-14",
+      "noms": [
+        "Philippe de Grosbois",
+        "Gabrielle Brassard-Lecours",
+        "François Cardinal",
+        "Mathieu Bélisle",
+        "Martin Desrosiers",
+        "Luc Ferrandez",
+        "Laura-Ève Lambert"
+      ],
       "audio": "https://2.gum.fm/op3.dev/e/pdst.fm/e/dts.podtrac.com/redirect.mp3/media.transistor.fm/736c0d2b/93539da8.mp3",
       "duree": 7047
     },
     {
       "titre": "S09-EP09- La loutre en colère",
       "date": "2026-11-08",
+      "noms": [
+        "Petite Nation",
+        "Louis St-Hilaire",
+        "Éloi Halloran"
+      ],
       "audio": "https://2.gum.fm/op3.dev/e/pdst.fm/e/dts.podtrac.com/redirect.mp3/media.transistor.fm/d4b9fa0d/9969a73e.mp3",
       "duree": 2969
-    },
-    {
-      "titre": "S09-EP08- La balado sur la route, au coeur de la Petite Nation solidaire",
-      "date": "2026-11-07",
-      "audio": "https://2.gum.fm/op3.dev/e/pdst.fm/e/dts.podtrac.com/redirect.mp3/media.transistor.fm/12cda694/c0308a55.mp3",
-      "duree": 5995
-    },
-    {
-      "titre": "S09-EP07- Technologie du coup d'État et autres prophéties de l'IA",
-      "date": "2026-10-31",
-      "audio": "https://2.gum.fm/op3.dev/e/pdst.fm/e/dts.podtrac.com/redirect.mp3/media.transistor.fm/0e876eab/1a7c046a.mp3",
-      "duree": 7559
     }
   ],
-  "derniere_activite": "2026-11-21",
-  "frequence_jours": 7
+  "derniere_activite": "2026-12-05",
+  "frequence_jours": 7,
+  "passages": [
+    {
+      "t": "S09-EP13- L'itinérance s'invite à la balado",
+      "d": "2026-12-05",
+      "n": [
+        "Squat Basse-ville",
+        "Véronique Girard",
+        "Marie-Noëlle Béland",
+        "Emmanuelle Carreau",
+        "Babyboo Plante"
+      ]
+    },
+    {
+      "t": "S09-EP12- Un pipeline de désinformation pour le Québec",
+      "d": "2026-11-28",
+      "n": [
+        "Helen Faradji",
+        "Villeneuve de Yan Lanoutelle Turgeon",
+        "Nathan Fielder",
+        "Lance Oppenheim",
+        "Louis Couillard"
+      ]
+    },
+    {
+      "t": "S09-EP11- Les centres de données au Québec: Sherbrooke refuse !",
+      "d": "2026-11-21",
+      "n": [
+        "Sherbrooke Refuse",
+        "Morgan Mouton",
+        "Émile Pronovost",
+        "Karine Tremblay",
+        "Silicon Valley"
+      ]
+    },
+    {
+      "t": "S09-EP10- Les grands médias font-ils du journalisme de combat ?",
+      "d": "2026-11-14",
+      "n": [
+        "Philippe de Grosbois",
+        "Gabrielle Brassard-Lecours",
+        "François Cardinal",
+        "Mathieu Bélisle",
+        "Martin Desrosiers"
+      ]
+    },
+    {
+      "t": "S09-EP09- La loutre en colère",
+      "d": "2026-11-08",
+      "n": [
+        "Petite Nation",
+        "Louis St-Hilaire",
+        "Éloi Halloran"
+      ]
+    },
+    {
+      "t": "S09-EP08- La balado sur la route, au coeur de la Petite Nation solidaire",
+      "d": "2026-11-07",
+      "n": [
+        "Petite Nation",
+        "Coopérative de Solidarité Place du Marché",
+        "Vincent Ouellette-Destroismaisons",
+        "Claudine Lalonde",
+        "Raphaël Déry"
+      ]
+    },
+    {
+      "t": "S09-EP07- Technologie du coup d'État et autres prophéties de l'IA",
+      "d": "2026-10-31",
+      "n": [
+        "Thibault Prévost",
+        "Jacinthe-Ève Arel",
+        "Parti Québécois"
+      ]
+    },
+    {
+      "t": "S09-EP06- Les éboueurs du capital",
+      "d": "2026-10-24",
+      "n": [
+        "Yves-Marie Abraham",
+        "Naïma Le Nédic",
+        "Sophie Bouchard",
+        "Ruba Ghazal"
+      ]
+    },
+    {
+      "t": "S09-EP05- Sémaglutide, Chantal Hébert et autres drogues injectables",
+      "d": "2026-10-17",
+      "n": [
+        "Chantal Hébert",
+        "Godefroy Laurendeau",
+        "Philippe Hurteau"
+      ]
+    },
+    {
+      "t": "S09-EP04- Résultats d'élection, C39 ou comment faire mourir les lendemains qui chantent",
+      "d": "2026-10-10",
+      "n": [
+        "Helen Faradji",
+        "Louis Couillard de Greenpeace",
+        "Nicholas Giguère",
+        "Lettres Québécoises",
+        "Éric Duhaime"
+      ]
+    },
+    {
+      "t": "S09-EP03- Les riches nous coûtent-ils trop cher?",
+      "d": "2026-10-03",
+      "n": [
+        "Patrick Turmel",
+        "David Robichaud",
+        "Gabrielle Brassard-Lecours"
+      ]
+    },
+    {
+      "t": "S09-EP02- Le communautaire est à boutte, le reste du monde peut-être pas assez ?",
+      "d": "2026-09-26",
+      "n": [
+        "Centre St-Pierre"
+      ]
+    },
+    {
+      "t": "S09-EP01- Dans les hauteurs de Saint-Armand",
+      "d": "2026-09-19",
+      "n": [
+        "Claude Benoit",
+        "Fred Savard"
+      ]
+    },
+    {
+      "t": "S08-EP38- Métier policier: souvent raciste, parfois héros (épisode corrigé)",
+      "d": "2026-06-27",
+      "n": [
+        "Massimiliano Mulone",
+        "Université de Montréal"
+      ]
+    },
+    {
+      "t": "S08-EP39- Chez elles",
+      "d": "2026-06-27",
+      "n": [
+        "Raquel Fernandez",
+        "Camille Toffoli",
+        "Isabelle Caron"
+      ]
+    },
+    {
+      "t": "S08-EP37- Basse-cour et autres misères du monde moderne",
+      "d": "2026-06-20",
+      "n": [
+        "Héloïse Bargain",
+        "Helen Faradji",
+        "Coralie La Perrière",
+        "Octave Savoie-Lortie",
+        "Catherine D'amours"
+      ]
+    },
+    {
+      "t": "S08-EP36- Le courage, la joie et l'hubris: 2 heures avec Catherine Dorion et Simon-Pierre Beaudet",
+      "d": "2026-06-13",
+      "n": [
+        "Catherine Dorion",
+        "Simon-Pierre Beaudet",
+        "St-Jean Comédie Club de Québec",
+        "Claire Ross"
+      ]
+    },
+    {
+      "t": "S08-EP35- La densité des oubliés",
+      "d": "2026-06-06",
+      "n": [
+        "Godefroy Laurendeau",
+        "Francis Lepage",
+        "Philippe de Grosbois",
+        "Laurence Guénette",
+        "Yvon Deschamps"
+      ]
+    },
+    {
+      "t": "S08-EP34- Les 30 ans de la loi sur l'équité salariale, bilan et prospective",
+      "d": "2026-05-29",
+      "n": [
+        "Jérémie Hains-Pouliot",
+        "Maria Allen Demers"
+      ]
+    },
+    {
+      "t": "S08-EP33- Sombrons-nous dans un régime militaro-autoritaire ?",
+      "d": "2026-05-23",
+      "n": [
+        "Mélissa Thériault",
+        "Utopie Laurentiana",
+        "Louis-Philippe Lampron",
+        "Guillaume Tremblay-Boily"
+      ]
+    },
+    {
+      "t": "S08-EP32- Doit-on revoir le modèle des universités ?",
+      "d": "2026-05-16",
+      "n": [
+        "Martin Maltais",
+        "Sophie Montreuil",
+        "Jonathan Martel",
+        "Olivier Bégin-Caouette",
+        "Mélissa Thériault"
+      ]
+    },
+    {
+      "t": "S08-EP31- Les dictateurs fleurissent, les amandiers aussi",
+      "d": "2026-05-09",
+      "n": [
+        "Mauricio Ségura",
+        "Albert Camus",
+        "Maxime Laprise"
+      ]
+    },
+    {
+      "t": "S08-EP30- Dormir au gaz de Norvège derrière des portes closes",
+      "d": "2026-05-02",
+      "n": [
+        "Claire Ross",
+        "Louis Couillard de Greenpeace",
+        "Godefroy Laurendeau"
+      ]
+    },
+    {
+      "t": "S08-EP29- L'édition française au service de l'extrême-droite",
+      "d": "2026-04-25",
+      "n": [
+        "Fred Savard",
+        "Mathieu Bélisle",
+        "Helen Faradji",
+        "Claire Legendre",
+        "Julien Lefort-Favreau"
+      ]
+    },
+    {
+      "t": "S08-EP28- Réveiller les archives sonores",
+      "d": "2026-04-18",
+      "n": [
+        "Québécoise Madeleine Leclair",
+        "Miriam Makeba",
+        "Festival Panafricain",
+        "Madeleine Leclair"
+      ]
+    },
+    {
+      "t": "S08-EP27- Contrer l'optimisation, embrasser les marges",
+      "d": "2026-04-11",
+      "n": [
+        "Anne Plourde",
+        "Godefroy Laurendeau",
+        "Coalition Avenir Québec"
+      ]
+    },
+    {
+      "t": "S08-EP26- Peut-on dissocier l'œuvre de l'auteur avec Gisèle Sapiro",
+      "d": "2026-04-04",
+      "n": [
+        "Gisèle Sapiro"
+      ]
+    },
+    {
+      "t": "S08-EP25- La dépendance, un piège à clics ?",
+      "d": "2026-03-28",
+      "n": [
+        "Vincent Wagner",
+        "Andrée-Anne Légaré",
+        "Jean-Sébastien Fallu"
+      ]
+    },
+    {
+      "t": "S08-EP24- J'aime ton énergie mais pas ta sous-traitance",
+      "d": "2026-03-21",
+      "n": [
+        "Colin Pratte",
+        "Godefroy Laurendeau",
+        "Lettres Québécoises",
+        "Nicholas Giguère",
+        "Mégane Desrosiers"
+      ]
+    },
+    {
+      "t": "S08-EP23- L'Iran sous le feu des intégrismes",
+      "d": "2026-03-14",
+      "n": [
+        "Nimâ Machouf"
+      ]
+    },
+    {
+      "t": "S08-EP22- Fabriquer le consentement avec Noam Chomsky",
+      "d": "2026-03-07",
+      "n": [
+        "Noam Chomsky",
+        "Manufacturing Consent",
+        "Philippe De Grosbois",
+        "Jeffrey Epstein",
+        "Jonathan Martel"
+      ]
+    },
+    {
+      "t": "S08-EP21- Brutalismes",
+      "d": "2026-02-28",
+      "n": [
+        "Helen Faradji",
+        "Katrie Chagnon",
+        "Alexandre David",
+        "Ricardo Parreira",
+        "Quentin Deranque"
+      ]
+    },
+    {
+      "t": "S08-EP20- Et si c'était l'humanité qui était artificielle ?",
+      "d": "2026-02-21",
+      "n": [
+        "Philippe Beaudoin",
+        "Ollivier Dyens",
+        "Evan Dalen"
+      ]
+    },
+    {
+      "t": "S08-EP19- Le temps des monstres",
+      "d": "2026-02-14",
+      "n": [
+        "Marie-Élaine Guay",
+        "Philippe Cigna"
+      ]
+    },
+    {
+      "t": "S08-EP18- Transition verte, fonderie Horne et autres toxicités",
+      "d": "2026-02-07",
+      "n": [
+        "Godefroy Laurendeau",
+        "Louis Sarkozy"
+      ]
+    },
+    {
+      "t": "S08-EP17- Changer de vie, changer des vies",
+      "d": "2026-01-31",
+      "n": [
+        "Christophe Allaire Sévigny",
+        "Steve Laplante",
+        "Catherine Léger"
+      ]
+    },
+    {
+      "t": "S08-EP16- Mark Carney à Davos, une rivalité chaude",
+      "d": "2026-01-24",
+      "n": [
+        "Mark Carney",
+        "Helen Faradji",
+        "Heated Rivalry",
+        "Nicholas Giguère",
+        "Alain Farah"
+      ]
+    },
+    {
+      "t": "S08-EP15- Et si l'espoir était une relique du passé ?",
+      "d": "2026-01-17",
+      "n": [
+        "Jonathan Martel",
+        "Mathieu Bélisle"
+      ]
+    },
+    {
+      "t": "S08-EP14- Braver l'interdit, une histoire féministe de l’avortement au Québec",
+      "d": "2025-12-20",
+      "n": [
+        "Marie-Laurence Raby",
+        "Martine Eloy"
+      ]
+    },
+    {
+      "t": "S08-EP13- Pour une sobriété numérique ET responsable",
+      "d": "2025-12-13",
+      "n": [
+        "Jessica Trudeau",
+        "Nicolas Bernier",
+        "Nicolas Merveille",
+        "Mohamed Cheriet"
+      ]
+    },
+    {
+      "t": "S08-EP12- L'aplaventrisme environnemental de Bernard",
+      "d": "2025-12-06",
+      "n": [
+        "Mélissa Thériault",
+        "Godefroy Laurendeau",
+        "Bernard Drainville",
+        "Valérie Lefevbre-Faucher",
+        "Plaza St-Hubert"
+      ]
+    },
+    {
+      "t": "S08-EP11- Le fascisme tranquille de Jonathan Durand-Folco",
+      "d": "2025-11-29",
+      "n": [
+        "Jonathan Durand-Folco"
+      ]
+    },
+    {
+      "t": "S08-EP10- Le Québec meurt, enterrons-le comme il se doit !",
+      "d": "2025-11-22",
+      "n": [
+        "Claire Charron",
+        "Stéphanie-Ann Brisson",
+        "Emily Pecsi",
+        "Maxime Laprise",
+        "Caroline Fortin"
+      ]
+    },
+    {
+      "t": "S08-EP09- Cachez vos enfants, les radicaux sont à nos portes !",
+      "d": "2025-11-15",
+      "n": [
+        "Philippe De Grosbois",
+        "Zohran Mamdani",
+        "Democratic Socialists"
+      ]
+    },
+    {
+      "t": "S08-EP08- Les Incels, du clic à l'attentat contre les femmes",
+      "d": "2025-11-08",
+      "n": [
+        "Annvor Seim Vestrheim",
+        "Helen Faradji",
+        "Mégane Desrosiers",
+        "Lettres Québécoises"
+      ]
+    },
+    {
+      "t": "Épisode bonus: La constitution du Québec à l'assaut des libertés fondamentales",
+      "d": "2025-11-04",
+      "n": [
+        "Louis-Philippe Lampron"
+      ]
+    },
+    {
+      "t": "S08-EP07- L'énigme de l'IA ou se rendre inutile pour combattre le capitalisme",
+      "d": "2025-11-01",
+      "n": [
+        "Mélissa Thériault Katrie Chagnon",
+        "Catherine Lavoie-Marcus",
+        "Godefroy Laurendeau"
+      ]
+    },
+    {
+      "t": "S08-EP06- La politique municipale, ce laboratoire des démocraties du futur",
+      "d": "2025-10-25",
+      "n": [
+        "André Blais",
+        "Philippe Dubois",
+        "Emmanuel Choquette",
+        "Sophie Lachance du Centre"
+      ]
+    },
+    {
+      "t": "S08-EP05- Peut-on aller au-delà de la violence",
+      "d": "2025-10-18",
+      "n": [
+        "Yvon Rivard",
+        "Debbie Lynch-White",
+        "Jess Legault",
+        "Laurence Guénette"
+      ]
+    },
+    {
+      "t": "S08-EP04- Les 25 ans de l'IRIS, ze cabaret",
+      "d": "2025-10-11",
+      "n": [
+        "Ausgang Plaza",
+        "Maxime Fortin",
+        "Julia Posca",
+        "Philippe Hurteau",
+        "Bertrand Schepper"
+      ]
+    }
+  ]
 }

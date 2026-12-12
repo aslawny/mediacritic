@@ -29,36 +29,421 @@
   "updatedAt": "2026-06-09",
   "episodes_recents": [
     {
-      "titre": "Claude Code 2.1.332: Fixing Compaction Failures and IDE Recovery",
-      "date": "2026-11-27",
-      "audio": "https://op3.dev/e,pg=1aa7f8e2-7619-4233-a132-1b78e0d23caa/media.jellypod.com/storage/v1/object/public/Podcasts/org_01KB11FNVFKQ28576CGFP6B05G/f37b1bb8-2d40-4633-87e3-9129f6b4adea/published/0e78b21b-7b69-4b6c-a547-d504234db611.mp3?v=0e78b21b-7b69-4b6c-a547-d504234db611",
+      "titre": "Claude Code 2.1.345: Auto Mode Tightens Sandboxed Bash and Hook Approvals",
+      "date": "2026-12-11",
+      "noms": [
+        "Claude Code"
+      ],
+      "audio": "https://op3.dev/e,pg=1aa7f8e2-7619-4233-a132-1b78e0d23caa/media.jellypod.com/storage/v1/object/public/Podcasts/org_01KB11FNVFKQ28576CGFP6B05G/a2d0e70b-c65c-4cef-b896-91ca6f6a3c25/published/741f323c-db2c-4471-a697-f4d1685228f1.mp3?v=741f323c-db2c-4471-a697-f4d1685228f1",
+      "duree": 205
+    },
+    {
+      "titre": "Claude Code 2.1.341: Dynamic Gateway Auth with customHeadersHelper",
+      "date": "2026-12-10",
+      "noms": [
+        "Claude Code"
+      ],
+      "audio": "https://op3.dev/e,pg=1aa7f8e2-7619-4233-a132-1b78e0d23caa/media.jellypod.com/storage/v1/object/public/Podcasts/org_01KB11FNVFKQ28576CGFP6B05G/ff48624e-fb0a-488f-a444-8be20cf9f300/published/f7c5d12b-b116-46ae-b80c-edeacde5723e.mp3?v=f7c5d12b-b116-46ae-b80c-edeacde5723e",
+      "duree": 232
+    },
+    {
+      "titre": "Claude Code 2.1.340: Fixing Stalled mv Jobs & Background Computer Use",
+      "date": "2026-12-09",
+      "noms": [
+        "In Claude Code",
+        "Code Mode"
+      ],
+      "audio": "https://op3.dev/e,pg=1aa7f8e2-7619-4233-a132-1b78e0d23caa/media.jellypod.com/storage/v1/object/public/Podcasts/org_01KB11FNVFKQ28576CGFP6B05G/df312425-2d74-429f-8307-fde06048939a/published/f71a2468-a35e-4e6f-bec6-b264a89b3d84.mp3?v=f71a2468-a35e-4e6f-bec6-b264a89b3d84",
       "duree": 174
     },
     {
-      "titre": "Claude Code 2.1.332: Enterprise Cloud Defaults & Alias Shifts",
-      "date": "2026-11-26",
-      "audio": "https://op3.dev/e,pg=1aa7f8e2-7619-4233-a132-1b78e0d23caa/media.jellypod.com/storage/v1/object/public/Podcasts/org_01KB11FNVFKQ28576CGFP6B05G/d9d931b1-d99e-4b54-8d1c-71a0e58c4f73/published/2bb6fcde-e02e-4cab-90ca-8c066a0d308f.mp3?v=2bb6fcde-e02e-4cab-90ca-8c066a0d308f",
-      "duree": 260
+      "titre": "Claude Code 2.1.339: AOT Binaries, System Limits, and QoL Fixes",
+      "date": "2026-12-08",
+      "noms": [
+        "Anthropic's Claude Code"
+      ],
+      "audio": "https://op3.dev/e,pg=1aa7f8e2-7619-4233-a132-1b78e0d23caa/media.jellypod.com/storage/v1/object/public/Podcasts/org_01KB11FNVFKQ28576CGFP6B05G/581a1601-49ca-47e2-8826-8d2caa07482f/published/e6721e22-fb14-4134-bf6a-ee37e2e6daac.mp3?v=e6721e22-fb14-4134-bf6a-ee37e2e6daac",
+      "duree": 204
     },
     {
-      "titre": "Claude Code 2.1.332: MCP Server Skills and PreSkillShellCommand",
-      "date": "2026-11-25",
-      "audio": "https://op3.dev/e,pg=1aa7f8e2-7619-4233-a132-1b78e0d23caa/media.jellypod.com/storage/v1/object/public/Podcasts/org_01KB11FNVFKQ28576CGFP6B05G/e5f3dd3c-ccde-4549-bbc0-fb0a655a19aa/published/90b8f8c8-3ebe-422e-be41-80b97d9a1a66.mp3?v=90b8f8c8-3ebe-422e-be41-80b97d9a1a66",
-      "duree": 220
-    },
-    {
-      "titre": "Claude Code 2.1.330: System Prompt Routing & Model Isolation",
-      "date": "2026-11-23",
-      "audio": "https://op3.dev/e,pg=1aa7f8e2-7619-4233-a132-1b78e0d23caa/media.jellypod.com/storage/v1/object/public/Podcasts/org_01KB11FNVFKQ28576CGFP6B05G/e4f0446f-f838-4d6b-b3e5-4dba3449ee0e/published/9ff65145-0fd0-40c7-a925-d098a7174804.mp3?v=9ff65145-0fd0-40c7-a925-d098a7174804",
-      "duree": 251
-    },
-    {
-      "titre": "Claude Code 2.1.330: Scoped Monorepo Runners with --start-dir",
-      "date": "2026-11-22",
-      "audio": "https://op3.dev/e,pg=1aa7f8e2-7619-4233-a132-1b78e0d23caa/media.jellypod.com/storage/v1/object/public/Podcasts/org_01KB11FNVFKQ28576CGFP6B05G/f6860dfb-8651-4afa-9229-82b845bb4f5a/published/c0a22f78-df87-4f0d-9f06-65238c890750.mp3?v=c0a22f78-df87-4f0d-9f06-65238c890750",
-      "duree": 291
+      "titre": "Claude Code 2.1.337: File Navigation and Mod UI Upgrades",
+      "date": "2026-12-07",
+      "noms": [
+        "Claude Code"
+      ],
+      "audio": "https://op3.dev/e,pg=1aa7f8e2-7619-4233-a132-1b78e0d23caa/media.jellypod.com/storage/v1/object/public/Podcasts/org_01KB11FNVFKQ28576CGFP6B05G/0aeebd26-e0cb-48e3-92ba-49878ca850ec/published/0fd9f8e5-b145-4439-8d55-d0557174f065.mp3?v=0fd9f8e5-b145-4439-8d55-d0557174f065",
+      "duree": 205
     }
   ],
-  "derniere_activite": "2026-11-27",
-  "frequence_jours": 1
+  "derniere_activite": "2026-12-11",
+  "frequence_jours": 0,
+  "passages": [
+    {
+      "t": "Claude Code 2.1.345: Auto Mode Tightens Sandboxed Bash and Hook Approvals",
+      "d": "2026-12-11",
+      "n": [
+        "Auto Mode Tightens Sandboxed",
+        "Hook Approvals"
+      ]
+    },
+    {
+      "t": "Claude Code 2.1.341: Dynamic Gateway Auth with customHeadersHelper",
+      "d": "2026-12-10",
+      "n": [
+        "Dynamic Gateway Auth"
+      ]
+    },
+    {
+      "t": "Claude Code 2.1.340: Fixing Stalled mv Jobs & Background Computer Use",
+      "d": "2026-12-09",
+      "n": [
+        "Fixing Stalled",
+        "Background Computer Use",
+        "In Claude Code",
+        "Code Mode"
+      ]
+    },
+    {
+      "t": "Claude Code 2.1.339: AOT Binaries, System Limits, and QoL Fixes",
+      "d": "2026-12-08",
+      "n": [
+        "System Limits",
+        "Anthropic's Claude Code"
+      ]
+    },
+    {
+      "t": "Claude Code 2.1.337: File Navigation and Mod UI Upgrades",
+      "d": "2026-12-07",
+      "n": [
+        "File Navigation"
+      ]
+    },
+    {
+      "t": "Claude Code 2.1.337: Install Plugins Directly from Git",
+      "d": "2026-12-05",
+      "n": [
+        "Install Plugins Directly"
+      ]
+    },
+    {
+      "t": "Claude Code 2.1.336: Flexible Enterprise Auth & Freeze Fixes",
+      "d": "2026-12-04",
+      "n": [
+        "Flexible Enterprise Auth",
+        "Freeze Fixes",
+        "Anthropic's December",
+        "Enterprise Admin Console",
+        "Amazon Bedrock"
+      ]
+    },
+    {
+      "t": "Claude Code 2.1.335: The New Harness Audit Command",
+      "d": "2026-12-03",
+      "n": [
+        "New Harness Audit"
+      ]
+    },
+    {
+      "t": "Claude Code 2.1.334: 400K Auto Compaction & Config Controls",
+      "d": "2026-12-02",
+      "n": [
+        "Auto Compaction",
+        "Config Controls"
+      ]
+    },
+    {
+      "t": "Claude Code 2.1.332: macOS Computer Use & QoL Fixes",
+      "d": "2026-11-30",
+      "n": [
+        "Computer Use",
+        "Screen Recording"
+      ]
+    },
+    {
+      "t": "Claude Code 2.1.332: Hook Stability Fixes and PreToolUse Prompts",
+      "d": "2026-11-28",
+      "n": [
+        "Hook Stability Fixes"
+      ]
+    },
+    {
+      "t": "Claude Code 2.1.332: Fixing Compaction Failures and IDE Recovery",
+      "d": "2026-11-27",
+      "n": [
+        "Fixing Compaction Failures",
+        "Claude Desktop Code"
+      ]
+    },
+    {
+      "t": "Claude Code 2.1.332: Enterprise Cloud Defaults & Alias Shifts",
+      "d": "2026-11-26",
+      "n": [
+        "Enterprise Cloud Defaults",
+        "Alias Shifts",
+        "Amazon Bedrock Mantle",
+        "Google Cloud Agent Platform",
+        "Microsoft Foundry"
+      ]
+    },
+    {
+      "t": "Claude Code 2.1.332: MCP Server Skills and PreSkillShellCommand",
+      "d": "2026-11-25",
+      "n": [
+        "Server Skills"
+      ]
+    },
+    {
+      "t": "Claude Code 2.1.330: System Prompt Routing & Model Isolation",
+      "d": "2026-11-23",
+      "n": [
+        "System Prompt Routing",
+        "Model Isolation"
+      ]
+    },
+    {
+      "t": "Claude Code 2.1.330: Scoped Monorepo Runners with --start-dir",
+      "d": "2026-11-22",
+      "n": [
+        "Scoped Monorepo Runners",
+        "Enterprise Admin Console"
+      ]
+    },
+    {
+      "t": "Claude Code 2.1.330: Terminal Charts with Easel",
+      "d": "2026-11-21",
+      "n": [
+        "Terminal Charts"
+      ]
+    },
+    {
+      "t": "Claude Code 2.1.329: /code-review Overhaul & 91 Bug Fixes",
+      "d": "2026-11-20",
+      "n": [
+        "Bug Fixes"
+      ]
+    },
+    {
+      "t": "Failing Closed with MCP Tool Hooks in Claude Code 2.1.328",
+      "d": "2026-11-19",
+      "n": [
+        "Failing Closed",
+        "Tool Hooks"
+      ]
+    },
+    {
+      "t": "Code Mode Meets Agent Teams and Stricter Permissions in Claude Code 2.1.326",
+      "d": "2026-11-17",
+      "n": [
+        "Code Mode Meets Agent",
+        "Stricter Permissions",
+        "Code Mode"
+      ]
+    },
+    {
+      "t": "Terminal Prompt Suggestions and How to Disable Them in Claude Code",
+      "d": "2026-11-16",
+      "n": [
+        "Terminal Prompt Suggestions",
+        "Disable Them",
+        "Claude Code's"
+      ]
+    },
+    {
+      "t": "Fixing Context Sizing and Model Pinning for Subagents in Claude Code 2.1.325",
+      "d": "2026-11-15",
+      "n": [
+        "Fixing Context Sizing",
+        "Model Pinning"
+      ]
+    },
+    {
+      "t": "Fixing Sandboxed Bash Permission Prompts in Claude Code 2.1.325",
+      "d": "2026-11-14",
+      "n": [
+        "Fixing Sandboxed Bash Permission"
+      ]
+    },
+    {
+      "t": "Claude Code 2.1.323: Code Mode and Context Window Traps",
+      "d": "2026-11-13",
+      "n": [
+        "Code Mode",
+        "Context Window Traps"
+      ]
+    },
+    {
+      "t": "Claude Code 2.1.321: Why Deny Rules Are Your New Safety Fence",
+      "d": "2026-11-12",
+      "n": [
+        "Deny Rules Are",
+        "New Safety Fence",
+        "In Claude Code"
+      ]
+    },
+    {
+      "t": "Fast Mode on Vertex AI and Claude Fable 5.2",
+      "d": "2026-11-11",
+      "n": [
+        "Fast Mode",
+        "Claude Fable",
+        "Google Cloud Vertex"
+      ]
+    },
+    {
+      "t": "Custom Settings Profiles for Claude Remote Control",
+      "d": "2026-11-10",
+      "n": [
+        "Custom Settings Profiles",
+        "Claude Remote Control"
+      ]
+    },
+    {
+      "t": "Optimizing Claude API Latency with Claude Code 2.1.319",
+      "d": "2026-11-09",
+      "n": [
+        "Optimizing Claude"
+      ]
+    },
+    {
+      "t": "Fixing CI Breakages from Auto Mode Changes in 2.1.319",
+      "d": "2026-11-08",
+      "n": [
+        "Auto Mode Changes",
+        "In Claude Code"
+      ]
+    },
+    {
+      "t": "Fixing Unattended Agent Stalls with denyInsteadOfPrompting",
+      "d": "2026-11-07",
+      "n": [
+        "Fixing Unattended Agent Stalls"
+      ]
+    },
+    {
+      "t": "Expanded MCP Denylist Policies in Claude Code 2.1.318",
+      "d": "2026-11-06",
+      "n": [
+        "Denylist Policies"
+      ]
+    },
+    {
+      "t": "Tuning Reasoning Effort in Claude Code 2.1.318 Forks",
+      "d": "2026-11-05",
+      "n": [
+        "Tuning Reasoning Effort"
+      ]
+    },
+    {
+      "t": "Preventing Silent Auth Expirations in Claude Code 2.1.318",
+      "d": "2026-11-04",
+      "n": [
+        "Preventing Silent Auth Expirations"
+      ]
+    },
+    {
+      "t": "Failing Closed with Agent SDK Hooks in Claude Code 2.1.317",
+      "d": "2026-11-03",
+      "n": [
+        "Failing Closed"
+      ]
+    },
+    {
+      "t": "Locking Down Write Boundaries in Claude Code",
+      "d": "2026-11-02",
+      "n": [
+        "Locking Down Write Boundaries",
+        "Claude Code's"
+      ]
+    },
+    {
+      "t": "Silent Managed Settings and Verification in Claude Code 2.1.316",
+      "d": "2026-11-01",
+      "n": [
+        "Silent Managed Settings",
+        "In Claude Code",
+        "Show Notes Releases"
+      ]
+    },
+    {
+      "t": "Taming Worker Thinking with CLAUDE_CODE_SUBAGENT_EFFORT",
+      "d": "2026-10-31",
+      "n": [
+        "Taming Worker Thinking"
+      ]
+    },
+    {
+      "t": "Locking Down Subagent Tools and Environment Variables in 2.1.313",
+      "d": "2026-10-30",
+      "n": [
+        "Locking Down Subagent Tools",
+        "Environment Variables"
+      ]
+    },
+    {
+      "t": "Preventing Premature Runner Shutdowns in Claude Code 2.1.311",
+      "d": "2026-10-29",
+      "n": [
+        "Preventing Premature Runner Shutdowns",
+        "Show Notes Self-hosted",
+        "Claude Code Docs"
+      ]
+    },
+    {
+      "t": "Custom Deployment Prompts and Guardrails in Claude Code 2.1.312",
+      "d": "2026-10-28",
+      "n": [
+        "Custom Deployment Prompts"
+      ]
+    },
+    {
+      "t": "Why Ultrathink Now Triggers xHigh Effort in Claude Code 2.1.311",
+      "d": "2026-10-27",
+      "n": [
+        "Ultrathink Now Triggers",
+        "In Claude Code"
+      ]
+    },
+    {
+      "t": "Managing Auto Mode Read Permissions in Claude Code 2.1.310",
+      "d": "2026-10-26",
+      "n": [
+        "Managing Auto Mode Read"
+      ]
+    },
+    {
+      "t": "Claude Code’s Windows Hooks Could Fail Open—Test Yours",
+      "d": "2026-10-25",
+      "n": [
+        "Claude Code’s Windows Hooks",
+        "Could Fail Open",
+        "Test Yours"
+      ]
+    },
+    {
+      "t": "Claude Code 2.1.310: Replace Polling with Monitor",
+      "d": "2026-10-24",
+      "n": [
+        "Replace Polling",
+        "Amazon Bedrock",
+        "Google Vertex",
+        "Microsoft Foundry",
+        "Remote Control"
+      ]
+    },
+    {
+      "t": "Claude Code 2.1.309: Trust Checks for Ultrareview",
+      "d": "2026-10-23",
+      "n": [
+        "Trust Checks",
+        "Show Notes"
+      ]
+    },
+    {
+      "t": "Track Claude Code Guardrails with OpenTelemetry",
+      "d": "2026-10-22",
+      "n": [
+        "Track Claude Code Guardrails"
+      ]
+    }
+  ]
 }

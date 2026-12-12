@@ -31,6 +31,10 @@
     {
       "titre": "Artisans du cinéma: Christian Larouche (producteur)",
       "date": "2026-11-20",
+      "noms": [
+        "Christian Larouche",
+        "Louis Cyr"
+      ],
       "audio": "https://op3.dev/e,pg=4a9e3ed5-1496-5c9d-8e84-19a240078c2c/moncine.ca/storage/balado/media/balado_moncine_20261119.mp3",
       "duree": 4500
     },
@@ -43,12 +47,22 @@
     {
       "titre": "Villeneuve: L'ascension d'une légende",
       "date": "2026-11-07",
+      "noms": [
+        "Rémi Goulet",
+        "Rosalie Bonenfant",
+        "Mélanie Villeneuve"
+      ],
       "audio": "https://op3.dev/e,pg=4a9e3ed5-1496-5c9d-8e84-19a240078c2c/moncine.ca/storage/balado/media/balado_moncine_20261106.mp3",
       "duree": 2370
     },
     {
       "titre": "L'Autre",
       "date": "2026-10-30",
+      "noms": [
+        "Alexandre Franchi",
+        "Pierre-Yves Cardinal",
+        "Bilel Chegrani"
+      ],
       "audio": "https://op3.dev/e,pg=4a9e3ed5-1496-5c9d-8e84-19a240078c2c/moncine.ca/storage/balado/media/balado_moncine_20261030.mp3",
       "duree": 2287
     },
@@ -60,5 +74,401 @@
     }
   ],
   "derniere_activite": "2026-11-20",
-  "frequence_jours": 7
+  "frequence_jours": 7,
+  "passages": [
+    {
+      "t": "Artisans du cinéma: Christian Larouche (producteur)",
+      "d": "2026-11-20",
+      "n": [
+        "Christian Larouche",
+        "Louis Cyr"
+      ]
+    },
+    {
+      "t": "Villeneuve: L'ascension d'une légende",
+      "d": "2026-11-07",
+      "n": [
+        "Rémi Goulet",
+        "Rosalie Bonenfant",
+        "Mélanie Villeneuve"
+      ]
+    },
+    {
+      "t": "L'Autre",
+      "d": "2026-10-30",
+      "n": [
+        "Alexandre Franchi",
+        "Pierre-Yves Cardinal",
+        "Bilel Chegrani"
+      ]
+    },
+    {
+      "t": "Hantée",
+      "d": "2026-10-03",
+      "n": [
+        "Virginie Fortin",
+        "Jade Brind",
+        "Emma Bao Linh",
+        "François Létourneau",
+        "India Desjardins"
+      ]
+    },
+    {
+      "t": "Pauline Julien : femme pays",
+      "d": "2026-09-18",
+      "n": [
+        "Pauline Julien",
+        "Anaïs Barbeau-Lavalette",
+        "Suzanne Clément",
+        "Patrice Dubois"
+      ]
+    },
+    {
+      "t": "La Place",
+      "d": "2026-08-27",
+      "n": [
+        "Louis Godbout",
+        "Benoît Gouin",
+        "Christine Beaulieu",
+        "Maxim Gaudette"
+      ]
+    },
+    {
+      "t": "La Bataille de Gaulle : Résistance et Liberté",
+      "d": "2026-08-13",
+      "n": [
+        "Bataille de Gaulle",
+        "Antonin Baudry",
+        "Bérénice Vila",
+        "Simon Abkarian",
+        "Charles de Gaulle"
+      ]
+    },
+    {
+      "t": "Rédemptions (avec Luc Picard, Henri Picard, Kelly Depeault, Charles-Aubey Houde et Alex Nevsky)",
+      "d": "2026-07-23",
+      "n": [
+        "Luc Picard",
+        "Henri Picard",
+        "Kelly Depeault",
+        "Charles-Aubey Houde",
+        "Alex Nevsky"
+      ]
+    },
+    {
+      "t": "Juillet 2026 au cinéma",
+      "d": "2026-07-11",
+      "n": [
+        "Evil Dead Burn",
+        "Her Private Hell",
+        "Brand New Day",
+        "Want Your Sex"
+      ]
+    },
+    {
+      "t": "François.e (avec Louis Morissette, Pascale Drevillon et l’équipe du film)",
+      "d": "2026-07-03",
+      "n": [
+        "Louis Morissette",
+        "Pascale Drevillon",
+        "Jean-François Léger",
+        "Gabrielle Boulianne-Tremblay",
+        "Jean-François Asselin"
+      ]
+    },
+    {
+      "t": "Le doublage avec Alain Zouvi (Woody dans Histoire de jouets)",
+      "d": "2026-06-26",
+      "n": [
+        "Alain Zouvi",
+        "André Kadi",
+        "Tom Hanks",
+        "Bernard Fortin",
+        "Brad Pitt"
+      ]
+    },
+    {
+      "t": "Histoire de jouets (avec le cinéaste André Kadi)",
+      "d": "2026-06-25",
+      "n": [
+        "André Kadi",
+        "Toy Story",
+        "Coup Animation"
+      ]
+    },
+    {
+      "t": "Nervures (avec Raymond St-Jean, Romane Denis, Marie-Thérèse Fortin et Sylvain Marcel)",
+      "d": "2026-06-12",
+      "n": [
+        "Raymond St-Jean",
+        "Romane Denis",
+        "Marie-Thérèse Fortin",
+        "Sylvain Marcel"
+      ]
+    },
+    {
+      "t": "Au cinéma en juin 2026!",
+      "d": "2026-06-06",
+      "n": [
+        "Scary Movie",
+        "Lire Lolita",
+        "Disclosure Day",
+        "Toy Story",
+        "Robin Hood"
+      ]
+    },
+    {
+      "t": "Au cinéma en mai 2026!",
+      "d": "2026-05-08",
+      "n": [
+        "Star Wars",
+        "Devil Wears Prada",
+        "Sheep Detectives",
+        "Mortal Kombat"
+      ]
+    },
+    {
+      "t": "Nina Roza (avec Geneviève Dulude-De Celles)",
+      "d": "2026-04-24",
+      "n": [
+        "Nina Roza",
+        "Geneviève Dulude-De Celles"
+      ]
+    },
+    {
+      "t": "Mile End Kicks (avec Juliette Gariépy et Robert Naylor)",
+      "d": "2026-04-18",
+      "n": [
+        "Mile End Kicks",
+        "Juliette Gariépy",
+        "Robert Naylor"
+      ]
+    },
+    {
+      "t": "Au cinéma en avril 2026!",
+      "d": "2026-04-02",
+      "n": [
+        "Super Mario Galaxy The",
+        "Affaire Bojarski",
+        "Lee Cronin’s The Mummy",
+        "Mile End Kicks",
+        "Cap Farewell"
+      ]
+    },
+    {
+      "t": "Ma Fille tu seras libre (avec Marie Vien et Bachir Bensaddek)",
+      "d": "2026-03-28",
+      "n": [
+        "Marie Vien",
+        "Bachir Bensaddek"
+      ]
+    },
+    {
+      "t": "Prédictions Oscars 2026",
+      "d": "2026-03-13",
+      "n": [
+        "Prédictions Oscars",
+        "Chloé Zhao"
+      ]
+    },
+    {
+      "t": "Au cinéma en mars 2026!",
+      "d": "2026-03-07",
+      "n": [
+        "Project Hail Mary"
+      ]
+    },
+    {
+      "t": "27 fév: Scream 7, Le Gâteau du président, In Cold Light",
+      "d": "2026-02-27",
+      "n": [
+        "In Cold Light",
+        "Sydney Prescott",
+        "Neve Campbell",
+        "Maxime Giroux"
+      ]
+    },
+    {
+      "t": "Spécial In Cold Light (À froid) avec Maxime Giroux",
+      "d": "2026-02-27",
+      "n": [
+        "In Cold Light",
+        "Maxime Giroux",
+        "Maika Monroe",
+        "Troy Kutsur",
+        "Sara Mishara"
+      ]
+    },
+    {
+      "t": "20 fév: Sirat, How to Make a Killing, Pillion",
+      "d": "2026-02-21",
+      "n": [
+        "Space Cadet"
+      ]
+    },
+    {
+      "t": "13 fév: Wuthering Heights, Crime 101 et Nirvanna tBtStM",
+      "d": "2026-02-14",
+      "n": [
+        "Wuthering Heights"
+      ]
+    },
+    {
+      "t": "Spécial Ailleurs la nuit",
+      "d": "2026-02-13",
+      "n": [
+        "Marianne Métivier",
+        "Amarillys Tremblay"
+      ]
+    },
+    {
+      "t": "30 jan: Folichonneries, Vie privée, Send Help",
+      "d": "2026-01-31",
+      "n": [
+        "Send Help",
+        "Jodie Foster",
+        "Sam Raimi",
+        "Voix de Hind Rajab"
+      ]
+    },
+    {
+      "t": "Spécial Folichonneries",
+      "d": "2026-01-30",
+      "n": [
+        "Alexandre Auger",
+        "Catherine Chabot"
+      ]
+    },
+    {
+      "t": "16 jan: 28 Years Later - The Bone Temple, L’Étranger, Les Enfants vont bien",
+      "d": "2026-01-16",
+      "n": [
+        "Years Later",
+        "Bone Temple"
+      ]
+    },
+    {
+      "t": "Top 10 2025 (avec Eric de Popcultureqc)",
+      "d": "2026-01-13",
+      "n": [
+        "Eric de Popcultureqc"
+      ]
+    },
+    {
+      "t": "9 jan: Is This Thing On?, La Petite dernière et Primate",
+      "d": "2026-01-10",
+      "n": [
+        "Thing On",
+        "Father Mother Sister Brother"
+      ]
+    },
+    {
+      "t": "19 déc: Avatar Fire and Ash, The Housemaid et Marty Supreme",
+      "d": "2025-12-20",
+      "n": [
+        "Avatar Fire",
+        "Marty Supreme"
+      ]
+    },
+    {
+      "t": "12 déc: L’Agent secret, Juste Xavier, Ella McCay",
+      "d": "2025-12-12",
+      "n": [
+        "Juste Xavier",
+        "Père Noël"
+      ]
+    },
+    {
+      "t": "Spécial Juste Xavier",
+      "d": "2025-12-10",
+      "n": [
+        "Juste Xavier",
+        "Alexis Comte",
+        "Rémy Girard"
+      ]
+    },
+    {
+      "t": "Spécial Les Furies",
+      "d": "2025-11-27",
+      "n": [
+        "Mélanie Charbonneau",
+        "Gabrielle Côté",
+        "Juliette Gosselin",
+        "Debbie Lynch-White",
+        "Lyraël Dauphin"
+      ]
+    },
+    {
+      "t": "21 nov: Wicked For Good, Valeur sentimentale, Trois amies et Rental Family",
+      "d": "2025-11-21",
+      "n": [
+        "Wicked For Good",
+        "Rental Family",
+        "For Good"
+      ]
+    },
+    {
+      "t": "14 nov: The Running Man, Où vont les âmes, Keeper",
+      "d": "2025-11-15",
+      "n": [
+        "Running Man",
+        "Québec Brigitte Poupart",
+        "Now You See Me",
+        "Now You Don’t"
+      ]
+    },
+    {
+      "t": "7 nov: On sera heureux, Nuremberg, Die My Love, Predator: Badlands",
+      "d": "2025-11-08",
+      "n": [
+        "Die My Love"
+      ]
+    },
+    {
+      "t": "Spécial On sera heureux",
+      "d": "2025-11-07",
+      "n": [
+        "Léa Pool",
+        "Michel Marc Bouchard",
+        "Mehdi Meskar",
+        "Aron Archer",
+        "Alexandre Landry"
+      ]
+    },
+    {
+      "t": "31 oct: Bugonia, Un simple accident, If I Had Legs I’d Kick You",
+      "d": "2025-11-01",
+      "n": [
+        "Had Legs I’d Kick"
+      ]
+    },
+    {
+      "t": "24 oct: Springsteen, Regretting You et Le Train",
+      "d": "2025-10-25",
+      "n": [
+        "Regretting You",
+        "Bruce Springsteen",
+        "Colleen Hoover",
+        "Marie Brassard",
+        "Deliver Me From Nowhere"
+      ]
+    },
+    {
+      "t": "17 oct: After the Hunt, Black Phone 2 et Good Fortune",
+      "d": "2025-10-18",
+      "n": [
+        "Black Phone",
+        "Good Fortune",
+        "Spider Woman"
+      ]
+    },
+    {
+      "t": "10 oct: Ma Belle-mère est une sorcière, Roofman, Tron: Ares, The Smashing Machine",
+      "d": "2025-10-11",
+      "n": [
+        "Smashing Machine",
+        "Good Boy"
+      ]
+    }
+  ]
 }

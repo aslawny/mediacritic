@@ -29,34 +29,292 @@
     {
       "titre": "S4 - Épisode 4: Entrevue avec l'équipe de Aliments Morehouse",
       "date": "2024-06-05",
+      "noms": [
+        "Aliments Morehouse Canada Ltd",
+        "Jean-Louis Chaussé",
+        "Aliments Morehouse"
+      ],
       "audio": "https://dts.podtrac.com/redirect.mp3/https://baladoquebec.ca/media/simplement-audacieux/s4-episode-4-entrevue-avec-la-presidente-et-directeur-des-ventes-de-alim.mp3",
       "duree": 3006
     },
     {
       "titre": "S4 - Épisode 3: Entrevue avec le directeur exécutif de la STL",
       "date": "2024-05-22",
+      "noms": [
+        "Pierre Lavigueur",
+        "École Polytechnique de Montréal"
+      ],
       "audio": "https://dts.podtrac.com/redirect.mp3/https://baladoquebec.ca/media/simplement-audacieux/s4-episode-3-entrevue-avec-le-directeur-executif-developpement-et-innov.mp3",
       "duree": 2948
     },
     {
       "titre": "S4 - Épisode 2: Entrevue avec la co-fondatrice et le DG de Biodextris",
       "date": "2024-05-08",
+      "noms": [
+        "Christine Jacques",
+        "Institut Armand-Frappier",
+        "Joseph Zimmermann",
+        "Paul Rice",
+        "Clean Biologics",
+        "Cédric Heroux"
+      ],
       "audio": "https://dts.podtrac.com/redirect.mp3/https://baladoquebec.ca/media/simplement-audacieux/s4-episode-2-entrevue-avec-la-fondatrice-et-le-dg-de-biodextris.mp3",
       "duree": 3286
     },
     {
       "titre": "S4 - Épisode 1: Entrevue avec le fondateur et PDG de SimWell",
       "date": "2024-04-24",
+      "noms": [
+        "Alexandre Ouellet",
+        "École Polytechnique de Montréal",
+        "Site Web"
+      ],
       "audio": "https://dts.podtrac.com/redirect.mp3/https://baladoquebec.ca/media/simplement-audacieux/s4-episode-1-entrevue-avec-le-fondateur-et-pdg-de-simwell.mp3",
       "duree": 2961
     },
     {
       "titre": "S3 - Épisode 6: Entrevue avec le designer industriel de Studio Machin",
       "date": "2023-03-22",
+      "noms": [
+        "Studio Machin",
+        "Samuel Archambault Depuis",
+        "Samuel Archambault"
+      ],
       "audio": "https://dts.podtrac.com/redirect.mp3/https://baladoquebec.ca/media/simplement-audacieux/s3-episode-6-entrevue-avec-le-designer-industriel-de-studio-machin.mp3",
       "duree": 2799
     }
   ],
   "derniere_activite": "2024-06-05",
-  "frequence_jours": 14
+  "frequence_jours": 14,
+  "passages": [
+    {
+      "t": "S4 - Épisode 4: Entrevue avec l'équipe de Aliments Morehouse",
+      "d": "2024-06-05",
+      "n": [
+        "Aliments Morehouse",
+        "Aliments Morehouse Canada Ltd",
+        "Jean-Louis Chaussé"
+      ]
+    },
+    {
+      "t": "S4 - Épisode 3: Entrevue avec le directeur exécutif de la STL",
+      "d": "2024-05-22",
+      "n": [
+        "Pierre Lavigueur",
+        "École Polytechnique de Montréal"
+      ]
+    },
+    {
+      "t": "S4 - Épisode 2: Entrevue avec la co-fondatrice et le DG de Biodextris",
+      "d": "2024-05-08",
+      "n": [
+        "Christine Jacques",
+        "Institut Armand-Frappier",
+        "Joseph Zimmermann",
+        "Paul Rice",
+        "Clean Biologics"
+      ]
+    },
+    {
+      "t": "S4 - Épisode 1: Entrevue avec le fondateur et PDG de SimWell",
+      "d": "2024-04-24",
+      "n": [
+        "Alexandre Ouellet",
+        "École Polytechnique de Montréal",
+        "Site Web"
+      ]
+    },
+    {
+      "t": "S3 - Épisode 6: Entrevue avec le designer industriel de Studio Machin",
+      "d": "2023-03-22",
+      "n": [
+        "Studio Machin",
+        "Samuel Archambault Depuis",
+        "Samuel Archambault"
+      ]
+    },
+    {
+      "t": "S3 - Épisode 5: Entrevue avec les co-fondatrices de Coopérative de soutien",
+      "d": "2023-03-08",
+      "n": [
+        "Cindy Ospedale"
+      ]
+    },
+    {
+      "t": "S3 - Episode 2: Entrevue avec la fondatrice de O'Citrus",
+      "d": "2023-01-25",
+      "n": [
+        "Vyckie Vaillancourt",
+        "Université du Québec",
+        "Ose Entreprendre",
+        "Bio Alimentaire"
+      ]
+    },
+    {
+      "t": "S3 - Episode 01: Entrevue avec deux fondateurs de Drone des Champs",
+      "d": "2023-01-11",
+      "n": [
+        "Drone des Champs",
+        "Gil Weisman",
+        "Directeur Technique",
+        "Nicolas Deschamps"
+      ]
+    },
+    {
+      "t": "S2 - Episode 11: Entrevue avec les deux complices de Mennillo Design",
+      "d": "2022-06-15",
+      "n": [
+        "Mennillo Design",
+        "Bio Vanessa Menillo",
+        "Vanessa Mennillo",
+        "Mennillo Designs",
+        "Aujourd'hui Vanessa"
+      ]
+    },
+    {
+      "t": "S2 - Episode 10: Entrevue avec les copropriétaires de Astuce Canines",
+      "d": "2022-06-01",
+      "n": [
+        "Astuce Canines",
+        "Astuces Canines",
+        "Club Canin Canadien",
+        "Rive-Nord de Montréal",
+        "Simplement Audacieux"
+      ]
+    },
+    {
+      "t": "S2 - Episode 09: Entrevue avec le fondateur de InnovaPub",
+      "d": "2022-05-18",
+      "n": [
+        "Kerlando Morette"
+      ]
+    },
+    {
+      "t": "S2 - Episode 08: Entrevue avec le fondateur et le president de Croesus",
+      "d": "2022-05-04",
+      "n": [
+        "Rémy Therrien Fondateur",
+        "Amérique du Nord",
+        "Université Laval de Québec"
+      ]
+    },
+    {
+      "t": "S2 - Episode 07: Entrevue avec deux piliers de la société SHAN",
+      "d": "2022-04-20",
+      "n": [
+        "Chantal Lévesque"
+      ]
+    },
+    {
+      "t": "S2 - Episode 06: Entrevue avec la fondatrice de Terranova Security",
+      "d": "2022-04-06",
+      "n": [
+        "Terranova Security",
+        "Lise Lapointe",
+        "Magic Quadrant",
+        "Human Fix",
+        "Human Risk"
+      ]
+    },
+    {
+      "t": "S2 - Episode 05: Entrevue avec le fondateur de Volts Energies",
+      "d": "2022-03-23",
+      "n": [
+        "Volts Energies",
+        "Sébastien Caron",
+        "Volts Énergies"
+      ]
+    },
+    {
+      "t": "S2 - Episode 04: Entrevue avec le fondateur de Dupont International, Luc Du",
+      "d": "2022-03-09",
+      "n": [
+        "Dupont International",
+        "Luc Dupont",
+        "Génie Mécanique",
+        "Université de Sherbrooke",
+        "Monsieur Dupont"
+      ]
+    },
+    {
+      "t": "S2 - Episode 03: Entrevue avec les co-fondateurs de Sourires Solidaires",
+      "d": "2022-02-23",
+      "n": [
+        "Sourires Solidaires",
+        "Dre Tasnim Alami-Laroussi",
+        "Dr Farid Amer Ouali",
+        "Yvon Leclerc",
+        "Tasnim Alami-Laroussi Dre Tasnim"
+      ]
+    },
+    {
+      "t": "S2 - Episode 02: Entrevue avec les co-fondateurs de Mediavore, Alexandre Jalbert",
+      "d": "2022-02-09",
+      "n": [
+        "Alexandre Jalbert",
+        "Commerce International"
+      ]
+    },
+    {
+      "t": "S2 - Episode 01: Entrevue avec la fondatrice de Emovi, Michelle Laflamme",
+      "d": "2022-01-26",
+      "n": [
+        "Michelle Laflamme",
+        "Mouvement Desjardins",
+        "Ville de Montréal",
+        "Mtl Centre-Est"
+      ]
+    },
+    {
+      "t": "S1 - Episode 06: Entrevue avec l équipe de Dispersa",
+      "d": "2021-07-14",
+      "n": [
+        "Institut National",
+        "Recherche Scientifique",
+        "Centre Armand-Frappier"
+      ]
+    },
+    {
+      "t": "S1 - Episode 05: Entrevue avec la vice-présidente de MT Concept",
+      "d": "2021-07-07",
+      "n": [
+        "Pont Viau"
+      ]
+    },
+    {
+      "t": "S1 - Episode 04: Entrevue avec la Présidente de Regard9 Inc.",
+      "d": "2021-06-23",
+      "n": [
+        "Caroline Lebeau",
+        "Julie Huard"
+      ]
+    },
+    {
+      "t": "S1 - Episode 03: Entrevue avec l équipe d Éther Innovations",
+      "d": "2021-06-09",
+      "n": [
+        "Éther Innovations",
+        "Rencontrez Julien"
+      ]
+    },
+    {
+      "t": "S1 - Episode 02: Entrevue avec le directeur général de LED/DEL Innovation Design",
+      "d": "2021-05-26",
+      "n": [
+        "Innovation Design",
+        "Jean-Louis Legault"
+      ]
+    },
+    {
+      "t": "S1 - Episode 01: Entrevue avec les fondatrices de Planette produits écologiques",
+      "d": "2021-05-04",
+      "n": [
+        "Myriam Tellier",
+        "Ginette Éthier",
+        "François Bilodeau",
+        "Eve Lacoursière Équipe",
+        "Marc Gravel"
+      ]
+    }
+  ]
 }

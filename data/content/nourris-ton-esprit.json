@@ -29,36 +29,415 @@
   "updatedAt": "2026-05-20",
   "episodes_recents": [
     {
+      "titre": "Maika Bellavance: La peur du jugement t'empêche de suivre tes rêves?",
+      "date": "2026-12-07",
+      "noms": [
+        "Maika Bellavance",
+        "Cercle Rose"
+      ],
+      "audio": "https://anchor.fm/s/dbbb9514/podcast/play/130370385/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-30%2F437991006-44100-2-eedac7a9f296b.mp3",
+      "duree": 4339
+    },
+    {
+      "titre": "Carla Nodera: Comment elle a surmonter son anxiété de performance",
+      "date": "2026-11-30",
+      "noms": [
+        "Carla Nordera",
+        "Clinique Juno"
+      ],
+      "audio": "https://anchor.fm/s/dbbb9514/podcast/play/129441562/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-14%2F436737746-44100-2-0822c640bed69.mp3",
+      "duree": 3321
+    },
+    {
       "titre": "Marie-Ève Morin: Dépression, alcoolisme et sobriété",
       "date": "2026-11-23",
+      "noms": [
+        "Marie-Ève Morin",
+        "Clinique Juno",
+        "Au Québec"
+      ],
       "audio": "https://anchor.fm/s/dbbb9514/podcast/play/129348781/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-12%2F436612030-44100-2-e7b13b09897288.mp3",
       "duree": 3650
     },
     {
       "titre": "Anxiété post-partum et pression d’être la mère parfaite : Jade St-Hilaire",
       "date": "2026-11-16",
+      "noms": [
+        "Jade St-Hilaire"
+      ],
       "audio": "https://anchor.fm/s/dbbb9514/podcast/play/128929400/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-6%2F436068007-44100-2-a4dd5a59857198.mp3",
       "duree": 3457
     },
     {
       "titre": "Après Survivor Québec, la peur d’échouer et le besoin de plaire: Florence Montini",
       "date": "2026-11-09",
+      "noms": [
+        "Survivor Québec",
+        "Florence Montini",
+        "Blum Yoga",
+        "Découvre Blum Yoga",
+        "Laetitia Langelier"
+      ],
       "audio": "https://anchor.fm/s/dbbb9514/podcast/play/128927684/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-6%2F436065531-44100-2-f74d4a215d31d8.mp3",
       "duree": 3409
-    },
-    {
-      "titre": "Après des années de cancer, perdre son père à 18 ans: Alexia Gagnon",
-      "date": "2026-11-02",
-      "audio": "https://anchor.fm/s/dbbb9514/podcast/play/128365411/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-29%2F435348156-44100-2-d5fc5893af311.mp3",
-      "duree": 3813
-    },
-    {
-      "titre": "Je lance mon entreprise! Évoluer mentalement et physiquement : Par où commencer? avec Inspiration.web",
-      "date": "2026-10-27",
-      "audio": "https://anchor.fm/s/dbbb9514/podcast/play/127806875/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-20%2F434619271-44100-2-3b200e6ca1a9a.mp3",
-      "duree": 2981
     }
   ],
-  "derniere_activite": "2026-11-23",
-  "frequence_jours": 7
+  "derniere_activite": "2026-12-07",
+  "frequence_jours": 7,
+  "passages": [
+    {
+      "t": "Maika Bellavance: La peur du jugement t'empêche de suivre tes rêves?",
+      "d": "2026-12-07",
+      "n": [
+        "Maika Bellavance",
+        "Cercle Rose"
+      ]
+    },
+    {
+      "t": "Carla Nodera: Comment elle a surmonter son anxiété de performance",
+      "d": "2026-11-30",
+      "n": [
+        "Carla Nodera",
+        "Carla Nordera",
+        "Clinique Juno"
+      ]
+    },
+    {
+      "t": "Marie-Ève Morin: Dépression, alcoolisme et sobriété",
+      "d": "2026-11-23",
+      "n": [
+        "Marie-Ève Morin",
+        "Clinique Juno",
+        "Au Québec"
+      ]
+    },
+    {
+      "t": "Anxiété post-partum et pression d’être la mère parfaite : Jade St-Hilaire",
+      "d": "2026-11-16",
+      "n": [
+        "Jade St-Hilaire"
+      ]
+    },
+    {
+      "t": "Après Survivor Québec, la peur d’échouer et le besoin de plaire: Florence Montini",
+      "d": "2026-11-09",
+      "n": [
+        "Après Survivor Québec",
+        "Florence Montini",
+        "Survivor Québec",
+        "Blum Yoga",
+        "Découvre Blum Yoga"
+      ]
+    },
+    {
+      "t": "Après des années de cancer, perdre son père à 18 ans: Alexia Gagnon",
+      "d": "2026-11-02",
+      "n": [
+        "Alexia Gagnon",
+        "Collectif Bien-Être",
+        "Au Québec"
+      ]
+    },
+    {
+      "t": "Je lance mon entreprise! Évoluer mentalement et physiquement : Par où commencer? avec Inspiration.web",
+      "d": "2026-10-27",
+      "n": [
+        "Suis Inspiration"
+      ]
+    },
+    {
+      "t": "Santé mentale et entrepreneuriat: Gold Heart Club, Alexandra Morin",
+      "d": "2026-10-19",
+      "n": [
+        "Gold Heart Club",
+        "Alexandra Morin",
+        "Blum Yoga"
+      ]
+    },
+    {
+      "t": "Changer de carrière, sortir de sa zone de confort et se choisir: Marie-Cloé Dufour (Deeper Souls)",
+      "d": "2026-10-12",
+      "n": [
+        "Marie-Cloé Dufour",
+        "Deeper Souls",
+        "Cercle Rose"
+      ]
+    },
+    {
+      "t": "Post-partum, allaitement et 2 grossesses très différentes: Tanya Gauthier",
+      "d": "2026-10-05",
+      "n": [
+        "Tanya Gauthier",
+        "Nourris Ton Esprit"
+      ]
+    },
+    {
+      "t": "Caroline Ste-Marie: Du deuil de sa mère à la reconstruction de soi",
+      "d": "2026-09-28",
+      "n": [
+        "Caroline Ste-Marie"
+      ]
+    },
+    {
+      "t": "Éléonore Bégin: Choisir sa santé mentale plutôt que la performance",
+      "d": "2026-09-22",
+      "n": [
+        "Éléonore Bégin",
+        "Collectif Bien-Être"
+      ]
+    },
+    {
+      "t": "L’envers du rêve, Katrine Sansregret",
+      "d": "2026-09-07",
+      "n": [
+        "Katrine Sansregret",
+        "Star Académie"
+      ]
+    },
+    {
+      "t": "70. Être au-delà du paraître: Retrouver un rapport sain au corps",
+      "d": "2026-06-03",
+      "n": [
+        "Annabelle Guay"
+      ]
+    },
+    {
+      "t": "69. La dépression, ce combat qu’on ne voit pas avec Jay Zone 2",
+      "d": "2026-05-04",
+      "n": [
+        "Jay Zone",
+        "Jeremie Bellard",
+        "Cercle Rose"
+      ]
+    },
+    {
+      "t": "68. Isabelle Bonin: La face cachée de la maternité",
+      "d": "2026-04-27",
+      "n": [
+        "Isabelle Bonin",
+        "Mama Flo",
+        "Barre Fitness"
+      ]
+    },
+    {
+      "t": "Elody Petit: Image corporelle, anxiété et pression de performance",
+      "d": "2026-04-20",
+      "n": [
+        "Elody Petit",
+        "Élody Petit",
+        "Cercle Rose"
+      ]
+    },
+    {
+      "t": "66. Rémi Desgagné: La vérité derrière sa sobriété",
+      "d": "2026-04-13",
+      "n": [
+        "Rémi Desgagné",
+        "Cercle Rose"
+      ]
+    },
+    {
+      "t": "65. Meggie Desormiers: Guérir sa relation avec son corps et le sport",
+      "d": "2026-04-06",
+      "n": [
+        "Meggie Desormiers",
+        "Cercle Rose"
+      ]
+    },
+    {
+      "t": "64. Et si tes émotions n’étaient pas le problème? avec Audrey Morabito, Sexologue& Psychothérapeute",
+      "d": "2026-03-16",
+      "n": [
+        "Audrey Morabito",
+        "Collectif Bien-Être"
+      ]
+    },
+    {
+      "t": "63. La quête de son identité avec Andréanne",
+      "d": "2026-03-09",
+      "n": [
+        "Cercle Rose"
+      ]
+    },
+    {
+      "t": "62. Traverser l’impensable : perdre ses parents à 20 ans avec Trinity",
+      "d": "2026-03-02",
+      "n": [
+        "Collectif Bien-Être"
+      ]
+    },
+    {
+      "t": "61. Marie-Ève Bergeron: Changement de mindset pour changer de vie",
+      "d": "2026-02-23",
+      "n": [
+        "Marie-Ève Bergeron",
+        "Cercle Rose"
+      ]
+    },
+    {
+      "t": "60. Ce que personne ne dit sur l'après-cancer avec Florence Breton",
+      "d": "2026-02-16",
+      "n": [
+        "Florence Breton",
+        "Fondation Charles-Bruneau",
+        "Collectif Bien-Être"
+      ]
+    },
+    {
+      "t": "59. L'écart de désir avec Emmanuelle, professionnelle en sexologie",
+      "d": "2026-02-09",
+      "n": [
+        "Emmanuelle Blouin",
+        "Cercle Rose"
+      ]
+    },
+    {
+      "t": "58. Un épisode pour se sentir moins seule: Anxiété, productivité& doutes",
+      "d": "2026-02-02",
+      "n": [
+        "Nourris Ton Esprit",
+        "Cercle Rose"
+      ]
+    },
+    {
+      "t": "Camille DS: Se reconstruire après une rupture",
+      "d": "2026-01-26",
+      "n": [
+        "Amara Pilates"
+      ]
+    },
+    {
+      "t": "56. Créer sa vision 2026: Atelier avec SelfCare Club",
+      "d": "2025-12-15",
+      "n": [
+        "Juliette de Self Care Club",
+        "Nourris Ton Esprit",
+        "Amara Pilates"
+      ]
+    },
+    {
+      "t": "55. Cartes sur table : ce que Laura n’avait jamais dit sur son adolescence",
+      "d": "2025-12-08",
+      "n": [
+        "Laura Marchand"
+      ]
+    },
+    {
+      "t": "54. Chloé Daigle: Le deuil de son père",
+      "d": "2025-12-01",
+      "n": [
+        "Chloé Daigle"
+      ]
+    },
+    {
+      "t": "53. Elles Le Balado: Femmes engagées, humaines& féministes",
+      "d": "2025-11-24",
+      "n": [
+        "Marilou Éthier"
+      ]
+    },
+    {
+      "t": "Mahéja Fortin: Briser les tabous sur l'autisme",
+      "d": "2025-11-10",
+      "n": [
+        "Mahéja Fortin"
+      ]
+    },
+    {
+      "t": "50. Samantha Lecler: Apprendre à s'aimer sans filtre",
+      "d": "2025-11-03",
+      "n": [
+        "Samantha Lecler"
+      ]
+    },
+    {
+      "t": "Crises d’anxiété et self-love avec Laurie de Girls Club",
+      "d": "2025-10-27",
+      "n": [
+        "Laurie de Girls Club",
+        "Girls Club"
+      ]
+    },
+    {
+      "t": "48. Laurie Douceur: entre vulnérabilité et vérité",
+      "d": "2025-10-20",
+      "n": [
+        "Laurie Douceur"
+      ]
+    },
+    {
+      "t": "47. Nourris Ton Esprit, saison 6: Un retour de cœur",
+      "d": "2025-10-13",
+      "n": [
+        "Nourris Ton Esprit"
+      ]
+    },
+    {
+      "t": "46. Surdité et résilience: le parcours inspirant de Mélissa Paiement",
+      "d": "2025-06-27",
+      "n": [
+        "Mélissa Paiement"
+      ]
+    },
+    {
+      "t": "45. Un jour à la fois, l'anorexie avec Rosalie Drapeau",
+      "d": "2025-06-13",
+      "n": [
+        "Rosalie Drapeau"
+      ]
+    },
+    {
+      "t": "44. Un record Guinness pour son père, avec Mathieu Young",
+      "d": "2025-05-30",
+      "n": [
+        "Mathieu Young"
+      ]
+    },
+    {
+      "t": "43. Une vie anxieuse, mais pleine de sens avec Sabrina Bouchard",
+      "d": "2025-05-16",
+      "n": [
+        "Sabrina Bouchard"
+      ]
+    },
+    {
+      "t": "42. (HORS-SÉRIE) Dans les coulisses du Blizzaroïde: Avec Émile Alain co-propriétaire",
+      "d": "2025-05-09",
+      "n": [
+        "Émile Alain"
+      ]
+    },
+    {
+      "t": "41. Au coeur de l'épuisement professionnel avec Ely Lemieux",
+      "d": "2025-04-25",
+      "n": [
+        "Ely Lemieux"
+      ]
+    },
+    {
+      "t": "Être humaine avant d’être entrepreneure: Discussion avec Kathy Marquis",
+      "d": "2025-03-14",
+      "n": [
+        "Kathy Marquis",
+        "Génération Side Chick",
+        "Balado de Kathy"
+      ]
+    },
+    {
+      "t": "37. Démystifier la thérapie : Laurie Garon se confie",
+      "d": "2025-02-28",
+      "n": [
+        "Laurie Garon",
+        "Nourris Ton Esprit"
+      ]
+    },
+    {
+      "t": "Au-delà des limites: Benjamin Ouellet raconte son histoire",
+      "d": "2024-11-29",
+      "n": [
+        "Benjamin Ouellet",
+        "Clinique La Bienveillante"
+      ]
+    }
+  ]
 }

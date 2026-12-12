@@ -30,24 +30,40 @@
     {
       "titre": "10 Les Oies sauvages en Frise",
       "date": "2026-08-31",
+      "noms": [
+        "Georges Simenon",
+        "Aline Foucher"
+      ],
       "audio": "https://anchor.fm/s/113e9c744/podcast/play/124984816/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-7-31%2F430886696-44100-2-b9536fe6c77b5.m4a",
       "duree": 939
     },
     {
       "titre": "9 Les Oies sauvages sur les iles frisonnes",
       "date": "2026-08-27",
+      "noms": [
+        "Danemark du Nord",
+        "Aline Foucher"
+      ],
       "audio": "https://anchor.fm/s/113e9c744/podcast/play/124829228/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-7-27%2F430671751-44100-2-2eb79ef04ea7b.m4a",
       "duree": 932
     },
     {
       "titre": "8 Les Oies sauvages en Laponie",
       "date": "2026-08-18",
+      "noms": [
+        "Françoise Foucher",
+        "Générique Aline Foucher",
+        "Jéhanne Juguet"
+      ],
       "audio": "https://anchor.fm/s/113e9c744/podcast/play/124408073/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-7-18%2F430095774-44100-2-90b9bf46663b4.m4a",
       "duree": 1447
     },
     {
       "titre": "7 Les Oies sauvages en route pour Kiruna",
       "date": "2026-08-15",
+      "noms": [
+        "Aline Foucher"
+      ],
       "audio": "https://anchor.fm/s/113e9c744/podcast/play/124266772/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-7-15%2F429903622-44100-2-5e6e535bf0417.m4a",
       "duree": 1364
     },
@@ -59,5 +75,44 @@
     }
   ],
   "derniere_activite": "2026-08-31",
-  "frequence_jours": 9
+  "frequence_jours": 9,
+  "passages": [
+    {
+      "t": "10 Les Oies sauvages en Frise",
+      "d": "2026-08-31",
+      "n": [
+        "Georges Simenon"
+      ]
+    },
+    {
+      "t": "9 Les Oies sauvages sur les iles frisonnes",
+      "d": "2026-08-27",
+      "n": [
+        "Danemark du Nord"
+      ]
+    },
+    {
+      "t": "8 Les Oies sauvages en Laponie",
+      "d": "2026-08-18",
+      "n": [
+        "Françoise Foucher",
+        "Générique Aline Foucher",
+        "Jéhanne Juguet"
+      ]
+    },
+    {
+      "t": "3Les oies sauvages au Danemark",
+      "d": "2026-07-04",
+      "n": [
+        "Mer du Nord"
+      ]
+    },
+    {
+      "t": "2Les oies sauvages en Allemagne",
+      "d": "2026-06-24",
+      "n": [
+        "Schelswig Holstein"
+      ]
+    }
+  ]
 }

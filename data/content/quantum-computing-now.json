@@ -28,36 +28,518 @@
   "updatedAt": "2026-06-15",
   "episodes_recents": [
     {
+      "titre": "Benchmarks without Buzzwords with Joan Arrow [DoE, RPI] - Episode 53",
+      "date": "2026-12-11",
+      "noms": [
+        "Joan Arrow",
+        "Energy's Naval Nuclear Lab",
+        "Rensselaer Polytechnic Institute",
+        "Relevant Links",
+        "Peter Shor"
+      ],
+      "audio": "https://anchor.fm/s/c761a04/podcast/play/131129137/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2F1882410e-cb23-e489-8f22-e5cda441e3df.mp3",
+      "duree": 2307
+    },
+    {
       "titre": "QUANTUM AUDITS with Amit Hagar [Indiana University] - Episode 52",
       "date": "2026-11-13",
+      "noms": [
+        "Quantum Computing Now",
+        "Indiana University",
+        "Jensen Huang",
+        "Quantum Audits",
+        "Longest Shortcut"
+      ],
       "audio": "https://anchor.fm/s/c761a04/podcast/play/129347750/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-12%2F436608650-44100-2-1c90222d195ef.m4a",
       "duree": 4058
     },
     {
       "titre": "Compilers, Compilers, Compilers! with John Long [QuEra] - Episode 51",
       "date": "2026-09-17",
+      "noms": [
+        "John Long",
+        "Quantum Computing Now",
+        "Scientific Software Engineer"
+      ],
       "audio": "https://anchor.fm/s/c761a04/podcast/play/125848199/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-16%2F432049065-44100-2-b503a3b8cd12f.m4a",
       "duree": 3590
     },
     {
       "titre": "Manufacturing Qubits with Dr. Ekta Bhatia [NY Creates] - Episode 50",
       "date": "2026-06-24",
+      "noms": [
+        "Ekta Bhatia",
+        "Episode's References",
+        "Quantum Women's Network",
+        "Ekta Bhatia's Work",
+        "Resonator Let"
+      ],
       "audio": "https://anchor.fm/s/c761a04/podcast/play/121909319/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-5-23%2F426715865-44100-2-8c89e552f810f.m4a",
       "duree": 1713
     },
     {
       "titre": "Happy World Quantum Day! A recap",
       "date": "2026-04-14",
+      "noms": [
+        "Happy World Quantum Day",
+        "Peter Shor"
+      ],
       "audio": "https://anchor.fm/s/c761a04/podcast/play/118465311/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-3-14%2F422080245-44100-2-b23110d7dccb.m4a",
       "duree": 330
-    },
-    {
-      "titre": "PQC & Math Culture with Krystal A. Maughan [RQS - QSim] - Episode 49",
-      "date": "2025-08-07",
-      "audio": "https://anchor.fm/s/c761a04/podcast/play/106551730/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-7-7%2F405258623-44100-2-956bc0bb09eea.m4a",
-      "duree": 2864
     }
   ],
-  "derniere_activite": "2026-11-13",
-  "frequence_jours": 90
+  "derniere_activite": "2026-12-11",
+  "frequence_jours": 85,
+  "passages": [
+    {
+      "t": "Benchmarks without Buzzwords with Joan Arrow [DoE, RPI] - Episode 53",
+      "d": "2026-12-11",
+      "n": [
+        "Joan Arrow",
+        "Energy's Naval Nuclear Lab",
+        "Rensselaer Polytechnic Institute",
+        "Relevant Links",
+        "Peter Shor"
+      ]
+    },
+    {
+      "t": "QUANTUM AUDITS with Amit Hagar [Indiana University] - Episode 52",
+      "d": "2026-11-13",
+      "n": [
+        "Amit Hagar",
+        "Indiana University",
+        "Quantum Computing Now",
+        "Jensen Huang",
+        "Quantum Audits"
+      ]
+    },
+    {
+      "t": "Compilers, Compilers, Compilers! with John Long [QuEra] - Episode 51",
+      "d": "2026-09-17",
+      "n": [
+        "John Long",
+        "Quantum Computing Now",
+        "Scientific Software Engineer"
+      ]
+    },
+    {
+      "t": "Manufacturing Qubits with Dr. Ekta Bhatia [NY Creates] - Episode 50",
+      "d": "2026-06-24",
+      "n": [
+        "Manufacturing Qubits",
+        "Ekta Bhatia",
+        "Episode's References",
+        "Quantum Women's Network",
+        "Ekta Bhatia's Work"
+      ]
+    },
+    {
+      "t": "Happy World Quantum Day! A recap",
+      "d": "2026-04-14",
+      "n": [
+        "Happy World Quantum Day",
+        "Peter Shor"
+      ]
+    },
+    {
+      "t": "PQC & Math Culture with Krystal A. Maughan [RQS - QSim] - Episode 49",
+      "d": "2025-08-07",
+      "n": [
+        "Math Culture",
+        "Helpful Acronyms",
+        "Post Quantum Cryptography",
+        "Low Density Parity Check",
+        "Block Encoding"
+      ]
+    },
+    {
+      "t": "\"Choose Your Own Adventure\" with Amir Karamlou (Google QuantumAI) - Episode 48",
+      "d": "2025-04-30",
+      "n": [
+        "Choose Your Own Adventure",
+        "Amir Karamlou",
+        "World Quantum Day",
+        "Abhu Dhabi International Hackathon",
+        "Social Good"
+      ]
+    },
+    {
+      "t": "A Brief Inquiry Into the Nature of Giving Up",
+      "d": "2024-01-01",
+      "n": [
+        "Brief Inquiry Into",
+        "Giving Up"
+      ]
+    },
+    {
+      "t": "Reprogrammable Quantum Secure Hardware with Mamta Gupta - Episode 47",
+      "d": "2023-07-14",
+      "n": [
+        "Reprogrammable Quantum Secure Hardware",
+        "Mamta Gupta",
+        "Lattice Semiconductor",
+        "Scott Aaronson",
+        "Jon Skerrett"
+      ]
+    },
+    {
+      "t": "Womanium Quantum Panel",
+      "d": "2022-08-27",
+      "n": [
+        "Womanium Quantum Panel",
+        "Original Video Version",
+        "Womanium Quantum"
+      ]
+    },
+    {
+      "t": "Summer Update 2022",
+      "d": "2022-05-28",
+      "n": [
+        "Summer Update",
+        "Quantum Pod"
+      ]
+    },
+    {
+      "t": "QC Zero to Hero Day 035",
+      "d": "2022-02-04",
+      "n": [
+        "Hero Day"
+      ]
+    },
+    {
+      "t": "QC Zero to Hero Day 028",
+      "d": "2022-01-28",
+      "n": [
+        "Hero Day"
+      ]
+    },
+    {
+      "t": "QC Zero to Hero Day 027",
+      "d": "2022-01-27",
+      "n": [
+        "Hero Day"
+      ]
+    },
+    {
+      "t": "QC Zero to Hero Day 023",
+      "d": "2022-01-24",
+      "n": [
+        "Hero Day"
+      ]
+    },
+    {
+      "t": "QC Zero to Hero Day 022",
+      "d": "2022-01-23",
+      "n": [
+        "Hero Day"
+      ]
+    },
+    {
+      "t": "QC Zero to Hero Day 014",
+      "d": "2022-01-13",
+      "n": [
+        "Hero Day"
+      ]
+    },
+    {
+      "t": "Superconducting Qubits with Jan Goetz – Episode 45",
+      "d": "2022-01-09",
+      "n": [
+        "Superconducting Qubits",
+        "Jan Goetz",
+        "March Meeting"
+      ]
+    },
+    {
+      "t": "QC Zero to Hero Day 003-005",
+      "d": "2022-01-02",
+      "n": [
+        "Hero Day"
+      ]
+    },
+    {
+      "t": "QC Zero to Hero Day 001 & 002",
+      "d": "2022-01-01",
+      "n": [
+        "Hero Day"
+      ]
+    },
+    {
+      "t": "Humanizing Quantum Computing with whurley – Episode 44",
+      "d": "2021-12-30",
+      "n": [
+        "Humanizing Quantum Computing",
+        "Jon Skerrett"
+      ]
+    },
+    {
+      "t": "Cold Atom Quantum Computing with Paul Lipman – Episode 43",
+      "d": "2021-12-24",
+      "n": [
+        "Cold Atom Quantum Computing",
+        "Paul Lipman",
+        "Quantum London",
+        "Forbes Articles",
+        "Quantum Supremacy"
+      ]
+    },
+    {
+      "t": "The Future of Quantum Computing with Scott Aaronson – Episode 42",
+      "d": "2021-12-18",
+      "n": [
+        "Quantum Computing",
+        "Scott Aaronson",
+        "Quantum Supremacy",
+        "One Year",
+        "Brave Browser"
+      ]
+    },
+    {
+      "t": "Modern Quantum Programming with Roger Luo – Episode 41",
+      "d": "2021-11-14",
+      "n": [
+        "Modern Quantum Programming",
+        "Roger Luo",
+        "That’s Cool News",
+        "Roger’s Blog",
+        "Yao Summer"
+      ]
+    },
+    {
+      "t": "Why Quantum Needs Classical with Itamar Sivan – Episode 40",
+      "d": "2021-10-19",
+      "n": [
+        "Quantum Needs Classical",
+        "Itamar Sivan",
+        "Quantum Machines",
+        "Quantum Machines Website"
+      ]
+    },
+    {
+      "t": "Qubit Touchdown with Tom Wong – Episode 39",
+      "d": "2021-07-20",
+      "n": [
+        "Qubit Touchdown",
+        "Tom Wong",
+        "Jon Skerrett"
+      ]
+    },
+    {
+      "t": "Fact vs Fiction: Quantum Edition with Jon Skerrett – Episode 38",
+      "d": "2021-07-05",
+      "n": [
+        "Jon Skerrett",
+        "Also Happy",
+        "Linear Algebra",
+        "Jon’s Github",
+        "Jon’s Twitter"
+      ]
+    },
+    {
+      "t": "Cryptographic Agility with Mike Brown – Episode 37",
+      "d": "2021-06-20",
+      "n": [
+        "Cryptographic Agility",
+        "Mike Brown",
+        "Quantum Key Distribution Summer",
+        "Quantum Cryptography School",
+        "Young Students"
+      ]
+    },
+    {
+      "t": "Enterprise Quantum Software with Steve Reinhardt – Episode 36",
+      "d": "2021-06-06",
+      "n": [
+        "Enterprise Quantum Software",
+        "Steve Reinhardt",
+        "Join Steve",
+        "Google Quantum"
+      ]
+    },
+    {
+      "t": "Quantum Amplifiers with Dr. Olivia Lanes – Episode 35",
+      "d": "2021-05-17",
+      "n": [
+        "Quantum Amplifiers",
+        "Olivia Lanes",
+        "Olivia’s Twitter",
+        "Olivia’s Linkedin",
+        "Qiskit Slack"
+      ]
+    },
+    {
+      "t": "Contributing to Pennylane with Jack Ceroni - Episode 34",
+      "d": "2021-05-03",
+      "n": [
+        "Jack Ceroni",
+        "Join Jack Ceroni",
+        "Pennylane Community Demos",
+        "Jack’s Pennylane Tutorials",
+        "Jack’s Website"
+      ]
+    },
+    {
+      "t": "Coherence Times Longer Than My Attention Span – Episode 33",
+      "d": "2021-04-19",
+      "n": [
+        "Coherence Times Longer Than",
+        "Attention Span"
+      ]
+    },
+    {
+      "t": "The Quantum Encabulator",
+      "d": "2021-04-01",
+      "n": [
+        "Quantum Encabulator",
+        "Turbo Encabulator"
+      ]
+    },
+    {
+      "t": "Noisy Intermediate Scale Podcast - March Showcase – Episode 31",
+      "d": "2021-03-21",
+      "n": [
+        "March Showcase"
+      ]
+    },
+    {
+      "t": "Nonlocal – March Showcase – Episode 30",
+      "d": "2021-03-08",
+      "n": [
+        "March Showcase",
+        "David Mermin",
+        "Asher Peres",
+        "Vincent Russo",
+        "William Slofstra"
+      ]
+    },
+    {
+      "t": "ALL the Frameworks 2: Electric Boogaloo – Episode 29 [Basics]",
+      "d": "2021-03-01",
+      "n": [
+        "Electric Boogaloo",
+        "Junye Huang Interview",
+        "Anastasia’s Video",
+        "Awesome Quantum Computing",
+        "Quantum-Computing-Opportunities Sound"
+      ]
+    },
+    {
+      "t": "QOSF Showcase – Episode 28 [Hybrid]",
+      "d": "2021-02-18",
+      "n": [
+        "Matthew Weiss",
+        "Amir Ebrahimi",
+        "Brooklyn Quantum Computing Meetup",
+        "Open Science Prize",
+        "Qiskit Pulse"
+      ]
+    },
+    {
+      "t": "Brandon Solo and Machine Learning with Tequila – Episode 27",
+      "d": "2021-02-01",
+      "n": [
+        "Brandon Solo",
+        "Machine Learning",
+        "Quantum Open Source Foundation",
+        "Qiskit Season",
+        "Quantum-Computing-Opportunities Tequila Dev Branch"
+      ]
+    },
+    {
+      "t": "Mike Strike and the Quantum Resistant Ledger – Episode 26 [Hybrid]",
+      "d": "2020-12-28",
+      "n": [
+        "Mike Strike",
+        "Quantum Resistant Ledger",
+        "Quantum Computing"
+      ]
+    },
+    {
+      "t": "David Gunnarsson and Dilution Refrigerators – Episode 25 [Hybrid]",
+      "d": "2020-12-20",
+      "n": [
+        "David Gunnarsson",
+        "Dilution Refrigerators",
+        "Bluefors Twitter",
+        "Bluefors Instagram",
+        "Bluefors Facebook"
+      ]
+    },
+    {
+      "t": "Amir Naveh and Quantum Volume – Episode 24 [Hybrid]",
+      "d": "2020-12-01",
+      "n": [
+        "Amir Naveh",
+        "Classiq Website"
+      ]
+    },
+    {
+      "t": "Travis Scholten and News from IEEE Quantum Week - Episode 23 [Hybrid]",
+      "d": "2020-11-10",
+      "n": [
+        "Travis Scholten",
+        "Quantum Week",
+        "Unitary Fund",
+        "Qiskit Metal",
+        "Will Zeng Jungle"
+      ]
+    },
+    {
+      "t": "Dr. Christopher Savoie and Life Sciences – Episode 22 [Hybrid]",
+      "d": "2020-09-29",
+      "n": [
+        "Christopher Savoie",
+        "Life Sciences",
+        "Zapata Computing",
+        "Orquestra Commercial Release"
+      ]
+    },
+    {
+      "t": "Michał Stęchły and QOSF – Episode 21 [Hybrid]",
+      "d": "2020-09-05",
+      "n": [
+        "Reachability Deficits"
+      ]
+    },
+    {
+      "t": "John Prisco and Quantum Cryptography – Episode 20 [Hybrid]",
+      "d": "2020-08-30",
+      "n": [
+        "John Prisco",
+        "Quantum Cryptography",
+        "Quantum Xchange",
+        "China’s Micius"
+      ]
+    },
+    {
+      "t": "Zlatko Minev & Error Correction – Episode 19 [Hybrid]",
+      "d": "2020-08-10",
+      "n": [
+        "Zlatko Minev",
+        "Error Correction",
+        "Open Labs",
+        "Qiskit Global Summer School",
+        "Quantum Information Science Seminar"
+      ]
+    },
+    {
+      "t": "Peter Johnson & VQE - Episode 18 [Hybrid]",
+      "d": "2020-08-03",
+      "n": [
+        "Peter Johnson",
+        "Zapata Computing",
+        "Zapata Paper Announcement",
+        "Quantum Festschrift",
+        "David Poulin"
+      ]
+    },
+    {
+      "t": "Nathan Shammah & Unitary Fund - Episode 17",
+      "d": "2020-07-13",
+      "n": [
+        "Nathan Shammah",
+        "Unitary Fund"
+      ]
+    }
+  ]
 }

@@ -32,15 +32,51 @@
     {
       "titre": "Episode 2 - Gilles Legardinier : \"Mon bureau est rempli de jouets\"",
       "date": "2026-01-20",
+      "noms": [
+        "Alexandre Dana",
+        "Happy Talk",
+        "Fabienne Broucaret",
+        "Happy Job",
+        "Gilles Legardinier",
+        "Happy Kit"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/2462395.mp3?origin=rss&slug=itunes.apple.com",
       "duree": 977
     },
     {
       "titre": "Episode 1 - Alexandre Dana : « Je suis certain que mon burn-out était lié à mon rythme de vie sédentaire »",
       "date": "2025-11-13",
+      "noms": [
+        "Alexandre Dana",
+        "Alexandra Dana",
+        "Happy Kit"
+      ],
       "audio": "https://api.octopus.saooti.com/podcast/download/1874436.mp3?origin=rss&slug=itunes.apple.com",
       "duree": 1411
     }
   ],
-  "derniere_activite": "2026-01-20"
+  "derniere_activite": "2026-01-20",
+  "passages": [
+    {
+      "t": "Episode 2 - Gilles Legardinier : \"Mon bureau est rempli de jouets\"",
+      "d": "2026-01-20",
+      "n": [
+        "Gilles Legardinier",
+        "Alexandre Dana",
+        "Happy Talk",
+        "Fabienne Broucaret",
+        "Happy Job",
+        "Happy Kit"
+      ]
+    },
+    {
+      "t": "Episode 1 - Alexandre Dana : « Je suis certain que mon burn-out était lié à mon rythme de vie sédentaire »",
+      "d": "2025-11-13",
+      "n": [
+        "Alexandre Dana",
+        "Alexandra Dana",
+        "Happy Kit"
+      ]
+    }
+  ]
 }

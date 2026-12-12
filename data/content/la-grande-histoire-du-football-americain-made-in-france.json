@@ -27,12 +27,20 @@
     {
       "titre": "Des météores toujours en orbite !",
       "date": "2020-08-11",
+      "noms": [
+        "Fédération Française de Football Américain",
+        "Pascal Younes",
+        "Gabriele Frediani"
+      ],
       "audio": "https://anchor.fm/s/2fa2b744/podcast/play/17870810/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-7-11%2F10204f1b-f474-0fd7-f77e-c3d2d5b10292.mp3",
       "duree": 2385
     },
     {
       "titre": "Les Français à la découverte du \"rugby américain\", lors du Crowley Tour de l'hiver 1938",
       "date": "2020-08-07",
+      "noms": [
+        "Curt Riess"
+      ],
       "audio": "https://anchor.fm/s/2fa2b744/podcast/play/17689084/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-7-7%2Ff891967e-9862-65cc-4102-c3aacf814fef.mp3",
       "duree": 697
     },
@@ -44,5 +52,24 @@
     }
   ],
   "derniere_activite": "2020-08-11",
-  "frequence_jours": 3
+  "frequence_jours": 3,
+  "passages": [
+    {
+      "t": "Des météores toujours en orbite !",
+      "d": "2020-08-11",
+      "n": [
+        "Fédération Française de Football Américain",
+        "Pascal Younes",
+        "Gabriele Frediani"
+      ]
+    },
+    {
+      "t": "Les Français à la découverte du \"rugby américain\", lors du Crowley Tour de l'hiver 1938",
+      "d": "2020-08-07",
+      "n": [
+        "Crowley Tour",
+        "Curt Riess"
+      ]
+    }
+  ]
 }
