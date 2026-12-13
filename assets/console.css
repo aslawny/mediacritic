@@ -822,3 +822,33 @@ html.mc-console:not(.cs-sombre) :is(.top-rang,.cmp-table th[scope=row]){color:va
 html.mc-console:not(.cs-sombre) .top-item:nth-child(-n+3) .top-rang{color:var(--cs-orange-txt)!important}
 html.mc-console:not(.cs-sombre) .top-note a{text-decoration:underline}
 html.mc-console:not(.cs-sombre) :is(.twitter,.tiktok) .social-btn{color:var(--cs-encre)!important;border-color:rgba(18,18,18,.3)!important;background:rgba(18,18,18,.05)!important}
+
+/* ---------- Menu ☰ (< 1040 px) en grille de touches, sans barre de défilement (13/12/2026) ----
+   RÈGLE ABSOLUE de l'utilisateur : jamais de barre de défilement dans un menu.
+   L'ancienne liste (10 lignes de 44 px) débordait sur petit écran et en
+   paysage. Grille de touches numérotées 01-07 (comme les stations du cadran
+   sur ordinateur), 2 colonnes sur téléphone, plus en paysage ; Contact,
+   YouTube et Partager sur la dernière rangée. Le défilement ne reste qu'en
+   filet de sécurité extrême (paysage + Partager ouvert), barre invisible. */
+@media (max-width:1039px){
+  html.mc-console .mch-links{display:none;grid-template-columns:repeat(auto-fill,minmax(128px,1fr));gap:8px;
+    padding:12px 14px 14px;counter-reset:station;max-height:calc(100dvh - 58px);overflow-y:auto;
+    scrollbar-width:none;overscroll-behavior:contain;background:var(--cs-fond)!important;border-bottom:2px solid var(--cs-trait)!important}
+  html.mc-console .mch-links::-webkit-scrollbar{display:none}
+  html.mc-console .mch.open .mch-links{display:grid}
+  html.mc-console .mch-links > a{counter-increment:station;min-height:46px;padding:0 12px!important;gap:8px;
+    font:700 12px/1.1 var(--cs-mono)!important;letter-spacing:.06em;text-transform:uppercase;
+    background:var(--cs-touche)!important;border:1.5px solid var(--cs-trait);border-radius:8px;box-shadow:0 2px 0 var(--cs-trait)!important}
+  html.mc-console .mch-links > a::before{content:counter(station,decimal-leading-zero);font:700 10px var(--cs-mono);opacity:.5}
+  html.mc-console .mch-links > a[aria-current="page"]{color:var(--cs-orange-txt)!important;border-color:var(--cs-orange);box-shadow:0 2px 0 var(--cs-orange)!important}
+  html.mc-console .mch-links > a[aria-current="page"]::before{opacity:1}
+  html.mc-console .mch-links > a:active{transform:translateY(2px);box-shadow:none!important}
+  html.mc-console .mch-extra{grid-column:1/-1;display:grid!important;grid-template-columns:1fr 1fr;gap:8px;margin:2px 0 0;padding:10px 0 0;border-top:1.5px dashed var(--cs-trait)}
+  html.mc-console .mch-extra a{min-height:40px;display:flex;align-items:center;justify-content:center;font:700 12px var(--cs-mono)!important;
+    text-transform:uppercase;letter-spacing:.06em;border:1.5px solid var(--cs-trait);border-radius:8px;padding:0 10px!important}
+  html.mc-console .mch-links #mc-partage-slot{grid-column:1/-1;margin:0}
+  html.mc-console .mch .mc-part-btn{height:40px!important;justify-content:center!important;border-radius:8px;font:700 12px var(--cs-mono)!important;text-transform:uppercase;letter-spacing:.06em}
+  @media (max-width:359px){html.mc-console .mch-links{padding:10px 10px 12px;gap:6px}
+    html.mc-console .mch-links > a{font-size:11px!important;letter-spacing:.02em;padding:0 8px!important;gap:5px;min-height:42px}}
+  html.mc-console .mch .mc-part-menu.ouvert{display:grid!important;grid-template-columns:1fr 1fr;gap:6px;padding:8px 0 0!important}
+}
