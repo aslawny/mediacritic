@@ -26,7 +26,7 @@
  */
 'use strict';
 var RESERVE = 'mc-images-v1';
-var PAGES = 'mc-pages-v1', FIXES = 'mc-fixes-v1', MAX_PAGES = 40;
+var PAGES = 'mc-pages-v1', FIXES = 'mc-fixes-v2', MAX_PAGES = 40;   // v2 (13/12/2026) : jette les anciennes copies de styles/scripts
 var HORS_LIGNE = '/hors-ligne.html';
 var GARDEES = ['/', '/ecouter.html', HORS_LIGNE];                 // pages prêtes dès l'installation
 var A_GARDER = ['/assets/mc.css', '/assets/console.css', '/assets/ecouter.css', '/assets/liste.js', '/assets/console.js',
@@ -162,7 +162,11 @@ function elaguerPages(c) {
   });
 }
 function reseauDabord(e, r, nom, chemin) {
-  var reseau = fetch(r).then(function (res) {
+  // cache:'no-cache' : toujours revalider auprès du serveur (ETag, réponse 304
+  // légère). Sans cela, le cache HTTP du navigateur (10 min sur GitHub Pages)
+  // pouvait servir l'ancien console.css sur une page et le nouveau sur la
+  // suivante après une mise en ligne (en-tête qui changeait d'une page à l'autre, 13/12/2026).
+  var reseau = fetch(r, { cache: 'no-cache' }).then(function (res) {
     if (res.ok && res.status === 200) {
       var copie = res.clone();
       e.waitUntil(caches.open(nom).then(function (c) { return c.put(chemin, copie); }).catch(function () {}));

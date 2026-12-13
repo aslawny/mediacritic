@@ -812,3 +812,13 @@ html.mc-console .rq .mc-ec-carte.rq-plus.rq-deja{color:var(--cs-orange-txt);bord
 @media (min-width:1040px) and (prefers-reduced-motion:reduce){
   html.mc-console .mch-links::after{transition:none}
   html.mc-console .mch-links.cs-accord > a,html.mc-console .mch-actions a.mch-ic::before,html.mc-console .mch-listen::before{animation:none}}
+
+/* ---------- Thème clair : plus de texte blanc de l'ancien thème sombre (13/12/2026) ----
+   Les pages catégories, le comparateur et le contact gardent dans leur <style>
+   des couleurs rgba(240,244,250,…) ou #fff pensées pour l'ancien fond bleu nuit :
+   blanc sur fond clair, illisible (remarque de l'utilisateur). Thème sombre inchangé. */
+html.mc-console:not(.cs-sombre) :is(.top-auteur,.top-leg,.top-note,.top-note a,.cmp-note,.cmp-cats,.cmp-sugg em,.cmp-choisi p,.cmp-table td.nd,.cmp-vider){color:var(--mc-text-3)!important}
+html.mc-console:not(.cs-sombre) :is(.top-rang,.cmp-table th[scope=row]){color:var(--mc-text-2)!important}
+html.mc-console:not(.cs-sombre) .top-item:nth-child(-n+3) .top-rang{color:var(--cs-orange-txt)!important}
+html.mc-console:not(.cs-sombre) .top-note a{text-decoration:underline}
+html.mc-console:not(.cs-sombre) :is(.twitter,.tiktok) .social-btn{color:var(--cs-encre)!important;border-color:rgba(18,18,18,.3)!important;background:rgba(18,18,18,.05)!important}

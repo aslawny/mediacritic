@@ -69,7 +69,7 @@ MEDIACRITIC_EPISODES = [
     {"ep": 13, "slug": "entrez-dans-lhistoire",      "title": "Entrez dans l'Histoire",    "type": "podcast", "categories": ["histoire"],                    "itunes_id": None, "spotify_show": None,                      "youtube": None},
     {"ep": 14, "slug": "seldell",                    "title": "Seldell",                    "type": "youtube", "categories": ["gaming","jeux inde"],           "itunes_id": None, "spotify_show": None,                      "youtube": "@seldell"},
     {"ep": 15, "slug": "passion-renovation",         "title": "Passion Renovation",         "type": "youtube", "categories": ["renovation","DIY","maison"],   "itunes_id": None, "spotify_show": None,                      "youtube": "@passionrenovation"},
-    {"ep": 16, "slug": "chef-otaku",                 "title": "Chef Otaku",                 "type": "youtube", "categories": ["cuisine","anime","culture"],   "itunes_id": None, "spotify_show": None,                      "youtube": None},
+    {"ep": 16, "slug": "chef-otaku",                 "title": "Chef Otaku",                 "type": "youtube", "categories": ["anime","culture geek","culture"],   "itunes_id": None, "spotify_show": None,                      "youtube": None},
     {"ep": 17, "slug": "lheure-du-crime",            "title": "L'Heure du Crime",          "type": "podcast", "categories": ["true crime","societe"],        "itunes_id": None, "spotify_show": None,                      "youtube": None},
     {"ep": 18, "slug": "on-va-deguster",             "title": "On va deguster",             "type": "podcast", "categories": ["gastronomie","cuisine"],       "itunes_id": None, "spotify_show": None,                      "youtube": None},
     {"ep": 19, "slug": "silicon-carne",              "title": "Silicon Carne",              "type": "podcast", "categories": ["tech","humour"],               "itunes_id": None, "spotify_show": None,                      "youtube": None},
@@ -114,7 +114,7 @@ YOUTUBE_CHANNELS = [
     ("@CritiquePlusCinema",   "critique-plus",            "Critique +",                  ["cinema","series"]),
     # "@PresentationNight" -> "presentation-night" supprime (chaine anglaise, slug blackliste)
     ("@PassionRenovation",    "passion-renovation",       "Passion Renovation",          ["renovation","DIY","maison"]),
-    ("@ChefOtakuOfficial",    "chef-otaku",               "Chef Otaku",                  ["cuisine","anime"]),
+    ("@ChefOtakuOfficial",    "chef-otaku",               "Chef Otaku",                  ["anime","culture geek"]),
     ("@750g",                 "750g",                     "750g",                        ["gastronomie","cuisine"]),
     ("@FinDuGame",            "fin-du-game-yt",           "Fin du Game",                 ["gaming"]),
     ("@HugoDecrypte",         "hugo-decrypte",            "HugoDecrypte",                ["actualite","societe"]),
