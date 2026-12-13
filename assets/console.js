@@ -179,6 +179,17 @@
     var mq = window.matchMedia('(min-width:1040px)');
     var nav = d.getElementById('mch-menu');
     if (!nav) return;
+    // Menu Partager du cadran : position fixe, calée sous le bouton (le cadran coupe ce qui dépasse).
+    function placerPartage() {
+      var b = nav.querySelector('#mc-partage-slot .mc-part-btn'), m = nav.querySelector('#mc-partage-slot .mc-part-menu');
+      if (!b || !m || !mq.matches) return;
+      var r = b.getBoundingClientRect(), l = Math.max(8, r.right - Math.max(m.offsetWidth, 200));
+      m.style.setProperty('--part-haut', Math.round(r.bottom + 8) + 'px');
+      m.style.setProperty('--part-gauche', Math.round(l) + 'px');
+    }
+    nav.addEventListener('click', function (e) { if (e.target.closest && e.target.closest('.mc-part-btn')) setTimeout(placerPartage, 0); }, true);
+    window.addEventListener('resize', placerPartage);
+    window.addEventListener('scroll', placerPartage, { passive: true });
     function poser(a) {
       if (!mq.matches) return;
       var cible = a || nav.querySelector(':scope > a[aria-current="page"]');
