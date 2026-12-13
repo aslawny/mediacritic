@@ -228,7 +228,7 @@ def page(sujet, eps, cat, nb_lues, voisins=()):
 <script defer src="/assets/sujets.js"></script>
 </body>
 </html>"""
-    p, etat = charte_appliquer(p, "annuaire")
+    p, etat = charte_appliquer(p, "sujets")
     assert etat is not None, "charte non appliquee"
     return slug, p
 
@@ -356,7 +356,7 @@ def hub(pages, cat):
 <footer></footer>
 </body>
 </html>"""
-    p, etat = charte_appliquer(p, "annuaire")
+    p, etat = charte_appliquer(p, "sujets")
     assert etat is not None, "charte non appliquee"
     return p
 

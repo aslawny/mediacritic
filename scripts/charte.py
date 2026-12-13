@@ -217,6 +217,9 @@ RUBRIQUES = [
     # « Indépendants » a remplacé « Comparateur » dans le menu (choix de
     # l'utilisateur, 25/10/2026) ; le comparateur reste dans le pied de page.
     ("independants", "/podcasts-independants.html", "Indépendants"),
+    # Pages sujets (choix de l'utilisateur, 13/12/2026) : rendre /sujets/
+    # visibles depuis tout le site.
+    ("sujets", "/sujets/index.html", "Ils en parlent"),
     # Lecteur du site (choix de l'utilisateur, 21/11/2026).
     ("liste", "/ecouter.html", "Ma liste"),
     ("equipe", "/qui-sommes-nous.html", "L'équipe"),
@@ -342,6 +345,7 @@ def pied():
         '<li><a href="/classement.html">Classement</a></li>',
         '<li><a href="/podcasts-independants.html">Les indépendants</a></li>',
         '<li><a href="/chaines-youtube.html">Chaînes YouTube</a></li>',
+        '<li><a href="/sujets/index.html">Ils en parlent</a></li>',
         '<li><a href="/badges.html">Badges MediaCritic</a></li>',
         '<li><a href="/podcast-du-jour.html">Le podcast du jour</a></li>',
         '<li><a href="/palmares.html">Palmarès des critiques</a></li>',
