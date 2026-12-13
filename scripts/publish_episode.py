@@ -315,7 +315,13 @@ def main():
     spath = ROOT / "sitemap.xml"
     smap = spath.read_text(encoding="utf-8")
     url = f"{BASE}/episodes/{page}"
-    if url not in smap:
+    # Fusion generale (09/12/2026) : la page episode devient un renvoi HORS
+    # sitemap (etape 7 bis) et l'episode precedent n'y est plus : rien a ajouter.
+    # Avant ce correctif, la premiere publication apres la fusion (ep58) s'arretait
+    # sur « entree episode precedent introuvable ».
+    fusion_generale = (not hors_serie and json.loads(
+        (ROOT / "data" / "fusion.json").read_text(encoding="utf-8")).get("generale"))
+    if url not in smap and not fusion_generale:
         line = (f'  <url><loc>{url}</loc><lastmod>{date.today().isoformat()}</lastmod>'
                 f'<changefreq>monthly</changefreq><priority>0.9</priority></url>\n')
         anchor = f'<loc>{BASE}/episodes/{prev["page"]}</loc>'
