@@ -27,12 +27,12 @@
     "societe"
   ],
   "addedAt": "2026-10-14",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-13",
   "avis_publics": {
     "source": "apple",
     "boutique": "fr",
-    "tri": "mostrecent",
-    "releve": "2026-10-14",
+    "tri": "mosthelpful",
+    "releve": "2026-12-13",
     "extraits": [
       {
         "note": 5,
@@ -56,56 +56,384 @@
   },
   "episodes_recents": [
     {
-      "titre": "Pourquoi Manhattan a été achetée pour seulement 700 euros ?",
-      "date": "2026-12-04",
+      "titre": "Pourquoi les murailles de Jéricho se seraient-elles effondrées au son de trompettes ?",
+      "date": "2026-12-11",
       "noms": [
+        "Selon la Bible",
+        "Ancien Testament",
+        "Livre de Josué"
+      ],
+      "audio": "https://sphinx.acast.com/p/open/s/6605920d743327001649c686/e/6b19f29af376a841f54e3548/media.mp3",
+      "duree": 178
+    },
+    {
+      "titre": "Pourquoi Napoléon a-t-il fait inventer un saint à son nom ?",
+      "date": "2026-12-10",
+      "noms": [
+        "Napoléon Bonaparte",
+        "Giovanni Battista Caprara"
+      ],
+      "audio": "https://sphinx.acast.com/p/open/s/6605920d743327001649c686/e/6b18affefa0ed5bc976f94ad/media.mp3",
+      "duree": 173
+    },
+    {
+      "titre": "Pourquoi la poste mongole était-elle si rapide ?",
+      "date": "2026-12-09",
+      "noms": [
+        "Lorsque Gengis Khan",
+        "Gengis Khan"
+      ],
+      "audio": "https://sphinx.acast.com/p/open/s/6605920d743327001649c686/e/6b1754d4211ae0db4673b7b8/media.mp3",
+      "duree": 166
+    },
+    {
+      "titre": "Pourquoi Napoléon a-t-il instauré les « mesures usuelles » ?",
+      "date": "2026-12-08",
+      "noms": [
+        "Napoléon Bonaparte",
+        "Ancien Régime"
+      ],
+      "audio": "https://sphinx.acast.com/p/open/s/6605920d743327001649c686/e/6b15fbba4ffd8682d0a828a7/media.mp3",
+      "duree": 168
+    },
+    {
+      "titre": "Pourquoi la guerre du Chaco a-t-elle fait près de 100 000 morts dans l'indifférence du monde ?",
+      "date": "2026-12-07",
+      "noms": [
+        "Amérique du Sud",
+        "Chaco Boréal",
+        "Contrôler le Chaco"
+      ],
+      "audio": "https://sphinx.acast.com/p/open/s/6605920d743327001649c686/e/6b12207b8a789222c7ec0949/media.mp3",
+      "duree": 163
+    }
+  ],
+  "derniere_activite": "2026-12-11",
+  "frequence_jours": 1,
+  "passages": [
+    {
+      "t": "Pourquoi les murailles de Jéricho se seraient-elles effondrées au son de trompettes ?",
+      "d": "2026-12-11",
+      "n": [
+        "Selon la Bible",
+        "Ancien Testament",
+        "Livre de Josué"
+      ]
+    },
+    {
+      "t": "Pourquoi Napoléon a-t-il fait inventer un saint à son nom ?",
+      "d": "2026-12-10",
+      "n": [
+        "Napoléon Bonaparte",
+        "Giovanni Battista Caprara"
+      ]
+    },
+    {
+      "t": "Pourquoi la poste mongole était-elle si rapide ?",
+      "d": "2026-12-09",
+      "n": [
+        "Lorsque Gengis Khan",
+        "Gengis Khan"
+      ]
+    },
+    {
+      "t": "Pourquoi Napoléon a-t-il instauré les « mesures usuelles » ?",
+      "d": "2026-12-08",
+      "n": [
+        "Napoléon Bonaparte",
+        "Ancien Régime"
+      ]
+    },
+    {
+      "t": "Pourquoi la guerre du Chaco a-t-elle fait près de 100 000 morts dans l'indifférence du monde ?",
+      "d": "2026-12-07",
+      "n": [
+        "Amérique du Sud",
+        "Chaco Boréal",
+        "Contrôler le Chaco"
+      ]
+    },
+    {
+      "t": "Pourquoi Manhattan a été achetée pour seulement 700 euros ?",
+      "d": "2026-12-04",
+      "n": [
         "Wall Street",
         "Times Square",
         "Amérique du Nord",
         "Pierre Minuit",
         "Pieter Schaghen"
-      ],
-      "audio": "https://sphinx.acast.com/p/open/s/6605920d743327001649c686/e/6b113415887354fcc3e17ce1/media.mp3",
-      "duree": 155
+      ]
     },
     {
-      "titre": "Pourquoi Jules César aurait-il dû se méfier des ides de mars ?",
-      "date": "2026-12-03",
-      "noms": [
+      "t": "Pourquoi Jules César aurait-il dû se méfier des ides de mars ?",
+      "d": "2026-12-03",
+      "n": [
         "Jules César"
-      ],
-      "audio": "https://sphinx.acast.com/p/open/s/6605920d743327001649c686/e/6b10bfb8887354fcc3b1267f/media.mp3",
-      "duree": 174
+      ]
     },
     {
-      "titre": "Pourquoi l’affaire Jumonville a-t-elle déclenché la guerre de Sept Ans ?",
-      "date": "2026-12-01",
-      "noms": [
-        "Amérique du Nord",
+      "t": "Pourquoi l’affaire Jumonville a-t-elle déclenché la guerre de Sept Ans ?",
+      "d": "2026-12-01",
+      "n": [
         "Sept Ans",
+        "Amérique du Nord",
         "Winston Churchill",
         "George Washington",
         "Joseph Coulon de Jumonville"
-      ],
-      "audio": "https://sphinx.acast.com/p/open/s/6605920d743327001649c686/e/6b0d291d1318d7444cd5cf93/media.mp3",
-      "duree": 180
+      ]
     },
     {
-      "titre": "Pourquoi les Romains utilisaient-ils des condamnés à mort dans les arènes ?",
-      "date": "2026-11-30",
-      "noms": [
+      "t": "Pourquoi les Romains utilisaient-ils des condamnés à mort dans les arènes ?",
+      "d": "2026-11-30",
+      "n": [
         "Kathleen Coleman"
-      ],
-      "audio": "https://sphinx.acast.com/p/open/s/6605920d743327001649c686/e/6b09421402fe9422bf53dc6d/media.mp3",
-      "duree": 162
+      ]
     },
     {
-      "titre": "Pourquoi les Spartiates étaient-ils de si redoutables guerriers ?",
-      "date": "2026-11-27",
-      "audio": "https://sphinx.acast.com/p/open/s/6605920d743327001649c686/e/6b07ed1dae6c02a8686a0bc2/media.mp3",
-      "duree": 162
+      "t": "Pourquoi saint Pierre est-il devenu le premier pape ?",
+      "d": "2026-11-26",
+      "n": [
+        "Fils du Dieu",
+        "Actes des Apôtres"
+      ]
+    },
+    {
+      "t": "Pourquoi Rome a-t-elle crucifié 6 000 hommes sur 200 kilomètres ?",
+      "d": "2026-11-25",
+      "n": [
+        "Voie Appienne",
+        "Marcus Licinius Crassus"
+      ]
+    },
+    {
+      "t": "Pourquoi les combats de gladiateurs ont-ils disparu ?",
+      "d": "2026-11-24",
+      "n": [
+        "Théodoret de Cyr"
+      ]
+    },
+    {
+      "t": "Pourquoi des marins ont-ils été condamnés pour avoir survécu ?",
+      "d": "2026-11-18",
+      "n": [
+        "Thomas Dudley",
+        "Richard Parker",
+        "Atlantique Sud"
+      ]
+    },
+    {
+      "t": "Qu'est-ce que la « corde du diable » qui a bouleversé la conquête de l'Ouest ?",
+      "d": "2026-11-17",
+      "n": [
+        "Grandes Plaines",
+        "Joseph Glidden"
+      ]
+    },
+    {
+      "t": "Qui fut le premier roi de France à s’appeler Louis ?",
+      "d": "2026-11-16",
+      "n": [
+        "Louis Ier",
+        "Louis le Pieux"
+      ]
+    },
+    {
+      "t": "Pourquoi Charles-Henri Sanson est-il célèbre ?",
+      "d": "2026-11-12",
+      "n": [
+        "Charles-Henri Sanson"
+      ]
+    },
+    {
+      "t": "Qui est Raoul Minot, le photographe qui a défié les nazis ?",
+      "d": "2026-11-11",
+      "n": [
+        "Raoul Minot",
+        "Première Guerre",
+        "Kodak Brownie"
+      ]
+    },
+    {
+      "t": "Comment un simple menuisier a-t-il failli tuer Hitler ?",
+      "d": "2026-11-10",
+      "n": [
+        "Adolf Hitler",
+        "Georg Elser"
+      ]
+    },
+    {
+      "t": "Quel scandale se cache derrière l’Irangate ?",
+      "d": "2026-11-09",
+      "n": [
+        "Ronald Reagan",
+        "Au Nicaragua",
+        "L'administration Reagan"
+      ]
+    },
+    {
+      "t": "Pourquoi des soldats japonais ont-ils mangé des prisonniers américains ?",
+      "d": "2026-11-04",
+      "n": [
+        "Pendant la Seconde Guerre",
+        "Sueo Matoba"
+      ]
+    },
+    {
+      "t": "Pourquoi la tactique du buffle a-t-elle anéanti une armée britannique ?",
+      "d": "2026-11-02",
+      "n": [
+        "Afrique du Sud",
+        "Lord Chelmsford"
+      ]
+    },
+    {
+      "t": "Pourquoi la première grève de l’histoire a-t-elle eu lieu en Égypte ?",
+      "d": "2026-10-30",
+      "n": [
+        "Vallée des Rois"
+      ]
+    },
+    {
+      "t": "Pourquoi 16 000 pigeons furent-ils parachutés en Europe occupée ?",
+      "d": "2026-10-29",
+      "n": [
+        "Pendant la Seconde Guerre",
+        "All Alone"
+      ]
+    },
+    {
+      "t": "Pourquoi la tapisserie de Bayeux est-elle si célèbre ?",
+      "d": "2026-10-28",
+      "n": [
+        "Moyen Âge",
+        "Guillaume le Conquérant",
+        "Angleterre Édouard le Confesseur",
+        "Harold Godwinson",
+        "Guillaume le Con"
+      ]
+    },
+    {
+      "t": "Pourquoi un mystérieux livre de la Renaissance fascine-t-il toujours ?",
+      "d": "2026-10-27",
+      "n": [
+        "Hypnerotomachia Poliphili",
+        "Songe de Poliphile"
+      ]
+    },
+    {
+      "t": "Pourquoi l’assassin de Jean Jaurès a-t-il été acquitté ?",
+      "d": "2026-10-26",
+      "n": [
+        "Jean Jaurès",
+        "Raoul Villain",
+        "Première Guerre"
+      ]
+    },
+    {
+      "t": "Pourquoi l’armée chinoise en terre cuite n’a-t-elle pas été fabriquée uniquement par des hommes ?",
+      "d": "2026-10-23",
+      "n": [
+        "Qin Shi Huang",
+        "Cultural Heritage"
+      ]
+    },
+    {
+      "t": "Pourquoi Louis XIV faisait-il graver une menace sur ses canons ?",
+      "d": "2026-10-22",
+      "n": [
+        "Sous Louis"
+      ]
+    },
+    {
+      "t": "Comment un vicaire a-t-il fait fortune sur le dos des pauvres ?",
+      "d": "2026-10-21",
+      "n": [
+        "Harry Clapham"
+      ]
+    },
+    {
+      "t": "Pourquoi un procès américain s'est-il terminé les fesses à l'air ?",
+      "d": "2026-10-20",
+      "n": [
+        "Apple Podcastshttps"
+      ]
+    },
+    {
+      "t": "Nicolas Flamel a-t-il vraiment découvert la pierre philosophale ?",
+      "d": "2026-10-19",
+      "n": [
+        "Nicolas Flamel",
+        "Harry Potter",
+        "Car Nicolas Flamel"
+      ]
+    },
+    {
+      "t": "Mozart a-t-il été assassiné par son rival Antonio Salieri ?",
+      "d": "2026-10-16",
+      "n": [
+        "Antonio Salieri",
+        "Wolfgang Amadeus Mozart"
+      ]
+    },
+    {
+      "t": "Nostradamus a-t-il vraiment prédit l’avenir ?",
+      "d": "2026-10-14",
+      "n": [
+        "France Henri",
+        "Michel de Nostredame"
+      ]
+    },
+    {
+      "t": "Comment Venise est-elle devenue la capitale des livres interdits ?",
+      "d": "2026-10-13",
+      "n": [
+        "Alde Manuce",
+        "Martin Luther"
+      ]
+    },
+    {
+      "t": "Pourquoi y a-t-il si peu d’ours en Europe à cause de la religion ?",
+      "d": "2026-10-12",
+      "n": [
+        "Moyen Âge"
+      ]
+    },
+    {
+      "t": "Qui était Mandrin, le Robin des Bois français qui défia le roi ?",
+      "d": "2026-10-09",
+      "n": [
+        "Robin des Bois",
+        "Louis Mandrin",
+        "Ancien Régime"
+      ]
+    },
+    {
+      "t": "Comment l’IA a-t-elle cassé un code secret de Napoléon ?",
+      "d": "2026-10-08",
+      "n": [
+        "France de Napoléon",
+        "Auguste de Marmont",
+        "Eugène de Beauharnais",
+        "Carter Church"
+      ]
+    },
+    {
+      "t": "Pourquoi la première rencontre entre Hitler et Mussolini a-t-elle tourné au fiasco ?",
+      "d": "2026-10-06",
+      "n": [
+        "Adolf Hitler",
+        "Benito Mussolini",
+        "Tyrol du Sud",
+        "Première Guerre",
+        "Engelbert Dollfuss"
+      ]
+    },
+    {
+      "t": "Pourquoi certains Juifs ont-ils reçu le titre \"d'aryen d'honneur\" ?",
+      "d": "2026-10-01",
+      "n": [
+        "Emil Maurice"
+      ]
     }
-  ],
-  "derniere_activite": "2026-12-04",
-  "frequence_jours": 1
+  ]
 }

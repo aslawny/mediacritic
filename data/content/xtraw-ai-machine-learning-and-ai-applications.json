@@ -28,36 +28,431 @@
   "updatedAt": "2026-05-17",
   "episodes_recents": [
     {
+      "titre": "#207 Who's in Charge when AI runs the Bank",
+      "date": "2026-12-11",
+      "noms": [
+        "Raghu Banda",
+        "Emmanuel Daniel"
+      ],
+      "audio": "https://anchor.fm/s/4363cf48/podcast/play/131129930/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2F439038385-44100-2-539c288de0d398.mp3",
+      "duree": 3194
+    },
+    {
+      "titre": "#206 When AI is ready but people aren't!",
+      "date": "2026-12-04",
+      "noms": [
+        "Raghu Banda",
+        "Csaba Toth"
+      ],
+      "audio": "https://anchor.fm/s/4363cf48/podcast/play/130680288/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-4%2F438408460-44100-2-53d2ead47d1c88.mp3",
+      "duree": 3600
+    },
+    {
       "titre": "#205 Staying Human in the age of AI",
       "date": "2026-11-27",
+      "noms": [
+        "Julian Reeve"
+      ],
       "audio": "https://anchor.fm/s/4363cf48/podcast/play/130125461/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-25%2F437650325-44100-2-fd14422df6627.mp3",
       "duree": 2819
     },
     {
       "titre": "#204 What Healthcare teaches us about real AI Adoption",
       "date": "2026-11-21",
+      "noms": [
+        "Raghu Banda",
+        "Trehan Stenton",
+        "Change Leadership Advisor",
+        "From Pilots"
+      ],
       "audio": "https://anchor.fm/s/4363cf48/podcast/play/129851360/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-21%2F437281476-44100-2-7709c9470139a8.mp3",
       "duree": 3056
     },
     {
       "titre": "#203 Beyond the Chatbot: Turning Human Wisdom in Causal AI",
       "date": "2026-11-13",
+      "noms": [
+        "Raghu Banda",
+        "Sanjay Sabnani",
+        "Causal Wisdom Harvester"
+      ],
       "audio": "https://anchor.fm/s/4363cf48/podcast/play/129365913/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436633438-44100-2-d96d41db2c77e8.mp3",
       "duree": 3802
-    },
-    {
-      "titre": "#202 AI, Neuroscience & the future of how we Work!",
-      "date": "2026-11-06",
-      "audio": "https://anchor.fm/s/4363cf48/podcast/play/128892919/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-6%2F436020846-44100-2-77c430bcf64f1.mp3",
-      "duree": 3479
-    },
-    {
-      "titre": "#201 October 2026 and the AI Stack wars!",
-      "date": "2026-10-30",
-      "audio": "https://anchor.fm/s/4363cf48/podcast/play/128400106/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-30%2F435394218-44100-2-4428900e6b5fc.mp3",
-      "duree": 2815
     }
   ],
-  "derniere_activite": "2026-11-27",
-  "frequence_jours": 7
+  "derniere_activite": "2026-12-11",
+  "frequence_jours": 7,
+  "passages": [
+    {
+      "t": "#207 Who's in Charge when AI runs the Bank",
+      "d": "2026-12-11",
+      "n": [
+        "Emmanuel Daniel"
+      ]
+    },
+    {
+      "t": "#206 When AI is ready but people aren't!",
+      "d": "2026-12-04",
+      "n": [
+        "Csaba Toth"
+      ]
+    },
+    {
+      "t": "#205 Staying Human in the age of AI",
+      "d": "2026-11-27",
+      "n": [
+        "Staying Human",
+        "Julian Reeve"
+      ]
+    },
+    {
+      "t": "#204 What Healthcare teaches us about real AI Adoption",
+      "d": "2026-11-21",
+      "n": [
+        "Trehan Stenton",
+        "Change Leadership Advisor",
+        "From Pilots"
+      ]
+    },
+    {
+      "t": "#203 Beyond the Chatbot: Turning Human Wisdom in Causal AI",
+      "d": "2026-11-13",
+      "n": [
+        "Turning Human Wisdom",
+        "Sanjay Sabnani",
+        "Causal Wisdom Harvester"
+      ]
+    },
+    {
+      "t": "#202 AI, Neuroscience & the future of how we Work!",
+      "d": "2026-11-06",
+      "n": [
+        "Alex Mozes",
+        "David Lieberman",
+        "Gravity Learning"
+      ]
+    },
+    {
+      "t": "#201 October 2026 and the AI Stack wars!",
+      "d": "2026-10-30",
+      "n": [
+        "News Roundup"
+      ]
+    },
+    {
+      "t": "#200 Who Signs off on the AI Agent",
+      "d": "2026-10-23",
+      "n": [
+        "Ashley Gross"
+      ]
+    },
+    {
+      "t": "#199 Book Release - Agentic AI with SAP",
+      "d": "2026-10-16",
+      "n": [
+        "Book Release",
+        "Shibaji Chandra",
+        "Autonomous Enterprise"
+      ]
+    },
+    {
+      "t": "#198 Building AI Systems People Can Trust",
+      "d": "2026-10-09",
+      "n": [
+        "Systems People Can Trust",
+        "Deonna Owens",
+        "Aravind Arthanari",
+        "Key Highlights",
+        "Governance Gap"
+      ]
+    },
+    {
+      "t": "#197 The Quarter AI becomes SI aka Super Intelligence - Q3 2026",
+      "d": "2026-10-02",
+      "n": [
+        "Super Intelligence"
+      ]
+    },
+    {
+      "t": "#196 Can AI think like your CEO",
+      "d": "2026-09-25",
+      "n": [
+        "Wade Wyant"
+      ]
+    },
+    {
+      "t": "#195 The AI Instinct",
+      "d": "2026-09-18",
+      "n": [
+        "Rana Gujral",
+        "Behavioral Signals"
+      ]
+    },
+    {
+      "t": "#194 The AI Follow-up Agent",
+      "d": "2026-09-11",
+      "n": [
+        "Follow-up Agent",
+        "Nathan Klug"
+      ]
+    },
+    {
+      "t": "#193 When AI Starts to Act, who controls the Agentic Era?",
+      "d": "2026-09-07",
+      "n": [
+        "Agentic Era",
+        "Raghu Website"
+      ]
+    },
+    {
+      "t": "#192 Can AI be secure without Slowing People down",
+      "d": "2026-09-04",
+      "n": [
+        "Slowing People",
+        "Mobile Mentor",
+        "Zero Trust"
+      ]
+    },
+    {
+      "t": "#191 The Quality Layer for the Agentic Coding Era with OrangePro AI",
+      "d": "2026-08-28",
+      "n": [
+        "Quality Layer",
+        "Agentic Coding Era",
+        "Aamir Siddiqui"
+      ]
+    },
+    {
+      "t": "#190 Reclaiming the Internet in the Age of AI",
+      "d": "2026-08-21",
+      "n": [
+        "Wouter Constant"
+      ]
+    },
+    {
+      "t": "#189 From Search to Agentic Answers with You.com",
+      "d": "2026-08-07",
+      "n": [
+        "From Search",
+        "Agentic Answers",
+        "Saurabh Sharma",
+        "Chief Product Officer"
+      ]
+    },
+    {
+      "t": "#188 July 2026 -The Month AI Agents Crossed the line from Answers to Action",
+      "d": "2026-07-31",
+      "n": [
+        "Agents Crossed"
+      ]
+    },
+    {
+      "t": "#187 Architecting the Autonomous Enterprise part3 - AI and Decision Governance",
+      "d": "2026-07-24",
+      "n": [
+        "Autonomous Enterprise",
+        "Decision Governance",
+        "Ahmed Munir"
+      ]
+    },
+    {
+      "t": "#186 Making Transformation that Lands with AI",
+      "d": "2026-07-17",
+      "n": [
+        "Making Transformation",
+        "Sridhar Ravilla"
+      ]
+    },
+    {
+      "t": "#185 Architecting the Autonomous Enterprise Part2 - Revenue Leakage in Enterprise Systems",
+      "d": "2026-07-10",
+      "n": [
+        "Autonomous Enterprise",
+        "Revenue Leakage",
+        "Enterprise Systems",
+        "Ahmed Munir"
+      ]
+    },
+    {
+      "t": "#184 The Quarter Agents became Infrastructure",
+      "d": "2026-07-03",
+      "n": [
+        "Quarter Agents"
+      ]
+    },
+    {
+      "t": "#183 Architecting the Autonomous Enterprise Part 1 - Platform Engg vs Value Creation",
+      "d": "2026-06-26",
+      "n": [
+        "Platform Engg",
+        "Value Creation",
+        "Ahmed Munir",
+        "Autonomous Enterprise"
+      ]
+    },
+    {
+      "t": "#182 The Insurance Agency OS for the AI Era",
+      "d": "2026-06-19",
+      "n": [
+        "Insurance Agency",
+        "Ryan Deeds"
+      ]
+    },
+    {
+      "t": "#181 From Customer Support to Customer Intelligence",
+      "d": "2026-06-12",
+      "n": [
+        "From Customer Support",
+        "Customer Intelligence",
+        "Italo Belandria"
+      ]
+    },
+    {
+      "t": "#180 Decentralizing Trust in the Age of AI with StorX Network",
+      "d": "2026-06-05",
+      "n": [
+        "Decentralizing Trust",
+        "Murphy Jo",
+        "Chief Growth Officer"
+      ]
+    },
+    {
+      "t": "#179 May 2026 and the rise of the Agentic Enterprise",
+      "d": "2026-06-01",
+      "n": [
+        "Agentic Enterprise"
+      ]
+    },
+    {
+      "t": "#178 When AI finds the Breach first",
+      "d": "2026-05-22",
+      "n": [
+        "Shayak Mazumdar",
+        "Adaptive Governance Protocols",
+        "Super Agent"
+      ]
+    },
+    {
+      "t": "#177 The Hidden OS of AI Driven Engineering",
+      "d": "2026-05-15",
+      "n": [
+        "Driven Engineering",
+        "John Willis"
+      ]
+    },
+    {
+      "t": "#176 The Intelligent Content Layer with Box",
+      "d": "2026-05-08",
+      "n": [
+        "Intelligent Content Layer",
+        "Rand Wacker",
+        "Product Strategy"
+      ]
+    },
+    {
+      "t": "#174 AI for Service Businesses",
+      "d": "2026-04-17",
+      "n": [
+        "Service Businesses"
+      ]
+    },
+    {
+      "t": "#173 AiHello for the Digital Autonomy",
+      "d": "2026-04-10",
+      "n": [
+        "Digital Autonomy",
+        "Ganesh Krishnan"
+      ]
+    },
+    {
+      "t": "#171 Can AI Test What Humans Miss?",
+      "d": "2026-03-27",
+      "n": [
+        "Test What Humans Miss",
+        "Vasusen Patil"
+      ]
+    },
+    {
+      "t": "#169 Building Intelligent Products for the next Billion Users",
+      "d": "2026-03-13",
+      "n": [
+        "Building Intelligent Products",
+        "Billion Users",
+        "Vinod Suresh",
+        "Powered Product Innovation",
+        "From Hype"
+      ]
+    },
+    {
+      "t": "#168 Engineering Trust in the Age of Agentic AI",
+      "d": "2026-03-05",
+      "n": [
+        "Engineering Trust",
+        "Ran Aroussi"
+      ]
+    },
+    {
+      "t": "#167 The Top 20% advantage with AI",
+      "d": "2026-02-20",
+      "n": [
+        "Sebastian Chedal",
+        "Fountain City",
+        "Sony Ericsson"
+      ]
+    },
+    {
+      "t": "#166 Beekeeper that wins in an AI Economy",
+      "d": "2026-02-13",
+      "n": [
+        "Sharon Gai"
+      ]
+    },
+    {
+      "t": "#164 Jan 2026: Who Really Controls AI Now?",
+      "d": "2026-01-30",
+      "n": [
+        "Really Controls",
+        "News Round-Up"
+      ]
+    },
+    {
+      "t": "#163 The Gen AI Navigator from perfection to progress",
+      "d": "2026-01-23",
+      "n": [
+        "Anjali Kakkadp"
+      ]
+    },
+    {
+      "t": "#162 From Intent to Impact",
+      "d": "2026-01-16",
+      "n": [
+        "From Intent",
+        "Maqbul Khan"
+      ]
+    },
+    {
+      "t": "#161 Beyond Cargo and Code",
+      "d": "2026-01-09",
+      "n": [
+        "Beyond Cargo",
+        "Siddharth Dixit"
+      ]
+    },
+    {
+      "t": "#159 AI Governance While Scaling",
+      "d": "2025-12-26",
+      "n": [
+        "Governance While Scaling",
+        "Enterprise Service Management",
+        "Noureddine Oirkha"
+      ]
+    },
+    {
+      "t": "#158 Beyond the Sale in the Age of AI",
+      "d": "2025-12-19",
+      "n": [
+        "Ken Rapp"
+      ]
+    }
+  ]
 }

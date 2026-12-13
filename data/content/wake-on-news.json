@@ -28,36 +28,392 @@
   "updatedAt": "2026-10-14",
   "episodes_recents": [
     {
-      "titre": "27 novembre — Ternary Bonsai 2.5 27B : un modèle IA de 27 milliards…",
-      "date": "2026-11-27",
-      "audio": "https://www.wakeonnews.fr/audio/15ceb28200974302.mp3",
-      "duree": 1840
+      "titre": "11 décembre — Google lance Nano Banana 3 et ses images…",
+      "date": "2026-12-11",
+      "noms": [
+        "Nano Banana",
+        "Raspberry Pi",
+        "Patch Tuesday",
+        "Home Assistant"
+      ],
+      "audio": "https://www.wakeonnews.fr/audio/1e93b9e5d4e24899.mp3",
+      "duree": 1545
     },
     {
-      "titre": "25 novembre — Free lance « Traduction Live »…",
-      "date": "2026-11-25",
-      "audio": "https://www.wakeonnews.fr/audio/19f7afc957854063.mp3",
-      "duree": 1511
+      "titre": "7 décembre — Google déploie par surprise la première bêta d'Android…",
+      "date": "2026-12-07",
+      "noms": [
+        "Black Forest Labs"
+      ],
+      "audio": "https://www.wakeonnews.fr/audio/44e1afa741654c16.mp3",
+      "duree": 1834
     },
     {
-      "titre": "23 novembre — Inkling 2 Mini : un nouveau modèle d'IA multimodal…",
-      "date": "2026-11-23",
-      "audio": "https://www.wakeonnews.fr/audio/4b59e4fe0c174b59.mp3",
-      "duree": 2104
+      "titre": "4 décembre — ChatGPT Dots, l'agent autonome d'OpenAI",
+      "date": "2026-12-04",
+      "noms": [
+        "Android Drop",
+        "Epic Games",
+        "Easy Anti-Cheat"
+      ],
+      "audio": "https://www.wakeonnews.fr/audio/a4921493bed94e07.mp3",
+      "duree": 1764
     },
     {
-      "titre": "20 novembre — Google lance Gemini 4 Neon",
-      "date": "2026-11-20",
-      "audio": "https://www.wakeonnews.fr/audio/7f7f71a378524895.mp3",
-      "duree": 1208
+      "titre": "2 décembre — 20 IA ouvertes sur un même PC",
+      "date": "2026-12-02",
+      "audio": "https://www.wakeonnews.fr/audio/9ef4cb42d74e462a.mp3",
+      "duree": 1337
     },
     {
-      "titre": "18 novembre — OpenAI lance GPT-6.2 Astra et Sol",
-      "date": "2026-11-18",
-      "audio": "https://www.wakeonnews.fr/audio/ade2b00954f34f61.mp3",
-      "duree": 1159
+      "titre": "30 novembre — Patchy : une alternative open source…",
+      "date": "2026-11-30",
+      "noms": [
+        "Linux Mint"
+      ],
+      "audio": "https://www.wakeonnews.fr/audio/ce2a96de418f4e61.mp3",
+      "duree": 1589
     }
   ],
-  "derniere_activite": "2026-11-27",
-  "frequence_jours": 2
+  "derniere_activite": "2026-12-11",
+  "frequence_jours": 2,
+  "passages": [
+    {
+      "t": "11 décembre — Google lance Nano Banana 3 et ses images…",
+      "d": "2026-12-11",
+      "n": [
+        "Nano Banana",
+        "Raspberry Pi",
+        "Patch Tuesday",
+        "Home Assistant"
+      ]
+    },
+    {
+      "t": "7 décembre — Google déploie par surprise la première bêta d'Android…",
+      "d": "2026-12-07",
+      "n": [
+        "Black Forest Labs"
+      ]
+    },
+    {
+      "t": "4 décembre — ChatGPT Dots, l'agent autonome d'OpenAI",
+      "d": "2026-12-04",
+      "n": [
+        "Android Drop",
+        "Epic Games",
+        "Easy Anti-Cheat"
+      ]
+    },
+    {
+      "t": "30 novembre — Patchy : une alternative open source…",
+      "d": "2026-11-30",
+      "n": [
+        "Linux Mint"
+      ]
+    },
+    {
+      "t": "27 novembre — Ternary Bonsai 2.5 27B : un modèle IA de 27 milliards…",
+      "d": "2026-11-27",
+      "n": [
+        "Ternary Bonsai",
+        "Kagi Mail"
+      ]
+    },
+    {
+      "t": "25 novembre — Free lance « Traduction Live »…",
+      "d": "2026-11-25",
+      "n": [
+        "Claude Artifacts",
+        "Claude Ship",
+        "Open Mailbox"
+      ]
+    },
+    {
+      "t": "23 novembre — Inkling 2 Mini : un nouveau modèle d'IA multimodal…",
+      "d": "2026-11-23",
+      "n": [
+        "Proton Drive",
+        "Google Drive",
+        "Steam Machine"
+      ]
+    },
+    {
+      "t": "20 novembre — Google lance Gemini 4 Neon",
+      "d": "2026-11-20",
+      "n": [
+        "Nextcloud Office",
+        "Gemini Notebook",
+        "Amazon Family"
+      ]
+    },
+    {
+      "t": "18 novembre — OpenAI lance GPT-6.2 Astra et Sol",
+      "d": "2026-11-18",
+      "n": [
+        "Microsoft Ignite",
+        "Lumo Desktop"
+      ]
+    },
+    {
+      "t": "16 novembre — Le Pass Navigo arrive sur Google Wallet",
+      "d": "2026-11-16",
+      "n": [
+        "Pass Navigo",
+        "Google Wallet"
+      ]
+    },
+    {
+      "t": "13 novembre — Gemini 4 Hydrogen : le modèle rapide…",
+      "d": "2026-11-13",
+      "n": [
+        "Lunettes Gemini de Google",
+        "Gaussian Splatting"
+      ]
+    },
+    {
+      "t": "11 novembre — Anthropic lance Claude Fable 5.2 et Mythos 5.2",
+      "d": "2026-11-11",
+      "n": [
+        "Claude Fable",
+        "Claude Data",
+        "Pixel Tag",
+        "Correctifs Microsoft",
+        "Steam Deck"
+      ]
+    },
+    {
+      "t": "9 novembre — OpenAI Images 2.6 : GIF animés, SVG et retouche avancée",
+      "d": "2026-11-09",
+      "n": [
+        "Gemini Omni",
+        "Motorola Signature",
+        "Instagram Edits",
+        "Crédit Mutuel Arkéa",
+        "Claude Code"
+      ]
+    },
+    {
+      "t": "2 novembre — Gemini permet de prévisualiser et modifier…",
+      "d": "2026-11-02",
+      "n": [
+        "Bazzite Deck",
+        "Steam Deck",
+        "Chromagraph Camera",
+        "Rian Johnson",
+        "Steve Yedlin"
+      ]
+    },
+    {
+      "t": "30 octobre — Le MacBook Pro devient tactile avec un écran Tandem OLED",
+      "d": "2026-10-30",
+      "n": [
+        "Mistral Large",
+        "Gemini Notebook"
+      ]
+    },
+    {
+      "t": "27 octobre — Moonshot lance Kimi K3.1 Pro",
+      "d": "2026-10-27",
+      "n": [
+        "Neural Rendering",
+        "Metro Redux"
+      ]
+    },
+    {
+      "t": "23 octobre — FSR 4.1 sur Xbox Series",
+      "d": "2026-10-23",
+      "n": [
+        "Xbox Series",
+        "Claude Duet",
+        "Amazon Luna",
+        "Prime Video",
+        "Steam Next Fest"
+      ]
+    },
+    {
+      "t": "19 octobre — ChatGPT dans Chrome : l'extension lit…",
+      "d": "2026-10-19",
+      "n": [
+        "Super Nt",
+        "Mega Sg",
+        "Play Store"
+      ]
+    },
+    {
+      "t": "16 octobre — iPhone Duo face au Xiaomi 18 Fold",
+      "d": "2026-10-16",
+      "n": [
+        "Muse Spark Open",
+        "Mac Studio",
+        "Image Klein"
+      ]
+    },
+    {
+      "t": "14 octobre — Google rend Gemini 4 Argon disponible…",
+      "d": "2026-10-14",
+      "n": [
+        "Muse Wonder",
+        "Muse Wonder Full",
+        "Linus Torvalds",
+        "Claude Code",
+        "No Man's Sky"
+      ]
+    },
+    {
+      "t": "12 octobre — Avec Claude, un développeur code 7 alternatives libres…",
+      "d": "2026-10-12",
+      "n": [
+        "Raspberry Pi Desktop",
+        "Mac Intel",
+        "Samsung Galaxy"
+      ]
+    },
+    {
+      "t": "9 octobre — ChatGPT adopte GPT-6 et génère…",
+      "d": "2026-10-09",
+      "n": [
+        "Claude Haiku",
+        "Surface Laptop Ultra",
+        "Google Play"
+      ]
+    },
+    {
+      "t": "7 octobre — Mistral Large 4, « Le Chonk », en préversion API",
+      "d": "2026-10-07",
+      "n": [
+        "Mistral Large",
+        "Google Docs",
+        "Nano Banana",
+        "Advanced Shader Delivery"
+      ]
+    },
+    {
+      "t": "5 octobre — OpenAI prévient plus de 100 organisations après…",
+      "d": "2026-10-05",
+      "n": [
+        "Région Hauts-de-France",
+        "Black Forest Labs"
+      ]
+    },
+    {
+      "t": "2 octobre — Piratage de la DGFiP : une série…",
+      "d": "2026-10-02",
+      "n": [
+        "Rakuten France"
+      ]
+    },
+    {
+      "t": "30 septembre — OpenAI gèle ses modèles les plus puissants après…",
+      "d": "2026-09-30",
+      "n": [
+        "Claude Sonnet"
+      ]
+    },
+    {
+      "t": "28 septembre — Fin de la 2G en France",
+      "d": "2026-09-28",
+      "n": [
+        "Google Play",
+        "Claude Marketplace",
+        "Always On",
+        "Game Ready",
+        "Elite Gen"
+      ]
+    },
+    {
+      "t": "26 septembre — Cyberattaque contre l'Afpa",
+      "d": "2026-09-25",
+      "n": [
+        "Claude Code",
+        "Claude Opus",
+        "Meta Connect",
+        "Mac Studio"
+      ]
+    },
+    {
+      "t": "4 septembre — Journée chargée pour l'IA",
+      "d": "2026-09-03",
+      "n": [
+        "Google Pics",
+        "Hugging Face"
+      ]
+    },
+    {
+      "t": "28 août — Nom de domaine : comment le choisir…",
+      "d": "2026-08-28",
+      "n": [
+        "Claude Code",
+        "Claude Sonnet",
+        "Spark de Nvidia",
+        "Hugging Face"
+      ]
+    },
+    {
+      "t": "17 août — ChatGPT affichera des publicités en France dès fin août",
+      "d": "2026-08-17",
+      "n": [
+        "Suno Studio",
+        "Unsloth Desktop",
+        "Claude Code",
+        "Muse Code",
+        "Muse Spark"
+      ]
+    },
+    {
+      "t": "14 août — Meta publie Muse Glimmer",
+      "d": "2026-08-14",
+      "n": [
+        "Muse Glimmer",
+        "Unsloth Desktop",
+        "Claude Code",
+        "Microsoft Intelligent Terminal",
+        "Grok Bot"
+      ]
+    },
+    {
+      "t": "5 août — Windows 11 : Microsoft admet les frictions…",
+      "d": "2026-08-04",
+      "n": [
+        "Claude Code"
+      ]
+    },
+    {
+      "t": "2 août — Fuite sur les prix et fiches techniques des futurs Google…",
+      "d": "2026-08-02",
+      "n": [
+        "Google Pixel",
+        "Wi-Fi Mesh",
+        "Internet Free",
+        "Gemini Spark",
+        "Claude Code"
+      ]
+    },
+    {
+      "t": "23 juillet — Anthropic confirme l'intégration du modèle Claude Fable…",
+      "d": "2026-07-22",
+      "n": [
+        "Claude Fable",
+        "Hugging Face",
+        "Claude Code"
+      ]
+    },
+    {
+      "t": "17 juillet — Comprendre les agents IA",
+      "d": "2026-07-17",
+      "n": [
+        "Claude Cowork",
+        "Claude Fable",
+        "Claude Corps",
+        "New Jersey"
+      ]
+    },
+    {
+      "t": "15 juillet — Scaleway rachète Qarnot pour renforcer…",
+      "d": "2026-07-15",
+      "n": [
+        "Corée du Sud",
+        "Kawasaki Heavy"
+      ]
+    }
+  ]
 }

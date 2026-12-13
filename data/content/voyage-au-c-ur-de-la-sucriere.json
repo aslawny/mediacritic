@@ -36,12 +36,19 @@
     {
       "titre": "Minuit sonne",
       "date": "2025-01-14",
+      "noms": [
+        "Festival Nuits"
+      ],
       "audio": "https://anchor.fm/s/fe6f9d94/podcast/play/95342877/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-11-4%2F390973541-44100-2-7ae91dac9ae52.m4a",
       "duree": 578
     },
     {
       "titre": "L’électron libre",
       "date": "2025-01-14",
+      "noms": [
+        "Elliott Erwitt",
+        "Imagine Picasso"
+      ],
       "audio": "https://anchor.fm/s/fe6f9d94/podcast/play/95342942/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-11-4%2F390973648-44100-2-a35aea1515b21.m4a",
       "duree": 622
     },
@@ -53,5 +60,22 @@
     }
   ],
   "derniere_activite": "2025-01-14",
-  "frequence_jours": 0
+  "frequence_jours": 0,
+  "passages": [
+    {
+      "t": "Minuit sonne",
+      "d": "2025-01-14",
+      "n": [
+        "Festival Nuits"
+      ]
+    },
+    {
+      "t": "L’électron libre",
+      "d": "2025-01-14",
+      "n": [
+        "Elliott Erwitt",
+        "Imagine Picasso"
+      ]
+    }
+  ]
 }

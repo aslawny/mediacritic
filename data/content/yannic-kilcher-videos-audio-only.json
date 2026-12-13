@@ -30,34 +30,533 @@
     {
       "titre": "Efficient Streaming Language Models with Attention Sinks (Paper Explained)",
       "date": "2023-10-17",
+      "noms": [
+        "Attention Sinks",
+        "Big Bird Paper",
+        "Deploying Large Language Models"
+      ],
       "audio": "https://anchor.fm/s/5978c004/podcast/play/77329707/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-9-17%2F351500386-44100-2-1b3d0e9bde60c.mp3",
       "duree": 1946
     },
     {
       "titre": "Promptbreeder: Self-Referential Self-Improvement Via Prompt Evolution (Paper Explained)",
       "date": "2023-10-17",
+      "noms": [
+        "Experimental Results",
+        "Chain-of-Thought Prompting",
+        "Large Language Models"
+      ],
       "audio": "https://anchor.fm/s/5978c004/podcast/play/77329646/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-9-17%2F351500268-44100-2-24a79000a82cf.mp3",
       "duree": 2804
     },
     {
       "titre": "Retentive Network: A Successor to Transformer for Large Language Models (Paper Explained)",
       "date": "2023-10-05",
+      "noms": [
+        "Retentive Network"
+      ],
       "audio": "https://anchor.fm/s/5978c004/podcast/play/76819053/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-9-5%2F349878544-44100-2-d570803fc5903.mp3",
       "duree": 1705
     },
     {
       "titre": "Reinforced Self-Training (ReST) for Language Modeling (Paper Explained)",
       "date": "2023-10-05",
+      "noms": [
+        "Reinforced Self-Training",
+        "Caglar Gulcehre",
+        "Tom Le Paine",
+        "Srivatsan Srinivasan",
+        "Ksenia Konyushkova",
+        "Lotte Weerts",
+        "Abhishek Sharma",
+        "Aditya Siddhant"
+      ],
       "audio": "https://anchor.fm/s/5978c004/podcast/play/76818971/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-9-5%2F349878331-44100-2-9cd6aac5a2909.mp3",
       "duree": 3186
     },
     {
       "titre": "[ML News] LLaMA2 Released | LLMs for Robots | Multimodality on the Rise",
       "date": "2023-08-28",
+      "noms": [
+        "Machine Learning"
+      ],
       "audio": "https://anchor.fm/s/5978c004/podcast/play/75164739/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-7-28%2F344755183-44100-2-a85913afcd1ab.mp3",
       "duree": 2650
     }
   ],
   "derniere_activite": "2023-10-17",
-  "frequence_jours": 0
+  "frequence_jours": 0,
+  "passages": [
+    {
+      "t": "Efficient Streaming Language Models with Attention Sinks (Paper Explained)",
+      "d": "2023-10-17",
+      "n": [
+        "Efficient Streaming Language Models",
+        "Attention Sinks",
+        "Paper Explained",
+        "Big Bird Paper",
+        "Deploying Large Language Models"
+      ]
+    },
+    {
+      "t": "Promptbreeder: Self-Referential Self-Improvement Via Prompt Evolution (Paper Explained)",
+      "d": "2023-10-17",
+      "n": [
+        "Self-Referential Self-Improvement Via Prompt",
+        "Paper Explained",
+        "Experimental Results",
+        "Chain-of-Thought Prompting",
+        "Large Language Models"
+      ]
+    },
+    {
+      "t": "Retentive Network: A Successor to Transformer for Large Language Models (Paper Explained)",
+      "d": "2023-10-05",
+      "n": [
+        "Retentive Network",
+        "Large Language Models",
+        "Paper Explained"
+      ]
+    },
+    {
+      "t": "Reinforced Self-Training (ReST) for Language Modeling (Paper Explained)",
+      "d": "2023-10-05",
+      "n": [
+        "Reinforced Self-Training",
+        "Language Modeling",
+        "Paper Explained",
+        "Caglar Gulcehre",
+        "Tom Le Paine"
+      ]
+    },
+    {
+      "t": "[ML News] LLaMA2 Released | LLMs for Robots | Multimodality on the Rise",
+      "d": "2023-08-28",
+      "n": [
+        "Machine Learning"
+      ]
+    },
+    {
+      "t": "How Cyber Criminals Are Using ChatGPT (w/ Sergey Shykevich)",
+      "d": "2023-08-28",
+      "n": [
+        "Cyber Criminals Are",
+        "Sergey Shykevich",
+        "Threat Intelligence Group Manager",
+        "Check Point"
+      ]
+    },
+    {
+      "t": "DeepFloyd IF - Pixel-Based Text-to-Image Diffusion (w/ Authors)",
+      "d": "2023-08-28",
+      "n": [
+        "Pixel-Based Text-to-Image Diffusion",
+        "Misha Konstantinov",
+        "Daria Bakshandaeva"
+      ]
+    },
+    {
+      "t": "Tree-Ring Watermarks: Fingerprints for Diffusion Images that are Invisible and Robust (Explained)",
+      "d": "2023-08-28",
+      "n": [
+        "Tree-Ring Watermarks",
+        "Diffusion Images",
+        "Diffusion Models Recap",
+        "Inverting Diffusion Models",
+        "Tree-Ring Watermarking"
+      ]
+    },
+    {
+      "t": "RWKV: Reinventing RNNs for the Transformer Era (Paper Explained)",
+      "d": "2023-08-28",
+      "n": [
+        "Transformer Era",
+        "Paper Explained",
+        "Fully Connected",
+        "Promo Link",
+        "Fully Connected In-Person Conference"
+      ]
+    },
+    {
+      "t": "Tree of Thoughts: Deliberate Problem Solving with Large Language Models (Full Paper Review)",
+      "d": "2023-08-28",
+      "n": [
+        "Deliberate Problem Solving",
+        "Large Language Models",
+        "Full Paper Review",
+        "From Chain-of-Thought",
+        "Conclusion Paper"
+      ]
+    },
+    {
+      "t": "OpenAI suggests AI licenses (US Senate hearing on AI regulation w/ Sam Altman)",
+      "d": "2023-08-28",
+      "n": [
+        "Sam Altman"
+      ]
+    },
+    {
+      "t": "[ML News] Geoff Hinton leaves Google | Google has NO MOAT | OpenAI down half a billion",
+      "d": "2023-08-28",
+      "n": [
+        "Geoff Hinton",
+        "Machine Learning",
+        "Ilya Sutskever"
+      ]
+    },
+    {
+      "t": "Scaling Transformer to 1M tokens and beyond with RMT (Paper Explained)",
+      "d": "2023-08-28",
+      "n": [
+        "Scaling Transformer",
+        "Paper Explained",
+        "Recurrent Memory Transformer",
+        "Conclusion Paper",
+        "Aydar Bulatov"
+      ]
+    },
+    {
+      "t": "OpenAssistant RELEASED! The world's best open-source Chat AI!",
+      "d": "2023-08-28",
+      "n": [
+        "Open-Assistant Paper"
+      ]
+    },
+    {
+      "t": "OpenAssistant First Models are here! (Open-Source ChatGPT)",
+      "d": "2023-08-28",
+      "n": [
+        "First Models",
+        "Open-Assistant Links"
+      ]
+    },
+    {
+      "t": "The biggest week in AI (GPT-4, Office Copilot, Google PaLM, Anthropic Claude & more)",
+      "d": "2023-08-28",
+      "n": [
+        "Office Copilot",
+        "Anthropic Claude",
+        "Generative Adversarial Networks",
+        "Data Portraits",
+        "Gated Models"
+      ]
+    },
+    {
+      "t": "GPT-4 is here! What we know so far (Full Analysis)",
+      "d": "2023-08-28",
+      "n": [
+        "Full Analysis"
+      ]
+    },
+    {
+      "t": "This ChatGPT Skill will earn you $10B (also, AI reads your mind!)",
+      "d": "2023-08-28",
+      "n": [
+        "Stable Diffusion",
+        "Open-Source Prompting Course",
+        "Random News",
+        "Helpful Things",
+        "Bryan Catanzaro Participate"
+      ]
+    },
+    {
+      "t": "LLaMA: Open and Efficient Foundation Language Models (Paper Explained)",
+      "d": "2023-08-28",
+      "n": [
+        "Efficient Foundation Language Models",
+        "Paper Explained",
+        "Paper Overview",
+        "Training Data",
+        "Training Hyperparameters"
+      ]
+    },
+    {
+      "t": "Open Assistant Inference Backend Development (Hands-On Coding)",
+      "d": "2023-08-28",
+      "n": [
+        "Open Assistant Inference Backend",
+        "Hands-On Coding",
+        "Hugging Face"
+      ]
+    },
+    {
+      "t": "OpenAssistant - ChatGPT's Open Alternative (We need your help!)",
+      "d": "2023-08-28",
+      "n": [
+        "Open Alternative",
+        "Minimum Viable Prototype",
+        "First Tasks",
+        "Tricky Facts",
+        "Entitled Emails"
+      ]
+    },
+    {
+      "t": "ChatGPT: This AI has a JAILBREAK?! (Unbelievable AI Progress)",
+      "d": "2023-01-02",
+      "n": [
+        "Reinforcement Learning",
+        "Human Feedback",
+        "Iterative Refinement"
+      ]
+    },
+    {
+      "t": "[ML News] GPT-4 Rumors | AI Mind Reading | Neuron Interaction Solved | AI Theorem Proving",
+      "d": "2022-11-30",
+      "n": [
+        "Mind Reading",
+        "Neuron Interaction Solved",
+        "Theorem Proving",
+        "Machine Learning",
+        "Scaling Transformer"
+      ]
+    },
+    {
+      "t": "CICERO: An AI agent that negotiates, persuades, and cooperates with people",
+      "d": "2022-11-30",
+      "n": [
+        "Paper Title"
+      ]
+    },
+    {
+      "t": "[ML News] Multiplayer Stable Diffusion | OpenAI needs more funding | Text-to-Video models incoming",
+      "d": "2022-11-23",
+      "n": [
+        "Multiplayer Stable Diffusion",
+        "Machine Learning",
+        "Stable Diffusion Multiplayer",
+        "Source Code Dataset",
+        "Google Vizier Open-Sourced"
+      ]
+    },
+    {
+      "t": "The New AI Model Licenses have a Legal Loophole (OpenRAIL-M of BLOOM, Stable Diffusion, etc.)",
+      "d": "2022-11-23",
+      "n": [
+        "Model Licenses",
+        "Legal Loophole",
+        "Stable Diffusion"
+      ]
+    },
+    {
+      "t": "ROME: Locating and Editing Factual Associations in GPT (Paper Explained & Author Interview)",
+      "d": "2022-11-23",
+      "n": [
+        "Editing Factual Associations",
+        "Paper Explained",
+        "Author Interview",
+        "Large Language Models",
+        "Experimental Evaluation"
+      ]
+    },
+    {
+      "t": "Neural Networks are Decision Trees (w/ Alexander Mattick)",
+      "d": "2022-10-23",
+      "n": [
+        "Neural Networks",
+        "Decision Trees",
+        "Alexander Mattick",
+        "Aren't Neural Networks",
+        "Can Trees"
+      ]
+    },
+    {
+      "t": "This is a game changer! (AlphaTensor by DeepMind explained)",
+      "d": "2022-10-23",
+      "n": [
+        "Deep Reinforcement Learning",
+        "Matrix Multiplication",
+        "Tensor Decompositions",
+        "Final Comments Pape"
+      ]
+    },
+    {
+      "t": "[ML News] Stable Diffusion Takes Over! (Open Source AI Art)",
+      "d": "2022-10-23",
+      "n": [
+        "Stable Diffusion Takes Over",
+        "Open Source",
+        "Stable Diffusion",
+        "Open-Source Contributions",
+        "Textual Inversion"
+      ]
+    },
+    {
+      "t": "How to make your CPU as fast as a GPU - Advances in Sparsity w/ Nir Shavit",
+      "d": "2022-10-23",
+      "n": [
+        "Nir Shavit",
+        "Neural Magic",
+        "Deep Learning",
+        "Sparse Architecture",
+        "Neural Networks"
+      ]
+    },
+    {
+      "t": "More Is Different for AI - Scaling Up, Emergence, and Paperclip Maximizers (w/ Jacob Steinhardt)",
+      "d": "2022-09-15",
+      "n": [
+        "More Is Different",
+        "Scaling Up",
+        "Paperclip Maximizers",
+        "Jacob Steinhardt",
+        "Paperclip Maximizer"
+      ]
+    },
+    {
+      "t": "The hidden dangers of loading open-source AI models (ARBITRARY CODE EXPLOIT!)",
+      "d": "2022-09-07",
+      "n": [
+        "Biases Go",
+        "Hugging Face"
+      ]
+    },
+    {
+      "t": "The Future of AI is Self-Organizing and Self-Assembling (w/ Prof. Sebastian Risi)",
+      "d": "2022-08-29",
+      "n": [
+        "Sebastian Risi",
+        "Read Sebastian's"
+      ]
+    },
+    {
+      "t": "The Man behind Stable Diffusion",
+      "d": "2022-08-29",
+      "n": [
+        "Stable Diffusion",
+        "Emad Mostaque"
+      ]
+    },
+    {
+      "t": "[ML News] BLOOM: 176B Open-Source | Chinese Brain-Scale Computer | Meta AI: No Language Left Behind",
+      "d": "2022-08-03",
+      "n": [
+        "Chinese Brain-Scale Computer",
+        "No Language Left Behind",
+        "Language Model",
+        "Chinese Brain-Scale Supercomputer",
+        "Reproducibility Crisis Workshop"
+      ]
+    },
+    {
+      "t": "JEPA - A Path Towards Autonomous Machine Intelligence (Paper Explained)",
+      "d": "2022-07-10",
+      "n": [
+        "Path Towards Autonomous Machine",
+        "Paper Explained",
+        "Self-Supervised Learning",
+        "Energy-Based Models",
+        "Main Contributions"
+      ]
+    },
+    {
+      "t": "Video PreTraining (VPT): Learning to Act by Watching Unlabeled Online Videos (Paper Explained)",
+      "d": "2022-06-28",
+      "n": [
+        "Watching Unlabeled Online Videos",
+        "Paper Explained",
+        "Reinforcement Learning",
+        "Diamond Pickaxe"
+      ]
+    },
+    {
+      "t": "Parti - Scaling Autoregressive Models for Content-Rich Text-to-Image Generation (Paper Explained)",
+      "d": "2022-06-28",
+      "n": [
+        "Scaling Autoregressive Models",
+        "Content-Rich Text-to-Image Generation",
+        "Paper Explained",
+        "Example Outputs",
+        "Model Architecture"
+      ]
+    },
+    {
+      "t": "Did Google's LaMDA chatbot just become sentient?",
+      "d": "2022-06-20",
+      "n": [
+        "Did Google's",
+        "Blake Lemoine"
+      ]
+    },
+    {
+      "t": "[ML News] DeepMind's Flamingo Image-Text model | Locked-Image Tuning | Jurassic X & MRKL",
+      "d": "2022-05-16",
+      "n": [
+        "Flamingo Image-Text",
+        "Locked-Image Tuning",
+        "Machine Learning",
+        "Unified Vision-Language Model",
+        "Locked Image Tuning"
+      ]
+    },
+    {
+      "t": "[ML News] Meta's OPT 175B language model | DALL-E Mega is training | TorToiSe TTS fakes my voice",
+      "d": "2022-05-12",
+      "n": [
+        "Investigating Vision Transformers",
+        "Hugging Face Deep",
+        "Helpful Things",
+        "John Deere's"
+      ]
+    },
+    {
+      "t": "This A.I. creates infinite NFTs",
+      "d": "2022-05-12",
+      "n": [
+        "Generative Adversarial Networks",
+        "Scraping Opensea",
+        "Bored Ape Yacht Club"
+      ]
+    },
+    {
+      "t": "Author Interview: SayCan - Do As I Can, Not As I Say: Grounding Language in Robotic Affordances",
+      "d": "2022-05-12",
+      "n": [
+        "Author Interview",
+        "Grounding Language",
+        "Robotic Affordances",
+        "Brian Ichter",
+        "Karol Hausman"
+      ]
+    },
+    {
+      "t": "Do As I Can, Not As I Say: Grounding Language in Robotic Affordances (SayCan - Paper Explained)",
+      "d": "2022-05-02",
+      "n": [
+        "Grounding Language",
+        "Robotic Affordances",
+        "Paper Explained",
+        "Large Language Models",
+        "Zeta Alpha"
+      ]
+    },
+    {
+      "t": "Author Interview - ACCEL: Evolving Curricula with Regret-Based Environment Design",
+      "d": "2022-05-02",
+      "n": [
+        "Author Interview",
+        "Evolving Curricula",
+        "Regret-Based Environment Design",
+        "Jack Parker-Holder",
+        "Minqi Jiang"
+      ]
+    },
+    {
+      "t": "ACCEL: Evolving Curricula with Regret-Based Environment Design (Paper Review)",
+      "d": "2022-05-02",
+      "n": [
+        "Evolving Curricula",
+        "Regret-Based Environment Design",
+        "Paper Review",
+        "Reinforcement Learning",
+        "Evolutionary Methods"
+      ]
+    },
+    {
+      "t": "LAION-5B: 5 billion image-text-pairs dataset (with the authors)",
+      "d": "2022-04-25",
+      "n": [
+        "Code Completion"
+      ]
+    }
+  ]
 }

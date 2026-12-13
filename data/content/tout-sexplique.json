@@ -29,7 +29,7 @@
     "bien-etre"
   ],
   "addedAt": "2026-12-01",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-13",
   "avis_publics": {
     "epuise": true,
     "releve": "2026-12-01",
@@ -56,34 +56,521 @@
     {
       "titre": "Les « sextoys » masculins, par Clémence Chung, testeuse de « sextoys »",
       "date": "2024-06-07",
+      "noms": [
+        "Clémence Chung",
+        "Anne-Laëtitia Béraud",
+        "Vendetta de Stefan Kartenberg",
+        "Pascal Chaumeil",
+        "Minutes Hébergé"
+      ],
       "audio": "https://sphinx.acast.com/p/acast/s/tout-sexplique/e/6661f96c6944b000126adee9/media.mp3",
       "duree": 700
     },
     {
       "titre": "La masturbation et les injonctions, par Olivia Benhamou, psy et sexologue",
       "date": "2024-05-03",
+      "noms": [
+        "Olivia Benhamou",
+        "Cherche Midi",
+        "Anne-Laëtitia Béraud",
+        "Vendetta de Stefan Kartenberg",
+        "Minutes Hébergé"
+      ],
       "audio": "https://sphinx.acast.com/p/acast/s/tout-sexplique/e/6634c126b7ee62001350dd63/media.mp3",
       "duree": 742
     },
     {
       "titre": "Quelle sexualité avec le handicap? Par Sandrine Ciron, de ParisienneJolly.com",
       "date": "2024-04-26",
+      "noms": [
+        "Sandrine Ciron",
+        "Anne-Laëtitia Béraud",
+        "Vendetta de Stefan Kartenberg",
+        "Minutes Hébergé"
+      ],
       "audio": "https://sphinx.acast.com/p/acast/s/tout-sexplique/e/662b7e87a1c8cf0012b32dee/media.mp3",
       "duree": 548
     },
     {
       "titre": "Quelles évolutions de l'IVG en France? Justine Chaput, doctorante à l'Ined",
       "date": "2024-04-19",
+      "noms": [
+        "Justine Chaput",
+        "Université Paris",
+        "Anne-Laëtitia Béraud",
+        "Vendetta de Stefan Kartenberg",
+        "Midnight Serving Suggestion",
+        "Creative Commons Attribution",
+        "Minutes Hébergé"
+      ],
       "audio": "https://sphinx.acast.com/p/acast/s/tout-sexplique/e/66223d292f4034001157946e/media.mp3",
       "duree": 602
     },
     {
       "titre": "La charge mentale sexuelle, par Flavie Taisne, sexothérapeute",
       "date": "2024-03-15",
+      "noms": [
+        "Flavie Taisne",
+        "Anne-Laëtitia Béraud",
+        "Vendetta de Stefan Kartenberg",
+        "Midnight Serving Suggestion",
+        "Creative Commons Attribution",
+        "Minutes Hébergé"
+      ],
       "audio": "https://sphinx.acast.com/p/acast/s/tout-sexplique/e/65f174f72d60f000162340ca/media.mp3",
       "duree": 605
     }
   ],
   "derniere_activite": "2024-06-07",
-  "frequence_jours": 7
+  "frequence_jours": 7,
+  "passages": [
+    {
+      "t": "Les « sextoys » masculins, par Clémence Chung, testeuse de « sextoys »",
+      "d": "2024-06-07",
+      "n": [
+        "Clémence Chung",
+        "Pascal Chaumeil"
+      ]
+    },
+    {
+      "t": "La masturbation et les injonctions, par Olivia Benhamou, psy et sexologue",
+      "d": "2024-05-03",
+      "n": [
+        "Olivia Benhamou",
+        "Cherche Midi"
+      ]
+    },
+    {
+      "t": "Quelle sexualité avec le handicap? Par Sandrine Ciron, de ParisienneJolly.com",
+      "d": "2024-04-26",
+      "n": [
+        "Sandrine Ciron"
+      ]
+    },
+    {
+      "t": "Quelles évolutions de l'IVG en France? Justine Chaput, doctorante à l'Ined",
+      "d": "2024-04-19",
+      "n": [
+        "Justine Chaput",
+        "Université Paris",
+        "Midnight Serving Suggestion",
+        "Creative Commons Attribution"
+      ]
+    },
+    {
+      "t": "La charge mentale sexuelle, par Flavie Taisne, sexothérapeute",
+      "d": "2024-03-15",
+      "n": [
+        "Flavie Taisne",
+        "Midnight Serving Suggestion",
+        "Creative Commons Attribution"
+      ]
+    },
+    {
+      "t": "L'endométriose silencieuse, avec Camille Tallet, sage-femme [mis à jour]",
+      "d": "2024-03-01",
+      "n": [
+        "Camille Tallet",
+        "Périnée Bien-Aimé"
+      ]
+    },
+    {
+      "t": "Dans les secrets des « sextoys », avec Amandine Jonniaux, autrice",
+      "d": "2024-02-23",
+      "n": [
+        "Amandine Jonniaux",
+        "Midnight Serving Suggestion",
+        "Creative Commons Attribution",
+        "American Pie"
+      ]
+    },
+    {
+      "t": "Qu'est-ce que la vulvodynie? par Lisa Dayan, scénographe",
+      "d": "2024-02-16",
+      "n": [
+        "Lisa Dayan",
+        "En France",
+        "Safe Place",
+        "Midnight Serving Suggestion",
+        "Creative Commons Attribution"
+      ]
+    },
+    {
+      "t": "Tatouage et désir, par David Le Breton, sociologue et anthropologue [mis à jour]",
+      "d": "2024-02-02",
+      "n": [
+        "David Le Breton",
+        "Tattoo Planetarium",
+        "Midnight Serving Suggestion",
+        "Creative Commons Attribution"
+      ]
+    },
+    {
+      "t": "Pourquoi j'ai choisi la vasectomie, par Samuel Clot, influenceur",
+      "d": "2024-01-26",
+      "n": [
+        "Samuel Clot",
+        "Midnight Serving Suggestion",
+        "Creative Commons Attribution",
+        "Epidemic Sound Oakwood Station",
+        "Peter Jackson"
+      ]
+    },
+    {
+      "t": "«La sexualité des vieilles, l'ultime tabou», par Marie Charrel, essayiste",
+      "d": "2024-01-19",
+      "n": [
+        "Marie Charrel",
+        "En France",
+        "Ecoutez Marie Charrel",
+        "Midnight Serving Suggestion",
+        "Creative Commons Attribution"
+      ]
+    },
+    {
+      "t": "Le consentement, c'est quoi? Par Brio d'ados [rediff]",
+      "d": "2024-01-12",
+      "n": [
+        "Béatrice Noiset",
+        "Emma Sarret",
+        "Pernelle Marchand"
+      ]
+    },
+    {
+      "t": "Amoureux de son plan cul, que faire? avec Charline Vermont d'«Orgasme_et_moi»",
+      "d": "2024-01-05",
+      "n": [
+        "Charline Vermont",
+        "Juliette Mercier",
+        "Albin Michel",
+        "Midnight Serving Suggestion",
+        "Creative Commons Attribution"
+      ]
+    },
+    {
+      "t": "Comment reconnaître l'orgasme? Alain Héril, sexologue [Rediff]",
+      "d": "2023-12-22",
+      "n": [
+        "Alain Héril"
+      ]
+    },
+    {
+      "t": "Traiter le phimosis, par Charline Vermont du compte «Orgasme et moi»",
+      "d": "2023-12-15",
+      "n": [
+        "Charline Vermont",
+        "Juliette Mercier",
+        "Albin Michel",
+        "Midnight Serving Suggestion",
+        "Creative Commons Attribution"
+      ]
+    },
+    {
+      "t": "Adieu le soutif! avec Gala Avanzi [Rediff]",
+      "d": "2023-12-08",
+      "n": [
+        "Gala Avanzi"
+      ]
+    },
+    {
+      "t": "Le sexe et la dépression, avec Laurence Dispaux, psy et sexologue",
+      "d": "2023-12-01",
+      "n": [
+        "Laurence Dispaux",
+        "Midnight Serving Suggestion",
+        "Creative Commons Attribution"
+      ]
+    },
+    {
+      "t": "Quelle contraception pour les femmes, riches ou pauvres ? Juliette Congy, de l'Ined",
+      "d": "2023-11-24",
+      "n": [
+        "Juliette Congy",
+        "Thomas Gilou"
+      ]
+    },
+    {
+      "t": "Pourquoi faire «l'éloge des petites bites»? Octavie Delvaux, autrice",
+      "d": "2023-11-17",
+      "n": [
+        "Octavie Delvaux",
+        "Thomas Gilou"
+      ]
+    },
+    {
+      "t": "Réenchanter le langage du sexe avec Camille Aumont Carnel @jemenbatsleclito",
+      "d": "2023-10-06",
+      "n": [
+        "Camille Aumont Carnel",
+        "Jeanne Cerin"
+      ]
+    },
+    {
+      "t": "La méthode du retrait est-elle efficace ?",
+      "d": "2023-09-29",
+      "n": [
+        "Philippe Faucher",
+        "Sacha Caline",
+        "Planning Familial",
+        "Jeanne Cerin",
+        "Full Alchemy"
+      ]
+    },
+    {
+      "t": "Pénis courbé : c'est quoi la maladie de La Peyronie ?",
+      "d": "2023-09-22",
+      "n": [
+        "Vincent Hupertan",
+        "Jeanne Cerin",
+        "Full Alchemy"
+      ]
+    },
+    {
+      "t": "Les jeunes font-ils la grève du sexe ?",
+      "d": "2023-09-16",
+      "n": [
+        "Janine Mossuz-Lavau",
+        "Jeanne Cerin",
+        "Full Alchemy"
+      ]
+    },
+    {
+      "t": "Succès de la dark romance : faut-il s'inquiéter ?",
+      "d": "2023-09-08",
+      "n": [
+        "Elodie Pinel",
+        "Marie-Pierre Tachet",
+        "Sarah Delale",
+        "Jeanne Cerin",
+        "Full Alchemy"
+      ]
+    },
+    {
+      "t": "Comment se protéger des deepfakes pornographiques ?",
+      "d": "2023-09-01",
+      "n": [
+        "Julie Groffe-Charrier",
+        "Jeanne Cerin",
+        "Full Alchemy"
+      ]
+    },
+    {
+      "t": "Du bon usage des «nudes», par Pierre Dubol, psychologue [REDIFF]",
+      "d": "2023-08-18",
+      "n": [
+        "Pierre Dubol",
+        "Albin Michel"
+      ]
+    },
+    {
+      "t": "«Bonbons» pour vulve, ridicule! Brigitte Letombe, gynécoloque [REDIFF]",
+      "d": "2023-08-11",
+      "n": [
+        "Brigitte Letombe",
+        "Kourtney Kardashian",
+        "Lectro Tango de Joseph",
+        "Willy Rozier",
+        "Fabien Onteniente"
+      ]
+    },
+    {
+      "t": "Les bienfaits du baiser, par Pierre Dubol, psychologue [REDIFF]",
+      "d": "2023-08-04",
+      "n": [
+        "Pierre Dubol",
+        "Albin Michel"
+      ]
+    },
+    {
+      "t": "Les premières expériences sexuelles sont importantes? Olivia Benhamou, psy et sexologue [REDIFF]",
+      "d": "2023-07-28",
+      "n": [
+        "Olivia Benhamou",
+        "Cathy Karsenty",
+        "Stefan Kartenberg",
+        "Creative Commons"
+      ]
+    },
+    {
+      "t": "\"Barbie est un jouet qui cache beaucoup de sens\"",
+      "d": "2023-07-21",
+      "n": [
+        "Greta Gerwig",
+        "Anne Monier Vanryb",
+        "Musée des Arts",
+        "Jeanne Cerin",
+        "Full Alchemy"
+      ]
+    },
+    {
+      "t": "Audio porn : la puissance érotique de la voix",
+      "d": "2023-07-14",
+      "n": [
+        "Nouvelle Notification",
+        "Patrick Papazian",
+        "Jeanne Cerin",
+        "Full Alchemy",
+        "Merci Beaucul"
+      ]
+    },
+    {
+      "t": "Pourquoi l'expression misère sexuelle ne veut rien dire ?",
+      "d": "2023-07-07",
+      "n": [
+        "Lina Fourneau",
+        "Celui de Maghla",
+        "Jeanne Cerin",
+        "Full Alchemy"
+      ]
+    },
+    {
+      "t": "Comment la langue reflète une double morale sexuelle, par Florence Montreynaud, féministe",
+      "d": "2023-06-16",
+      "n": [
+        "Florence Montreynaud",
+        "Cofondatrice des Chiennes"
+      ]
+    },
+    {
+      "t": "Le sexe et les médias, par Agnès Giard, anthropologue et journaliste",
+      "d": "2023-06-02",
+      "n": [
+        "Agnès Giard"
+      ]
+    },
+    {
+      "t": "Quelle sexualité des hypersensibles et surdoués? Stéphanie Chambran, psychanalyste",
+      "d": "2023-04-28",
+      "n": [
+        "Stéphanie Chambran",
+        "Olivier Baroux"
+      ]
+    },
+    {
+      "t": "Chevelure féminine et érotisme, par Zoé Forget, artiste photographe",
+      "d": "2023-04-21",
+      "n": [
+        "Zoé Forget"
+      ]
+    },
+    {
+      "t": "Une histoire des poils masculins, par Denis Bruna, commissaire d'exposition",
+      "d": "2023-04-14",
+      "n": [
+        "Denis Bruna"
+      ]
+    },
+    {
+      "t": "Du bon usage des «nudes», par Pierre Dubol, psychologue",
+      "d": "2023-04-07",
+      "n": [
+        "Pierre Dubol",
+        "Albin Michel"
+      ]
+    },
+    {
+      "t": "Les vaginismes, par Angéla Bonnaud et Margot Maurel, sexologues",
+      "d": "2023-03-31",
+      "n": [
+        "Angéla Bonnaud",
+        "Margot Maurel",
+        "Emilie Poggi"
+      ]
+    },
+    {
+      "t": "Le consentement sexuel, par le collectif Brio ados",
+      "d": "2023-03-24",
+      "n": [
+        "Béatrice Noiset",
+        "Emma Sarret",
+        "Pernelle Marchand"
+      ]
+    },
+    {
+      "t": "Tout sur le fibrome utérin, avec Aïssatou Sidibé, infirmière",
+      "d": "2023-03-17",
+      "n": [
+        "Aïssatou Sidibé",
+        "Marie-Josée Thibert",
+        "Litos Santé"
+      ]
+    },
+    {
+      "t": "Les bienfaits du baiser, par Pierre Dubol, psychologue",
+      "d": "2023-03-10",
+      "n": [
+        "Pierre Dubol",
+        "Albin Michel"
+      ]
+    },
+    {
+      "t": "Le périnée en vue de l'accouchement, par Bruno Deval, professeur de gynécologie obstétrique",
+      "d": "2023-03-03",
+      "n": [
+        "Bruno Deval"
+      ]
+    },
+    {
+      "t": "«Bonbons» pour vulve, ridicule! Brigitte Letombe, gynécoloque",
+      "d": "2023-02-24",
+      "n": [
+        "Brigitte Letombe",
+        "Kourtney Kardashian",
+        "Lectro Tango de Joseph",
+        "Willy Rozier",
+        "Fabien Onteniente"
+      ]
+    },
+    {
+      "t": "Les seniors et le sexe, par Véronique Cayado, chercheuse",
+      "d": "2023-02-10",
+      "n": [
+        "Véronique Cayado",
+        "Institut Oui Care"
+      ]
+    },
+    {
+      "t": "Des interdictions pendant les règles? Gaëlle Baldassari, de « Kiffe ton Cycle »",
+      "d": "2023-02-03",
+      "n": [
+        "Gaëlle Baldassari"
+      ]
+    },
+    {
+      "t": "L'épisiotomie, pourquoi? Bruno Deval, gynécologue obstréticien",
+      "d": "2023-01-27",
+      "n": [
+        "Bruno Deval"
+      ]
+    },
+    {
+      "t": "Les Françaises et le « fast-fucking », par François Kraus, de l'Ifop",
+      "d": "2023-01-20",
+      "n": [
+        "François Kraus",
+        "Observatoire Wyylde",
+        "Laughing Out Loud",
+        "Lisa Azuelos",
+        "Two Night Stand"
+      ]
+    },
+    {
+      "t": "Quels traitements de la prostate ? Vincent Hupertan, chirurgien urologue",
+      "d": "2023-01-13",
+      "n": [
+        "Vincent Hupertan"
+      ]
+    },
+    {
+      "t": "Pourquoi le sperme change? Vincent Hupertan, chirurgien urologue",
+      "d": "2023-01-06",
+      "n": [
+        "Vincent Hupertan",
+        "Yves Robert",
+        "Jean-Marie Poiré",
+        "André Hunebelle",
+        "Olivier Baroux"
+      ]
+    }
+  ]
 }

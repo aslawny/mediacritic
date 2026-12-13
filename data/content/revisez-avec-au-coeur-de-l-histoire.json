@@ -25,7 +25,7 @@
     "cours"
   ],
   "addedAt": "2026-12-01",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-13",
   "avis_publics": {
     "epuise": true,
     "releve": "2026-12-01",
@@ -52,34 +52,432 @@
     {
       "titre": "[2/2] Fidel Castro, le révolutionnaire des Caraïbes",
       "date": "2023-04-21",
+      "noms": [
+        "Fidel Castro",
+        "Virginie Girod",
+        "République de Cuba",
+        "Au Cœur"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/2f841121-e3f1-4d97-a759-563c79f322f1.mp3?_=1689187608",
       "duree": 839
     },
     {
       "titre": "[1/2] Fidel Castro, le révolutionnaire des Caraïbes",
       "date": "2023-04-21",
+      "noms": [
+        "Fidel Castro",
+        "Virginie Girod",
+        "Fulgencio Batista",
+        "Che Guevara"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/6b969113-6ec6-4033-8240-e24cb2d2e38f.mp3?_=1689187608",
       "duree": 943
     },
     {
       "titre": "[2/2] Apollo 13, un sauvetage historique dans l’espace",
       "date": "2023-04-18",
+      "noms": [
+        "Virginie Girod",
+        "Jack Swigert",
+        "Gene Krantz",
+        "Au Cœur"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/8f21e4e9-84f0-44b2-8ada-9cb2c8654b8d.mp3?_=1689187608",
       "duree": 958
     },
     {
       "titre": "[1/2] Apollo 13, un sauvetage historique dans l’espace",
       "date": "2023-04-18",
+      "noms": [
+        "Virginie Girod",
+        "Far Mauro",
+        "Jim Lowell",
+        "Jack Swigert",
+        "Fred Haise",
+        "Au Cœur"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/789ad948-ac5d-4cae-9264-afcec6598b97.mp3?_=1689187608",
       "duree": 1075
     },
     {
       "titre": "Que nous apprend l’étude du crâne de Hitler ?",
       "date": "2023-04-03",
+      "noms": [
+        "Virginie Girod",
+        "Philippe Charlier",
+        "Adolf Hitler",
+        "Eva Braun"
+      ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/79bc14df-3105-4002-bffa-c37fd5a15136.mp3?_=1689187608",
       "duree": 882
     }
   ],
   "derniere_activite": "2023-04-21",
-  "frequence_jours": 0
+  "frequence_jours": 0,
+  "passages": [
+    {
+      "t": "[2/2] Fidel Castro, le révolutionnaire des Caraïbes",
+      "d": "2023-04-21",
+      "n": [
+        "Fidel Castro",
+        "République de Cuba",
+        "Au Cœur"
+      ]
+    },
+    {
+      "t": "[1/2] Fidel Castro, le révolutionnaire des Caraïbes",
+      "d": "2023-04-21",
+      "n": [
+        "Fidel Castro",
+        "Fulgencio Batista",
+        "Che Guevara"
+      ]
+    },
+    {
+      "t": "[2/2] Apollo 13, un sauvetage historique dans l’espace",
+      "d": "2023-04-18",
+      "n": [
+        "Jack Swigert",
+        "Gene Krantz",
+        "Au Cœur"
+      ]
+    },
+    {
+      "t": "[1/2] Apollo 13, un sauvetage historique dans l’espace",
+      "d": "2023-04-18",
+      "n": [
+        "Far Mauro",
+        "Jim Lowell",
+        "Jack Swigert",
+        "Fred Haise",
+        "Au Cœur"
+      ]
+    },
+    {
+      "t": "Que nous apprend l’étude du crâne de Hitler ?",
+      "d": "2023-04-03",
+      "n": [
+        "Philippe Charlier",
+        "Adolf Hitler",
+        "Eva Braun"
+      ]
+    },
+    {
+      "t": "De Marlene Dietrich aux films de propagande : comment le cinéma a basculé sous l’Allemagne nazie ?",
+      "d": "2023-04-03",
+      "n": [
+        "Marlene Dietrich",
+        "Isabelle Mity",
+        "Editions Perrin",
+        "République de Weimar",
+        "C’est la Mecque"
+      ]
+    },
+    {
+      "t": "[4/4] Tchernobyl et l’ingénieur qui a tenté de limiter la catastrophe nucléaire",
+      "d": "2023-04-03",
+      "n": [
+        "Guerre Froide",
+        "Mikhail Gorbatchev",
+        "Valery Legasov",
+        "Union Soviétique"
+      ]
+    },
+    {
+      "t": "[4/4] Simone Veil, son combat pour la justice",
+      "d": "2023-04-03",
+      "n": [
+        "Simone Veil",
+        "Assemblée Nationale",
+        "Parlement Européen",
+        "Service Patrimoine",
+        "Sylvaine Denis"
+      ]
+    },
+    {
+      "t": "[3/4] Tchernobyl et l’ingénieur qui a tenté de limiter la catastrophe nucléaire",
+      "d": "2023-04-03",
+      "n": [
+        "Mikhaïl Gorbatchev",
+        "Union Soviétique",
+        "Guerre Froide"
+      ]
+    },
+    {
+      "t": "[3/4] Simone Veil, son combat pour la justice",
+      "d": "2023-04-03",
+      "n": [
+        "Simone Veil",
+        "Au Cœur",
+        "Valéry Giscard",
+        "Service Patrimoine",
+        "Sylvaine Denis"
+      ]
+    },
+    {
+      "t": "[2/4] Tchernobyl et l’ingénieur qui a tenté de limiter la catastrophe nucléaire",
+      "d": "2023-04-03",
+      "n": [
+        "Valery Legasov",
+        "Mikhaïl Gorbatchev",
+        "Union Soviétique"
+      ]
+    },
+    {
+      "t": "[2/4] Simone Veil, son combat pour la justice",
+      "d": "2023-04-03",
+      "n": [
+        "Simone Veil",
+        "Simone Jacob",
+        "Antoine Veil",
+        "Service Patrimoine",
+        "Sylvaine Denis"
+      ]
+    },
+    {
+      "t": "[2/2] Robert Oppenheimer, le père de la bombe atomique",
+      "d": "2023-04-03",
+      "n": [
+        "Robert Oppenheimer",
+        "Leslie Groves",
+        "Au Cœur",
+        "Seconde Guerre Mondiale",
+        "Guerre Froide"
+      ]
+    },
+    {
+      "t": "[2/2] Robert Capa, dans le regard d'un photographe de guerre",
+      "d": "2023-04-03",
+      "n": [
+        "Robert Capa",
+        "Gerda Taro",
+        "Omaha Beach"
+      ]
+    },
+    {
+      "t": "[2/2] Magda Goebbels, la première dame des Nazis",
+      "d": "2023-04-03",
+      "n": [
+        "Magda Goebbels",
+        "Joseph Goebbels",
+        "Adolf Hitler"
+      ]
+    },
+    {
+      "t": "[2/2] Leni Riefenstahl, la cinéaste des Nazis",
+      "d": "2023-04-03",
+      "n": [
+        "Leni Riefenstahl",
+        "Adolf Hitler",
+        "Olympiques de Berlin",
+        "Willy Zielke",
+        "Joseph Goebbels"
+      ]
+    },
+    {
+      "t": "[2/2] Le Lieutenant-Colonel Picquart ou la vérité sur l’affaire Dreyfus",
+      "d": "2023-04-03",
+      "n": [
+        "Lieutenant-Colonel Picquart",
+        "Première Guerre",
+        "Alfred Dreyfus",
+        "Marie-Georges Picquart",
+        "Affaire Dreyfus"
+      ]
+    },
+    {
+      "t": "[2/2] J. Edgar Hoover, l'inquiétant directeur du FBI",
+      "d": "2023-04-03",
+      "n": [
+        "Edgar Hoover",
+        "Eleanor Roosevelt"
+      ]
+    },
+    {
+      "t": "[2/2] Hedy Lamarr, star de Hollywood et « mère » du Wi-Fi",
+      "d": "2023-04-03",
+      "n": [
+        "Hedy Lamarr",
+        "Friedrich Mandl",
+        "L’historienne Virginie Girod",
+        "Retrouvez Virginie Girod",
+        "Madame Figaro"
+      ]
+    },
+    {
+      "t": "[2/2] Georges Clemenceau, le Tigre patriote",
+      "d": "2023-04-03",
+      "n": [
+        "Georges Clemenceau",
+        "Première Guerre",
+        "Belle Époque",
+        "Scandale de Panama",
+        "Traité de Versailles Hébergé"
+      ]
+    },
+    {
+      "t": "[2/2] Frida Kahlo, la peintre de la douleur",
+      "d": "2023-04-03",
+      "n": [
+        "Frida Kahlo",
+        "Diego Rivera"
+      ]
+    },
+    {
+      "t": "[2/2] Catherine et Christian Dior, splendeurs et misères d’une famille française",
+      "d": "2023-04-03",
+      "n": [
+        "Christian Dior",
+        "Miss Dior",
+        "Seconde Guerre Mondiale",
+        "Catherine Dior"
+      ]
+    },
+    {
+      "t": "[2/2] Albert Einstein, un génie engagé",
+      "d": "2023-04-03",
+      "n": [
+        "Albert Einstein",
+        "Université de Zurich"
+      ]
+    },
+    {
+      "t": "[1/4] Tchernobyl et l’ingénieur qui a tenté de limiter la catastrophe nucléaire",
+      "d": "2023-04-03",
+      "n": [
+        "Vladimir Illitch Lénine",
+        "Valery Legasov",
+        "Mikhaïl Gorbatchev",
+        "Union Soviétique"
+      ]
+    },
+    {
+      "t": "[1/4] Simone Veil, son combat pour la justice",
+      "d": "2023-04-03",
+      "n": [
+        "Simone Veil",
+        "Service Patrimoine",
+        "Sylvaine Denis",
+        "Benoît Muckensturm",
+        "Laetitia Casanova"
+      ]
+    },
+    {
+      "t": "[1/2] Robert Oppenheimer, le père de la bombe atomique",
+      "d": "2023-04-03",
+      "n": [
+        "Robert Oppenheimer",
+        "Jean Tatlock",
+        "Leslie Richard Groves",
+        "Histoire des Etats-Unis",
+        "Au Cœur"
+      ]
+    },
+    {
+      "t": "[1/2] Robert Capa, dans le regard d'un photographe de guerre",
+      "d": "2023-04-03",
+      "n": [
+        "Robert Capa",
+        "Omaha Beach",
+        "Viet Nam"
+      ]
+    },
+    {
+      "t": "[1/2] Magda Goebbels, la première dame des Nazis",
+      "d": "2023-04-03",
+      "n": [
+        "Magda Goebbels",
+        "L’épouse de Joseph Goebbels",
+        "Adolf Hitler",
+        "Joseph Goebbels"
+      ]
+    },
+    {
+      "t": "[1/2] Leni Riefenstahl, la cinéaste des Nazis",
+      "d": "2023-04-03",
+      "n": [
+        "Leni Riefenstahl",
+        "Adolf Hitler",
+        "Arnold Franck",
+        "Harry Sokal",
+        "Dr Joseph Goebbels"
+      ]
+    },
+    {
+      "t": "[1/2] Le Lieutenant-Colonel Picquart ou la vérité sur l’affaire Dreyfus",
+      "d": "2023-04-03",
+      "n": [
+        "Lieutenant-Colonel Picquart",
+        "Première Guerre",
+        "Alfred Dreyfus",
+        "Marie-Georges Picquart",
+        "Affaire Dreyfus"
+      ]
+    },
+    {
+      "t": "[1/2] J. Edgar Hoover, l'inquiétant directeur du FBI",
+      "d": "2023-04-03",
+      "n": [
+        "Edgar Hoover",
+        "Théodore Roosevelt"
+      ]
+    },
+    {
+      "t": "[1/2] Hedy Lamarr, star de Hollywood et « mère » du Wi-Fi",
+      "d": "2023-04-03",
+      "n": [
+        "Hedy Lamarr",
+        "Retrouvez Virginie Girod",
+        "Madame Figaro",
+        "Au Cœur"
+      ]
+    },
+    {
+      "t": "[1/2] Georges Clemenceau, le Tigre patriote",
+      "d": "2023-04-03",
+      "n": [
+        "Georges Clemenceau",
+        "Première Guerre",
+        "Scandale de Panama",
+        "Belle Époque",
+        "Traité de Versailles"
+      ]
+    },
+    {
+      "t": "[1/2] Frida Kahlo, la peintre de la douleur",
+      "d": "2023-04-03",
+      "n": [
+        "Frida Kahlo",
+        "Diego Rivera"
+      ]
+    },
+    {
+      "t": "[1/2] Catherine et Christian Dior, splendeurs et misères d’une famille française",
+      "d": "2023-04-03",
+      "n": [
+        "Christian Dior",
+        "Miss Dior",
+        "Catherine Dior"
+      ]
+    },
+    {
+      "t": "[1/2] Albert Einstein, un génie engagé",
+      "d": "2023-04-03",
+      "n": [
+        "Albert Einstein",
+        "Isaac Newton"
+      ]
+    },
+    {
+      "t": "« La reconnaissance d’un génocide par l’ONU est un acte politique » : comment le terme de génocide a-t-il évol",
+      "d": "2023-04-03",
+      "n": [
+        "L'historienne Virginie Girod",
+        "Frédéric Encel",
+        "Science Po Paris",
+        "Conférence de Munich",
+        "États-Unis Kamala Harris"
+      ]
+    }
+  ]
 }

@@ -25,7 +25,7 @@
     "cinéma",
     "séries"
   ],
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-13",
   "avis_publics": {
     "source": "apple",
     "boutique": "fr",
@@ -54,69 +54,479 @@
   },
   "episodes_recents": [
     {
-      "titre": "À quoi sert le clap au cinéma ?",
-      "date": "2026-12-05",
+      "titre": "Miss France peut-elle vraiment se moderniser ?",
+      "date": "2026-12-12",
+      "noms": [
+        "Miss France",
+        "Maurice de Waleffe",
+        "Bababam Originals",
+        "Joanne Bourdin",
+        "Face Wine",
+        "Tik Tok",
+        "Suivez Bababam"
+      ],
+      "audio": "https://traffic.megaphone.fm/BABA8017409366.mp3",
+      "duree": 305
+    },
+    {
+      "titre": "Sexe anal : quels sont les risques ?",
+      "date": "2026-12-12",
       "noms": [
         "Maintenant Vous Savez",
         "Bababam Originals",
-        "Béatrice Jumel",
+        "Emilie Drugeon",
+        "Alpha Bridge",
         "Suivez Bababam"
       ],
-      "audio": "https://traffic.megaphone.fm/BABA8690812242.mp3",
-      "duree": 303
+      "audio": "https://traffic.megaphone.fm/BABA5150333748.mp3",
+      "duree": 296
     },
     {
-      "titre": "Quel est le premier génocide du XXe siècle ?",
-      "date": "2026-12-05",
-      "noms": [
-        "En Namibie",
-        "Kaiser Wilhelm",
-        "Général Von Trotha",
-        "Bababam Originals",
-        "Suivez Bababam"
-      ],
-      "audio": "https://traffic.megaphone.fm/BABA1134594847.mp3",
-      "duree": 284
-    },
-    {
-      "titre": "Comment jouir sans pénétration ?",
-      "date": "2026-12-05",
+      "titre": "Pourquoi certains artistes changent-ils de nom ?",
+      "date": "2026-12-12",
       "noms": [
         "Maintenant Vous Savez",
-        "Philippe Brenot",
         "Bababam Originals",
-        "Olivia Villamy",
+        "Carole Beaudouin",
         "Suivez Bababam"
       ],
-      "audio": "https://traffic.megaphone.fm/BABA2930893059.mp3",
-      "duree": 291
+      "audio": "https://traffic.megaphone.fm/BABA6546625131.mp3",
+      "duree": 345
     },
     {
-      "titre": "Pourquoi les conversations les plus banales sont-elles parfois les plus agréables ?",
-      "date": "2026-12-04",
+      "titre": "Pourquoi scroller ne vous permet-il pas vraiment de décompresser ?",
+      "date": "2026-12-11",
       "noms": [
-        "Bronislaw Malinowski",
+        "Selon le Baromètre",
         "Maintenant Vous Savez",
         "Bababam Originals",
-        "Hugo Souplet",
+        "Ludivine Morales",
+        "Océane Timotéo-Bannis",
         "Suivez Bababam"
       ],
-      "audio": "https://traffic.megaphone.fm/BABA6244943273.mp3",
-      "duree": 257
+      "audio": "https://traffic.megaphone.fm/BABA1686747138.mp3",
+      "duree": 273
     },
     {
-      "titre": "Faisons-nous l’amour assez souvent ?",
-      "date": "2026-12-04",
+      "titre": "D’où vient le mythe de la gauche antisémite ?",
+      "date": "2026-12-11",
       "noms": [
-        "Maintenant Vous Savez",
-        "D’après Grazia",
+        "France Insoumise",
+        "Michel Dreyfus",
         "Bababam Originals",
-        "Emilie Drugeon"
+        "Rassemblement National",
+        "Suivez Bababam"
       ],
-      "audio": "https://traffic.megaphone.fm/BABA2663302674.mp3",
-      "duree": 329
+      "audio": "https://traffic.megaphone.fm/BABA8142434617.mp3",
+      "duree": 314
     }
   ],
-  "derniere_activite": "2026-12-05",
-  "frequence_jours": 0
+  "derniere_activite": "2026-12-12",
+  "frequence_jours": 0,
+  "passages": [
+    {
+      "t": "Miss France peut-elle vraiment se moderniser ?",
+      "d": "2026-12-12",
+      "n": [
+        "Miss France",
+        "Maurice de Waleffe",
+        "Joanne Bourdin",
+        "Face Wine",
+        "Tik Tok"
+      ]
+    },
+    {
+      "t": "Sexe anal : quels sont les risques ?",
+      "d": "2026-12-12",
+      "n": [
+        "Emilie Drugeon",
+        "Alpha Bridge"
+      ]
+    },
+    {
+      "t": "Pourquoi certains artistes changent-ils de nom ?",
+      "d": "2026-12-12",
+      "n": [
+        "Carole Beaudouin"
+      ]
+    },
+    {
+      "t": "Pourquoi scroller ne vous permet-il pas vraiment de décompresser ?",
+      "d": "2026-12-11",
+      "n": [
+        "Selon le Baromètre",
+        "Ludivine Morales",
+        "Océane Timotéo-Bannis"
+      ]
+    },
+    {
+      "t": "D’où vient le mythe de la gauche antisémite ?",
+      "d": "2026-12-11",
+      "n": [
+        "France Insoumise",
+        "Michel Dreyfus",
+        "Rassemblement National"
+      ]
+    },
+    {
+      "t": "Boire de l’eau glacée est-il vraiment dangereux pour la santé ?",
+      "d": "2026-12-11",
+      "n": [
+        "Olivia Villamy Première"
+      ]
+    },
+    {
+      "t": "La crise d'ado existe-t-elle vraiment ?",
+      "d": "2026-12-10",
+      "n": [
+        "Ludivine Morales"
+      ]
+    },
+    {
+      "t": "Faut-il couper l’électricité pendant un orage ?",
+      "d": "2026-12-10",
+      "n": [
+        "Laurent Lardhit",
+        "Samuel Lumbroso"
+      ]
+    },
+    {
+      "t": "Pourquoi certains pays changent-ils de capitale ?",
+      "d": "2026-12-10",
+      "n": [
+        "Maële Diallo"
+      ]
+    },
+    {
+      "t": "Que se passerait-il si plus personne ne mangeait de viande ?",
+      "d": "2026-12-09",
+      "n": [
+        "Fanny Sauveplane"
+      ]
+    },
+    {
+      "t": "Acétamipride : pourquoi ce pesticide est-il controversé ?",
+      "d": "2026-12-09",
+      "n": [
+        "Annie Genevard",
+        "Aurélie Trouvé",
+        "Delphine Batho",
+        "Pacte Vert"
+      ]
+    },
+    {
+      "t": "Quels sont les 3 conseils pour lire plus souvent?",
+      "d": "2026-12-09",
+      "n": [
+        "Centre National du Livre",
+        "Carole Beaudouin",
+        "Sylvester Stallone",
+        "Fabrice Luchini",
+        "Cameron Diaz"
+      ]
+    },
+    {
+      "t": "Pourquoi aimons-nous tant les rétrospectives de fin d'année ?",
+      "d": "2026-12-08",
+      "n": [
+        "Ludivine Morales",
+        "Océane Timotéo-Bannis"
+      ]
+    },
+    {
+      "t": "Quelles sont les prédictions d’Asimov qui sont devenues réalité ?",
+      "d": "2026-12-08",
+      "n": [
+        "Isaac Asimov",
+        "New York Times",
+        "Toronto Star"
+      ]
+    },
+    {
+      "t": "Quels sont les effets du stress sur notre santé ?",
+      "d": "2026-12-08",
+      "n": [
+        "Olivia Villamy"
+      ]
+    },
+    {
+      "t": "Pourquoi culpabilise-t-on quand on prend du temps pour soi ?",
+      "d": "2026-12-07",
+      "n": [
+        "Hugo Souplet"
+      ]
+    },
+    {
+      "t": "Qu’est-ce que le “rendez-vous zéro”, cette nouvelle tendance de dating ?",
+      "d": "2026-12-07",
+      "n": [
+        "Christina Wallace",
+        "Samuel Lumbroso"
+      ]
+    },
+    {
+      "t": "Pourquoi dit-on que le Père Noël vit en Laponie ?",
+      "d": "2026-12-07",
+      "n": [
+        "Père Noël",
+        "Maële Diallo"
+      ]
+    },
+    {
+      "t": "Les dessins animés d’aujourd’hui pourraient-ils être un danger pour les enfants ?",
+      "d": "2026-12-06",
+      "n": [
+        "Magalie Bertet"
+      ]
+    },
+    {
+      "t": "Où la vie est-elle la moins chère en France ?",
+      "d": "2026-12-06",
+      "n": [
+        "Pierre Collas"
+      ]
+    },
+    {
+      "t": "Les voitures électriques sont-elles vraiment plus écologiques ?",
+      "d": "2026-12-06",
+      "n": [
+        "Samuel Lumbroso",
+        "Andrew Tate"
+      ]
+    },
+    {
+      "t": "À quoi sert le clap au cinéma ?",
+      "d": "2026-12-05",
+      "n": [
+        "Béatrice Jumel"
+      ]
+    },
+    {
+      "t": "Quel est le premier génocide du XXe siècle ?",
+      "d": "2026-12-05",
+      "n": [
+        "En Namibie",
+        "Kaiser Wilhelm",
+        "Général Von Trotha"
+      ]
+    },
+    {
+      "t": "Comment jouir sans pénétration ?",
+      "d": "2026-12-05",
+      "n": [
+        "Philippe Brenot",
+        "Olivia Villamy"
+      ]
+    },
+    {
+      "t": "Pourquoi les conversations les plus banales sont-elles parfois les plus agréables ?",
+      "d": "2026-12-04",
+      "n": [
+        "Bronislaw Malinowski",
+        "Hugo Souplet"
+      ]
+    },
+    {
+      "t": "Faisons-nous l’amour assez souvent ?",
+      "d": "2026-12-04",
+      "n": [
+        "D’après Grazia",
+        "Emilie Drugeon"
+      ]
+    },
+    {
+      "t": "L’IA va-t-elle aussi révolutionner Noël ?",
+      "d": "2026-12-04",
+      "n": [
+        "Ici Présent",
+        "Magalie Bertet"
+      ]
+    },
+    {
+      "t": "Pourquoi l'écriture des séries est-elle de plus en plus simpliste ?",
+      "d": "2026-12-03",
+      "n": [
+        "Stranger Things",
+        "Fanny Sauveplane",
+        "Warner Bros"
+      ]
+    },
+    {
+      "t": "Pourquoi les chaussures de course à pied ne sont-elles pas adaptées aux femmes ?",
+      "d": "2026-12-03",
+      "n": [
+        "Union Sport",
+        "Magalie Bertet"
+      ]
+    },
+    {
+      "t": "Les parents n’ont-ils vraiment pas d’enfant(s) préféré(s) ?",
+      "d": "2026-12-03",
+      "n": [
+        "Magalie Bertet"
+      ]
+    },
+    {
+      "t": "Le “brain stacking” peut-il vous faire arrêter les écrans ?",
+      "d": "2026-12-02",
+      "n": [
+        "Ludivine Morales",
+        "Océane Timotéo-Bannis"
+      ]
+    },
+    {
+      "t": "De quand datent les premiers sextoys ?",
+      "d": "2026-12-02",
+      "n": [
+        "Joseph Mortimer de Granville"
+      ]
+    },
+    {
+      "t": "Comment le Pop Art a-t-il bouleversé le monde de l’art ?",
+      "d": "2026-12-02",
+      "n": [
+        "Pop Art",
+        "Andy Warhol",
+        "Richard Hamilton",
+        "Roy Lichtenstein",
+        "Popular Art"
+      ]
+    },
+    {
+      "t": "Pourquoi avons-nous du mal à accepter un nouvel acteur dans un rôle culte ?",
+      "d": "2026-12-01",
+      "n": [
+        "Daniel Craig",
+        "James Bond",
+        "Casino Royale",
+        "Robert Pattinson",
+        "Tobey Maguire"
+      ]
+    },
+    {
+      "t": "Quels sont les indices pour repérer un psychopathe ?",
+      "d": "2026-12-01",
+      "n": [
+        "Joanne Bourdin"
+      ]
+    },
+    {
+      "t": "Sauter des repas : est-ce une mauvaise habitude ?",
+      "d": "2026-12-01",
+      "n": [
+        "Emilie Drugeon"
+      ]
+    },
+    {
+      "t": "Faut-il avoir les mêmes idées politiques pour être en couple ?",
+      "d": "2026-11-30",
+      "n": [
+        "Ludivine Morales",
+        "Océane Timotéo-Bannis"
+      ]
+    },
+    {
+      "t": "Qu’est-ce que le projet Périclès, pour donner le pouvoir à l’extrême droite ?",
+      "d": "2026-11-30",
+      "n": [
+        "Pierre-Edouard Stérin",
+        "Assemblée Nationale",
+        "Thomas Cazenave"
+      ]
+    },
+    {
+      "t": "Comment le calendrier de l'Avent est-il devenu un phénomène marketing ?",
+      "d": "2026-11-30",
+      "n": [
+        "Ludivine Morales"
+      ]
+    },
+    {
+      "t": "Qu’est-ce que la théorie des cordes ?",
+      "d": "2026-11-29",
+      "n": [
+        "Albert Einstein"
+      ]
+    },
+    {
+      "t": "Qu'est-ce que le syndrome du pare-brise ?",
+      "d": "2026-11-29",
+      "n": [
+        "Johanna Cincinatis"
+      ]
+    },
+    {
+      "t": "Qu’est-ce que la dépense émotionnelle ?",
+      "d": "2026-11-29",
+      "n": [
+        "Maële Diallo"
+      ]
+    },
+    {
+      "t": "Le charbon actif est-il vraiment un bon allié détox ?",
+      "d": "2026-11-28",
+      "n": [
+        "Emilie Drugeon Première"
+      ]
+    },
+    {
+      "t": "Quel est l’auteur de théâtre le plus adapté au cinéma ?",
+      "d": "2026-11-28",
+      "n": [
+        "William Shakespeare",
+        "Béatrice Jumel"
+      ]
+    },
+    {
+      "t": "Qu’est-ce que la cigarette Puff ?",
+      "d": "2026-11-28",
+      "n": [
+        "Pauline Weiss"
+      ]
+    },
+    {
+      "t": "Est-ce la fin de l’ère de la surconsommation ?",
+      "d": "2026-11-27",
+      "n": [
+        "Ludivine Morales",
+        "Océane Timotéo-Bannis"
+      ]
+    },
+    {
+      "t": "Qu’est-ce que la règle des 60%, pour faire des économies d’énergie ?",
+      "d": "2026-11-27",
+      "n": [
+        "Samuel Lumbroso"
+      ]
+    },
+    {
+      "t": "A quel âge faut-il arrêter de fumer ?",
+      "d": "2026-11-27",
+      "n": [
+        "Santé Publique France",
+        "Jama Network",
+        "Olivia Villamy"
+      ]
+    },
+    {
+      "t": "Pourquoi est-ce qu'on sature des événements d'influenceurs ?",
+      "d": "2026-11-26",
+      "n": [
+        "Final Slam",
+        "Ludivine Morales",
+        "Océane Timotéo-Bannis"
+      ]
+    },
+    {
+      "t": "Quelle est l’histoire tragique du vrai Anakin Skywalker ?",
+      "d": "2026-11-26",
+      "n": [
+        "Anakin Skywalker",
+        "Menace Fantôme",
+        "Jake Lloyd",
+        "Arnold Schwarzenegger",
+        "Nick Cassavetes"
+      ]
+    }
+  ]
 }

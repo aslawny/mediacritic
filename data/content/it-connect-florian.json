@@ -28,50 +28,85 @@
   "updatedAt": "2026-11-22",
   "episodes_recents": [
     {
-      "titre": "Sniffnet : voir tout ce que ton PC envoie sur Internet",
-      "date": "2026-12-05",
-      "video": "svRu739wc5Q"
-    },
-    {
-      "titre": "Par quoi remplacer CCleaner ? Kudu, BleachBit, PrivaZer…",
-      "date": "2026-12-04",
+      "titre": "IIS : une 2e faille zero-day après NemesIIS, il faut repatcher",
+      "date": "2026-12-12",
       "noms": [
-        "Glary Utilities"
+        "Patch Tuesday",
+        "Windows Server"
       ],
-      "video": "ubipsDDWVOE"
+      "video": "yHM5avs1WEU"
     },
     {
-      "titre": "J'ai transformé une vieille tablette Android en tableau de bord (open source)",
-      "date": "2026-12-03",
+      "titre": "NemesIIS : la faille IIS déjà exploitée, patche ton serveur",
+      "date": "2026-12-11",
       "noms": [
-        "Stream Deck",
-        "Jumelage Wi-Fi",
-        "Conclusion Pense",
+        "Windows Server"
+      ],
+      "video": "7wdaPpYlBP8"
+    },
+    {
+      "titre": "Active Directory : MFA sur Windows et sessions en temps réel avec UserLock",
+      "date": "2026-12-10",
+      "noms": [
+        "Active Directory",
+        "Conclusion Pen"
+      ],
+      "video": "joVarl_aRiI"
+    },
+    {
+      "titre": "Explorateur Windows trop lent ? J'ai testé 3 alternatives gratuites (et open source)",
+      "date": "2026-12-09",
+      "noms": [
+        "Explorateur Windows",
         "Florian Burnel"
       ],
-      "video": "2U7J5-nMxc8"
+      "video": "5eMSvjkaQJw"
     },
     {
-      "titre": "ElixirOffice : la suite bureautique libre qui copie Microsoft Office",
-      "date": "2026-12-02",
+      "titre": "Wireshark 5.0 : enfin le programme derrière chaque paquet",
+      "date": "2026-12-08",
       "noms": [
-        "Microsoft Office",
-        "Gaël Duval",
-        "Mandrake Linux"
+        "Proc Name"
       ],
-      "video": "PpwbLq1qYSw"
-    },
-    {
-      "titre": "AppControl 2.0 : l'outil idéal pour oublier le Gestionnaire des tâches Windows",
-      "date": "2026-12-01",
-      "noms": [
-        "Conclusion Pense",
-        "Florian Burnel"
-      ],
-      "video": "Pkr_cAH4vnw"
+      "video": "9PfVS_FwjvU"
     }
   ],
   "videos": [
+    {
+      "titre": "IIS : une 2e faille zero-day après NemesIIS, il faut repatcher",
+      "date": "2026-12-12",
+      "video": "yHM5avs1WEU"
+    },
+    {
+      "titre": "NemesIIS : la faille IIS déjà exploitée, patche ton serveur",
+      "date": "2026-12-11",
+      "video": "7wdaPpYlBP8"
+    },
+    {
+      "titre": "Active Directory : MFA sur Windows et sessions en temps réel avec UserLock",
+      "date": "2026-12-10",
+      "video": "joVarl_aRiI"
+    },
+    {
+      "titre": "Explorateur Windows trop lent ? J'ai testé 3 alternatives gratuites (et open source)",
+      "date": "2026-12-09",
+      "video": "5eMSvjkaQJw"
+    },
+    {
+      "titre": "Wireshark 5.0 : enfin le programme derrière chaque paquet",
+      "date": "2026-12-08",
+      "video": "9PfVS_FwjvU"
+    },
+    {
+      "titre": "Active Directory : intégrer un PC Windows 11 sans compte de jonction avec djoin",
+      "date": "2026-12-07",
+      "video": "gpeDsxMkkO8"
+    },
+    {
+      "titre": "PhoneBox : un tableau de bord gratuit pour ton PC avec une vieille tablette",
+      "date": "2026-12-06",
+      "video": "lFk6sOBm4Ps"
+    },
     {
       "titre": "Sniffnet : voir tout ce que ton PC envoie sur Internet",
       "date": "2026-12-05",
@@ -111,43 +146,107 @@
       "titre": "Proxy Windows : ce paramètre activé par défaut peut détourner ton trafic",
       "date": "2026-11-27",
       "video": "BOX8fircJ4w"
-    },
-    {
-      "titre": "AdGuard Home 1.0 : voici la nouvelle interface",
-      "date": "2026-11-26",
-      "video": "NLotlkLZJBY"
-    },
-    {
-      "titre": "Black Friday : une promo trop belle pour être vraie",
-      "date": "2026-11-25",
-      "video": "OMz_oce2HYU"
-    },
-    {
-      "titre": "ElixirOffice : c'est la fin pour Microsoft Office",
-      "date": "2026-11-24",
-      "video": "eR1VhP12A-g"
-    },
-    {
-      "titre": "J'ai testé les alternatives à CCleaner (Kudu, FluentCleaner, PrivaZer…)",
-      "date": "2026-11-23",
-      "video": "daBweLKmufs"
-    },
-    {
-      "titre": "Nextcloud Office Desktop : la nouvelle suite européenne open source",
-      "date": "2026-11-22",
-      "video": "pP1P0pDLCDs"
-    },
-    {
-      "titre": "Flipper One : le nouveau Flipper est sur Kickstarter, et ce n'est pas un Flipper Zero 2",
-      "date": "2026-11-21",
-      "video": "iOzZOmGVjow"
-    },
-    {
-      "titre": "Synology : 2 failles critiques corrigées le 20 novembre 2026 !",
-      "date": "2026-11-20",
-      "video": "pbQIY91Hgf4"
     }
   ],
-  "derniere_activite": "2026-12-05",
-  "frequence_jours": 0
+  "derniere_activite": "2026-12-12",
+  "frequence_jours": 1,
+  "passages": [
+    {
+      "t": "IIS : une 2e faille zero-day après NemesIIS, il faut repatcher",
+      "d": "2026-12-12",
+      "n": [
+        "Patch Tuesday",
+        "Windows Server"
+      ]
+    },
+    {
+      "t": "NemesIIS : la faille IIS déjà exploitée, patche ton serveur",
+      "d": "2026-12-11",
+      "n": [
+        "Windows Server"
+      ]
+    },
+    {
+      "t": "Active Directory : MFA sur Windows et sessions en temps réel avec UserLock",
+      "d": "2026-12-10",
+      "n": [
+        "Active Directory",
+        "Conclusion Pen"
+      ]
+    },
+    {
+      "t": "Explorateur Windows trop lent ? J'ai testé 3 alternatives gratuites (et open source)",
+      "d": "2026-12-09",
+      "n": [
+        "Explorateur Windows",
+        "Florian Burnel"
+      ]
+    },
+    {
+      "t": "Wireshark 5.0 : enfin le programme derrière chaque paquet",
+      "d": "2026-12-08",
+      "n": [
+        "Proc Name"
+      ]
+    },
+    {
+      "t": "Active Directory : intégrer un PC Windows 11 sans compte de jonction avec djoin",
+      "d": "2026-12-07",
+      "n": [
+        "Specops Software",
+        "Specops Password Auditor",
+        "Déployer Windows",
+        "Active Directory"
+      ]
+    },
+    {
+      "t": "PhoneBox : un tableau de bord gratuit pour ton PC avec une vieille tablette",
+      "d": "2026-12-06",
+      "n": [
+        "Stream Deck"
+      ]
+    },
+    {
+      "t": "Par quoi remplacer CCleaner ? Kudu, BleachBit, PrivaZer…",
+      "d": "2026-12-04",
+      "n": [
+        "Glary Utilities"
+      ]
+    },
+    {
+      "t": "J'ai transformé une vieille tablette Android en tableau de bord (open source)",
+      "d": "2026-12-03",
+      "n": [
+        "Stream Deck",
+        "Jumelage Wi-Fi",
+        "Conclusion Pense",
+        "Florian Burnel"
+      ]
+    },
+    {
+      "t": "ElixirOffice : la suite bureautique libre qui copie Microsoft Office",
+      "d": "2026-12-02",
+      "n": [
+        "Microsoft Office",
+        "Gaël Duval",
+        "Mandrake Linux"
+      ]
+    },
+    {
+      "t": "AppControl 2.0 : l'outil idéal pour oublier le Gestionnaire des tâches Windows",
+      "d": "2026-12-01",
+      "n": [
+        "Conclusion Pense",
+        "Florian Burnel"
+      ]
+    },
+    {
+      "t": "Proxy Windows : ce paramètre activé par défaut peut détourner ton trafic",
+      "d": "2026-11-27",
+      "n": [
+        "Web Proxy Auto-Discovery",
+        "Désactivé Sur"
+      ]
+    }
+  ]
 }

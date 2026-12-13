@@ -26,7 +26,7 @@
     "gastronomie",
     "cuisine"
   ],
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-13",
   "avis_publics": {
     "source": "apple",
     "boutique": "fr",
@@ -54,6 +54,17 @@
     ]
   },
   "episodes_recents": [
+    {
+      "titre": "[Replay] - Un Noël végétarien avec Jérémy et Michelle de Vivide/Pristine",
+      "date": "2026-12-09",
+      "noms": [
+        "Noël des Chef",
+        "Jérémy Grosdidier",
+        "Michelle Primc"
+      ],
+      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/6a6bcd9a-5624-474c-9215-d172f01b3c3d.mp3?_=1796222085",
+      "duree": 771
+    },
     {
       "titre": "Toast - Produit contre profit : quel est le juste prix de nos assiettes ?",
       "date": "2026-12-02",
@@ -108,19 +119,440 @@
       ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/fd211de7-9ced-482a-a8e8-5e76520d2d60.mp3?_=1791360352",
       "duree": 3263
+    }
+  ],
+  "derniere_activite": "2026-12-09",
+  "frequence_jours": 7,
+  "passages": [
+    {
+      "t": "[Replay] - Un Noël végétarien avec Jérémy et Michelle de Vivide/Pristine",
+      "d": "2026-12-09",
+      "n": [
+        "Michelle de Vivide",
+        "Noël des Chef",
+        "Jérémy Grosdidier",
+        "Michelle Primc"
+      ]
     },
     {
-      "titre": "#122 : À la cantine et dans le caddie, comment installer de nouvelles habitudes alimentaires ?",
-      "date": "2026-10-07",
-      "noms": [
+      "t": "Toast - Produit contre profit : quel est le juste prix de nos assiettes ?",
+      "d": "2026-12-02",
+      "n": [
+        "Patrice Franc",
+        "François-Xavier Delemotte",
+        "Laurène Petit",
+        "Communauté Ecotable"
+      ]
+    },
+    {
+      "t": "Toast - Faire de l'insertion un atout pour votre restaurant !",
+      "d": "2026-11-25",
+      "n": [
+        "Valentine Cusin",
+        "Maison Lecocq",
+        "Florent Goullard",
+        "Aline Archelin",
+        "Communauté Ecotable"
+      ]
+    },
+    {
+      "t": "Toast - Tout est bon dans le terroir ?",
+      "d": "2026-11-11",
+      "n": [
+        "Festival des Terroirs",
+        "Marion Gaignard",
+        "Métropole de Lyon",
+        "Fondatrice du Tour",
+        "Groupement Régional Alimentaire de Proximité"
+      ]
+    },
+    {
+      "t": "#123 : Désirable, accessible, joyeux : ce qui transforme déjà les assiettes",
+      "d": "2026-10-21",
+      "n": [
+        "Mehdi Favri",
+        "Nadia Sammut",
+        "Auberge la Fenière",
+        "Marion Salomé",
+        "Living Lab Alimentation"
+      ]
+    },
+    {
+      "t": "#122 : À la cantine et dans le caddie, comment installer de nouvelles habitudes alimentaires ?",
+      "d": "2026-10-07",
+      "n": [
         "Fanny Giansetto",
         "Agathe Grossmith",
         "Sarah Pecas"
-      ],
-      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/0d7e8481-2d63-495f-9e36-626cbc1fbdf5.mp3?_=1790858358",
-      "duree": 2860
+      ]
+    },
+    {
+      "t": "Toast - Violences en cuisine, faire tomber l'impunité",
+      "d": "2026-09-30",
+      "n": [
+        "Jean Imbert",
+        "Marline Garcia",
+        "Laurène Petit",
+        "Communauté Écotable"
+      ]
+    },
+    {
+      "t": "#121 - Faut-il imposer une agriculture 100% biologique ? (Procès fictif Palmarès 2026)",
+      "d": "2026-09-09",
+      "n": [
+        "Kathleen Taieb",
+        "Sofia Bougrine",
+        "Vincent Edin",
+        "Henri Godron",
+        "Président de Biocoop"
+      ]
+    },
+    {
+      "t": "[Replay de l'été #3] - Les biais cognitifs nous empêchent-ils d'agir pour l'environnement ?",
+      "d": "2026-08-26",
+      "n": [
+        "Fanny Giansetto",
+        "Aurore Grandin",
+        "Paris Sciences"
+      ]
+    },
+    {
+      "t": "[Replay de l'été #2] - La face cachée de l'élevage, avec Ulysse Thevenon",
+      "d": "2026-08-19",
+      "n": [
+        "Ulysse Thevenon"
+      ]
+    },
+    {
+      "t": "[Replay de l'été #1] - Avion, train, voiture : quel est le véritable impact des transports ?",
+      "d": "2026-08-12",
+      "n": [
+        "Fanny Giansetto",
+        "Alexis Chailloux",
+        "Réseau Action Climat",
+        "Lucie Azéma",
+        "Greenpeace France"
+      ]
+    },
+    {
+      "t": "#120 - L'huile d'olive: de la terre à l'assiette, avec Revoliva",
+      "d": "2026-08-05",
+      "n": [
+        "En France",
+        "Fémi Faure",
+        "Daniel Bodenheimer-Morales"
+      ]
+    },
+    {
+      "t": "[Chaud devant #2 Extrait] - La permaculture sous 50°C",
+      "d": "2026-07-31",
+      "n": [
+        "Chaud Devant",
+        "Basile Decrock",
+        "Jardins de Basile"
+      ]
+    },
+    {
+      "t": "[Chaud devant #2 Extrait] - La boulangerie solaire du futur existe déjà",
+      "d": "2026-07-30",
+      "n": [
+        "Chaud Devant",
+        "Arnaud Creto"
+      ]
+    },
+    {
+      "t": "Chaud Devant #2 - Manger à Lille sous 50°C",
+      "d": "2026-07-29",
+      "n": [
+        "Chaud Devant",
+        "Communauté Écotable",
+        "Arnaud Creto",
+        "Véronique Juste de La Ferme",
+        "Basile Decrock des Jardins de Basile"
+      ]
+    },
+    {
+      "t": "[Extrait #119 - 1] - Le mythe du chasseur-cueilleur : entre réalité et imaginaire",
+      "d": "2026-07-16",
+      "n": [
+        "Roland Nespoulet",
+        "Camille Daujeard"
+      ]
+    },
+    {
+      "t": "#119 - Préhistoire: qu'est ce que notre alimentation disait de nous ?",
+      "d": "2026-07-15",
+      "n": [
+        "Fanny Giansetto",
+        "Camille Daujeard",
+        "Roland Nespoulet"
+      ]
+    },
+    {
+      "t": "[Extrait #118 - 3] - La solution pour mieux gérer ses stocks et ses marges",
+      "d": "2026-07-07",
+      "n": [
+        "Arthur Doerflinger"
+      ]
+    },
+    {
+      "t": "[Extrait #118 - 2] - Comment allier engagement écologique et engagement social ?",
+      "d": "2026-07-06",
+      "n": [
+        "Florent Malbranche"
+      ]
+    },
+    {
+      "t": "[Extrait #118 - 1] - Santé mentale des restaurateurs : être engagé sans s’épuiser",
+      "d": "2026-07-03",
+      "n": [
+        "Alissa Péchillon"
+      ]
+    },
+    {
+      "t": "[Replay] - Quel est le véritable impact des pesticides sur nos vies ? Avec Marine Jobert",
+      "d": "2026-07-02",
+      "n": [
+        "Marine Jobert",
+        "Fanny Giansetto"
+      ]
+    },
+    {
+      "t": "#118 - Être un restaurateur engagé, est-ce se mettre une épine dans le pied ?",
+      "d": "2026-07-01",
+      "n": [
+        "Palmarès Écotable",
+        "Fanny Giansetto",
+        "Alissa Péchillon",
+        "Arthur Doerflinger",
+        "Florent Malbranche"
+      ]
+    },
+    {
+      "t": "[Extrait #117 - 3] - Street-food italienne, oui, mais de qualité !",
+      "d": "2026-06-27",
+      "n": [
+        "Pizza Viva Adriano Farano"
+      ]
+    },
+    {
+      "t": "[Extrait #117 - 2] - Burger bio vs burger low-cost: comment tenir face aux géants du fast-food ?",
+      "d": "2026-06-26",
+      "n": [
+        "Louis Frack",
+        "Bio Burger"
+      ]
+    },
+    {
+      "t": "[Extrait #117 - 1] - Explosion du snacking et crise du pouvoir d'achat",
+      "d": "2026-06-25",
+      "n": [
+        "Clémentine Charbonnier",
+        "Gira Conseil"
+      ]
+    },
+    {
+      "t": "#117: La street-food prend-elle toute la part du gâteau ?",
+      "d": "2026-06-24",
+      "n": [
+        "Palmarès Écotable",
+        "Laurène Petit",
+        "Clémentine Charbonnier",
+        "Gira Conseil",
+        "Louis Frack"
+      ]
+    },
+    {
+      "t": "[Extrait Sur le Zinc #6] - Une brève sociologie de la bouteille",
+      "d": "2026-06-20",
+      "n": [
+        "Patrice Duchemin",
+        "Chef Damien de Necense"
+      ]
+    },
+    {
+      "t": "[Sur le Zinc #6] - Dis moi ce que tu bois, je te dirai qui tu es, avec Patrice Duchemin sociologue de la conso",
+      "d": "2026-06-17",
+      "n": [
+        "Patrice Duchemin",
+        "Chef Damien"
+      ]
+    },
+    {
+      "t": "Session bouillon: quelle est la formation en restauration de vos rêves ?",
+      "d": "2026-06-13",
+      "n": [
+        "Etienne Tiberghien",
+        "Axelle Poittevin",
+        "Louise Perrone",
+        "Edgar Baudin",
+        "Juliette Laguionie"
+      ]
+    },
+    {
+      "t": "Toast - Profession couteau-suisse : faut-il une formation obligatoire pour ouvrir un restaurant ?",
+      "d": "2026-06-10",
+      "n": [
+        "Louise Perrone",
+        "Edgar Baudin",
+        "Juliette Laguionie",
+        "Laurène Petit",
+        "Communauté Ecotable"
+      ]
+    },
+    {
+      "t": "[Extrait Sur le Zinc #5] - Quel avenir pour les sodas artisanaux ? avec Remy Maurin de Mashy",
+      "d": "2026-05-30",
+      "n": [
+        "Remy Maurin de Mashy",
+        "Remy Maurin"
+      ]
+    },
+    {
+      "t": "[Sur le Zinc #5] - L'art des craft beer et craft sodas, avec Remy Maurin de Mashy",
+      "d": "2026-05-27",
+      "n": [
+        "Remy Maurin de Mashy",
+        "Chef Damien",
+        "Remy Maurin"
+      ]
+    },
+    {
+      "t": "Toast : Peut-on encore manger des bananes ?",
+      "d": "2026-05-20",
+      "n": [
+        "Communauté Écotable",
+        "Climat Libé Tour Marseille",
+        "Hugues M’benda",
+        "Big Bloom",
+        "Rym Trabelsi"
+      ]
+    },
+    {
+      "t": "[Replay] - \"Violences dans les champs\", l'omerta au coeur de l’agro-industrie, avec Nicolas Legendre",
+      "d": "2026-05-13",
+      "n": [
+        "Nicolas Legendre",
+        "Prix Albert Londres",
+        "France Télévisions",
+        "Fanny Giansetto",
+        "Floris Schruijer"
+      ]
+    },
+    {
+      "t": "Session Bouillon : en finir avec les violences en cuisine",
+      "d": "2026-05-06",
+      "n": [
+        "Session Bouillon",
+        "Communauté Ecotable",
+        "Philippe Bézard",
+        "Stéphane Cassaing"
+      ]
+    },
+    {
+      "t": "[Extrait We are the champions #6] - Déjà bio et végétarien en 2009 ! avec Le Balagan",
+      "d": "2026-05-02",
+      "n": [
+        "Yannick Ganem"
+      ]
+    },
+    {
+      "t": "We are the champions #6 - Le Balagan (Marseille), Prix du restaurant bio",
+      "d": "2026-04-29",
+      "n": [
+        "Yannick Ganem"
+      ]
+    },
+    {
+      "t": "[Extrait #116] - Prendre soin du sol et du vivant pour produire du goût, avec Frédéric Revol",
+      "d": "2026-04-25",
+      "n": [
+        "Frédéric Revol",
+        "Domaine des Hautes"
+      ]
+    },
+    {
+      "t": "#116 - Produire le premier whisky bio français de façon 100% autonome - Avec Frédéric Revol",
+      "d": "2026-04-22",
+      "n": [
+        "Frédéric Revol",
+        "Domaine des Hautes"
+      ]
+    },
+    {
+      "t": "[Extrait Sur le Zinc #4] - Zéro plastique, sodas artisanaux, vins bio... Les good news de l'hôtellerie",
+      "d": "2026-04-18",
+      "n": [
+        "Vincent Digne"
+      ]
+    },
+    {
+      "t": "[Sur le Zinc #4] - Faire avancer le monde de l'hôtellerie, avec Vincent Digne du groupe Accor",
+      "d": "2026-04-15",
+      "n": [
+        "Vincent Digne",
+        "Chef Damien"
+      ]
+    },
+    {
+      "t": "Toast: Addictions en restauration, la goutte de trop ?",
+      "d": "2026-04-08",
+      "n": [
+        "Brasserie Zoumaï",
+        "Laura Vidal",
+        "Small Group",
+        "Pétrin Couchette",
+        "Clara Tronçon"
+      ]
+    },
+    {
+      "t": "[Extrait We are the champions #5] - Comment réduire son empreinte en restauration d'entreprise, avec Cyrille R",
+      "d": "2026-04-04",
+      "n": [
+        "Cyrille Rougé"
+      ]
+    },
+    {
+      "t": "We are the champions #5 - Cyrille Rougé (Elior), Prix du groupe engagé",
+      "d": "2026-04-01",
+      "n": [
+        "Cyrille Rougé",
+        "Agence Bio"
+      ]
+    },
+    {
+      "t": "Toast: Communication en restauration, l'engagement fait-il encore recette ?",
+      "d": "2026-03-25",
+      "n": [
+        "Communauté Ecotable",
+        "Brasserie Zoumaï",
+        "Céline Chung",
+        "Fondatrice de Bao Family",
+        "Studio Imagina"
+      ]
+    },
+    {
+      "t": "[Extrait Sur le Zinc #3] - Le monde des boissons en 2040, selon Nadia Sammut",
+      "d": "2026-03-21",
+      "n": [
+        "Nadia Sammut",
+        "Chef Damien"
+      ]
+    },
+    {
+      "t": "[Sur le Zinc #3] - Remettre du sens dans nos boissons, avec Nadia Sammut, cheffe nourricière étoilée",
+      "d": "2026-03-18",
+      "n": [
+        "Nadia Sammut",
+        "Chef Damien"
+      ]
+    },
+    {
+      "t": "[Extrait #115] - Comment fabriquer un couteau éthique, avec le coutelier Sylvain Maenhout",
+      "d": "2026-03-14",
+      "n": [
+        "Sylvain Maenhout"
+      ]
     }
-  ],
-  "derniere_activite": "2026-12-02",
-  "frequence_jours": 7
+  ]
 }

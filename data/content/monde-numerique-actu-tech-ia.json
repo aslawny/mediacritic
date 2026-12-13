@@ -26,7 +26,7 @@
     "numerique"
   ],
   "addedAt": "2026-07-12",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-13",
   "avis_publics": {
     "source": "apple",
     "boutique": "fr",
@@ -55,66 +55,361 @@
   },
   "episodes_recents": [
     {
-      "titre": "J’ai adopté dots, l’agent IA d’OpenAI qui arrive en France 📆 L'HEBDO",
-      "date": "2026-12-05",
+      "titre": "Meta, Google, OpenAI : la bataille des agents IA s’accélère 📆 L'HEBDO",
+      "date": "2026-12-12",
       "noms": [
+        "Muse Charm",
         "Découvrez Frogans",
-        "Jensen Huang"
+        "Muse de Meta",
+        "Claude Duet"
       ],
-      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/6e4a88d9-1127-4a98-8c92-ba50b272537e.mp3?_=1796414671",
-      "duree": 3343
+      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/626965f7-7e79-4e62-8ff6-3ce26b4631c1.mp3?_=1797014173",
+      "duree": 3234
     },
     {
-      "titre": "Amazon veut s’imposer comme un géant de l’intelligence artificielle 🇫🇷🇨🇦 Debrief Transat",
-      "date": "2026-12-04",
+      "titre": "ChatGPT consomme-t-il vraiment autant d’eau qu’on le dit ? 🇫🇷🇨🇦 Debrief Transat",
+      "date": "2026-12-11",
       "noms": [
+        "Bruno Guglielminetti",
+        "Google Workspace"
+      ],
+      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/d6e2773d-716b-4e07-931a-da3b8e37fd87.mp3?_=1796929562",
+      "duree": 2696
+    },
+    {
+      "titre": "iPhone pliant : pourquoi je ne suis pas totalement convaincu 🔎 Zoom Tech",
+      "date": "2026-12-10",
+      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/586f905a-6edf-45ff-9a14-f669baf782f3.mp3?_=1796842848",
+      "duree": 800
+    },
+    {
+      "titre": "IA vocale : vers des conversations aussi naturelles qu’avec un humain 🎤 Constance Grisoni (Gradium)",
+      "date": "2026-12-09",
+      "noms": [
+        "Constance Grisoni"
+      ],
+      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/32100e41-8689-4c8a-8463-95f6c0e94cda.mp3?_=1796729078",
+      "duree": 871
+    },
+    {
+      "titre": "Avec Ergo, Amazon entre dans la bataille de l’IA ouverte 🎤 Jeff Boudier (Hugging Face)",
+      "date": "2026-12-08",
+      "noms": [
+        "Jeff Boudier",
+        "Hugging Face"
+      ],
+      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/e7636d3f-8b73-4be2-832a-145a040a45b2.mp3?_=1796645574",
+      "duree": 470
+    }
+  ],
+  "derniere_activite": "2026-12-12",
+  "frequence_jours": 1,
+  "passages": [
+    {
+      "t": "Meta, Google, OpenAI : la bataille des agents IA s’accélère 📆 L'HEBDO",
+      "d": "2026-12-12",
+      "n": [
+        "Muse Charm",
+        "Découvrez Frogans",
+        "Muse de Meta",
+        "Claude Duet"
+      ]
+    },
+    {
+      "t": "ChatGPT consomme-t-il vraiment autant d’eau qu’on le dit ? 🇫🇷🇨🇦 Debrief Transat",
+      "d": "2026-12-11",
+      "n": [
+        "Debrief Transat",
+        "Bruno Guglielminetti",
+        "Google Workspace"
+      ]
+    },
+    {
+      "t": "iPhone pliant : pourquoi je ne suis pas totalement convaincu 🔎 Zoom Tech",
+      "d": "2026-12-10",
+      "n": [
+        "Zoom Tech"
+      ]
+    },
+    {
+      "t": "IA vocale : vers des conversations aussi naturelles qu’avec un humain 🎤 Constance Grisoni (Gradium)",
+      "d": "2026-12-09",
+      "n": [
+        "Constance Grisoni"
+      ]
+    },
+    {
+      "t": "Avec Ergo, Amazon entre dans la bataille de l’IA ouverte 🎤 Jeff Boudier (Hugging Face)",
+      "d": "2026-12-08",
+      "n": [
+        "Jeff Boudier",
+        "Hugging Face"
+      ]
+    },
+    {
+      "t": "IA en entreprise : comment éviter l’explosion des coûts ? 🎤 Sasha Rubel (AWS)",
+      "d": "2026-12-07",
+      "n": [
+        "Sasha Rubel",
+        "Sacha Rubel"
+      ]
+    },
+    {
+      "t": "J’ai adopté dots, l’agent IA d’OpenAI qui arrive en France 📆 L'HEBDO",
+      "d": "2026-12-05",
+      "n": [
+        "Découvrez Frogans",
+        "Jensen Huang"
+      ]
+    },
+    {
+      "t": "Amazon veut s’imposer comme un géant de l’intelligence artificielle 🇫🇷🇨🇦 Debrief Transat",
+      "d": "2026-12-04",
+      "n": [
+        "Debrief Transat",
         "Bruno Guglielminetti",
         "Jérôme Colombain",
         "Quick Docs",
-        "Quick Sheets",
-        "Quick Slides",
-        "Monde Numérique Monde",
-        "Hugging Face",
-        "Martin Bazinet"
-      ],
-      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/c4d6c92c-a8b2-4688-acc7-19e9fc239e84.mp3?_=1796345443",
-      "duree": 3564
+        "Quick Sheets"
+      ]
     },
     {
-      "titre": "Industrie : l’IA permet d'anticiper les ruptures de chaines d'approvisionnement 🎤 Patrice Duboé (Capgemini)",
-      "date": "2026-12-03",
-      "noms": [
+      "t": "Industrie : l’IA permet d'anticiper les ruptures de chaines d'approvisionnement 🎤 Patrice Duboé (Capgemini)",
+      "d": "2026-12-03",
+      "n": [
         "Patrice Duboé",
         "Innovation Europe du Sud",
         "Directeur Innovation Europe du Sud"
-      ],
-      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/9370924a-73e0-434d-8df4-7404dc0a349c.mp3?_=1796040475",
-      "duree": 929
+      ]
     },
     {
-      "titre": "L’IA physique va rendre les robots enfin autonomes 🎤 Julien Villeret (EDF)",
-      "date": "2026-12-02",
-      "noms": [
+      "t": "L’IA physique va rendre les robots enfin autonomes 🎤 Julien Villeret (EDF)",
+      "d": "2026-12-02",
+      "n": [
         "Julien Villeret"
-      ],
-      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/21e63d50-c066-4fa8-a42b-34a72e716853.mp3?_=1796037848",
-      "duree": 856
+      ]
     },
     {
-      "titre": "Amazon lance une suite bureautique et des agents IA sous contrôle🔎 Zoom Tech",
-      "date": "2026-12-01",
-      "noms": [
+      "t": "Amazon lance une suite bureautique et des agents IA sous contrôle🔎 Zoom Tech",
+      "d": "2026-12-01",
+      "n": [
+        "Zoom Tech",
         "Amazon Web Services",
         "Quick Docs",
         "Quick Sheets",
-        "Quick Slides",
-        "Google Workspace",
-        "Sam Altman"
-      ],
-      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/7957560c-d4a5-4b29-9ce5-e8495ca060ae.mp3?_=1796118278",
-      "duree": 694
+        "Quick Slides"
+      ]
+    },
+    {
+      "t": "ChatGPT, quatre ans qui ont changé le monde ☕️ Grand Debrief",
+      "d": "2026-11-30",
+      "n": [
+        "Grand Debrief",
+        "Free Pro",
+        "François Sorel",
+        "Bruno Guglielminetti",
+        "Monde Numérique"
+      ]
+    },
+    {
+      "t": "ChatGPT a 4 ans : jusqu'où ira l'intelligence artificielle ? 📆 L'HEBDO",
+      "d": "2026-11-28",
+      "n": [
+        "Découvrez Frogans",
+        "Scott Aaronson",
+        "Craig Federighi"
+      ]
+    },
+    {
+      "t": "Nvidia : les dessous du retour de Jensen Huang 🇫🇷🇨🇦 Debrief Transat",
+      "d": "2026-11-27",
+      "n": [
+        "Jensen Huang",
+        "Debrief Transat",
+        "Bruno Guglielminetti",
+        "Jensen Huang Onze",
+        "Donald Trump"
+      ]
+    },
+    {
+      "t": "La super-intelligence est-elle déjà parmi nous ? 🔎 Zoom Tech",
+      "d": "2026-11-26",
+      "n": [
+        "Zoom Tech",
+        "Elon Musk",
+        "Levent Alpöge",
+        "Alexandr Wang"
+      ]
+    },
+    {
+      "t": "Comment OVHcloud veut s'imposer en IA avec Olala 🎤 Olivier Debeugny (OVHai LLM)",
+      "d": "2026-11-25",
+      "n": [
+        "Olivier Debeugny",
+        "Olala Mini"
+      ]
+    },
+    {
+      "t": "Shenzhen, la Silicon Valley chinoise qui veut tout miser sur l’IA 🎤 Shanhui Zhang (CGTN)",
+      "d": "2026-11-24",
+      "n": [
+        "Silicon Valley",
+        "Shanhui Zhang"
+      ]
+    },
+    {
+      "t": "OVHcloud prend le virage de l’intelligence artificielle 📆 L'HEBDO",
+      "d": "2026-11-21",
+      "n": [
+        "Wall Street",
+        "Jensen Huang",
+        "Vice City",
+        "Découvrez Frogans"
+      ]
+    },
+    {
+      "t": "Nvidia vacille, Anthropic entre en Bourse et OVHcloud contre-attaque 🇫🇷🇨🇦 Debrief Transat",
+      "d": "2026-11-20",
+      "n": [
+        "Debrief Transat",
+        "Jensen Huang",
+        "Bruno Guglielminetti"
+      ]
+    },
+    {
+      "t": "Êtes-vous prêt pour la révolution des agents IA ? 🔎 Zoom Tech",
+      "d": "2026-11-19",
+      "n": [
+        "Zoom Tech"
+      ]
+    },
+    {
+      "t": "L’IA peut-elle devenir votre meilleur conseiller financier ? 🎤 Thomas Alombert (Orso Media)",
+      "d": "2026-11-18",
+      "n": [
+        "Thomas Alombert",
+        "Orso Media"
+      ]
+    },
+    {
+      "t": "L'IA nous rend-elle dépendants et moins intelligents ? 🎤 Serena Villata (CNRS)",
+      "d": "2026-11-17",
+      "n": [
+        "Serena Villata"
+      ]
+    },
+    {
+      "t": "Nvidia : la chute de Jensen Huang secoue toute la tech 📆 L'HEBDO",
+      "d": "2026-11-14",
+      "n": [
+        "Jensen Huang",
+        "Découvrez Frogans",
+        "Exchange Online",
+        "Forum de Paris"
+      ]
+    },
+    {
+      "t": "Séisme chez Nvidia : la chute de Jensen Huang annonce-t-elle l'éclatement de la bulle IA ? 🇫🇷🇨🇦 Debrief Transa",
+      "d": "2026-11-13",
+      "n": [
+        "Jensen Huang",
+        "Debrief Transa",
+        "Bruno Guglielminetti"
+      ]
+    },
+    {
+      "t": "Il a créé un réseau social sans savoir coder 🎤 Grégory Delaroche-Vernet (Moudie)",
+      "d": "2026-11-11",
+      "n": [
+        "Grégory Delaroche-Vernet"
+      ]
+    },
+    {
+      "t": "Les politiques sont-ils perdus face à l'IA ? 🎤 Laurent Alexandre (médecin et essayiste)",
+      "d": "2026-11-10",
+      "n": [
+        "Laurent Alexandre"
+      ]
+    },
+    {
+      "t": "Le « Bluenami » va-t-il freiner l'intelligence artificielle ? 📆 L'HEBDO",
+      "d": "2026-11-07",
+      "n": [
+        "Laurent Alexandre",
+        "Découvrez Frogans",
+        "Elon Musk",
+        "Meta France",
+        "Google France"
+      ]
+    },
+    {
+      "t": "Midterms américaines : la vague démocrate menace-t-elle le boom de l’IA ? 👥 Debrief Transat",
+      "d": "2026-11-06",
+      "n": [
+        "Debrief Transat",
+        "Bruno Guglielminetti",
+        "Aux États-Unis",
+        "Au Texas",
+        "Après Microsoft"
+      ]
+    },
+    {
+      "t": "Peut-on refuser d'utiliser l’intelligence artificielle ? 🔎 Zoom Tech",
+      "d": "2026-11-05",
+      "n": [
+        "Zoom Tech",
+        "Aux États-Unis",
+        "David Durman",
+        "Caroline du Nord",
+        "Erin Maus"
+      ]
+    },
+    {
+      "t": "Qapten : un agent IA français pour déléguer son travail au quotidien 🎤 Michel Lévy-Provençal (Brightness)",
+      "d": "2026-11-04",
+      "n": [
+        "Michel Lévy-Provençal",
+        "Fondateur de Brightness"
+      ]
+    },
+    {
+      "t": "15 agents IA travaillent pour lui, même quand il dort 🎤 Carlos Diaz (Silicon Carne)",
+      "d": "2026-11-03",
+      "n": [
+        "Carlos Diaz",
+        "Silicon Carne",
+        "Silicon Valley"
+      ]
+    },
+    {
+      "t": "Taxer les gigaoctets : cette idée dingue sortie de nulle part ! ☕️ Grand Débrief",
+      "d": "2026-11-02",
+      "n": [
+        "Grand Débrief",
+        "Free Pro",
+        "François Sorel",
+        "Bruno Guglielminetti",
+        "Taxer Internet"
+      ]
+    },
+    {
+      "t": "Travail, argent, loisirs... Tout savoir sur les agents IA 📆 L'HEBDO",
+      "d": "2026-10-31",
+      "n": [
+        "Découvrez Frogans",
+        "Steve Jobs"
+      ]
+    },
+    {
+      "t": "Apple ose enfin le Mac tactile : révolution ou coup marketing ? 👥 Debrief Transat",
+      "d": "2026-10-30",
+      "n": [
+        "Debrief Transat",
+        "Bruno Guglielminetti",
+        "Mac Studio",
+        "Echo Time",
+        "Alexa Photo Frame"
+      ]
     }
-  ],
-  "derniere_activite": "2026-12-05",
-  "frequence_jours": 1
+  ]
 }

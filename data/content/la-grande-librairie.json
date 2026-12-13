@@ -24,7 +24,7 @@
     "culture",
     "société"
   ],
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-13",
   "avis_publics": {
     "source": "apple",
     "boutique": "fr",
@@ -52,6 +52,26 @@
     ]
   },
   "episodes_recents": [
+    {
+      "titre": "Les docs de La Grande Librairie - Stendhal",
+      "date": "2026-12-11",
+      "noms": [
+        "Grande Librairie",
+        "Retrouvez La Grande Librairie"
+      ],
+      "audio": "https://api.octopus.saooti.com/podcast/download/3220076.mp3?origin=rss",
+      "duree": 5417
+    },
+    {
+      "titre": "Nina Bouraoui, droit dans les yeux",
+      "date": "2026-12-07",
+      "noms": [
+        "Nina Bouraoui",
+        "Retrouvez La Grande Librairie"
+      ],
+      "audio": "https://api.octopus.saooti.com/podcast/download/3219876.mp3?origin=rss",
+      "duree": 119
+    },
     {
       "titre": "Instincts",
       "date": "2026-12-03",
@@ -91,32 +111,461 @@
       ],
       "audio": "https://api.octopus.saooti.com/podcast/download/3122430.mp3?origin=rss",
       "duree": 5493
+    }
+  ],
+  "derniere_activite": "2026-12-11",
+  "frequence_jours": 3,
+  "passages": [
+    {
+      "t": "Les docs de La Grande Librairie - Stendhal",
+      "d": "2026-12-11",
+      "n": [
+        "Grande Librairie"
+      ]
     },
     {
-      "titre": "Camille Pascal, droit dans les yeux",
-      "date": "2026-11-23",
-      "noms": [
-        "Camille Pascal",
-        "Retrouvez La Grande Librairie"
-      ],
-      "audio": "https://api.octopus.saooti.com/podcast/download/3121443.mp3?origin=rss",
-      "duree": 133
+      "t": "Nina Bouraoui, droit dans les yeux",
+      "d": "2026-12-07",
+      "n": [
+        "Nina Bouraoui"
+      ]
     },
     {
-      "titre": "Autour du pouvoir",
-      "date": "2026-11-19",
-      "noms": [
+      "t": "Instincts",
+      "d": "2026-12-03",
+      "n": [
+        "Maxime Chattam",
+        "David Djaïz",
+        "Nina Bouraoui",
+        "Fabienne Delfour",
+        "Claudie Gallay"
+      ]
+    },
+    {
+      "t": "Baptiste Beaulieu, droit dans les yeux",
+      "d": "2026-11-30",
+      "n": [
+        "Baptiste Beaulieu"
+      ]
+    },
+    {
+      "t": "Souffrance et soin",
+      "d": "2026-11-26",
+      "n": [
+        "Augustin Trapenard",
+        "Jérôme Garcin",
+        "Salomé Saqué",
+        "Baptiste Beaulieu",
+        "Fleur Breteau"
+      ]
+    },
+    {
+      "t": "Camille Pascal, droit dans les yeux",
+      "d": "2026-11-23",
+      "n": [
+        "Camille Pascal"
+      ]
+    },
+    {
+      "t": "Autour du pouvoir",
+      "d": "2026-11-19",
+      "n": [
         "Élisabeth Badinter",
         "Céline Malraux",
         "Erik Orsenna",
         "Camille Pascal",
-        "Hemley Boum",
-        "Retrouvez La Grande Librairie"
-      ],
-      "audio": "https://api.octopus.saooti.com/podcast/download/3050019.mp3?origin=rss",
-      "duree": 5472
+        "Hemley Boum"
+      ]
+    },
+    {
+      "t": "Souleymane Bachir Diagne, droit dans les yeux",
+      "d": "2026-11-16",
+      "n": [
+        "Souleymane Bachir Diagne"
+      ]
+    },
+    {
+      "t": "Trouver les mots",
+      "d": "2026-11-12",
+      "n": [
+        "Aliyah Morgenstern",
+        "Hervé Le Tellier",
+        "Barbara Cassin",
+        "Souleymane Bachir Diagne",
+        "Caroline Hinault"
+      ]
+    },
+    {
+      "t": "Des défis pour demain !",
+      "d": "2026-11-05",
+      "n": [
+        "Siri Hustvedt",
+        "Laure Murat",
+        "Marc Levy",
+        "Frédéric Worms",
+        "Lionel Naccache"
+      ]
+    },
+    {
+      "t": "Clémentine Mélois, droit dans les yeux",
+      "d": "2026-11-02",
+      "n": [
+        "Clémentine Mélois"
+      ]
+    },
+    {
+      "t": "Nos inachèvements",
+      "d": "2026-10-29",
+      "n": [
+        "Grande Librairie",
+        "André Comte-Sponville",
+        "Blanche Léridon",
+        "Sophie Marceau",
+        "Clémentine Mélois"
+      ]
+    },
+    {
+      "t": "Les docs de La Grande Librairie - Victor Hugo",
+      "d": "2026-10-22",
+      "n": [
+        "Grande Librairie",
+        "Victor Hugo"
+      ]
+    },
+    {
+      "t": "Boris Bergmann, droit dans les yeux",
+      "d": "2026-10-19",
+      "n": [
+        "Boris Bergmann"
+      ]
+    },
+    {
+      "t": "Héritages",
+      "d": "2026-10-15",
+      "n": [
+        "Leïla Slimani",
+        "Christine Angot",
+        "Vincent Lindon",
+        "Boris Bergmann",
+        "Emma Marsantes"
+      ]
+    },
+    {
+      "t": "Patrick Modiano, droit dans les yeux",
+      "d": "2026-10-12",
+      "n": [
+        "Patrick Modiano"
+      ]
+    },
+    {
+      "t": "Face au fracas du monde",
+      "d": "2026-10-08",
+      "n": [
+        "Giuliano da Empoli",
+        "Delphine Horvilleur",
+        "Olivier Rolin",
+        "Claude Guibal",
+        "Olivier Grondeau"
+      ]
+    },
+    {
+      "t": "Véronique Ovaldé, droit dans les yeux",
+      "d": "2026-10-05",
+      "n": [
+        "Véronique Ovaldé"
+      ]
+    },
+    {
+      "t": "Des vies imparfaites",
+      "d": "2026-10-01",
+      "n": [
+        "Jean-Paul Dubois",
+        "Joyce Carol Oates",
+        "Véronique Ovaldé",
+        "Louise Chennevière",
+        "Rachida Brakni"
+      ]
+    },
+    {
+      "t": "Notre humanité",
+      "d": "2026-09-24",
+      "n": [
+        "Éric-Emmanuel Schmitt",
+        "Abdennour Bidar",
+        "Pierre Assouline",
+        "Sibylle Grimbert",
+        "Sarah Tadlaoui"
+      ]
+    },
+    {
+      "t": "Catherine Meurisse, droit dans les yeux",
+      "d": "2026-09-21",
+      "n": [
+        "Catherine Meurisse"
+      ]
+    },
+    {
+      "t": "Vivants !",
+      "d": "2026-09-17",
+      "n": [
+        "Grande Librairie",
+        "François-Henri Désérable",
+        "Catherine Meurisse",
+        "Sophie Divry",
+        "Mathias Énard"
+      ]
+    },
+    {
+      "t": "Amélie Nothomb, droit dans les yeux",
+      "d": "2026-09-07",
+      "n": [
+        "Amélie Nothomb"
+      ]
+    },
+    {
+      "t": "Rentrée littéraire !",
+      "d": "2026-09-04",
+      "n": [
+        "Amélie Nothomb",
+        "Yannick Haenel",
+        "Anne Godard",
+        "Thélyson Orélien"
+      ]
+    },
+    {
+      "t": "Les livres de l'été",
+      "d": "2026-06-18",
+      "n": [
+        "Franck Thilliez",
+        "Josiane Balasko",
+        "Mathilde Beaussault",
+        "Douglas Kennedy",
+        "Laetitia Colombani"
+      ]
+    },
+    {
+      "t": "Résister avec Edgar Morin",
+      "d": "2026-06-04",
+      "n": [
+        "Edgar Morin",
+        "Grande Librairie"
+      ]
+    },
+    {
+      "t": "Thomas Pesquet, droit dans les yeux",
+      "d": "2026-06-01",
+      "n": [
+        "Thomas Pesquet"
+      ]
+    },
+    {
+      "t": "À l’aventure !",
+      "d": "2026-05-28",
+      "n": [
+        "Jean-Christophe Rufin",
+        "Marion Montaigne",
+        "Thomas Pesquet",
+        "Olivia Ruiz",
+        "Jean-Claude Raspiengeas"
+      ]
+    },
+    {
+      "t": "Émission spéciale Festival de Cannes",
+      "d": "2026-05-21",
+      "n": [
+        "Festival de Cannes",
+        "Grande Librairie",
+        "Laurent Mauvignier",
+        "Léa Mysius",
+        "Hafsia Herzi"
+      ]
+    },
+    {
+      "t": "Katherine Pancol, droit dans les yeux",
+      "d": "2026-05-18",
+      "n": [
+        "Katherine Pancol"
+      ]
+    },
+    {
+      "t": "Dire la violence",
+      "d": "2026-05-14",
+      "n": [
+        "Grande Librairie",
+        "Katherine Pancol",
+        "Michel Bussi",
+        "Marie Dosé",
+        "Olivier Bourdeaut"
+      ]
+    },
+    {
+      "t": "La Grande Librairie Vagabonde : Nos îles",
+      "d": "2026-05-07",
+      "n": [
+        "Grande Librairie Vagabonde",
+        "Grande Librairie",
+        "Isabelle Autissier",
+        "Jérôme Ferrari",
+        "Patrick Chamoiseau"
+      ]
+    },
+    {
+      "t": "Fabrice Luchini, droit dans les yeux",
+      "d": "2026-05-04",
+      "n": [
+        "Fabrice Luchini",
+        "Charles Baudelaire"
+      ]
+    },
+    {
+      "t": "Dans la tête de Fabrice Luchini / Les mots de l'addiction",
+      "d": "2026-04-30",
+      "n": [
+        "Fabrice Luchini",
+        "Raphaël Gaillard",
+        "Camille Charvet",
+        "Terreur Graphique",
+        "Melvin Melissa"
+      ]
+    },
+    {
+      "t": "Homo Numericus",
+      "d": "2026-04-16",
+      "n": [
+        "Homo Numericus",
+        "Bruno Patino",
+        "Mara Goyet",
+        "Raphaël Liogier",
+        "Alexandra Matine"
+      ]
+    },
+    {
+      "t": "Pourquoi a-t-on besoin de rire ?",
+      "d": "2026-04-02",
+      "n": [
+        "David Foenkinos",
+        "Sophie Fontanel",
+        "Frédéric Beigbeder",
+        "Nadia Daam",
+        "Audrey Alwett"
+      ]
+    },
+    {
+      "t": "Michel Houellebecq, droit dans les yeux",
+      "d": "2026-03-30",
+      "n": [
+        "Michel Houellebecq"
+      ]
+    },
+    {
+      "t": "Autour de Michel Houellebecq...",
+      "d": "2026-03-26",
+      "n": [
+        "Autour de Michel Houellebecq",
+        "Frédéric Lo",
+        "Claire-Marie Le Guay",
+        "Erik Orsenna",
+        "André Velter"
+      ]
+    },
+    {
+      "t": "Alain Finkielkraut, droit dans les yeux",
+      "d": "2026-03-23",
+      "n": [
+        "Alain Finkielkraut"
+      ]
+    },
+    {
+      "t": "Langues libres",
+      "d": "2026-03-19",
+      "n": [
+        "Grande Librairie",
+        "Leïla Slimani",
+        "Alain Finkielkraut",
+        "Ahmet Altan",
+        "Josée Kamoun"
+      ]
+    },
+    {
+      "t": "Guillaume Gallienne, droit dans les yeux",
+      "d": "2026-03-16",
+      "n": [
+        "Guillaume Gallienne"
+      ]
+    },
+    {
+      "t": "Manifeste pour la lecture",
+      "d": "2026-03-12",
+      "n": [
+        "Grande Librairie",
+        "Isabelle Carré",
+        "Danièle Sallenave",
+        "Pierre Assouline",
+        "Clémentine Beauvais"
+      ]
+    },
+    {
+      "t": "Agnès Desarthe, droit dans les yeux",
+      "d": "2026-03-09",
+      "n": [
+        "Agnès Desarthe"
+      ]
+    },
+    {
+      "t": "Risquer le dialogue",
+      "d": "2026-03-05",
+      "n": [
+        "Grande Librairie",
+        "Joann Sfar",
+        "Wajdi Mouawad",
+        "Maryse Burgot",
+        "Yasmina Khadra"
+      ]
+    },
+    {
+      "t": "L’enfant qu’on a été…",
+      "d": "2026-02-26",
+      "n": [
+        "Grande Librairie",
+        "Éric-Emmanuel Schmitt",
+        "Pascal Bruckner",
+        "Laurence Nobécourt",
+        "Hugo Lindenberg"
+      ]
+    },
+    {
+      "t": "Gaspard Koenig, droit dans les yeux",
+      "d": "2026-02-23",
+      "n": [
+        "Gaspard Koenig"
+      ]
+    },
+    {
+      "t": "Entendez-vous le vivant ?",
+      "d": "2026-02-19",
+      "n": [
+        "Grande Librairie",
+        "Gaspard Koenig",
+        "Simonetta Greggio",
+        "Bernard Werber",
+        "Jean-Yves Jouannais"
+      ]
+    },
+    {
+      "t": "Gisèle Pelicot, droit dans les yeux",
+      "d": "2026-02-16",
+      "n": [
+        "Gisèle Pelicot"
+      ]
+    },
+    {
+      "t": "Émission spéciale : le livre événement de Gisèle Pelicot",
+      "d": "2026-02-12",
+      "n": [
+        "Gisèle Pelicot",
+        "Judith Perrignon",
+        "Grande Librairie"
+      ]
     }
-  ],
-  "derniere_activite": "2026-12-03",
-  "frequence_jours": 3
+  ]
 }

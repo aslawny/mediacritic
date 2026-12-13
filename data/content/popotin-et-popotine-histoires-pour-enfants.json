@@ -27,7 +27,7 @@
     "famille"
   ],
   "addedAt": "2026-05-16",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-13",
   "avis_publics": {
     "source": "apple",
     "boutique": "fr",
@@ -56,6 +56,12 @@
   },
   "episodes_recents": [
     {
+      "titre": "EP56 ▪️ Les activités extra-scolaires",
+      "date": "2026-12-10",
+      "audio": "https://traffic.360.audion.fm/2b9f1cf3-6502-44bf-b253-2518e23849c6.mp3",
+      "duree": 310
+    },
+    {
       "titre": "EP55 ▪️ Blanche-Neige et les sept nains",
       "date": "2026-12-03",
       "audio": "https://traffic.360.audion.fm/1343ee42-dbf6-4e3c-a638-2093848ab5ae.mp3",
@@ -78,22 +84,49 @@
       "date": "2026-11-12",
       "audio": "https://traffic.360.audion.fm/a0577710-19ba-4a61-97dd-37a59ec99ee5.mp3",
       "duree": 218
-    },
+    }
+  ],
+  "derniere_activite": "2026-12-10",
+  "frequence_jours": 6,
+  "passages": [
     {
-      "titre": "La fabuleuse Maison Cerveau... un nouveau projet !",
-      "date": "2026-11-08",
-      "noms": [
+      "t": "La fabuleuse Maison Cerveau... un nouveau projet !",
+      "d": "2026-11-08",
+      "n": [
+        "Maison Cerveau",
         "Fabuleuse Maison Cerveau",
         "Aurélie Lattion",
         "Alexandre Pinault",
-        "Maison Cerveau Ulule",
-        "Cécilia Dorai Production",
-        "Studio Fantask"
-      ],
-      "audio": "https://traffic.360.audion.fm/53ac1b0c-7fe4-4643-a50e-e179f6e2cbfb.mp3",
-      "duree": 294
+        "Maison Cerveau Ulule"
+      ]
+    },
+    {
+      "t": "EP50 ▪️ À l’époque de Mamie Popo !",
+      "d": "2026-10-29",
+      "n": [
+        "Mamie Popo"
+      ]
+    },
+    {
+      "t": "EP47 ▪️ La bouillie de Mamie Popo",
+      "d": "2026-10-08",
+      "n": [
+        "Mamie Popo"
+      ]
+    },
+    {
+      "t": "EP42 ▪️ Soirée Dansante",
+      "d": "2026-09-03",
+      "n": [
+        "Soirée Dansante"
+      ]
+    },
+    {
+      "t": "Les Actus Fantask (Avril 2025)",
+      "d": "2025-04-09",
+      "n": [
+        "Actus Fantask"
+      ]
     }
-  ],
-  "derniere_activite": "2026-12-03",
-  "frequence_jours": 7
+  ]
 }

@@ -28,8 +28,21 @@
   "updatedAt": "2026-12-02",
   "episodes_recents": [
     {
+      "titre": "Jusqu'où êtes-vous prêt à aller ?",
+      "date": "2026-12-08",
+      "video": "BoZF_B-Ge8Q"
+    },
+    {
+      "titre": "La théorie de l'UNIVERS-BLOC",
+      "date": "2026-12-06",
+      "video": "CaX3vlcop0Q"
+    },
+    {
       "titre": "Les mondes multiples",
       "date": "2026-12-01",
+      "noms": [
+        "David Lewis"
+      ],
       "video": "Yzn0tK0R7jc"
     },
     {
@@ -40,20 +53,23 @@
     {
       "titre": "Une société à moitié raciste ?",
       "date": "2026-11-24",
+      "noms": [
+        "Frantz Fanon"
+      ],
       "video": "TKs1ySumEpo"
-    },
-    {
-      "titre": "La perfection existe-t-elle ?",
-      "date": "2026-11-19",
-      "video": "sSQ4wRA7kEE"
-    },
-    {
-      "titre": "Obéir ou désobéir ?",
-      "date": "2026-11-17",
-      "video": "O3i_qFQIO20"
     }
   ],
   "videos": [
+    {
+      "titre": "Jusqu'où êtes-vous prêt à aller ?",
+      "date": "2026-12-08",
+      "video": "BoZF_B-Ge8Q"
+    },
+    {
+      "titre": "La théorie de l'UNIVERS-BLOC",
+      "date": "2026-12-06",
+      "video": "CaX3vlcop0Q"
+    },
     {
       "titre": "Les mondes multiples",
       "date": "2026-12-01",
@@ -118,18 +134,47 @@
       "titre": "Le bateau de Thésée",
       "date": "2026-09-25",
       "video": "m2CsGB6l2jk"
-    },
-    {
-      "titre": "PLATON : La réincarnation",
-      "date": "2026-09-24",
-      "video": "rPn93Y5bt2s"
-    },
-    {
-      "titre": "Vivre avec nos lacunes",
-      "date": "2026-09-17",
-      "video": "Z0gaKmRqk3c"
     }
   ],
-  "derniere_activite": "2026-12-01",
-  "frequence_jours": 5
+  "derniere_activite": "2026-12-08",
+  "frequence_jours": 4,
+  "passages": [
+    {
+      "t": "Les mondes multiples",
+      "d": "2026-12-01",
+      "n": [
+        "David Lewis"
+      ]
+    },
+    {
+      "t": "Une société à moitié raciste ?",
+      "d": "2026-11-24",
+      "n": [
+        "Frantz Fanon"
+      ]
+    },
+    {
+      "t": "BEAUVOIR : Le mythe de l'éternel féminin",
+      "d": "2026-11-12",
+      "n": [
+        "Simone de Beauvoir"
+      ]
+    },
+    {
+      "t": "ALBERT CAMUS : L'absurde",
+      "d": "2026-10-08",
+      "n": [
+        "Albert Camus"
+      ]
+    },
+    {
+      "t": "RENÉ GIRARD : Le désir mimétique",
+      "d": "2026-10-01",
+      "n": [
+        "René Girard",
+        "National Archives",
+        "Wellcome Images"
+      ]
+    }
+  ]
 }

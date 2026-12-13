@@ -17,7 +17,7 @@
       "url": "https://podcasts.apple.com/fr/podcast/tenez-go%C3%BBtez-cest-d%C3%A9licieux/id1811075038?uo=2",
       "trackId": 1811075038,
       "rating": 4.8,
-      "ratingCount": 262,
+      "ratingCount": 263,
       "episodeCount": null
     }
   },
@@ -27,7 +27,7 @@
     "comedie"
   ],
   "addedAt": "2026-05-16",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-13",
   "avis_publics": {
     "source": "apple",
     "boutique": "fr",
@@ -55,6 +55,18 @@
     ]
   },
   "episodes_recents": [
+    {
+      "titre": "Sam Sauvage : Viré de son groupe, chanteur de rue, avant de faire l'Olympia !",
+      "date": "2026-12-08",
+      "noms": [
+        "Fred Testot",
+        "Jonathan Lambert",
+        "Sam Sauvage",
+        "Bob Dylan"
+      ],
+      "audio": "https://sphinx.acast.com/p/open/s/680e31a650eb1025285246b5/e/6b1829419093362caba7494f/media.mp3",
+      "duree": 3208
+    },
     {
       "titre": "Guillaume de Tonquédec : Son livre intime « Les portes de mon imaginaire », son 1er seul-en-scène et l'histoir",
       "date": "2026-12-01",
@@ -114,23 +126,485 @@
       ],
       "audio": "https://sphinx.acast.com/p/open/s/680e31a650eb1025285246b5/e/6af349c5375b4f309fd4bfc1/media.mp3",
       "duree": 3256
+    }
+  ],
+  "derniere_activite": "2026-12-08",
+  "frequence_jours": 7,
+  "passages": [
+    {
+      "t": "Sam Sauvage : Viré de son groupe, chanteur de rue, avant de faire l'Olympia !",
+      "d": "2026-12-08",
+      "n": [
+        "Sam Sauvage",
+        "Bob Dylan"
+      ]
     },
     {
-      "titre": "Yann Guillarme : Du supermarché aux salles pleines, la TV et les soirées arrosées avec son père !",
-      "date": "2026-11-03",
-      "noms": [
-        "Fred Testot",
-        "Jonathan Lambert",
+      "t": "Guillaume de Tonquédec : Son livre intime « Les portes de mon imaginaire », son 1er seul-en-scène et l'histoir",
+      "d": "2026-12-01",
+      "n": [
+        "Guillaume de Tonquédec",
+        "Janis Bouziani",
+        "Victor Benamou",
+        "Meilleur Ouvrier de France",
+        "Arnaud Vanhamme"
+      ]
+    },
+    {
+      "t": "Adel Fugazi : De surveillant à maître de l'absurde, l'Inde et son pire bide devant sa mère !",
+      "d": "2026-11-24",
+      "n": [
+        "Adel Fugazi",
+        "Oumar Diawara",
+        "Stand-up Vie"
+      ]
+    },
+    {
+      "t": "Roman Doduik : Les secrets de sa série verticale, sa vie amoureuse et un fantôme dans son appart !",
+      "d": "2026-11-17",
+      "n": [
+        "Roman Doduik",
+        "Première Dame",
+        "Revanche des Crevettes",
+        "Henri Fexa",
+        "Jojo Fantaisie"
+      ]
+    },
+    {
+      "t": "Philippine Delaire : « sur scène j'ose tout et je m'en fiche ! »",
+      "d": "2026-11-10",
+      "n": [
+        "Philippine Delaire",
+        "Arthur Delaire",
+        "Pain Surprise",
+        "Jean-Jacques Ventremou",
+        "Bertrand Delaire"
+      ]
+    },
+    {
+      "t": "Yann Guillarme : Du supermarché aux salles pleines, la TV et les soirées arrosées avec son père !",
+      "d": "2026-11-03",
+      "n": [
         "Yann Guillarme",
         "Mrico Locos",
         "Dr Rico",
         "L'arrivée du Pain Surprise",
         "Docteur Rico"
-      ],
-      "audio": "https://sphinx.acast.com/p/open/s/680e31a650eb1025285246b5/e/6aea1298366f1537f6ec0455/media.mp3",
-      "duree": 3694
+      ]
+    },
+    {
+      "t": "Pierre de Maere : « je ne suis pas né pour faire fortune mais pour bien dormir ! »",
+      "d": "2026-10-27",
+      "n": [
+        "Pierre de Maere",
+        "Ave de Maere",
+        "Éloïse de Maere",
+        "L'arrivée du Pain Surprise"
+      ]
+    },
+    {
+      "t": "Marie de Brauer : « J’assume la gourmandise, de la bouffe au sexe »",
+      "d": "2026-10-20",
+      "n": [
+        "Marie de Brauer",
+        "Présentation de Marie de Brauer",
+        "L’arrivée de Marie"
+      ]
+    },
+    {
+      "t": "Sébastien Tellier : « J’ai gardé mon âme d’enfant… et je me drogue à la vie ! »",
+      "d": "2026-10-13",
+      "n": [
+        "Sébastien Tellier",
+        "Accueil de Sébastien Tellier",
+        "French Touch",
+        "Daft Punk",
+        "Pain Surprise"
+      ]
+    },
+    {
+      "t": "La collection TGCD : Miam !",
+      "d": "2026-06-29",
+      "n": [
+        "Laurent Mariotte",
+        "David Rathgeber",
+        "Catherine Vaz",
+        "Didier Morville",
+        "Joey Starr Alors"
+      ]
+    },
+    {
+      "t": "La collection TGCD : Les livres",
+      "d": "2026-06-22",
+      "n": [
+        "Helena Norguerra",
+        "Anne Depétrini",
+        "Loïc De"
+      ]
+    },
+    {
+      "t": "La collection TGCD : La musique",
+      "d": "2026-06-15",
+      "n": [
+        "Ibrahim Maalouf",
+        "Martin Solveig",
+        "Mehdi Maïzi"
+      ]
+    },
+    {
+      "t": "La collection TGCD : La scène",
+      "d": "2026-06-08",
+      "n": [
+        "Diane Segard",
+        "Alexandre Kominek",
+        "Maxime Gasteuil"
+      ]
+    },
+    {
+      "t": "\"La collection TGCD\" : Les passions",
+      "d": "2026-06-01",
+      "n": [
+        "Kev Adams",
+        "Pablo Mira",
+        "Matthieu Madénian"
+      ]
+    },
+    {
+      "t": "La collection TGCD : L'amitié",
+      "d": "2026-05-25",
+      "n": [
+        "Diane Segard",
+        "Loïc De",
+        "Nicolas Papon Hébergé"
+      ]
+    },
+    {
+      "t": "La collection TGCD : Les débuts",
+      "d": "2026-05-18",
+      "n": [
+        "Camille Combal",
+        "Marine Léonardi",
+        "Jérémy Ferrari"
+      ]
+    },
+    {
+      "t": "Julien Santini, comédien et humoriste",
+      "d": "2026-05-11",
+      "n": [
+        "Julien Santini",
+        "Anthony Roule",
+        "Adel Fugazi",
+        "Bande Originale",
+        "Gaîté Montparnasse"
+      ]
+    },
+    {
+      "t": "Franck \"My Life\" Galiègue, l'animateur TV et collectionneur au volant",
+      "d": "2026-05-04",
+      "n": [
+        "Franck Galiègue",
+        "Franck My Life",
+        "Top Gear",
+        "Julien Dumont",
+        "Compte Instagram de Franck My"
+      ]
+    },
+    {
+      "t": "Fanny Ruwet, comédienne, humoriste, autrice et très organisée.",
+      "d": "2026-04-27",
+      "n": [
+        "Fanny Ruwet",
+        "Maud Ventura",
+        "Loïc De"
+      ]
+    },
+    {
+      "t": "🎙️ Michaël Gregorio, comédien, chanteur et imitateur au tricot de Pau - S02EP33",
+      "d": "2026-04-20",
+      "n": [
+        "Michaël Gregorio",
+        "Céline Dion",
+        "Christophe Petit",
+        "Vidéo Club",
+        "Compte Instagram du Vidéo Club"
+      ]
+    },
+    {
+      "t": "Amaury de Crayencour, comédien et spécialiste du selfie requin - S02EP32",
+      "d": "2026-04-13",
+      "n": [
+        "Amaury de Crayencour",
+        "Léonore Confino",
+        "Côme de Bellescize"
+      ]
+    },
+    {
+      "t": "🎙️ Thaïs Vauquières, comédienne, humoriste, autrice... et escrimeuse - S02EP31",
+      "d": "2026-04-06",
+      "n": [
+        "Thaïs Vauquières",
+        "Tony Vernagallo",
+        "Master Crime"
+      ]
+    },
+    {
+      "t": "Nicolas et Bruno, les boss sans ego de la COGIP - S02EP30",
+      "d": "2026-03-30",
+      "n": [
+        "Alter Ego",
+        "Laurent Lafitte",
+        "Aude Lemercier"
+      ]
+    },
+    {
+      "t": "Ibrahim Maalouf, générosité musicale - S02EP29",
+      "d": "2026-03-23",
+      "n": [
+        "Ibrahim Maalouf",
+        "Hiba Tawaji",
+        "Loïc De"
+      ]
+    },
+    {
+      "t": "Diane Segard, de Saint-Germain aux Glaïeuls - S02EP28",
+      "d": "2026-03-16",
+      "n": [
+        "Diane Segard",
+        "Mathilde Guêtré-Rguieg",
+        "Loïc De"
+      ]
+    },
+    {
+      "t": "Stephan Gladieu, la photographie par accident - S02EP27",
+      "d": "2026-03-09",
+      "n": [
+        "Stephan Gladieu",
+        "Loïc De",
+        "Nicolas Papon Hébergé"
+      ]
+    },
+    {
+      "t": "Jeremy Ferrari et les Miss pâquerettes S02EP26",
+      "d": "2026-03-02",
+      "n": [
+        "Jeremy Ferrari",
+        "Alexandre Leloup",
+        "Loïc De"
+      ]
+    },
+    {
+      "t": "Helena Noguerra, amour et litterature- S02EP25",
+      "d": "2026-02-23",
+      "n": [
+        "Helena Noguerra",
+        "Thierry Dardanello",
+        "Loïc De"
+      ]
+    },
+    {
+      "t": "Laurent Karila, Addictions & Hard Rock - S02EP24",
+      "d": "2026-02-16",
+      "n": [
+        "Laurent Karila",
+        "Hard Rock",
+        "Mathys Dubois"
+      ]
+    },
+    {
+      "t": "Nash Hughes, IA et pâté en croute - S02EP23",
+      "d": "2026-02-09",
+      "n": [
+        "Nash Hughes",
+        "Arnaud Nicolas",
+        "Loïc De"
+      ]
+    },
+    {
+      "t": "Alexia Laroche-Joubert et la petite lucarne - S02EP22",
+      "d": "2026-02-02",
+      "n": [
+        "Alexia Laroche-Joubert",
+        "Vincent Robert",
+        "Loïc De"
+      ]
+    },
+    {
+      "t": "Pablo Mira, le gredin barbu - S02EP21",
+      "d": "2026-01-26",
+      "n": [
+        "Pablo Mira",
+        "Samir Machrouh",
+        "Loïc De"
+      ]
+    },
+    {
+      "t": "Robert Pirès, champion du Monde, d’Europe, et barbe de 3 jours - S02EP20",
+      "d": "2026-01-19",
+      "n": [
+        "Robert Pirès",
+        "Emmanuel Petit",
+        "Loïc De"
+      ]
+    },
+    {
+      "t": "Emmanuel Perrotin, galeriste star et banane scotchée - S02EP19",
+      "d": "2026-01-12",
+      "n": [
+        "Emmanuel Perrotin",
+        "Hervé Lewis",
+        "L’affaire Loïc"
+      ]
+    },
+    {
+      "t": "Alexandre (la) Kominek, la Lambert et la grosse Fredoche - S02EP18",
+      "d": "2026-01-05",
+      "n": [
+        "Alexandre Kominek",
+        "Walid Laouadi",
+        "Loïc De"
+      ]
+    },
+    {
+      "t": "David Rathgeber, cuisinier chic et champêtre - S02EP17",
+      "d": "2025-12-29",
+      "n": [
+        "David Rathgeber",
+        "Joey Starr",
+        "Alain Ducasse"
+      ]
+    },
+    {
+      "t": "Pains surprises surprises de Noël ! - S02EP16",
+      "d": "2025-12-22",
+      "n": [
+        "Catherine Fouquet",
+        "Christophe Mercier",
+        "Loïc De"
+      ]
+    },
+    {
+      "t": "Anne Marivin et pain surprise inversé - S02EP15",
+      "d": "2025-12-15",
+      "n": [
+        "Anne Marivin",
+        "Aurélie Defretin",
+        "Loïc De"
+      ]
+    },
+    {
+      "t": "Marine Léonardi, un storytelling pas boring - S02EP14",
+      "d": "2025-12-08",
+      "n": [
+        "Marine Léonardi",
+        "Loïc De",
+        "Nicolas Papon Hébergé"
+      ]
+    },
+    {
+      "t": "Laurent Mariotte, aller au-delà de l’assiette et soutenir les producteurs - S02E13",
+      "d": "2025-12-01",
+      "n": [
+        "Laurent Mariotte",
+        "Nicolas Chabanne",
+        "Loïc De"
+      ]
+    },
+    {
+      "t": "Yasmine Oughlis, initiatives positives et spring break - S02EP12",
+      "d": "2025-11-24",
+      "n": [
+        "Yasmine Oughlis",
+        "Julie Mamou-Mani",
+        "Florent Pagny"
+      ]
+    },
+    {
+      "t": "Mathieu Madénian, serials killers et sole grillée - S02EP11",
+      "d": "2025-11-17",
+      "n": [
+        "Mathieu Madénian",
+        "Stéphane Pitré",
+        "Margaret Thatcher",
+        "Restaurant Louis",
+        "Restaurant Le Cellier"
+      ]
+    },
+    {
+      "t": "Mosimann, dreamtrack et Johnny - S02EP10",
+      "d": "2025-11-10",
+      "n": [
+        "Maud Brooke",
+        "Star Academy",
+        "Loïc De"
+      ]
+    },
+    {
+      "t": "Caroline Anglade, ados rebelles et Fred des Bois - S02EP09",
+      "d": "2025-11-03",
+      "n": [
+        "Caroline Anglade",
+        "Fred des Bois",
+        "Carine Ribert",
+        "Megan Fox"
+      ]
+    },
+    {
+      "t": "Catherine Barma, productrice star et cash ! - S02EP08",
+      "d": "2025-10-27",
+      "n": [
+        "Catherine Barma",
+        "Bains de Minuit",
+        "Serge Salmon"
+      ]
+    },
+    {
+      "t": "Marc Lefrançois - historien, mysophilie, madeleines et biscottes - S02EP07",
+      "d": "2025-10-20",
+      "n": [
+        "Marc Lefrançois",
+        "Alix Benezech",
+        "Retrouvez Marc Lefrançois",
+        "Retrouvez Alix Benezech",
+        "Richard Linklater"
+      ]
+    },
+    {
+      "t": "Kev Adams, cartes Pokémon et modélisme - S02EP06",
+      "d": "2025-10-13",
+      "n": [
+        "Kev Adams",
+        "Brahim Bouhleh",
+        "Retrouvez Kev Adams",
+        "Brahim Bouhlel",
+        "Claude Zidi Jr"
+      ]
+    },
+    {
+      "t": "Manu Levy, voix de radio, scout et joueur de tennis (quasi) pro - S02EP05",
+      "d": "2025-10-06",
+      "n": [
+        "Manu Levy",
+        "Fabrice Betencourt",
+        "Loïc De"
+      ]
+    },
+    {
+      "t": "Martin Solveig, Martinou c’est chou - S02EP04",
+      "d": "2025-09-29",
+      "n": [
+        "Martin Solveig",
+        "Loïc De",
+        "Nicolas Papon Hébergé"
+      ]
+    },
+    {
+      "t": "Sarah Poniatowski, éduquer son œil au beau - S02EP03",
+      "d": "2025-09-22",
+      "n": [
+        "Sarah Poniatowski",
+        "Maison Sarah Lavoine",
+        "Mademoiselle Agnès"
+      ]
     }
-  ],
-  "derniere_activite": "2026-12-01",
-  "frequence_jours": 7
+  ]
 }

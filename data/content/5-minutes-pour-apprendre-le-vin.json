@@ -25,7 +25,7 @@
     "cuisine"
   ],
   "addedAt": "2026-12-01",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-13",
   "avis_publics": {
     "epuise": true,
     "releve": "2026-12-01",
@@ -58,6 +58,9 @@
     {
       "titre": "S5 Épisode 3 - Vins et Chocolat",
       "date": "2025-04-24",
+      "noms": [
+        "Joannice Lacémon"
+      ],
       "audio": "https://audio.ausha.co/b2aqZfLeAlk9.mp3?t=1745504777",
       "duree": 355
     },
@@ -70,16 +73,356 @@
     {
       "titre": "S5 Épisode 1 - Le processus de désalcoolisation",
       "date": "2025-02-07",
+      "noms": [
+        "Jérome Cuny"
+      ],
       "audio": "https://audio.ausha.co/BMzkVC5p75Nr.mp3?t=1738915010",
       "duree": 336
     },
     {
       "titre": "S4 Épisode 25 - Accords Vins et Fromages",
       "date": "2023-12-13",
+      "noms": [
+        "Meilleur Ouvrier de France"
+      ],
       "audio": "https://audio.ausha.co/oR1ApTqY0OPK.mp3?t=1701942362",
       "duree": 541
     }
   ],
   "derniere_activite": "2025-05-16",
-  "frequence_jours": 14
+  "frequence_jours": 14,
+  "passages": [
+    {
+      "t": "S5 Épisode 3 - Vins et Chocolat",
+      "d": "2025-04-24",
+      "n": [
+        "Joannice Lacémon"
+      ]
+    },
+    {
+      "t": "S5 Épisode 1 - Le processus de désalcoolisation",
+      "d": "2025-02-07",
+      "n": [
+        "Jérome Cuny"
+      ]
+    },
+    {
+      "t": "S4 Épisode 25 - Accords Vins et Fromages",
+      "d": "2023-12-13",
+      "n": [
+        "Accords Vins",
+        "Meilleur Ouvrier de France"
+      ]
+    },
+    {
+      "t": "S4 Épisode 24 - Le Beaujolais",
+      "d": "2023-12-01",
+      "n": [
+        "Retrouvez Béatrice Dominé",
+        "Laurent Derhé",
+        "Meilleur Ouvrier de France Sommelier",
+        "Beaujolais Nouveau"
+      ]
+    },
+    {
+      "t": "S4 Épisode 23 - Dérèglement climatique",
+      "d": "2023-11-22",
+      "n": [
+        "Rejoignez Béatrice Dominé",
+        "Laurent Derhé"
+      ]
+    },
+    {
+      "t": "S4 Épisode 22 - L'Australie",
+      "d": "2023-10-30",
+      "n": [
+        "Laurent Derhé",
+        "Meilleur Ouvrier de France Sommelier"
+      ]
+    },
+    {
+      "t": "S4 Épisode 21 - L'Espagne",
+      "d": "2023-10-16",
+      "n": [
+        "Laurent Derhé",
+        "Meilleur Ouvrier de France Sommelier"
+      ]
+    },
+    {
+      "t": "S4 Épisode 20 - Les Vins mutés",
+      "d": "2023-10-09",
+      "n": [
+        "Vins Mutés",
+        "Doux Naturels",
+        "Naturellement Doux",
+        "Vins Cuits",
+        "Laurent Derhé"
+      ]
+    },
+    {
+      "t": "S4 Épisode 19 - Le Roussillon",
+      "d": "2023-09-25",
+      "n": [
+        "Laurent Derhé"
+      ]
+    },
+    {
+      "t": "S4 Épisode 17 - La vision d'un MOF sur les spiritueux",
+      "d": "2023-08-07",
+      "n": [
+        "Laurent Dehré",
+        "Meilleur Ouvrier de France Sommelier"
+      ]
+    },
+    {
+      "t": "S4 Épisode 14 - AR.Spirits : partie 2",
+      "d": "2023-06-26",
+      "n": [
+        "Cyrielle Arnold",
+        "Spirits Valley"
+      ]
+    },
+    {
+      "t": "S4 Épisode 13 - AR.Spirits : partie 1",
+      "d": "2023-06-13",
+      "n": [
+        "Cyrielle Arnold",
+        "Monsieur Fernand"
+      ]
+    },
+    {
+      "t": "S4 Épisode 11 - Le Cognac",
+      "d": "2023-05-26",
+      "n": [
+        "Laurent Derhé"
+      ]
+    },
+    {
+      "t": "S4 Épisode 10 - Celtic Whisky Distillerie : le Whisky - Partie 3",
+      "d": "2023-05-15",
+      "n": [
+        "Celtic Whisky Distillerie",
+        "Aël Guégan"
+      ]
+    },
+    {
+      "t": "S4 Épisode 9 - Celtic Whisky Distillerie : le Whisky - Partie 2",
+      "d": "2023-05-04",
+      "n": [
+        "Celtic Whisky Distillerie"
+      ]
+    },
+    {
+      "t": "S4 Épisode 8 - Celtic Whisky Distillerie : le Whisky - Partie 1",
+      "d": "2023-04-12",
+      "n": [
+        "Celtic Whisky Distillerie",
+        "Aël Guégan"
+      ]
+    },
+    {
+      "t": "S4 Épisode 7 - Chez les Bienheureux : le Rhum - Partie 2",
+      "d": "2023-04-06",
+      "n": [
+        "Pierre Bardinet"
+      ]
+    },
+    {
+      "t": "S4 Épisode 6 - Chez les Bienheureux : le Rhum - Partie 1",
+      "d": "2023-03-30",
+      "n": [
+        "Pierre Bardinet",
+        "Pasador de Oro"
+      ]
+    },
+    {
+      "t": "S4 Épisode 5 : Chez les Bienheureux : le Whisky - Partie 2",
+      "d": "2023-03-16",
+      "n": [
+        "Pierre Bardinet"
+      ]
+    },
+    {
+      "t": "S4 Épisode 4 : Chez les Bienheureux : le Whisky - Partie 1",
+      "d": "2023-03-09",
+      "n": [
+        "Pierre Bardinet",
+        "Whisky Bellevoye Rouge",
+        "Saint-Émilion Grand Cru Classé"
+      ]
+    },
+    {
+      "t": "S4 Épisode 3 - Les accords desserts et spiritueux",
+      "d": "2023-02-20",
+      "n": [
+        "Jeanne Dominé"
+      ]
+    },
+    {
+      "t": "S4 Épisode 2 - C'est quoi un spiritueux ?",
+      "d": "2023-02-07",
+      "n": [
+        "Maël Prigent"
+      ]
+    },
+    {
+      "t": "S3 Épisode 23 - Les vins néo-zélandais",
+      "d": "2023-01-04",
+      "n": [
+        "Laurent Derhé",
+        "Sauvignon Blanc"
+      ]
+    },
+    {
+      "t": "S3 Épisode 22 - Les accords de fêtes - Partie 3",
+      "d": "2022-12-19",
+      "n": [
+        "Laurent Derhé"
+      ]
+    },
+    {
+      "t": "S3 Épisode 21 - Les accords de fêtes - Partie 2",
+      "d": "2022-12-13",
+      "n": [
+        "Laurent Derhé"
+      ]
+    },
+    {
+      "t": "S3 Épisode 20 - Les accords de fêtes - Partie 1",
+      "d": "2022-12-05",
+      "n": [
+        "Laurent Derhé"
+      ]
+    },
+    {
+      "t": "S3 Épisode 19 - Les seconds vins",
+      "d": "2022-11-22",
+      "n": [
+        "Laurent Derhé"
+      ]
+    },
+    {
+      "t": "S3 Épisode 17 - L'influence du bois sur le vin",
+      "d": "2022-10-20",
+      "n": [
+        "Laurent Derhé"
+      ]
+    },
+    {
+      "t": "S3 Épisode 16 - L'élevage sur lies",
+      "d": "2022-09-30",
+      "n": [
+        "Vincent Lieubeau"
+      ]
+    },
+    {
+      "t": "S3 Épisode 15 - Les Crus Communaux du Muscadet",
+      "d": "2022-09-20",
+      "n": [
+        "Crus Communaux du Muscadet",
+        "Vincent Lieubeau",
+        "Crus Communaux",
+        "Muscadet Château-Thébaud"
+      ]
+    },
+    {
+      "t": "S3 Épisode 14 - Les vendanges",
+      "d": "2022-09-06",
+      "n": [
+        "L’œnologue Béatrice Dominé",
+        "Sommelier Laurent Derhé"
+      ]
+    },
+    {
+      "t": "S3 Épisode 13 - Le Chenin",
+      "d": "2022-08-23",
+      "n": [
+        "L’œnologue Béatrice Dominé",
+        "Sommelier Laurent Derhé",
+        "Val de Loire",
+        "Prononcé Ch’nin"
+      ]
+    },
+    {
+      "t": "S3 Épisode 12 - Le Merlot",
+      "d": "2022-08-08",
+      "n": [
+        "Après le Cabernet Franc",
+        "Cabernet Sauvignon",
+        "Sommelier Laurent Derhé",
+        "Afrique du Sud"
+      ]
+    },
+    {
+      "t": "S3 Épisode 11 - Les Cabernets",
+      "d": "2022-07-27",
+      "n": [
+        "Sommelier Laurent Derhé",
+        "Cabernet Franc",
+        "Cabernet Sauvignon"
+      ]
+    },
+    {
+      "t": "S3 Épisode 10 - Le Melon B",
+      "d": "2022-07-18",
+      "n": [
+        "L'œnologue Béatrice Dominé",
+        "Vincent Lieubeau",
+        "Domaine Lieubeau",
+        "Melon de Bourgogne"
+      ]
+    },
+    {
+      "t": "S3 Episode 9 - Le Pinot Noir",
+      "d": "2022-06-27",
+      "n": [
+        "Pinot Noir",
+        "L’œnologue Béatrice Dominé",
+        "Sommelier Laurent Derhé",
+        "Côte de Nuits",
+        "Côte de Beaune"
+      ]
+    },
+    {
+      "t": "S3 Épisode 8 - Le Chardonnay",
+      "d": "2022-06-12",
+      "n": [
+        "L’œnologue Béatrice Dominé",
+        "Sommelier Laurent Derhé"
+      ]
+    },
+    {
+      "t": "S3 Épisode 7 - Le Sauvignon Blanc",
+      "d": "2022-05-30",
+      "n": [
+        "Sauvignon Blanc",
+        "Sommelier Laurent Derhé"
+      ]
+    },
+    {
+      "t": "S3 Épisode 6 - La Syrah",
+      "d": "2022-05-15",
+      "n": [
+        "Sommelier Laurent Derhé",
+        "Vallée du Rhône"
+      ]
+    },
+    {
+      "t": "S3 Épisode 5 - Les cépages",
+      "d": "2022-05-02",
+      "n": [
+        "Cabernet Sauvignon",
+        "L'oenologue Béatrice Dominé",
+        "Sommelier Laurent Derhé"
+      ]
+    },
+    {
+      "t": "S3 Épisode 4 - Le vignoble Suisse",
+      "d": "2022-04-15",
+      "n": [
+        "Laurent Derhé",
+        "Meilleur Ouvrier de France Sommelier"
+      ]
+    }
+  ]
 }

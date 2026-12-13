@@ -29,7 +29,7 @@
     "bien-etre"
   ],
   "addedAt": "2026-12-01",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-13",
   "avis_publics": {
     "epuise": true,
     "releve": "2026-12-01",
@@ -56,12 +56,18 @@
     {
       "titre": "A califourchon",
       "date": "2026-11-28",
+      "noms": [
+        "Supernova N'oubliez"
+      ],
       "audio": "https://op3.dev/e/aphid.fireside.fm/d/1437767933/42ff6337-25c9-48d8-841e-c3131747786f/516d2365-35bb-45e6-bc31-e67e9e9bfe9a.mp3",
       "duree": 762
     },
     {
       "titre": "Dans ta main, je jouis",
       "date": "2026-11-02",
+      "noms": [
+        "Supernova Transcript"
+      ],
       "audio": "https://op3.dev/e/aphid.fireside.fm/d/1437767933/42ff6337-25c9-48d8-841e-c3131747786f/fce156c7-0069-46a0-aaf0-4f828c855a5c.mp3",
       "duree": 855
     },
@@ -74,6 +80,9 @@
     {
       "titre": "Cocktails - Sale bâtard",
       "date": "2026-05-24",
+      "noms": [
+        "Monsieur le Comte"
+      ],
       "audio": "https://op3.dev/e/aphid.fireside.fm/d/1437767933/42ff6337-25c9-48d8-841e-c3131747786f/6ed937f1-c162-4a6e-a883-d541b422205a.mp3",
       "duree": 1116
     },
@@ -85,5 +94,89 @@
     }
   ],
   "derniere_activite": "2026-11-28",
-  "frequence_jours": 16
+  "frequence_jours": 16,
+  "passages": [
+    {
+      "t": "A califourchon",
+      "d": "2026-11-28",
+      "n": [
+        "Supernova N'oubliez"
+      ]
+    },
+    {
+      "t": "Dans ta main, je jouis",
+      "d": "2026-11-02",
+      "n": [
+        "Supernova Transcript"
+      ]
+    },
+    {
+      "t": "Cocktails - Sale bâtard",
+      "d": "2026-05-24",
+      "n": [
+        "Monsieur le Comte"
+      ]
+    },
+    {
+      "t": "Episode 214: Benji Russ - Je me souviens",
+      "d": "2026-03-13",
+      "n": [
+        "Benji Russ",
+        "Aéroport Linate"
+      ]
+    },
+    {
+      "t": "Episode 202: Jouir, simplement",
+      "d": "2025-01-12",
+      "n": [
+        "Oglee Oglee Trame",
+        "Voix Supernova",
+        "Oglee Oglee"
+      ]
+    },
+    {
+      "t": "Episode 201: On passe la nuit ensemble",
+      "d": "2025-01-01",
+      "n": [
+        "Diane Trame"
+      ]
+    },
+    {
+      "t": "Episode 200: La fille à genoux",
+      "d": "2024-12-22",
+      "n": [
+        "Bleue Trame"
+      ]
+    },
+    {
+      "t": "Episode 199: La bibliothécaire",
+      "d": "2024-11-03",
+      "n": [
+        "Madame Bobo Parisien",
+        "Charlotte Cocci"
+      ]
+    },
+    {
+      "t": "Episode 191: Giulia 1/2 - Bella Giulia | Série audio érotique",
+      "d": "2023-09-30",
+      "n": [
+        "Bella Giulia"
+      ]
+    },
+    {
+      "t": "Episode 178: Greg",
+      "d": "2023-06-04",
+      "n": [
+        "Basic Instinct"
+      ]
+    },
+    {
+      "t": "Episode 177: Le Dominant",
+      "d": "2023-05-28",
+      "n": [
+        "Seb Koneko Texte",
+        "Seb Koneko"
+      ]
+    }
+  ]
 }

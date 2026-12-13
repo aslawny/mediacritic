@@ -25,7 +25,7 @@
     "bien-etre"
   ],
   "addedAt": "2026-11-08",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-13",
   "avis_publics": {
     "source": "apple",
     "boutique": "fr",
@@ -54,6 +54,12 @@
   },
   "episodes_recents": [
     {
+      "titre": "200 : Je déménage définitivement de Paris, j'vous raconte tout ! (Amélie)",
+      "date": "2026-12-08",
+      "audio": "https://traffic.megaphone.fm/APO6064336122.mp3",
+      "duree": 2491
+    },
+    {
       "titre": "199 : On fait quoi à Paris ? bucket list et bla-bla entre besties",
       "date": "2026-11-30",
       "audio": "https://traffic.megaphone.fm/APO9466512415.mp3",
@@ -76,14 +82,40 @@
       "date": "2026-11-03",
       "audio": "https://traffic.megaphone.fm/APO5619927932.mp3",
       "duree": 3418
-    },
-    {
-      "titre": "195: oui ou non sans débattre, enfin si on débats (edition voiture !)",
-      "date": "2026-10-27",
-      "audio": "https://traffic.megaphone.fm/APO3887787676.mp3",
-      "duree": 2517
     }
   ],
-  "derniere_activite": "2026-11-30",
-  "frequence_jours": 7
+  "derniere_activite": "2026-12-08",
+  "frequence_jours": 7,
+  "passages": [
+    {
+      "t": "193 : Ces femmes qui ont changé notre monde",
+      "d": "2026-10-13",
+      "n": [
+        "Simone Veil",
+        "Josephine Baker",
+        "Rosa Parks"
+      ]
+    },
+    {
+      "t": "176 : Accompagner plutôt que briller : mon rôle dans l’aventure",
+      "d": "2026-04-15",
+      "n": [
+        "Santo Antao"
+      ]
+    },
+    {
+      "t": "157 : leçon apprise numéro 5",
+      "d": "2025-12-16",
+      "n": [
+        "Aujourd'hui Fiona"
+      ]
+    },
+    {
+      "t": "153 : leçon apprise numéro 1",
+      "d": "2025-12-02",
+      "n": [
+        "C'est Fiona"
+      ]
+    }
+  ]
 }

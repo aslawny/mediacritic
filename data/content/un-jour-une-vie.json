@@ -25,7 +25,7 @@
     "cinéma",
     "séries"
   ],
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-13",
   "avis_publics": {
     "source": "apple",
     "boutique": "fr",
@@ -54,6 +54,47 @@
   },
   "episodes_recents": [
     {
+      "titre": "Géraldine, scaphandrière : une vie entre plongées extrêmes et missions à haut risque",
+      "date": "2026-12-11",
+      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/6d2066d1-a519-4fd5-a292-e60af5bdb8b9.mp3?_=1796746981",
+      "duree": 1240
+    },
+    {
+      "titre": "Sapins, décorations, marchés de Noël... Les bons plans et les pièges à éviter",
+      "date": "2026-12-10",
+      "noms": [
+        "Sébastien Chol",
+        "Bernard Grau",
+        "Noël de Colmar",
+        "Frédéric Naudet"
+      ],
+      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/3c93696b-6198-4d90-b1c5-f666766ac82b.mp3?_=1796746681",
+      "duree": 1318
+    },
+    {
+      "titre": "Damien, généalogiste successoral, il retrouve les héritiers de fortunes cachées",
+      "date": "2026-12-09",
+      "noms": [
+        "Damien Gérard"
+      ],
+      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/45f54645-de28-41b1-9116-a79246c4c2a6.mp3?_=1796746412",
+      "duree": 1250
+    },
+    {
+      "titre": "Miss France : dans les coulisses du plus grand concours du pays",
+      "date": "2026-12-08",
+      "noms": [
+        "Miss France",
+        "Arena Futuroscope",
+        "Jour Une",
+        "Faustine Bollaert",
+        "Philippe Berger",
+        "Gennifer Demey"
+      ],
+      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/eb39117e-646e-4ebe-a5d5-604b9a254558.mp3?_=1796665081",
+      "duree": 1258
+    },
+    {
       "titre": "Elyon, a vécu une expérience de mort imminente à 28 ans",
       "date": "2026-12-04",
       "noms": [
@@ -62,42 +103,323 @@
       ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/7543efd9-b93f-429b-a286-85c3da9c3f58.mp3?_=1796203382",
       "duree": 1243
-    },
-    {
-      "titre": "Lilli, le départ de sa fille a déclenché un profond syndrome du nid vide",
-      "date": "2026-12-03",
-      "noms": [
-        "Sandra Ouaknine"
-      ],
-      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/23734449-cdb6-483f-921d-fd544caf0c03.mp3?_=1796204581",
-      "duree": 1519
-    },
-    {
-      "titre": "Julien, les secrets d'un négociateur de l'extrême",
-      "date": "2026-12-02",
-      "noms": [
-        "Faustine Bollaert"
-      ],
-      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/457a7484-e564-4e4d-8c1f-f39b15d876b4.mp3?_=1796122081",
-      "duree": 1256
-    },
-    {
-      "titre": "Lyah, amnésique, a oublié toute sa vie du jour au lendemain",
-      "date": "2026-12-01",
-      "noms": [
-        "Anciennement Yasmine",
-        "Francis Eustache"
-      ],
-      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/670650bb-bcbf-47f6-be3d-acc678e161fc.mp3?_=1796114884",
-      "duree": 1519
-    },
-    {
-      "titre": "Michaël, psychiatre et... bipolaire !",
-      "date": "2026-11-27",
-      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/0ded51eb-849b-40f8-b407-1499e2ce4e88.mp3?_=1795600681",
-      "duree": 1223
     }
   ],
-  "derniere_activite": "2026-12-04",
-  "frequence_jours": 1
+  "derniere_activite": "2026-12-11",
+  "frequence_jours": 1,
+  "passages": [
+    {
+      "t": "Sapins, décorations, marchés de Noël... Les bons plans et les pièges à éviter",
+      "d": "2026-12-10",
+      "n": [
+        "Sébastien Chol",
+        "Bernard Grau",
+        "Noël de Colmar",
+        "Frédéric Naudet"
+      ]
+    },
+    {
+      "t": "Damien, généalogiste successoral, il retrouve les héritiers de fortunes cachées",
+      "d": "2026-12-09",
+      "n": [
+        "Damien Gérard"
+      ]
+    },
+    {
+      "t": "Miss France : dans les coulisses du plus grand concours du pays",
+      "d": "2026-12-08",
+      "n": [
+        "Miss France",
+        "Arena Futuroscope",
+        "Jour Une",
+        "Faustine Bollaert",
+        "Philippe Berger"
+      ]
+    },
+    {
+      "t": "Elyon, a vécu une expérience de mort imminente à 28 ans",
+      "d": "2026-12-04",
+      "n": [
+        "Invité de Faustine Bollaert",
+        "Christophe Fauré"
+      ]
+    },
+    {
+      "t": "Lilli, le départ de sa fille a déclenché un profond syndrome du nid vide",
+      "d": "2026-12-03",
+      "n": [
+        "Sandra Ouaknine"
+      ]
+    },
+    {
+      "t": "Julien, les secrets d'un négociateur de l'extrême",
+      "d": "2026-12-02",
+      "n": [
+        "Faustine Bollaert"
+      ]
+    },
+    {
+      "t": "Lyah, amnésique, a oublié toute sa vie du jour au lendemain",
+      "d": "2026-12-01",
+      "n": [
+        "Anciennement Yasmine",
+        "Francis Eustache"
+      ]
+    },
+    {
+      "t": "Lyne, elle a sauvé son fils des griffes d'un cartel de narcotrafiquants",
+      "d": "2026-11-26",
+      "n": [
+        "Lorsque Lyne"
+      ]
+    },
+    {
+      "t": "Christophe, sa vie hors-norme à bord du Charles de Gaulle",
+      "d": "2026-11-25",
+      "n": [
+        "Charles de Gaulle",
+        "Henri Debeurme"
+      ]
+    },
+    {
+      "t": "Audrey, sa vie est un enfer, 16 descentes de police chez elle... Pour rien !",
+      "d": "2026-11-24",
+      "n": [
+        "Damien Bancal"
+      ]
+    },
+    {
+      "t": "Thibault, survivaliste, il se prépare à toutes les situations",
+      "d": "2026-11-20",
+      "n": [
+        "Eleonore Lluna"
+      ]
+    },
+    {
+      "t": "Maître Philippe Pressecq, la revanche d'un bègue",
+      "d": "2026-11-19",
+      "n": [
+        "Maître Philippe Pressecq"
+      ]
+    },
+    {
+      "t": "Julien, il a découvert que sa compagne était mythomane",
+      "d": "2026-11-18",
+      "n": [
+        "Stéphanie Van Oost"
+      ]
+    },
+    {
+      "t": "Alizée, une vie sans douleur mais pas sans danger",
+      "d": "2026-11-17",
+      "n": [
+        "Patrice Abéla",
+        "Michel Dib"
+      ]
+    },
+    {
+      "t": "Bébés volés du Sri Lanka : il retrouve sa mère biologique 25 ans plus tard",
+      "d": "2026-11-12",
+      "n": [
+        "Sri Lanka"
+      ]
+    },
+    {
+      "t": "El Negociateur : le super-héros masqué anti-gaspi",
+      "d": "2026-11-10",
+      "n": [
+        "Jean-Charles Catteau"
+      ]
+    },
+    {
+      "t": "Georges, il a traqué le pédocriminel qui s'en est pris à sa fille",
+      "d": "2026-11-05",
+      "n": [
+        "Georges Bilello",
+        "Jean Sannier",
+        "Georges Billelo",
+        "Team Moore"
+      ]
+    },
+    {
+      "t": "Nicolas, coincé dans une grotte pendant 10 jours",
+      "d": "2026-11-04",
+      "n": [
+        "Faustine Bollaert",
+        "Bernard Tourte"
+      ]
+    },
+    {
+      "t": "Mélissa, 25 ans, a choisi de vivre avec son arrière-grand-mère de 103 ans",
+      "d": "2026-11-03",
+      "n": [
+        "Serge Guérin"
+      ]
+    },
+    {
+      "t": "Christophe, il habille et arme les stars des plus grands films",
+      "d": "2026-10-30",
+      "n": [
+        "Mission Impossible",
+        "Pirates des Caraïbes",
+        "Christophe Maratier"
+      ]
+    },
+    {
+      "t": "Funeral planner, quand le deuil devient personnalisé",
+      "d": "2026-10-29",
+      "n": [
+        "Michelle Sorrentino",
+        "Funeral Planner",
+        "Julien Thibault"
+      ]
+    },
+    {
+      "t": "Michel, après un burn-out, a perdu la parole et une partie de ses souvenirs",
+      "d": "2026-10-28",
+      "n": [
+        "Jean-Christophe Seznec"
+      ]
+    },
+    {
+      "t": "Erwan le Draoulec, une nuit pour survivre au naufrage",
+      "d": "2026-10-27",
+      "n": [
+        "Erwan le Draoulec",
+        "Transat Café",
+        "Erwan Le Draoulec",
+        "Yoann Sanson"
+      ]
+    },
+    {
+      "t": "Charlène et Magali, quand des jumelles découvrent le secret de leurs origines",
+      "d": "2026-10-23",
+      "n": [
+        "Odile Bagot"
+      ]
+    },
+    {
+      "t": "Olivier, après sa vasectomie, il tente de redevenir père",
+      "d": "2026-10-21",
+      "n": [
+        "William Akakpo"
+      ]
+    },
+    {
+      "t": "Nathalie, astrobiologiste, une française à la NASA",
+      "d": "2026-10-20",
+      "n": [
+        "Nathalie Cabrol"
+      ]
+    },
+    {
+      "t": "Océane, sa mère lui fait don de son utérus pour qu'elle puisse avoir un enfant",
+      "d": "2026-10-16",
+      "n": [
+        "Jean-Marc Ayoubi",
+        "Hôpital Foch de Suresnes",
+        "Pr Jean-Marc Ayoubi"
+      ]
+    },
+    {
+      "t": "Bilel, a vécu 7 ans sous l'emprise des jeux d'argent",
+      "d": "2026-10-15",
+      "n": [
+        "Jean Doridot"
+      ]
+    },
+    {
+      "t": "Philippe Charlier, le médecin légiste qui autopsie les plus grands personnages de l'Histoire",
+      "d": "2026-10-13",
+      "n": [
+        "Philippe Charlier",
+        "Agnès Sorel"
+      ]
+    },
+    {
+      "t": "Divorces gris, ces Français qui osent se séparer après 50 ans",
+      "d": "2026-10-08",
+      "n": [
+        "En France",
+        "Michelle Dayan"
+      ]
+    },
+    {
+      "t": "60 ans de RTL : Brigitte, Jean-Paul & Christiane, RTL a changé leur vie",
+      "d": "2026-10-07",
+      "n": [
+        "Faustine Bollaert"
+      ]
+    },
+    {
+      "t": "Claude, 40 ans au coeur des grands drames de l'Histoire",
+      "d": "2026-10-06",
+      "n": [
+        "Gare de Lyon",
+        "Lady Di",
+        "Claude Fuilla"
+      ]
+    },
+    {
+      "t": "Luna, son ex-compagnon a disparu avec leur bébé",
+      "d": "2026-10-02",
+      "n": [
+        "Michelle Dayan"
+      ]
+    },
+    {
+      "t": "Élodie, les secrets de la communication invisible",
+      "d": "2026-10-01",
+      "n": [
+        "Élodie Mielczareck"
+      ]
+    },
+    {
+      "t": "Éric, quand son dentiste devient son pire cauchemar",
+      "d": "2026-09-30",
+      "n": [
+        "Catherine Szwarc"
+      ]
+    },
+    {
+      "t": "Sylvie, elle a découvert un lourd secret dans les malles de sa grand-mère",
+      "d": "2026-09-25",
+      "n": [
+        "Annette Wieviorka"
+      ]
+    },
+    {
+      "t": "Christophe, les secrets d'un pro de l'hygiène pour vivre mieux et plus longtemps",
+      "d": "2026-09-24",
+      "n": [
+        "Christophe Mercier-Thellier"
+      ]
+    },
+    {
+      "t": "Romain, un proche lui a volé son identité pendant près de 15 ans",
+      "d": "2026-09-23",
+      "n": [
+        "Marie Azevedo",
+        "Association Européenne Fraud Prevention",
+        "Reso-Club Cette"
+      ]
+    },
+    {
+      "t": "Guillaume Gomez, 25 ans dans les cuisines de l'Élysée",
+      "d": "2026-09-22",
+      "n": [
+        "Guillaume Gomez",
+        "Jacques Chirac",
+        "Emmanuel Macron"
+      ]
+    },
+    {
+      "t": "Pierre, commandant d'un sous marin nucléaire, raconte les coulisses et la vie à bord",
+      "d": "2026-09-17",
+      "n": [
+        "Omar Sy",
+        "Vincent Perrot"
+      ]
+    }
+  ]
 }

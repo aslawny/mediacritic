@@ -25,7 +25,7 @@
     "famille"
   ],
   "addedAt": "2026-05-16",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-13",
   "avis_publics": {
     "source": "apple",
     "boutique": "fr",
@@ -54,6 +54,54 @@
   },
   "episodes_recents": [
     {
+      "titre": "Trois histoires de Kitti (Mégaloglosse) : Kitti et les chauves-souris (3/3)",
+      "date": "2026-12-09",
+      "noms": [
+        "Kitti Mégaloglosse",
+        "Theophile Dubus",
+        "Emilie Cousteix",
+        "Richard Gaitet",
+        "Perrine Kervran",
+        "Hector Nikonoff-Zovighian",
+        "Clémentine Pradier",
+        "Caritia Abell"
+      ],
+      "audio": "https://flex2.acast.com/s/polissons/u/cdn.arteradio.com/permanent/arteradio/sites/default/files/kitti-3_hq_fr.mp3",
+      "duree": 618
+    },
+    {
+      "titre": "Trois histoires de Kitti (Mégaloglosse) : Kitti et le Gardien du théâtre (2/3)",
+      "date": "2026-12-09",
+      "noms": [
+        "Kitti Mégaloglosse",
+        "Theophile Dubus",
+        "Emilie Cousteix",
+        "Richard Gaitet",
+        "Perrine Kervran",
+        "Hector Nikonoff-Zovighian",
+        "Clémentine Pradier",
+        "Caritia Abell"
+      ],
+      "audio": "https://flex2.acast.com/s/polissons/u/cdn.arteradio.com/permanent/arteradio/sites/default/files/kitti-2_hq_fr.mp3",
+      "duree": 576
+    },
+    {
+      "titre": "Trois histoires de Kitti (Mégaloglosse) : Kitti et nous (1/3)",
+      "date": "2026-12-09",
+      "noms": [
+        "Kitti Mégaloglosse",
+        "Theophile Dubus",
+        "Emilie Cousteix",
+        "Richard Gaitet",
+        "Perrine Kervran",
+        "Hector Nikonoff-Zovighian",
+        "Clémentine Pradier",
+        "Caritia Abell"
+      ],
+      "audio": "https://flex2.acast.com/s/polissons/u/cdn.arteradio.com/permanent/arteradio/sites/default/files/kitti-1_hq_fr.mp3",
+      "duree": 505
+    },
+    {
       "titre": "Le jour où j'ai fait du sirop d'érable",
       "date": "2026-11-04",
       "noms": [
@@ -74,47 +122,444 @@
       ],
       "audio": "https://flex2.acast.com/s/polissons/u/cdn.arteradio.com/permanent/arteradio/sites/default/files/EP35-LeJourOu_ResteeSeuleMaison_Radia_hq_fr.mp3",
       "duree": 291
+    }
+  ],
+  "derniere_activite": "2026-12-09",
+  "frequence_jours": 27,
+  "passages": [
+    {
+      "t": "Trois histoires de Kitti (Mégaloglosse) : Kitti et les chauves-souris (3/3)",
+      "d": "2026-12-09",
+      "n": [
+        "Kitti Mégaloglosse",
+        "Theophile Dubus",
+        "Emilie Cousteix",
+        "Richard Gaitet",
+        "Perrine Kervran"
+      ]
     },
     {
-      "titre": "Promenons-nous",
-      "date": "2026-10-07",
-      "noms": [
+      "t": "Trois histoires de Kitti (Mégaloglosse) : Kitti et le Gardien du théâtre (2/3)",
+      "d": "2026-12-09",
+      "n": [
+        "Kitti Mégaloglosse",
+        "Theophile Dubus",
+        "Emilie Cousteix",
+        "Richard Gaitet",
+        "Perrine Kervran"
+      ]
+    },
+    {
+      "t": "Trois histoires de Kitti (Mégaloglosse) : Kitti et nous (1/3)",
+      "d": "2026-12-09",
+      "n": [
+        "Kitti Mégaloglosse",
+        "Theophile Dubus",
+        "Emilie Cousteix",
+        "Richard Gaitet",
+        "Perrine Kervran"
+      ]
+    },
+    {
+      "t": "Le jour où j'ai fait du sirop d'érable",
+      "d": "2026-11-04",
+      "n": [
+        "Cédric Chabuel",
+        "Charlie Marcelet"
+      ]
+    },
+    {
+      "t": "Le jour où je suis restée seule à la maison",
+      "d": "2026-11-04",
+      "n": [
+        "Omar Baïz",
+        "Bonnes Ondes",
+        "Charlie Marcelet"
+      ]
+    },
+    {
+      "t": "Promenons-nous",
+      "d": "2026-10-07",
+      "n": [
         "Sabine Zovighian",
         "Michael Liot",
         "Samuel Hirsch"
-      ],
-      "audio": "https://flex2.acast.com/s/polissons/u/cdn.arteradio.com/permanent/arteradio/sites/default/files/promenonsnous_hq_fr.mp3",
-      "duree": 592
+      ]
     },
     {
-      "titre": "Tétine addict",
-      "date": "2026-09-02",
-      "noms": [
+      "t": "Tétine addict",
+      "d": "2026-09-02",
+      "n": [
         "Tétine Man de Christophe Nicolas",
         "Guillaume Long",
         "Didier Jeunesse",
         "Nolwen Lamy",
-        "Toupie Magique Viarme",
-        "Camille Gauthier",
-        "Laure Chat"
-      ],
-      "audio": "https://flex2.acast.com/s/polissons/u/cdn.arteradio.com/permanent/arteradio/sites/default/files/Tetine_addict_hq_fr.mp3",
-      "duree": 1221
+        "Toupie Magique Viarme"
+      ]
     },
     {
-      "titre": "Le jour où j’ai cru qu’un monstre se cachait sous mon lit",
-      "date": "2026-08-05",
-      "noms": [
+      "t": "Le jour où j’ai cru qu’un monstre se cachait sous mon lit",
+      "d": "2026-08-05",
+      "n": [
         "Omar Baïz",
         "Bonnes Ondes",
         "Yasmine Mahjoubi",
+        "Charlie Marcelet"
+      ]
+    },
+    {
+      "t": "Le jour où la terre a tremblé",
+      "d": "2026-08-05",
+      "n": [
+        "Omar Baïz",
+        "Bonnes Ondes",
+        "Yasmine Mahjou"
+      ]
+    },
+    {
+      "t": "Le jour où j'ai adopté mon chat",
+      "d": "2026-07-01",
+      "n": [
+        "Camélia Kheiredine",
+        "Arnaud Forest"
+      ]
+    },
+    {
+      "t": "Même pas peur !",
+      "d": "2026-06-03",
+      "n": [
+        "Dame Blanche",
+        "Mamy Wata",
+        "Laura Fredducci"
+      ]
+    },
+    {
+      "t": "Le jour où j'ai passé une nuit vraiment sauvage",
+      "d": "2026-05-06",
+      "n": [
+        "Cédric Chabuel",
+        "Arnaud Forest"
+      ]
+    },
+    {
+      "t": "Le jour où j’ai visité la forêt Yoko au Congo",
+      "d": "2026-04-01",
+      "n": [
+        "Élise Picon",
+        "Anna Buy"
+      ]
+    },
+    {
+      "t": "Le jour où j'ai fait un poisson d'avril à ma mère",
+      "d": "2026-04-01",
+      "n": [
+        "Clémence Allezard",
+        "Anna Buy"
+      ]
+    },
+    {
+      "t": "Les records folichons du Professeur Cornichon : L’incroyable excursion (1/2)",
+      "d": "2026-03-04",
+      "n": [
+        "Professeur Cornichon",
+        "Philémon Cornichon",
+        "C'est Gaston Lagaffe",
+        "Richard Gaitet",
+        "Samuel Hirsch"
+      ]
+    },
+    {
+      "t": "Les records folichons du Professeur Cornichon : L’incroyable excursion (2/2)",
+      "d": "2026-03-04",
+      "n": [
+        "Professeur Cornichon",
+        "Anglaise Leah Shutkever",
+        "Philémon Cornichon",
+        "C'est Gaston Lagaffe",
+        "Richard Gaitet"
+      ]
+    },
+    {
+      "t": "Le jour où la maison de ma grand-mère a failli s'effondrer",
+      "d": "2026-02-04",
+      "n": [
+        "Grand Kiki",
+        "Thomas Guillaud-Bataille",
+        "Philharmonie de Paris"
+      ]
+    },
+    {
+      "t": "Le jour où j'ai appris ce qu'était la mort",
+      "d": "2026-02-04",
+      "n": [
+        "Marie Galante",
+        "Clémence Allezard",
+        "Anna Buy"
+      ]
+    },
+    {
+      "t": "Trois p’tits chats chats chats",
+      "d": "2026-01-07",
+      "n": [
+        "Michael Liot",
+        "Sabine Zovighian",
+        "Samuel Hirsch",
+        "Nathaniel H'limi"
+      ]
+    },
+    {
+      "t": "Le jour où ma petite sœur est née",
+      "d": "2025-12-03",
+      "n": [
+        "Thibault Coeckelberghs"
+      ]
+    },
+    {
+      "t": "Le jour où j'ai perdu ma babysitter dans le métro",
+      "d": "2025-12-03",
+      "n": [
+        "Sarah Segura",
+        "Anna Buy"
+      ]
+    },
+    {
+      "t": "Les records folichons du Professeur Cornichon : Comment avoir une très bonne note",
+      "d": "2025-11-05",
+      "n": [
+        "Professeur Cornichon",
+        "Américain Richard Fink",
+        "Nino Ferrer",
+        "Philémon Cornichon",
+        "C'est Gaston Lagaffe"
+      ]
+    },
+    {
+      "t": "Les records folichons du Professeur Cornichon : Craquotte la mascotte",
+      "d": "2025-11-05",
+      "n": [
+        "Professeur Cornichon",
+        "Philémon Cornichon",
+        "C'est Gaston Lagaffe",
+        "Richard Gaitet",
+        "Sabine Zovighian"
+      ]
+    },
+    {
+      "t": "Ballade de la baleine",
+      "d": "2025-10-14",
+      "n": [
+        "David Lescot"
+      ]
+    },
+    {
+      "t": "Le jour où je suis tombé d’une chaise d’arbitre",
+      "d": "2025-10-14",
+      "n": [
+        "Cécile Rosevaigue",
+        "Mike Ibrahim",
+        "Samuel Hirsch"
+      ]
+    },
+    {
+      "t": "Le jour où j'ai rencontré Mathilde",
+      "d": "2025-10-14",
+      "n": [
+        "Fabienne Leguéré",
+        "Samuel Hirsch"
+      ]
+    },
+    {
+      "t": "Le jour où je suis allé en haute montagne",
+      "d": "2025-10-14",
+      "n": [
+        "Julie Minck",
+        "Samuel Hirsch"
+      ]
+    },
+    {
+      "t": "L'envol d'Osvaldo",
+      "d": "2025-10-14",
+      "n": [
+        "Piou Piou",
+        "Michael Liot",
+        "Samuel Hirsch",
+        "C’est Clara",
+        "Animal Perdu"
+      ]
+    },
+    {
+      "t": "Le jour où j'ai dit à mon amoureux que je ne l'aimais plus",
+      "d": "2025-10-14",
+      "n": [
+        "Laurence Meier",
+        "Charlie Marcelet"
+      ]
+    },
+    {
+      "t": "Le jour où j'ai décidé d'assumer mon afro",
+      "d": "2025-10-14",
+      "n": [
+        "Ève-Marie Bouché",
+        "Charlie Marcelet"
+      ]
+    },
+    {
+      "t": "Le jour où une coccinelle s'est posée sur la robe de ma mère",
+      "d": "2025-10-14",
+      "n": [
+        "Johanna Bros",
+        "Charlie Marcelet"
+      ]
+    },
+    {
+      "t": "Jean-Chat voit dans le noir",
+      "d": "2025-10-14",
+      "n": [
+        "Académie Charles Cros",
+        "Sabine Zovighian",
+        "Grégoire Terrier",
+        "Michael Liot",
+        "Samuel Hirsch"
+      ]
+    },
+    {
+      "t": "Le jour où j'ai eu un grave accident",
+      "d": "2025-10-14",
+      "n": [
+        "Thomas Guillaud-Bataille",
+        "Philharmonie de Paris",
+        "Samuel Hirsch"
+      ]
+    },
+    {
+      "t": "Le jour où j'ai mis fin au patriarcat",
+      "d": "2025-10-14",
+      "n": [
+        "Alors Soumaya",
+        "Anissa Rami",
+        "Samuel Hirsch"
+      ]
+    },
+    {
+      "t": "Le jour où j'ai fait une pêche miraculeuse",
+      "d": "2025-10-14",
+      "n": [
+        "Fabienne Laumonier",
+        "Christophe Rault",
+        "Samuel Hirsch"
+      ]
+    },
+    {
+      "t": "Cacahuète et Pirouette",
+      "d": "2025-10-01",
+      "n": [
+        "Michael Liot",
+        "Sabine Zovighian",
+        "Samuel Hirsch"
+      ]
+    },
+    {
+      "t": "Le jour où j'ai su que mon amoureux avait une autre amoureuse",
+      "d": "2025-09-03",
+      "n": [
+        "Julien Léoni",
+        "Mina Souchon",
+        "Anna Buy"
+      ]
+    },
+    {
+      "t": "Le jour où mon regard a changé",
+      "d": "2025-09-03",
+      "n": [
+        "Mehdi Ahoudig",
+        "Anna Buy"
+      ]
+    },
+    {
+      "t": "Le jour où je me suis enfin senti libre",
+      "d": "2025-08-06",
+      "n": [
+        "Johanna Bros",
+        "Charlie Marcelet"
+      ]
+    },
+    {
+      "t": "Le jour où j’ai eu la peur de ma vie",
+      "d": "2025-08-06",
+      "n": [
+        "Laurence Meier",
+        "Charlie Marcelet"
+      ]
+    },
+    {
+      "t": "Un si long doudou",
+      "d": "2025-07-02",
+      "n": [
+        "Sabine Zovighian",
         "Charlie Marcelet",
-        "Laure Guillebon"
-      ],
-      "audio": "https://flex2.acast.com/s/polissons/u/cdn.arteradio.com/permanent/arteradio/sites/default/files/34lejourou_wassima_monstre_hq_fr.mp3",
-      "duree": 248
+        "Pierre Bertrand",
+        "Fabienne Debarre",
+        "Mimie Douce"
+      ]
+    },
+    {
+      "t": "Les records folichons du Professeur Cornichon : De l'or au bout des doigts",
+      "d": "2025-06-04",
+      "n": [
+        "Professeur Cornichon",
+        "Philémon Cornichon",
+        "C'est Gaston Lagaffe",
+        "Richard Gaitet",
+        "Sabine Zovighian"
+      ]
+    },
+    {
+      "t": "Le jour où nos poneys sont partis faire leurs courses",
+      "d": "2025-05-07",
+      "n": [
+        "Ève-Marie Bouché",
+        "Charlie Marcelet"
+      ]
+    },
+    {
+      "t": "Le jour où ma voiture a pris feu",
+      "d": "2025-05-07",
+      "n": [
+        "Camélia Kheiredine",
+        "Samuel Hirsch"
+      ]
+    },
+    {
+      "t": "Le jour où j’ai rencontré ma BFF de vacances",
+      "d": "2025-05-07",
+      "n": [
+        "Clémence Allezard",
+        "Annabelle Brouard"
+      ]
+    },
+    {
+      "t": "Le jour où je suis allé pour la première fois dans mon pays d'origine",
+      "d": "2025-04-02",
+      "n": [
+        "Camélia Kheiredine",
+        "Samuel Hirsch"
+      ]
+    },
+    {
+      "t": "Le jour où j'ai dû quitter mon pays en guerre",
+      "d": "2025-04-02",
+      "n": [
+        "Fabienne Laumonier",
+        "Annabelle Brouard"
+      ]
+    },
+    {
+      "t": "Le jour où j'ai failli finir au commissariat",
+      "d": "2025-04-02",
+      "n": [
+        "Thomas Guillaud-Bataille",
+        "Samuel Hirsch"
+      ]
     }
-  ],
-  "derniere_activite": "2026-11-04",
-  "frequence_jours": 27
+  ]
 }

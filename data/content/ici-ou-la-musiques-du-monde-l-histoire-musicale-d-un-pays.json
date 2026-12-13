@@ -25,39 +25,537 @@
     "culture"
   ],
   "addedAt": "2026-12-01",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-13",
   "episodes_recents": [
+    {
+      "titre": "Musique bretonne : Tri Yann, rock celtique et Matmatah",
+      "date": "2026-12-10",
+      "noms": [
+        "Tri Yann",
+        "Jean-Paul Corbineau",
+        "Prisons de Nantes",
+        "Red Cardell",
+        "Direction Brest",
+        "Tricard Twins",
+        "Soïg Sibéril",
+        "Jean-Charles Guichen"
+      ],
+      "audio": "https://audio.ausha.co/bjMz2ImR31OV.mp3?t=1792324963",
+      "duree": 3132
+    },
+    {
+      "titre": "Musiques du monde : Katie Melua, Monsieur Periné et amapiano",
+      "date": "2026-12-07",
+      "noms": [
+        "En Colombie",
+        "Monsieur Periné",
+        "Michel Houellebecq",
+        "En Estonie",
+        "Gameboy Tetris",
+        "Estonian Music Awards",
+        "Afrique du Sud",
+        "Semi Tee"
+      ],
+      "audio": "https://audio.ausha.co/B4qPjfKvW0g4.mp3?t=1792324863",
+      "duree": 2896
+    },
+    {
+      "titre": "Musique thaïlandaise : luk thung, rock et hip-hop",
+      "date": "2026-12-03",
+      "noms": [
+        "Pongsri Woranuch",
+        "Pongsit Kampee",
+        "Greasy Café",
+        "Thatthong Sound",
+        "Allô la Planète"
+      ],
+      "audio": "https://audio.ausha.co/oLAxJcEpkmWn.mp3?t=1792306062",
+      "duree": 3476
+    },
     {
       "titre": "Musique mauritanienne : griots, rap et Noura Mint Seymali",
       "date": "2026-11-30",
+      "noms": [
+        "Dimi Mint Abba",
+        "Fama Mbaye",
+        "Noura Mint Seymali",
+        "Janis Joplin",
+        "Allô la Planète"
+      ],
       "audio": "https://audio.ausha.co/bY5KrFwAxJaK.mp3?t=1792306748",
       "duree": 3390
     },
     {
       "titre": "Musique ukrainienne : BoomBox, Kalush et Chervona Kalyna",
       "date": "2026-11-26",
+      "noms": [
+        "Svetlana Loboda",
+        "Ya Ukraina",
+        "Andriy Khlyvnyuk",
+        "Sud-Africain The Kiffness",
+        "Serhiy Babkin",
+        "Mad Heads",
+        "Allô la Planète"
+      ],
       "audio": "https://audio.ausha.co/b5NdncnXdN79.mp3?t=1792306796",
       "duree": 2522
-    },
-    {
-      "titre": "Musique féroïenne : chants traditionnels, Teitur et Eivør",
-      "date": "2026-11-23",
-      "audio": "https://audio.ausha.co/oLAxJcve3WGX.mp3?t=1792317111",
-      "duree": 3441
-    },
-    {
-      "titre": "Musique allemande : Schlager, Scorpions et Nena",
-      "date": "2026-11-19",
-      "audio": "https://audio.ausha.co/BDE3Gfxrw5NK.mp3?t=1792317140",
-      "duree": 3162
-    },
-    {
-      "titre": "Musique calédonienne : chants kanak, kaneka et rock",
-      "date": "2026-11-16",
-      "audio": "https://audio.ausha.co/bWgd1cDvmreX.mp3?t=1792317221",
-      "duree": 3462
     }
   ],
-  "derniere_activite": "2026-11-30",
-  "frequence_jours": 4
+  "derniere_activite": "2026-12-10",
+  "frequence_jours": 3,
+  "passages": [
+    {
+      "t": "Musique bretonne : Tri Yann, rock celtique et Matmatah",
+      "d": "2026-12-10",
+      "n": [
+        "Tri Yann",
+        "Jean-Paul Corbineau",
+        "Prisons de Nantes",
+        "Red Cardell",
+        "Direction Brest"
+      ]
+    },
+    {
+      "t": "Musiques du monde : Katie Melua, Monsieur Periné et amapiano",
+      "d": "2026-12-07",
+      "n": [
+        "Katie Melua",
+        "Monsieur Periné",
+        "En Colombie",
+        "Michel Houellebecq",
+        "En Estonie"
+      ]
+    },
+    {
+      "t": "Musique thaïlandaise : luk thung, rock et hip-hop",
+      "d": "2026-12-03",
+      "n": [
+        "Pongsri Woranuch",
+        "Pongsit Kampee",
+        "Greasy Café",
+        "Thatthong Sound"
+      ]
+    },
+    {
+      "t": "Musique mauritanienne : griots, rap et Noura Mint Seymali",
+      "d": "2026-11-30",
+      "n": [
+        "Noura Mint Seymali",
+        "Dimi Mint Abba",
+        "Fama Mbaye",
+        "Janis Joplin"
+      ]
+    },
+    {
+      "t": "Musique ukrainienne : BoomBox, Kalush et Chervona Kalyna",
+      "d": "2026-11-26",
+      "n": [
+        "Chervona Kalyna",
+        "Svetlana Loboda",
+        "Ya Ukraina",
+        "Andriy Khlyvnyuk",
+        "Sud-Africain The Kiffness"
+      ]
+    },
+    {
+      "t": "Musique féroïenne : chants traditionnels, Teitur et Eivør",
+      "d": "2026-11-23",
+      "n": [
+        "Stanley Samuelsen",
+        "Was Just Thinking",
+        "Clap Hands",
+        "Last Kingdom",
+        "Konni Kass"
+      ]
+    },
+    {
+      "t": "Musique allemande : Schlager, Scorpions et Nena",
+      "d": "2026-11-19",
+      "n": [
+        "Jean-Sébastien Bach",
+        "Die Mayrhofner",
+        "Marlene Dietrich",
+        "Lili Marleen",
+        "Seconde Guerre"
+      ]
+    },
+    {
+      "t": "Musique calédonienne : chants kanak, kaneka et rock",
+      "d": "2026-11-16",
+      "n": [
+        "Pacifique Sud",
+        "Inia Menu",
+        "Full Bordel",
+        "Hold Up"
+      ]
+    },
+    {
+      "t": "Musique kazakhe : dombra, Dimash et Scriptonite",
+      "d": "2026-11-12",
+      "n": [
+        "Akhmet Zhubanov",
+        "Selon Dam's",
+        "Kulyash Baiseitova",
+        "Dos Mukasan",
+        "Akpen Birge"
+      ]
+    },
+    {
+      "t": "Musique turque : arabesk, rock anatolien et Altın Gün",
+      "d": "2026-11-09",
+      "n": [
+        "Orhan Gencebay",
+        "Vazgeç Gönlüm",
+        "Hasret Gültekin",
+        "Derman Sendedir",
+        "Goca Dünya"
+      ]
+    },
+    {
+      "t": "Musique norvégienne : chants anciens, a-ha et Röyksopp",
+      "d": "2026-11-05",
+      "n": [
+        "Agnes Buen",
+        "Ole Bull",
+        "Junipher Greene",
+        "Olav Liljekrans",
+        "Sun Always Shines"
+      ]
+    },
+    {
+      "t": "Musique camerounaise : bikutsi, makossa et Manu Dibango",
+      "d": "2026-11-02",
+      "n": [
+        "Manu Dibango",
+        "Ebanda Manfred",
+        "Richard Band de Zoétélé",
+        "Jean Bikoko Aladin",
+        "Messi Martin"
+      ]
+    },
+    {
+      "t": "Musique néo-zélandaise : chants maoris, Split Enz et Lorde",
+      "d": "2026-10-29",
+      "n": [
+        "Split Enz",
+        "Hirini Melbourne",
+        "Long Ago",
+        "Ray Columbus",
+        "Th' Dudes"
+      ]
+    },
+    {
+      "t": "Musique lituanienne : chants, rock et Jessica Shy",
+      "d": "2022-12-29",
+      "n": [
+        "Jessica Shy",
+        "Raganu Nakts",
+        "Paskutinis Traukinys",
+        "Fizz Superstar",
+        "City Sisters"
+      ]
+    },
+    {
+      "t": "Musique pakistanaise : ghazal, qawwali et Nazia Hassan",
+      "d": "2022-12-26",
+      "n": [
+        "Nazia Hassan",
+        "Nusrat Fateh Ali Khan"
+      ]
+    },
+    {
+      "t": "Musique corse : polyphonies, pop et rap",
+      "d": "2022-11-20",
+      "n": [
+        "Populu Corsu",
+        "Antoine Ciosi",
+        "Olympia de Paris",
+        "Casablanca Drivers",
+        "Patrizia Poli"
+      ]
+    },
+    {
+      "t": "Musique réunionnaise : le séga, le maloya et plus encore",
+      "d": "2022-10-27",
+      "n": [
+        "Sakifo Musik Festival"
+      ]
+    },
+    {
+      "t": "Musique guatémaltèque : marimba, garifuna, grunge et rap",
+      "d": "2022-10-13",
+      "n": [
+        "Joaquim Orellana"
+      ]
+    },
+    {
+      "t": "Musique mexicaine : airs folkloriques, classique et rock",
+      "d": "2022-01-15",
+      "n": [
+        "Sobre Las Olas",
+        "Juventino Rosas",
+        "Los Teen Tops",
+        "Los Spitfires",
+        "Café Tacuba"
+      ]
+    },
+    {
+      "t": "Musique polonaise : polka, mazurka et disco-polo",
+      "d": "2021-12-30",
+      "n": [
+        "Krzysztof Komeda"
+      ]
+    },
+    {
+      "t": "Musique tchèque : chants du vieux Prague et Václav Havel",
+      "d": "2021-12-12",
+      "n": [
+        "République Tchèque",
+        "Staropraské Pizniky",
+        "Lidova Dechova Hidba",
+        "Plastic People",
+        "Jsme Doma"
+      ]
+    },
+    {
+      "t": "Musique luxembourgeoise : rock progressif, électro et RnB",
+      "d": "2021-11-21",
+      "n": [
+        "Bartleby Delicate",
+        "Seed To Tree",
+        "Napoléon Gold"
+      ]
+    },
+    {
+      "t": "Musique celtique : c'est quoi ? De la Bretagne à la Galice",
+      "d": "2021-11-10",
+      "n": [
+        "Europe Occidentale",
+        "Bro Goz Va Zadou",
+        "Donal Lunny",
+        "Andy Jay",
+        "Jane Espie"
+      ]
+    },
+    {
+      "t": "Musique estonienne : épopée nationale, rock engagé et rap",
+      "d": "2021-11-06",
+      "n": [
+        "René Eespere",
+        "Georg Ots",
+        "Moskovan Valot",
+        "Jack Joala",
+        "Vanilla Ninja"
+      ]
+    },
+    {
+      "t": "Musique brésilienne : samba, bossa nova et thrash métal",
+      "d": "2021-10-26",
+      "n": [
+        "Bossa Nova",
+        "Michel Telo",
+        "Victor Hugo"
+      ]
+    },
+    {
+      "t": "Musique du Cambodge, du Laos et du Vietnam",
+      "d": "2021-05-12",
+      "n": [
+        "Musique du Cambodge",
+        "Pheng Khmére",
+        "Smile Black Dog",
+        "Au Vietnam",
+        "Phuong Thanh"
+      ]
+    },
+    {
+      "t": "Musique colombienne : cumbia, champeta, salsa et punk",
+      "d": "2021-04-11",
+      "n": [
+        "Carranga Rock",
+        "Velo De Oza",
+        "Joe Arroyo",
+        "Monsieur Périné"
+      ]
+    },
+    {
+      "t": "Musique azerbaïdjanaise : entre Orient et Occident",
+      "d": "2021-04-04",
+      "n": [
+        "Muslim Magometovitch Magomayev",
+        "Brilliant Dadashova",
+        "Running Scares",
+        "Opün Nefessinden",
+        "Shoret Memmedov"
+      ]
+    },
+    {
+      "t": "Musique suisse : yodel, rock'n'roll, métal et reggae",
+      "d": "2021-02-27",
+      "n": [
+        "Everly Brothers",
+        "Rash Panzer",
+        "Stephan Eicher",
+        "Junior Tshaka",
+        "Miss Helvetia"
+      ]
+    },
+    {
+      "t": "Musique régionale française : les groupes de nos terroirs",
+      "d": "2021-02-07",
+      "n": [
+        "Humeurs Cérébrales",
+        "Celt Keys",
+        "Kicked To Heaven",
+        "Narbonne Kiko",
+        "Christophe Marc"
+      ]
+    },
+    {
+      "t": "Musique ivoirienne : de la tradition au reggae",
+      "d": "2021-01-17",
+      "n": [
+        "Lago Zikou",
+        "Seigneur Ekissi Pierre",
+        "Allah Thérèse",
+        "Goran La Loi",
+        "Moussio Moussio"
+      ]
+    },
+    {
+      "t": "Musique danoise : tradition, jazz nordique et rock",
+      "d": "2020-12-25",
+      "n": [
+        "Eivor Palsdöttir",
+        "Jae Sweevers",
+        "Valdemar Eiberg",
+        "Niels Hennings Orsted Petterson",
+        "Kenny Drew"
+      ]
+    },
+    {
+      "t": "Musique portugaise : fado, rock, hip-hop et kizomba",
+      "d": "2020-12-05",
+      "n": [
+        "Reine du Fado",
+        "Amalia Rodrigues",
+        "Fado Portuges",
+        "Rock Portugais",
+        "José Cid"
+      ]
+    },
+    {
+      "t": "Histoire du rock anglais : des Beatles aux années 80",
+      "d": "2020-11-14",
+      "n": [
+        "Rock Anglais",
+        "Notamment le Rock'n",
+        "Elvis Presley",
+        "Little Richard",
+        "Au Royaume Uni"
+      ]
+    },
+    {
+      "t": "Musique australienne : didgeridoo, country et rock",
+      "d": "2020-11-02",
+      "n": [
+        "Slim Dusty",
+        "Waltzing Mathilda",
+        "John Williamson",
+        "Beautyful Woman",
+        "Crowded House"
+      ]
+    },
+    {
+      "t": "Musique mongole : chant diphonique, rock et The HU",
+      "d": "2020-10-21",
+      "n": [
+        "Morin Khuun",
+        "Chinii Nudeer"
+      ]
+    },
+    {
+      "t": "Musique italienne : tarentelle, San Remo et Paolo Conte",
+      "d": "2020-09-15",
+      "n": [
+        "San Remo",
+        "Paolo Conte",
+        "En Italie"
+      ]
+    },
+    {
+      "t": "Musique polynésienne et calédonienne : Dom-Tom (2)",
+      "d": "2020-08-21",
+      "n": [
+        "Iles Marquises",
+        "Sheperds Raign",
+        "Nouvelle Calédonie",
+        "Mains Noires",
+        "Paul Wamo"
+      ]
+    },
+    {
+      "t": "Musique des Dom-Tom (1) : Guyane, Antilles et Réunion",
+      "d": "2020-08-05",
+      "n": [
+        "Musique des Dom-Tom",
+        "Henri Salvador",
+        "Jocelyne Béroard",
+        "Gibson Brothers",
+        "Flying Bokits"
+      ]
+    },
+    {
+      "t": "Musique géorgienne : polyphonies, Eurovision et Katie Melua",
+      "d": "2020-05-30",
+      "n": [
+        "Katie Melua",
+        "Salomé Zourabichvili",
+        "Kamikazes Tchétchènes",
+        "Nika Kodranov",
+        "Young Georgian Lolit"
+      ]
+    },
+    {
+      "t": "Musique malgache : de Mama Sana aux styles de Madagascar",
+      "d": "2020-05-24",
+      "n": [
+        "Mama Sana",
+        "Kelly Rajerisson",
+        "Eric Clapton Malgache",
+        "Doc Holliday",
+        "Régis Gizavo"
+      ]
+    },
+    {
+      "t": "Rock canadien : l'histoire du rock au Canada",
+      "d": "2020-05-16",
+      "n": [
+        "Amérique de Nord",
+        "Crew Cuts",
+        "Sh-boom Sh-boom",
+        "Paul Anka",
+        "Neil Young"
+      ]
+    },
+    {
+      "t": "Musique belge : rock'n'roll, jazz et artistes flamands",
+      "d": "2020-04-28",
+      "n": [
+        "Grand Jacques",
+        "Bobbejaan Schoepen",
+        "Elvis Presley",
+        "Rope Dancer",
+        "Aka Moon"
+      ]
+    },
+    {
+      "t": "Musique grecque : chanteurs engagés et tradition revisitée",
+      "d": "2020-04-01",
+      "n": [
+        "Dionysis Savvopoulos",
+        "Imam Baildi"
+      ]
+    }
+  ]
 }

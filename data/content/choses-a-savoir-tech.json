@@ -24,52 +24,56 @@
     "tech",
     "numérique"
   ],
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-13",
   "episodes_recents": [
     {
-      "titre": "Le VPN de Firefox devient indispensable sur le navigateur ?",
-      "date": "2026-12-03",
-      "audio": "https://sphinx.acast.com/p/open/s/660681b953b2df00165f1c32/e/6b07fdb019eabcafe8b538c3/media.mp3",
+      "titre": "Pokémon Go a permis nourrir une puissante IA ?",
+      "date": "2026-12-10",
+      "noms": [
+        "Niantic Spatial",
+        "Pokémon Go",
+        "Technology Review"
+      ],
+      "audio": "https://sphinx.acast.com/p/open/s/660681b953b2df00165f1c32/e/6b198aa6337dbc83eea0a979/media.mp3",
+      "duree": 179
+    },
+    {
+      "titre": "Grok et Gemini ont-ils aidé à la fabrication d'une bombe ?",
+      "date": "2026-12-09",
+      "noms": [
+        "Elon Musk",
+        "Gareth Collett"
+      ],
+      "audio": "https://sphinx.acast.com/p/open/s/660681b953b2df00165f1c32/e/6b197f135d923ef52bd9b618/media.mp3",
+      "duree": 155
+    },
+    {
+      "titre": "Hack de Foxconn : l'usine d'Apple piratée ?",
+      "date": "2026-12-08",
+      "audio": "https://sphinx.acast.com/p/open/s/660681b953b2df00165f1c32/e/6b1702a6211ae0db465424fe/media.mp3",
       "duree": 134
     },
     {
-      "titre": "ARTEX, l'outil de piratage qui inquiète la CIA et Bruxelles ?",
-      "date": "2026-12-02",
+      "titre": "4 millions de patients piratés au CHU de Bordeaux ?",
+      "date": "2026-12-07",
+      "audio": "https://sphinx.acast.com/p/open/s/660681b953b2df00165f1c32/e/6b17024f8bb2c8f3b0601731/media.mp3",
+      "duree": 170
+    },
+    {
+      "titre": "NVIDIA en crise, l'entreprise peut-elle se relever ?",
+      "date": "2026-12-06",
       "noms": [
         "New York Times",
-        "Associated Press",
-        "Selon le Washington Post"
+        "Financial Times",
+        "Jensen Huang",
+        "Alice Huang",
+        "Selon Gizmodo"
       ],
-      "audio": "https://sphinx.acast.com/p/open/s/660681b953b2df00165f1c32/e/6b07fd5df82f6a279c6d7656/media.mp3",
-      "duree": 129
-    },
-    {
-      "titre": "Pourquoi Tidal bannit la musique 100 % IA ?",
-      "date": "2026-12-01",
-      "noms": [
-        "En France"
-      ],
-      "audio": "https://sphinx.acast.com/p/open/s/660681b953b2df00165f1c32/e/6b07fd0b37fa8fa0c4f366e4/media.mp3",
-      "duree": 118
-    },
-    {
-      "titre": "Pourquoi New York bannit les jouets IA pour 5 ans ?",
-      "date": "2026-11-30",
-      "noms": [
-        "État de New York",
-        "Kathy Hochul"
-      ],
-      "audio": "https://sphinx.acast.com/p/open/s/660681b953b2df00165f1c32/e/6b07fcadda976410656212ee/media.mp3",
-      "duree": 125
-    },
-    {
-      "titre": "La messagerie Signal peut-elle bloquer les agents IA ?",
-      "date": "2026-11-29",
-      "audio": "https://sphinx.acast.com/p/open/s/660681b953b2df00165f1c32/e/6b07fc66ae6c02a8687071c0/media.mp3",
-      "duree": 122
+      "audio": "https://sphinx.acast.com/p/open/s/660681b953b2df00165f1c32/e/6b17021d6b3a970b733b6b39/media.mp3",
+      "duree": 149
     }
   ],
-  "derniere_activite": "2026-12-03",
+  "derniere_activite": "2026-12-10",
   "frequence_jours": 1,
   "avis_publics": {
     "source": "apple",
@@ -96,5 +100,327 @@
         "texte": "C’est un super potcast, très intéressant et très simple à comprendre mais je trouve que le présentateur parle parfois un peu vite. A part ça tout est parfait. Continuez comme ça."
       }
     ]
-  }
+  },
+  "passages": [
+    {
+      "t": "Pokémon Go a permis nourrir une puissante IA ?",
+      "d": "2026-12-10",
+      "n": [
+        "Pokémon Go",
+        "Niantic Spatial",
+        "Technology Review"
+      ]
+    },
+    {
+      "t": "Grok et Gemini ont-ils aidé à la fabrication d'une bombe ?",
+      "d": "2026-12-09",
+      "n": [
+        "Elon Musk",
+        "Gareth Collett"
+      ]
+    },
+    {
+      "t": "Hack de Foxconn : l'usine d'Apple piratée ?",
+      "d": "2026-12-08",
+      "n": [
+        "Hack de Foxconn"
+      ]
+    },
+    {
+      "t": "NVIDIA en crise, l'entreprise peut-elle se relever ?",
+      "d": "2026-12-06",
+      "n": [
+        "New York Times",
+        "Financial Times",
+        "Jensen Huang",
+        "Alice Huang",
+        "Selon Gizmodo"
+      ]
+    },
+    {
+      "t": "ARTEX, l'outil de piratage qui inquiète la CIA et Bruxelles ?",
+      "d": "2026-12-02",
+      "n": [
+        "New York Times",
+        "Associated Press",
+        "Selon le Washington Post"
+      ]
+    },
+    {
+      "t": "Pourquoi Tidal bannit la musique 100 % IA ?",
+      "d": "2026-12-01",
+      "n": [
+        "En France"
+      ]
+    },
+    {
+      "t": "Pourquoi New York bannit les jouets IA pour 5 ans ?",
+      "d": "2026-11-30",
+      "n": [
+        "État de New York",
+        "Kathy Hochul"
+      ]
+    },
+    {
+      "t": "OpenAI a-t-il perdu le contrôle de ses IA ?",
+      "d": "2026-11-26",
+      "n": [
+        "D'après la Californie",
+        "Rob Bonta",
+        "Hugging Face"
+      ]
+    },
+    {
+      "t": "La presse a-t-elle gagné contre les grandes plateformes ?",
+      "d": "2026-11-25",
+      "n": [
+        "Erwan Balanant"
+      ]
+    },
+    {
+      "t": "Distiller Claude et ChatGPT, l'arme chinoise anti-embargo ?",
+      "d": "2026-11-24",
+      "n": [
+        "Distiller Claude",
+        "Jiao Tong de Shanghai"
+      ]
+    },
+    {
+      "t": "Qwant, Shadow et OVHcloud : vers une alliance pour une IA européenne ?",
+      "d": "2026-11-23",
+      "n": [
+        "European Search Perspective"
+      ]
+    },
+    {
+      "t": "NordVPN veut retrouver toutes vos traces en ligne ?",
+      "d": "2026-11-19",
+      "n": [
+        "Digital Footprint",
+        "Dark Web Monitor"
+      ]
+    },
+    {
+      "t": "Star Wars revient au cinéma en IMAX 70 mm ?",
+      "d": "2026-11-18",
+      "n": [
+        "Star Wars",
+        "Luke Skywalker",
+        "En France",
+        "George Lucas",
+        "Hero Awakens"
+      ]
+    },
+    {
+      "t": "GTA VI, le jeu de tous les records ?",
+      "d": "2026-11-17",
+      "n": [
+        "Rockstar Games",
+        "Grand Theft Auto",
+        "Sensor Tower",
+        "Strauss Zelnick"
+      ]
+    },
+    {
+      "t": "La panne Microsoft 365 a désorganisé le monde entier ?",
+      "d": "2026-11-16",
+      "n": [
+        "Au Royaume-Uni",
+        "Au Portugal",
+        "En France"
+      ]
+    },
+    {
+      "t": "Quel avenir pour Nvidia sans son patron Jensen Huang ?",
+      "d": "2026-11-15",
+      "n": [
+        "Jensen Huang",
+        "Silicon Valley",
+        "Elon Musk",
+        "Colette Kress"
+      ]
+    },
+    {
+      "t": "Google Deepmind peut-il prouver si Signal est une app réellement sécurisée ?",
+      "d": "2026-11-12",
+      "n": [
+        "Google Deepmind"
+      ]
+    },
+    {
+      "t": "Un million de dollars pour inventer les matériaux du futur ?",
+      "d": "2026-11-09",
+      "n": [
+        "Discovered Materials"
+      ]
+    },
+    {
+      "t": "Anthropic peut-il empêcher Claude de cloner les jeux vidéos ?",
+      "d": "2026-11-05",
+      "n": [
+        "Claude Code",
+        "Fallout New York"
+      ]
+    },
+    {
+      "t": "IA : l'Europe et le Canada main dans la main face aux USA ?",
+      "d": "2026-11-04",
+      "n": [
+        "En Allemagne"
+      ]
+    },
+    {
+      "t": "Pourquoi les RTX 5080 et 5090 disparaissent-elles des boutiques ?",
+      "d": "2026-11-03",
+      "n": [
+        "Jeff Fisher"
+      ]
+    },
+    {
+      "t": "Binance piraté par... la Corée du Nord ?",
+      "d": "2026-11-02",
+      "n": [
+        "Corée du Nord"
+      ]
+    },
+    {
+      "t": "Taxe sur les gigaoctets : nos téléchargements vont-ils coûter plus cher ?",
+      "d": "2026-11-01",
+      "n": [
+        "Laurent Lhardit",
+        "Éric Coquerel",
+        "Abdelkader Lahmar"
+      ]
+    },
+    {
+      "t": "Sony prépare-t-il la console portable ultime ?",
+      "d": "2026-10-29",
+      "n": [
+        "Digital Foundry",
+        "Richard Leadbetter"
+      ]
+    },
+    {
+      "t": "Vos données Gmail et Photos vendues sans prévenir par Google ?",
+      "d": "2026-10-28",
+      "n": [
+        "Google Drive",
+        "Google Photos",
+        "Personal Intelligence"
+      ]
+    },
+    {
+      "t": "Grok présente les premières images de son Odysée IA ?",
+      "d": "2026-10-27",
+      "n": [
+        "Elon Musk",
+        "Christopher Nolan",
+        "Grok Imagine",
+        "Wonder Studios",
+        "Dev Walker"
+      ]
+    },
+    {
+      "t": "BioWare : la fin d'un géant du jeu vidéo ?",
+      "d": "2026-10-25",
+      "n": [
+        "Electronic Arts",
+        "Mass Effect",
+        "Baldur's Gate",
+        "Star Wars",
+        "Old Republic"
+      ]
+    },
+    {
+      "t": "Peut-on revendre les licences de nos logiciels Microsoft ?",
+      "d": "2026-10-22",
+      "n": [
+        "Au Royaume-Uni"
+      ]
+    },
+    {
+      "t": "Les Ray-Ban Meta vous écoutent-elles sans votre accord ?",
+      "d": "2026-10-21",
+      "n": [
+        "Ray-Ban Meta",
+        "Hey Meta",
+        "Android Authority"
+      ]
+    },
+    {
+      "t": "Qu'est-ce que Petal, le projet de câble sous-marin entre Meta et l'Europe ?",
+      "d": "2026-10-18",
+      "n": [
+        "Sumitomo Electric"
+      ]
+    },
+    {
+      "t": "La France met-elle assez de moyen pour construire son cloud souverain ?",
+      "d": "2026-10-15",
+      "n": [
+        "Cloud Temple",
+        "En France"
+      ]
+    },
+    {
+      "t": "200 giga d'archives de Cartoon Network fuitent sur internet ?",
+      "d": "2026-10-13",
+      "n": [
+        "Cartoon Network",
+        "Adventure Time",
+        "Super Nanas",
+        "Regular Show",
+        "Teen Titans"
+      ]
+    },
+    {
+      "t": "Call of Duty et l'IA, c'est terminé ?",
+      "d": "2026-10-12",
+      "n": [
+        "Luckey Faraday",
+        "Black Ops"
+      ]
+    },
+    {
+      "t": "Squadron 42 sortira (enfin) en 2027 ?",
+      "d": "2026-10-11",
+      "n": [
+        "Star Citizen",
+        "Cloud Imperium Games",
+        "Mark Hamill",
+        "Gary Oldman",
+        "Gillian Anderson"
+      ]
+    },
+    {
+      "t": "80 % des Français exposés sur le darknet ?",
+      "d": "2026-10-08",
+      "n": [
+        "André Petillot"
+      ]
+    },
+    {
+      "t": "Les podcasts politiques surveillés par l'ARCOM en 2027 ?",
+      "d": "2026-10-06",
+      "n": [
+        "Martin Ajdari"
+      ]
+    },
+    {
+      "t": "Des dons pour Gaza ont-ils financé le Hamas ?",
+      "d": "2026-10-05",
+      "n": [
+        "Faouzi Barika",
+        "Amel Oualid",
+        "Saleem Abdallah Saleem"
+      ]
+    },
+    {
+      "t": "Fini les câbles sous-marins, l'Europe sécurise son internet via satellite ?",
+      "d": "2026-10-04",
+      "n": [
+        "Open Cosmos"
+      ]
+    }
+  ]
 }

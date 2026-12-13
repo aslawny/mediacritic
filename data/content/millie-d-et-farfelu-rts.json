@@ -15,7 +15,7 @@
       "url": "https://podcasts.apple.com/fr/podcast/millie-d-et-farfelu-rts/id1528687204?uo=2",
       "trackId": 1528687204,
       "rating": 4.1,
-      "ratingCount": 347,
+      "ratingCount": 348,
       "episodeCount": null
     }
   },
@@ -25,7 +25,7 @@
     "famille"
   ],
   "addedAt": "2026-05-16",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-13",
   "avis_publics": {
     "source": "apple",
     "boutique": "fr",
@@ -54,69 +54,429 @@
   },
   "episodes_recents": [
     {
-      "titre": "Attention ! Cornichon en vue ! – Jour 5",
-      "date": "2026-12-05",
+      "titre": "La bûche qui fait caca des cadeaux – Jour 12",
+      "date": "2026-12-12",
+      "noms": [
+        "Mamie Merveille",
+        "Christine Pompéï Avec",
+        "Julie Winz Réalisation",
+        "Marc Frochaux Production",
+        "Julie Winz"
+      ],
+      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/0435569e-3ecc-4b24-86f5-ff0f4aaa119e.mp3?_=1797055632&ps=d502f0bc-28d3-4bcf-9a93-7178f536e89c",
+      "duree": 435
+    },
+    {
+      "titre": "Du balai, zou ! – Jour 11",
+      "date": "2026-12-11",
+      "noms": [
+        "Mamie Merveille",
+        "Christine Pompéï Avec",
+        "Julie Winz Réalisation",
+        "Marc Frochaux Production",
+        "Julie Winz"
+      ],
+      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/45c215c4-e2ef-401d-8f99-66978edac97e.mp3?_=1796970136&ps=d502f0bc-28d3-4bcf-9a93-7178f536e89c",
+      "duree": 398
+    },
+    {
+      "titre": "Du bonheur pour toute lʹannée ! – Jour 10",
+      "date": "2026-12-10",
+      "noms": [
+        "Mamie Merveille",
+        "Christine Pompéï Avec",
+        "Julie Winz Réalisation",
+        "Marc Frochaux Production",
+        "Julie Winz"
+      ],
+      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/f5d5038e-ad17-4c4a-bf49-962c7474c4b2.mp3?_=1796883731&ps=d502f0bc-28d3-4bcf-9a93-7178f536e89c",
+      "duree": 431
+    },
+    {
+      "titre": "Araignée du soir, espoir ! – Jour 9",
+      "date": "2026-12-09",
       "noms": [
         "Christine Pompéï Avec",
         "Julie Winz Réalisation",
         "Marc Frochaux Production",
         "Julie Winz"
       ],
-      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/5694b41b-7735-4ec2-8c81-8de2c05d710d.mp3?_=1796450841&ps=d502f0bc-28d3-4bcf-9a93-7178f536e89c",
-      "duree": 485
+      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/d6434304-db72-4d78-b58e-c25aae054e45.mp3?_=1796797334&ps=d502f0bc-28d3-4bcf-9a93-7178f536e89c",
+      "duree": 396
     },
     {
-      "titre": "Po-po-po-pomme ! – Jour 4",
-      "date": "2026-12-04",
+      "titre": "Bas les masques ! – Jour 8",
+      "date": "2026-12-08",
       "noms": [
+        "Mamie Merveille",
+        "Christine Pompéï Avec",
+        "Julie Winz Réalisation",
+        "Marc Frochaux Production",
+        "Julie Winz"
+      ],
+      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/a318d4b2-8d1b-4c81-a8a6-dbacda417ae7.mp3?_=1796745139&ps=d502f0bc-28d3-4bcf-9a93-7178f536e89c",
+      "duree": 349
+    }
+  ],
+  "derniere_activite": "2026-12-12",
+  "frequence_jours": 1,
+  "passages": [
+    {
+      "t": "La bûche qui fait caca des cadeaux – Jour 12",
+      "d": "2026-12-12",
+      "n": [
+        "Mamie Merveille",
+        "Christine Pompéï Avec",
+        "Julie Winz Réalisation",
+        "Marc Frochaux Production"
+      ]
+    },
+    {
+      "t": "Du balai, zou ! – Jour 11",
+      "d": "2026-12-11",
+      "n": [
+        "Mamie Merveille",
+        "Christine Pompéï Avec",
+        "Julie Winz Réalisation",
+        "Marc Frochaux Production"
+      ]
+    },
+    {
+      "t": "Du bonheur pour toute lʹannée ! – Jour 10",
+      "d": "2026-12-10",
+      "n": [
+        "Mamie Merveille",
+        "Christine Pompéï Avec",
+        "Julie Winz Réalisation",
+        "Marc Frochaux Production"
+      ]
+    },
+    {
+      "t": "Araignée du soir, espoir ! – Jour 9",
+      "d": "2026-12-09",
+      "n": [
+        "Christine Pompéï Avec",
+        "Julie Winz Réalisation",
+        "Marc Frochaux Production"
+      ]
+    },
+    {
+      "t": "Bas les masques ! – Jour 8",
+      "d": "2026-12-08",
+      "n": [
+        "Mamie Merveille",
+        "Christine Pompéï Avec",
+        "Julie Winz Réalisation",
+        "Marc Frochaux Production"
+      ]
+    },
+    {
+      "t": "Même pas peur ! – Jour 7",
+      "d": "2026-12-07",
+      "n": [
+        "Mamie Merveille",
+        "Christine Pompéï Avec",
+        "Julie Winz Réalisation",
+        "Marc Frochaux Production"
+      ]
+    },
+    {
+      "t": "Mélanger, cʹest gagné ! – Jour 6",
+      "d": "2026-12-06",
+      "n": [
+        "Mamie Merveille",
+        "Christine Pompéï Avec",
+        "Julie Winz Réalisation",
+        "Marc Frochaux Production"
+      ]
+    },
+    {
+      "t": "Attention ! Cornichon en vue ! – Jour 5",
+      "d": "2026-12-05",
+      "n": [
+        "Christine Pompéï Avec",
+        "Julie Winz Réalisation",
+        "Marc Frochaux Production"
+      ]
+    },
+    {
+      "t": "Po-po-po-pomme ! – Jour 4",
+      "d": "2026-12-04",
+      "n": [
         "Comme Marcel",
         "Christine Pompéï Avec",
         "Julie Winz Réalisation",
-        "Marc Frochaux Production",
-        "Julie Winz"
-      ],
-      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/bba81956-0b5e-4d7c-913e-bea5f98e6975.mp3?_=1796366261&ps=d502f0bc-28d3-4bcf-9a93-7178f536e89c",
-      "duree": 520
+        "Marc Frochaux Production"
+      ]
     },
     {
-      "titre": "Noël au soleil ! – Jour 3",
-      "date": "2026-12-03",
-      "noms": [
+      "t": "Noël au soleil ! – Jour 3",
+      "d": "2026-12-03",
+      "n": [
         "Mamie Merveille",
         "Christine Pompéï Avec",
         "Julie Winz Réalisation",
-        "Marc Frochaux Production",
-        "Julie Winz"
-      ],
-      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/bfbdf929-e56f-4105-8929-e40c54eb1228.mp3?_=1796278057&ps=d502f0bc-28d3-4bcf-9a93-7178f536e89c",
-      "duree": 469
+        "Marc Frochaux Production"
+      ]
     },
     {
-      "titre": "A lʹabordage ! – Jour 2",
-      "date": "2026-12-02",
-      "noms": [
+      "t": "A lʹabordage ! – Jour 2",
+      "d": "2026-12-02",
+      "n": [
         "Christine Pompéï Avec",
         "Julie Winz Réalisation",
-        "Marc Frochaux Production",
-        "Julie Winz"
-      ],
-      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/03e700ed-8726-43e2-9b71-05b2a00ed9a0.mp3?_=1796194356&ps=d502f0bc-28d3-4bcf-9a93-7178f536e89c",
-      "duree": 469
+        "Marc Frochaux Production"
+      ]
     },
     {
-      "titre": "Mamie Merveille – Jour 1",
-      "date": "2026-12-01",
-      "noms": [
+      "t": "Mamie Merveille – Jour 1",
+      "d": "2026-12-01",
+      "n": [
         "Mamie Merveille",
         "Christine Pompéï Avec",
         "Julie Winz Réalisation",
-        "Marc Frochaux Production",
-        "Julie Winz"
-      ],
-      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/80bd2c33-67af-4e30-8b13-571a0fa1e1b1.mp3?_=1796105256&ps=d502f0bc-28d3-4bcf-9a93-7178f536e89c",
-      "duree": 385
+        "Marc Frochaux Production"
+      ]
+    },
+    {
+      "t": "L'incroyable Noël de Mamie-Merveille – Bande-annonce",
+      "d": "2026-11-29",
+      "n": [
+        "L'incroyable Noël de Mamie-Merveille",
+        "Incroyable Noël de Mamie Merveille",
+        "Mamie Merveille",
+        "Noël de Mamie Merveille",
+        "Christine Pompéï Avec"
+      ]
+    },
+    {
+      "t": "Papi et la magie de Noël",
+      "d": "2026-11-29",
+      "n": [
+        "Bibliothèque Sonore Romande",
+        "Jonathan Haslebacher",
+        "Julie Racine"
+      ]
+    },
+    {
+      "t": "Danger pour les sangliers !",
+      "d": "2026-11-22",
+      "n": [
+        "José Moreno",
+        "Pauline Vrolixs"
+      ]
+    },
+    {
+      "t": "Alix la Reine de la Soupe",
+      "d": "2026-11-15",
+      "n": [
+        "Alix la Reine",
+        "José Moreno"
+      ]
+    },
+    {
+      "t": "Monsieur Zou lʹécureuil roux",
+      "d": "2026-11-08",
+      "n": [
+        "Monsieur Zou",
+        "David Golan"
+      ]
+    },
+    {
+      "t": "Souricette a des ennuis",
+      "d": "2026-11-01",
+      "n": [
+        "Rodolphe Bauchau"
+      ]
+    },
+    {
+      "t": "Le train de la gourmandise",
+      "d": "2026-10-25",
+      "n": [
+        "Bec Sucré",
+        "Rodolphe Bauchau"
+      ]
+    },
+    {
+      "t": "Le royaume des bêtises",
+      "d": "2026-10-18",
+      "n": [
+        "David Golan"
+      ]
+    },
+    {
+      "t": "Gabin ne sait pas dire non",
+      "d": "2026-10-11",
+      "n": [
+        "José Moreno"
+      ]
+    },
+    {
+      "t": "Augustin nʹest pas du matin",
+      "d": "2026-10-04",
+      "n": [
+        "David Golan"
+      ]
+    },
+    {
+      "t": "La peine de cœur dʹIsaac le tracteur",
+      "d": "2026-09-27",
+      "n": [
+        "José Moreno"
+      ]
+    },
+    {
+      "t": "Lily, la licorne qui veut être libre !",
+      "d": "2026-09-20",
+      "n": [
+        "Samuel Morier-Genoud"
+      ]
+    },
+    {
+      "t": "Trop peur dʹaller chez le coiffeur !",
+      "d": "2026-09-13",
+      "n": [
+        "Marc Frochaux"
+      ]
+    },
+    {
+      "t": "Esmée la couleuvre mal-aimée",
+      "d": "2026-09-06",
+      "n": [
+        "Sandro Lisci"
+      ]
+    },
+    {
+      "t": "Le super-pouvoir de la sieste",
+      "d": "2026-08-30",
+      "n": [
+        "David Golan"
+      ]
+    },
+    {
+      "t": "Ernest veut être lui-même",
+      "d": "2026-08-23",
+      "n": [
+        "Jérôme Nussbaum"
+      ]
+    },
+    {
+      "t": "La vie en chansons",
+      "d": "2026-08-16",
+      "n": [
+        "Amélie Buri"
+      ]
+    },
+    {
+      "t": "Dans le jardin de Mathilde",
+      "d": "2026-07-19",
+      "n": [
+        "Catherine Louis"
+      ]
+    },
+    {
+      "t": "Les jeux de Karlito, le petit robot",
+      "d": "2026-07-05",
+      "n": [
+        "Mathias Forbach"
+      ]
+    },
+    {
+      "t": "Les poux ça gratte !",
+      "d": "2026-06-28",
+      "n": [
+        "Jérôme Nussbaum"
+      ]
+    },
+    {
+      "t": "Petits et gros bobos",
+      "d": "2026-06-21",
+      "n": [
+        "Sandro Lisci"
+      ]
+    },
+    {
+      "t": "Rébellion chez les moutons",
+      "d": "2026-06-14",
+      "n": [
+        "Jenay Costantini-Loetscher",
+        "Sandro Lisci",
+        "Aline Blanchard"
+      ]
+    },
+    {
+      "t": "Pas question de déménager !",
+      "d": "2026-06-07",
+      "n": [
+        "Marc Frochaux",
+        "Aline Blanchard"
+      ]
+    },
+    {
+      "t": "La recette secrète de grand-papa",
+      "d": "2026-05-31",
+      "n": [
+        "Lanterne Magique",
+        "Marc Frochaux"
+      ]
+    },
+    {
+      "t": "Charlie doit faire du rangement",
+      "d": "2026-05-24",
+      "n": [
+        "Sandro Lisci"
+      ]
+    },
+    {
+      "t": "Mumu, la tortue pressée",
+      "d": "2026-05-17",
+      "n": [
+        "Alors Millie",
+        "Sandro Lisci"
+      ]
+    },
+    {
+      "t": "Sofia en voit de toutes les couleurs",
+      "d": "2026-05-10",
+      "n": [
+        "Sandro Lisci"
+      ]
+    },
+    {
+      "t": "Léon a un plâtre",
+      "d": "2026-05-03",
+      "n": [
+        "José Moreno"
+      ]
+    },
+    {
+      "t": "Le ramdam des fleurs de printemps",
+      "d": "2026-04-26",
+      "n": [
+        "Sandro Lisci"
+      ]
+    },
+    {
+      "t": "Maya aime beaucoup le chocolat",
+      "d": "2026-04-05",
+      "n": [
+        "Christine Pompé Anouck Merz",
+        "Sandro Lisci"
+      ]
+    },
+    {
+      "t": "Pipou le poussin",
+      "d": "2026-03-29",
+      "n": [
+        "José Moreno"
+      ]
+    },
+    {
+      "t": "Choukiki, le lièvre qui change dʹhabit",
+      "d": "2026-03-22",
+      "n": [
+        "Sandro Lisci"
+      ]
     }
-  ],
-  "derniere_activite": "2026-12-05",
-  "frequence_jours": 1
+  ]
 }

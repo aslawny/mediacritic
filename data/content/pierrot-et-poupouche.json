@@ -17,7 +17,7 @@
       "url": "https://podcasts.apple.com/fr/podcast/pierrot-et-poupouche/id1854419184?uo=2",
       "trackId": 1854419184,
       "rating": 4.5,
-      "ratingCount": 363,
+      "ratingCount": 362,
       "episodeCount": null
     }
   },
@@ -27,7 +27,7 @@
     "famille"
   ],
   "addedAt": "2026-05-16",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-13",
   "avis_publics": {
     "source": "apple",
     "boutique": "fr",
@@ -56,6 +56,18 @@
   },
   "episodes_recents": [
     {
+      "titre": "Pierrot et Poupouche au marché de Noël",
+      "date": "2026-12-12",
+      "audio": "https://sphinx.acast.com/p/open/s/6915fcb37a0043834aea013c/e/6b1bc61777a3c25383c9abb8/media.mp3",
+      "duree": 440
+    },
+    {
+      "titre": "Épisode #3 spécial chanson",
+      "date": "2026-12-09",
+      "audio": "https://sphinx.acast.com/p/open/s/6915fcb37a0043834aea013c/e/6b192c0d94cc81165faa3338/media.mp3",
+      "duree": 883
+    },
+    {
       "titre": "Pierrot et Poupouche réclament un chien",
       "date": "2026-12-05",
       "audio": "https://sphinx.acast.com/p/open/s/6915fcb37a0043834aea013c/e/6b13c86f1f77d4a3152d6fe9/media.mp3",
@@ -72,20 +84,87 @@
       "date": "2026-11-21",
       "audio": "https://sphinx.acast.com/p/open/s/6915fcb37a0043834aea013c/e/6b0063034f7f96174d87bd90/media.mp3",
       "duree": 494
-    },
-    {
-      "titre": "Pierrot et Poupouche et les poux",
-      "date": "2026-11-14",
-      "audio": "https://sphinx.acast.com/p/open/s/6915fcb37a0043834aea013c/e/6af6cff51f9433e997ac53fe/media.mp3",
-      "duree": 406
-    },
-    {
-      "titre": "Épisode #2 spécial chanson",
-      "date": "2026-11-11",
-      "audio": "https://sphinx.acast.com/p/open/s/6915fcb37a0043834aea013c/e/6af38f3fc2a93694e23fc620/media.mp3",
-      "duree": 468
     }
   ],
-  "derniere_activite": "2026-12-05",
-  "frequence_jours": 6
+  "derniere_activite": "2026-12-12",
+  "frequence_jours": 4,
+  "passages": [
+    {
+      "t": "La liste au Père Noël de Pierrot et Poupouche",
+      "d": "2026-11-28",
+      "n": [
+        "Père Noël de Pierrot"
+      ]
+    },
+    {
+      "t": "Pierrot et Poupouche font la fête à Rennes",
+      "d": "2026-10-31",
+      "n": [
+        "Céline Kallmann",
+        "Alexandre Ferreira",
+        "Benjamin Muller"
+      ]
+    },
+    {
+      "t": "Pierrot et Poupouche font la fête à Caen",
+      "d": "2026-10-31",
+      "n": [
+        "Céline Kallmann",
+        "Alexandre Ferreira",
+        "Benjamin Muller"
+      ]
+    },
+    {
+      "t": "Pierrot et Poupouche font la fête à Bordeaux",
+      "d": "2026-10-31",
+      "n": [
+        "Rocher de Palmer",
+        "Céline Kallmann",
+        "Alexandre Ferreira",
+        "Benjamin Muller"
+      ]
+    },
+    {
+      "t": "Pierrot, Poupouche et le consentement",
+      "d": "2026-06-10",
+      "n": [
+        "Benjamin Muller",
+        "Céline Kallmann",
+        "Alexandre Ferreira"
+      ]
+    },
+    {
+      "t": "Pierrot et Poupouche fêtent leur anniversaire",
+      "d": "2026-06-06",
+      "n": [
+        "Ticket Master"
+      ]
+    },
+    {
+      "t": "Pierrot et Poupouche et l'ami imaginaire",
+      "d": "2026-03-07",
+      "n": [
+        "Celui de Pierrot"
+      ]
+    },
+    {
+      "t": "Pierrot et Poupouche à la piscine",
+      "d": "2026-02-21",
+      "n": [
+        "Céline Kallmann",
+        "Alexandre Ferreira",
+        "Benjamin Muller"
+      ]
+    },
+    {
+      "t": "La nounou de Pierrot et Poupouche",
+      "d": "2026-02-14",
+      "n": [
+        "Poupouche Si",
+        "Céline Kallmann",
+        "Alexandre Ferreira",
+        "Benjamin Muller"
+      ]
+    }
+  ]
 }

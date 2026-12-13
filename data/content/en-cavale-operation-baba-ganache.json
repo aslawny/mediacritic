@@ -25,7 +25,7 @@
     "fiction"
   ],
   "addedAt": "2026-12-01",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-13",
   "avis_publics": {
     "source": "apple",
     "boutique": "fr",
@@ -56,34 +56,333 @@
     {
       "titre": "Bande Annonce - Opération Baba Ganache",
       "date": "2026-11-09",
+      "noms": [
+        "Opération Baba Ganache",
+        "Guy Mauve",
+        "Académie des Enfants Espions"
+      ],
       "audio": "https://anchor.fm/s/1060952c0/podcast/play/103971298/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-5-11%2F401964526-48000-2-4af7d10bcad5f5b4.mp3",
       "duree": 74
     },
     {
       "titre": "Prologue 1/3 - Opération Baba Ganache CALENDRIER DE L’AVENT’URE EN CAVALE",
       "date": "2026-11-09",
+      "noms": [
+        "En Cavale",
+        "Opération Baba Ganache",
+        "Ygène Zbond",
+        "Académie des Enfants Espions",
+        "Top Secret",
+        "Éditions En",
+        "Monkey Sound",
+        "Gwenn Lebreton"
+      ],
       "audio": "https://anchor.fm/s/1060952c0/podcast/play/103971292/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-5-11%2F401964527-48000-2-10dd89c799fcc59d.mp3",
       "duree": 272
     },
     {
       "titre": "Prologue 2/3 - Opération Baba Ganache CALENDRIER DE L’AVENT’URE EN CAVALE",
       "date": "2026-11-09",
+      "noms": [
+        "En Cavale",
+        "Opération Baba Ganache",
+        "Ygène Zbond",
+        "Académie des Enfants Espions",
+        "Top Secret",
+        "Éditions En",
+        "Monkey Sound",
+        "Gwenn Lebreton"
+      ],
       "audio": "https://anchor.fm/s/1060952c0/podcast/play/103971287/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-5-11%2F401964511-48000-2-6e673782a7011731.mp3",
       "duree": 262
     },
     {
       "titre": "Prologue 3/3 - Opération Baba Ganache CALENDRIER DE L’AVENT’URE EN CAVALE",
       "date": "2026-11-09",
+      "noms": [
+        "En Cavale",
+        "Opération Baba Ganache",
+        "Ygène Zbond",
+        "Académie des Enfants Espions",
+        "Top Secret",
+        "Éditions En",
+        "Monkey Sound",
+        "Gwenn Lebreton"
+      ],
       "audio": "https://anchor.fm/s/1060952c0/podcast/play/103971289/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-5-11%2F401964519-48000-2-1134e31691cba5b0.mp3",
       "duree": 258
     },
     {
       "titre": "Épisode 1/24 - Opération Baba Ganache CALENDRIER DE L’AVENT’URE EN CAVALE",
       "date": "2026-11-09",
+      "noms": [
+        "En Cavale",
+        "Opération Baba Ganache",
+        "Agent Polka",
+        "Académie des Enfants Espions",
+        "Éditions En Cavale Coordination",
+        "Souffleuse Enregistrement",
+        "Monkey Sound Studio Narration",
+        "Gwenn Lebreton"
+      ],
       "audio": "https://anchor.fm/s/1060952c0/podcast/play/103971309/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-5-11%2F401964537-48000-2-534eb1d8714b3837.mp3",
       "duree": 673
     }
   ],
   "derniere_activite": "2026-11-09",
-  "frequence_jours": 0
+  "frequence_jours": 0,
+  "passages": [
+    {
+      "t": "Bande Annonce - Opération Baba Ganache",
+      "d": "2026-11-09",
+      "n": [
+        "Bande Annonce",
+        "Guy Mauve",
+        "Académie des Enfants Espions"
+      ]
+    },
+    {
+      "t": "Prologue 1/3 - Opération Baba Ganache CALENDRIER DE L’AVENT’URE EN CAVALE",
+      "d": "2026-11-09",
+      "n": [
+        "Ygène Zbond",
+        "Académie des Enfants Espions",
+        "Top Secret",
+        "Éditions En",
+        "Monkey Sound"
+      ]
+    },
+    {
+      "t": "Prologue 2/3 - Opération Baba Ganache CALENDRIER DE L’AVENT’URE EN CAVALE",
+      "d": "2026-11-09",
+      "n": [
+        "Ygène Zbond",
+        "Académie des Enfants Espions",
+        "Top Secret",
+        "Éditions En",
+        "Monkey Sound"
+      ]
+    },
+    {
+      "t": "Prologue 3/3 - Opération Baba Ganache CALENDRIER DE L’AVENT’URE EN CAVALE",
+      "d": "2026-11-09",
+      "n": [
+        "Ygène Zbond",
+        "Académie des Enfants Espions",
+        "Top Secret",
+        "Éditions En",
+        "Monkey Sound"
+      ]
+    },
+    {
+      "t": "Épisode 1/24 - Opération Baba Ganache CALENDRIER DE L’AVENT’URE EN CAVALE",
+      "d": "2026-11-09",
+      "n": [
+        "Agent Polka",
+        "Académie des Enfants Espions",
+        "Gwenn Lebreton"
+      ]
+    },
+    {
+      "t": "Épisode 2/24 - Opération Baba Ganache CALENDRIER DE L’AVENT’URE EN CAVALE",
+      "d": "2026-11-09",
+      "n": [
+        "Académie des Enfants Espions",
+        "Gwenn Lebreton",
+        "Bruno Munda Faux"
+      ]
+    },
+    {
+      "t": "Épisode 3/24 - Opération Baba Ganache CALENDRIER DE L’AVENT’URE EN CAVALE",
+      "d": "2026-11-09",
+      "n": [
+        "Fabrique Gourmande",
+        "Duchesse de Sucrétine",
+        "Salon de Thé"
+      ]
+    },
+    {
+      "t": "Épisode 4/24 - Opération Baba Ganache CALENDRIER DE L’AVENT’URE EN CAVALE",
+      "d": "2026-11-09",
+      "n": [
+        "Guy Mauve",
+        "Salon de Thé Chic"
+      ]
+    },
+    {
+      "t": "Épisode 5/24 - Opération Baba Ganache CALENDRIER DE L’AVENT’URE EN CAVALE",
+      "d": "2026-11-09",
+      "n": [
+        "Hier Astraux",
+        "Fabrique Gourmande",
+        "Guy Mauve"
+      ]
+    },
+    {
+      "t": "Épisode 6/24 - Opération Baba Ganache CALENDRIER DE L’AVENT’URE EN CAVALE",
+      "d": "2026-11-09",
+      "n": [
+        "Fabrique Gourmande",
+        "Docteur Glucose"
+      ]
+    },
+    {
+      "t": "Épisode 7/24 - Opération Baba Ganache CALENDRIER DE L’AVENT’URE EN CAVALE",
+      "d": "2026-11-09",
+      "n": [
+        "Docteur Glucose",
+        "Gwenn Lebreton"
+      ]
+    },
+    {
+      "t": "Épisode 8/24 - Opération Baba Ganache CALENDRIER DE L’AVENT’URE EN CAVALE",
+      "d": "2026-11-09",
+      "n": [
+        "Salle du Musée",
+        "Gwenn Lebreton"
+      ]
+    },
+    {
+      "t": "Épisode 9/24 - Opération Baba Ganache CALENDRIER DE L’AVENT’URE EN CAVALE",
+      "d": "2026-11-09",
+      "n": [
+        "Suprême Maïté",
+        "Confrérie des Confituriers"
+      ]
+    },
+    {
+      "t": "Épisode 10/24 - Opération Baba Ganache CALENDRIER DE L’AVENT’URE EN CAVALE",
+      "d": "2026-11-09",
+      "n": [
+        "Suprême Maïté",
+        "Confrérie des Confituriers",
+        "Suprême Baratte"
+      ]
+    },
+    {
+      "t": "Épisode 11/24 - Opération Baba Ganache CALENDRIER DE L’AVENT’URE EN CAVALE",
+      "d": "2026-11-09",
+      "n": [
+        "Salle du Musée",
+        "Gwenn Lebreton"
+      ]
+    },
+    {
+      "t": "Épisode 12/24 - Opération Baba Ganache CALENDRIER DE L’AVENT’URE EN CAVALE",
+      "d": "2026-11-09",
+      "n": [
+        "Gwenn Lebreton",
+        "Bruno Munda Faux"
+      ]
+    },
+    {
+      "t": "Épisode 13/24 - Opération Baba Ganache CALENDRIER DE L’AVENT’URE EN CAVALE",
+      "d": "2026-11-09",
+      "n": [
+        "Baronne Von Croquant",
+        "Station Saint"
+      ]
+    },
+    {
+      "t": "Épisode 14/24 - Opération Baba Ganache CALENDRIER DE L’AVENT’URE EN CAVALE",
+      "d": "2026-11-09",
+      "n": [
+        "Salle du Musée",
+        "Gwenn Lebreton",
+        "Bruno Munda Faux"
+      ]
+    },
+    {
+      "t": "Épisode 15/24 - Opération Baba Ganache CALENDRIER DE L’AVENT’URE EN CAVALE",
+      "d": "2026-11-09",
+      "n": [
+        "Guy Mauve",
+        "Source de Chocolat"
+      ]
+    },
+    {
+      "t": "Épisode 16/24 - Opération Baba Ganache CALENDRIER DE L’AVENT’URE EN CAVALE",
+      "d": "2026-11-09",
+      "n": [
+        "Duchesse de Sucrétine",
+        "Vacherin Exquis"
+      ]
+    },
+    {
+      "t": "Épisode 17/24 - Opération Baba Ganache CALENDRIER DE L’AVENT’URE EN CAVALE",
+      "d": "2026-11-09",
+      "n": [
+        "Duchesse de Sucrétine",
+        "Salle des Tests"
+      ]
+    },
+    {
+      "t": "Épisode 18/24 - Opération Baba Ganache CALENDRIER DE L’AVENT’URE EN CAVALE",
+      "d": "2026-11-09",
+      "n": [
+        "Duchesse de Sucrétine",
+        "Fabrique Gourmande",
+        "Suprême Maïté",
+        "Salle des Tests"
+      ]
+    },
+    {
+      "t": "Épisode 19/24 - Opération Baba Ganache CALENDRIER DE L’AVENT’URE EN CAVALE",
+      "d": "2026-11-09",
+      "n": [
+        "Salle des Tests",
+        "Fabrique Gourmande"
+      ]
+    },
+    {
+      "t": "Épisode 20/24 - Opération Baba Ganache CALENDRIER DE L’AVENT’URE EN CAVALE",
+      "d": "2026-11-09",
+      "n": [
+        "Duchesse de Sucrétine",
+        "Salle des Tests"
+      ]
+    },
+    {
+      "t": "Épisode 21/24 - Opération Baba Ganache CALENDRIER DE L’AVENT’URE EN CAVALE",
+      "d": "2026-11-09",
+      "n": [
+        "Salle des Tests",
+        "Fabrique Gourmande"
+      ]
+    },
+    {
+      "t": "Épisode 22/24 - Opération Baba Ganache CALENDRIER DE L’AVENT’URE EN CAVALE",
+      "d": "2026-11-09",
+      "n": [
+        "Fabrique Gourmande",
+        "Source de Chocolat Chaud",
+        "Salle des Tests",
+        "Salon de Thé"
+      ]
+    },
+    {
+      "t": "Épisode 23/24 - Opération Baba Ganache CALENDRIER DE L’AVENT’URE EN CAVALE",
+      "d": "2026-11-09",
+      "n": [
+        "Duchesse de Sucrétine",
+        "Suprême Maïté"
+      ]
+    },
+    {
+      "t": "Épisode 24/24 - Opération Baba Ganache CALENDRIER DE L’AVENT’URE EN CAVALE",
+      "d": "2026-11-09",
+      "n": [
+        "Duchesse de Sucrétine",
+        "Gwenn Lebreton",
+        "Bruno Munda Faux"
+      ]
+    },
+    {
+      "t": "Épilogue - Opération Baba Ganache CALENDRIER DE L’AVENT’URE EN CAVALE",
+      "d": "2026-11-09",
+      "n": [
+        "Académie des Enfants Espions"
+      ]
+    }
+  ]
 }

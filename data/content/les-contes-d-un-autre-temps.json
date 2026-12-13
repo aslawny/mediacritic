@@ -15,7 +15,7 @@
       "url": "https://podcasts.apple.com/fr/podcast/les-contes-dun-autre-temps/id1659379639?uo=2",
       "trackId": 1659379639,
       "rating": 4.1,
-      "ratingCount": 650,
+      "ratingCount": 652,
       "episodeCount": null
     }
   },
@@ -25,7 +25,7 @@
     "famille"
   ],
   "addedAt": "2026-05-16",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-13",
   "avis_publics": {
     "source": "apple",
     "boutique": "fr",
@@ -54,6 +54,12 @@
   },
   "episodes_recents": [
     {
+      "titre": "Le dragon, la princesse et le chevalier.",
+      "date": "2026-12-10",
+      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/de2c0467-bfa0-4cc4-8fc0-27d3db6f8e83.mp3?_=1709308777",
+      "duree": 1013
+    },
+    {
       "titre": "Les sept ponts de brume",
       "date": "2026-12-03",
       "noms": [
@@ -79,14 +85,67 @@
       "date": "2026-11-12",
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/ce9e80a8-6b19-467f-8676-a2dfc8f8145d.mp3?_=1755510344",
       "duree": 815
-    },
-    {
-      "titre": "Lonndir, la ville des chants",
-      "date": "2026-11-05",
-      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/f1c66dee-2dd6-4610-964e-c49801081fa7.mp3?_=1753454207",
-      "duree": 844
     }
   ],
-  "derniere_activite": "2026-12-03",
-  "frequence_jours": 7
+  "derniere_activite": "2026-12-10",
+  "frequence_jours": 7,
+  "passages": [
+    {
+      "t": "Les sept ponts de brume",
+      "d": "2026-12-03",
+      "n": [
+        "Sept Ponts de Brume"
+      ]
+    },
+    {
+      "t": "Les géants de pierre",
+      "d": "2026-10-22",
+      "n": [
+        "Géants de Pierre"
+      ]
+    },
+    {
+      "t": "L'Enfant des vents",
+      "d": "2026-09-24",
+      "n": [
+        "Enfant des Vents"
+      ]
+    },
+    {
+      "t": "Hilda du hameau de Garm",
+      "d": "2026-09-03",
+      "n": [
+        "Hilda du Hameau de Garm"
+      ]
+    },
+    {
+      "t": "La cité des arbres-mémoire",
+      "d": "2026-08-27",
+      "n": [
+        "Cité des Arbres-Mémoire"
+      ]
+    },
+    {
+      "t": "Le marais des lanternes",
+      "d": "2026-06-18",
+      "n": [
+        "Marais des Lanternes"
+      ]
+    },
+    {
+      "t": "La nuit de Krampus",
+      "d": "2026-06-11",
+      "n": [
+        "Nuit de Krampus"
+      ]
+    },
+    {
+      "t": "La vallée des cent horloges",
+      "d": "2026-05-21",
+      "n": [
+        "Vallée des Cent Horloges",
+        "Maître du Temps"
+      ]
+    }
+  ]
 }

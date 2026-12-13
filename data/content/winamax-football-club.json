@@ -25,7 +25,7 @@
     "news"
   ],
   "addedAt": "2026-05-16",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-13",
   "avis_publics": {
     "source": "apple",
     "boutique": "fr",
@@ -54,56 +54,504 @@
   },
   "episodes_recents": [
     {
-      "titre": "WFC - PSG : Godts peut-il faire oublier Doué ?",
-      "date": "2026-12-05",
+      "titre": "WFC - Regragui : le profil idéal pour le Stade Rennais ?",
+      "date": "2026-12-12",
       "noms": [
-        "Michael Olise",
-        "Sven Ulreich"
+        "Hugo Lloris",
+        "Walid Regragui",
+        "Stade Rennais",
+        "Franck Haise"
       ],
-      "audio": "https://track.podcastics.com/1049/442863.mp3",
-      "duree": 3925
+      "audio": "https://track.podcastics.com/1049/445736.mp3",
+      "duree": 3457
     },
     {
-      "titre": "WFC PREVIEW - Tottenham vs Arsenal : acte fondateur pour De Zerbi ?",
-      "date": "2026-12-04",
+      "titre": "WFC PREVIEW - OL vs OM : le tournant de la saison ? (Preview)",
+      "date": "2026-12-11",
       "noms": [
+        "Lassine Sinayoko"
+      ],
+      "audio": "https://track.podcastics.com/1049/445641.mp3",
+      "duree": 5654
+    },
+    {
+      "titre": "WFC LE DEBRIEF - OM vs Celta Vigo (1-1) & OL vs Union SG (2-2) / Ligue Europa",
+      "date": "2026-12-10",
+      "noms": [
+        "Celta Vigo",
+        "Ligue Europa"
+      ],
+      "audio": "https://track.podcastics.com/1049/445586.mp3",
+      "duree": 4179
+    },
+    {
+      "titre": "WFC - Thauvin : le meilleur match de sa carrière en LDC ?",
+      "date": "2026-12-10",
+      "noms": [
+        "Racing Club de Lens",
+        "L'aventure Digard",
+        "Slovan Bratislava"
+      ],
+      "audio": "https://track.podcastics.com/1049/445486.mp3",
+      "duree": 3965
+    },
+    {
+      "titre": "WFC LE DEBRIEF - Les notes de Arsenal - Real Madrid (2-4) / Ligue des Champions",
+      "date": "2026-12-09",
+      "noms": [
+        "Real Madrid",
+        "Declan Rice"
+      ],
+      "audio": "https://track.podcastics.com/1049/444698.mp3",
+      "duree": 972
+    }
+  ],
+  "derniere_activite": "2026-12-12",
+  "frequence_jours": 0,
+  "passages": [
+    {
+      "t": "WFC - Regragui : le profil idéal pour le Stade Rennais ?",
+      "d": "2026-12-12",
+      "n": [
+        "Stade Rennais",
+        "Hugo Lloris",
+        "Walid Regragui",
+        "Franck Haise"
+      ]
+    },
+    {
+      "t": "WFC PREVIEW - OL vs OM : le tournant de la saison ? (Preview)",
+      "d": "2026-12-11",
+      "n": [
+        "Lassine Sinayoko"
+      ]
+    },
+    {
+      "t": "WFC LE DEBRIEF - OM vs Celta Vigo (1-1) & OL vs Union SG (2-2) / Ligue Europa",
+      "d": "2026-12-10",
+      "n": [
+        "Celta Vigo",
+        "Ligue Europa"
+      ]
+    },
+    {
+      "t": "WFC - Thauvin : le meilleur match de sa carrière en LDC ?",
+      "d": "2026-12-10",
+      "n": [
+        "Racing Club de Lens",
+        "L'aventure Digard",
+        "Slovan Bratislava"
+      ]
+    },
+    {
+      "t": "WFC LE DEBRIEF - Les notes de Arsenal - Real Madrid (2-4) / Ligue des Champions",
+      "d": "2026-12-09",
+      "n": [
+        "Real Madrid",
+        "Declan Rice"
+      ]
+    },
+    {
+      "t": "WFC LE DEBRIEF - Arsenal vs Real Madrid (2-4) / Ligue des Champions",
+      "d": "2026-12-09",
+      "n": [
+        "Real Madrid",
+        "Debrief de Arsenal",
+        "Kylian Mbappé"
+      ]
+    },
+    {
+      "t": "WFC - Barça 2-1 Man City : un succès taille patron ?",
+      "d": "2026-12-09",
+      "n": [
+        "Man City",
+        "Manchester City",
+        "Lionel Messi",
+        "Bayern Munich",
+        "Slavia Prague"
+      ]
+    },
+    {
+      "t": "WFC LE DEBRIEF - Les notes de Aston Villa - PSG (1-1) / Ligue des Champions",
+      "d": "2026-12-08",
+      "n": [
+        "Aston Villa",
+        "Debrief de Aston Villa"
+      ]
+    },
+    {
+      "t": "WFC LE DEBRIEF - Aston Villa - PSG (1-1) / Ligue des Champions",
+      "d": "2026-12-08",
+      "n": [
+        "Aston Villa",
+        "Debrief de Aston Villa"
+      ]
+    },
+    {
+      "t": "WFC - PSG : un gros test face à Aston Villa ?",
+      "d": "2026-12-08",
+      "n": [
+        "Aston Villa",
+        "Paris Saint Germain",
+        "Villa Park",
+        "Désiré Doué",
+        "Khvitcha Kvaratskelia"
+      ]
+    },
+    {
+      "t": "WFC LE MAG - OM deuxième : un exploit signé Genesio ?",
+      "d": "2026-12-07",
+      "n": [
+        "Olympique de Marseille",
+        "Real Madrid",
+        "Athletic Bilbao",
+        "Atlético de Madrid",
+        "Real Betis"
+      ]
+    },
+    {
+      "t": "WFC - Chelsea 3-0 Liverpool : Estevao doit-il être titulaire ?",
+      "d": "2026-12-06",
+      "n": [
+        "Crystal Palace",
+        "Xabi Alonso",
+        "Celta Vigo"
+      ]
+    },
+    {
+      "t": "WFC - PSG : Godts peut-il faire oublier Doué ?",
+      "d": "2026-12-05",
+      "n": [
+        "Michael Olise",
+        "Sven Ulreich"
+      ]
+    },
+    {
+      "t": "WFC PREVIEW - Tottenham vs Arsenal : acte fondateur pour De Zerbi ?",
+      "d": "2026-12-04",
+      "n": [
         "Nord de Londres",
         "Roberto De Zerbi",
         "Amine Gouiri"
-      ],
-      "audio": "https://track.podcastics.com/1049/442707.mp3",
-      "duree": 5581
+      ]
     },
     {
-      "titre": "WFC - Real Madrid : une Arda Güler dépendance ?",
-      "date": "2026-12-03",
-      "noms": [
+      "t": "WFC - Real Madrid : une Arda Güler dépendance ?",
+      "d": "2026-12-03",
+      "n": [
         "Real Madrid",
+        "Arda Güler",
         "San Sebastian",
         "Real Sociedad",
-        "Arda Güler",
         "Jose Mourinho"
-      ],
-      "audio": "https://track.podcastics.com/1049/442106.mp3",
-      "duree": 4150
+      ]
     },
     {
-      "titre": "WFC - Barcola à Liverpool : le risque du fiasco ?",
-      "date": "2026-12-02",
-      "noms": [
+      "t": "WFC - Barcola à Liverpool : le risque du fiasco ?",
+      "d": "2026-12-02",
+      "n": [
         "Premier League",
         "Bradley Barcola"
-      ],
-      "audio": "https://track.podcastics.com/1049/442007.mp3",
-      "duree": 4000
+      ]
     },
     {
-      "titre": "WFC LA TRIBUNE - Cherki, la saison de foot, Barça : débattez en direct dans le WFC !",
-      "date": "2026-12-01",
-      "audio": "https://track.podcastics.com/1049/441838.mp3",
-      "duree": 3913
+      "t": "WFC LE MAG - Barça vs Real Madrid : la Liga a-t-elle basculé ?",
+      "d": "2026-11-30",
+      "n": [
+        "Real Madrid",
+        "Atlético de Madrid",
+        "En France",
+        "Manchester City"
+      ]
+    },
+    {
+      "t": "WFC - Manchester United : en route vers le Championship ?",
+      "d": "2026-11-29",
+      "n": [
+        "Manchester United",
+        "Old Trafford",
+        "Red Devils",
+        "Premier League",
+        "Man Utd"
+      ]
+    },
+    {
+      "t": "WFC - Haise viré : fiasco à Rennes ?",
+      "d": "2026-11-28",
+      "n": [
+        "Stade Brestois",
+        "Franck Haise",
+        "Stade Rennais",
+        "Après Haise",
+        "Arnaud Pouille"
+      ]
+    },
+    {
+      "t": "WFC PREVIEW - Arsenal vs Manchester City : déjà un match du titre ?",
+      "d": "2026-11-27",
+      "n": [
+        "Manchester City",
+        "Premier League",
+        "Borussia Dortmund",
+        "Serhou Guirassy",
+        "Bayer Leverkusen"
+      ]
+    },
+    {
+      "t": "WFC LE DEBRIEF - OM vs Levski Sofia (1-0) & OL vs Lillestrom (0-0) / Ligue Europa",
+      "d": "2026-11-26",
+      "n": [
+        "Levski Sofia",
+        "Ligue Europa"
+      ]
+    },
+    {
+      "t": "WFC - Lille 2-1 Bayern Munich : la victoire et l'espoir ?",
+      "d": "2026-11-26",
+      "n": [
+        "Bayern Munich",
+        "Davide Ancelotti",
+        "Jour de Ligue Europa",
+        "Ligue Conférence",
+        "Norvégiens de Lillestrom"
+      ]
+    },
+    {
+      "t": "WFC LE DEBRIEF - PSG vs AS Rome (2-2) / Ligue des Champions",
+      "d": "2026-11-25",
+      "n": [
+        "Paris Saint-Germain"
+      ]
+    },
+    {
+      "t": "WFC - Sénégal champion d'Afrique : fin de la mascarade ?",
+      "d": "2026-11-25",
+      "n": [
+        "Tribunal Arbitral du Sport",
+        "Confédération Africaine de Football",
+        "En Ligue",
+        "Manchester City"
+      ]
+    },
+    {
+      "t": "WFC LE DEBRIEF - Real Madrid vs PSV Eindhoven (5-1) / Ligue des Champions",
+      "d": "2026-11-24",
+      "n": [
+        "Real Madrid",
+        "Debrief de Real Madrid"
+      ]
+    },
+    {
+      "t": "WFC LE DEBRIEF - Les notes de Real Madrid vs PSV Eindhoven (5-1) / Ligue des Champions",
+      "d": "2026-11-24",
+      "n": [
+        "Real Madrid"
+      ]
+    },
+    {
+      "t": "WFC - Lens : Digard peut-il relancer la machine ?",
+      "d": "2026-11-24",
+      "n": [
+        "Didier Digard",
+        "Premier League"
+      ]
+    },
+    {
+      "t": "WFC LE MAG- Doué OUT : la saison du PSG a-t-elle basculé ?",
+      "d": "2026-11-23",
+      "n": [
+        "Désiré Doué",
+        "Khvicha Kvaratskhelia",
+        "Paris Saint-Germain"
+      ]
+    },
+    {
+      "t": "WFC - Carlos Espi : plus qu'un remplaçant au Real Madrid ?",
+      "d": "2026-11-22",
+      "n": [
+        "Carlos Espi",
+        "Real Madrid",
+        "Celta Vigo",
+        "José Mourinho",
+        "Carlos Vicens"
+      ]
+    },
+    {
+      "t": "WFC - Kane out : saisons en danger pour le Bayern Munich ?",
+      "d": "2026-11-21",
+      "n": [
+        "Bayern Munich",
+        "Michael Olise",
+        "Harry Kane",
+        "Luis Diaz",
+        "Ligue des Nations"
+      ]
+    },
+    {
+      "t": "WFC PREVIEW - Liverpool vs Manchester United : première corsée pour Pochettino ?",
+      "d": "2026-11-20",
+      "n": [
+        "Manchester United",
+        "Mauricio Pochettino",
+        "Carlos Vicens"
+      ]
+    },
+    {
+      "t": "WFC FAQ - Haaland, PSG, Algérie : le WFC répond à vos questions",
+      "d": "2026-11-19",
+      "n": [
+        "France de Zidane"
+      ]
+    },
+    {
+      "t": "WFC TIER LIST - Les plus gros flows du foot au 21e siècle",
+      "d": "2026-11-18",
+      "n": [
+        "Francesco Totti",
+        "Edgard Davids",
+        "Djibril Cissé",
+        "Zlatan Ibrahimovic"
+      ]
+    },
+    {
+      "t": "WFC - Allemagne 5-0 Pays-Bas : la renaissance de Klopp ?",
+      "d": "2026-11-17",
+      "n": [
+        "Allemagne de Jurgen Klopp",
+        "Pays-Bas de Xavi",
+        "Ligue des Nations",
+        "Florian Wirtz",
+        "Debrief de Allemagne"
+      ]
+    },
+    {
+      "t": "WFC CONSEIL DE CLASSE - Olise, Mbappé, Malo Gusto : rassemblement raté de Zidane ?",
+      "d": "2026-11-16",
+      "n": [
+        "Malo Gusto",
+        "Ligue des Nations",
+        "Zinedine Zidane"
+      ]
+    },
+    {
+      "t": "WFC LE DEBRIEF - France vs Turquie (2-1) / Ligue des Nations",
+      "d": "2026-11-15",
+      "n": [
+        "Ligue des Nations",
+        "Debrief de France"
+      ]
+    },
+    {
+      "t": "WFC LE DEBRIEF - Les notes de France vs Turquie (2-1) / Ligue des Nations",
+      "d": "2026-11-15",
+      "n": [
+        "Ligue des Nations",
+        "Bradley Barcola"
+      ]
+    },
+    {
+      "t": "WFC - Zidane vs Mbappé : qui est le plus attendu ?",
+      "d": "2026-11-15",
+      "n": [
+        "Kylian Mbappé",
+        "Ligue des Nations"
+      ]
+    },
+    {
+      "t": "WFC - Manchester United : Pochettino peut-il réussir là où tous les autres ont échoué ?",
+      "d": "2026-11-14",
+      "n": [
+        "Manchester United",
+        "Premier League",
+        "Michael Carrick",
+        "Red Devils",
+        "Mauricio Pochettino"
+      ]
+    },
+    {
+      "t": "WFC - Mbappé absent : une attaque inoffensive ?",
+      "d": "2026-11-13",
+      "n": [
+        "Zinedine Zidane",
+        "Kylian Mbappé"
+      ]
+    },
+    {
+      "t": "WFC LE DEBRIEF - Italie vs France (3-1) / Ligue des Nations",
+      "d": "2026-11-12",
+      "n": [
+        "Ligue des Nations",
+        "Debrief de Italie",
+        "France de Zinedine Zidane"
+      ]
+    },
+    {
+      "t": "WFC LE DEBRIEF - Les notes de Italie vs France (3-1) / Ligue des Nations",
+      "d": "2026-11-12",
+      "n": [
+        "Ligue des Nations",
+        "France de Zinedine Zidane"
+      ]
+    },
+    {
+      "t": "WFC - Doué : patron de l'attaque de Zidane ?",
+      "d": "2026-11-12",
+      "n": [
+        "Zinedine Zidane",
+        "Ligue des Nations",
+        "San Siro",
+        "Kylian Mbappé",
+        "C'est Désiré Doué"
+      ]
+    },
+    {
+      "t": "WFC - Mbappé en 9 : machine arrière de Zidane ?",
+      "d": "2026-11-11",
+      "n": [
+        "Kylian Mbappé",
+        "Real Madrid",
+        "Ousmane Dembélé"
+      ]
+    },
+    {
+      "t": "WFC - Cahuzac viré : une saison cauchemar pour Lens ?",
+      "d": "2026-11-10",
+      "n": [
+        "Yannick Cahuzac"
+      ]
+    },
+    {
+      "t": "WFC - Atlético de Madrid 1-2 Barça : des leaders convaincants ?",
+      "d": "2026-11-09",
+      "n": [
+        "Atlético de Madrid",
+        "Lamine Yamal",
+        "Fermin Lopez",
+        "Hansi Flick",
+        "En France"
+      ]
+    },
+    {
+      "t": "WFC - Mbappé x Arda Güler : l'arme fatale de Mourinho ?",
+      "d": "2026-11-08",
+      "n": [
+        "Arda Güler",
+        "Real Madrid de José",
+        "Kylian Mbappé",
+        "Real Madrid",
+        "En Angleterre"
+      ]
+    },
+    {
+      "t": "WFC - France : la surprise Pagis, debrief de la liste de Zidane",
+      "d": "2026-11-07",
+      "n": [
+        "Zinedine Zidane",
+        "Pablo Pagis",
+        "Après Estéban Lepaul",
+        "Paulo Fonseca",
+        "Olympique Lyonnais"
+      ]
     }
-  ],
-  "derniere_activite": "2026-12-05",
-  "frequence_jours": 0
+  ]
 }
