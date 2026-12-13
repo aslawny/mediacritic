@@ -158,7 +158,7 @@
         var sortie = !e[0].isIntersecting && e[0].boundingClientRect.top < 0;
         d.documentElement.classList.toggle('cs-recherche-haut', sortie);
         if (!sortie && d.activeElement === petite) grande.focus();
-      }, { rootMargin: '-64px 0px 0px 0px' }).observe(zone);
+      }, { rootMargin: '-' + ((d.querySelector('.mch') || {}).offsetHeight || 64) + 'px 0px 0px 0px' }).observe(zone);
     }
   }
 
@@ -170,6 +170,46 @@
     a.addEventListener('click', function (e) {
       if (e.ctrlKey || e.metaKey || e.shiftKey) return;
       e.preventDefault(); champ.scrollIntoView({ block: 'center', behavior: 'instant' }); champ.focus({ preventScroll: true });
+    });
+  }
+
+  // En-tête « Tuner » (ordinateur, 13/12/2026) : l'aiguille du cadran se pose
+  // sur la rubrique active et suit le survol ; « / » ouvre la recherche.
+  function tuner() {
+    var mq = window.matchMedia('(min-width:1040px)');
+    var nav = d.getElementById('mch-menu');
+    if (!nav) return;
+    function poser(a) {
+      if (!mq.matches) return;
+      var cible = a || nav.querySelector(':scope > a[aria-current="page"]');
+      if (!cible) { nav.style.setProperty('--aiguille', '6px'); return; }
+      var n = nav.getBoundingClientRect(), r = cible.getBoundingClientRect();
+      nav.style.setProperty('--aiguille', (r.left - n.left + r.width / 2) + 'px');
+      nav.classList.add('cs-cadran-pret');
+    }
+    [].forEach.call(nav.querySelectorAll(':scope > a'), function (a) {
+      a.addEventListener('mouseenter', function () { poser(a); });
+      a.addEventListener('focus', function () { poser(a); });
+    });
+    nav.addEventListener('mouseleave', function () { poser(); });
+    window.addEventListener('resize', function () { poser(); });
+    // Au chargement : l'aiguille part de la gauche et balaie jusqu'à la
+    // station, les libellés grésillent le temps de l'accord.
+    function balayer() {
+      if (!mq.matches) return;
+      nav.classList.add('cs-cadran-pret', 'cs-accord');
+      setTimeout(function () { poser(); }, 60);
+      setTimeout(function () { nav.classList.remove('cs-accord'); }, 1000);
+    }
+    if (d.fonts && d.fonts.ready) d.fonts.ready.then(balayer); else balayer();
+    d.addEventListener('keydown', function (e) {
+      if (e.key !== '/' || e.ctrlKey || e.metaKey || e.altKey || !mq.matches) return;
+      var t = e.target;
+      if (t && (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName))) return;
+      var champ = d.getElementById('search-input'), lien = d.querySelector('.mch-actions a.mch-ic');
+      e.preventDefault();
+      if (champ) { champ.scrollIntoView({ block: 'center', behavior: 'instant' }); champ.focus({ preventScroll: true }); }
+      else if (lien) location.href = lien.href;
     });
   }
 
@@ -290,7 +330,7 @@
 
   // Sans attendre le réseau : disposition, « + », icônes, vignettes, thème.
   function quandPret(f) { if (d.readyState === 'loading') d.addEventListener('DOMContentLoaded', f); else f(); }
-  quandPret(function () { theme(); loupe(); accueil(); plusSousImage(); vignettes();
+  quandPret(function () { theme(); loupe(); tuner(); accueil(); plusSousImage(); vignettes();
     // En anglais, les clés de traduction portent les icônes : traduire d'abord.
     var h = d.documentElement;
     if (!h.classList.contains('mc-i18n')) { icones(); return; }
