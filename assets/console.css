@@ -797,15 +797,16 @@ html.mc-console .rq .mc-ec-carte.rq-plus.rq-deja{color:var(--cs-orange-txt);bord
   html.mc-console .mch-extra{display:none!important}
   html.mc-console .mch-links #mc-partage-slot{margin:0;display:flex;align-items:center;height:30px;flex:none}
   html.mc-console .mch-links #mc-partage-slot .mc-part-btn{height:24px;padding:0 10px;font-size:11px;background:#2a1c0c!important;color:#ffd28a!important;border:0!important}
-  /* Partager dans le cadran (corrigé le 13/12/2026) : le cadran coupe ce qui dépasse
-     (overflow:hidden) et la règle 1040-1299 rendait le menu « static » : il s'ouvrait
-     invisible. Menu en position fixe, placé sous le bouton par console.js (tuner). */
-  html.mc-console .mch-links #mc-partage-slot .mc-part{width:auto;display:block}
-  html.mc-console .mch-links #mc-partage-slot .mc-part-btn{width:auto}
-  html.mc-console .mch-links #mc-partage-slot .mc-part-menu{position:fixed;z-index:700;top:var(--part-haut,128px);left:var(--part-gauche,auto);right:auto;
+  /* Partager : touche à droite du bouton thème (13/12/2026), déplacée là par console.js.
+     Menu sous la touche, aligné à droite ; .mch-actions ne coupe rien. */
+  html.mc-console .mch-actions #mc-partage-slot{margin:0;flex:none;position:relative;display:flex}
+  html.mc-console .mch-actions #mc-partage-slot .mc-part{width:auto;display:block;position:relative}
+  html.mc-console .mch-actions #mc-partage-slot .mc-part-btn{width:auto;height:36px!important;padding:0 12px;gap:6px;justify-content:center;
+    font:700 11px var(--cs-mono)!important;text-transform:uppercase;letter-spacing:.06em;border-radius:8px}
+  html.mc-console .mch-actions #mc-partage-slot .mc-part-menu{position:absolute;z-index:700;top:calc(100% + 8px);right:0;left:auto;
     min-width:200px;padding:6px;flex-direction:column;border:1.5px solid var(--cs-trait)!important;background:var(--cs-panneau)!important;
     box-shadow:0 14px 30px rgba(0,0,0,.28)!important;border-radius:10px}
-  html.mc-console .mch-links #mc-partage-slot .mc-part-menu.ouvert{display:flex}
+  html.mc-console .mch-actions #mc-partage-slot .mc-part-menu.ouvert{display:flex}
   /* Ce qui se calait sous un en-tête de 64 px */
   html.mc-console .mc-onglets{top:132px}
   html.mc-console #critique,html.mc-console #episodes,html.mc-console #a-propos,html.mc-console #decouvrir{scroll-margin-top:200px}
