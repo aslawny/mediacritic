@@ -419,6 +419,7 @@
     <button class="filter-btn active" data-cat="all">Tous</button>
     <button class="filter-btn mc-only" data-cat="mc">⭐ Analysés par MediaCritic</button>
     <button class="filter-btn indep-only" data-cat="indep">Indépendants</button>
+    <button class="filter-btn twitch-only" data-cat="twitch">Sur Twitch</button>
     <button class="filter-btn desirs-btn" data-cat="desirs">🌙 Désirs &amp; intimité</button>
   </div>
   <p class="mc-legende"><span class="mc-indep">Indépendant</span> podcast ou chaîne YouTube publiés hors médias, studios, marques et institutions · <a href="podcasts-independants.html">le guide des indépendants</a></p>
@@ -491,7 +492,7 @@ function mcVignette(u){
   function updateMeta(cat) {
     const canonicalEl = document.getElementById('canonical-tag');
     const metaDescEl  = document.getElementById('meta-description');
-    if (cat === 'all' || cat === 'mc' || cat === 'indep' || cat === 'desirs') {
+    if (cat === 'all' || cat === 'mc' || cat === 'indep' || cat === 'twitch' || cat === 'desirs') {
       document.title = DEFAULT_TITLE;
       if (metaDescEl)  metaDescEl.setAttribute('content', DEFAULT_DESC);
       if (canonicalEl) canonicalEl.href = BASE_URL;
@@ -509,7 +510,7 @@ function mcVignette(u){
   // Build category buttons
   function buildFilters(cats) {
     const existing = filtersCt.querySelectorAll('[data-cat]');
-    existing.forEach(b => { if(b.dataset.cat !== 'all' && b.dataset.cat !== 'mc' && b.dataset.cat !== 'indep' && b.dataset.cat !== 'desirs') b.remove(); });
+    existing.forEach(b => { if(b.dataset.cat !== 'all' && b.dataset.cat !== 'mc' && b.dataset.cat !== 'indep' && b.dataset.cat !== 'twitch' && b.dataset.cat !== 'desirs') b.remove(); });
     CATS_ORDER.filter(c => cats.has(c)).concat([...cats].filter(c => !CATS_ORDER.includes(c)).sort()).forEach(cat => {
       if (filtersCt.querySelector(`[data-cat="${CSS.escape(cat)}"]`)) return;
       const btn = document.createElement('button');
@@ -552,6 +553,8 @@ function mcVignette(u){
       base = base.filter(i => i.hasMediacritic);
     } else if (activecat === 'indep') {
       base = base.filter(i => i.independant);
+    } else if (activecat === 'twitch') {
+      base = base.filter(i => i.twitch);
     } else if (activecat === 'desirs') {
       base = base.filter(i => i.desirs);
     } else if (activecat !== 'all') {
@@ -709,7 +712,7 @@ function mcVignette(u){
       const poids = new Map();
       catalog.forEach(i => (i.categories || []).forEach(c => poids.set(c, (poids.get(c) || 0) + 1)));
       filtersCt.querySelectorAll('[data-cat]').forEach(b => {
-        if (!['all', 'mc', 'indep', 'desirs'].includes(b.dataset.cat)) b.remove();
+        if (!['all', 'mc', 'indep', 'twitch', 'desirs'].includes(b.dataset.cat)) b.remove();
       });
       buildFilters(new Set([...poids.entries()].filter(([, n]) => n >= seuil)
         .sort((a, b) => b[1] - a[1]).map(([c]) => c)));
@@ -717,11 +720,11 @@ function mcVignette(u){
       // « Désirs & intimité » existe aussi dans chaque langue (23/11/2026) :
       // bouton visible des qu'un contenu de la langue en fait partie.
       const aDesirs = catalog.some(i => i.desirs);
-      ['mc', 'indep', 'desirs'].forEach(c => {
+      ['mc', 'indep', 'twitch', 'desirs'].forEach(c => {
         const b = filtersCt.querySelector(`[data-cat="${c}"]`);
         if (b) b.hidden = c === 'desirs' ? !aDesirs : !(l === 'fr' || l === 'all');
       });
-      if (['mc', 'indep'].includes(activecat) && !(l === 'fr' || l === 'all')) activecat = 'all';
+      if (['mc', 'indep', 'twitch'].includes(activecat) && !(l === 'fr' || l === 'all')) activecat = 'all';
       if (activecat === 'desirs' && !aDesirs) activecat = 'all';
       if (!filtersCt.querySelector(`[data-cat="${CSS.escape(activecat)}"]`)) activecat = 'all';
       filtersCt.querySelectorAll('.filter-btn').forEach(b => b.classList.toggle('active', b.dataset.cat === activecat));

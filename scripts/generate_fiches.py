@@ -159,6 +159,7 @@ h1{font-family:'Syne',sans-serif;font-size:clamp(1.5rem,4vw,2.2rem);font-weight:
 .btn-youtube{background:rgba(255,0,0,.1);color:#ff6b6b;border-color:rgba(255,0,0,.25)}
 .btn-apple{background:rgba(255,255,255,.06);color:var(--c-muted2);border-color:var(--c-border2)}
 .btn-deezer{background:rgba(162,89,255,.10);color:#c084fc;border-color:rgba(162,89,255,.3)}
+.btn-twitch{background:rgba(145,70,255,.10);color:#b794ff;border-color:rgba(145,70,255,.3)}
 .btn-mc{background:linear-gradient(135deg,#e8622d,#f5a623);color:#fff;box-shadow:0 4px 16px rgba(232,98,45,.3)}
 /* mc-partage */
 .pt-card h2{margin-bottom:12px}
@@ -1016,6 +1017,37 @@ def onglets_fusion(content_type, avec_episodes):
     return ('\n  <nav class="mc-onglets" aria-label="Sections de la page">' + "".join(liens) + "</nav>" + js + "\n")
 
 
+_OG_HD = None
+
+
+def og_hd(slug):
+    """Image de partage >= 1200 px choisie a la main (data/og_images.json), pour les
+    fiches critiquees dont la pochette connue est trop petite (Discover, 14/12/2026)."""
+    global _OG_HD
+    if _OG_HD is None:
+        try:
+            with open(os.path.join(ROOT, "data", "og_images.json"), encoding="utf-8") as f:
+                _OG_HD = {k: v for k, v in json.load(f).items() if isinstance(v, dict)}
+        except (OSError, ValueError):
+            _OG_HD = {}
+    u = (_OG_HD.get(slug) or {}).get("image", "")
+    return u if u.startswith("https://") else ""
+
+
+_TWITCH_RX = re.compile(r"twitch\.tv/([A-Za-z0-9_]{3,25})(?![A-Za-z0-9_/])", re.I)
+_TWITCH_PAS_COMPTE = {"videos", "directory", "settings", "subscriptions", "downloads", "jobs",
+                      "turbo", "store", "products", "team", "search", "p"}
+
+
+def twitch_officiel(data):
+    """Chaine Twitch citee par l'emission ELLE-MEME dans sa description (jamais
+    dans les episodes : ce sont des invites). Un seul compte, sinon rien : on ne
+    devine pas (decision de l'utilisateur, 14/12/2026 : lien Twitch sur les fiches,
+    pas de type Twitch)."""
+    comptes = {m.lower() for m in _TWITCH_RX.findall(data.get("description") or "")} - _TWITCH_PAS_COMPTE
+    return comptes.pop() if len(comptes) == 1 else ""
+
+
 def image_grande(url):
     """Image de partage ≥ 1200 px quand l'hebergeur sait la fournir (Discover)."""
     u = url or ""
@@ -1159,6 +1191,9 @@ def render_fiche(data):
             f'https://www.deezer.com/search/{urllib.parse.quote(title)}'
         platform_actions.append(f'<a href="{h(deezer_url)}" target="_blank" rel="noopener" class="btn btn-deezer">🎵 Deezer</a>')
 
+    _tw = twitch_officiel(data)
+    if _tw:
+        platform_actions.append(f'<a href="https://www.twitch.tv/{h(_tw)}" target="_blank" rel="noopener noreferrer" class="btn btn-twitch">Twitch</a>')
     actions_html = "\n      ".join(platform_actions)
 
     # MC block
@@ -1337,7 +1372,7 @@ def render_fiche(data):
     og_image = rangs.og(slug, image or BASE_URL + '/assets/banner.png')
     if fus:
         robots_meta = "index, follow, max-image-preview:large"   # Discover (lot 3)
-        og_image = rangs.og(slug, image_grande(image) or BASE_URL + '/assets/banner.png')
+        og_image = rangs.og(slug, image_grande(og_hd(slug) or image) or BASE_URL + '/assets/banner.png')
         onglets_html = onglets_fusion(content_type, bool(episodes_html.strip()))
         critique_html = bloc_critique_fusion(slug, title)
         apropos_id = ' id="a-propos"'
@@ -1489,6 +1524,8 @@ def update_catalog(all_data):
         # inutile d'alourdir les autres. Lu par les vignettes (label + filtre).
         if est_independant(d):
             catalog[-1]["independant"] = True
+        if twitch_officiel(d):   # filtre « Sur Twitch » de l'annuaire (14/12/2026)
+            catalog[-1]["twitch"] = True
         if desirs_section(d):   # page categories/podcasts-erotiques.html
             catalog[-1]["desirs"] = desirs_section(d)
     with open(CATALOG, "w", encoding="utf-8") as f:
