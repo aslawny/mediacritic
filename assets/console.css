@@ -802,7 +802,9 @@ html.mc-console .rq .mc-ec-carte.rq-plus.rq-deja{color:var(--cs-orange-txt);bord
   html.mc-console .mch-actions #mc-partage-slot{margin:0;flex:none;position:relative;display:flex}
   html.mc-console .mch-actions #mc-partage-slot .mc-part{width:auto;display:block;position:relative}
   html.mc-console .mch-actions #mc-partage-slot .mc-part-btn{width:auto;height:36px!important;padding:0 12px;gap:6px;justify-content:center;
-    font:700 11px var(--cs-mono)!important;text-transform:uppercase;letter-spacing:.06em;border-radius:8px}
+    font:700 11px var(--cs-mono)!important;text-transform:uppercase;letter-spacing:.06em;border-radius:8px;
+    border:1.5px solid var(--cs-trait)!important;background:var(--cs-touche)!important;color:var(--cs-encre)!important;box-shadow:0 2px 0 var(--cs-trait)}
+  html.mc-console .mch-actions #mc-partage-slot .mc-part-btn:hover{color:var(--cs-orange-txt)!important}
   html.mc-console .mch-actions #mc-partage-slot .mc-part-menu{position:absolute;z-index:700;top:calc(100% + 8px);right:0;left:auto;
     min-width:200px;padding:6px;flex-direction:column;border:1.5px solid var(--cs-trait)!important;background:var(--cs-panneau)!important;
     box-shadow:0 14px 30px rgba(0,0,0,.28)!important;border-radius:10px}
