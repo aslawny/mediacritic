@@ -30,8 +30,52 @@
     "tech",
     "humour"
   ],
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-14",
   "episodes_recents": [
+    {
+      "titre": "L’AFTER : La French Tech humiliée, l’Europe à la traîne, la Chine domine la robotique !",
+      "date": "2026-12-11",
+      "noms": [
+        "French Tech",
+        "Au-delà du French",
+        "Wallerrand Moullé-Berteaux",
+        "Pierre Entremont",
+        "Stéphanie Hospital",
+        "Anji Ismail",
+        "Fabrice Epelboin",
+        "Léo Amar"
+      ],
+      "audio": "https://audio.ausha.co/gkNpMtKD0ZRY.mp3?t=1797010171",
+      "duree": 7461
+    },
+    {
+      "titre": "Mistral vs Amazon Ergo : Qui gagnera la guerre de l'open source ?",
+      "date": "2026-12-10",
+      "noms": [
+        "Quentin Adam",
+        "Arthur Renard"
+      ],
+      "audio": "https://audio.ausha.co/8zEKmuj1eKKz.mp3?t=1796918756",
+      "duree": 2404
+    },
+    {
+      "titre": "Maths vs IA : La fin d'une ère pour les chercheurs ?",
+      "date": "2026-12-08",
+      "noms": [
+        "Emmanuel Candès"
+      ],
+      "audio": "https://audio.ausha.co/K90a3cdQVNKP.mp3?t=1796677555",
+      "duree": 2421
+    },
+    {
+      "titre": "Alerte crypto : que nous cache la NSA ?",
+      "date": "2026-12-07",
+      "noms": [
+        "Kévin Smouts"
+      ],
+      "audio": "https://audio.ausha.co/yOdvw6fnm2g5.mp3?t=1796658820",
+      "duree": 2662
+    },
     {
       "titre": "L’AFTER : Jensen Huang acculé, OpenAI dévisse, Musk sous pression !",
       "date": "2026-12-04",
@@ -44,52 +88,45 @@
       ],
       "audio": "https://audio.ausha.co/1P3K2hpgErRX.mp3?t=1796403550",
       "duree": 6830
-    },
-    {
-      "titre": "Solo Founder à 250M$ : Est-ce vraiment possible ?",
-      "date": "2026-12-03",
-      "audio": "https://audio.ausha.co/GZDzVhAkX14V.mp3?t=1796298741",
-      "duree": 2256
-    },
-    {
-      "titre": "ChatGPT vs Anthropic : Qui va gagner la guerre de l'IA ?",
-      "date": "2026-12-01",
-      "noms": [
-        "Sam Altman",
-        "Jony Ive"
-      ],
-      "audio": "https://audio.ausha.co/E0NzkHlp8Nw0.mp3?t=1796131588",
-      "duree": 1868
-    },
-    {
-      "titre": "OpenAI paie 8 000 $ pour sauver ChatGPT !",
-      "date": "2026-11-30",
-      "noms": [
-        "Open Works"
-      ],
-      "audio": "https://audio.ausha.co/Wd3pEf5kDda4.mp3?t=1796052630",
-      "duree": 2796
-    },
-    {
-      "titre": "L’AFTER : Trump sauve Nvidia, Anthropic dévisse, l’IA menace l’humanité !",
-      "date": "2026-11-27",
-      "noms": [
-        "Jensen Huang",
-        "Silicon Valley",
-        "Hugging Face",
-        "Nick Bostrom",
-        "Evan Kervella",
-        "Bradley Lafond",
-        "Fanny Bouton",
-        "Maxime Fourn"
-      ],
-      "audio": "https://audio.ausha.co/YKOYMcg8Y1nW.mp3?t=1795796567",
-      "duree": 6047
     }
   ],
-  "derniere_activite": "2026-12-04",
+  "derniere_activite": "2026-12-11",
   "frequence_jours": 2,
   "passages": [
+    {
+      "t": "L’AFTER : La French Tech humiliée, l’Europe à la traîne, la Chine domine la robotique !",
+      "d": "2026-12-11",
+      "n": [
+        "French Tech",
+        "Au-delà du French",
+        "Wallerrand Moullé-Berteaux",
+        "Pierre Entremont",
+        "Stéphanie Hospital"
+      ]
+    },
+    {
+      "t": "Mistral vs Amazon Ergo : Qui gagnera la guerre de l'open source ?",
+      "d": "2026-12-10",
+      "n": [
+        "Amazon Ergo",
+        "Quentin Adam",
+        "Arthur Renard"
+      ]
+    },
+    {
+      "t": "Maths vs IA : La fin d'une ère pour les chercheurs ?",
+      "d": "2026-12-08",
+      "n": [
+        "Emmanuel Candès"
+      ]
+    },
+    {
+      "t": "Alerte crypto : que nous cache la NSA ?",
+      "d": "2026-12-07",
+      "n": [
+        "Kévin Smouts"
+      ]
+    },
     {
       "t": "L’AFTER : Jensen Huang acculé, OpenAI dévisse, Musk sous pression !",
       "d": "2026-12-04",
@@ -466,43 +503,6 @@
         "Boston Dynamics",
         "World Models",
         "Dina Robotics"
-      ]
-    },
-    {
-      "t": "OpenAI vs Anthropic : le pied sur le frein ET sur l'accélérateur !",
-      "d": "2026-09-25",
-      "n": [
-        "Claude Opus",
-        "L'ère Fight Club"
-      ]
-    },
-    {
-      "t": "L'IA a-t-elle appris à mentir ? La vérité sur les agents autonomes !",
-      "d": "2026-09-24",
-      "n": [
-        "Mustafa Suleyman",
-        "Hugging Face",
-        "Google Cloud",
-        "L'incident Hugging Face"
-      ]
-    },
-    {
-      "t": "Prix Fnac, Goncourt… L’IA a-t-elle infiltré la littérature ?",
-      "d": "2026-09-23",
-      "n": [
-        "Prix Fnac",
-        "Prix Pascal",
-        "Hervé Le Tellier",
-        "Daft Punk",
-        "Nouvelle Vague"
-      ]
-    },
-    {
-      "t": "Peut-on prédire la fin du monde avec l’IA ?",
-      "d": "2026-09-22",
-      "n": [
-        "Alex Turner",
-        "Jennifer Prenky"
       ]
     }
   ]

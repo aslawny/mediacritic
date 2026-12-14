@@ -54,11 +54,20 @@
   },
   "episodes_recents": [
     {
+      "titre": "François Asselineau : Sortie de l’Union Européenne ou la mort ?",
+      "date": "2026-11-30",
+      "noms": [
+        "François Asselineau",
+        "Union Populaire Républicaine"
+      ],
+      "audio": "https://www.thinkerview.com/wp-content/uploads/videos/mp3_128k/Francois_Asselineau_Sortie_De_L_Union_Europeenne_Ou_La_Mort.mp3"
+    },
+    {
       "titre": "Camille Adam et Olivier Berruyer : France, La décision la plus importante de son histoire?",
       "date": "2026-11-27",
       "noms": [
         "Olivier Berruyer",
-        "Camille Adam"
+        "Élucid Le"
       ],
       "audio": "https://www.thinkerview.com/wp-content/uploads/videos/mp3_128k/Camille_Adam_Et_Olivier_Berruyer_France_La_Decision_La_Plus_Importante_De_Son_Histoire.mp3"
     },
@@ -87,25 +96,27 @@
         "Chaire de Stratégie"
       ],
       "audio": "https://www.thinkerview.com/wp-content/uploads/videos/mp3_128k/Jerome_Clech_Les_Nouveaux_Maitres_Du_Futur.mp3"
-    },
-    {
-      "titre": "Bruno Le Maire : Face à la Guerre, Civile, Économie, Mondiale ?",
-      "date": "2026-11-02",
-      "noms": [
-        "Bruno Le Maire"
-      ],
-      "audio": "https://www.thinkerview.com/wp-content/uploads/videos/mp3_128k/Bruno_Le_Maire_Face_A_La_Guerre_Civile_Economie_Mondiale.mp3"
     }
   ],
-  "derniere_activite": "2026-11-27",
+  "derniere_activite": "2026-11-30",
   "frequence_jours": 7,
   "passages": [
+    {
+      "t": "François Asselineau : Sortie de l’Union Européenne ou la mort ?",
+      "d": "2026-11-30",
+      "n": [
+        "François Asselineau",
+        "Union Européenne",
+        "Union Populaire Républicaine"
+      ]
+    },
     {
       "t": "Camille Adam et Olivier Berruyer : France, La décision la plus importante de son histoire?",
       "d": "2026-11-27",
       "n": [
         "Camille Adam",
-        "Olivier Berruyer"
+        "Olivier Berruyer",
+        "Élucid Le"
       ]
     },
     {
@@ -462,13 +473,6 @@
       "n": [
         "Yves Bréchet",
         "Louis Gallois"
-      ]
-    },
-    {
-      "t": "Olivier Dubois : Otage des djihadistes, face à la mort pendant 2 ans.",
-      "d": "2025-10-14",
-      "n": [
-        "Olivier Dubois"
       ]
     }
   ]

@@ -110,25 +110,29 @@
   "derniere_activite": "2025-10-13",
   "frequence_jours": 15,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-13",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mosthelpful",
+    "releve": "2026-12-14",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "Éric le loup",
+        "titre": "Vive Just For Games",
+        "texte": "Déjà fan de Tmdjc et Terry, je ne pouvais que rentrer dans l’univers riche de JFG. Le format est parfait ! La durée nickel et j’adore les petites vignettes d’harmonie. PS : Le code promo est une très bonne idée."
+      },
+      {
+        "note": 5,
+        "auteur": "Nafnicooo",
+        "titre": "Voilà c’est fini",
+        "texte": "Triste que cela s’arrête… tant pis, ça me permettra d’économiser et de ne plus aller sur le shop"
+      },
+      {
+        "note": 5,
+        "auteur": "mort dead ☠️☠️☠️",
+        "titre": "Undetale",
+        "texte": "ooh A tout les gamers qui ne connaissent pas UNDERTALE,tapez sur google .JE suis désespéré(e)😭"
+      }
     ]
   },
   "passages": [

@@ -86,25 +86,29 @@
   "derniere_activite": "2026-02-05",
   "frequence_jours": 14,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-13",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mosthelpful",
+    "releve": "2026-12-14",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "Clara Dubois",
+        "titre": "Le podcast à ne pas louper pour augmenter votre croissance",
+        "texte": "N'ayez plus aucun doute sur le fait que ce podcast soit fait pour un industriel ambitieux comme vous ! La période de crise sanitaire a impacté les industries à tout niveaux... Plus de salon pour débaucher de nouveaux prospects ? Plus de prospection en directe …"
+      },
+      {
+        "note": 5,
+        "auteur": "Tristan_rodriguez",
+        "titre": "Une excellente ressource pour les chefs d’entreprise",
+        "texte": "Le podcast Industrial Growth est une excellente ressource pour les chefs d'entreprise et les professionnels qui cherchent à développer leur business dans le secteur industriel.…"
+      },
+      {
+        "note": 5,
+        "auteur": "dhalxav",
+        "titre": "Bon podcast sur l’inbound marketing",
+        "texte": "Un des premiers podcast sur l’inbound marketing a l’attention des PME et ETI dans l’industrie. Même si ce n’est pas votre secteur d’activité, cela convient très bien aussi. Karim anime ce podcast avec sérieux sans prendre trop au sérieux.…"
+      }
     ]
   },
   "passages": [

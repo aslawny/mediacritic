@@ -89,25 +89,29 @@
   "derniere_activite": "2021-06-04",
   "frequence_jours": 100,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-13",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mosthelpful",
+    "releve": "2026-12-14",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "denilza lopes",
+        "titre": "Top !",
+        "texte": "Vraiment vraiment ! À écouter absolument pour s’informer. Les termes abordés sont très intéressant. Toujours hâte d’écouter l’épisode suivant ! Bravo ! Merci Geoffrey, merci Jérémie !!!"
+      },
+      {
+        "note": 5,
+        "auteur": "Koulaps",
+        "titre": "A ecouter super",
+        "texte": "Vraiment fort sympathique, particulièrement apprécié l'épisode sur Mitnick qui nous rappele notre jeunesse. Vivement les prochains :)"
+      },
+      {
+        "note": 5,
+        "auteur": "QQKKL",
+        "titre": "Intéressant",
+        "texte": "J’ai trouvé ces deux épisodes vraiment sympa.. Mais le podcast a l’air abandonné? dommage."
+      }
     ]
   },
   "passages": [

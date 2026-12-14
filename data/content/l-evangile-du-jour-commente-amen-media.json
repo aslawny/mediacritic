@@ -77,25 +77,29 @@
   "derniere_activite": "2026-12-07",
   "frequence_jours": 0,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-13",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mosthelpful",
+    "releve": "2026-12-14",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "jsoaidvalap",
+        "titre": "Mon nouvel indispensable !",
+        "texte": "Merci pour ce commentaire d’évangile et du saint du jour qui m’accompagne chaque jour. La longueur et la profondeur du propos est parfaitement adaptée à mes besoins !"
+      },
+      {
+        "note": 5,
+        "auteur": "pauldelaf",
+        "titre": "Le podcast parfait pour commencer la journée",
+        "texte": "J’écoute ce podcast au réveil et le commentaire du frère Jean-Yves me donne des pistes de réflexion et de prière pour la journée. C’est top, merci Amen !"
+      },
+      {
+        "note": 5,
+        "auteur": "Typhmich",
+        "titre": "Trop bien",
+        "texte": "Trop chouette pour bien commencer la journée !! C’est intéressant et pas trop long parfait quand on a pas beaucoup de temps!"
+      }
     ]
   },
   "passages": [

@@ -31,6 +31,17 @@
   "updatedAt": "2026-12-13",
   "episodes_recents": [
     {
+      "titre": "#388.src - Bilan Devoxx: Du Code aux Agents : Ce que Devoxx nous dit du futur avec Arnaud Héritier",
+      "date": "2026-12-09",
+      "noms": [
+        "Arnaud Héritier",
+        "Devoxx France",
+        "Bilan de Devoxx"
+      ],
+      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/1b1d24ba-a0ee-46b7-8ba2-19d409e54a3c.mp3?_=1796734829",
+      "duree": 3622
+    },
+    {
       "titre": "#364.exe - Strapi: Du JavaScript partout au content agent, la mutation continue par Julien Wittouck",
       "date": "2026-12-04",
       "noms": [
@@ -48,21 +59,10 @@
         "Daniel Lemire's",
         "Daniel Lemire",
         "Gallant's Blog",
-        "Burnt Sushi",
-        "If This Then Dev"
+        "Burnt Sushi"
       ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/491b84f4-819d-4605-9065-d66fe2d235cc.mp3?_=1796130018",
       "duree": 3799
-    },
-    {
-      "titre": "#299.exe - IA: Du mythe à la réalité: Apprendre à comprendre l'intelligence par Arnaud Héritier",
-      "date": "2026-11-27",
-      "noms": [
-        "Nastasia Saby",
-        "If This Then Dev"
-      ],
-      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/beb88e1d-5520-4299-9c4c-98b3c12a9fee.mp3?_=1795698014",
-      "duree": 833
     },
     {
       "titre": "#386.src - ESN AI Native: Remettre l'humain au coeur de l'Agentic Software Factory avec Jordan Nourry",
@@ -84,15 +84,26 @@
       "duree": 3865
     }
   ],
-  "derniere_activite": "2026-12-04",
+  "derniere_activite": "2026-12-09",
   "frequence_jours": 6,
   "passages": [
+    {
+      "t": "#388.src - Bilan Devoxx: Du Code aux Agents : Ce que Devoxx nous dit du futur avec Arnaud Héritier",
+      "d": "2026-12-09",
+      "n": [
+        "Bilan Devoxx",
+        "Arnaud Héritier",
+        "Devoxx France",
+        "Bilan de Devoxx"
+      ]
+    },
     {
       "t": "#364.exe - Strapi: Du JavaScript partout au content agent, la mutation continue par Julien Wittouck",
       "d": "2026-12-04",
       "n": [
         "Julien Wittouck",
-        "Pierre Burgy"
+        "Pierre Burgy",
+        "If This Then Dev"
       ]
     },
     {
@@ -104,14 +115,6 @@
         "Daniel Lemire",
         "Gallant's Blog",
         "Burnt Sushi"
-      ]
-    },
-    {
-      "t": "#299.exe - IA: Du mythe à la réalité: Apprendre à comprendre l'intelligence par Arnaud Héritier",
-      "d": "2026-11-27",
-      "n": [
-        "Arnaud Héritier",
-        "Nastasia Saby"
       ]
     },
     {
@@ -170,7 +173,8 @@
       "d": "2026-10-14",
       "n": [
         "Alexandre Bouchard",
-        "By David Boyne"
+        "By David Boyne",
+        "If This Then Dev"
       ]
     },
     {
@@ -205,7 +209,8 @@
         "Scrum Master",
         "Salim Gomri",
         "Scrum Augmenté Livré Incrémental",
-        "Scrum Augmenté"
+        "Scrum Augmenté",
+        "If This Then Dev"
       ]
     },
     {
@@ -215,14 +220,16 @@
         "Patrick Szymkowiak",
         "Rust Token Killer",
         "Au-delà de Cloud",
-        "Georges Orwell"
+        "Georges Orwell",
+        "If This Then Dev"
       ]
     },
     {
       "t": "#374.src - Architecture: Pourquoi les sujets humains font toute la différence avec Thomas Pierrain",
       "d": "2026-09-09",
       "n": [
-        "Thomas Pierrain"
+        "Thomas Pierrain",
+        "If This Then Dev"
       ]
     },
     {
@@ -238,7 +245,8 @@
       "t": "#372.src - Dev AI: Les bests practices pour construire un modèle avec Gabriel de Marmiesse",
       "d": "2026-09-02",
       "n": [
-        "Gabriel de Marmiesse"
+        "Gabriel de Marmiesse",
+        "If This Then Dev"
       ]
     },
     {
@@ -246,7 +254,8 @@
       "d": "2026-08-27",
       "n": [
         "Yves Brissaud",
-        "Alexandre Gerlic"
+        "Alexandre Gerlic",
+        "If This Then Dev"
       ]
     },
     {
@@ -256,7 +265,8 @@
         "Alexandre Gerlic",
         "Everyone Can Build",
         "Alan Product",
-        "Technical Blog The Five"
+        "Technical Blog The Five",
+        "If This Then Dev"
       ]
     },
     {
@@ -312,8 +322,7 @@
       "n": [
         "Pierre Burgy",
         "Senior Engineers Actually",
-        "Build With",
-        "If This Then"
+        "Build With"
       ]
     },
     {
@@ -331,7 +340,8 @@
       "d": "2026-06-25",
       "n": [
         "Jordan Nourry",
-        "Yacine Hmito"
+        "Yacine Hmito",
+        "If This Then Dev"
       ]
     },
     {
@@ -340,7 +350,8 @@
       "n": [
         "Yacine Hmito",
         "Comprendre le Lean",
-        "Regis Medina"
+        "Regis Medina",
+        "If This Then Dev"
       ]
     },
     {
@@ -360,7 +371,8 @@
       "n": [
         "Docker Sandbox",
         "Quentin de Quelen",
-        "Guillaume Lours"
+        "Guillaume Lours",
+        "If This Then Dev"
       ]
     },
     {
@@ -388,7 +400,8 @@
       "d": "2026-05-28",
       "n": [
         "Florian Bruniaux",
-        "Tugdual Grall"
+        "Tugdual Grall",
+        "If This Then Dev"
       ]
     },
     {
@@ -413,7 +426,8 @@
       "d": "2026-05-14",
       "n": [
         "Pierre Burgy",
-        "Julien Landuré"
+        "Julien Landuré",
+        "If This Then Dev"
       ]
     },
     {
@@ -439,7 +453,8 @@
       "n": [
         "Self Hosting",
         "Alexandre Bouchard",
-        "Loic Tosser"
+        "Loic Tosser",
+        "If This Then Dev"
       ]
     },
     {
@@ -456,7 +471,8 @@
       "d": "2026-04-23",
       "n": [
         "Quentin Pleplé",
-        "Julien Dubois"
+        "Julien Dubois",
+        "If This Then Dev"
       ]
     },
     {
@@ -493,12 +509,20 @@
       ]
     },
     {
+      "t": "#350.bin - J'ai un truc génial à vous annoncer",
+      "d": "2026-04-01",
+      "n": [
+        "If This Then Dev"
+      ]
+    },
+    {
       "t": "#349.exe - Tech et Soft Skills: Pourquoi l'empathie fait la différence dans une équipe de dev ? par Salim Gomr",
       "d": "2026-03-26",
       "n": [
         "Soft Skills",
         "Salim Gomr",
-        "Sébastien Deleuze"
+        "Sébastien Deleuze",
+        "If This Then Dev"
       ]
     },
     {
@@ -516,7 +540,8 @@
       "d": "2026-03-19",
       "n": [
         "Digital Substrate",
-        "Jean-Christophe Leducq"
+        "Jean-Christophe Leducq",
+        "If This Then Dev"
       ]
     }
   ]

@@ -56,6 +56,15 @@
   },
   "episodes_recents": [
     {
+      "titre": "Alien, la résurrection avec Jean-Pierre Jeunet",
+      "date": "2026-12-10",
+      "noms": [
+        "Jean-Pierre Jeunet"
+      ],
+      "audio": "https://sphinx.acast.com/p/open/s/5da08828389f426b625eef25/e/6b19e2910e6791247031d266/media.mp3",
+      "duree": 4400
+    },
+    {
       "titre": "En boucle : Les X-Men, Dionne Warwick, etc",
       "date": "2026-12-06",
       "noms": [
@@ -90,26 +99,18 @@
       ],
       "audio": "https://sphinx.acast.com/p/open/s/5da08828389f426b625eef25/e/6b0856a3f37086a12707a18b/media.mp3",
       "duree": 4813
-    },
-    {
-      "titre": "En boucle : Bright Eyes, Billy Paul, etc.",
-      "date": "2026-11-22",
-      "noms": [
-        "Anything de Adrianne Lenker",
-        "Quiet Please de Booker Little",
-        "Koullou Ndif de Soapkills",
-        "Sambolero de Luiz Bonfà",
-        "Jones de Billy Paul",
-        "Bright Eyes",
-        "Josh Radnor"
-      ],
-      "audio": "https://sphinx.acast.com/p/open/s/5da08828389f426b625eef25/e/6b0333e75b787c2d4ba91fa2/media.mp3",
-      "duree": 1460
     }
   ],
-  "derniere_activite": "2026-12-06",
+  "derniere_activite": "2026-12-10",
   "frequence_jours": 3,
   "passages": [
+    {
+      "t": "Alien, la résurrection avec Jean-Pierre Jeunet",
+      "d": "2026-12-10",
+      "n": [
+        "Jean-Pierre Jeunet"
+      ]
+    },
     {
       "t": "En boucle : Les X-Men, Dionne Warwick, etc",
       "d": "2026-12-06",
@@ -476,14 +477,6 @@
         "Beaux Gosses",
         "Irène Jacob",
         "Beaux Gosses de Riad"
-      ]
-    },
-    {
-      "t": "Van Gogh avec Olivier Assayas",
-      "d": "2026-01-23",
-      "n": [
-        "Olivier Assayas",
-        "Gogh de Maurice Pialat"
       ]
     }
   ]

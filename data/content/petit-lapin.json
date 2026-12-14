@@ -56,6 +56,18 @@
   },
   "episodes_recents": [
     {
+      "titre": "Petit Lapin fait du patin à glace",
+      "date": "2026-12-11",
+      "noms": [
+        "Petit Lapin",
+        "Petit Écureuil",
+        "Petite Tortue",
+        "Papy Lapin"
+      ],
+      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/460b4f59-9868-4652-8f36-b4a80696d740.mp3?_=1764067339",
+      "duree": 452
+    },
+    {
       "titre": "Petit Lapin à la Cité des Sciences",
       "date": "2026-12-04",
       "noms": [
@@ -93,21 +105,20 @@
       ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/bc9ffdca-5ff2-4b2f-8d0a-6fa09f758e08.mp3?_=1761844199",
       "duree": 500
-    },
-    {
-      "titre": "Petit Lapin se déguise pour Halloween",
-      "date": "2026-11-06",
-      "noms": [
-        "Petit Lapin",
-        "Petit Lion"
-      ],
-      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/2e5e5c68-db2b-4c05-8038-7580052200b3.mp3?_=1709308486",
-      "duree": 355
     }
   ],
-  "derniere_activite": "2026-12-04",
+  "derniere_activite": "2026-12-11",
   "frequence_jours": 7,
   "passages": [
+    {
+      "t": "Petit Lapin fait du patin à glace",
+      "d": "2026-12-11",
+      "n": [
+        "Petit Écureuil",
+        "Petite Tortue",
+        "Papy Lapin"
+      ]
+    },
     {
       "t": "Petit Lapin à la Cité des Sciences",
       "d": "2026-12-04",
@@ -309,13 +320,6 @@
       "d": "2026-01-09",
       "n": [
         "Maman Lapin"
-      ]
-    },
-    {
-      "t": "Petit Lapin passe Noël en famille",
-      "d": "2025-12-19",
-      "n": [
-        "Petit Lièvre"
       ]
     }
   ]

@@ -56,6 +56,20 @@
   },
   "episodes_recents": [
     {
+      "titre": "L’amour stade 4",
+      "date": "2026-12-09",
+      "noms": [
+        "Matilde Meslin",
+        "Thomas Loupias",
+        "Louise Hemmerlé",
+        "Gustave Roussy",
+        "Suivez Passages",
+        "Suivez Louie Media"
+      ],
+      "audio": "https://sphinx.acast.com/p/acast/s/passages/e/6b1967435d923ef52bcdad3b/media.mp3",
+      "duree": 4381
+    },
+    {
       "titre": "Les délinquants de l'amour",
       "date": "2026-12-03",
       "noms": [
@@ -108,27 +122,22 @@
       ],
       "audio": "https://sphinx.acast.com/p/acast/s/passages/e/6af722d0da1c080cb921de4e/media.mp3",
       "duree": 157
-    },
-    {
-      "titre": "Comment j'ai appris à aimer ma fille",
-      "date": "2026-11-11",
-      "noms": [
-        "Julie Balagué",
-        "Thomas Rozès",
-        "Louise Hemmerlé",
-        "Louie Media",
-        "Club Louie",
-        "Suivez Passages",
-        "Suivez Louie Media",
-        "Pauline Chanu"
-      ],
-      "audio": "https://sphinx.acast.com/p/acast/s/passages/e/6af3373dee158fb93816a6c5/media.mp3",
-      "duree": 2613
     }
   ],
-  "derniere_activite": "2026-12-03",
+  "derniere_activite": "2026-12-09",
   "frequence_jours": 7,
   "passages": [
+    {
+      "t": "L’amour stade 4",
+      "d": "2026-12-09",
+      "n": [
+        "Matilde Meslin",
+        "Thomas Loupias",
+        "Gustave Roussy",
+        "Suivez Passages",
+        "Suivez Louie Media"
+      ]
+    },
     {
       "t": "Les délinquants de l'amour",
       "d": "2026-12-03",
@@ -618,17 +627,6 @@
         "Caroline Gillet",
         "Théo Boulenger",
         "Suivez Passages"
-      ]
-    },
-    {
-      "t": "A la recherche de Bob",
-      "d": "2025-08-27",
-      "n": [
-        "Bob Casale",
-        "Benjamin Parent",
-        "Théo Boulenger",
-        "Suivez Passages",
-        "Suivez Louie Media"
       ]
     }
   ]

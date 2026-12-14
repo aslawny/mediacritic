@@ -54,6 +54,33 @@
   },
   "episodes_recents": [
     {
+      "titre": "Homère : à l'origine de la pensée politique ?, avec Gilles Courtieu",
+      "date": "2026-12-10",
+      "noms": [
+        "Gilles Courtieu",
+        "Jean Moulin Lyon",
+        "Storiavoce Hébergé"
+      ],
+      "audio": "https://sphinx.acast.com/p/open/s/62c823b8f93e7c0012e9b303/e/6b1679964ffd8682d0d7442c/media.mp3",
+      "duree": 2950
+    },
+    {
+      "titre": "De quoi les Celtes sont-ils le nom ? [2/3], avec Anne Lehoërff",
+      "date": "2026-12-07",
+      "noms": [
+        "Anne Lehoërff",
+        "Cergy Paris Université",
+        "Barbara Armbruster",
+        "Philippe Barral",
+        "Katharina Becker",
+        "Veronica Cicolani",
+        "Diane Dusseaux",
+        "Coline Ruiz-Darasse"
+      ],
+      "audio": "https://sphinx.acast.com/p/open/s/62c823b8f93e7c0012e9b303/e/6b0edd8d4877b703929a95b5/media.mp3",
+      "duree": 1309
+    },
+    {
       "titre": "L'armée russe : le colosse aux pieds d'argile ? avec Francine-Dominique Liechtenhan",
       "date": "2026-12-03",
       "noms": [
@@ -93,35 +120,30 @@
       ],
       "audio": "https://sphinx.acast.com/p/open/s/62c823b8f93e7c0012e9b303/e/6b06e3826a6b84e621372560/media.mp3",
       "duree": 2784
-    },
-    {
-      "titre": "Vérités et légendes des sociétés étrusques [3/3], avec Stéphane Bourdin",
-      "date": "2026-11-23",
-      "noms": [
-        "Stéphane Bourdin",
-        "Catherine Virlouvet",
-        "Storiavoce Hébergé"
-      ],
-      "audio": "https://sphinx.acast.com/p/open/s/62c823b8f93e7c0012e9b303/e/6aede8f9dabcb4d1f2ed9567/media.mp3",
-      "duree": 1119
-    },
-    {
-      "titre": "Les aristocrates libéraux : l'histoire inconnue de la Révolution ?, avec Jacques de Saint-Victor",
-      "date": "2026-11-19",
-      "noms": [
-        "Jacques de Saint-Victor",
-        "Autour de Jacques de Cazalès",
-        "Sorbonne Paris Nord",
-        "Ancien Régime",
-        "Storiavoce Hébergé"
-      ],
-      "audio": "https://sphinx.acast.com/p/open/s/62c823b8f93e7c0012e9b303/e/6af34afb1f5126ac85be9913/media.mp3",
-      "duree": 2851
     }
   ],
-  "derniere_activite": "2026-12-03",
+  "derniere_activite": "2026-12-10",
   "frequence_jours": 3,
   "passages": [
+    {
+      "t": "Homère : à l'origine de la pensée politique ?, avec Gilles Courtieu",
+      "d": "2026-12-10",
+      "n": [
+        "Gilles Courtieu",
+        "Jean Moulin Lyon"
+      ]
+    },
+    {
+      "t": "De quoi les Celtes sont-ils le nom ? [2/3], avec Anne Lehoërff",
+      "d": "2026-12-07",
+      "n": [
+        "Anne Lehoërff",
+        "Cergy Paris Université",
+        "Barbara Armbruster",
+        "Philippe Barral",
+        "Katharina Becker"
+      ]
+    },
     {
       "t": "L'armée russe : le colosse aux pieds d'argile ? avec Francine-Dominique Liechtenhan",
       "d": "2026-12-03",
@@ -540,24 +562,6 @@
       "n": [
         "Eric Schnakenbourg",
         "Nantes Université"
-      ]
-    },
-    {
-      "t": "La France a-t-elle fait gagner la guerre d'indépendance américaine ?, avec Émilie Mitran [2/3]",
-      "d": "2026-06-29",
-      "n": [
-        "Émilie Mitran",
-        "Editions du Nouveau Monde",
-        "Ministère des Armées"
-      ]
-    },
-    {
-      "t": "Napoléon et Joséphine : l'intime et la gloire, avec Pierre Branda",
-      "d": "2026-06-25",
-      "n": [
-        "Pierre Branda",
-        "L'histoire de Napoléon",
-        "Premier Empire"
       ]
     }
   ]

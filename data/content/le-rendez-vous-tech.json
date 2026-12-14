@@ -29,8 +29,23 @@
     "tech",
     "numérique"
   ],
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-14",
   "episodes_recents": [
+    {
+      "titre": "RDV Tech, le Netflix de la tech – RDV Tech",
+      "date": "2026-12-08",
+      "noms": [
+        "Patrick Beja",
+        "Laetitia Lamari",
+        "Fanny Cohen Moreau",
+        "Daniel Beja",
+        "Rendez-vous Tech",
+        "Jensen Huang",
+        "Actu Tech"
+      ],
+      "audio": "https://sphinx.acast.com/p/acast/s/le-rdv-tech/e/6b1810bdced573913bba9a9a/media.mp3",
+      "duree": 4799
+    },
     {
       "titre": "Anthropic Galactic - RDV Tech",
       "date": "2026-12-01",
@@ -86,27 +101,20 @@
       ],
       "audio": "https://sphinx.acast.com/p/acast/s/le-rdv-tech/e/6aed910867359c8373b5dd52/media.mp3",
       "duree": 2385
-    },
-    {
-      "titre": "Jensen Huang, l’agente qui m’aimait – RDV Tech",
-      "date": "2026-11-10",
-      "noms": [
-        "Jensen Huang",
-        "Patrick Beja",
-        "Cédric Ingrand",
-        "Ambroise Garel",
-        "Pavé Numérique",
-        "Fanny Cohen Moreau",
-        "Daniel Beja",
-        "Rendez-vous Tech"
-      ],
-      "audio": "https://sphinx.acast.com/p/acast/s/le-rdv-tech/e/6af32d49ee158fb93812fa62/media.mp3",
-      "duree": 5726
     }
   ],
-  "derniere_activite": "2026-12-01",
+  "derniere_activite": "2026-12-08",
   "frequence_jours": 7,
   "passages": [
+    {
+      "t": "RDV Tech, le Netflix de la tech – RDV Tech",
+      "d": "2026-12-08",
+      "n": [
+        "Laetitia Lamari",
+        "Daniel Beja",
+        "Jensen Huang"
+      ]
+    },
     {
       "t": "Anthropic Galactic - RDV Tech",
       "d": "2026-12-01",
@@ -562,14 +570,6 @@
     {
       "t": "Message de service : j'ai choppé une grippe !",
       "d": "2026-01-19",
-      "n": [
-        "Communauté Discord",
-        "Veille Twitter"
-      ]
-    },
-    {
-      "t": "La goutte qui fait déborder Grok (et le podcast) - RDV Tech",
-      "d": "2026-01-13",
       "n": [
         "Communauté Discord",
         "Veille Twitter"

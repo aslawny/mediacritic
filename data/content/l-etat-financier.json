@@ -61,25 +61,29 @@
   "derniere_activite": "2023-12-21",
   "frequence_jours": 8,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-13",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mosthelpful",
+    "releve": "2026-12-14",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "Habib Anoma 🐐",
+        "titre": "Excellent 👌🏾",
+        "texte": "Très intéressant à écouter, que ce soit pour les professionnels de la finance ou pour Monsieur tout le monde. Bravo 👏🏾"
+      },
+      {
+        "note": 1,
+        "auteur": "rombzg",
+        "titre": "Déçu",
+        "texte": "Sympathique à la première écoute, mais après avoir entendu des débats sur certains sujets qui étaient complètement à côté de la plaque, j’ai perdu confiance sur l’exactitude des sujets évoqués que je ne maîtrise pas. Révisez vos sujets avant de vous avancer."
+      },
+      {
+        "note": 5,
+        "auteur": "Potatosb",
+        "titre": "Super",
+        "texte": "Podcast très intéressant. Il permet d’aborder différents thèmes de la finance en toute simplicité. 👌🏼"
+      }
     ]
   },
   "passages": [

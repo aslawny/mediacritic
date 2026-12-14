@@ -56,6 +56,22 @@
   },
   "episodes_recents": [
     {
+      "titre": "[Parties de chasse] - À bout portant",
+      "date": "2026-12-08",
+      "noms": [
+        "Germaine Beaumont",
+        "Henri Crespi",
+        "Evelyne Frémy",
+        "Robert Murzeau",
+        "Commissaire Briquet",
+        "Lucien Raimbourg",
+        "Charles Valta",
+        "Henri Nassiet"
+      ],
+      "audio": "https://api.octopus.saooti.com/podcast/download/2931555.mp3?origin=rss&slug=itunes.apple.com",
+      "duree": 3270
+    },
+    {
       "titre": "[Parties de chasse] - Le cerf lève le change",
       "date": "2026-12-01",
       "noms": [
@@ -118,27 +134,22 @@
       ],
       "audio": "https://api.octopus.saooti.com/podcast/download/2848932.mp3?origin=rss&slug=itunes.apple.com",
       "duree": 2649
-    },
-    {
-      "titre": "[Parties de chasse] - Le Crime de Rothbury",
-      "date": "2026-11-03",
-      "noms": [
-        "Monsieur Lidz",
-        "Henry Darlington",
-        "Dorothée Richmond",
-        "John Selby",
-        "Germaine Beaumont",
-        "Pierre Billard",
-        "Alain Franck",
-        "André Popp"
-      ],
-      "audio": "https://api.octopus.saooti.com/podcast/download/2848931.mp3?origin=rss&slug=itunes.apple.com",
-      "duree": 3574
     }
   ],
-  "derniere_activite": "2026-12-01",
+  "derniere_activite": "2026-12-08",
   "frequence_jours": 7,
   "passages": [
+    {
+      "t": "[Parties de chasse] - À bout portant",
+      "d": "2026-12-08",
+      "n": [
+        "Henri Crespi",
+        "Evelyne Frémy",
+        "Robert Murzeau",
+        "Commissaire Briquet",
+        "Lucien Raimbourg"
+      ]
+    },
     {
       "t": "[Parties de chasse] - Le cerf lève le change",
       "d": "2026-12-01",
@@ -169,7 +180,7 @@
         "Pierre Véry",
         "Maurice Renault",
         "René Guillot",
-        "Paris Inter"
+        "André Popp"
       ]
     },
     {
@@ -180,7 +191,7 @@
         "Pierre Véry",
         "Maurice Renault",
         "René Guillot",
-        "Gabriel de Rivage"
+        "André Popp"
       ]
     },
     {
@@ -213,7 +224,7 @@
         "L'inspecteur Rivière",
         "Georges Vittel",
         "Georges Godebert",
-        "Nicole Jamet"
+        "André Popp"
       ]
     },
     {
@@ -222,9 +233,9 @@
       "n": [
         "Annie Vivien",
         "Jeanne Raylambert",
+        "André Popp",
         "Roger Régent",
-        "Jean Deloron",
-        "Silvia Monfort"
+        "Jean Deloron"
       ]
     },
     {
@@ -233,9 +244,9 @@
       "n": [
         "Marie Letore",
         "Bernard Latour",
+        "André Popp",
         "Raoul Guillet",
-        "Gaëtan Jor",
-        "Colette Ripert"
+        "Gaëtan Jor"
       ]
     },
     {
@@ -245,8 +256,8 @@
         "Barbara Mayo",
         "Joe Bushman",
         "Claude Dufresne",
-        "Jacques Morel",
-        "Jean-Marie Fertey"
+        "André Popp",
+        "Jacques Morel"
       ]
     },
     {
@@ -267,8 +278,8 @@
         "Grand Cirque Minervis",
         "André Domitien",
         "Jacques Fayet",
-        "Louis Arbessier",
-        "Marie-Jeanne Gardien"
+        "André Popp",
+        "Louis Arbessier"
       ]
     },
     {
@@ -278,8 +289,8 @@
         "Suzanne Fabiania",
         "Michel Baratier",
         "Jacques Fayet",
-        "Roger Régent",
-        "Charles Bassompierre"
+        "André Popp",
+        "Roger Régent"
       ]
     },
     {
@@ -299,9 +310,9 @@
       "n": [
         "Sœurs Bodin",
         "Jean-Pierre Ferrière",
+        "André Popp",
         "Madeleine Barbulée",
-        "Yvonne Clech",
-        "Charlotte Clasis"
+        "Yvonne Clech"
       ]
     },
     {
@@ -355,8 +366,8 @@
         "Sœurs Bodin",
         "Berthe Bodin",
         "Jean Pierre Ferriere",
-        "Fanny Robiane",
-        "Marie Jeanne Gardien"
+        "André Popp",
+        "Fanny Robiane"
       ]
     },
     {
@@ -542,8 +553,8 @@
         "Olivier Mesmin",
         "Francis Didelot",
         "Réalisation Pierre Billard",
-        "Rosy Varte",
-        "Bernadette Lange"
+        "André Popp",
+        "Rosy Varte"
       ]
     },
     {
@@ -552,9 +563,9 @@
       "n": [
         "Jacques Naucel",
         "Alain Franck",
+        "André Popp",
         "Inter Variétés",
-        "Jean Marie Fertey",
-        "Jean Pierre Lituac"
+        "Jean Marie Fertey"
       ]
     },
     {
@@ -563,9 +574,9 @@
       "n": [
         "Michel Gaineville",
         "Commissaire Parreau",
+        "André Popp",
         "Inter Variétés",
-        "Denise Bosc",
-        "Andrée Tainsy"
+        "Denise Bosc"
       ]
     },
     {
@@ -574,9 +585,9 @@
       "n": [
         "Jean Redon",
         "Monsieur Loudéac",
+        "André Popp",
         "Pierre Delbon",
-        "Arlette Thomas",
-        "Julien Guiomar"
+        "Arlette Thomas"
       ]
     },
     {
@@ -629,9 +640,9 @@
       "n": [
         "Mystère Mystère",
         "Jeannine Raylambert",
+        "André Popp",
         "Micheline Boudet",
-        "Dominique Paturel",
-        "Robert Murzeau"
+        "Dominique Paturel"
       ]
     },
     {
@@ -676,17 +687,6 @@
         "Pierre Boileau",
         "Thomas Narcejac",
         "Réalisation Pierre Billard"
-      ]
-    },
-    {
-      "t": "[Noël] - Un homme de bonne volonté",
-      "d": "2025-12-23",
-      "n": [
-        "Directeur Général",
-        "Père Noël",
-        "Sophie Brunet",
-        "Charles Maitre",
-        "Christian Alers"
       ]
     }
   ]
