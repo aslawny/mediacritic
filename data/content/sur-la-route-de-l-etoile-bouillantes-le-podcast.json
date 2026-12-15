@@ -98,25 +98,29 @@
   "derniere_activite": "2026-12-02",
   "frequence_jours": 13,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-15",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mosthelpful",
+    "releve": "2026-12-15",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "Gabrielle Gillot",
+        "titre": "Brillamment réalisée ✨",
+        "texte": "Un immense bravo pour ce podcast ! 👏 C’est un travail remarquable, à la fois percutant et extrêmement agréable à écouter. Les questions sont justes, le ton est doux et naturel, et la qualité sonore est impeccable. On a vraiment l’impression d’être assis à table avec vous.…"
+      },
+      {
+        "note": 5,
+        "auteur": "anne_gan",
+        "titre": "Les dessous de l’obtention d’une étoile Michelin racontés en toute complicité",
+        "texte": "J’ai adoré, le podcast est hyper intéressant, intime, rythmé. L’écoute passe super vite et on se sent vraiment à table avec le chef et Emmanuelle. Le contenu s’adresse à tous ceux qui aiment la gastronomie et les parcours de vie intense et passionné !"
+      },
+      {
+        "note": 5,
+        "auteur": "jejieenbd",
+        "titre": "Étoilé",
+        "texte": "Une interview intime à la table du chef. Le récit et l’expérience gastronomique s’imbriquent parfaitement. On pourrait rester plus longtemps encore, à siroter un Armagnac 😉"
+      }
     ]
   },
   "passages": [

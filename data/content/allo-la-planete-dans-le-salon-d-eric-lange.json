@@ -96,25 +96,23 @@
   "derniere_activite": "2021-06-20",
   "frequence_jours": 26,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-14",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mosthelpful",
+    "releve": "2026-12-15",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "ctoumoi2",
+        "titre": "Cette émission est TOP",
+        "texte": "Si vous avez envie de voyager mais que vous ne le pouvez pas (pour le moment), écoutez tous ces récits de voyage étonnants... J’adore C’est positif...…"
+      },
+      {
+        "note": 5,
+        "auteur": "Juju7402",
+        "titre": "Un podcast pour les voyageurs!!",
+        "texte": "Quel plaisir de vous retrouver!! Toujours cette bonne humeur et cette spontanéité pour parler voyages! J’adore!!!"
+      }
     ]
   },
   "passages": [

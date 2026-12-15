@@ -91,25 +91,23 @@
   "derniere_activite": "2026-09-03",
   "frequence_jours": 10,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-14",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mosthelpful",
+    "releve": "2026-12-15",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "🇧🇪 🤑",
+        "titre": "Bravo",
+        "texte": "Super podcast pour se tenir au courant des albums, des clips, les singles, et des réseaux des rappeurs je conseille car il y’a tout pour se tenir au courant sur la planète rap"
+      },
+      {
+        "note": 5,
+        "auteur": "team vald 🖤🖤",
+        "titre": "♥️",
+        "texte": "Je kiffe ce que tu fais 😍 (surtout que je kiffe trop tout ce qui est rap)"
+      }
     ]
   },
   "passages": [
