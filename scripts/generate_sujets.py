@@ -350,7 +350,8 @@ def hub(pages, cat):
   <p class="sj-chapo">Les personnalités, films, jeux, lieux et événements dont parlent les podcasts et
   les chaînes YouTube francophones de <a href="/catalogue.html">notre annuaire</a>. Pour chaque sujet,
   les épisodes qui le citent dans leur titre, à écouter ici même. Un sujet apparaît quand au moins
-  {MIN_PAGE} émissions différentes en parlent.</p>
+  {MIN_PAGE} émissions différentes en parlent. À lire aussi :
+  <a href="/bilan-podcast-francophone-2026.html">Le bilan 2026 du podcast francophone en chiffres</a>.</p>
   <ul class="sj-tous">{lis}</ul>
 </main>
 <footer></footer>

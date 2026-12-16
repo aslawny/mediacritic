@@ -172,7 +172,8 @@ def main():
   <p>Le tri se fait sur le nom de l'éditeur ou de la chaîne. Il peut se tromper :
   si un contenu est mal classé, <a href="contact.html">dites-le-nous</a>. Les notes et les
   audiences des podcasts viennent d'Apple Podcasts, celles des chaînes de YouTube ; les
-  pépites, de nos propres critiques. Mis à jour automatiquement.</p>
+  pépites, de nos propres critiques. Mis à jour automatiquement. À lire aussi :
+  <a href="bilan-podcast-francophone-2026.html">Le bilan 2026 du podcast francophone en chiffres</a>.</p>
   <div class="cl-somm">
     <a href="#mieux-notes">Les mieux notés</a>
     <a href="#populaires">Les plus écoutés</a>

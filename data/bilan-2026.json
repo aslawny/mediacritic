@@ -1,0 +1,362 @@
+{
+ "annee": 2026,
+ "releve": "2026-12-16",
+ "contenus": 10577,
+ "podcasts": 8628,
+ "chaines": 1949,
+ "activite": {
+  "podcasts_dates": 8204,
+  "actifs_3_mois": 4083,
+  "muets_1_an": 2813,
+  "chaines_datees": 1932,
+  "chaines_muettes_1_an": 255,
+  "pc_actifs_3_mois": 49.8,
+  "pc_muets": 34.3,
+  "pc_chaines_muettes": 13.2
+ },
+ "duree": {
+  "emissions": 4705,
+  "mediane": 38,
+  "pc_moins_15": 22,
+  "pc_plus_60": 25,
+  "themes": [
+   {
+    "nom": "Jeux vidéo",
+    "min": 94,
+    "emissions": 60
+   },
+   {
+    "nom": "Cinéma",
+    "min": 60,
+    "emissions": 361
+   },
+   {
+    "nom": "Sport",
+    "min": 53,
+    "emissions": 77
+   },
+   {
+    "nom": "Musique",
+    "min": 48,
+    "emissions": 352
+   },
+   {
+    "nom": "Entrepreneuriat",
+    "min": 46,
+    "emissions": 190
+   },
+   {
+    "nom": "Culture",
+    "min": 43,
+    "emissions": 312
+   },
+   {
+    "nom": "Humour",
+    "min": 40,
+    "emissions": 184
+   },
+   {
+    "nom": "Tech",
+    "min": 38,
+    "emissions": 315
+   },
+   {
+    "nom": "Littérature",
+    "min": 38,
+    "emissions": 142
+   },
+   {
+    "nom": "Société",
+    "min": 37,
+    "emissions": 136
+   },
+   {
+    "nom": "Religion",
+    "min": 33,
+    "emissions": 182
+   },
+   {
+    "nom": "Voyage",
+    "min": 31,
+    "emissions": 274
+   },
+   {
+    "nom": "Histoire",
+    "min": 31,
+    "emissions": 64
+   },
+   {
+    "nom": "Santé",
+    "min": 30,
+    "emissions": 95
+   },
+   {
+    "nom": "Business",
+    "min": 29,
+    "emissions": 95
+   },
+   {
+    "nom": "Éducation",
+    "min": 25,
+    "emissions": 149
+   },
+   {
+    "nom": "Actualité",
+    "min": 22,
+    "emissions": 195
+   },
+   {
+    "nom": "Enfants",
+    "min": 10,
+    "emissions": 125
+   }
+  ]
+ },
+ "independants": {
+  "podcasts": 6612,
+  "pc": 76.6,
+  "note": {
+   "emissions": 1202,
+   "mediane": 4.8
+  },
+  "note_autres": {
+   "emissions": 641,
+   "mediane": 4.5
+  }
+ },
+ "titres": {
+  "episodes": 118212,
+  "emissions": 7011
+ },
+ "politiques": [
+  {
+   "nom": "Donald Trump",
+   "emissions": 156,
+   "episodes": 344,
+   "page": "donald-trump"
+  },
+  {
+   "nom": "Emmanuel Macron",
+   "emissions": 102,
+   "episodes": 157,
+   "page": "emmanuel-macron"
+  },
+  {
+   "nom": "Jean-Luc Mélenchon",
+   "emissions": 76,
+   "episodes": 116,
+   "page": "jean-luc-melenchon"
+  },
+  {
+   "nom": "Vladimir Poutine",
+   "emissions": 68,
+   "episodes": 105,
+   "page": "vladimir-poutine"
+  },
+  {
+   "nom": "Marine Le Pen",
+   "emissions": 67,
+   "episodes": 104,
+   "page": "marine-le-pen"
+  },
+  {
+   "nom": "David Lisnard",
+   "emissions": 66,
+   "episodes": 129,
+   "page": "david-lisnard"
+  },
+  {
+   "nom": "Nicolas Sarkozy",
+   "emissions": 39,
+   "episodes": 51,
+   "page": "nicolas-sarkozy"
+  },
+  {
+   "nom": "Raphaël Glucksmann",
+   "emissions": 38,
+   "episodes": 47,
+   "page": "raphael-glucksmann"
+  },
+  {
+   "nom": "Jordan Bardella",
+   "emissions": 33,
+   "episodes": 36,
+   "page": "jordan-bardella"
+  },
+  {
+   "nom": "Benyamin Netanyahou",
+   "emissions": 29,
+   "episodes": 47,
+   "page": null
+  }
+ ],
+ "oeuvres": [
+  {
+   "nom": "Grand Theft Auto",
+   "emissions": 262,
+   "episodes": 600,
+   "page": "grand-theft-auto"
+  },
+  {
+   "nom": "Spider-Man",
+   "emissions": 81,
+   "episodes": 116,
+   "page": null
+  },
+  {
+   "nom": "Resident Evil",
+   "emissions": 81,
+   "episodes": 108,
+   "page": "resident-evil"
+  },
+  {
+   "nom": "Star Wars",
+   "emissions": 72,
+   "episodes": 90,
+   "page": "star-wars"
+  },
+  {
+   "nom": "Marvel",
+   "emissions": 57,
+   "episodes": 108,
+   "page": null
+  },
+  {
+   "nom": "Pokémon",
+   "emissions": 51,
+   "episodes": 77,
+   "page": null
+  },
+  {
+   "nom": "Zelda",
+   "emissions": 45,
+   "episodes": 98,
+   "page": null
+  },
+  {
+   "nom": "Godzilla",
+   "emissions": 42,
+   "episodes": 46,
+   "page": null
+  },
+  {
+   "nom": "Backrooms",
+   "emissions": 40,
+   "episodes": 41,
+   "page": null
+  },
+  {
+   "nom": "Hunger Games",
+   "emissions": 35,
+   "episodes": 49,
+   "page": null
+  }
+ ],
+ "ia": [
+  {
+   "nom": "L'intelligence artificielle",
+   "emissions": 724,
+   "episodes": 2056,
+   "page": null
+  },
+  {
+   "nom": "Nvidia",
+   "emissions": 122,
+   "episodes": 188,
+   "page": null
+  },
+  {
+   "nom": "ChatGPT",
+   "emissions": 91,
+   "episodes": 135,
+   "page": null
+  },
+  {
+   "nom": "Anthropic",
+   "emissions": 81,
+   "episodes": 131,
+   "page": null
+  },
+  {
+   "nom": "OpenAI",
+   "emissions": 71,
+   "episodes": 148,
+   "page": null
+  }
+ ],
+ "progressions": {
+  "depuis": "2026-08-29",
+  "liste": [
+   {
+    "slug": "numbers",
+    "titre": "NUMBERS",
+    "avant": 119,
+    "apres": 221,
+    "pc": 86
+   },
+   {
+    "slug": "epicurieux-jamy-gourmaud",
+    "titre": "Épicurieux - Jamy Gourmaud",
+    "avant": 104,
+    "apres": 184,
+    "pc": 77
+   },
+   {
+    "slug": "pierrot-et-poupouche",
+    "titre": "Pierrot et Poupouche",
+    "avant": 237,
+    "apres": 366,
+    "pc": 54
+   },
+   {
+    "slug": "vraiment-riches",
+    "titre": "Vraiment Riches",
+    "avant": 152,
+    "apres": 225,
+    "pc": 48
+   },
+   {
+    "slug": "figures",
+    "titre": "FIGURES",
+    "avant": 108,
+    "apres": 157,
+    "pc": 45
+   },
+   {
+    "slug": "les-histoires-cultes-par-encore-une-histoire",
+    "titre": "Les Histoires Cultes - par Encore une histoire",
+    "avant": 231,
+    "apres": 332,
+    "pc": 44
+   },
+   {
+    "slug": "happy-end-le-podcast",
+    "titre": "Happy End Le Podcast",
+    "avant": 666,
+    "apres": 953,
+    "pc": 43
+   },
+   {
+    "slug": "cahier-de-brouillon",
+    "titre": "Cahier de Brouillon",
+    "avant": 239,
+    "apres": 332,
+    "pc": 39
+   },
+   {
+    "slug": "aura",
+    "titre": "Aura",
+    "avant": 215,
+    "apres": 299,
+    "pc": 39
+   },
+   {
+    "slug": "les-aventures-du-professeur-caillou",
+    "titre": "Les aventures du professeur Caillou",
+    "avant": 1202,
+    "apres": 1663,
+    "pc": 38
+   }
+  ]
+ }
+}

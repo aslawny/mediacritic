@@ -236,7 +236,8 @@ def main():
   <p style="color:var(--c-muted);line-height:1.7">
     Quatre classements tirés de notre annuaire de {_nombre(total)}+ contenus. Les notes
     et les audiences viennent des plateformes ; les pépites, de nos propres critiques.
-    Mis à jour automatiquement.</p>
+    Mis à jour automatiquement. À lire aussi :
+    <a href="bilan-podcast-francophone-2026.html">Le bilan 2026 du podcast francophone en chiffres</a>.</p>
   <div class="cl-somm">
     <a href="#mieux-notes">Les mieux notés</a>
     <a href="#populaires">Les plus populaires</a>
