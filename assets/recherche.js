@@ -1,6 +1,7 @@
 /* App mobile, étape 2a (07/12/2026, skill mediacritic-mobile) : vue recherche.
  * Ordinateur (10/12/2026) : la même vue, en fenêtre centrée au-dessus de la
- * page, ouverte par la loupe, le champ de l'accueil, « / » ou Ctrl+K ; flèches
+ * page, ouverte par la loupe, le champ de l'accueil, « / », Ctrl+K ou
+ * simplement en tapant (hors champ de saisie) ; flèches
  * ↑ ↓ + Entrée, Échap ferme ; « Voir tous les résultats » mène à l'annuaire.
  * Classement : assets/moteur-recherche.js (commun à l'accueil et à l'annuaire).
  * Chargé par console.js. Toucher la loupe, le champ de recherche de l'accueil
@@ -333,11 +334,29 @@
   // « / » ou Ctrl+K (⌘K) : ouvre la recherche depuis n'importe quelle page,
   // sauf pendant une saisie.
   d.addEventListener('keydown', function (e) {
-    if (ouvert) { if (e.key === 'Escape') fermer(); return; }
     var t = e.target, saisie = t && (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName));
+    if (ouvert) { if (e.key === 'Escape') fermer(); else if (!saisie && frappe(e)) champ.focus({ preventScroll: true }); return; }
     if ((e.key === '/' && !saisie && !e.ctrlKey && !e.metaKey && !e.altKey) ||
         ((e.ctrlKey || e.metaKey) && !e.altKey && (e.key === 'k' || e.key === 'K'))) {
       e.preventDefault(); ouvrir(saisie && t.value ? t.value : null, 'clavier');
+      return;
     }
+    // Taper une lettre ou un chiffre sans rien viser = chercher (16/12/2026).
+    // Le champ prend le focus pendant l'appui : le navigateur y écrit lui-même
+    // le caractère, accents compris.
+    if (saisie || !frappe(e) || occupe()) return;
+    var page = d.getElementById('search-input');
+    if (page && !telephone() && !h.classList.contains('cs-accueil')) {   // annuaire : son champ, avec ses filtres
+      page.scrollIntoView({ block: 'center', behavior: 'instant' }); page.focus({ preventScroll: true }); page.select();
+    } else ouvrir('', 'frappe');
   });
+  function frappe(e) {
+    return !e.defaultPrevented && !e.ctrlKey && !e.metaKey && !e.altKey && !e.repeat &&
+      (e.key === 'Dead' || /^[\p{L}\p{N}]$/u.test(e.key));
+  }
+  // Une vraie fenêtre (le bandeau cookies et l'invitation n'en sont pas) est ouverte, ou la page a son propre jeu de saisie (Mystère).
+  function occupe() {
+    return !!d.getElementById('mys-form') || [].some.call(d.querySelectorAll('[aria-modal="true"],dialog[open]'),
+      function (x) { return x !== vue && x.getClientRects().length && getComputedStyle(x).visibility !== 'hidden'; });
+  }
 })();
