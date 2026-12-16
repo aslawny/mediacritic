@@ -61,7 +61,9 @@ def nettoyer(brut):
                  r"\s*(?:---\s*)?H[ée]berg[ée] par Ausha|"
                  r"\s*Visitez ausha\.co|"
                  r"\s*(?:---\s*)?H[ée]berg[ée] par Audiomeans|"
-                 r"\s*Visitez audiomeans\.fr", t)[0].strip()
+                 r"\s*Visitez audiomeans\.fr|"
+                 # Radio France (16/12/2026) : invitation collée à 102 fiches.
+                 r"\s*Vous aimez ce podcast \?\s*Pour écouter tous", t)[0].strip()
     if len(t) > MAX_LONGUEUR:
         coupe = t[:MAX_LONGUEUR]
         point = max(coupe.rfind(". "), coupe.rfind(" ! "), coupe.rfind(" ? "))
@@ -129,7 +131,31 @@ def description_deezer(titre, timeout=15):
     return txt if len(txt) >= MIN_UTILE else None
 
 
-SOURCE_VERSION = 2      # 1 = flux RSS seul ; 2 = + repli Deezer
+def description_page_apple(track_id, titre, timeout=25):
+    """Dernier repli (16/12/2026) : la page publique du podcast chez Apple.
+
+    106 fiches vides sur 390 y avaient leur vraie description. Le nom affiché
+    par Apple doit être celui de la fiche : Radio France réutilise ses fiches
+    d'une saison à l'autre (« Merci Véro » est devenu « Le Billet de Thomas
+    Poitevin »), et on collerait le texte d'une autre émission.
+    """
+    if not track_id:
+        return None
+    try:
+        req = urllib.request.Request(f"https://podcasts.apple.com/fr/podcast/id{track_id}", headers=UA)
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            page = r.read().decode("utf-8", "replace")
+        m = re.search(r'<script[^>]*id="?schema:show"?[^>]*>(.*?)</script>', page, re.S)
+        ld = json.loads(m.group(1)) if m else {}
+    except Exception:
+        return None
+    if not ld.get("name") or _norm_titre(ld["name"]) != _norm_titre(titre):
+        return None
+    txt = nettoyer(ld.get("description") or "")
+    return txt if len(txt) >= MIN_UTILE else None
+
+
+SOURCE_VERSION = 3      # 1 = flux RSS seul ; 2 = + repli Deezer ; 3 = + page Apple
 
 
 def charger_etat():
@@ -211,6 +237,14 @@ def enrich(limit=400, dry_run=False, verbose=True):
     if verbose:
         print(f"  descriptions : {len(cibles)} fiche(s) a completer")
     feeds = resoudre_feeds(cibles)
+    # Adresses déjà connues (data/_feed_urls.json) : Apple ne donne pas celles de
+    # Radio France, flux_radiofrance.py les a retrouvées et vérifiées.
+    connus = ROOT / "data" / "_feed_urls.json"
+    if connus.exists():
+        connus = json.loads(connus.read_text(encoding="utf-8"))
+        for slug, _ in cibles:
+            if slug not in feeds and connus.get(slug):
+                feeds[slug] = connus[slug]
 
     def _ecrire(slug, txt):
         """Marque la fiche comme traitee et ecrit la description."""
@@ -251,7 +285,20 @@ def enrich(limit=400, dry_run=False, verbose=True):
                     par_deezer += 1
                     _ecrire(slug, txt)
 
-    for slug in restants:                   # ni flux ni Deezer : on retentera
+    tids = dict(cibles)
+    restants = [s for s in restants if etat.get(s) != "ok"]
+    par_apple = 0
+    if restants:
+        with ThreadPoolExecutor(max_workers=3) as ex:
+            futs = {ex.submit(description_page_apple, tids.get(s), fiches[s][1].get("title") or ""): s
+                    for s in restants}
+            for fut in as_completed(futs):
+                txt = fut.result()
+                if txt:
+                    par_apple += 1
+                    _ecrire(futs[fut], txt)
+
+    for slug in restants:                   # aucune source : on retentera
         if etat.get(slug) != "ok":
             etat[slug] = aujourd_hui.isoformat()
 
@@ -266,7 +313,7 @@ def enrich(limit=400, dry_run=False, verbose=True):
         sans_source = sum(1 for s, _ in cibles if etat.get(s) != "ok")
         suffixe = " (simulation)" if dry_run else ""
         print(f"  descriptions : {remplies} par flux RSS, "
-              f"{par_deezer} par repli Deezer, "
+              f"{par_deezer} par repli Deezer, {par_apple} par page Apple, "
               f"{sans_source} sans source{suffixe}")
         restant = sum(1 for f in glob.glob(str(DATA / "*.json"))
                       if _est_vide(f) and etat.get(Path(f).stem) != "ok")
