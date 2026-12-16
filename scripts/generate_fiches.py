@@ -1368,7 +1368,7 @@ def render_fiche(data):
     lire_tete = (chr(10) + f'      <button type="button" class="cs-lire cs-lire-tete" data-mc-fiche="{h(slug)}">▶ Écouter</button>'
                  if ecoutable(data) else "")
     onglets_html = critique_html = apropos_id = ""
-    robots_meta = "index, follow"
+    robots_meta = "noindex, follow" if data.get("retiree") else "index, follow"
     og_image = rangs.og(slug, image or BASE_URL + '/assets/banner.png')
     if fus:
         robots_meta = "index, follow, max-image-preview:large"   # Discover (lot 3)
@@ -1482,6 +1482,14 @@ def render_fiche(data):
 LIEN_FICHE = re.compile(r'href="([a-z0-9-]+\.html)')
 
 
+# Fiches retirées (16/12/2026, décision de l'utilisateur) : champ `retiree`
+# {date, raison} dans data/content. Émission disparue ou chaîne fantôme, sans
+# rien à lire. La page reste en ligne (aucun lien cassé) mais en noindex, et
+# sort de l'annuaire, des recommandations et du sitemap. Réversible : retirer
+# le champ. Rempli par main().
+RETIREES = set()
+
+
 def needs_update(json_path, html_path):
     """Return True if HTML doesn't exist or JSON is newer than HTML."""
     if os.environ.get("MC_FORCE_REGEN") == "1":
@@ -1499,7 +1507,7 @@ def needs_update(json_path, html_path):
         return True
     # 16/12/2026 : le refresh ne reecrit plus tout le catalogue. Une fiche qui
     # renvoie vers une fiche supprimee depuis doit quand meme etre refaite.
-    return any(not (html_path.parent / lien).exists()
+    return any(not (html_path.parent / lien).exists() or Path(lien).stem in RETIREES
                for lien in set(LIEN_FICHE.findall(html_path.read_text(encoding="utf-8"))))
 
 
@@ -1602,14 +1610,15 @@ def update_sitemap(slugs, modifies=None):
         gardees, retirees = [], 0
         for ligne in raw.splitlines(keepends=True):
             m = re.search(r"<loc>" + re.escape(BASE_URL) + r"/([^<]*)</loc>", ligne)
-            if m and m.group(1) and not (ROOT / m.group(1)).exists():
+            if m and m.group(1) and (not (ROOT / m.group(1)).exists() or (
+                    m.group(1).startswith("fiches/") and m.group(1)[7:-5] in RETIREES)):
                 retirees += 1
                 existing_urls.discard(f"{BASE_URL}/{m.group(1)}")
                 continue
             gardees.append(ligne)
         if retirees:
             SITEMAP.write_text("".join(gardees), encoding="utf-8")
-            print(f"  sitemap.xml → {retirees} URL(s) morte(s) retirée(s)")
+            print(f"  sitemap.xml → {retirees} URL(s) morte(s) ou retirée(s)")
 
     if modifies:
         raw = SITEMAP.read_text(encoding="utf-8") if SITEMAP.exists() else ""
@@ -1748,8 +1757,11 @@ def main():
             fiche.unlink(missing_ok=True)
             continue
 
-        all_data.append(data)
-        processed_slugs.append(slug)
+        if data.get("retiree"):
+            RETIREES.add(slug)
+        else:
+            all_data.append(data)
+            processed_slugs.append(slug)
         a_rendre.append((json_path, data))
 
     # Le bloc « similaires » a besoin de TOUT le corpus : impossible de rendre

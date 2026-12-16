@@ -1276,6 +1276,8 @@ def generate_catalog():
     for path in sorted(DATA_DIR.glob("*.json")):
         with open(path, encoding="utf-8") as f:
             d = json.load(f)
+        if d.get("retiree"):          # hors annuaire (voir generate_fiches.RETIREES)
+            continue
         catalog.append({
             "slug":          d.get("slug"),
             "title":         d.get("title"),

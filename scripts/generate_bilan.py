@@ -94,7 +94,8 @@ def calculer(jour):
     fiches = {}
     for p in (ROOT / "data" / "content").glob("*.json"):
         d = json.loads(p.read_text(encoding="utf-8"))
-        fiches[d["slug"]] = d
+        if not d.get("retiree"):
+            fiches[d["slug"]] = d
     cat = {x["slug"]: x for x in json.loads((ROOT / "data" / "catalog.json").read_text(encoding="utf-8"))}
     pods = [x for x in fiches.values() if x["type"] == "podcast"]
     yts = [x for x in fiches.values() if x["type"] == "youtube"]
