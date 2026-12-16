@@ -1186,6 +1186,12 @@ def update_ratings_missing():
     print(f"  Notes mises a jour : {updated}/{len(needs_update)}")
 
 
+def apple_identique(d, rating, count):
+    """La note Apple et le nombre d'avis relus sont-ils deja ceux de la fiche ?"""
+    apple = (d.get("platforms") or {}).get("apple") or {}
+    return apple.get("rating") == rating and apple.get("ratingCount") == count
+
+
 def refresh_all_ratings():
     """Re-fetch Apple Podcasts ratings for ALL entries with a trackId (mode refresh)."""
     print("\n-- Refresh notes Apple Podcasts (toutes les fiches) --")
@@ -1200,6 +1206,7 @@ def refresh_all_ratings():
 
     print(f"  {len(needs_update)} fiches podcasts a rafraichir...")
     updated = 0
+    inchangees = 0
 
     def _fetch(args):
         path, d, tid = args
@@ -1211,6 +1218,12 @@ def refresh_all_ratings():
         for fut in as_completed(futures):
             path, d, rating, count = fut.result()
             if rating is not None:
+                # 16/12/2026 : note inchangee = fiche non reecrite. La redater
+                # reecrivait ~6 000 JSON et autant de fiches HTML a chaque
+                # refresh, sans aucune information nouvelle.
+                if apple_identique(d, rating, count):
+                    inchangees += 1
+                    continue
                 d.setdefault("platforms", {}).setdefault("apple", {})
                 d["platforms"]["apple"]["rating"] = rating
                 d["platforms"]["apple"]["ratingCount"] = count
@@ -1218,7 +1231,7 @@ def refresh_all_ratings():
                 save_content(d)
                 updated += 1
 
-    print(f"  Notes mises a jour : {updated}/{len(needs_update)}")
+    print(f"  Notes mises a jour : {updated}/{len(needs_update)} ({inchangees} inchangees, non reecrites)")
 
 
 def refresh_all_youtube(api_key=None):

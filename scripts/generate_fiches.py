@@ -1479,6 +1479,9 @@ def render_fiche(data):
     return html
 
 
+LIEN_FICHE = re.compile(r'href="([a-z0-9-]+\.html)')
+
+
 def needs_update(json_path, html_path):
     """Return True if HTML doesn't exist or JSON is newer than HTML."""
     if os.environ.get("MC_FORCE_REGEN") == "1":
@@ -1492,7 +1495,12 @@ def needs_update(json_path, html_path):
         return True
     json_mtime = json_path.stat().st_mtime
     html_mtime = html_path.stat().st_mtime
-    return json_mtime > html_mtime
+    if json_mtime > html_mtime:
+        return True
+    # 16/12/2026 : le refresh ne reecrit plus tout le catalogue. Une fiche qui
+    # renvoie vers une fiche supprimee depuis doit quand meme etre refaite.
+    return any(not (html_path.parent / lien).exists()
+               for lien in set(LIEN_FICHE.findall(html_path.read_text(encoding="utf-8"))))
 
 
 def update_catalog(all_data):
