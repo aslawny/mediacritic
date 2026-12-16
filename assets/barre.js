@@ -78,6 +78,14 @@
     if (estVideo()) return !!(yt && ytPret && yt.getPlayerState && yt.getPlayerState() === 1);
     return !audio.paused && !audio.ended;
   }
+  // Vidéo demandée mais pas encore partie (YouTube charge) : la pause s'affiche
+  // et agit tout de suite (16/12/2026). Délai de garde si rien ne démarre.
+  var attente = false, annule = false, garde = null;
+  function attendre(oui) {
+    attente = oui; clearTimeout(garde);
+    if (oui) { annule = false; garde = setTimeout(function () { attente = false; majBouton(); }, 12000); }
+  }
+  function actif() { return enLecture() || (attente && estVideo()); }
   function etat(joue) {
     if (quitte) return;
     maj(function (l) { l.lecture = { id: courant ? courant.id : null, joue: !!joue, t: Date.now() }; });
@@ -90,7 +98,7 @@
     var p = audio.play();
     if (p && p.catch) p.catch(function () { majBouton(); });
   }
-  function pause() { if (estVideo()) { if (yt && ytPret) yt.pauseVideo(); } else audio.pause(); etat(false); }
+  function pause() { attendre(false); annule = true; if (estVideo()) { if (yt && ytPret) yt.pauseVideo(); } else audio.pause(); etat(false); }
   // Vidéo masquée (01/12/2026, demande de l'utilisateur) : la fenêtre disparaît
   // entièrement, et la lecture se met en PAUSE — les conditions du lecteur
   // YouTube interdisent de jouer une vidéo invisible. Bouton « Vidéo » dans la
@@ -100,7 +108,7 @@
     if (!video) return;
     video.classList.toggle('cs-masquee', m);
     try { localStorage.setItem('mc-video-masquee', m ? '1' : '0'); } catch (e) {}
-    if (m && estVideo() && enLecture()) pause();
+    if (m && estVideo() && actif()) pause();
     if (q.video) q.video.hidden = !(m && estVideo());
     if (ecran) majEcran();
   }
@@ -224,7 +232,7 @@
   function preparer(item, jouer) {
     if (courant && courant.id !== item.id) { memoriser(true); compter(); ecrireStats(false); dernierTic = 0; }   // ignoré pendant le déblocage : position déjà gardée
     deblocage = false;
-    courant = item;
+    courant = item; annule = false; attendre(!!jouer && item.type === 'youtube');
     var l = maj(function (x) { x.courant = item.id; });
     var depart = l.positions[item.id] || 0;
     if (item.duree && depart > item.duree - 5) depart = 0;
@@ -240,7 +248,7 @@
     d.querySelectorAll('.cs-en-lecture').forEach(function (n) { n.classList.remove('cs-en-lecture'); });
     if (item.type === 'youtube') {
       audio.pause(); audio.removeAttribute('src'); audio.load();
-      if (!YT_OK) { q.msg.textContent = 'Vidéo : ouvre « Ma liste » pour la regarder.'; return; }
+      if (!YT_OK) { attendre(false); q.msg.textContent = 'Vidéo : ouvre « Ma liste » pour la regarder.'; return; }
       video.hidden = false; d.documentElement.classList.add('cs-avec-video');
       var pm = null; try { pm = localStorage.getItem('mc-video-masquee'); } catch (e) {}
       masquer(jouer ? false : pm === '1');
@@ -255,9 +263,9 @@
           host: 'https://www.youtube-nocookie.com', videoId: item.src, width: '100%', height: '100%',
           playerVars: { start: Math.floor(depart), playsinline: 1, rel: 0 },
           events: {
-            onReady: function () { ytPret = true; appliquerVitesse(vitesseDe(lire(), courant)); if (jouer) lecture(); },
-            onStateChange: function (e) { if (e.data === 0) fin(); majBouton(); if (e.data === 1 || e.data === 2) etat(e.data === 1); },
-            onError: function () { q.msg.textContent = 'Vidéo non lisible ici (intégration refusée par la chaîne).'; }
+            onReady: function () { ytPret = true; appliquerVitesse(vitesseDe(lire(), courant)); if (jouer && !annule) lecture(); },
+            onStateChange: function (e) { if (e.data >= 0 && e.data < 3) attendre(false); if (e.data === 0) fin(); majBouton(); if (e.data === 1 || e.data === 2) etat(e.data === 1); },
+            onError: function () { attendre(false); majBouton(); q.msg.textContent = 'Vidéo non lisible ici (intégration refusée par la chaîne).'; }
           }
         });
       });
@@ -324,11 +332,52 @@
 
   /* ---------- affichage ---------- */
   function majBouton() {
-    var on = enLecture();
+    var on = actif();
     q.play.textContent = on ? '❚❚' : '▶';
     q.play.setAttribute('aria-label', on ? 'Pause' : 'Lecture'); q.play.title = on ? 'Pause' : 'Lecture';
     barre.classList.toggle('cs-joue', on);
-    majEcranBouton();
+    majEcranBouton(); majPage();
+  }
+  /* ▶ de la page (en-tête de fiche, vignettes, épisodes) : celui de ce qui joue
+   * devient ❚❚ et met en pause (16/12/2026). */
+  function lienDe(b) {
+    var slug = b.getAttribute('data-mc-fiche'), page = b.getAttribute('data-mc-critique'), notre = b.hasAttribute('data-mc-notre');
+    // Carte de critique : on lit l'émission (05/12/2026) ; sa fiche, si déjà connue.
+    if (!slug && page && !notre && window.MCListe && MCListe.slugCritique) slug = MCListe.slugCritique(page);
+    return slug && !notre ? '/fiches/' + slug + '.html' : '/episodes/' + page;
+  }
+  function estCourant(b) {
+    if (!courant) return false;
+    if (b.classList.contains('cs-lire')) return !!courant.lien && lienDe(b) === courant.lien;
+    var id = b.getAttribute('data-mc-ec') || b.getAttribute('data-mc-id');
+    return !!id && id === courant.id;
+  }
+  function majPage() {
+    var on = actif();
+    d.querySelectorAll('.cs-lire, .mc-ec-play').forEach(function (b) {
+      var oui = on && estCourant(b), deja = b.classList.contains('cs-pause');
+      if (oui === deja) return;
+      if (oui) {
+        b.mcAvant = { t: b.textContent, a: b.getAttribute('aria-label'), i: b.title };
+        if (b.classList.contains('cs-lire-tete')) { b.style.minWidth = b.offsetWidth + 'px'; b.textContent = '❚❚ Pause'; }
+        else b.textContent = '❚❚';
+        b.setAttribute('aria-label', 'Pause'); b.title = 'Pause';
+      } else if (b.mcAvant) {
+        b.textContent = b.mcAvant.t; b.title = b.mcAvant.i || ''; b.style.minWidth = '';
+        if (b.mcAvant.a) b.setAttribute('aria-label', b.mcAvant.a); else b.removeAttribute('aria-label');
+        b.mcAvant = null;
+      }
+      b.classList.toggle('cs-pause', oui);
+    });
+  }
+  // Clic sur le bouton de ce qui est dans la barre : pause, ou reprise sur place.
+  function basculer(b) {
+    if (!estCourant(b)) return false;
+    if (actif()) pause();
+    else if (position() > 0 && !lire().ecoutes[courant.id]) { lecture(); ga('ecoute_lancer', { type: courant.type, depuis: 'page' }); }
+    else return false;
+    setTimeout(majBouton, 200);
+    return true;
   }
   function majTemps() {
     if (glisse || !courant) return;
@@ -524,7 +573,7 @@
   }
   function majEcranBouton() {
     if (!ouvert()) return;
-    var on = enLecture();
+    var on = actif();
     e.play.textContent = on ? '❚❚' : '▶';
     e.play.setAttribute('aria-label', on ? 'Pause' : 'Lecture'); e.play.title = on ? 'Pause' : 'Lecture';
   }
@@ -641,8 +690,8 @@
     d.body.appendChild(audio); d.body.appendChild(video); d.body.appendChild(barre);
 
     q.play.addEventListener('click', function () {
-      if (enLecture()) pause();
-      else { lecture(); ga('ecoute_lancer', { type: courant && courant.type, depuis: 'barre' }); }
+      if (actif()) pause();
+      else { attendre(estVideo()); lecture(); ga('ecoute_lancer', { type: courant && courant.type, depuis: 'barre' }); }
       setTimeout(majBouton, 200);
     });
     q.moins.addEventListener('click', function () { aller(position() - 15); });
@@ -672,7 +721,7 @@
     setInterval(function () {
       compter(); if (++tics % 15 === 0) ecrireStats(false);
       if (estVideo()) { majTemps(); memoriser(false); majBouton(); }
-      verifierDodo(); if (ouvert()) { majDodo(); majFile(); }
+      majPage(); verifierDodo(); if (ouvert()) { majDodo(); majFile(); }
     }, 1000);
     // En quittant la page, le navigateur coupe le son : cette pause-là ne
     // doit pas être retenue, sinon la page suivante ne reprendrait pas.
@@ -714,9 +763,8 @@
   }
   function lireCarte(b) {
     var slug = b.getAttribute('data-mc-fiche'), page = b.getAttribute('data-mc-critique'), notre = b.hasAttribute('data-mc-notre');
-    // Carte de critique : on lit l'émission (05/12/2026) ; sa fiche, si déjà connue.
     if (!slug && page && !notre && MCListe.slugCritique) slug = MCListe.slugCritique(page);
-    var lien = slug && !notre ? '/fiches/' + slug + '.html' : '/episodes/' + page;
+    var lien = lienDe(b);
     var reprise = enCours(lien);
     if (reprise) { direct(reprise.id); MCListe.ecouter(reprise); ga('ecoute_lancer', { type: reprise.type, depuis: 'carte' }); return; }
     if (b.getAttribute('aria-busy') === 'true') return;
@@ -739,8 +787,10 @@
   // Déblocage sans suite : l'épisode qui était dans la barre retrouve sa source.
   function rendre() { if (deblocage || audio.getAttribute('src') === '/assets/app/silence.wav') { deblocage = false; if (courant) preparer(courant, false); else audio.removeAttribute('src'); } }
   d.addEventListener('click', function (e) {
-    var b = e.target.closest && e.target.closest('.cs-lire');
+    var b = e.target.closest && e.target.closest('.cs-lire, .mc-ec-play');
     if (!b) return;
+    if (basculer(b)) { e.preventDefault(); e.stopImmediatePropagation(); return; }
+    if (!b.classList.contains('cs-lire')) return;       // ▶ d'épisode : liste.js, episodes.js
     e.preventDefault(); e.stopPropagation();
     if (window.MCListe && MCListe.resoudre) lireCarte(b);
   }, true);

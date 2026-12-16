@@ -162,6 +162,7 @@ html.mc-console .hero-socials a{border-radius:50%!important;background:var(--cs-
 /* ▶ et + : touches rondes */
 html.mc-console .mc-ec-btn{background:var(--cs-touche)!important;color:var(--cs-encre)!important;border:0!important;box-shadow:var(--cs-touche-ombre)!important}
 html.mc-console .mc-ec-play{background:var(--cs-orange)!important;color:#121212!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 3px 0 #a8330a!important}
+html.mc-console .mc-ec-play.cs-pause{background:var(--cs-noir)!important;color:var(--cs-led)!important;box-shadow:0 3px 0 #000!important}
 html.mc-console .mc-ec-carte{background:var(--cs-noir)!important;color:#f3f1ec!important;border:0!important;box-shadow:0 2px 0 var(--cs-orange)!important}
 
 /* ---------- Recherche : la fenêtre de saisie -------------------------- */
@@ -295,7 +296,7 @@ html.mc-console .cs-duo>.cs-lire,html.mc-console .cs-duo>.mc-ec-carte{margin:0!i
   html.mc-console .cs-duo>.cs-lire,html.mc-console .cs-duo>.mc-ec-carte{width:38px;height:38px}
 }
 .cs-lire.cs-lire-tete{width:auto;height:44px;padding:0 16px;margin:14px 0 0;font-size:13px;text-transform:uppercase;letter-spacing:.04em}
-.cs-en-lecture>.cs-lire,.cs-en-lecture .cs-lire{background:var(--cs-noir);color:var(--cs-led);box-shadow:0 3px 0 #000}
+.cs-en-lecture>.cs-lire,.cs-en-lecture .cs-lire,html.mc-console .cs-lire.cs-pause{background:var(--cs-noir);color:var(--cs-led);box-shadow:0 3px 0 #000}
 html.mc-console .c-card.cs-en-lecture,html.mc-console a.cs-en-lecture{box-shadow:0 0 0 2px var(--cs-orange)!important}
 
 /* ---------- Barre de lecture unique (lot 2) ----------------------------- */

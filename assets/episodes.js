@@ -78,6 +78,7 @@
     vus.slice(0, montres).forEach(function (e) {
       var item = element(e);
       var jouer = el('button', { type: 'button', classe: 'mc-ec-btn mc-ec-play', texte: '▶', 'aria-label': 'Écouter « ' + e.titre + ' »' });
+      if (item.id) jouer.setAttribute('data-mc-id', item.id);   // ❚❚ quand il joue (barre.js)
       var ajout = el('button', { type: 'button', classe: 'mc-ec-btn mc-ec-add', texte: '+', 'aria-label': 'Ajouter « ' + e.titre + ' » à ma liste' });
       jouer.addEventListener('click', function () { if (window.MCListe) window.MCListe.ecouter(item); });
       ajout.addEventListener('click', function () {
