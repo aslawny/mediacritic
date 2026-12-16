@@ -677,6 +677,7 @@ def collect_youtube_catalog(api_key=None):
             "platforms":   {"youtube": {"url": f"https://www.youtube.com/{handle}"}},
             "mediacritic": None,
             "tags":        categories,
+            "addedAt":     today(),
             "updatedAt":   today(),
         }
 
@@ -980,6 +981,7 @@ def build_mediacritic_entries(youtube_key=None, spotify_token=None):
                 "analyseUrl":    f"/episodes/{slug}.html",
             },
             "tags":      ep["categories"],
+            "addedAt":   today(),
             "updatedAt": today(),
         }
 

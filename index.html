@@ -780,7 +780,10 @@ function mcVignette(u){
     if(btnDesirs) filtersCt.appendChild(btnDesirs);
     syncFilterUI();
     // Sort button click handler — toggle direction if already active
-    document.querySelectorAll('[data-sort]').forEach(btn=>{
+    // Une seule fois : hydrate() passe deux fois ici (catalogue leger, puis
+    // complet) ; branches en double, les boutons triaient a l'envers (16/12/2026).
+    document.querySelectorAll('[data-sort]:not([data-pret])').forEach(btn=>{
+      btn.dataset.pret='1';
       btn.addEventListener('click',()=>{
         const k=btn.dataset.sort;
         if(k==='none'){

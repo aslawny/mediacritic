@@ -92,7 +92,7 @@ def main():
             "description": (d.get("description") or "")[:80], "hasMediacritic": False,
             "rating": ap.get("rating"), "ratingCount": ap.get("ratingCount"),
             "subscribers": ((d.get("platforms") or {}).get("youtube") or {}).get("subscribers"),
-            "addedAt": d.get("updatedAt", ""), "langue": d["langue"], "pays": d.get("pays", ""),
+            "addedAt": d.get("addedAt") or "", "langue": d["langue"], "pays": d.get("pays", ""),
         })
         if d.get("desirs"):
             catalogue[-1]["desirs"] = d["desirs"]

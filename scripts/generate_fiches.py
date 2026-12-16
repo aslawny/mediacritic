@@ -1525,7 +1525,10 @@ def update_catalog(all_data):
             "mcNote":         MC_REVIEWS.get(str((d.get("mediacritic") or {}).get("episodeNumber") or (d.get("mediacritic") or {}).get("ep")), {}).get("note"),
             "rating":         d.get("platforms", {}).get("apple", {}).get("rating"),
             "ratingCount":    d.get("platforms", {}).get("apple", {}).get("ratingCount"),
-            "addedAt":        d.get("updatedAt", ""),
+            # Date d'AJOUT (tri « Date » de l'accueil). Lisait updatedAt : le
+            # refresh faisait passer ~6 500 contenus pour des nouveautes
+            # (16/12/2026). Vide = collecte de mai 2026, d'avant ce champ.
+            "addedAt":        d.get("addedAt") or "",
             "subscribers":    d.get("platforms", {}).get("youtube", {}).get("subscribers"),
         })
         # Champ present seulement s'il est vrai : 5 800 entrees sur 9 500,

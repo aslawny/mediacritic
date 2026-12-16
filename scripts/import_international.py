@@ -21,7 +21,7 @@ Les rejets sont memorises (data/_intl_state.json) 90 jours.
 Rafraichissement (02/12/2026) : apres l'import, les fiches les plus anciennement
 relues sont mises a jour (note Apple, nombre d'episodes, pochette, derniers
 episodes). Une source muette N'EFFACE RIEN. Date dans `rafraichiLe` :
-`updatedAt` ne bouge pas (il sert au tri par date d'ajout).
+`updatedAt` ne bouge pas (le tri « Date » lit `addedAt`).
 
 Apple bride les appels rapproches : reponse illisible = on attend et on
 reessaie, puis on s'arrete sans avancer dans la rotation.
