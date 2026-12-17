@@ -26,25 +26,29 @@
   "addedAt": "2026-05-16",
   "updatedAt": "2026-12-16",
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-17",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mosthelpful",
+    "releve": "2026-12-17",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "bruno gilbert",
+        "titre": "Le génie de la radiophonie est par vous bien interprété",
+        "texte": "Bonjour à notre grand écrivain SERGE JONCOUR DONT VOUS AVEZ REMARQUABLEMENT REÇU LA PAROLE ET MERCI DE NOUS AVOIR FAIT PROFITER DE CETTE VOIX DES PAPOUS QUI NOUS MANQUENT APRÈS AVOIR pu Profiter de L’ANNIVERSAIRE DES 30ans des papous au 104 j’ai un grand souvenir de son décalage…"
+      },
+      {
+        "note": 1,
+        "auteur": "Xenedra",
+        "titre": "Aucun intérêt",
+        "texte": "On se moque éperdument des souvenirs que nous conte l’invité chaque semaine avec complaisance. Programmation musicale bateau."
+      },
+      {
+        "note": 5,
+        "auteur": "MarcelPasLeBoss",
+        "titre": "De beaux moments...",
+        "texte": "... dans ce qu’il y a presque de plus intime : la sensibilité à la musique. De très belles découvertes, parmi les invités, le choix des œuvres. Merci. Et,...…"
+      }
     ]
   },
   "episodes_recents": [

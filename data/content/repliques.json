@@ -53,6 +53,20 @@
   },
   "episodes_recents": [
     {
+      "titre": "Lire les classiques aujourd'hui",
+      "date": "2026-12-12",
+      "noms": [
+        "Alain Finkielkraut",
+        "Barbe Bleue",
+        "Roxanne Natta",
+        "François Caunac",
+        "Clotilde Leguil",
+        "Jennifer Tamas Enseignante"
+      ],
+      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/5a130e94-44df-11e5-9fe0-005056a87c89/632192a1-a8bc-48dc-9c60-154705fd9a62/27057-12.12.2026-ITEMA_24790061-2026C3397E0044-ITE_00163843_RSCE-25-ff2cd05fb7f930953a11fe03d83c6914.m4a",
+      "duree": 3105
+    },
+    {
       "titre": "Progressisme et démocratie",
       "date": "2026-12-05",
       "noms": [
@@ -112,30 +126,25 @@
       ],
       "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/5a130e94-44df-11e5-9fe0-005056a87c89/17637fbd-dd85-4621-971e-84f6dd6fcbde/27057-07.11.2026-ITEMA_24743039-2026C3397E0041-ITE_00163030_RSCE-25-d321ef4dcdcf1608c0d2fea77ba6f2e2.m4a",
       "duree": 3100
-    },
-    {
-      "titre": "De Gaulle parmi nous",
-      "date": "2026-10-31",
-      "noms": [
-        "Alain Finkielkraut",
-        "Bataille de Gaulle",
-        "Roxanne Natta",
-        "François Caunac",
-        "Michel Bernard Haut",
-        "Arnaud Teyssier Historien",
-        "Fondation Charles de Gaulle"
-      ],
-      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/5a130e94-44df-11e5-9fe0-005056a87c89/ece0b834-94d7-47a4-b462-8b7304952901/27057-31.10.2026-ITEMA_24733019-2026C3397E0039-ITE_00162907_RSCE-25-32b53ffde51d34a801f729cced527419.m4a",
-      "duree": 3113
     }
   ],
   "passages": [
+    {
+      "t": "Lire les classiques aujourd'hui",
+      "d": "2026-12-12",
+      "n": [
+        "Barbe Bleue",
+        "Clotilde Leguil",
+        "Jennifer Tamas Enseignante"
+      ]
+    },
     {
       "t": "Progressisme et démocratie",
       "d": "2026-12-05",
       "n": [
         "Agnès Louis",
         "Caroline Fourest",
+        "Alexandra Malka",
         "Caroline Fourest Écrivain",
         "Agnès Louis Maître"
       ]
@@ -147,8 +156,8 @@
         "Henry James",
         "Julie Wolkenstein",
         "Jean Pavans",
-        "Jean Pavans Ecrivain",
-        "Julie Wolkenstein Écrivain"
+        "Alexandra Malka",
+        "Jean Pavans Ecrivain"
       ]
     },
     {
@@ -187,6 +196,7 @@
       "n": [
         "Mara Goyet",
         "Yannick Haenel",
+        "Alexandra Malka",
         "Yannick Haenel Écrivain",
         "Mara Goyet Écrivaine"
       ]
@@ -205,9 +215,9 @@
       "n": [
         "Emmanuel Todd",
         "Bruno Tertrais",
+        "Alexandra Malka",
         "Emmanuel Todd Démographe",
-        "Bruno Tertrais Directeur",
-        "Recherche Stratégique"
+        "Bruno Tertrais Directeur"
       ]
     },
     {
@@ -237,18 +247,8 @@
         "Université Paris-est",
         "François Damas Chef"
       ]
-    },
-    {
-      "t": "L'immigration en France",
-      "d": "2026-09-12",
-      "n": [
-        "Patrick Weil",
-        "Nicolas Pouvreau-Monti",
-        "Nicolas Pouvreau-Monti Co-fondateur",
-        "Patrick Weil Historien"
-      ]
     }
   ],
-  "derniere_activite": "2026-12-05",
+  "derniere_activite": "2026-12-12",
   "frequence_jours": 7
 }

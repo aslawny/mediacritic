@@ -82,25 +82,29 @@
   "derniere_activite": "2026-12-04",
   "frequence_jours": 8,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-15",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "ca",
+    "tri": "mostrecent",
+    "releve": "2026-12-17",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "Mrvinch",
+        "titre": "Great Show, High quality",
+        "texte": "Top tier guests, clear interview style, entertaining, opinionated and very well educated in Python, and I always learn somethign new. Highly recommended. Trusted the host from listening to the podcast that I bought a couple of his courses, also highly recommended."
+      },
+      {
+        "note": 3,
+        "auteur": "Swagswagwoowoo",
+        "titre": "Middle of the road",
+        "texte": "I’m not a fan of him rushing through the podcast and talking so much on his shows. I usually want to hear what the guest has to say, but the host cuts them off and then goes on tangents. But he usually has great guests."
+      },
+      {
+        "note": 5,
+        "auteur": "Saint Aardvark",
+        "titre": "A great show with something for everyone",
+        "texte": "If you use Python, you need to listen to this show. Great and engaging interviews with a wide range of guests ensure that no matter what your level, you’ll learn something. This is one of my must-listen shows."
+      }
     ]
   },
   "passages": [

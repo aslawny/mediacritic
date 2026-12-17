@@ -83,25 +83,29 @@
   "derniere_activite": "2026-12-07",
   "frequence_jours": 7,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-15",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "ch",
+    "tri": "mosthelpful",
+    "releve": "2026-12-17",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "Lili Coppet.ch",
+        "titre": "Merci pour ces parcours de vie qui incitent à l’action",
+        "texte": "Un grand merci pour ces témoignages inspirants. Comment, pour chacune, l’ancrage dans des racines protestantes a pu soutenir une compréhension de situations qui gênent et susciter l’engagement pour plus d’humanité …"
+      },
+      {
+        "note": 5,
+        "auteur": "oli Olivia",
+        "titre": "Merci",
+        "texte": "Je suis abattue ces temps par une grande tristesse. Écouter votre podcast, vos conversations avec Joëlle m’a énormément touché. Et plus même, m’a permis de relever la tête et de retrouver de l’espérance.…"
+      },
+      {
+        "note": 5,
+        "auteur": "Carotte suisse",
+        "titre": "Magnifique merci!",
+        "texte": "Cela fait du bien de donner la parole et d’entendre toutes ces femmes merveilleuses dans leur lutte, leur trajectoire et leur espérance. Vive la vie! Vive l’égalité! Vive l’humanité dans son féminin assumé🙏♥️"
+      }
     ]
   },
   "passages": [

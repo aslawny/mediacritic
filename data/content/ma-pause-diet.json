@@ -86,25 +86,29 @@
   "derniere_activite": "2025-12-23",
   "frequence_jours": 33,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-15",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mosthelpful",
+    "releve": "2026-12-17",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "bastolodie",
+        "titre": "Merci",
+        "texte": "L’épisode un peu spécial racontant ton parcours Alessia : j’ai adoré. Ça me réconforte dans mes choix. Ça m’a énormément parlé lorsque tu as dis que tu avais bientôt 30 ans et qu’il y avait énormément de pression.…"
+      },
+      {
+        "note": 5,
+        "auteur": "Leesnud",
+        "titre": "Intéressant",
+        "texte": "Une voix calme et posée comme on aime pour faire passer un bon moment doux et agréable. Très belle interview pour en comprendre d’avantage sur la pratique de la diététique. Continuez ainsi. C’est top."
+      },
+      {
+        "note": 5,
+        "auteur": "Amélyne Diet",
+        "titre": "Incroyable",
+        "texte": "Totalement fan de ce premier épisode, brillant, authentique et à ton image. Un vrai moment de détente mais aussi d’apprentissage ✨"
+      }
     ]
   },
   "passages": [
