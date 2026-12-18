@@ -99,25 +99,29 @@
   "derniere_activite": "2026-12-10",
   "frequence_jours": 1,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-18",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mosthelpful",
+    "releve": "2026-12-18",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "МЧ38",
+        "titre": "Ce qu’il fallait à l’âme 🌹",
+        "texte": "Merci beaucoup pour votre podcast. S’il vous plaît n’arrêtez jamais. Le premier que j’ai écouté était celui de Polina Panassenko et après je suis allée acheter son livre et votre lecture m’a touché et renversé. Merci encore ❤️"
+      },
+      {
+        "note": 5,
+        "auteur": "minuslulu",
+        "titre": "Proust Latino",
+        "texte": "Merci pour ce podcast sur Proust Latino ! Je découvre une nouvelle facette de Proust. Je commande le livre de Ruben Gallo immédiatement 😉 pour connaître les détails des célèbres quatre latinos américains à Paris."
+      },
+      {
+        "note": 5,
+        "auteur": "Vincent ----",
+        "titre": "Génial",
+        "texte": "J’ai découvert ce podcast par hasard, et c’est un pur régal quand on aime la poésie. La poésie prend une autre dimension quand on l’écoute."
+      }
     ]
   },
   "passages": [

@@ -24,25 +24,29 @@
   ],
   "updatedAt": "2026-12-16",
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-18",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mosthelpful",
+    "releve": "2026-12-18",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "cuapek",
+        "titre": "Merci infiniment pour ces leçons d’histoire",
+        "texte": "J’ai découvert récemment cette émission, et j’apprécie vraiment, en quelques minutes j’apprends et parfois je corrige mes connaissance, longue vie à cette émission"
+      },
+      {
+        "note": 2,
+        "auteur": "nath06822",
+        "titre": "Orientation ?",
+        "texte": "Messages souvent « orientés » vers des sujets « délicats » subtilement abordés. Ni vu ni connu ? Si, justement."
+      },
+      {
+        "note": 5,
+        "auteur": "cinochsly",
+        "titre": "Excellent, lumineux",
+        "texte": "Brillant, subtil ! On apprécie ces voyages éclairant dans les creux de l'\"Histoire\"."
+      }
     ]
   },
   "episodes_recents": [

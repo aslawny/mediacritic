@@ -84,25 +84,29 @@
   "derniere_activite": "2023-02-02",
   "frequence_jours": 7,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-18",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mosthelpful",
+    "releve": "2026-12-18",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "Cyb2765",
+        "titre": "J’arrive",
+        "texte": "Nous nous apprêtons à venir vivre à Aix d’ici 6 mois avec la famille pour un projet professionnel et ces podcasts nous aident à mieux la connaître et l’aimer encore plus.…"
+      },
+      {
+        "note": 5,
+        "auteur": "cacachie",
+        "titre": "Merci",
+        "texte": "Chère Anne Claire , je vous découvre à peine aujourd’hui et suis ravie d’écouter vos épisodes qui mettent à l’honneur nos acteurs Aixois, avec une si jolie voix Happy de vous avoir dans ma bibliothèque Corinne Cc_drainageslymphatiques #boostpositif"
+      },
+      {
+        "note": 5,
+        "auteur": "Lilybleue",
+        "titre": "Super découverte",
+        "texte": "Ex-Parisienne installée depuis quelques mois à Aix, je suis ravie d’avoir découvert ce beau podcast permettant de découvrir de beaux projets, de belles personnalités et des super lieux via le compte Insta aussi ! 👏🏻 et hâte d’en écouter plus !"
+      }
     ]
   },
   "passages": [
