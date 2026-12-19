@@ -695,7 +695,9 @@ html.rq-ouvert .mc-liste-pill,html.rq-ouvert .mc-app-invite{display:none!importa
 .rq-puce{flex:none;height:32px;padding:0 12px;border-radius:999px;border:1px solid var(--mc-line-2);background:none;color:var(--mc-text-2);
   font:600 12px var(--cs-mono);white-space:nowrap;cursor:pointer}
 .rq-puce[aria-pressed="true"]{background:var(--cs-encre);color:var(--cs-panneau);border-color:var(--cs-encre)}
-.rq-corps{flex:1;overflow-y:auto;overscroll-behavior:contain;padding-bottom:calc(96px + env(safe-area-inset-bottom))}
+.rq-sec[aria-pressed="false"]{border-style:dashed}
+.rq-corps{flex:1;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none;padding-bottom:calc(96px + env(safe-area-inset-bottom))}
+.rq-corps::-webkit-scrollbar{display:none}
 html.mc-app .rq-corps{padding-bottom:calc(96px + var(--mc-nav-h,0px) + env(safe-area-inset-bottom))}
 .rq-lbl{margin:0;padding:12px 14px 4px;font:700 11px var(--cs-mono);text-transform:uppercase;letter-spacing:.06em;color:var(--mc-text-2)}
 .rq-lbl-ligne{display:flex;align-items:center;justify-content:space-between;padding-right:6px}

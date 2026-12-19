@@ -16,7 +16,13 @@
  *  - 30 résultats, puis « Plus de résultats » : jamais de chargement au
  *    défilement (décision du 28/11).
  *  - Retour du téléphone ou ← : la vue se ferme, la page reste telle quelle.
- *  - Recherches récentes : localStorage « mc-recherches-v1 » (5 au plus). */
+ *  - Recherches récentes : localStorage « mc-recherches-v1 » (5 au plus).
+ *  - Section en cours (19/12/2026, demande de l'utilisateur) : ouverte depuis
+ *    une page catégorie (<meta name="mc-section">), ou depuis l'accueil /
+ *    l'annuaire avec un filtre actif, la recherche ne montre QUE cette
+ *    section. Une puce « Dans : Sport », active par défaut, permet d'élargir
+ *    à tout l'annuaire. Chaînes YouTube / Indépendants : puce correspondante
+ *    présélectionnée. */
 (function () {
   'use strict';
   if (window.MCRecherche) return;
@@ -55,9 +61,9 @@
   // abonnés, classés chacun dans leur type puis alternés (mêmes raisons que
   // la popularité de l'accueil : les deux signaux ne se comparent pas).
   function populaires() {
-    var p = catalogue.filter(function (i) { return i.type !== 'youtube' && i.ratingCount; })
+    var p = catalogue.filter(function (i) { return i.type !== 'youtube' && i.ratingCount && enSection(i); })
       .sort(function (a, b) { return b.ratingCount - a.ratingCount; }).slice(0, 4);
-    var y = catalogue.filter(function (i) { return i.type === 'youtube' && i.subscribers; })
+    var y = catalogue.filter(function (i) { return i.type === 'youtube' && i.subscribers && enSection(i); })
       .sort(function (a, b) { return b.subscribers - a.subscribers; }).slice(0, 3);
     var r = [];
     for (var k = 0; k < 4; k++) { if (p[k]) r.push(p[k]); if (y[k]) r.push(y[k]); }
@@ -84,7 +90,36 @@
     ['mc', T('Notés MC', 'Rated by MC'), function (i) { return i.mcNote != null; }],
     ['indep', T('Indés', 'Indie'), function (i) { return !!i.independant; }]
   ];
-  var fond, vue, champ, puces, corps, filtre = 'tous', resultats = [], montres = 0, ouvert = false, pousse = false, minuterie;
+  /* ---------- section en cours ---------- */
+  function testCle(k) {
+    if (k === 'mc') return function (i) { return i.mcNote != null; };
+    if (k === 'indep') return function (i) { return !!i.independant; };
+    if (k === 'twitch') return function (i) { return !!i.twitch; };
+    if (k === 'desirs' || k === '@desirs') return function (i) { return !!i.desirs; };
+    if (k.indexOf('type:') === 0) { var t = k.slice(5); return function (i) { return t === 'youtube' ? i.type === 'youtube' : i.type !== 'youtube'; }; }
+    return function (i) { return (i.categories || []).indexOf(k) >= 0; };
+  }
+  function contexte() {
+    var m = d.querySelector('meta[name="mc-section"]');
+    if (m && m.content) {
+      var ks = m.content.split(',').filter(Boolean), tests = ks.map(testCle);
+      return { nom: m.getAttribute('data-nom') || '', cle: ks.length === 1 && ks[0][0] !== '@' ? ks[0] : null,
+               test: function (i) { return tests.some(function (f) { return f(i); }); } };
+    }
+    var ct = d.getElementById('filters-container');
+    if (!ct) return null;
+    var bs = [].slice.call(ct.querySelectorAll('.filter-btn.active[data-cat]')).filter(function (b) { return b.dataset.cat !== 'all'; });
+    if (!bs.length) return null;
+    var noms = bs.map(function (b) { return (b.textContent || b.dataset.cat).trim(); });
+    var ft = bs.map(function (b) { return testCle(b.dataset.cat); });
+    return { nom: noms.slice(0, 2).join(', ') + (noms.length > 2 ? ' +' + (noms.length - 2) : ''),
+             cle: bs.length === 1 ? bs[0].dataset.cat : null,
+             test: function (i) { return ft.some(function (f) { return f(i); }); } };
+  }
+  var section = null, dansSection = false;
+  function enSection(i) { return !dansSection || !section || section.test(i); }
+
+  var fond, vue, champ, puces, puceSec, corps, filtre = 'tous', resultats = [], montres = 0, ouvert = false, pousse = false, minuterie;
 
   function nombre(n) { return String(n).replace('.', ','); }
   function abonnes(n) {
@@ -149,7 +184,7 @@
       b.textContent = oui ? '✓' : '+'; b.classList.toggle('rq-deja', oui);
     });
   }
-  function section(titre) { var p = el('p', 'rq-lbl', titre); corps.appendChild(p); }
+  function intertitre(titre) { var p = el('p', 'rq-lbl', titre); corps.appendChild(p); }
   function accueilVue() {
     corps.textContent = '';
     var r = recentes();
@@ -167,12 +202,17 @@
       corps.appendChild(ul);
     }
     if (!catalogue) { corps.appendChild(el('p', 'rq-info', T('Chargement de l\'annuaire…', 'Loading the directory…'))); return; }
-    section(T('Les plus populaires', 'Most popular'));
+    intertitre(dansSection && section ? T('Les plus populaires · ', 'Most popular · ') + section.nom : T('Les plus populaires', 'Most popular'));
     var ul2 = el('ul', 'rq-liste'); populaires().forEach(function (i) { ul2.appendChild(ligne(i)); }); corps.appendChild(ul2);
     coches();
   }
   function majPuces() {
-    puces.querySelectorAll('button').forEach(function (b) {
+    puceSec.hidden = !section;
+    if (section) {
+      puceSec.setAttribute('aria-pressed', dansSection ? 'true' : 'false');
+      puceSec.textContent = T('Dans : ', 'In: ') + section.nom + (dansSection && champ.value.trim().length >= 2 && catalogue ? ' · ' + resultats.length : '');
+    }
+    puces.querySelectorAll('button[data-f]').forEach(function (b) {
       var k = b.getAttribute('data-f'), on = k === filtre;
       b.setAttribute('aria-pressed', on ? 'true' : 'false');
       var f = FILTRES.filter(function (x) { return x[0] === k; })[0];
@@ -183,6 +223,11 @@
     corps.textContent = '';
     if (!resultats.length) {
       corps.appendChild(el('p', 'rq-info', T('Aucune émission trouvée. Essaie un autre mot ou un autre filtre.', 'No show found. Try another word or filter.')));
+      if (dansSection && section) {
+        var el2 = el('button', 'rq-plus-res', T('Chercher dans tout l\'annuaire', 'Search the whole directory')); el2.type = 'button';
+        el2.addEventListener('click', function () { dansSection = false; chercher(); });
+        corps.appendChild(el2);
+      }
       return;
     }
     var ul = el('ul', 'rq-liste'); corps.appendChild(ul);
@@ -203,7 +248,7 @@
   function tous(q) {
     if (telephone() || !resultats.length) return;
     var a = el('a', 'rq-tous', T('Voir tous les résultats dans l\'annuaire', 'See all results in the directory') + ' →');
-    a.href = '/catalogue.html?q=' + encodeURIComponent(q);
+    a.href = '/catalogue.html?q=' + encodeURIComponent(q) + (dansSection && section && section.cle ? '&cat=' + encodeURIComponent(section.cle) : '');
     a.addEventListener('click', function () { memoriser(q); });
     corps.appendChild(a);
   }
@@ -223,7 +268,7 @@
     if (q.length < 2) { resultats = []; majPuces(); accueilVue(); return; }
     if (!fuse) { corps.textContent = ''; corps.appendChild(el('p', 'rq-info', T('Chargement de l\'annuaire…', 'Loading the directory…'))); return; }
     var f = FILTRES.filter(function (x) { return x[0] === filtre; })[0][2];
-    resultats = fuse.chercher(q).filter(f);
+    resultats = fuse.chercher(q).filter(function (i) { return f(i) && enSection(i); });
     majPuces(); afficher(); coches();
     tous(q);
   }
@@ -247,6 +292,9 @@
     zone.appendChild(vider);
     haut.appendChild(ret); haut.appendChild(zone);
     puces = el('div', 'rq-puces'); puces.setAttribute('role', 'group'); puces.setAttribute('aria-label', T('Filtrer', 'Filter'));
+    puceSec = el('button', 'rq-puce rq-sec'); puceSec.type = 'button'; puceSec.hidden = true;
+    puceSec.addEventListener('click', function () { dansSection = !dansSection; chercher(); });
+    puces.appendChild(puceSec);
     FILTRES.forEach(function (f) {
       var b = el('button', 'rq-puce', f[1]); b.type = 'button'; b.setAttribute('data-f', f[0]);
       b.addEventListener('click', function () { filtre = f[0]; chercher(); });
@@ -289,6 +337,9 @@
   function ouvrir(q, depuis) {
     if (!vue) construire();
     if (!ouvert) {
+      section = contexte(); dansSection = !!section;
+      if (/\/chaines-youtube\.html$/.test(location.pathname)) filtre = 'yt';
+      else if (/\/podcasts-independants\.html$/.test(location.pathname)) filtre = 'indep';
       ouvert = true; vue.hidden = false; fond.hidden = false; h.classList.add('rq-ouvert');
       try { history.pushState({ rq: 1 }, ''); pousse = true; } catch (e) { pousse = false; }
       ga(telephone() ? 'recherche_mobile' : 'recherche_ordi', { depuis: depuis || 'loupe' });

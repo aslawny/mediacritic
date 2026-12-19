@@ -578,6 +578,7 @@ def build_page(cfg, catalog, moyenne):
 <title>{h(cfg["title"])}</title>
 <meta name="description" content="{h(desc)}" />
 <meta name="robots" content="index, follow" />
+<meta name="mc-section" content="{h(",".join(cfg["cats"]) or ("@desirs" if cfg.get("desirs") else ""))}" data-nom="{cfg["name"]}" />
 <link rel="canonical" href="{url}" />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="{url}" />
