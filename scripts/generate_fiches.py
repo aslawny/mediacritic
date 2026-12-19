@@ -262,6 +262,12 @@ footer a:hover{color:var(--c-orange)}
 .mc-crit-nav .btn span{font-size:.72rem;opacity:.75}
 .mc-crit-nav .mc-crit-suiv{margin-left:auto;align-items:flex-end}
 details.mc-officielle summary{cursor:pointer;font-weight:600;color:var(--c-muted);margin-bottom:8px}
+details.mc-verbatim{margin-top:22px;border-top:1px solid var(--c-border2);padding-top:14px}
+details.mc-verbatim summary{cursor:pointer;font-weight:700}
+details.mc-verbatim summary span{font-weight:400;font-size:.85em;color:var(--c-muted)}
+.mc-verb-note{font-size:.85rem;color:var(--c-muted);margin:10px 0 14px}
+.mc-verbatim h4{font-size:.95rem;margin:18px 0 8px;text-transform:uppercase;letter-spacing:.03em}
+.mc-verbatim p{margin:0 0 10px;line-height:1.6;overflow-wrap:anywhere}
 details.mc-officielle summary span{font-weight:400;font-size:.85em}
 .mc-critique .trait-list{list-style:none;margin-top:16px;display:flex;flex-direction:column;gap:12px;padding:0}
 .mc-critique .trait-list li{background:rgba(255,255,255,.03);border:1px solid var(--c-border);border-radius:10px;padding:14px 18px}
@@ -1040,8 +1046,34 @@ def bloc_critique_fusion(slug, title):
             + (f'\n    <p class="mc-crit-hotes">{hotes}</p>' if hotes else "")
             + f'\n    <div class="mc-crit-ecoute">{ecoute_html}{liens}</div>\n    '
             + "\n    ".join(cartes)
+            + bloc_verbatim(slug)
             + (f'\n    <nav class="mc-crit-nav" aria-label="Autres critiques">{"".join(nav)}</nav>' if nav else "")
             + "\n  </section>\n" + "".join(c.get("ecoute_donnees") or []) + "\n")
+
+
+def bloc_verbatim(slug):
+    """Texte de l'episode (scripts relus, data/verbatim/<slug>.json, ecrit par
+    scripts/importer_verbatim.py). Decision de l'utilisateur du 19/12/2026 :
+    deplie a la demande, sous la critique, avec la mention que l'enregistrement
+    peut differer legerement. Sans fichier : rien."""
+    try:
+        v = json.loads((ROOT / "data" / "verbatim" / f"{slug}.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return ""
+    corps = []
+    for b in v.get("blocs") or []:
+        if b.get("titre"):
+            corps.append(f"<h4>{h(b['titre'])}</h4>")
+        elif b.get("texte"):
+            txt = "<br>".join(h(l) for l in b["texte"].split("\n"))
+            corps.append(f"<p><strong>{h(b['voix'])}</strong> — {txt}</p>" if b.get("voix") else f"<p>{txt}</p>")
+    if not corps:
+        return ""
+    mots = f"{int(v.get('mots') or 0):,}".replace(",", "\u202f")
+    return ('\n    <details class="mc-verbatim" id="texte"><summary>Lire le texte de l\'épisode '
+            f'<span>({mots} mots)</span></summary>'
+            '<p class="mc-verb-note">Le texte de notre script, relu. L\'enregistrement peut en différer légèrement.</p>'
+            + "".join(corps) + "</details>")
 
 
 def onglets_fusion(content_type, avec_episodes):

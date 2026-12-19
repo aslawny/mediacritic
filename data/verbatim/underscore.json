@@ -1,0 +1,392 @@
+{
+ "ep": 42,
+ "slug": "underscore",
+ "mots": 1866,
+ "blocs": [
+  {
+   "voix": "Lolo",
+   "texte": "Salut à toutes et à tous, bienvenue dans un épisode un peu particulier de MediaCritic. Particulier parce que c'est l'épisode 42.\nPour ceux qui n'ont pas lu Le Guide du voyageur intergalactique : 42, c'est la réponse à la Grande Question sur la Vie, l'Univers et le Reste. Un superordinateur, Deep Thought, a calculé pendant sept millions et demi d'années pour accoucher de ce nombre. Et il a oublié de noter la question.\nEt Alex entretient un rapport très personnel avec ce chiffre. Un rapport que je ne détaillerai pas, par délicatesse. Disons simplement que certaines écoles d'informatique françaises portent des noms… numériques."
+  },
+  {
+   "voix": "Alex",
+   "texte": "Don't Panic."
+  },
+  {
+   "voix": "Lolo",
+   "texte": "Ce qui m'amène à lui confier le rôle de l'interrogé du jour. Alex, tu es prêt ?"
+  },
+  {
+   "voix": "Alex",
+   "texte": "Don't Panic."
+  },
+  {
+   "voix": "Lolo",
+   "texte": "Tu l'as déjà dit."
+  },
+  {
+   "voix": "Alex",
+   "texte": "C'est toujours d'actualité."
+  },
+  {
+   "titre": "Le sujet"
+  },
+  {
+   "voix": "Lolo",
+   "texte": "Alex, qui se cache derrière Underscore_ ?"
+  },
+  {
+   "voix": "Alex",
+   "texte": "Micode. De son vrai nom Michaël de Marliave. Né le 11 mai 1999 à Pau, dans les Pyrénées-Atlantiques.déjà tout petit Mickael transformait son tourne-disque en mobilette.. non je déconne ;.\nLe pseudo, c'est juste « Michaël » plus « code ». Pas besoin d’avoir fait l’ecole 42 pour le savoir.."
+  },
+  {
+   "voix": "Lolo",
+   "texte": "Pau. La montagne, le grand air."
+  },
+  {
+   "voix": "Alex",
+   "texte": "Et un gamin qui code dès la troisième (bon moi je codais en cm1 mais tout le monde s’en fout), bref, À l'époque où ses camarades découvrent Snapchat, lui développe une application pour le spectacle du mentaliste Fabien Olicard. Donc oui, le grand air, mais surtout beaucoup d'écran."
+  },
+  {
+   "voix": "Lolo",
+   "texte": "Sa formation ?"
+  },
+  {
+   "voix": "Alex",
+   "texte": "Z'êtes de la police ? … Bac S, spécialité informatique et sciences du numérique. Puis un DUT informatique à Paris-Descartes. Un IUT. Deux ans très concrets, très pratiques."
+  },
+  {
+   "voix": "Lolo",
+   "texte": "Un IUT. Pas une grande école d'ingénieurs."
+  },
+  {
+   "voix": "Alex",
+   "texte": "Non. Et c'est précisément là que ça devient intéressant (enfin pour le story telling en cas). Dès sa première année d'IUT, il lance sa chaîne YouTube. Sa toute première vidéo s'appelle « J'ai hacké des arnaqueurs sur Leboncoin ». Résultat : jusqu'à 30 000 abonnés en vingt-quatre heures, et près de 15 millions de vues la première année."
+  },
+  {
+   "voix": "Lolo",
+   "texte": "En vingt-quatre heures."
+  },
+  {
+   "voix": "Alex",
+   "texte": "En vingt-quatre heures. Le succès a été tel que certains l'ont accusé d'avoir acheté ses abonnés. En réalité, il avait juste trouvé le bon mot-clé — « Leboncoin » — et un sujet que personne ne traitait : les brouteurs. Moi, à la même époque, je débuggais du C à trois heures du matin en trouvant ça productif."
+  },
+  {
+   "voix": "Lolo",
+   "texte": "Et la cybersécurité, il l'apprend où ?"
+  },
+  {
+   "voix": "Alex",
+   "texte": "En autodidacte. Lectures en anglais, et il le dit lui-même : il s'inspire de Bruce Benamran et de David Louapre, les vulgarisateurs scientifiques. Il a pris la méthode « expliquer la physique » et l'a appliquée à « expliquer comment on vous pirate »."
+  },
+  {
+   "voix": "Lolo",
+   "texte": "Et la famille ?"
+  },
+  {
+   "voix": "Alex",
+   "texte": "Père ingénieur, mère artiste peintre. Ce qui, honnêtement, explique tout si l’on était dans un film nazi sur la génétique, d’aucun diraient, la rigueur de l'un, le sens de l'image de l'autre. Le mélange donne des vidéos sur l'intrusion dans des systèmes bancaires, mais bien cadrées et bien éclairées."
+  },
+  {
+   "titre": "Le format"
+  },
+  {
+   "voix": "Lolo",
+   "texte": "Underscore_, c'est quoi exactement ?"
+  },
+  {
+   "voix": "Alex",
+   "texte": "Un talk-show tech lancé en 2021. À la base en direct sur Twitch, le mercredi à 19 heures. Micode aux commandes, entouré de Matthieu Lambda et de Tiffany Souterre — elle est Developer Advocate chez Amazon Web Services, ce n'est pas une figurante."
+  },
+  {
+   "voix": "Lolo",
+   "texte": "Le nom, déjà, dit quelque chose."
+  },
+  {
+   "voix": "Alex",
+   "texte": "Underscore_ se termine par un underscore. Le tiret bas. Le caractère qu'on met entre deux mots dans un nom de variable. En Python on appelle ça le snake_case. C'est un titre qui fait sourire trois personnes dans la pièce et qui en perd quatre cents. C'est exactement le bon dosage."
+  },
+  {
+   "voix": "Lolo",
+   "texte": "Et la durée des épisodes ?"
+  },
+  {
+   "voix": "Alex",
+   "texte": "Quatre-vingt-dix minutes. Minimum."
+  },
+  {
+   "voix": "Lolo",
+   "texte": "…Minimum."
+  },
+  {
+   "voix": "Alex",
+   "texte": "Minimum."
+  },
+  {
+   "voix": "Lolo",
+   "texte": "Nous, on fait cinq minutes."
+  },
+  {
+   "voix": "Alex",
+   "texte": "Nous, on fait cinq minutes (douche comprise). Un épisode d'Underscore_ contient donc l'équivalent de dix-huit MediaCritic. Mathématiquement. Pas qualitativement, je m'arrête là."
+  },
+  {
+   "voix": "Lolo",
+   "texte": "Sage."
+  },
+  {
+   "voix": "Alex",
+   "texte": "Ce que je peux dire, en revanche : la recette tient en une phrase. Ils prennent un sujet — mettons l'IA — et au lieu de faire « c'est quoi l'IA en trois minutes », ils mettent autour d'une table un chercheur, une journaliste spécialisée et un entrepreneur qui vient de lever quarante millions. Et au bout d'une heure trente, tu as l'impression d'avoir compris quelque chose de vrai."
+  },
+  {
+   "voix": "Lolo",
+   "texte": "Pas un résumé Wikipédia un peu maquillé."
+  },
+  {
+   "voix": "Alex",
+   "texte": "Voilà. Et le tour de force, c'est qu'il fait venir des gens qui n'ont rien à faire sur Twitch. Jamy de C'est pas sorcier. Des experts en cyber qui bossent pour des États. Des chercheurs qui publient dans des revues que seuls leurs pairs lisent. Des gens qui, d'habitude, parlent en conférence à 200 euros la place devant des cadres."
+  },
+  {
+   "voix": "Lolo",
+   "texte": "Et là, c'est gratuit."
+  },
+  {
+   "voix": "Alex",
+   "texte": "Et là, c'est gratuit. C'est une vraie ouverture du savoir, sans le côté « regardez comme je démocratise ». Il le fait, il ne le revendique pas."
+  },
+  {
+   "voix": "Lolo",
+   "texte": "Et ça reste compréhensible ?"
+  },
+  {
+   "voix": "Alex",
+   "texte": "C'est ça, le métier. Quand un invité part sur « la vectorisation des embeddings dans les transformers », Micode le ramène avec une question simple. Frontale. Sans complexe."
+  },
+  {
+   "voix": "Lolo",
+   "texte": "Il n'a pas peur d'avoir l'air de ne pas savoir."
+  },
+  {
+   "voix": "Alex",
+   "texte": "Et c'est sa plus grande qualité. Parce que devant l'écran, il y a quelqu'un qui ne sait pas non plus. Poser la question bête à voix haute, c'est faire le boulot pour tout le monde."
+  },
+  {
+   "voix": "Lolo",
+   "texte": "Sur la production ?"
+  },
+  {
+   "voix": "Alex",
+   "texte": "Soignée. Plateau, lumière, son. C'est plus proche de l'émission de télé que du podcast enregistré dans un placard. Ce que je précise, évidemment, sans aucune allusion à notre propre placard."
+  },
+  {
+   "voix": "Lolo",
+   "texte": "Aucune."
+  },
+  {
+   "titre": "Le revers : le replay du replay"
+  },
+  {
+   "voix": "Lolo",
+   "texte": "Bon. On a beaucoup aimé. On critique un peu, sinon ce n'est pas MediaCritic."
+  },
+  {
+   "voix": "Alex",
+   "texte": "Avec plaisir. Mon vrai reproche, c'est la mécanique du replay. Suis-moi bien. L'émission est d'abord un direct sur Twitch. Ce direct devient un replay sur Twitch. Le replay est remonté en version plus courte sur YouTube. Et cette version YouTube est extraite en audio pour devenir le podcast."
+  },
+  {
+   "voix": "Lolo",
+   "texte": "Donc quand j'écoute le podcast…"
+  },
+  {
+   "voix": "Alex",
+   "texte": "Tu écoutes l'audio d'un montage d'un replay d'un direct. Quatre couches. C'est très propre, mais à la fin tu consommes un plat réchauffé trois fois. Et selon la plateforme, tu n'as pas la même version : le live fait quatre-vingt-dix minutes, YouTube t'en sert soixante, le podcast parfois moins. Tu ne sais jamais vraiment quelle émission tu as vue."
+  },
+  {
+   "voix": "Lolo",
+   "texte": "Le même contenu décliné en quatre formats."
+  },
+  {
+   "voix": "Alex",
+   "texte": "Et c'est malin commercialement — tu existes partout. Mais pour l'auditeur fidèle, ça crée une drôle d'impression : tu as parfois le sentiment d'avoir déjà vu ce que tu regardes, parce que c'est littéralement le cas. Le replay, chez Underscore_, ce n'est pas un bonus. C'est l'essentiel de la diffusion."
+  },
+  {
+   "voix": "Lolo",
+   "texte": "Reproche de riche, quand même."
+  },
+  {
+   "voix": "Alex",
+   "texte": "Complètement. Le problème de quelqu'un qui produit trop de bonnes choses, c'est qu'il finit par les rediffuser. Nous, on n'a pas ce souci. On n'a rien à rediffuser."
+  },
+  {
+   "titre": "Les audiences"
+  },
+  {
+   "voix": "Lolo",
+   "texte": "Parlons chiffres. C'est gros, Micode ?"
+  },
+  {
+   "voix": "Alex",
+   "texte": "C'est trois chaînes, en fait, et c'est là qu'on mesure le truc. La chaîne principale, « Micode », tourne autour d'1,8 million d'abonnés. La chaîne d'enquêtes, « Micode • Enquêtes », l'ancienne historique, garde son public de format long. Et Underscore_ approche les 900 000 abonnés sur YouTube. Sachant que ces compteurs bougent chaque semaine, donc à l'heure où tu écoutes, ajoute quelques milliers."
+  },
+  {
+   "voix": "Lolo",
+   "texte": "Et nous ?"
+  },
+  {
+   "voix": "Alex",
+   "texte": "Ne fais pas ça."
+  },
+  {
+   "voix": "Lolo",
+   "texte": "Je ne fais rien."
+  },
+  {
+   "voix": "Alex",
+   "texte": "Pour situer : Underscore_ est devenu, dès décembre 2021, le premier podcast tech francophone en audience. Pas dans le top. Le premier. Et la chaîne d'enquêtes, c'est elle qui a sorti des vidéos comme l'infiltration d'un réseau d'arnaqueurs à l'île Maurice, ou « Je peux vous retrouver grâce à UNE photo » — de l'OSINT, retrouver l'origine d'un cliché pris au hublot d'un avion."
+  },
+  {
+   "voix": "Lolo",
+   "texte": "Des chiffres qui écrasent les nôtres."
+  },
+  {
+   "voix": "Alex",
+   "texte": "Largement. Mais nous, on a l'épisode 42. Eux il n’ont qu’un pseudo très cool, une emission passionnante,.. mais ils ne nous ont pas, ils ne nous auront jamais Lolo!"
+  },
+  {
+   "titre": "Et la suite ?"
+  },
+  {
+   "voix": "Lolo",
+   "texte": "Où va Micode, à ton avis ?"
+  },
+  {
+   "voix": "Alex",
+   "texte": "Vers le matériel, je pense. Dès 2022, il monte une boîte pour fabriquer un boîtier électronique qui gère un studio d'enregistrement en régie autonome. Tu lis bien : le type a ouvert une chaîne depuis son IUT, atteint des millions d'abonnés, monté un talk-show… et il s'est mis à fabriquer du hardware pour le tourner."
+  },
+  {
+   "voix": "Lolo",
+   "texte": "Le père ingénieur doit être content."
+  },
+  {
+   "voix": "Alex",
+   "texte": "On a dit pas la famille Lolo, bref Il ne veut pas seulement faire des vidéos, il veut construire les outils qui les fabriquent. C'est un profil d'industriel déguisé en youtubeur."
+  },
+  {
+   "voix": "Lolo",
+   "texte": "Donc, tu paries sur quoi ?"
+  },
+  {
+   "voix": "Alex",
+   "texte": "Honnêtement ? Je ne vais pas t'inventer un plan sur cinq ans qu'il n'a pas annoncé. Mais la trajectoire est lisible : plus d'enquêtes en format long sur la chaîne historique, un Underscore_ qui ressemble de plus en plus à un média à part entière, et de l'outillage maison autour. Le risque, c'est l'éparpillement. Trois chaînes, une régie, une boîte — à un moment, il faudra choisir ce qu'on rediffuse et ce qu'on arrête."
+  },
+  {
+   "voix": "Lolo",
+   "texte": "Le retour du replay."
+  },
+  {
+   "voix": "Alex",
+   "texte": "Tout ramène au replay."
+  },
+  {
+   "titre": "La note"
+  },
+  {
+   "voix": "Lolo",
+   "texte": "Alex, l'évaluation. Comme dans les grandes écoles d'informatique dont je ne citerai pas le nom. Sur 42."
+  },
+  {
+   "voix": "Alex",
+   "texte": "Tu as choisi 42 comme barème. Quelle audace."
+  },
+  {
+   "voix": "Lolo",
+   "texte": "Pur hasard. Qualité du contenu. Sur 42."
+  },
+  {
+   "voix": "Alex",
+   "texte": "38. Solide, documenté, jamais creux. Deux points en moins parce que quatre-vingt-dix minutes, c'est long, même pour un ancien débuggeur de C nocturne."
+  },
+  {
+   "voix": "Lolo",
+   "texte": "Accessibilité. Sur 42."
+  },
+  {
+   "voix": "Alex",
+   "texte": "40. Pédagogue-né. Il rend le hacking clair pour des gens qui croient qu'un firewall, c'est une cheminée. L'IUT lui a appris à expliquer avant de frimer."
+  },
+  {
+   "voix": "Lolo",
+   "texte": "Originalité du format. Sur 42."
+  },
+  {
+   "voix": "Alex",
+   "texte": "35. Le talk-show tech existait. C'est l'exécution qui le hisse au-dessus."
+  },
+  {
+   "voix": "Lolo",
+   "texte": "Gestion du replay. Sur 42."
+  },
+  {
+   "voix": "Alex",
+   "texte": "28. Voilà mon coup de griffe officiel. Trop de couches, pas assez de « voici LA version ». Mais 28, ça reste la moyenne d'une bonne école."
+  },
+  {
+   "voix": "Lolo",
+   "texte": "Et la note globale. Sur 42."
+  },
+  {
+   "voix": "Alex",
+   "texte": "42."
+  },
+  {
+   "voix": "Lolo",
+   "texte": "Tu mets 42 sur 42."
+  },
+  {
+   "voix": "Alex",
+   "texte": "C'est l'épisode 42. La réponse est toujours 42. C'est écrit dans le Guide."
+  },
+  {
+   "voix": "Lolo",
+   "texte": "Le Guide qui dit aussi « Don't Panic »."
+  },
+  {
+   "voix": "Alex",
+   "texte": "Et c'est exactement l'état d'esprit pour regarder Underscore_. Ne paniquez pas si vous ne comprenez pas tout. La technologie, ça s'apprivoise. Micode le prouve depuis 2017 — caméra, micro, et un sujet que personne ne traitait. Pas de campus prestigieux, pas de réseau d'anciens. Un IUT et de la curiosité."
+  },
+  {
+   "titre": "Verdict"
+  },
+  {
+   "voix": "Lolo",
+   "texte": "Verdict final ?"
+  },
+  {
+   "voix": "Alex",
+   "texte": "Une référence du podcast tech français. Micode a construit quelque chose de rare : une émission longue sur un sujet pointu, qui touche un large public sans trahir son âme de geek. De la vulgarisation avec de la matière. Le seul reproche, c'est qu'à force de tout diffuser partout, on finit par regarder beaucoup de replays. Mais quand le contenu d'origine est bon, c'est un beau problème à avoir."
+  },
+  {
+   "voix": "Lolo",
+   "texte": "Même si nous, on fait ça en cinq minutes."
+  },
+  {
+   "voix": "Alex",
+   "texte": "Alors vu le temps qu'on se parle, ce sera plutôt dix. Ce qui prouve que la réponse à la Grande Question n'est pas toujours 42."
+  },
+  {
+   "voix": "Lolo",
+   "texte": "42."
+  },
+  {
+   "voix": "Alex",
+   "texte": "42."
+  },
+  {
+   "voix": "Lolo",
+   "texte": "Et vous, vous écoutez Underscore_ ? En live, en replay, en re-replay ? Dites-nous quelle version vous regardez, en commentaire. On se retrouve très vite pour un nouvel épisode de MediaCritic."
+  },
+  {
+   "voix": "Alex",
+   "texte": "Don't Panic."
+  }
+ ]
+}

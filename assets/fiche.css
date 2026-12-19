@@ -139,6 +139,12 @@ h1{font-family:'Syne',sans-serif;font-size:clamp(1.5rem,4vw,2.2rem);font-weight:
 .mc-crit-nav .btn span{font-size:.72rem;opacity:.75}
 .mc-crit-nav .mc-crit-suiv{margin-left:auto;align-items:flex-end}
 details.mc-officielle summary{cursor:pointer;font-weight:600;color:var(--c-muted);margin-bottom:8px}
+details.mc-verbatim{margin-top:22px;border-top:1px solid var(--c-border2);padding-top:14px}
+details.mc-verbatim summary{cursor:pointer;font-weight:700}
+details.mc-verbatim summary span{font-weight:400;font-size:.85em;color:var(--c-muted)}
+.mc-verb-note{font-size:.85rem;color:var(--c-muted);margin:10px 0 14px}
+.mc-verbatim h4{font-size:.95rem;margin:18px 0 8px;text-transform:uppercase;letter-spacing:.03em}
+.mc-verbatim p{margin:0 0 10px;line-height:1.6;overflow-wrap:anywhere}
 details.mc-officielle summary span{font-weight:400;font-size:.85em}
 .mc-critique .trait-list{list-style:none;margin-top:16px;display:flex;flex-direction:column;gap:12px;padding:0}
 .mc-critique .trait-list li{background:rgba(255,255,255,.03);border:1px solid var(--c-border);border-radius:10px;padding:14px 18px}
