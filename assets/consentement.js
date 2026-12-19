@@ -113,7 +113,7 @@
    * paramètres ni #), son titre, le site d'origine et la largeur d'écran.
    * Opposition possible : lien href="#mc-compteur" (mentions légales), mémorisé
    * dans localStorage « mc-compteur-non ». GC vide = compteur éteint. */
-  var GC = 'GC_CODE';
+  var GC = 'mediacritic';
   function compter() {
     if (!GC || GC === 'GC_' + 'CODE' || location.hostname !== 'www.mediacritic.fr') return;
     try { if (localStorage.getItem('mc-compteur-non')) return; } catch (e) {}
