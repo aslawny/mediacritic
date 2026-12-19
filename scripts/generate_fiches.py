@@ -1051,6 +1051,101 @@ def bloc_critique_fusion(slug, title):
             + "\n  </section>\n" + "".join(c.get("ecoute_donnees") or []) + "\n")
 
 
+# Liens du texte des episodes vers les fiches de l'annuaire (19/12/2026) :
+# chaque emission citee dans nos scripts renvoie a sa fiche (maillage interne
+# depuis un contenu original). Prudence avant tout : un lien faux vaut moins
+# que pas de lien. Titre exact, sensible a la casse, sans ambiguite, jamais un
+# mot courant, jamais une fiche sous avertissement ou retiree.
+LIENS_VERB = {"rx": None, "slug": {}}
+_NON_LIENS = {"alex", "lolo", "gaëlle", "gaelle", "steph", "ali", "jael", "mediacritic",
+              "youtube", "spotify", "apple", "deezer", "instagram", "linkedin", "twitch",
+              "netflix", "france", "paris", "discord", "tiktok", "facebook", "google",
+              "podcast", "podcasts", "radio france", "france inter", "france culture"}
+
+
+def _personnes():
+    try:
+        d = json.loads((ROOT / "data" / "_sujets.json").read_text(encoding="utf-8"))
+        return {(v.get("nom") or k).lower() for k, v in d.items() if isinstance(v, dict)}
+    except (OSError, ValueError):
+        return set()
+
+
+def preparer_liens_verbatim(all_data):
+    import collections
+    mots = collections.Counter()
+    for d in all_data:
+        mots.update(re.findall(r"\b[a-zà-ÿœ']+\b", (d.get("description") or "")))   # mots ecrits en minuscules
+    personnes = _personnes()
+    cand = collections.defaultdict(dict)       # nom en minuscules -> {slug: (nom, insensible, mc)}
+    for d in all_data:
+        if d.get("avertissement") or d.get("retiree"):
+            continue
+        mc = bool(d.get("mediacritic"))
+        t = (d.get("title") or "").strip()
+        noms = {t}
+        court = re.split(r"\s+[-–|:]\s+|\s*[(\[]", t)[0].strip()
+        if len(court) >= 5:
+            noms.add(court)
+        sigle = re.match(r"^([A-Z0-9]{3,})\s+[-–:]\s+(.{5,})$", t)    # « IFTTD - If This Then Dev »
+        if sigle:
+            noms.update(sigle.groups())
+        for n in noms:
+            bas = n.lower()
+            if len(n) < 5 or bas in _NON_LIENS or bas in personnes:
+                continue
+            if " " not in n:
+                # un mot seul : nos critiques, NotaBene, IFTTD... jamais un mot courant
+                if not re.search(r"[A-ZÀ-Ý]", n) or mots[bas] >= 3 or not (
+                        mc or re.search(r"[a-zà-ÿ][A-Z]|^[A-Z0-9]{4,}$", n)):
+                    continue
+                insensible = False
+            else:
+                if not (mc or re.search(r"[A-ZÀ-Ý]", n[1:])):
+                    continue
+                # Ecrit autrement dans le script (« Affaires Sensibles ») : seulement
+                # pour nos critiques ou un titre portant un mot rare (Hondelatte...).
+                insensible = mc or any(len(w) >= 4 and mots[w] == 0 for w in re.findall(r"[a-zà-ÿœ]+", bas))
+            cand[bas][d["slug"]] = (n, insensible, mc)
+    choix = {}
+    for bas, par in cand.items():
+        if len(par) == 1:
+            choix[bas] = (next(iter(par)),) + next(iter(par.values()))
+        else:
+            nos = [sl for sl, v in par.items() if v[2]]
+            if len(nos) == 1:                    # homonymes : notre critique l'emporte
+                choix[bas] = (nos[0],) + par[nos[0]]
+    LIENS_VERB["slug"] = choix
+    LIENS_VERB["rx"] = re.compile(
+        r"(?<![\w-])(" + "|".join(re.escape(n) for n in sorted(choix, key=len, reverse=True)) + r")(?![\w’-])",
+        re.I) if choix else None
+
+
+def _lier(texte, soi, deja, maxi=20):
+    """Texte brut -> HTML echappe, premiere mention de chaque fiche liee.
+    Pas de lien en debut de phrase pour un titre fait de mots ordinaires
+    (« Quelle histoire ! ») : il faut une majuscule qui ne doit rien a la phrase."""
+    rx = LIENS_VERB["rx"]
+    if not rx:
+        return h(texte)
+    out, pos = [], 0
+    for m in rx.finditer(texte):
+        vu = m.group(1)
+        cible, nom, insensible, _mc = LIENS_VERB["slug"][vu.lower()]
+        if vu != nom and not (insensible and re.search(r"[A-ZÀ-Ý]", vu)):
+            continue
+        avant = texte[:m.start()].rstrip()
+        debut_phrase = not avant or avant[-1] in ".!?…:—–«\"“"
+        interne = re.search(r"[a-zà-ÿ0-9][A-ZÀ-Ý]|\s[A-ZÀ-Ý]|^[A-Z0-9]{4,}$", vu)
+        if cible == soi or cible in deja or len(deja) >= maxi or (debut_phrase and not interne and not insensible):
+            continue
+        deja.add(cible)
+        out.append(h(texte[pos:m.start()]) + f'<a href="{cible}.html">{h(vu)}</a>')
+        pos = m.end()
+    out.append(h(texte[pos:]))
+    return "".join(out)
+
+
 def bloc_verbatim(slug):
     """Texte de l'episode (scripts relus, data/verbatim/<slug>.json, ecrit par
     scripts/importer_verbatim.py). Decision de l'utilisateur du 19/12/2026 :
@@ -1060,12 +1155,12 @@ def bloc_verbatim(slug):
         v = json.loads((ROOT / "data" / "verbatim" / f"{slug}.json").read_text(encoding="utf-8"))
     except (OSError, ValueError):
         return ""
-    corps = []
+    corps, deja = [], set()
     for b in v.get("blocs") or []:
         if b.get("titre"):
             corps.append(f"<h4>{h(b['titre'])}</h4>")
         elif b.get("texte"):
-            txt = "<br>".join(h(l) for l in b["texte"].split("\n"))
+            txt = "<br>".join(_lier(l, slug, deja) for l in b["texte"].split("\n"))
             corps.append(f"<p><strong>{h(b['voix'])}</strong> — {txt}</p>" if b.get("voix") else f"<p>{txt}</p>")
     if not corps:
         return ""
@@ -1853,6 +1948,7 @@ def main():
     # Le bloc « similaires » a besoin de TOUT le corpus : impossible de rendre
     # une fiche avant d'avoir lu les autres. D'ou ces deux passes.
     construire_index(all_data)
+    preparer_liens_verbatim(all_data)
     liens_episodes.construire(all_data)   # « Aussi chez » : index des noms communs
     # Descriptions d'editeur partagees par plusieurs fiches (voir render_fiche).
     _vues = {}

@@ -19,8 +19,8 @@ donc contre-productif. La moyenne bayesienne seule ne corrigeait pas assez :
 il fallait un seuil de notoriete. Avec 500 avis, 351 podcasts restent
 eligibles et le haut du classement devient defendable.
 
-« Les contenus qui montent » n'apparait PAS ici : l'historique commence le
-24/08/2026, il faudra 4 a 6 semaines. Voir scripts/snapshot_metrics.py.
+« Ça monte » (19/12/2026) : hausses sur 30 jours tirees de data/history
+(releve nocturne depuis le 24/08/2026, scripts/snapshot_metrics.py).
 
 Usage : python scripts/generate_classement.py
 """
@@ -80,7 +80,7 @@ def ligne(rang, item, valeur, legende):
         f'<span class="cl-cover">{vign}</span>'
         f'<span class="cl-txt"><span class="cl-titre">{h(item.get("title"))}</span>'
         f'<span class="cl-auteur">{h((item.get("author") or "")[:40])}</span></span></a>'
-        f'<span class="cl-val">{valeur}<span class="cl-leg">{legende}</span></span></li>')
+        f'<span class="cl-val">{valeur}<span class="cl-leg">{legende(item) if callable(legende) else legende}</span></span></li>')
 
 
 def section(cle, titre, chapo, items, valeur, legende):
@@ -98,8 +98,72 @@ def section(cle, titre, chapo, items, valeur, legende):
     return bloc, ld
 
 
+FENETRE_MONTE = 30        # jours
+MONTE_MINI_AVIS = 100     # avis au debut de la fenetre (en dessous, +3 avis = +10 %)
+MONTE_MINI_GAIN = 10      # avis gagnes au minimum
+MONTE_MINI_SUBS = 10000   # abonnes au debut de la fenetre
+MONTE_MAX_SUBS = 100      # % : au-dela, saut de collecte (chaine confondue), pas une hausse
+
+
+def ca_monte(cat, aujourdhui=None):
+    """« Ça monte » (19/12/2026) : les plus fortes hausses relatives sur
+    FENETRE_MONTE jours, d'apres data/history (releve nocturne depuis le
+    24/08/2026, voir snapshot_metrics.py). Valeur de depart = dernier releve
+    connu AU debut de la fenetre (seuls les changements sont ecrits).
+    Exclus : fiches retirees ou sous avertissement (pas de promotion), contenus
+    hors catalogue francophone. Aucune donnee inventee : listes vides sinon."""
+    from datetime import timedelta
+    aujourdhui = aujourdhui or date.today()
+    debut = (aujourdhui - timedelta(days=FENETRE_MONTE)).isoformat()
+    hist = {}
+    for f in sorted((ROOT / "data" / "history").glob("*.json")):
+        try:
+            m = json.loads(f.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+        for slug, js in m.items():
+            for j, v in js.items():
+                hist.setdefault(slug, {})[f"{f.stem}-{j}"] = v
+    if not hist or min(d for v in hist.values() for d in v) > debut:
+        return [], []           # historique plus court que la fenetre
+    par_slug = {x["slug"]: x for x in cat}
+    pods, yt = [], []
+    for slug, v in hist.items():
+        x = par_slug.get(slug)
+        if not x:
+            continue
+        dates = sorted(v)
+        avant = [d for d in dates if d <= debut]
+        if not avant:
+            continue                # entre dans l'annuaire pendant la fenetre
+        a, b = v[avant[-1]], v[dates[-1]]
+        try:
+            c = json.loads((ROOT / "data" / "content" / f"{slug}.json").read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+        if c.get("retiree") or c.get("avertissement"):
+            continue
+        if x.get("type") == "youtube":
+            if a[1] >= MONTE_MINI_SUBS and b[1] > a[1]:
+                pc = (b[1] - a[1]) * 100 / a[1]
+                if pc <= MONTE_MAX_SUBS:
+                    yt.append(dict(x, _avant=a[1], _apres=b[1], _pc=pc, _gain=b[1] - a[1]))
+        elif a[0] >= MONTE_MINI_AVIS and b[0] - a[0] >= MONTE_MINI_GAIN:
+            pods.append(dict(x, _avant=a[0], _apres=b[0], _pc=(b[0] - a[0]) * 100 / a[0]))
+    tri = lambda l: sorted(l, key=lambda x: (-x["_pc"], -x["_apres"]))[:10]
+    # YouTube arrondit les abonnes (3 chiffres) : un pourcentage sur une petite
+    # chaine serait du bruit d'arrondi. Les chaines se classent au gain brut.
+    yt = sorted(yt, key=lambda x: -x["_gain"])[:10]
+    return tri(pods), (yt if len(yt) >= 5 else [])
+
+
+def _pc(x):
+    return "+" + f'{x["_pc"]:.0f}' + " %" if x["_pc"] >= 1 else "+" + f'{x["_pc"]:.1f}'.replace(".", ",") + " %"
+
+
 def main():
     cat = json.loads((ROOT / "data" / "catalog.json").read_text(encoding="utf-8"))
+    monte_pods, monte_yt = ca_monte(cat)
     pods = [x for x in cat if x.get("type") != "youtube"
             and x.get("rating") and x.get("ratingCount")]
     moyenne = sum(float(x["rating"]) for x in pods) / max(1, len(pods))
@@ -123,6 +187,15 @@ def main():
          f"{PLANCHER_AVIS} avis. En dessous de ce seuil, une moyenne parfaite ne veut "
          f"rien dire.", mieux_notes,
          lambda x: f'{float(x["rating"]):.1f}'.replace(".", ","), "sur 5 · Apple"),
+        ("ca-monte", "Ça monte : les podcasts qui gagnent le plus d'avis",
+         f"Hausse du nombre d'avis Apple Podcasts sur les {FENETRE_MONTE} derniers jours, "
+         f"parmi les podcasts qui en comptaient déjà au moins {MONTE_MINI_AVIS}. "
+         "Relevé chaque nuit par MediaCritic, mis à jour tous les jours.", monte_pods,
+         _pc, lambda x: f'{_nombre(x["_avant"])} → {_nombre(x["_apres"])} avis'),
+        ("ca-monte-youtube", "Ça monte : les chaînes YouTube qui gagnent le plus d'abonnés",
+         f"Abonnés gagnés sur les {FENETRE_MONTE} derniers jours, parmi les chaînes "
+         f"francophones qui en comptaient au moins {_nombre(MONTE_MINI_SUBS)}.", monte_yt,
+         lambda x: "+" + _nombre(x["_gain"]), lambda x: f'{_nombre(x["_avant"])} → {_nombre(x["_apres"])} abonnés'),
         ("populaires", "Les podcasts les plus populaires",
          "Classés par nombre d'avis déposés sur Apple Podcasts — la mesure la plus "
          "objective de l'audience d'un podcast.", populaires,
@@ -145,7 +218,7 @@ def main():
     # La page classe aussi les chaines YouTube (section abonnes) : le titre le dit.
     titre = "Classement des podcasts et chaînes YouTube francophones"
     desc = (f"Le classement des meilleurs podcasts et chaînes YouTube francophones : "
-            f"les mieux notés, les plus populaires, et les pépites MediaCritic.")
+            f"les mieux notés, ceux qui montent, les plus populaires et nos pépites.")
 
     ld = {"@context": "https://schema.org", "@graph": listes + [
         {"@type": "BreadcrumbList", "itemListElement": [
