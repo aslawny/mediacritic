@@ -104,6 +104,44 @@
     ouvrir();
   });
 
+  /* Compteur de visites SANS cookie (GoatCounter, 19/12/2026, décision de
+   * l'utilisateur). Depuis le bandeau, GA ne voit plus qu'environ 1 visiteur sur 5 :
+   * ce compteur donne le vrai total. Exempté de consentement (CNIL) : aucun
+   * cookie, aucun stockage sur l'appareil, aucune donnée personnelle, statistiques
+   * agrégées seulement. Envoyé par une image (img-src https: déjà permis par la
+   * CSP) : aucun script tiers chargé. Seuls partent le chemin de la page (sans
+   * paramètres ni #), son titre, le site d'origine et la largeur d'écran.
+   * Opposition possible : lien href="#mc-compteur" (mentions légales), mémorisé
+   * dans localStorage « mc-compteur-non ». GC vide = compteur éteint. */
+  var GC = 'GC_CODE';
+  function compter() {
+    if (!GC || GC === 'GC_' + 'CODE' || location.hostname !== 'www.mediacritic.fr') return;
+    try { if (localStorage.getItem('mc-compteur-non')) return; } catch (e) {}
+    var r = '';
+    try { if (d.referrer && new URL(d.referrer).hostname !== location.hostname) r = d.referrer.split(/[?#]/)[0]; } catch (e) {}
+    var q = 'p=' + encodeURIComponent(location.pathname) +
+            '&t=' + encodeURIComponent(d.title.slice(0, 200)) +
+            '&r=' + encodeURIComponent(r) +
+            '&s=' + (screen && screen.width ? screen.width : '') +
+            '&rnd=' + Math.random().toString(36).slice(2);
+    new Image().src = 'https://' + GC + '.goatcounter.com/count?' + q;
+  }
+  d.addEventListener('click', function (ev) {
+    var l = ev.target.closest && ev.target.closest('a[href="#mc-compteur"]');
+    if (!l) return;
+    ev.preventDefault();
+    try {
+      if (localStorage.getItem('mc-compteur-non')) { localStorage.removeItem('mc-compteur-non'); l.textContent = 'Ne plus être compté'; }
+      else { localStorage.setItem('mc-compteur-non', '1'); l.textContent = 'Vous n’êtes plus compté (annuler)'; }
+    } catch (e) {}
+  });
+  compter();
+  function etiquette() {
+    var l = d.querySelector('a[href="#mc-compteur"]');
+    try { if (l && localStorage.getItem('mc-compteur-non')) l.textContent = 'Vous n’êtes plus compté (annuler)'; } catch (e) {}
+  }
+  if (d.body) etiquette(); else d.addEventListener('DOMContentLoaded', etiquette);
+
   var c = lire();
   if (c === 'oui') chargerGA();
   else if (c === null) { if (d.body) ouvrir(); else d.addEventListener('DOMContentLoaded', ouvrir); }
