@@ -73,25 +73,23 @@
   "derniere_activite": "2026-12-03",
   "frequence_jours": 7,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-18",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mosthelpful",
+    "releve": "2026-12-19",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "Araignée du soir",
+        "titre": "Pelletons, pelletons",
+        "texte": "Merci beaucoup pour ce podcast, qui me passionne à chaque nouvel épisode ! J’apprécie énormément, et en particulier le format Pelleter les Nuages, qui donne toujours matière à réfléchir.…"
+      },
+      {
+        "note": 5,
+        "auteur": "oursino",
+        "titre": "Merci pour ce podcast",
+        "texte": "C’est très agréable de vous entendre dans un format pas trop long. Perso, j’adore les chroniques JdR qui me donne des idées. Bon été"
+      }
     ]
   },
   "passages": [

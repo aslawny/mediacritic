@@ -87,25 +87,29 @@
   "derniere_activite": "2022-08-10",
   "frequence_jours": 14,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-19",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mosthelpful",
+    "releve": "2026-12-19",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "Captain_gini",
+        "titre": "Merci pour toute cette inspiration",
+        "texte": "Merci Isaure pour toutes ses propositions ! Pas besoin d'en faire des tonnes pour te féliciter donc 5 étoiles et un clin d'oeil en commentaire, c'est pas cher payé pour te remercier de ton travail. Et la nouvelle tournure du podcast donne vraiment envie.…"
+      },
+      {
+        "note": 5,
+        "auteur": "TifanyClm",
+        "titre": "Très cool !",
+        "texte": "Top ce podcast! Actuellement en plein questionnement sur comment devenir digital nomad, écouter les témoignages des autres m’aident bcp 🙌 Merci pour tous ces précieux conseils Isaure!"
+      },
+      {
+        "note": 5,
+        "auteur": "Julien2Marseille13",
+        "titre": "Passionnant et authentique !",
+        "texte": "Super podcast que j’ai eu l’occasion de découvrir il y a quelques mois ! Des retours d’expérience intéressants quand on va se lancer en digital nomad Merci beaucoup !"
+      }
     ]
   },
   "passages": [

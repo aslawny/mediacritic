@@ -109,25 +109,29 @@
   "derniere_activite": "2026-12-03",
   "frequence_jours": 0,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-19",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mosthelpful",
+    "releve": "2026-12-19",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "Bebeck 2015",
+        "titre": "Trop trop trop cool 👍🏻",
+        "texte": "Merci beaucoup ☺️ c’est trop bien. Mais pk vous vous êtes arrêté au 3 ?!?!?!?!?!?!?!?!? Encore + d’épisodes please 😞🥺🙏😞🥺🙏😞🥺🙏😞🥺🙏😞🥺🙏😞🥺🙏😞🥺"
+      },
+      {
+        "note": 5,
+        "auteur": "🥳😇😙",
+        "titre": "Merciii",
+        "texte": "J’adore Tintin et vraiment j’aimerais beaucoup que vous puissiez faire Tintin et les picards"
+      },
+      {
+        "note": 5,
+        "auteur": "Leliliputien",
+        "titre": "🤫🤫🤫🤫🤫🤫🤫🤫",
+        "texte": "Podcast tout simplement incroyable avec des voix géniales 🤩 très bien continuer"
+      }
     ]
   },
   "passages": [

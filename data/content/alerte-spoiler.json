@@ -111,25 +111,23 @@
   "derniere_activite": "2026-12-02",
   "frequence_jours": 7,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-19",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mosthelpful",
+    "releve": "2026-12-19",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "Victoire_K",
+        "titre": "Super divertissant",
+        "texte": "Très bon podcast ! Les discussions sont très intéressantes et me donnent envie de redécouvrir les séries abordées. En revanche, si vous pouviez arrêter de taper sur les VF… il y a des gens (dont moi) dont c’est le métier (de les écrire, de les jouer) et c’est vraiment dommage de…"
+      },
+      {
+        "note": 5,
+        "auteur": "Pow_her",
+        "titre": "Enthousiasmant!",
+        "texte": "Très chouette ce premier épisode! Hâte d’en découvrir plus! Merci à toutes les deux pour le contenu à venir! Ravie que Buffy - number One pour ma part - fasse partie du top 5 de Sophie ;)"
+      }
     ]
   },
   "passages": [

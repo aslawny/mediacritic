@@ -78,25 +78,29 @@
   "derniere_activite": "2026-12-07",
   "frequence_jours": 27,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-19",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mosthelpful",
+    "releve": "2026-12-19",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "MaximeLéo",
+        "titre": "De grands chefs derrière ces plats",
+        "texte": "Il y en a pour tous les goûts, c’est varié, toujours ultra documenté, foutrement bien écrit, et globalement toujours super intéressant. On y apprend à chaque fois forcément quelque chose. Du très très bon."
+      },
+      {
+        "note": 5,
+        "auteur": "XV2S",
+        "titre": "La tartine du petit dej",
+        "texte": "Super Podcast musical. Avec toutes ces tartines l'univers des reprises n'aura plus de secret pour personne. A continuer d'écouter"
+      },
+      {
+        "note": 5,
+        "auteur": "Pilou_5962",
+        "titre": "On découvre quelque chose à chaque fois",
+        "texte": "Sur un ton convivial on découvre à presque à chaque fois un artiste dans des styles variés. A recommander !"
+      }
     ]
   },
   "passages": [

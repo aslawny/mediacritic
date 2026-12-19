@@ -86,25 +86,29 @@
   "derniere_activite": "2026-12-04",
   "frequence_jours": 4,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-19",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "gb",
+    "tri": "mosthelpful",
+    "releve": "2026-12-19",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "lena4progress",
+        "titre": "Progress with actionable tips",
+        "texte": "I did join Y-Combinator for cofounder matching with Xpertizy.com but it lacked viable candidates all of them wasted my time. However these podcasts offer insightful pieces of information that can be applied to empower business progress.…"
+      },
+      {
+        "note": 1,
+        "auteur": "rustyshapiro",
+        "titre": "Audio quality is aweful",
+        "texte": "If anybody should do the ‘tech’ well, you would think it would be Y combinator. Too painful to listen."
+      },
+      {
+        "note": 5,
+        "auteur": "Nuthinking",
+        "titre": "Great interviewer",
+        "texte": "Craig manages to create entertaining and useful conversations 👍"
+      }
     ]
   },
   "passages": [
