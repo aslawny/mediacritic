@@ -16,6 +16,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).parent.parent
 CATALOG = ROOT / "data" / "catalog.json"
+CONTENT = ROOT / "data" / "content"
 OUT = ROOT / "categories"
 BASE = "https://www.mediacritic.fr"
 GA = "G-3W2VTTEWG8"
@@ -179,6 +180,15 @@ CATEGORIES = [
         # Vague 1 SEO (07/11/2026) : « podcast cinema critique » = 3 171
         # affichages en 3 mois, position 28, 0 clic. Le titre, le H1, le
         # chapo et la FAQ nomment desormais la critique de films et de series.
+        # 19/12/2026 : malgre la vague 1, la page restait 27e (1 965 affichages
+        # en 3 mois, 0 clic) : elle listait 797 contenus cinema sans dire
+        # lesquels font de la CRITIQUE. Section « focus » : les emissions dont
+        # la presentation parle de critique/avis/analyse de films ou de series.
+        "focus": {"critique": r"\b(critiques?|chroniques?|avis|review|décortiqu\w*|analys\w*|cinéphil\w*|débat\w*)\b",
+                  "sujet": r"\b(films?|cinéma|ciné|séries?|7e art)\b",
+                  "h2_podcasts": "Les podcasts de critique cinéma et séries",
+                  "h2_youtube": "Les chaînes YouTube de critique de films",
+                  "intro": "Parmi les {total} contenus de la catégorie, ceux qui se présentent eux-mêmes comme de la critique, de l'analyse ou du débat sur les films et les séries. Classés par audience : nombre d'avis Apple Podcasts pour les podcasts, abonnés pour les chaînes."},
         "title": "Podcasts cinéma et séries : critiques et classement 2026",
         "h1": "Les meilleurs podcasts de critique cinéma et séries",
         "lede": "Critiques de films et de séries, débats sur les sorties de la semaine, analyses de fond, histoire du 7e art et coulisses de tournage… Voici les podcasts et chaînes YouTube francophones de critique cinéma, classés par note et par audience, avec ceux que MediaCritic a lui-même critiqués.",
@@ -384,6 +394,80 @@ def bloc_top(cfg, classement, plancher, nb_eligibles):
               for i, x in enumerate(classement)]}
     return bloc, ld
 
+def _extrait(txt, n=120):
+    txt = re.sub(r"(https?://|www\.)\S+|\S+@\S+|[@#][\w.]+", " ", txt or "")
+    txt = " ".join(txt.split())
+    if len(txt) <= n:
+        return txt
+    b = txt[:n - 1]
+    return b[:b.rfind(" ")].rstrip(" ,;:—-") + "…"
+
+
+def bloc_focus(cfg, items):
+    """Sections « critique » d'une categorie : contenus dont la presentation
+    (les 300 premiers caracteres, ecrits par l'emission elle-meme) parle de
+    critique ET de films/series. Aucune selection a la main."""
+    f = cfg.get("focus")
+    if not f:
+        return "", []
+    rc, rs = re.compile(f["critique"], re.I), re.compile(f["sujet"], re.I)
+    pods, yts = [], []
+    for x in items:
+        if x.get("hasMediacritic"):
+            continue          # deja en tete, dans « Analysés par MediaCritic »
+        try:
+            d = json.loads((CONTENT / f'{x["slug"]}.json').read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+        if d.get("retiree") or (d.get("language") or "fr") != "fr":
+            continue
+        tete = (d.get("title") or "") + " " + (d.get("description") or "")[:300]
+        if not (rc.search(tete) and rs.search(tete)):
+            continue
+        x = dict(x, _extrait=_extrait(d.get("description")))
+        if x.get("type") == "youtube":
+            if (x.get("subscribers") or 0) >= 1000:
+                yts.append(x)
+        elif int(x.get("ratingCount") or 0) >= 20:
+            pods.append(x)
+    pods = sorted(pods, key=lambda x: -int(x["ratingCount"]))[:12]
+    yts = sorted(yts, key=lambda x: -int(x["subscribers"]))[:12]
+
+    def ligne(i, x):
+        img = x.get("image")
+        vign = (f'<img {src_vignette(img)} alt="{h(x.get("title"))}" loading="lazy" decoding="async">' if img
+                else f'<span class="top-ph">{h("".join(w[0].upper() for w in (x.get("title") or "?").split()[:2]))}</span>')
+        if x.get("type") == "youtube":
+            n = int(x["subscribers"])
+            val = (f"{n / 1e6:.1f}".replace(".", ",").replace(",0", "") + " M" if n >= 1e6 else f"{round(n / 1000)} k")
+            leg = "abonnés"
+        else:
+            val = f'{float(x["rating"]):.1f}'.replace(".", ",") if x.get("rating") else "—"
+            leg = f'sur 5 · {int(x["ratingCount"]):,} avis'.replace(",", "\u202f")
+        return (f'<li class="top-item"><span class="top-rang">{i}</span>'
+                f'<a class="top-lien" href="../fiches/{h(x["slug"])}.html">'
+                f'<span class="top-cover">{vign}</span>'
+                f'<span class="top-txt"><span class="top-titre">{h(x.get("title"))}</span>'
+                f'<span class="top-auteur">{h(x["_extrait"])}</span></span></a>'
+                f'<span class="top-val">{val}<span class="top-leg">{leg}</span></span></li>')
+
+    total = len(items)
+    html = ""
+    for liste, titre, ident in ((pods, f["h2_podcasts"], "critique-podcasts"),
+                                (yts, f["h2_youtube"], "critique-youtube")):
+        if len(liste) < 3:
+            continue
+        intro = f'<p class="top-note">{h(f["intro"].format(total=total))}</p>' if not html else ""
+        html += (f'<section class="podcast-section" id="{ident}"><h2>{h(titre)}</h2>{intro}'
+                 f'<ol class="top-list">{"".join(ligne(i, x) for i, x in enumerate(liste, 1))}</ol></section>')
+    lds = [{"@type": "ItemList", "name": t, "numberOfItems": len(l),
+            "itemListElement": [{"@type": "ListItem", "position": i + 1,
+                                 "url": f'{BASE}/fiches/{x["slug"]}.html', "name": x.get("title")}
+                                for i, x in enumerate(l)]}
+           for l, t in ((pods, f["h2_podcasts"]), (yts, f["h2_youtube"])) if len(l) >= 3]
+    return html, lds
+
+
 def build_page(cfg, catalog, moyenne):
     cats = set(cfg["cats"])
     if cfg.get("desirs"):
@@ -396,6 +480,8 @@ def build_page(cfg, catalog, moyenne):
     nb_eligibles = sum(1 for x in items if x.get("rating") and x.get("ratingCount")
                        and int(x["ratingCount"]) >= plancher) if plancher else 0
     top_section, top_ld = bloc_top(cfg, classement, plancher, nb_eligibles)
+    focus_section, focus_ld = bloc_focus(cfg, items)
+    focus_section = focus_section + "\n" if focus_section else ""
     mc = sorted([x for x in items if x.get("hasMediacritic")],
                 key=lambda x: x.get("mcEpisode") or 999)
     others = sorted([x for x in items if not x.get("hasMediacritic")],
@@ -423,7 +509,7 @@ def build_page(cfg, catalog, moyenne):
                 for i, x in enumerate(ld_items)]
     # isPartOf rattache la page a l annuaire declare sur l accueil : sans ce
     # lien, chaque page categorie n est qu une liste isolee aux yeux d un moteur.
-    itemlist = {"@context": "https://schema.org", "@graph": ([top_ld] if top_ld else []) + [
+    itemlist = {"@context": "https://schema.org", "@graph": ([top_ld] if top_ld else []) + focus_ld + [
         {"@type": "ItemList", "name": cfg["h1"], "numberOfItems": len(elements),
          "itemListElement": elements,
          "isPartOf": {"@id": BASE + "/#annuaire"}},
@@ -536,7 +622,7 @@ def build_page(cfg, catalog, moyenne):
 </div>
 </header>
 {mc_section}
-{top_section}
+{focus_section}{top_section}
 {others_section}
 <section class="faq">
 <h2>Questions fréquentes</h2>

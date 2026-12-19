@@ -406,7 +406,16 @@ def titre_page(titre, t_label, data):
         complet = ("podcast, avis, note et épisodes" if avis
                    else "que vaut ce podcast ?")
         court = "podcast"
-    for essai in (f"{titre} : {complet} | MediaCritic", f"{titre} : {complet}",
+    # Vague 3 (19/12/2026) : les fiches « que vaut… » en 1re page sans clic
+    # (Dirty Tommy 1 026 affichages, 0 clic) affichent en tete un chiffre que la
+    # page tient : abonnes, ou note Apple sur au moins 3 avis.
+    essais = []
+    if complet.startswith("que vaut"):
+        chiffre = chiffre_cle(data)
+        if chiffre:
+            essais = [f"{titre} ({chiffre}) : {complet}",
+                      f"{titre} ({chiffre}) : {complet.replace('cette ', 'la ').replace('ce ', 'le ')}"]
+    for essai in (*essais, f"{titre} : {complet} | MediaCritic", f"{titre} : {complet}",
                   f"{titre} : {court} | MediaCritic", f"{titre} : {court}",
                   f"{titre} | MediaCritic", titre):
         if len(essai) <= 60:
@@ -454,6 +463,38 @@ def accroche_meta(data, t_label):
         return ""
     phrase = ", ".join(morceaux)
     return " " + phrase[0].upper() + phrase[1:] + "."
+
+
+def chiffre_cle(data):
+    """« 127 k abonnés » ou « noté 4,8/5 » : le chiffre qui donne envie de
+    cliquer, seulement s'il est affiché sur la fiche (19/12/2026)."""
+    p = data.get("platforms", {})
+    y = p.get("youtube") or {}
+    if data.get("type") == "youtube" and y.get("subscribers"):
+        n = int(y["subscribers"])
+        if n >= 1000:
+            return ((f"{n / 1e6:.1f}".replace(".", ",").replace(",0", "") + " M d'abonnés") if n >= 1e6
+                    else f"{round(n / 1000)} k abonnés")
+        return ""
+    a = p.get("apple") or {}
+    if a.get("rating") and int(a.get("ratingCount") or 0) >= 3:
+        return f"noté {float(a['rating']):.1f}".replace(".", ",") + "/5"
+    return ""
+
+
+def dernier_meta(data, t_label):
+    """« Dernière vidéo le 04/12/2026 : « Titre ». » : du concret et du frais
+    dans l'extrait Google, tire de la liste affichee sur la fiche."""
+    eps = data.get("episodes_recents") or []
+    if not eps:
+        return ""
+    e = eps[0]
+    jour = str(e.get("date") or "")
+    titre = nettoyer_meta(str(e.get("titre") or "")).replace('"', "'").strip(" —-")
+    if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", jour) or len(titre) < 4:
+        return ""
+    quoi = "Dernière vidéo" if t_label != "Podcast" else "Dernier épisode"
+    return f"{quoi} le {jour[8:10]}/{jour[5:7]}/{jour[:4]} : « {couper(titre, 70)} »."
 
 
 def aussi_meta(data, t_label):
@@ -1112,7 +1153,20 @@ def render_fiche(data):
         if texte.lower().startswith("bienvenue") and 0 <= _i < 45:
             texte = texte[_i + len(nom):].lstrip(" !:—-,.")
         texte = texte[:1].upper() + texte[1:]
-        if texte:
+        _chiffre, _dernier = chiffre_cle(data), dernier_meta(data, t_label)
+        if _dernier:
+            # 19/12/2026 : faits d'abord (chiffre, derniere sortie), puis le
+            # texte d'editeur s'il reste de la place, puis les similaires.
+            tete = f"{nom}" + (f" ({_chiffre})" if _chiffre else "") + f". {_dernier}"
+            reste = 160 - len(tete) - 1
+            if _aussi and reste - len(_aussi) >= 0:
+                queue = _aussi
+            else:
+                queue = ""
+            place = reste - len(queue)
+            corps = (" " + couper(texte, place - 1)) if texte and place >= 40 else ""
+            desc_meta = couper(tete + corps + queue, 160)
+        elif texte:
             desc_meta = couper(f"{nom} : {texte}", 160 - len(fin)) + fin
         else:
             desc_meta = couper(f"{nom}, {t_label.lower() if t_label == 'Podcast' else t_label} "
