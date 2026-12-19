@@ -154,6 +154,8 @@ def corriger(ep, blocs, corrections, usage):
             if c["ep"] in ("*", ep) and c["avant"] in t:
                 t = t.replace(c["avant"], c["apres"])
                 usage[i] = usage.get(i, 0) + 1
+        # Surnoms (« Alex aka X ») : jamais publies (donnees personnelles, 19/12/2026).
+        t = re.sub(r"\s+aka\s+[\w-]+", "", t)
         # Reperes de duree et bruitages : notes de realisation, pas du texte dit.
         t = re.sub(r"\s*\(\s*~?\d+\s*(min|sec)[^)]*\)|\s*\((ah ?ah|ahahah|rires?|sifflement|musique[^)]*)\)", "", t, flags=re.I)
         # « MediaCritic.Aujourd’hui » : espace manquante apres un point.
