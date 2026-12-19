@@ -595,6 +595,27 @@ if _cs_sans:
     err(f"consentement : {len(_cs_sans)} page(s) mesurent sans bandeau : {_cs_sans[:3]}")
 if not (_cs_dur or _cs_sans):
     print("  ✓ consentement : Google Analytics chargé seulement après « Accepter » (bandeau sur toutes les pages mesurées)")
+# Donnees personnelles du proprietaire (19/12/2026) : bloquant. Les mots
+# interdits (nom de l'ordinateur, identifiants, nom de session Windows...) ne
+# sont stockes qu'en empreintes SHA-256 : ce fichier public ne les revele pas.
+# Ajouter une empreinte : hashlib.sha256(mot.lower().encode()).hexdigest()[:20]
+import hashlib as _hl
+_PERSO = {'2b87638665d7160af1e2', '361e3023ec26f9d6816c', '876aba7872e5baf04511', 'e0cec45ad0be4548ff58'}
+_perso = []
+for _f in ROOT.rglob("*"):
+    if ".git" in _f.parts or not _f.is_file() or _f.suffix.lower() not in (
+            ".html", ".json", ".js", ".css", ".xml", ".txt", ".py", ".md", ".yml", ".yaml", ".svg", ".webmanifest"):
+        continue
+    try:
+        _mots = set(re.findall(r"[a-z0-9]+", _f.read_text(encoding="utf-8", errors="ignore").lower()))
+    except OSError:
+        continue
+    if any(_hl.sha256(_m.encode()).hexdigest()[:20] in _PERSO for _m in _mots):
+        _perso.append(str(_f.relative_to(ROOT)))
+if _perso:
+    err(f"donnees personnelles : {len(_perso)} fichier(s) contiennent un identifiant du proprietaire : {_perso[:5]}")
+else:
+    print("  ✓ donnees personnelles : aucun identifiant du proprietaire dans les fichiers publies")
 # Rapport non bloquant : critique publiee mais pas encore traduite en anglais
 try:
     _en_pages = set(json.loads((ROOT / "i18n" / "en.json").read_text(encoding="utf-8")).get("pages", []))
