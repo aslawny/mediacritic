@@ -186,6 +186,8 @@ CATEGORIES = [
         # la presentation parle de critique/avis/analyse de films ou de series.
         "focus": {"critique": r"\b(critiques?|chroniques?|avis|review|décortiqu\w*|analys\w*|cinéphil\w*|débat\w*)\b",
                   "sujet": r"\b(films?|cinéma|ciné|séries?|7e art)\b",
+                  # Retirees par decision de l'utilisateur (19/12/2026) : hors sujet.
+                  "exclure": {"documents-rares-inedits-ii", "wendy-garner"},
                   "h2_podcasts": "Les podcasts de critique cinéma et séries",
                   "h2_youtube": "Les chaînes YouTube de critique de films",
                   "intro": "Parmi les {total} contenus de la catégorie, ceux qui se présentent eux-mêmes comme de la critique, de l'analyse ou du débat sur les films et les séries. Classés par audience : nombre d'avis Apple Podcasts pour les podcasts, abonnés pour les chaînes."},
@@ -413,8 +415,8 @@ def bloc_focus(cfg, items):
     rc, rs = re.compile(f["critique"], re.I), re.compile(f["sujet"], re.I)
     pods, yts = [], []
     for x in items:
-        if x.get("hasMediacritic"):
-            continue          # deja en tete, dans « Analysés par MediaCritic »
+        if x.get("hasMediacritic") or x["slug"] in f.get("exclure", ()):
+            continue          # deja en tete (« Analysés par MediaCritic ») ou ecarte
         try:
             d = json.loads((CONTENT / f'{x["slug"]}.json').read_text(encoding="utf-8"))
         except (OSError, ValueError):
@@ -431,7 +433,9 @@ def bloc_focus(cfg, items):
         elif int(x.get("ratingCount") or 0) >= 20:
             pods.append(x)
     pods = sorted(pods, key=lambda x: -int(x["ratingCount"]))[:12]
-    yts = sorted(yts, key=lambda x: -int(x["subscribers"]))[:12]
+    # 10 chaines, pas 12 : sous ~5 000 abonnes, les chaines qui passent le
+    # filtre ne font plus de critique (recaps de mangas, sneakers) -- 19/12/2026.
+    yts = sorted(yts, key=lambda x: -int(x["subscribers"]))[:10]
 
     def ligne(i, x):
         img = x.get("image")
