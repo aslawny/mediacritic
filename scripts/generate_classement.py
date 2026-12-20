@@ -161,6 +161,44 @@ def _pc(x):
     return "+" + f'{x["_pc"]:.0f}' + " %" if x["_pc"] >= 1 else "+" + f'{x["_pc"]:.1f}'.replace(".", ",") + " %"
 
 
+TEASER_N = 3
+TEASER_CSS = (".mcm{max-width:1200px;margin:0 auto;padding:12px clamp(16px,4vw,48px) 0;display:flex;"
+              "flex-wrap:wrap;align-items:center;gap:6px 14px;font-size:.88rem;overflow:hidden}"
+              ".mcm-t{font-weight:700;color:var(--c-text,inherit);text-decoration:none}"
+              ".mcm ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px 14px;min-width:0}"
+              ".mcm li{display:flex;gap:6px;align-items:baseline;min-width:0;max-width:100%}"
+              ".mcm li a{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:24ch}"
+              ".mcm b{color:#1f9d55;font-weight:700;white-space:nowrap}"
+              ".mcm-plus{white-space:nowrap}"
+              "@media(max-width:560px){.mcm li:nth-child(n+3),.mcm-plus{display:none}.mcm li a{max-width:15ch}}")
+
+
+def teaser_accueil(monte_pods):
+    """Teaser « Ça monte » de l'accueil (20/12/2026), juste au-dessus de la
+    recherche, entre <!-- ca-monte --> et <!-- /ca-monte -->. Recalcule chaque
+    nuit avec le classement. Liste vide : bloc vide (rien d'invente)."""
+    idx = ROOT / "index.html"
+    t = idx.read_text(encoding="utf-8")
+    if "<!-- ca-monte -->" not in t:
+        if "<!-- SEARCH + FILTERS -->" not in t:
+            print("  ! teaser Ça monte : repère de la recherche introuvable dans index.html")
+            return
+        t = t.replace("<!-- SEARCH + FILTERS -->",
+                      "<!-- ca-monte --><!-- /ca-monte -->\n<!-- SEARCH + FILTERS -->", 1)
+    bloc = ""
+    if monte_pods:
+        lis = "".join(f'<li><a href="fiches/{h(x["slug"])}.html">{h(x.get("title"))}</a>'
+                      f'<b>{h(_pc(x))}</b></li>' for x in monte_pods[:TEASER_N])
+        bloc = (f'<section class="mcm" aria-label="Ça monte"><style>{TEASER_CSS}</style>'
+                f'<a class="mcm-t" href="classement.html#ca-monte">Ça monte ce mois-ci</a>'
+                f'<ul>{lis}</ul><a class="mcm-plus" href="classement.html#ca-monte">Tout le classement →</a></section>')
+    neuf = re.sub(r"<!-- ca-monte -->.*?<!-- /ca-monte -->",
+                  lambda m: f"<!-- ca-monte -->{bloc}<!-- /ca-monte -->", t, count=1, flags=re.S)
+    if neuf != idx.read_text(encoding="utf-8"):
+        idx.write_text(neuf, encoding="utf-8")
+        print(f"  teaser Ça monte de l'accueil : {min(len(monte_pods), TEASER_N)} podcast(s)")
+
+
 def main():
     cat = json.loads((ROOT / "data" / "catalog.json").read_text(encoding="utf-8"))
     monte_pods, monte_yt = ca_monte(cat)
@@ -341,6 +379,7 @@ def main():
     print(f"classement.html généré — {len(mieux_notes)} mieux notés, "
           f"{len(populaires)} populaires, {len(chaines)} chaînes, {len(pepites)} pépites")
     print(f"  plancher qualité : {PLANCHER_AVIS} avis ({len(eligibles)} éligibles)")
+    teaser_accueil(monte_pods)
 
 
 if __name__ == "__main__":
