@@ -212,6 +212,9 @@ def main():
         entree["date"] = m["date"]
     elif not hors_serie and not args.staging and not entree.get("date"):
         entree["date"] = date.today().isoformat()
+    # Voix de l'episode (ligne « Critique publiee le … par … » des fiches).
+    if not hors_serie and m.get("authors"):
+        entree["voix"] = list(m["authors"])
     reviews[str(ep)] = entree
     reviews_path.write_text(json.dumps(reviews, ensure_ascii=False, indent=2), encoding="utf-8")
     run([sys.executable, "scripts/inject_reviews.py"])

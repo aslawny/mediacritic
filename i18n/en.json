@@ -136,6 +136,14 @@
  },
  "regles": [
   [
+   "^· Épisode (\\d+) · par (.+) et (.+)$",
+   "· Episode $1 · by $2 and $3"
+  ],
+  [
+   "^· Épisode (\\d+) · par (.+)$",
+   "· Episode $1 · by $2"
+  ],
+  [
    "^« (.+) » aussi chez :$",
    "“$1” also on:"
   ],
@@ -573,6 +581,7 @@
   ]
  ],
  "textes": {
+  "Critique publiée le": "Review published on",
   "Ça monte ce mois-ci": "Rising this month",
   "Tout le classement →": "Full rankings →",
   "janvier": "January",

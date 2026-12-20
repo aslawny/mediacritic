@@ -1405,6 +1405,7 @@ def render_fiche(data):
                 f'-webkit-text-fill-color:transparent;white-space:nowrap;">{note_str}<span style="font-size:1rem;">/10</span></div>'
                 f'<p style="color:var(--c-muted2);font-size:.9rem;line-height:1.6;font-style:italic;">{h(review.get("verdict",""))}</p>'
                 "</div>"
+                + ligne_publication(review, ep_num)
                 + bloc_criteres(review)
             )
             # Bloc Review complete le 20/12/2026 (citabilite par les moteurs et
@@ -1713,6 +1714,31 @@ def needs_update(json_path, html_path):
     # renvoie vers une fiche supprimee depuis doit quand meme etre refaite.
     return any(not (html_path.parent / lien).exists() or Path(lien).stem in RETIREES
                for lien in set(LIEN_FICHE.findall(html_path.read_text(encoding="utf-8"))))
+
+
+MOIS_FR = ("janvier", "février", "mars", "avril", "mai", "juin", "juillet",
+           "août", "septembre", "octobre", "novembre", "décembre")
+
+
+def ligne_publication(review, ep_num):
+    """« Critique publiée le 20 décembre 2026 · Épisode 59 · par Lolo et
+    Gaëlle », sous la note (20/12/2026). Chaque morceau inconnu est omis."""
+    morceaux = []
+    d = review.get("date") or ""
+    if re.fullmatch(r"\d{4}-\d{2}-\d{2}", d):
+        a, m, j = d.split("-")
+        jour = "1er" if j == "01" else str(int(j))
+        morceaux.append(f'Critique publiée le <time datetime="{d}">{jour} {MOIS_FR[int(m) - 1]} {a}</time>')
+    if ep_num:
+        morceaux.append(f"Épisode {h(str(ep_num))}")
+    voix = [v for v in (review.get("voix") or []) if v]
+    if voix:
+        noms = voix[0] if len(voix) == 1 else ", ".join(voix[:-1]) + " et " + voix[-1]
+        morceaux.append("par " + h(noms))
+    if not morceaux:
+        return ""
+    return ('\n  <p class="mc-crit-meta" style="color:var(--c-muted2);font-size:.82rem;margin:-6px 0 14px;">'
+            + " · ".join(morceaux) + "</p>")
 
 
 def lien_oeuvre(data, content_type):
