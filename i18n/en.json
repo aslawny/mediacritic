@@ -136,6 +136,42 @@
  },
  "regles": [
   [
+   "^(.+) (?:vaut-il|vaut-elle) le coup \\?$",
+   "Is $1 worth it?"
+  ],
+  [
+   "^(.+) (?:valent-ils|valent-elles) le coup \\?$",
+   "Are $1 worth it?"
+  ],
+  [
+   "^À qui s'adressent (.+) \\?$",
+   "Who are $1 for?"
+  ],
+  [
+   "^À qui s'adresse (.+) \\?$",
+   "Who is $1 for?"
+  ],
+  [
+   "^Quelle note MediaCritic donne-t-il au (.+) \\?$",
+   "What rating does MediaCritic give Le $1?"
+  ],
+  [
+   "^Quelle note MediaCritic donne-t-il aux (.+) \\?$",
+   "What rating does MediaCritic give Les $1?"
+  ],
+  [
+   "^Quelle note MediaCritic donne-t-il à (.+) \\?$",
+   "What rating does MediaCritic give $1?"
+  ],
+  [
+   "^MediaCritic lui donne (\\d+),(\\d)/10, dans l'épisode (\\d+) de son podcast, publié le (.+)\\.$",
+   "MediaCritic gives it $1.$2/10, in episode $3 of its podcast, released on {date:4}."
+  ],
+  [
+   "^MediaCritic lui donne (.+)/10, dans l'épisode (\\d+) de son podcast, publié le (.+)\\.$",
+   "MediaCritic gives it $1/10, in episode $2 of its podcast, released on {date:3}."
+  ],
+  [
    "^(.+) et (.+) ont analysé$",
    "$1 and $2 reviewed"
   ],
@@ -589,6 +625,7 @@
   ]
  ],
  "textes": {
+  "Questions fréquentes": "Frequently asked questions",
   "Critique publiée le": "Review published on",
   "Ça monte ce mois-ci": "Rising this month",
   "Tout le classement →": "Full rankings →",

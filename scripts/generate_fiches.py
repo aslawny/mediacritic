@@ -262,6 +262,7 @@ footer a:hover{color:var(--c-orange)}
 .mc-crit-nav .btn span{font-size:.72rem;opacity:.75}
 .mc-crit-nav .mc-crit-suiv{margin-left:auto;align-items:flex-end}
 details.mc-officielle summary{cursor:pointer;font-weight:600;color:var(--c-muted);margin-bottom:8px}
+.mc-faq h4{font-size:1rem;margin:16px 0 4px}.mc-faq p{margin:0 0 8px;line-height:1.6}
 details.mc-verbatim{margin-top:22px;border-top:1px solid var(--c-border2);padding-top:14px}
 details.mc-verbatim summary{cursor:pointer;font-weight:700}
 details.mc-verbatim summary span{font-weight:400;font-size:.85em;color:var(--c-muted)}
@@ -1046,6 +1047,7 @@ def bloc_critique_fusion(slug, title):
             + (f'\n    <p class="mc-crit-hotes">{hotes}</p>' if hotes else "")
             + f'\n    <div class="mc-crit-ecoute">{ecoute_html}{liens}</div>\n    '
             + "\n    ".join(cartes)
+            + bloc_faq(slug, ep)
             + bloc_verbatim(slug)
             + (f'\n    <nav class="mc-crit-nav" aria-label="Autres critiques">{"".join(nav)}</nav>' if nav else "")
             + "\n  </section>\n" + "".join(c.get("ecoute_donnees") or []) + "\n")
@@ -1686,6 +1688,46 @@ LIEN_FICHE = re.compile(r'href="([a-z0-9-]+\.html)')
 # sort de l'annuaire, des recommandations et du sitemap. Réversible : retirer
 # le champ. Rempli par main().
 RETIREES = set()
+
+
+_FAQ = {"lu": False, "d": {}}
+
+
+def bloc_faq(slug, ep):
+    """Mini-FAQ visible apres « Ce que MediaCritic en a pense » (20/12/2026,
+    validee par l'utilisateur). Source : manifests/faq-critiques.json, reponses
+    tirees de la critique seule ; la reponse « auto » (note) est calculee ici
+    depuis mc_reviews. Pas de JSON-LD FAQPage (decision de l'utilisateur)."""
+    if not _FAQ["lu"]:
+        _FAQ["lu"] = True
+        try:
+            _FAQ["d"] = json.loads((ROOT / "manifests" / "faq-critiques.json")
+                                   .read_text(encoding="utf-8")).get("critiques") or {}
+        except (OSError, ValueError):
+            _FAQ["d"] = {}
+    e = _FAQ["d"].get(slug)
+    if not e or e.get("episode") != ep:
+        return ""
+    rev = MC_REVIEWS.get(str(ep)) or {}
+    corps = []
+    for f in e.get("faq") or []:
+        q, r = (f.get("q") or "").strip(), (f.get("r") or "").strip()
+        if r == "auto":
+            if rev.get("note") is None:
+                continue
+            note = f"{rev['note']:g}".replace(".", ",")
+            r = f"MediaCritic lui donne {note}/10, dans l'épisode {ep} de son podcast"
+            d = rev.get("date") or ""
+            if re.fullmatch(r"\d{4}-\d{2}-\d{2}", d):
+                a_, m_, j_ = d.split("-")
+                r += f", publié le {'1er' if j_ == '01' else int(j_)} {MOIS_FR[int(m_) - 1]} {a_}"
+            r += "."
+        if q and r:
+            corps.append(f"<h4>{h(q)}</h4><p>{h(r)}</p>")
+    if not corps:
+        return ""
+    return ('\n    <div class="mc-crit-bloc mc-faq" id="questions"><h3>Questions fréquentes</h3>'
+            + "".join(corps) + "</div>")
 
 
 def needs_update(json_path, html_path):

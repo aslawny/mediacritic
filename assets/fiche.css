@@ -139,6 +139,7 @@ h1{font-family:'Syne',sans-serif;font-size:clamp(1.5rem,4vw,2.2rem);font-weight:
 .mc-crit-nav .btn span{font-size:.72rem;opacity:.75}
 .mc-crit-nav .mc-crit-suiv{margin-left:auto;align-items:flex-end}
 details.mc-officielle summary{cursor:pointer;font-weight:600;color:var(--c-muted);margin-bottom:8px}
+.mc-faq h4{font-size:1rem;margin:16px 0 4px}.mc-faq p{margin:0 0 8px;line-height:1.6}
 details.mc-verbatim{margin-top:22px;border-top:1px solid var(--c-border2);padding-top:14px}
 details.mc-verbatim summary{cursor:pointer;font-weight:700}
 details.mc-verbatim summary span{font-weight:400;font-size:.85em;color:var(--c-muted)}
