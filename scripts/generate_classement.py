@@ -298,7 +298,10 @@ def main():
 .cl-somm{{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}}
 .cl-somm a{{font-size:.8rem;font-weight:600;padding:6px 14px;border-radius:99px;background:var(--c-glass);border:1px solid var(--c-border);color:var(--c-muted2)}}
 .cl-somm a:hover{{border-color:rgba(232,98,45,.4);color:var(--c-text)}}
-@media(max-width:520px){{.cl-cover{{flex:0 0 36px;height:36px}}.cl-rang{{flex:0 0 22px;font-size:.85rem}}}}
+@media(max-width:520px){{.cl-cover{{flex:0 0 36px;height:36px}}.cl-rang{{flex:0 0 22px;font-size:.85rem}}
+.cl-item{{gap:8px;padding:8px 4px}}.cl-lien{{gap:8px}}
+.cl-titre{{white-space:normal;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2;line-height:1.25;font-size:.88rem;overflow-wrap:anywhere}}
+.cl-val{{max-width:62px;font-size:.88rem}}.cl-leg{{font-size:.6rem;letter-spacing:.02em;white-space:normal}}}}
 </style>
 </head>
 <body>
