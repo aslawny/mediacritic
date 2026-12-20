@@ -219,7 +219,7 @@
   function intertitre(titre) { var p = el('p', 'rq-lbl', titre); corps.appendChild(p); }
   function accueilVue() {
     corps.textContent = '';
-    var r = recentes();
+    var r = champ.value.trim() ? [] : recentes();
     if (r.length) {
       var tete = el('div', 'rq-lbl-ligne'); tete.appendChild(el('p', 'rq-lbl', T('Recherches récentes', 'Recent searches')));
       var eff = el('button', 'rq-effacer', T('Effacer', 'Clear')); eff.type = 'button';
@@ -237,10 +237,23 @@
     // Dans une section, sans mot tapé : toute la section, par popularité,
     // 30 par 30 (20/12/2026). La vitrine de 4 titres laissait croire que la
     // section n'avait que 4 contenus.
-    if (dansSection && section) {
-      var f = FILTRES.filter(function (x) { return x[0] === filtre; })[0][2];
+    // Une puce de filtre (YouTube, Podcasts…) ou une seule lettre tapée
+    // s'appliquent aussi sans recherche (20/12/2026) : avant, il fallait deux
+    // lettres pour que la liste en tienne compte.
+    var fx = FILTRES.filter(function (x) { return x[0] === filtre; })[0];
+    var lettre = champ.value.trim().length === 1 ? MCMoteur.norm(champ.value) : '';
+    if ((dansSection && section) || filtre !== 'tous' || lettre) {
+      var f = fx[2];
+      if (lettre) {
+        var f0 = f;
+        f = function (i) {
+          var t = MCMoteur.norm(i.title).replace(/^(?:les|le|la|l|the) /, '');
+          return f0(i) && t.charAt(0) === lettre;
+        };
+      }
       resultats = toutLaSection(f);
-      intertitre(section.nom + ' · ' + resultats.length + ' ' + (resultats.length > 1 ? T('contenus', 'shows') : T('contenu', 'show')));
+      var nomL = dansSection && section ? section.nom + (filtre !== 'tous' ? ' · ' + fx[1] : '') : (filtre !== 'tous' ? fx[1] : T('Tout l\'annuaire', 'Whole directory'));
+      intertitre(nomL + (lettre ? ' · « ' + lettre.toUpperCase() + ' »' : '') + ' · ' + resultats.length + ' ' + (resultats.length > 1 ? T('contenus', 'shows') : T('contenu', 'show')));
       if (!resultats.length) { corps.appendChild(el('p', 'rq-info', T('Aucune émission avec ce filtre.', 'No show with this filter.'))); return; }
       var ul3 = el('ul', 'rq-liste'); corps.appendChild(ul3);
       montres = 0; plus(ul3); coches();
