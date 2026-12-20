@@ -1,0 +1,991 @@
+{
+ "_lisez_moi": "Mini-FAQ visible des fiches critiquées (étape 4, citabilité). Réponses : 2 phrases max, faits tirés de la critique uniquement. La 3e question (note) est calculée depuis data/mc_reviews.json à la génération. Retirer une question = supprimer son entrée.",
+ "critiques": {
+  "la-5e-de-couv": {
+   "episode": 1,
+   "faq": [
+    {
+     "q": "La 5e de Couv' vaut-il le coup ?",
+     "r": "Oui pour qui aime le genre : MediaCritic y salue une plongée exigeante, portée par une vraie qualité d'écriture. C'est une niche, assumée jusqu'au bout."
+    },
+    {
+     "q": "À qui s'adresse La 5e de Couv' ?",
+     "r": "Aux amateurs de manga et de culture japonaise, passionnés comme curieux."
+    },
+    {
+     "q": "Quelle note MediaCritic donne-t-il à La 5e de Couv' ?",
+     "r": "auto"
+    }
+   ]
+  },
+  "lesprit-critique": {
+   "episode": 2,
+   "faq": [
+    {
+     "q": "L'Esprit Critique vaut-il le coup ?",
+     "r": "Oui : MediaCritic le juge méthodique et nécessaire, avec une vulgarisation qui ne sacrifie pas la rigueur."
+    },
+    {
+     "q": "À qui s'adresse L'Esprit Critique ?",
+     "r": "À ceux qui veulent mieux comprendre leurs propres mécanismes de pensée : biais cognitifs, théories du complot, idées reçues."
+    },
+    {
+     "q": "Quelle note MediaCritic donne-t-il à L'Esprit Critique ?",
+     "r": "auto"
+    }
+   ]
+  },
+  "hardisk-stories": {
+   "episode": 3,
+   "faq": [
+    {
+     "q": "Hardisk Stories vaut-il le coup ?",
+     "r": "Oui, à la carte : des histoires vraies documentées et sourcées, racontées comme des films, qui accrochent dès la première minute. Les titres jouent parfois trop la carte du sensationnel."
+    },
+    {
+     "q": "À qui s'adresse Hardisk Stories ?",
+     "r": "Aux curieux des histoires vraies du monde tech, à écouter quand le sujet intrigue plutôt qu'en enchaînant les épisodes."
+    },
+    {
+     "q": "Quelle note MediaCritic donne-t-il à Hardisk Stories ?",
+     "r": "auto"
+    }
+   ]
+  },
+  "le-podcast-du-weekend": {
+   "episode": 4,
+   "faq": [
+    {
+     "q": "Le Podcast du Weekend vaut-il le coup ?",
+     "r": "Oui : en trois minutes chaque samedi, Martin Broyer donne envie d'explorer un podcast qu'on n'aurait jamais écouté seul. Un petit bonbon sucré qui ne donne pas le diabète."
+    },
+    {
+     "q": "À qui s'adresse Le Podcast du Weekend ?",
+     "r": "À ceux qui cherchent de nouveaux podcasts à découvrir, le samedi matin au petit-déjeuner."
+    },
+    {
+     "q": "Quelle note MediaCritic donne-t-il au Podcast du Weekend ?",
+     "r": "auto"
+    }
+   ]
+  },
+  "la-story-des-echos": {
+   "episode": 5,
+   "faq": [
+    {
+     "q": "La Story des Échos vaut-il le coup ?",
+     "r": "Oui : MediaCritic le trouve pro, intelligent et agréable à écouter, avec une analyse solide sans buzz inutile."
+    },
+    {
+     "q": "À qui s'adresse La Story des Échos ?",
+     "r": "À ceux qui veulent comprendre l'actualité économique, des startups à l'immobilier, sans jargon et sans se perdre dans le flot d'infos."
+    },
+    {
+     "q": "Quelle note MediaCritic donne-t-il à La Story des Échos ?",
+     "r": "auto"
+    }
+   ]
+  },
+  "blockbusters": {
+   "episode": 6,
+   "faq": [
+    {
+     "q": "Blockbusters vaut-il le coup ?",
+     "r": "Oui, même arrêtée : c'est une pépite de la pop culture française, dont les archives restent une mine intemporelle. Elle est parfois frustrante, car trop épisodique."
+    },
+    {
+     "q": "À qui s'adresse Blockbusters ?",
+     "r": "Aux curieux de culture populaire sous toutes ses formes, des films et séries à Victor Hugo : commencez par les thématiques qui vous parlent."
+    },
+    {
+     "q": "Quelle note MediaCritic donne-t-il à Blockbusters ?",
+     "r": "auto"
+    }
+   ]
+  },
+  "le-rendez-vous-tech": {
+   "episode": 7,
+   "faq": [
+    {
+     "q": "Le Rendez-vous Tech vaut-il le coup ?",
+     "r": "Oui : pour MediaCritic, c'est l'un des meilleurs podcasts tech en français, informatif, accessible, sérieux mais jamais ennuyeux."
+    },
+    {
+     "q": "À qui s'adresse Le Rendez-vous Tech ?",
+     "r": "À ceux qui veulent rester à jour sur l'innovation, l'IA ou l'éthique du numérique sans se noyer dans le bruit ambiant."
+    },
+    {
+     "q": "Quelle note MediaCritic donne-t-il au Rendez-vous Tech ?",
+     "r": "auto"
+    }
+   ]
+  },
+  "braincast": {
+   "episode": 8,
+   "faq": [
+    {
+     "q": "Braincast vaut-il le coup ?",
+     "r": "Oui : MediaCritic le juge prometteur et nécessaire, avec une production soignée et un rythme bimensuel qui laisse le temps d'approfondir."
+    },
+    {
+     "q": "À qui s'adresse Braincast ?",
+     "r": "À ceux qui veulent comprendre leur cerveau : performances, apprentissage, émotions, communication."
+    },
+    {
+     "q": "Quelle note MediaCritic donne-t-il à Braincast ?",
+     "r": "auto"
+    }
+   ]
+  },
+  "fin-du-game": {
+   "episode": 9,
+   "faq": [
+    {
+     "q": "Fin du Game vaut-il le coup ?",
+     "r": "Oui : c'est une référence qui creuse le sens, l'histoire et l'impact culturel des jeux vidéo. « C'est le podcast qui m'a fait aimer les podcasts », dit Alex."
+    },
+    {
+     "q": "À qui s'adresse Fin du Game ?",
+     "r": "Pas qu'aux joueurs acharnés : à tous ceux qui veulent réfléchir à ce qu'ils jouent, sans snobisme, et qui acceptent le format long."
+    },
+    {
+     "q": "Quelle note MediaCritic donne-t-il à Fin du Game ?",
+     "r": "auto"
+    }
+   ]
+  },
+  "floodcast": {
+   "episode": 10,
+   "faq": [
+    {
+     "q": "Floodcast vaut-il le coup ?",
+     "r": "Oui : même arrêtée après 250 épisodes et 10 saisons, l'archive reste un trésor de feel-good, d'un humour sincère et bienveillant."
+    },
+    {
+     "q": "À qui s'adresse Floodcast ?",
+     "r": "À ceux qui cherchent des fous rires sans prétention : commencez par les épisodes avec Pierre Niney ou Pio Marmai."
+    },
+    {
+     "q": "Quelle note MediaCritic donne-t-il à Floodcast ?",
+     "r": "auto"
+    }
+   ]
+  },
+  "emotions": {
+   "episode": 11,
+   "faq": [
+    {
+     "q": "Émotions vaut-il le coup ?",
+     "r": "Oui : immersif et bien écrit, il provoque une véritable introspection en quelques dizaines de minutes. Mieux vaut l'écouter par petites doses, l'enchaîner peut épuiser émotionnellement."
+    },
+    {
+     "q": "À qui s'adresse Émotions ?",
+     "r": "À ceux qui veulent explorer leurs émotions, de la jalousie à la peur, à travers des récits intimes."
+    },
+    {
+     "q": "Quelle note MediaCritic donne-t-il à Émotions ?",
+     "r": "auto"
+    }
+   ]
+  },
+  "safepace": {
+   "episode": 12,
+   "faq": [
+    {
+     "q": "SafePace vaut-il le coup ?",
+     "r": "Oui : excellent et bien produit, mais avec un côté « entre soi » qui peut dérouter les non-initiés."
+    },
+    {
+     "q": "À qui s'adresse SafePace ?",
+     "r": "Aux passionnés de running, d'ultra-trail et de triathlon, prêts à franchir la marche du vocabulaire technique."
+    },
+    {
+     "q": "Quelle note MediaCritic donne-t-il à SafePace ?",
+     "r": "auto"
+    }
+   ]
+  },
+  "entrez-dans-lhistoire": {
+   "episode": 13,
+   "faq": [
+    {
+     "q": "Entrez dans l'Histoire vaut-il le coup ?",
+     "r": "Oui : l'Histoire racontée comme une fiction, accessible sans être édulcorée, captivante de bout en bout."
+    },
+    {
+     "q": "À qui s'adresse Entrez dans l'Histoire ?",
+     "r": "À tout public, en particulier à ceux qui veulent apprendre l'histoire autrement, en se laissant emporter par un récit bien écrit."
+    },
+    {
+     "q": "Quelle note MediaCritic donne-t-il à Entrez dans l'Histoire ?",
+     "r": "auto"
+    }
+   ]
+  },
+  "seldell": {
+   "episode": 14,
+   "faq": [
+    {
+     "q": "Seldell vaut-il le coup ?",
+     "r": "Oui : c'est la référence du jeu indépendant francophone, une veille complète et passionnée que personne d'autre ne fait."
+    },
+    {
+     "q": "À qui s'adresse Seldell ?",
+     "r": "À ceux qui aiment les expériences nouvelles et veulent découvrir des pépites indépendantes chaque semaine."
+    },
+    {
+     "q": "Quelle note MediaCritic donne-t-il à Seldell ?",
+     "r": "auto"
+    }
+   ]
+  },
+  "passion-renovation": {
+   "episode": 15,
+   "faq": [
+    {
+     "q": "Passion Rénovation vaut-il le coup ?",
+     "r": "Oui : la rénovation d'une maison racontée avec sincérité et méthode, un contenu positif, concret et motivant."
+    },
+    {
+     "q": "À qui s'adresse Passion Rénovation ?",
+     "r": "Aux amateurs de travaux et de rénovation : commencez par le premier épisode pour vivre l'aventure depuis le début."
+    },
+    {
+     "q": "Quelle note MediaCritic donne-t-il à Passion Rénovation ?",
+     "r": "auto"
+    }
+   ]
+  },
+  "chef-otaku": {
+   "episode": 16,
+   "faq": [
+    {
+     "q": "Chef Otaku vaut-il le coup ?",
+     "r": "Oui, pour son rôle fondateur dans la vulgarisation du manga en France. La chaîne raconte aussi la difficulté à rester libre quand un projet devient une entreprise."
+    },
+    {
+     "q": "À qui s'adresse Chef Otaku ?",
+     "r": "Aux amateurs de manga et de culture pop japonaise."
+    },
+    {
+     "q": "Quelle note MediaCritic donne-t-il à Chef Otaku ?",
+     "r": "auto"
+    }
+   ]
+  },
+  "lheure-du-crime": {
+   "episode": 17,
+   "faq": [
+    {
+     "q": "L'Heure du Crime vaut-il le coup ?",
+     "r": "Oui : du true crime rigoureux et respectueux, sans sensationnalisme. Le ton peut sembler monotone et le rythme lent, c'est un choix assumé."
+    },
+    {
+     "q": "À qui s'adresse L'Heure du Crime ?",
+     "r": "À ceux qui veulent un true crime qui fait réfléchir plus qu'il ne fait frissonner : commencez par un cold case ou une affaire ancienne."
+    },
+    {
+     "q": "Quelle note MediaCritic donne-t-il à L'Heure du Crime ?",
+     "r": "auto"
+    }
+   ]
+  },
+  "on-va-deguster": {
+   "episode": 18,
+   "faq": [
+    {
+     "q": "On va déguster vaut-il le coup ?",
+     "r": "Oui : un podcast extrêmement généreux, qui replace la cuisine dans son contexte historique, géographique et social. Dense, parfois étouffe-chrétien, mais jamais superficiel."
+    },
+    {
+     "q": "À qui s'adresse On va déguster ?",
+     "r": "À ceux qui voient la cuisine comme un fait culturel majeur, pas seulement une affaire de « bon » ou « pas bon »."
+    },
+    {
+     "q": "Quelle note MediaCritic donne-t-il à On va déguster ?",
+     "r": "auto"
+    }
+   ]
+  },
+  "silicon-carne": {
+   "episode": 19,
+   "faq": [
+    {
+     "q": "Silicon Carne vaut-il le coup ?",
+     "r": "Oui, si l'on accepte un regard critique : il est intellectuellement salutaire, mais clairement pas feel-good."
+    },
+    {
+     "q": "À qui s'adresse Silicon Carne ?",
+     "r": "À ceux qui veulent comprendre la tech autrement que par les communiqués de presse et les decks d'investisseurs."
+    },
+    {
+     "q": "Quelle note MediaCritic donne-t-il à Silicon Carne ?",
+     "r": "auto"
+    }
+   ]
+  },
+  "extraterrien": {
+   "episode": 20,
+   "faq": [
+    {
+     "q": "Extraterrien vaut-il le coup ?",
+     "r": "Oui : exigeant, sincère, très incarné. On en ressort rarement euphorique, mais toujours plus conscient."
+    },
+    {
+     "q": "À qui s'adresse Extraterrien ?",
+     "r": "À ceux qui s'intéressent à l'état d'esprit et au coût psychologique de l'effort, sans statistiques ni analyse tactique."
+    },
+    {
+     "q": "Quelle note MediaCritic donne-t-il à Extraterrien ?",
+     "r": "auto"
+    }
+   ]
+  },
+  "lafter-foot": {
+   "episode": 21,
+   "faq": [
+    {
+     "q": "L'After Foot vaut-il le coup ?",
+     "r": "Oui pour son héritage, immense et indéniable : c'est le pionnier du débat sportif français. Mais le clash devenu réflexe a fini par fatiguer."
+    },
+    {
+     "q": "À qui s'adresse L'After Foot ?",
+     "r": "Aux amateurs de football qui aiment le débat animé ; ceux qui cherchent plus de nuance et moins de tension risquent de décrocher."
+    },
+    {
+     "q": "Quelle note MediaCritic donne-t-il à L'After Foot ?",
+     "r": "auto"
+    }
+   ]
+  },
+  "notabene": {
+   "episode": 22,
+   "faq": [
+    {
+     "q": "NotaBene vaut-il le coup ?",
+     "r": "Oui : un monument de la vulgarisation historique, sérieux sans être austère, qui corrige ses erreurs."
+    },
+    {
+     "q": "À qui s'adresse NotaBene ?",
+     "r": "À tous, surtout à ceux qui pensent ne pas aimer l'Histoire ; les formats longs en podcast ou sur Twitch permettent d'aller plus loin."
+    },
+    {
+     "q": "Quelle note MediaCritic donne-t-il à NotaBene ?",
+     "r": "auto"
+    }
+   ]
+  },
+  "re-take": {
+   "episode": 23,
+   "faq": [
+    {
+     "q": "Re-Take vaut-il le coup ?",
+     "r": "Oui : un OVNI à la croisée de l'animation, du doublage et de la parodie, exécuté avec talent. L'effet de surprise peut s'émousser à la longue."
+    },
+    {
+     "q": "À qui s'adresse Re-Take ?",
+     "r": "Aux amateurs d'animes et d'humour connaisseur."
+    },
+    {
+     "q": "Quelle note MediaCritic donne-t-il à Re-Take ?",
+     "r": "auto"
+    }
+   ]
+  },
+  "cest-plus-complique-que-ca": {
+   "episode": 24,
+   "faq": [
+    {
+     "q": "C'est plus compliqué que ça vaut-il le coup ?",
+     "r": "Oui : il combine rigueur historique et ton léger, ce qui est rare. Enchaîner plusieurs épisodes peut sembler répétitif."
+    },
+    {
+     "q": "À qui s'adresse C'est plus compliqué que ça ?",
+     "r": "À ceux qui veulent des arguments solides pour comprendre pourquoi les légendes populaires ne résistent pas à l'Histoire."
+    },
+    {
+     "q": "Quelle note MediaCritic donne-t-il à C'est plus compliqué que ça ?",
+     "r": "auto"
+    }
+   ]
+  },
+  "le-joueur-du-grenier": {
+   "episode": 25,
+   "faq": [
+    {
+     "q": "Le Joueur du Grenier vaut-il le coup ?",
+     "r": "Oui : la chaîne est restée fidèle à son concept depuis 15 ans et a professionnalisé sa production sans perdre son authenticité."
+    },
+    {
+     "q": "À qui s'adresse Le Joueur du Grenier ?",
+     "r": "À ceux qui ont grandi avec les jeux rétro et les années 90 ; sans cette culture, on passe à côté de nombreuses références."
+    },
+    {
+     "q": "Quelle note MediaCritic donne-t-il au Joueur du Grenier ?",
+     "r": "auto"
+    }
+   ]
+  },
+  "quelle-histoire": {
+   "episode": 26,
+   "faq": [
+    {
+     "q": "Quelle Histoire vaut-il le coup ?",
+     "r": "Oui : l'Histoire pour enfants si bien racontée qu'on jalouse les enfants, simplifiée sans être édulcorée."
+    },
+    {
+     "q": "À qui s'adresse Quelle Histoire ?",
+     "r": "Aux enfants, seuls ou en famille, par exemple en voiture ; les adultes y apprennent aussi des choses."
+    },
+    {
+     "q": "Quelle note MediaCritic donne-t-il à Quelle Histoire ?",
+     "r": "auto"
+    }
+   ]
+  },
+  "ifttd-if-this-then-dev": {
+   "episode": 27,
+   "faq": [
+    {
+     "q": "IFTTD – If This Then Dev vaut-il le coup ?",
+     "r": "Oui : c'est le podcast préféré d'Alex quand il s'agit de développement. Le format d'une heure à une heure et demie n'est pas pour tout le monde."
+    },
+    {
+     "q": "À qui s'adresse IFTTD – If This Then Dev ?",
+     "r": "Aux développeurs qui veulent réfléchir à leur métier, leur carrière et leur équilibre, et qui acceptent de ralentir."
+    },
+    {
+     "q": "Quelle note MediaCritic donne-t-il à IFTTD – If This Then Dev ?",
+     "r": "auto"
+    }
+   ]
+  },
+  "2-heures-de-perdues": {
+   "episode": 28,
+   "faq": [
+    {
+     "q": "2 Heures de Perdues vaut-il le coup ?",
+     "r": "Oui : l'aventure s'est arrêtée en 2024, mais l'archive reste culte. Le podcast donne la sensation de faire partie de la bande."
+    },
+    {
+     "q": "À qui s'adresse 2 Heures de Perdues ?",
+     "r": "Aux amateurs de cinéma et d'humour potache entre potes ; Lolo a un faible pour les saisons 3 et 4."
+    },
+    {
+     "q": "Quelle note MediaCritic donne-t-il à 2 Heures de Perdues ?",
+     "r": "auto"
+    }
+   ]
+  },
+  "les-podcasts-de-lequipe": {
+   "episode": 29,
+   "faq": [
+    {
+     "q": "Les podcasts de L'Équipe valent-ils le coup ?",
+     "r": "Pas tous : sur 50 formats, la qualité est très inégale. Mais Step Back, Big 5 et L'Avenir leur appartient sont franchement excellents : ils analysent l'actu au lieu de la répéter."
+    },
+    {
+     "q": "À qui s'adresse Les podcasts de L'Équipe ?",
+     "r": "Aux amateurs de sport qui veulent de l'analyse plutôt qu'un résumé de match : la NBA avec Step Back, les grandes ligues européennes avec Big 5, les jeunes talents avec L'Avenir leur appartient."
+    },
+    {
+     "q": "Quelle note MediaCritic donne-t-il aux podcasts de L'Équipe ?",
+     "r": "auto"
+    }
+   ]
+  },
+  "le-grand-recit": {
+   "episode": 30,
+   "faq": [
+    {
+     "q": "Le Grand Récit vaut-il le coup ?",
+     "r": "Oui : André Dussollier transforme le récit radiophonique en confidence, puis un spécialiste donne les clés de lecture. Magistral."
+    },
+    {
+     "q": "À qui s'adresse Le Grand Récit ?",
+     "r": "À ceux qui aiment les grands destins racontés avec émotion, puis analysés, de Jean Gabin à Madonna."
+    },
+    {
+     "q": "Quelle note MediaCritic donne-t-il au Grand Récit ?",
+     "r": "auto"
+    }
+   ]
+  },
+  "bouletcorp": {
+   "episode": 31,
+   "faq": [
+    {
+     "q": "BouletCorp vaut-il le coup ?",
+     "r": "Oui : un journal de création en direct, drôle et lucide, où Boulet dessine sans croquis préliminaire."
+    },
+    {
+     "q": "À qui s'adresse BouletCorp ?",
+     "r": "Aux amateurs de dessin et de création, et à ceux qui cherchent un Twitch calme, sans surexcitation."
+    },
+    {
+     "q": "Quelle note MediaCritic donne-t-il à BouletCorp ?",
+     "r": "auto"
+    }
+   ]
+  },
+  "les-veilleurs-au-rempart": {
+   "episode": 32,
+   "faq": [
+    {
+     "q": "Les Veilleurs au Rempart valent-ils le coup ?",
+     "r": "Oui pour les lecteurs de George R.R. Martin : une passion structurée, argumentée, presque universitaire. La production reste amateur, avec un rythme parfois irrégulier."
+    },
+    {
+     "q": "À qui s'adresse Les Veilleurs au Rempart ?",
+     "r": "Aux lecteurs fidèles de la saga ; sans avoir lu les romans, l'intérêt n'est pas garanti."
+    },
+    {
+     "q": "Quelle note MediaCritic donne-t-il aux Veilleurs au Rempart ?",
+     "r": "auto"
+    }
+   ]
+  },
+  "kombo": {
+   "episode": 33,
+   "faq": [
+    {
+     "q": "Kombo vaut-il le coup ?",
+     "r": "Oui : une chaîne d'analyse qui pousse à réfléchir, même quand on n'est pas d'accord avec elle. Mais son ton affirmatif peut fermer la discussion, et elle est silencieuse depuis fin 2023."
+    },
+    {
+     "q": "À qui s'adresse Kombo ?",
+     "r": "À un public mature qui s'intéresse au jeu vidéo comme industrie : modèle économique, marketing, influence."
+    },
+    {
+     "q": "Quelle note MediaCritic donne-t-il à Kombo ?",
+     "r": "auto"
+    }
+   ]
+  },
+  "laurent-baffie": {
+   "episode": 34,
+   "faq": [
+    {
+     "q": "Coloscopie vaut-il le coup ?",
+     "r": "Oui : Laurent Baffie s'y révèle grand interviewer, avec de l'humour sans en abuser et de vrais morceaux d'émotion."
+    },
+    {
+     "q": "À qui s'adresse Coloscopie ?",
+     "r": "À ceux qui aiment les interviews longues et sincères avec une pointe d'ironie ; moins à ceux qui préfèrent le stand-up ou le format court."
+    },
+    {
+     "q": "Quelle note MediaCritic donne-t-il à Coloscopie ?",
+     "r": "auto"
+    }
+   ]
+  },
+  "les-nuits-du-cazarre-enchaine": {
+   "episode": 35,
+   "faq": [
+    {
+     "q": "Les Nuits du Cazarre enchaîné valent-elles le coup ?",
+     "r": "Oui : du comique en temps réel, imprévisible et baroque. Pour Alex, Julien Cazarre est le comique ultime, toutes catégories confondues."
+    },
+    {
+     "q": "À qui s'adresse Les Nuits du Cazarre enchaîné ?",
+     "r": "Aux amateurs de football et d'humour décalé, et à ceux qui voudraient redécouvrir le foot en riant."
+    },
+    {
+     "q": "Quelle note MediaCritic donne-t-il aux Nuits du Cazarre enchaîné ?",
+     "r": "auto"
+    }
+   ]
+  },
+  "trashtalk": {
+   "episode": 36,
+   "faq": [
+    {
+     "q": "TrashTalk vaut-il le coup ?",
+     "r": "Oui : la référence NBA francophone, constante, passionnée, avec une ligne éditoriale assumée. Certains le trouvent trop « débat passion », pas assez analytique."
+    },
+    {
+     "q": "À qui s'adresse TrashTalk ?",
+     "r": "Aux passionnés de NBA de longue date comme à ceux qui découvrent le basket, en français."
+    },
+    {
+     "q": "Quelle note MediaCritic donne-t-il à TrashTalk ?",
+     "r": "auto"
+    }
+   ]
+  },
+  "l-entretien-geopolitique": {
+   "episode": 37,
+   "faq": [
+    {
+     "q": "L'Entretien géopolitique vaut-il le coup ?",
+     "r": "Oui : des questions posées par quelqu'un qui connaît son sujet, à des experts qui maîtrisent le leur, en une vingtaine de minutes."
+    },
+    {
+     "q": "À qui s'adresse L'Entretien géopolitique ?",
+     "r": "À ceux qui aiment les interviews bien menées et les analyses solides ; ceux qui cherchent de l'humour ou du storytelling passeront leur chemin."
+    },
+    {
+     "q": "Quelle note MediaCritic donne-t-il à L'Entretien géopolitique ?",
+     "r": "auto"
+    }
+   ]
+  },
+  "tech-45": {
+   "episode": 38,
+   "faq": [
+    {
+     "q": "Tech 45' vaut-il le coup ?",
+     "r": "Oui : un format stable qui met le fond en valeur et respecte l'intelligence et le temps de l'auditeur."
+    },
+    {
+     "q": "À qui s'adresse Tech 45' ?",
+     "r": "À ceux qui veulent comprendre comment fonctionne vraiment la tech française, à travers ceux qui la dirigent."
+    },
+    {
+     "q": "Quelle note MediaCritic donne-t-il à Tech 45' ?",
+     "r": "auto"
+    }
+   ]
+  },
+  "naufrages-une-histoire-vraie": {
+   "episode": 39,
+   "faq": [
+    {
+     "q": "Naufragés — une histoire vraie vaut-il le coup ?",
+     "r": "Oui : l'immersion sonore à son sommet, on n'écoute pas ces survies, on les vit. Le format de 45 minutes demande de s'installer."
+    },
+    {
+     "q": "À qui s'adresse Naufragés — une histoire vraie ?",
+     "r": "Aux amateurs de récits vrais et immersifs : montagne, mer, jungle, désert, et même l'espace."
+    },
+    {
+     "q": "Quelle note MediaCritic donne-t-il à Naufragés — une histoire vraie ?",
+     "r": "auto"
+    }
+   ]
+  },
+  "the-first-take": {
+   "episode": 40,
+   "faq": [
+    {
+     "q": "THE FIRST TAKE vaut-il le coup ?",
+     "r": "Oui : la prise unique produit souvent la meilleure version de la chanson. Cette authenticité est en partie mise en scène, les performances gardant un traitement audio classique."
+    },
+    {
+     "q": "À qui s'adresse THE FIRST TAKE ?",
+     "r": "À ceux qui cherchent la musique sans artifice, de la J-pop aux stars internationales."
+    },
+    {
+     "q": "Quelle note MediaCritic donne-t-il à THE FIRST TAKE ?",
+     "r": "auto"
+    }
+   ]
+  },
+  "face-a-l-histoire": {
+   "episode": 41,
+   "faq": [
+    {
+     "q": "Face à l'histoire vaut-il le coup ?",
+     "r": "Oui : l'enquête journalistique appliquée à l'Histoire, dont on ressort en ayant compris plutôt que récité. C'est un podcast qui se mérite."
+    },
+    {
+     "q": "À qui s'adresse Face à l'histoire ?",
+     "r": "À ceux qui ont un minimum de curiosité pour le sujet de la série ; il donne même envie d'Histoire à des gens qui ne l'aimaient pas."
+    },
+    {
+     "q": "Quelle note MediaCritic donne-t-il à Face à l'histoire ?",
+     "r": "auto"
+    }
+   ]
+  },
+  "underscore": {
+   "episode": 42,
+   "faq": [
+    {
+     "q": "Underscore_ vaut-il le coup ?",
+     "r": "Oui : de la vulgarisation tech avec de la matière, qui touche large sans trahir son âme de geek. La durée change selon la plateforme, et ce n'est pas tout à fait la même émission."
+    },
+    {
+     "q": "À qui s'adresse Underscore_ ?",
+     "r": "Aux curieux de technologie, même sans bagage : Micode pose à voix haute les questions simples."
+    },
+    {
+     "q": "Quelle note MediaCritic donne-t-il à Underscore_ ?",
+     "r": "auto"
+    }
+   ]
+  },
+  "un-bon-moment-avec-kyan-khojandi-et-navo": {
+   "episode": 44,
+   "faq": [
+    {
+     "q": "Un Bon Moment vaut-il le coup ?",
+     "r": "Oui quand l'alchimie prend : deux auteurs qui savent écrire et ciselent des entretiens en mode naturel. Quand ça ne prend pas, il ne reste rien."
+    },
+    {
+     "q": "À qui s'adresse Un Bon Moment ?",
+     "r": "À ceux qui connaissent l'univers des humoristes : commencez par un invité que vous aimez déjà."
+    },
+    {
+     "q": "Quelle note MediaCritic donne-t-il à Un Bon Moment ?",
+     "r": "auto"
+    }
+   ]
+  },
+  "silence-on-joue": {
+   "episode": 45,
+   "faq": [
+    {
+     "q": "Silence on joue ! vaut-il le coup ?",
+     "r": "Oui : dix-neuf ans sans se renier, et une bande qui a préféré avoir un goût plutôt qu'un maximum d'auditeurs."
+    },
+    {
+     "q": "À qui s'adresse Silence on joue ! ?",
+     "r": "Aux joueurs qui veulent une critique qui regarde aussi qui fabrique les jeux et dans quelles conditions ; commencez par l'épisode d'un jeu que vous avez fini."
+    },
+    {
+     "q": "Quelle note MediaCritic donne-t-il à Silence on joue ! ?",
+     "r": "auto"
+    }
+   ]
+  },
+  "crossover-tous-les-mondes-de-la-bd-americaine": {
+   "episode": 46,
+   "faq": [
+    {
+     "q": "Crossover vaut-il le coup ?",
+     "r": "Oui : un podcast de marque qui ne triche pas, porté par des passionnés. Mais un épisode par mois, et un périmètre surtout DC et Urban Comics."
+    },
+    {
+     "q": "À qui s'adresse Crossover ?",
+     "r": "Aux lecteurs de comics DC ; l'épisode sur le doublage VF est accessible même sans avoir jamais ouvert un comic."
+    },
+    {
+     "q": "Quelle note MediaCritic donne-t-il à Crossover ?",
+     "r": "auto"
+    }
+   ]
+  },
+  "les-grosses-tetes": {
+   "episode": 47,
+   "faq": [
+    {
+     "q": "Les Grosses Têtes valent-elles le coup ?",
+     "r": "Oui : quarante-neuf ans et le podcast n°1 de France, ce n'est pas une survivance mais une performance. L'humour est parfois lourd."
+    },
+    {
+     "q": "À qui s'adresse Les Grosses Têtes ?",
+     "r": "À ceux qui cherchent un pur divertissement : choisissez une émission normale, avec un invité qui vous plaît."
+    },
+    {
+     "q": "Quelle note MediaCritic donne-t-il aux Grosses Têtes ?",
+     "r": "auto"
+    }
+   ]
+  },
+  "le-crayon": {
+   "episode": 48,
+   "faq": [
+    {
+     "q": "Le Crayon vaut-il le coup ?",
+     "r": "Oui : donner envie aux jeunes de s'écouter être en désaccord, c'est presque un service public. Le groupe réunit aussi des agences, ce qui pose une question d'étanchéité."
+    },
+    {
+     "q": "À qui s'adresse Le Crayon ?",
+     "r": "Aux 18-35 ans, et à tous ceux qui veulent entendre des débats où chacun termine sa phrase."
+    },
+    {
+     "q": "Quelle note MediaCritic donne-t-il au Crayon ?",
+     "r": "auto"
+    }
+   ]
+  },
+  "affaires-sensibles": {
+   "episode": 49,
+   "faq": [
+    {
+     "q": "Affaires sensibles vaut-il le coup ?",
+     "r": "Oui : une encyclopédie sonore qui raconte une affaire puis la remet en perspective. Le catalogue de près de 3 000 épisodes est un gouffre."
+    },
+    {
+     "q": "À qui s'adresse Affaires sensibles ?",
+     "r": "À ceux qui veulent repartir avec de l'Histoire plutôt qu'un fait divers : choisissez une affaire que vous croyez connaître."
+    },
+    {
+     "q": "Quelle note MediaCritic donne-t-il à Affaires sensibles ?",
+     "r": "auto"
+    }
+   ]
+  },
+  "a-la-french": {
+   "episode": 50,
+   "faq": [
+    {
+     "q": "À la French vaut-il le coup ?",
+     "r": "Oui : trois ingénieurs qui n'ont rien à prouver parlent librement, et le podcast est devenu numéro un de la tech francophone en quatre mois. Alex a déclaré connaître personnellement Jean-Baptiste Kempf."
+    },
+    {
+     "q": "À qui s'adresse À la French ?",
+     "r": "À ceux qui ont un bagage technique ; sans lui, certains épisodes laissent sur le quai."
+    },
+    {
+     "q": "Quelle note MediaCritic donne-t-il à À la French ?",
+     "r": "auto"
+    }
+   ]
+  },
+  "transfert": {
+   "episode": 51,
+   "faq": [
+    {
+     "q": "Transfert vaut-il le coup ?",
+     "r": "Oui : des histoires vraies à la première personne, montées avec un soin rare. Rien n'y est vérifié, et la musique dit parfois quand être triste."
+    },
+    {
+     "q": "À qui s'adresse Transfert ?",
+     "r": "À ceux qui prennent le temps d'écouter au casque sans rien faire d'autre ; chaque épisode se suffit à lui-même."
+    },
+    {
+     "q": "Quelle note MediaCritic donne-t-il à Transfert ?",
+     "r": "auto"
+    }
+   ]
+  },
+  "jeanbapisteshow": {
+   "episode": 52,
+   "faq": [
+    {
+     "q": "JeanBaptisteShow vaut-il le coup ?",
+     "r": "Oui : douze ans d'écriture soignée, de vannes posées et de montage sans remplissage. Seule réserve : on aimerait qu'il publie plus souvent."
+    },
+    {
+     "q": "À qui s'adresse JeanBaptisteShow ?",
+     "r": "Aux amateurs de jeu vidéo : commencez par une vidéo sur un jeu auquel vous avez déjà joué."
+    },
+    {
+     "q": "Quelle note MediaCritic donne-t-il à JeanBaptisteShow ?",
+     "r": "auto"
+    }
+   ]
+  },
+  "generation-do-it-yourself": {
+   "episode": 53,
+   "faq": [
+    {
+     "q": "Génération Do It Yourself vaut-il le coup ?",
+     "r": "Oui : pour Lolo, Matthieu Stefani est le GOAT du podcast, avec deux heures pour faire tomber les masques. Impossible de tout suivre, il faut piocher."
+    },
+    {
+     "q": "À qui s'adresse Génération Do It Yourself ?",
+     "r": "À ceux qui s'intéressent aux parcours d'entrepreneurs, d'artistes et de sportifs : choisissez quelqu'un que vous admirez et accordez-vous les deux heures."
+    },
+    {
+     "q": "Quelle note MediaCritic donne-t-il à Génération Do It Yourself ?",
+     "r": "auto"
+    }
+   ]
+  },
+  "la-martingale": {
+   "episode": 54,
+   "faq": [
+    {
+     "q": "La Martingale vaut-il le coup ?",
+     "r": "Oui : il apprend à réfléchir à son argent et à poser les bonnes questions, à commencer par les frais. Ce n'est pas un média de consommateurs : il est financé par des acteurs de l'investissement."
+    },
+    {
+     "q": "À qui s'adresse La Martingale ?",
+     "r": "Plutôt à un public averti : commencez par un sujet qui vous parle déjà, comme l'immobilier ou le bitcoin."
+    },
+    {
+     "q": "Quelle note MediaCritic donne-t-il à La Martingale ?",
+     "r": "auto"
+    }
+   ]
+  },
+  "crimes-oublies": {
+   "episode": 55,
+   "faq": [
+    {
+     "q": "Crimes Oubliés vaut-il le coup ?",
+     "r": "Oui : sérieux, précis et documenté, il transforme le fait divers en leçon d'histoire. Certains titres jouent un peu trop l'accroche."
+    },
+    {
+     "q": "À qui s'adresse Crimes Oubliés ?",
+     "r": "Aux amateurs de true crime et d'histoire : prenez une affaire en trois parties, depuis le début."
+    },
+    {
+     "q": "Quelle note MediaCritic donne-t-il à Crimes Oubliés ?",
+     "r": "auto"
+    }
+   ]
+  },
+  "senscritique": {
+   "episode": 56,
+   "faq": [
+    {
+     "q": "SensCritique vaut-il le coup ?",
+     "r": "Oui : une communauté construite autour du goût sans devenir un marché, depuis quinze ans. Le site se mérite : interface dense, fonctions qu'on découvre au bout de semaines."
+    },
+    {
+     "q": "À qui s'adresse SensCritique ?",
+     "r": "Aux amateurs de films, séries, livres, musique et jeux vidéo : cherchez un membre dont les notes ressemblent aux vôtres, et suivez-le."
+    },
+    {
+     "q": "Quelle note MediaCritic donne-t-il à SensCritique ?",
+     "r": "auto"
+    }
+   ]
+  },
+  "liste-de-lecture": {
+   "episode": 57,
+   "faq": [
+    {
+     "q": "Liste de lecture vaut-il le coup ?",
+     "r": "Oui : un podcast de transmission, subtil, jamais pédant, qui donne envie de lire. Tout repose sur une seule personne et ses goûts."
+    },
+    {
+     "q": "À qui s'adresse Liste de lecture ?",
+     "r": "Aux lecteurs : commencez par un livre que vous avez déjà lu, puis par un livre qui vous fait peur."
+    },
+    {
+     "q": "Quelle note MediaCritic donne-t-il à Liste de lecture ?",
+     "r": "auto"
+    }
+   ]
+  },
+  "a-la-table-des-illustres": {
+   "episode": 58,
+   "faq": [
+    {
+     "q": "À la table des illustres vaut-il le coup ?",
+     "r": "Oui : un petit podcast indépendant qui travaille comme un grand studio, il instruit et donne faim. Dix minutes, c'est parfois court."
+    },
+    {
+     "q": "À qui s'adresse À la table des illustres ?",
+     "r": "Aux curieux d'histoire et de gastronomie : commencez par Louis de Funès, Joséphine Baker ou Bourvil."
+    },
+    {
+     "q": "Quelle note MediaCritic donne-t-il à À la table des illustres ?",
+     "r": "auto"
+    }
+   ]
+  },
+  "code-source": {
+   "episode": 59,
+   "faq": [
+    {
+     "q": "Code source vaut-il le coup ?",
+     "r": "Oui : il transforme un métier en récit sans le trahir, avec une seule histoire de l'actualité par soir. Le fait divers y prend beaucoup de place."
+    },
+    {
+     "q": "À qui s'adresse Code source ?",
+     "r": "À ceux qui veulent savoir comment finissent les histoires de l'actualité, en une vingtaine de minutes."
+    },
+    {
+     "q": "Quelle note MediaCritic donne-t-il à Code source ?",
+     "r": "auto"
+    }
+   ]
+  }
+ }
+}
