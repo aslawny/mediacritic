@@ -80,8 +80,21 @@
       return fuse;
     }
 
-    function chercher(brut) {
-      var q = norm(brut);
+    // Descriptions complètes d'une section (data/desc/<clé>.json, 20/12/2026) :
+    // le catalogue n'en garde que 80 caractères. Utilisées seulement quand la
+    // recherche le demande ({ complet: true }), pour ne pas changer le
+    // classement de la recherche dans tout l'annuaire.
+    var parSlug = null;
+    function completer(textes) {
+      if (!parSlug) { parSlug = {}; idx.forEach(function (e) { parSlug[e.item.slug] = e; }); }
+      Object.keys(textes || {}).forEach(function (sl) {
+        var e = parSlug[sl]; if (e) e.dl = norm(textes[sl]);
+      });
+    }
+
+    function chercher(brut, o) {
+      var q = norm(brut), complet = !!(o && o.complet);
+      function desc(e) { return complet && e.dl ? e.dl : e.d; }
       if (q.length < 2) return [];
       var qc = compact(q), ms = mots(q), score = new Map(), k, e, fort = false;
       // Thème (« true crime », « histoire ») : la popularité classe, car celui
@@ -90,7 +103,7 @@
         for (k = 0; k < idx.length; k++) {
           e = idx[k];
           var base = e.t === q ? 70 : (e.c.indexOf(' ' + q + ' ') >= 0 || debutsDeMots(e.t, ms)) ? 60
-            : (' ' + e.d + ' ').indexOf(' ' + q + ' ') >= 0 ? 50 : 0;
+            : (' ' + desc(e) + ' ').indexOf(' ' + q + ' ') >= 0 ? 50 : 0;
           if (base) score.set(e, base + e.pop * 10 + e.mc * 5);
         }
         return trier(score, 0);
@@ -106,7 +119,7 @@
         else if (e.c.indexOf(' ' + q + ' ') >= 0) s = 58;          // thème exact (« true crime »)
         else if (tousDedans(e.t + ' ' + e.a, ms)) s = 55;
         else if (qc.length >= 2 && qc.length <= 5 && q === qc && e.sig.indexOf(' ' + qc + ' ') >= 0) s = 52;
-        else if (q.length >= 4 && debutsDeMots(e.d, ms)) s = 30;
+        else if (q.length >= 4 && debutsDeMots(desc(e), ms)) s = 30;
         if (s) { score.set(e, s); if (s >= 64) fort = true; }
       }
       // Fautes de frappe : seulement si rien ne correspond bien au titre ou à
@@ -135,10 +148,13 @@
       for (var k = 0; k < n; k++) out.push({ item: r[k], score: (k + 1) / (n + 1), refIndex: k });
       return out;
     }
-    return { chercher: chercher, search: search };
+    return { chercher: chercher, search: search, completer: completer };
   }
 
-  var M = { creer: creer, norm: norm };
+  // Nom du fichier de descriptions d'une clé de section (même règle que
+  // generate_fiches.ecrire_descriptions) : « true crime » -> « true-crime ».
+  function fichierDesc(cle) { return norm(cle).replace(/ /g, '-'); }
+  var M = { creer: creer, norm: norm, fichierDesc: fichierDesc };
   if (typeof module !== 'undefined' && module.exports) module.exports = M;
   else racine.MCMoteur = M;
 })(this);

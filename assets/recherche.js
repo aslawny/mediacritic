@@ -118,7 +118,7 @@
     var m = d.querySelector('meta[name="mc-section"]');
     if (m && m.content) {
       var ks = m.content.split(',').filter(Boolean), tests = ks.map(testCle);
-      return { nom: m.getAttribute('data-nom') || '', cle: ks.length === 1 && ks[0][0] !== '@' ? ks[0] : null,
+      return { nom: m.getAttribute('data-nom') || '', cle: ks.length === 1 && ks[0][0] !== '@' ? ks[0] : null, cles: ks,
                test: function (i) { return tests.some(function (f) { return f(i); }); } };
     }
     var ct = d.getElementById('filters-container');
@@ -128,11 +128,28 @@
     var noms = bs.map(function (b) { return (b.textContent || b.dataset.cat).trim(); });
     var ft = bs.map(function (b) { return testCle(b.dataset.cat); });
     return { nom: noms.slice(0, 2).join(', ') + (noms.length > 2 ? ' +' + (noms.length - 2) : ''),
-             cle: bs.length === 1 ? bs[0].dataset.cat : null,
+             cle: bs.length === 1 ? bs[0].dataset.cat : null, cles: bs.map(function (b) { return b.dataset.cat; }),
              test: function (i) { return ft.some(function (f) { return f(i); }); } };
   }
   var section = null, dansSection = false;
   function enSection(i) { return !dansSection || !section || section.test(i); }
+  // Descriptions complètes de la section (data/desc/<clé>.json, écrit par
+  // generate_fiches.py) : la recherche dans une section lit tout le texte,
+  // pas seulement les 80 caractères du catalogue (20/12/2026). Indépendants,
+  // Twitch et les types n'ont pas de fichier : recherche habituelle.
+  var descCharge = {}, descPret = false;
+  function chargerDesc() {
+    if (!section || !fuse || !fuse.completer) return null;
+    var ks = (section.cles || []).map(function (k) { return k === '@desirs' ? 'desirs' : k; })
+      .filter(function (k) { return k && k !== 'indep' && k !== 'twitch' && k !== 'all' && k.indexOf('type:') !== 0; })
+      .map(MCMoteur.fichierDesc).filter(function (k) { return k && !descCharge[k]; });
+    if (!ks.length) { descPret = true; return null; }
+    return Promise.all(ks.map(function (k) {
+      descCharge[k] = 1;
+      return fetch('/data/desc/' + k + '.json').then(function (r) { return r.ok ? r.json() : {}; })
+        .then(function (t) { fuse.completer(t); }, function () { descCharge[k] = 0; });
+    })).then(function () { descPret = true; });
+  }
 
   var fond, vue, champ, puces, puceSec, corps, filtre = 'tous', resultats = [], montres = 0, ouvert = false, pousse = false, minuterie;
 
@@ -295,7 +312,9 @@
     if (q.length < 2) { resultats = []; majPuces(); accueilVue(); return; }
     if (!fuse) { corps.textContent = ''; corps.appendChild(el('p', 'rq-info', T('Chargement de l\'annuaire…', 'Loading the directory…'))); return; }
     var f = FILTRES.filter(function (x) { return x[0] === filtre; })[0][2];
-    resultats = fuse.chercher(q).filter(function (i) { return f(i) && enSection(i); });
+    var avecDesc = dansSection && !!section;
+    if (avecDesc && !descPret) { var att = chargerDesc(); if (att) att.then(function () { if (champ.value.trim() === q) chercher(); }); }
+    resultats = fuse.chercher(q, { complet: avecDesc }).filter(function (i) { return f(i) && enSection(i); });
     majPuces(); afficher(); coches();
     tous(q);
   }
@@ -364,7 +383,7 @@
   function ouvrir(q, depuis) {
     if (!vue) construire();
     if (!ouvert) {
-      section = contexte(); dansSection = !!section;
+      section = contexte(); dansSection = !!section; descPret = false;
       if (/\/chaines-youtube\.html$/.test(location.pathname)) filtre = 'yt';
       else if (/\/podcasts-independants\.html$/.test(location.pathname)) filtre = 'indep';
       ouvert = true; vue.hidden = false; fond.hidden = false; h.classList.add('rq-ouvert');

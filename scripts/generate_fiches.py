@@ -1692,6 +1692,56 @@ def needs_update(json_path, html_path):
                for lien in set(LIEN_FICHE.findall(html_path.read_text(encoding="utf-8"))))
 
 
+def cle_fichier_desc(cle):
+    """Nom du fichier de descriptions d'une cle de section. Meme regle que
+    MCMoteur.fichierDesc (assets/moteur-recherche.js) : « true crime » ->
+    « true-crime »."""
+    t = str(cle or "").lower().replace("œ", "oe").replace("æ", "ae")
+    t = "".join(c for c in unicodedata.normalize("NFD", t) if not unicodedata.combining(c))
+    return re.sub(r"[^a-z0-9]+", " ", t).strip().replace(" ", "-")
+
+
+def ecrire_descriptions(all_data, catalog):
+    """data/desc/<cle>.json = {slug: description complete}, une par section
+    (categorie, « desirs », « mc »), 20/12/2026. Le catalogue ne garde que 80
+    caracteres de chaque description : la recherche faite DANS une section
+    charge ce fichier pour chercher dans le texte entier (assets/recherche.js).
+    Pas de fichier pour « Independants » ni pour un type : ce serait presque
+    tout l'annuaire (1,8 Mo compresses). Un fichier n'est reecrit que si son
+    contenu change ; ceux d'une cle disparue sont retires."""
+    dossier = ROOT / "data" / "desc"
+    dossier.mkdir(exist_ok=True)
+    au_catalogue = {c["slug"]: c for c in catalog}
+    par_cle = {}
+    for d in all_data:
+        sl = d.get("slug")
+        c = au_catalogue.get(sl)
+        if not c:
+            continue
+        texte = re.sub(r"\s+", " ", d.get("description") or "").strip()
+        if len(texte) <= 80:   # deja entiere dans le catalogue
+            continue
+        cles = list(c.get("categories") or [])
+        if c.get("desirs"):
+            cles.append("desirs")
+        if c.get("hasMediacritic"):
+            cles.append("mc")
+        for k in {cle_fichier_desc(x) for x in cles}:
+            if k:
+                par_cle.setdefault(k, {})[sl] = texte
+    ecrits = 0
+    for k, textes in par_cle.items():
+        sortie = dossier / f"{k}.json"
+        contenu = json.dumps(dict(sorted(textes.items())), ensure_ascii=False, separators=(",", ":")) + "\n"
+        if not sortie.exists() or sortie.read_text(encoding="utf-8") != contenu:
+            sortie.write_text(contenu, encoding="utf-8", newline="\n")
+            ecrits += 1
+    for p in dossier.glob("*.json"):
+        if p.stem not in par_cle:
+            p.unlink()
+    print(f"  data/desc : {len(par_cle)} sections, {ecrits} fichier(s) reecrit(s)")
+
+
 def update_catalog(all_data):
     catalog = []
     for d in sorted(all_data, key=lambda x: x.get("slug", "")):
@@ -1731,6 +1781,7 @@ def update_catalog(all_data):
     with open(CATALOG, "w", encoding="utf-8") as f:
         json.dump(catalog, f, ensure_ascii=False, separators=(",", ":"))
     print(f"  catalog.json → {len(catalog)} entrées")
+    ecrire_descriptions(all_data, catalog)
 
     # catalog-lite.json : sous-ensemble prioritaire chargé en premier par la
     # home (perf mobile). Contenus MC d'abord, puis les mieux notés/suivis.
