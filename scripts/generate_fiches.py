@@ -1407,18 +1407,34 @@ def render_fiche(data):
                 "</div>"
                 + bloc_criteres(review)
             )
+            # Bloc Review complete le 20/12/2026 (citabilite par les moteurs et
+            # les IA) : nom, URL de la critique, date, type exact de l'oeuvre
+            # (une chaine YouTube n'est pas une PodcastSeries) et lien officiel
+            # deja affiche sur la fiche. Un champ inconnu est omis, jamais devine.
+            # Pas d'AggregateRating ici : les notes Apple ne sont pas un avis
+            # MediaCritic (elles restent sur le noeud PodcastSeries de la fiche).
+            critique_url = (BASE_URL + href) if href.startswith("/fiches/") and "#critique" in href \
+                else f"{BASE_URL}/fiches/{slug}.html#critique"
+            oeuvre = {"@type": "CreativeWorkSeries" if content_type == "youtube" else "PodcastSeries",
+                      "name": title}
+            lien_officiel = lien_oeuvre(data, content_type)
+            if lien_officiel:
+                oeuvre["url"] = lien_officiel
             review_data = {
                 "@context": "https://schema.org",
                 "@type": "Review",
-                "itemReviewed": {"@type": "PodcastSeries", "name": title,
-                                 "url": f"{BASE_URL}/fiches/{slug}.html"},
+                "name": f"{title} : critique et avis MediaCritic",
+                "url": critique_url,
+                "itemReviewed": oeuvre,
                 "reviewRating": {"@type": "Rating", "ratingValue": review["note"],
                                  "bestRating": 10, "worstRating": 0},
-                "author": {"@type": "Organization", "name": "MediaCritic", "url": BASE_URL + "/"},
-                "publisher": {"@type": "Organization", "name": "MediaCritic"},
+                "author": {"@type": "Organization", "name": "MediaCritic", "url": BASE_URL},
+                "publisher": {"@type": "Organization", "name": "MediaCritic", "url": BASE_URL},
                 "reviewBody": review.get("verdict", ""),
                 "inLanguage": "fr",
             }
+            if review.get("date"):
+                review_data["datePublished"] = review["date"]
             # positiveNotes / negativeNotes : types prevus par schema.org pour
             # detailler un avis. Ajoutes seulement s'ils existent reellement.
             for cle, champ in (("points_forts", "positiveNotes"),
@@ -1686,10 +1702,31 @@ def needs_update(json_path, html_path):
     html_mtime = html_path.stat().st_mtime
     if json_mtime > html_mtime:
         return True
+    # Fiche qui porte un avis MediaCritic (Review) : a refaire quand
+    # data/mc_reviews.json change (date, verdict, note), 20/12/2026. Sans ca,
+    # Big 5 ou Step Back gardaient un ancien bloc Review.
+    _rev = ROOT / "data" / "mc_reviews.json"
+    if _rev.exists() and _rev.stat().st_mtime > html_mtime \
+            and '"@type": "Review"' in html_path.read_text(encoding="utf-8"):
+        return True
     # 16/12/2026 : le refresh ne reecrit plus tout le catalogue. Une fiche qui
     # renvoie vers une fiche supprimee depuis doit quand meme etre refaite.
     return any(not (html_path.parent / lien).exists() or Path(lien).stem in RETIREES
                for lien in set(LIEN_FICHE.findall(html_path.read_text(encoding="utf-8"))))
+
+
+def lien_oeuvre(data, content_type):
+    """Lien officiel de l'oeuvre critiquee, parmi ceux que la fiche affiche
+    deja : site officiel, sinon la chaine pour YouTube, sinon la plateforme
+    d'ecoute principale. Parametres de suivi d'Apple (?uo=) retires."""
+    pl = data.get("platforms") or {}
+    ordre = ("web", "youtube", "apple", "spotify", "deezer") if content_type == "youtube" \
+        else ("web", "apple", "spotify", "deezer", "youtube")
+    for cle in ordre:
+        u = (pl.get(cle) or {}).get("url") if isinstance(pl.get(cle), dict) else None
+        if u and u.startswith("https://"):
+            return re.sub(r"[?&]uo=\d+$", "", u)
+    return None
 
 
 def cle_fichier_desc(cle):

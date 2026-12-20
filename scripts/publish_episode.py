@@ -204,6 +204,14 @@ def main():
     for cle in ("criteres", "points_forts", "points_faibles"):
         if m.get(cle):
             entree[cle] = m[cle]
+    # Date de publication de la critique (JSON-LD Review, ligne « Critique
+    # publiee le » des fiches, 20/12/2026) : celle du manifest si elle y est,
+    # sinon le jour du go. La preparation (--staging) ne date pas : elle a lieu
+    # plusieurs jours avant la sortie. Une relance garde la date deja ecrite.
+    if m.get("date"):
+        entree["date"] = m["date"]
+    elif not hors_serie and not args.staging and not entree.get("date"):
+        entree["date"] = date.today().isoformat()
     reviews[str(ep)] = entree
     reviews_path.write_text(json.dumps(reviews, ensure_ascii=False, indent=2), encoding="utf-8")
     run([sys.executable, "scripts/inject_reviews.py"])
