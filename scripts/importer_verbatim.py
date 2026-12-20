@@ -145,6 +145,9 @@ def analyser(paras):
     return blocs
 
 
+MARQUE = re.compile(r"(?<![\w/@.])M[ée]dia ?[Cc]riti(?:que|c)(?!\w|\.\w|[@/])")
+
+
 def corriger(ep, blocs, corrections, usage):
     for b in blocs:
         if "texte" not in b:
@@ -154,6 +157,9 @@ def corriger(ep, blocs, corrections, usage):
             if c["ep"] in ("*", ep) and c["avant"] in t:
                 t = t.replace(c["avant"], c["apres"])
                 usage[i] = usage.get(i, 0) + 1
+        # Nom de la marque unifie (20/12/2026) : les scripts disent aussi
+        # « Médiacritique », « Mediacritic », « MediaCritique ».
+        t = MARQUE.sub("MediaCritic", t)
         # Surnoms (« Alex aka X ») : jamais publies (donnees personnelles, 19/12/2026).
         t = re.sub(r"\s+aka\s+[\w-]+", "", t)
         # Reperes de duree et bruitages : notes de realisation, pas du texte dit.
