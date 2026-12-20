@@ -70,6 +70,21 @@
     return r;
   }
 
+  // Toute la section : podcasts par avis Apple et chaînes par abonnés,
+  // alternés comme ci-dessus, puis le reste par ordre alphabétique.
+  function toutLaSection(f) {
+    var l = catalogue.filter(function (i) { return enSection(i) && f(i); });
+    var p = l.filter(function (i) { return i.type !== 'youtube' && i.ratingCount; })
+      .sort(function (a, b) { return b.ratingCount - a.ratingCount; });
+    var y = l.filter(function (i) { return i.type === 'youtube' && i.subscribers; })
+      .sort(function (a, b) { return b.subscribers - a.subscribers; });
+    var reste = l.filter(function (i) { return i.type === 'youtube' ? !i.subscribers : !i.ratingCount; })
+      .sort(function (a, b) { return (a.title || '').localeCompare(b.title || ''); });
+    var r = [];
+    for (var k = 0; k < Math.max(p.length, y.length); k++) { if (p[k]) r.push(p[k]); if (y[k]) r.push(y[k]); }
+    return r.concat(reste);
+  }
+
   /* ---------- recherches récentes ---------- */
   function recentes() {
     try { var l = JSON.parse(localStorage.getItem(CLE) || '[]'); return Array.isArray(l) ? l.filter(function (x) { return typeof x === 'string'; }).slice(0, 5) : []; }
@@ -202,7 +217,19 @@
       corps.appendChild(ul);
     }
     if (!catalogue) { corps.appendChild(el('p', 'rq-info', T('Chargement de l\'annuaire…', 'Loading the directory…'))); return; }
-    intertitre(dansSection && section ? T('Les plus populaires · ', 'Most popular · ') + section.nom : T('Les plus populaires', 'Most popular'));
+    // Dans une section, sans mot tapé : toute la section, par popularité,
+    // 30 par 30 (20/12/2026). La vitrine de 4 titres laissait croire que la
+    // section n'avait que 4 contenus.
+    if (dansSection && section) {
+      var f = FILTRES.filter(function (x) { return x[0] === filtre; })[0][2];
+      resultats = toutLaSection(f);
+      intertitre(section.nom + ' · ' + resultats.length + ' ' + (resultats.length > 1 ? T('contenus', 'shows') : T('contenu', 'show')));
+      if (!resultats.length) { corps.appendChild(el('p', 'rq-info', T('Aucune émission avec ce filtre.', 'No show with this filter.'))); return; }
+      var ul3 = el('ul', 'rq-liste'); corps.appendChild(ul3);
+      montres = 0; plus(ul3); coches();
+      return;
+    }
+    intertitre(T('Les plus populaires', 'Most popular'));
     var ul2 = el('ul', 'rq-liste'); populaires().forEach(function (i) { ul2.appendChild(ligne(i)); }); corps.appendChild(ul2);
     coches();
   }
