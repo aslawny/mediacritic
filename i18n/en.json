@@ -136,6 +136,10 @@
  },
  "regles": [
   [
+   "^Anciennement « (.+) »$",
+   "Formerly “$1”"
+  ],
+  [
    "^(.+) (?:vaut-il|vaut-elle) le coup \\?$",
    "Is $1 worth it?"
   ],

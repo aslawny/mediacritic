@@ -312,6 +312,12 @@ def clean_author(author, title):
     return author or "MediaCritic"
 
 
+def anciens_noms(d):
+    """Anciens noms officiels d'une emission renommee (champ « anciens_noms »
+    de data/content, saisi a la main ; 20/12/2026, Naufrages, ex-In Extremis)."""
+    return [" ".join(str(x).split()) for x in (d.get("anciens_noms") or []) if str(x).strip()][:3]
+
+
 def schema_type(t):
     # Une chaine YouTube etait declaree « WebPage » : le type le plus generique
     # du vocabulaire, qui ne dit rien de la nature du contenu. schema.org n'a
@@ -1423,6 +1429,8 @@ def render_fiche(data):
             lien_officiel = lien_oeuvre(data, content_type)
             if lien_officiel:
                 oeuvre["url"] = lien_officiel
+            if anciens_noms(data):
+                oeuvre["alternateName"] = anciens_noms(data)[0] if len(anciens_noms(data)) == 1 else anciens_noms(data)
             review_data = {
                 "@context": "https://schema.org",
                 "@type": "Review",
@@ -1506,6 +1514,9 @@ def render_fiche(data):
             'font-weight:600">Désirs &amp; intimité</a>')
     cats_html = f'\n    <p style="margin-top:14px;font-size:.85rem;color:var(--c-muted)">Catégories : {cat_links}</p>' if cat_links else ""
 
+    _anciens = anciens_noms(data)
+    ancien_html = ("\n      <div class=\"author mc-ancien-nom\">Anciennement "
+                   + ", ".join(f"« {h(x)} »" for x in _anciens) + "</div>") if _anciens else ""
     # JSON-LD
     schema = {
         "@context": "https://schema.org",
@@ -1517,6 +1528,8 @@ def render_fiche(data):
         "inLanguage": "fr",
         "author": {"@type": "Person", "name": author_display},
     }
+    if _anciens:
+        schema["alternateName"] = _anciens if len(_anciens) > 1 else _anciens[0]
     # Note agregee de la plateforme. Condition posee par Google : la note doit
     # etre VISIBLE sur la page -- elle l'est, dans le bloc .rating-row.
     # C'est la note APPLE du podcast, pas celle de MediaCritic : la notre est
@@ -1640,7 +1653,7 @@ def render_fiche(data):
       </nav>
       <div class="badges">{badges_html}</div>{dujour_html}
       <h1>{h(title)}</h1>
-      <div class="author">par {h(author_display)}</div>
+      <div class="author">par {h(author_display)}</div>{ancien_html}
       {rating_html}
       <div class="actions">{actions_html}</div>{lire_tete}
     </div>
@@ -1873,7 +1886,8 @@ def update_catalog(all_data):
             # affichee. Mesure sur 11 requetes : premier resultat identique,
             # recouvrement du top 10 de 9 a 10 sur 10.
             # Gain : 5,22 Mo -> 4,21 Mo (-19 %) sur la page d'accueil.
-            "description":    (d.get("description") or "")[:80],
+            # Anciens noms en tete : la recherche les retrouve (20/12/2026).
+            "description":    (" ".join(anciens_noms(d) + [d.get("description") or ""]))[:80 + sum(len(x) + 1 for x in anciens_noms(d))],
             "hasMediacritic": bool(d.get("mediacritic")),
             "mcEpisode":      (d.get("mediacritic") or {}).get("episodeNumber") or (d.get("mediacritic") or {}).get("ep"),
             "mcNote":         MC_REVIEWS.get(str((d.get("mediacritic") or {}).get("episodeNumber") or (d.get("mediacritic") or {}).get("ep")), {}).get("note"),
