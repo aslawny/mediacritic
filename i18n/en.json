@@ -136,6 +136,14 @@
  },
  "regles": [
   [
+   "^(.+) et (.+) ont analysé$",
+   "$1 and $2 reviewed"
+  ],
+  [
+   "^dans l'épisode (\\d+) de MediaCritic\\. Fond, forme, intentions — le verdict complet est disponible en écoute libre\\.$",
+   "in MediaCritic episode $1. Substance, form, intent — the full verdict is free to listen to."
+  ],
+  [
    "^· Épisode (\\d+) · par (.+) et (.+)$",
    "· Episode $1 · by $2 and $3"
   ],

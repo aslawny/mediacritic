@@ -1452,7 +1452,7 @@ def render_fiche(data):
         mc_block = f"""
   <div class="mc-block">
   <h2>✦ L'avis MediaCritic — Épisode {ep_num}</h2>{note_html}
-  <p>Alex, Lolo et leurs invité·e·s ont analysé <strong>{h(title)}</strong> dans l'épisode&nbsp;{ep_num} de MediaCritic. Fond, forme, intentions — le verdict complet est disponible en écoute libre.</p>
+  <p>{h(qui_a_analyse(review))} ont analysé <strong>{h(title)}</strong> dans l'épisode&nbsp;{ep_num} de MediaCritic. Fond, forme, intentions — le verdict complet est disponible en écoute libre.</p>
   <div style="margin-top:16px"><a href="{h(href)}" class="btn btn-mc">📖 Lire la critique {QUOI_CRITIQUE.get(slug) or ("de la chaîne YouTube" if content_type == "youtube" else "du podcast")}</a></div>
 </div>
 """
@@ -1718,6 +1718,16 @@ def needs_update(json_path, html_path):
 
 MOIS_FR = ("janvier", "février", "mars", "avril", "mai", "juin", "juillet",
            "août", "septembre", "octobre", "novembre", "décembre")
+
+
+def qui_a_analyse(review):
+    """« Lolo et Gaëlle » : les voix reelles de l'episode (20/12/2026). Avant,
+    la phrase disait toujours « Alex, Lolo et leurs invité·e·s », faux pour
+    les episodes sans l'un des deux."""
+    voix = [v for v in (review.get("voix") or []) if v]
+    if len(voix) < 2:
+        return "Alex, Lolo et leurs invité·e·s"
+    return ", ".join(voix[:-1]) + " et " + voix[-1]
 
 
 def ligne_publication(review, ep_num):
