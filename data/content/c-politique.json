@@ -30,6 +30,65 @@
   "updatedAt": "2026-12-16",
   "episodes_recents": [
     {
+      "titre": "L'invitée de la semaine : Dominique Schnapper",
+      "date": "2026-12-16",
+      "noms": [
+        "Ginette Kolinka",
+        "Seconde Guerre",
+        "Dominique Schnapper",
+        "Raymond Aron",
+        "Marine Le Pen",
+        "Grand Continent",
+        "Alain Schnapper",
+        "Odile Jacob"
+      ],
+      "audio": "https://api.octopus.saooti.com/podcast/download/3235738.mp3?origin=rss",
+      "duree": 1036
+    },
+    {
+      "titre": "Lisnard : la France à l’heure libérale ?",
+      "date": "2026-12-14",
+      "noms": [
+        "David Lisnard",
+        "Pierre Poujade",
+        "Roland Barthes",
+        "Université de Cambridge",
+        "Sciences Po",
+        "Vae Solis Communications"
+      ],
+      "audio": "https://api.octopus.saooti.com/podcast/download/3227881.mp3?origin=rss",
+      "duree": 3762
+    },
+    {
+      "titre": "Les invités de la semaine : Marc Lazar et Marion Van Renterghem",
+      "date": "2026-12-09",
+      "noms": [
+        "Giorgia Meloni",
+        "Marine Le Pen",
+        "Marion Van Renterghem",
+        "Marc Lazar",
+        "Sciences Po"
+      ],
+      "audio": "https://api.octopus.saooti.com/podcast/download/3207390.mp3?origin=rss",
+      "duree": 1918
+    },
+    {
+      "titre": "La nostalgie, l’émotion politique de l’époque ?",
+      "date": "2026-12-07",
+      "noms": [
+        "Jean-Luc Mélenchon",
+        "Thomas Dodman",
+        "Columbia University",
+        "David Gourion",
+        "Emmanuelle Fantin",
+        "Sorbonne Université",
+        "Champ Vallon",
+        "Laurence Devillairs"
+      ],
+      "audio": "https://api.octopus.saooti.com/podcast/download/3197766.mp3?origin=rss",
+      "duree": 2730
+    },
+    {
       "titre": "L'invité de la semaine : David Spector \"200 milliards d'économies et 10 % de salaire en plus\"",
       "date": "2026-12-02",
       "noms": [
@@ -37,67 +96,9 @@
       ],
       "audio": "https://api.octopus.saooti.com/podcast/download/3175648.mp3?origin=rss",
       "duree": 926
-    },
-    {
-      "titre": "Où est la droite ?",
-      "date": "2026-11-30",
-      "noms": [
-        "Eric Zemmour",
-        "David Lisnard",
-        "Jacques Chirac",
-        "Dominique de Villepin",
-        "Laurent Joly",
-        "Jean-Luc Barré",
-        "Pauline de Saint-Remy",
-        "Raphaël Doan"
-      ],
-      "audio": "https://api.octopus.saooti.com/podcast/download/3160690.mp3?origin=rss",
-      "duree": 3720
-    },
-    {
-      "titre": "L'invité de la semaine : Jean-François Colosimo « La Chine n'a pas d'avenir hégémonique »",
-      "date": "2026-11-25",
-      "noms": [
-        "Xi Jinping",
-        "Donald Trump",
-        "Vladimir Poutine",
-        "Jean-François Colosimo",
-        "Alexandre Douguine",
-        "Albin Michel",
-        "Alain Peyrefitte"
-      ],
-      "audio": "https://api.octopus.saooti.com/podcast/download/3099457.mp3?origin=rss",
-      "duree": 1051
-    },
-    {
-      "titre": "Mélenchon peut-il faire gagner la gauche ?",
-      "date": "2026-11-23",
-      "noms": [
-        "Jean-Luc Mélenchon",
-        "Marine Tondelier",
-        "Gérald Darmanin",
-        "Marine Le Pen",
-        "Institut La Boétie",
-        "Université de Lille"
-      ],
-      "audio": "https://api.octopus.saooti.com/podcast/download/3080956.mp3?origin=rss",
-      "duree": 3779
-    },
-    {
-      "titre": "L'invitée de la semaine : Maylis Adhémar \"comment j'ai cessé d'être une petite fasciste\"",
-      "date": "2026-11-19",
-      "noms": [
-        "Philippe de Villiers",
-        "Maylis Adhémar",
-        "Thomas Snégaroff",
-        "Blanche Léridon",
-        "Raphaël Llorca"
-      ],
-      "audio": "https://api.octopus.saooti.com/podcast/download/3044898.mp3?origin=rss",
-      "duree": 1016
     }
   ],
-  "derniere_activite": "2026-12-02",
+  "derniere_activite": "2026-12-16",
   "frequence_jours": 3,
   "avis_publics": {
     "source": "apple",
@@ -126,6 +127,50 @@
     ]
   },
   "passages": [
+    {
+      "t": "L'invitée de la semaine : Dominique Schnapper",
+      "d": "2026-12-16",
+      "n": [
+        "Dominique Schnapper",
+        "Ginette Kolinka",
+        "Seconde Guerre",
+        "Raymond Aron",
+        "Marine Le Pen"
+      ]
+    },
+    {
+      "t": "Lisnard : la France à l’heure libérale ?",
+      "d": "2026-12-14",
+      "n": [
+        "David Lisnard",
+        "Pierre Poujade",
+        "Roland Barthes",
+        "Université de Cambridge",
+        "Sciences Po"
+      ]
+    },
+    {
+      "t": "Les invités de la semaine : Marc Lazar et Marion Van Renterghem",
+      "d": "2026-12-09",
+      "n": [
+        "Marc Lazar",
+        "Marion Van Renterghem",
+        "Giorgia Meloni",
+        "Marine Le Pen",
+        "Sciences Po"
+      ]
+    },
+    {
+      "t": "La nostalgie, l’émotion politique de l’époque ?",
+      "d": "2026-12-07",
+      "n": [
+        "Jean-Luc Mélenchon",
+        "Thomas Dodman",
+        "Columbia University",
+        "David Gourion",
+        "Emmanuelle Fantin"
+      ]
+    },
     {
       "t": "L'invité de la semaine : David Spector \"200 milliards d'économies et 10 % de salaire en plus\"",
       "d": "2026-12-02",
@@ -525,17 +570,6 @@
       ]
     },
     {
-      "t": "Vérité : Vivons-nous un moment “orwellien” ?",
-      "d": "2025-12-08",
-      "n": [
-        "Bruno Retailleau",
-        "Jordan Bardella",
-        "George Orwell",
-        "Sciences Po",
-        "Sorbonne Université"
-      ]
-    },
-    {
       "t": "Complot, haine, radicalité : Trump a-t-il perdu la main ?",
       "d": "2025-11-26",
       "n": [
@@ -566,37 +600,6 @@
         "Rouen Normandie",
         "Economie Rouen Normandie",
         "Nouveaux Héritiers"
-      ]
-    },
-    {
-      "t": "Gaza, Ukraine : Peut-on déclarer la paix comme on déclare la guerre ?",
-      "d": "2025-10-20",
-      "n": [
-        "Donald Trump",
-        "Directeur du Centre",
-        "Passés Composés"
-      ]
-    },
-    {
-      "t": "7 Octobre : 2 ans après, la paix possible ?",
-      "d": "2025-10-06",
-      "n": [
-        "Egypte Israël",
-        "Donald Trump",
-        "Nouveau Gaza",
-        "École des Hautes Etudes",
-        "Grand Continent"
-      ]
-    },
-    {
-      "t": "Iran - Israël : l'ultime confrontation ?",
-      "d": "2025-06-16",
-      "n": [
-        "Atlantic Middle East Forum",
-        "École des Hautes Etudes",
-        "Réserviste de Tsahal",
-        "Sciences Po",
-        "Pierre Haski"
       ]
     }
   ]

@@ -28,6 +28,22 @@
   "updatedAt": "2026-12-16",
   "episodes_recents": [
     {
+      "titre": "LCC 346 - Un lapin râle contre Rust",
+      "date": "2026-12-15",
+      "noms": [
+        "Spring Boot",
+        "Claude Ship",
+        "Daniel Stenberg",
+        "News Langages Datadog State",
+        "Librairies Spring Boot",
+        "Release-Notes Quarkus",
+        "Gemini Decision",
+        "Infrastructure Ubuntu"
+      ],
+      "audio": "https://traffic.libsyn.com/secure/lescastcodeurs/LesCastCodeurs-Episode-346.mp3?dest-id=24859",
+      "duree": 5986
+    },
+    {
       "titre": "LCC 345 - Rust in peace, Java ressuscite",
       "date": "2026-11-17",
       "noms": [
@@ -77,19 +93,9 @@
       ],
       "audio": "https://traffic.libsyn.com/secure/lescastcodeurs/LesCastCodeurs-Episode-342.mp3?dest-id=24859",
       "duree": 5579
-    },
-    {
-      "titre": "LCC 341 - Endives ou Chicorée ?",
-      "date": "2026-06-22",
-      "noms": [
-        "Claude Code",
-        "News Langages Les"
-      ],
-      "audio": "https://traffic.libsyn.com/secure/lescastcodeurs/LesCastCodeurs-Episode-341.mp3?dest-id=24859",
-      "duree": 4031
     }
   ],
-  "derniere_activite": "2026-11-17",
+  "derniere_activite": "2026-12-15",
   "avis_publics": {
     "source": "apple",
     "boutique": "fr",
@@ -117,6 +123,17 @@
     ]
   },
   "passages": [
+    {
+      "t": "LCC 346 - Un lapin râle contre Rust",
+      "d": "2026-12-15",
+      "n": [
+        "Spring Boot",
+        "Claude Ship",
+        "Daniel Stenberg",
+        "News Langages Datadog State",
+        "Librairies Spring Boot"
+      ]
+    },
     {
       "t": "LCC 345 - Rust in peace, Java ressuscite",
       "d": "2026-11-17",
@@ -191,17 +208,6 @@
         "News Langages Bruno Borges",
         "Pattern Matching",
         "Brice Dutheil"
-      ]
-    },
-    {
-      "t": "LCC 337 - Datacenters Carrier Class dans l'espace",
-      "d": "2026-02-16",
-      "n": [
-        "Datacenters Carrier Class",
-        "Data Oriented Programming",
-        "News Langages Comment",
-        "Évolution Java",
-        "Implémenter Path"
       ]
     }
   ],

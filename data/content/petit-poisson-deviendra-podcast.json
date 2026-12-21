@@ -56,14 +56,37 @@
   },
   "episodes_recents": [
     {
-      "titre": "HORS-SÉRIE Pépites de nos rivières : La Truite fario, vivre d'amour et d'eau... pure !",
+      "titre": "HORS-SÉRIE Pépites de nos rivières 3/3 : À la recherche du brocheton perdu",
+      "date": "2026-12-17",
+      "noms": [
+        "Grégoire Ricou",
+        "Marc Mortelmans",
+        "Marie-Juliette Champeau",
+        "Éléonore Claude",
+        "Val de Loire",
+        "Eau Loire"
+      ],
+      "audio": "https://audio.ausha.co/yvk2KTmZNRmr.mp3?t=1797246133",
+      "duree": 3180
+    },
+    {
+      "titre": "HORS-SÉRIE Pépites de nos rivières 2/3 : Des moules d'eau douce ? Voici les Naïades !",
+      "date": "2026-12-10",
+      "noms": [
+        "Rémi Villalta",
+        "Val de Loire"
+      ],
+      "audio": "https://audio.ausha.co/BnMQ8hJLne0W.mp3?t=1796900615",
+      "duree": 2909
+    },
+    {
+      "titre": "HORS-SÉRIE Pépites de nos rivières 1/3 : La Truite fario, vivre d'amour et surtout d'eau... pure !",
       "date": "2026-12-03",
       "noms": [
         "Val de Loire",
         "Nicolas Esnault",
         "Truite Fario",
         "Amérique du Nord",
-        "Marc Mortelmans Nomen",
         "Marc Mortelmans",
         "Marie-Juliette Champeau",
         "Éléonore Claude"
@@ -91,38 +114,39 @@
       ],
       "audio": "https://audio.ausha.co/B4OV2t2XdQJQ.mp3?t=1788619787",
       "duree": 480
-    },
-    {
-      "titre": "S06E11 Le Protée anguillard : Un amphibien catalogué bébé-dragon au Moyen-Âge !",
-      "date": "2026-11-16",
-      "noms": [
-        "Marc Mortelmans"
-      ],
-      "audio": "https://audio.ausha.co/yeYprH3jW8zV.mp3?t=1788720915",
-      "duree": 277
-    },
-    {
-      "titre": "S06E10 La Nautile : Du zigue abyssal au sous-marin du capitaine Némo...",
-      "date": "2026-11-09",
-      "noms": [
-        "Marc Mortelmans"
-      ],
-      "audio": "https://audio.ausha.co/BMad0snPZKwM.mp3?t=1788720825",
-      "duree": 319
     }
   ],
-  "derniere_activite": "2026-12-03",
-  "frequence_jours": 6,
+  "derniere_activite": "2026-12-17",
+  "frequence_jours": 7,
   "passages": [
     {
-      "t": "HORS-SÉRIE Pépites de nos rivières : La Truite fario, vivre d'amour et d'eau... pure !",
+      "t": "HORS-SÉRIE Pépites de nos rivières 3/3 : À la recherche du brocheton perdu",
+      "d": "2026-12-17",
+      "n": [
+        "Grégoire Ricou",
+        "Marie-Juliette Champeau",
+        "Éléonore Claude",
+        "Val de Loire",
+        "Eau Loire"
+      ]
+    },
+    {
+      "t": "HORS-SÉRIE Pépites de nos rivières 2/3 : Des moules d'eau douce ? Voici les Naïades !",
+      "d": "2026-12-10",
+      "n": [
+        "Rémi Villalta",
+        "Val de Loire"
+      ]
+    },
+    {
+      "t": "HORS-SÉRIE Pépites de nos rivières 1/3 : La Truite fario, vivre d'amour et surtout d'eau... pure !",
       "d": "2026-12-03",
       "n": [
         "Val de Loire",
         "Nicolas Esnault",
         "Truite Fario",
         "Amérique du Nord",
-        "Marc Mortelmans Nomen"
+        "Marie-Juliette Champeau"
       ]
     },
     {
@@ -474,24 +498,6 @@
       "n": [
         "Mathilde Chevallay",
         "Îles Kerguelen"
-      ]
-    },
-    {
-      "t": "S05E32 Les Pinnipèdes : Manger... et être mangé",
-      "d": "2026-04-06",
-      "n": [
-        "Mathilde Chevallay",
-        "Îles Kerguelen",
-        "Callan Carpenter"
-      ]
-    },
-    {
-      "t": "S05E31 Les Pinnipèdes : De gourmands opportunistes",
-      "d": "2026-03-30",
-      "n": [
-        "Mathilde Chevallay",
-        "Îles Kerguelen",
-        "Tui de Roy"
       ]
     }
   ]

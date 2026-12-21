@@ -56,6 +56,17 @@
   },
   "episodes_recents": [
     {
+      "titre": "Elena Nagapetyan - Louis Derungs - Bruno Solo [REDIFFUSION]",
+      "date": "2026-12-14",
+      "noms": [
+        "Elena Nagapetyan",
+        "Louis Derungs",
+        "Bruno Solo"
+      ],
+      "audio": "https://api.octopus.saooti.com/podcast/download/3200369.mp3?origin=rss",
+      "duree": 6395
+    },
+    {
       "titre": "Rose - Gil Alma - Hélène Gateau LA SUITE",
       "date": "2026-12-07",
       "noms": [
@@ -94,21 +105,20 @@
       ],
       "audio": "https://api.octopus.saooti.com/podcast/download/2773765.mp3?origin=rss",
       "duree": 3410
-    },
-    {
-      "titre": "Philippe Caverivière - Guillaume Labbé - Camille LA SUITE",
-      "date": "2026-11-23",
-      "noms": [
-        "Philippe Caverivière",
-        "Guillaume Labbé"
-      ],
-      "audio": "https://api.octopus.saooti.com/podcast/download/2761343.mp3?origin=rss",
-      "duree": 3430
     }
   ],
-  "derniere_activite": "2026-12-07",
-  "frequence_jours": 0,
+  "derniere_activite": "2026-12-14",
+  "frequence_jours": 6,
   "passages": [
+    {
+      "t": "Elena Nagapetyan - Louis Derungs - Bruno Solo [REDIFFUSION]",
+      "d": "2026-12-14",
+      "n": [
+        "Elena Nagapetyan",
+        "Louis Derungs",
+        "Bruno Solo"
+      ]
+    },
     {
       "t": "Rose - Gil Alma - Hélène Gateau LA SUITE",
       "d": "2026-12-07",
@@ -142,7 +152,7 @@
       ]
     },
     {
-      "t": "Philippe Caverivière - Guillaume Labbé - Camille LA SUITE",
+      "t": "Philippe Caverivière - Guillaume Labbé - Camille",
       "d": "2026-11-23",
       "n": [
         "Philippe Caverivière",
@@ -150,7 +160,7 @@
       ]
     },
     {
-      "t": "Philippe Caverivière - Guillaume Labbé - Camille",
+      "t": "Philippe Caverivière - Guillaume Labbé - Camille LA SUITE",
       "d": "2026-11-23",
       "n": [
         "Philippe Caverivière",
@@ -188,15 +198,6 @@
       ]
     },
     {
-      "t": "Alexandre Arcady - Roman Doduik - Sofia Morgavi LA SUITE",
-      "d": "2026-10-11",
-      "n": [
-        "Alexandre Arcady",
-        "Roman Doduik",
-        "Sofia Morgavi"
-      ]
-    },
-    {
       "t": "Alexandre Arcady - Roman Doduik - Sofia Morgavi",
       "d": "2026-10-11",
       "n": [
@@ -206,11 +207,12 @@
       ]
     },
     {
-      "t": "Christelle Chollet - Kevin Levy - Mercotte",
-      "d": "2026-10-05",
+      "t": "Alexandre Arcady - Roman Doduik - Sofia Morgavi LA SUITE",
+      "d": "2026-10-11",
       "n": [
-        "Christelle Chollet",
-        "Kevin Levy"
+        "Alexandre Arcady",
+        "Roman Doduik",
+        "Sofia Morgavi"
       ]
     },
     {
@@ -222,12 +224,11 @@
       ]
     },
     {
-      "t": "Hélène Segara - Tristan Lopin - Eric Serra",
-      "d": "2026-09-28",
+      "t": "Christelle Chollet - Kevin Levy - Mercotte",
+      "d": "2026-10-05",
       "n": [
-        "Hélène Segara",
-        "Tristan Lopin",
-        "Eric Serra"
+        "Christelle Chollet",
+        "Kevin Levy"
       ]
     },
     {
@@ -240,7 +241,16 @@
       ]
     },
     {
-      "t": "Catherine Ceylac - Nino Arial - Arié Elmaleh LA SUITE",
+      "t": "Hélène Segara - Tristan Lopin - Eric Serra",
+      "d": "2026-09-28",
+      "n": [
+        "Hélène Segara",
+        "Tristan Lopin",
+        "Eric Serra"
+      ]
+    },
+    {
+      "t": "Catherine Ceylac - Nino Arial - Arié Elmaleh",
       "d": "2026-09-21",
       "n": [
         "Catherine Ceylac",
@@ -249,7 +259,7 @@
       ]
     },
     {
-      "t": "Catherine Ceylac - Nino Arial - Arié Elmaleh",
+      "t": "Catherine Ceylac - Nino Arial - Arié Elmaleh LA SUITE",
       "d": "2026-09-21",
       "n": [
         "Catherine Ceylac",
@@ -507,15 +517,6 @@
       "n": [
         "Natasha St-Pier",
         "Camelia Jordana"
-      ]
-    },
-    {
-      "t": "Lara Fabian - Manu Payet - Pauline Deroulède - Un dimanche à la campagne - 03/03/2025",
-      "d": "2025-03-03",
-      "n": [
-        "Lara Fabian",
-        "Manu Payet",
-        "Pauline Deroulède"
       ]
     }
   ]

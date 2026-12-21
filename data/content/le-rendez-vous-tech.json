@@ -29,8 +29,24 @@
     "tech",
     "numérique"
   ],
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-21",
   "episodes_recents": [
+    {
+      "titre": "Dites au revoir à vos DNS (merci la FIFA) – RDV Tech",
+      "date": "2026-12-15",
+      "noms": [
+        "Nano Banana",
+        "Patrick Beja",
+        "Marion Doumeingts",
+        "Jeff Clavier",
+        "Stéphane Le Boisselier",
+        "Fanny Cohen Moreau",
+        "Daniel Beja",
+        "Rendez-vous Tech"
+      ],
+      "audio": "https://sphinx.acast.com/p/acast/s/le-rdv-tech/e/6b21136ca8d7c843381c142d/media.mp3",
+      "duree": 3733
+    },
     {
       "titre": "RDV Tech, le Netflix de la tech – RDV Tech",
       "date": "2026-12-08",
@@ -92,20 +108,22 @@
       ],
       "audio": "https://sphinx.acast.com/p/acast/s/le-rdv-tech/e/6afc2d9427224dadceb3d52d/media.mp3",
       "duree": 3542
-    },
-    {
-      "titre": "(Sponso) L'impact de l'IA sur le recrutement – RDV Tech",
-      "date": "2026-11-12",
-      "noms": [
-        "Tech Hébergé"
-      ],
-      "audio": "https://sphinx.acast.com/p/acast/s/le-rdv-tech/e/6aed910867359c8373b5dd52/media.mp3",
-      "duree": 2385
     }
   ],
-  "derniere_activite": "2026-12-08",
+  "derniere_activite": "2026-12-15",
   "frequence_jours": 7,
   "passages": [
+    {
+      "t": "Dites au revoir à vos DNS (merci la FIFA) – RDV Tech",
+      "d": "2026-12-15",
+      "n": [
+        "Nano Banana",
+        "Marion Doumeingts",
+        "Jeff Clavier",
+        "Stéphane Le Boisselier",
+        "Daniel Beja"
+      ]
+    },
     {
       "t": "RDV Tech, le Netflix de la tech – RDV Tech",
       "d": "2026-12-08",
@@ -565,14 +583,6 @@
         "Guillaume Vendé",
         "Siegfried Thouvenot",
         "Captain Web"
-      ]
-    },
-    {
-      "t": "Message de service : j'ai choppé une grippe !",
-      "d": "2026-01-19",
-      "n": [
-        "Communauté Discord",
-        "Veille Twitter"
       ]
     }
   ]

@@ -83,25 +83,29 @@
   "derniere_activite": "2026-07-12",
   "frequence_jours": 1,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-21",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mosthelpful",
+    "releve": "2026-12-21",
+    "extraits": [
+      {
+        "note": 1,
+        "auteur": "helochili",
+        "titre": "Voix générée par IA",
+        "texte": "Malheureusement il me semble que la voix est générée par une IA car les pauses ne sont pas au bon endroit, il n’y a pas de variations marquées dans la voix et ça ne fait pas naturel.…"
+      },
+      {
+        "note": 1,
+        "auteur": "Rosefier",
+        "titre": "Voix IA ou du moins très bizarre",
+        "texte": "Je trouve ça très mal raconté je pense que c’est de l’IA c’est très nul de faire ça avec IA"
+      },
+      {
+        "note": 1,
+        "auteur": "Clippertown",
+        "titre": "Voix IA",
+        "texte": "Le créateur du contenu assume de faire un podcast en IA. C’est horrible à écouter et sent la bricole qui veut pas payer pour faire plus d’argent. Donc je passe."
+      }
     ]
   },
   "passages": []

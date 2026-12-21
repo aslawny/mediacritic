@@ -28,6 +28,45 @@
   "updatedAt": "2026-12-16",
   "episodes_recents": [
     {
+      "titre": "[REDIFF] S6#15 🇫🇷 Itv, \"L'architecture, un grand métier de liberté\" avec Fabienne Bulle",
+      "date": "2026-12-20",
+      "noms": [
+        "Fabienne Bulle",
+        "Alvar Aalto",
+        "Alvaro Siza"
+      ],
+      "audio": "https://sphinx.acast.com/p/open/s/5e8b24fc498811c656eb58c7/e/6b280a93c12752d94add232f/media.mp3",
+      "duree": 3422
+    },
+    {
+      "titre": "[REPLAY] S6#13 🇺🇸🇬🇧 \"Two very special new projects in the Paris region by CoBe\"",
+      "date": "2026-12-15",
+      "audio": "https://sphinx.acast.com/p/open/s/5e8b24fc498811c656eb58c7/e/6b0b18395f6c1ebda2360906/media.mp3",
+      "duree": 508
+    },
+    {
+      "titre": "[REDIFF] S6#12 🇫🇷 Itv, \"Retour d'expérience\" avec Alexandre Jonvel, Luc Monéger, Mathieu Galard (volet 2)",
+      "date": "2026-12-13",
+      "noms": [
+        "Grande Borne",
+        "Alexandre Jonvel",
+        "Luc Monéger",
+        "Mathieu Galard"
+      ],
+      "audio": "https://sphinx.acast.com/p/open/s/5e8b24fc498811c656eb58c7/e/6b0b16aea8359a81e0d86a4e/media.mp3",
+      "duree": 2363
+    },
+    {
+      "titre": "[REPLAY] S6#11 🇺🇸🇬🇧 \"Athletes Village in Paris & the center in Pau, France\" by CoBe",
+      "date": "2026-12-08",
+      "noms": [
+        "Village des Athlètes",
+        "Pôle Laherrère"
+      ],
+      "audio": "https://sphinx.acast.com/p/open/s/5e8b24fc498811c656eb58c7/e/6b0b15d95f6c1ebda235483a/media.mp3",
+      "duree": 1378
+    },
+    {
       "titre": "[REDIFF] S6#10 🇫🇷 Itv, \"Une histoire de constellation\" avec Alexandre Jonvel, Luc Monéger, Mathieu Galard (vol",
       "date": "2026-12-06",
       "noms": [
@@ -40,49 +79,10 @@
       ],
       "audio": "https://sphinx.acast.com/p/open/s/5e8b24fc498811c656eb58c7/e/6b0b14c6a8359a81e0d7de0e/media.mp3",
       "duree": 2237
-    },
-    {
-      "titre": "S8#6 🇺🇸🇬🇧 SPOT \"Why Do Architects Talk Like That?\"",
-      "date": "2026-12-01",
-      "noms": [
-        "Anne-Charlotte Depondt",
-        "Adobe Firefly"
-      ],
-      "audio": "https://sphinx.acast.com/p/open/s/5e8b24fc498811c656eb58c7/e/6b0b10d0c421126215c2e86d/media.mp3",
-      "duree": 870
-    },
-    {
-      "titre": "S8#6 🇫🇷 SPOT \"Pourquoi les architectes parlent-ils comme ça ?\"",
-      "date": "2026-11-29",
-      "noms": [
-        "Anne-Charlotte Depondt",
-        "Adobe Firefly"
-      ],
-      "audio": "https://sphinx.acast.com/p/open/s/5e8b24fc498811c656eb58c7/e/6b0ae00727c247dbfdf1f7c0/media.mp3",
-      "duree": 877
-    },
-    {
-      "titre": "[REPLAY] S6#8 🇺🇸🇬🇧 \"Two projects, Calvi and Courrouze and two stories of alchemy\"",
-      "date": "2026-11-24",
-      "noms": [
-        "Line Up"
-      ],
-      "audio": "https://sphinx.acast.com/p/open/s/5e8b24fc498811c656eb58c7/e/6afa271308be5707d1c38c0a/media.mp3",
-      "duree": 614
-    },
-    {
-      "titre": "[REDIFF] S6#7 🇫🇷 Itv, \"Limites, à 360° \" avec Alexandre Plantady (volet 2)",
-      "date": "2026-11-22",
-      "noms": [
-        "Line Up",
-        "Alexandre Plantady"
-      ],
-      "audio": "https://sphinx.acast.com/p/open/s/5e8b24fc498811c656eb58c7/e/6afa264da1816a5896c8f967/media.mp3",
-      "duree": 1989
     }
   ],
-  "derniere_activite": "2026-12-06",
-  "frequence_jours": 3,
+  "derniere_activite": "2026-12-20",
+  "frequence_jours": 5,
   "avis_publics": {
     "source": "apple",
     "boutique": "fr",
@@ -110,6 +110,34 @@
     ]
   },
   "passages": [
+    {
+      "t": "[REDIFF] S6#15 🇫🇷 Itv, \"L'architecture, un grand métier de liberté\" avec Fabienne Bulle",
+      "d": "2026-12-20",
+      "n": [
+        "Fabienne Bulle",
+        "Alvar Aalto",
+        "Alvaro Siza"
+      ]
+    },
+    {
+      "t": "[REDIFF] S6#12 🇫🇷 Itv, \"Retour d'expérience\" avec Alexandre Jonvel, Luc Monéger, Mathieu Galard (volet 2)",
+      "d": "2026-12-13",
+      "n": [
+        "Alexandre Jonvel",
+        "Luc Monéger",
+        "Mathieu Galard",
+        "Grande Borne"
+      ]
+    },
+    {
+      "t": "[REPLAY] S6#11 🇺🇸🇬🇧 \"Athletes Village in Paris & the center in Pau, France\" by CoBe",
+      "d": "2026-12-08",
+      "n": [
+        "Athletes Village",
+        "Village des Athlètes",
+        "Pôle Laherrère"
+      ]
+    },
     {
       "t": "[REDIFF] S6#10 🇫🇷 Itv, \"Une histoire de constellation\" avec Alexandre Jonvel, Luc Monéger, Mathieu Galard (vol",
       "d": "2026-12-06",
@@ -530,41 +558,6 @@
       "n": [
         "Courcy Grand Reims Site",
         "Karim Lahiani"
-      ]
-    },
-    {
-      "t": "[REDIFF] S5#72 🇫🇷 Itv, \"Convoquer un nouvel imaginaire\" avec Karim Lahiani",
-      "d": "2026-06-28",
-      "n": [
-        "Karim Lahiani",
-        "Atelier Karim Lahiani",
-        "Rémi Benoit"
-      ]
-    },
-    {
-      "t": "S7#32 🇺🇸🇬🇧 SPOT “Gaudí after Gaudí.\" The Sagrada Família",
-      "d": "2026-06-23",
-      "n": [
-        "Mark Burry’s"
-      ]
-    },
-    {
-      "t": "S7#32 🇫🇷 SPOT \"Gaudi après Gaudi.\" La Sagrada Familia.",
-      "d": "2026-06-21",
-      "n": [
-        "Sagrada Familia",
-        "Mark Burry"
-      ]
-    },
-    {
-      "t": "[REPLAY] S5#71 🇺🇸🇬🇧 Itv, \"An architecture inspired by context\" with Stéphanie Ledoux & Reda Amalou, architecte",
-      "d": "2026-06-16",
-      "n": [
-        "Stéphanie Ledoux",
-        "Reda Amalou",
-        "Réda Amalou",
-        "East London",
-        "Ecole Spéciale"
       ]
     }
   ]

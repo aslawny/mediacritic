@@ -30,6 +30,18 @@
   "updatedAt": "2026-12-19",
   "episodes_recents": [
     {
+      "titre": "La trouvaille d'un hacker sur la vérification d'identité | vmfunc [EXCLU]",
+      "date": "2026-12-17",
+      "audio": "https://sphinx.acast.com/p/acast/s/micode-underscore/e/6b235045014866a42a74f952/media.mp3",
+      "duree": 2208
+    },
+    {
+      "titre": "La trouvaille inquiétante d'un crypto-bro dans son Ledger | chronique Matthieu Lambda",
+      "date": "2026-12-14",
+      "audio": "https://sphinx.acast.com/p/acast/s/micode-underscore/e/6b1f5c208a6c47888d787b0f/media.mp3",
+      "duree": 1279
+    },
+    {
       "titre": "L'infiltration spectaculaire que le Kremlin n'a pas vu venir — Micode (rediff)",
       "date": "2026-12-10",
       "noms": [
@@ -58,30 +70,18 @@
       ],
       "audio": "https://sphinx.acast.com/p/acast/s/micode-underscore/e/6b10db4d84e4ae0794ee25d5/media.mp3",
       "duree": 2598
-    },
-    {
-      "titre": "Ce hacker s'infiltre dans les plus grands événements : Roland-Garros, Ligue des champions, JO, ... | SkyZe [EX",
-      "date": "2026-11-30",
-      "noms": [
-        "Jeux Olympiques de Paris"
-      ],
-      "audio": "https://sphinx.acast.com/p/acast/s/micode-underscore/e/6b0ce6d227c247dbfda5ae94/media.mp3",
-      "duree": 3022
-    },
-    {
-      "titre": "Cette limite physique va faire tomber Nvidia | Steeve Morin",
-      "date": "2026-11-26",
-      "noms": [
-        "Steeve Morin",
-        "Goliath Nvidia"
-      ],
-      "audio": "https://sphinx.acast.com/p/acast/s/micode-underscore/e/6b07a14837fa8fa0c4cd373a/media.mp3",
-      "duree": 2612
     }
   ],
-  "derniere_activite": "2026-12-10",
+  "derniere_activite": "2026-12-17",
   "frequence_jours": 3,
   "passages": [
+    {
+      "t": "La trouvaille inquiétante d'un crypto-bro dans son Ledger | chronique Matthieu Lambda",
+      "d": "2026-12-14",
+      "n": [
+        "Matthieu Lambda"
+      ]
+    },
     {
       "t": "Pourquoi les devs réécrivent tout avec ce langage ? — Sylvestre Ledru (Mozilla) (rediff)",
       "d": "2026-12-07",
@@ -107,7 +107,7 @@
       ]
     },
     {
-      "t": "\"Moi, les images IA, je les repère de loin\" | Rony Abecidan",
+      "t": "Ce que sa machine voit dans une photo (et pas vous) | Rony Abecidan",
       "d": "2026-11-23",
       "n": [
         "Rony Abecidan"
@@ -432,14 +432,6 @@
       "n": [
         "Xavier Tytelman",
         "Guilhem de Marliave"
-      ]
-    },
-    {
-      "t": "La prouesse robotique derrière la livraison en 24h — Renaud Heitz (rediff)",
-      "d": "2026-01-29",
-      "n": [
-        "Renaud Heitz",
-        "Matthieu Lambda"
       ]
     }
   ]

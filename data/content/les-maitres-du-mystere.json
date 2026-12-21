@@ -56,6 +56,22 @@
   },
   "episodes_recents": [
     {
+      "titre": "[Joyeux Noël...] - Le Père Noël s'en va t'en guerre",
+      "date": "2026-12-15",
+      "noms": [
+        "Poquito Ramblas",
+        "Père Noël",
+        "Pierre Véry",
+        "Pierre Billard",
+        "André Popp",
+        "Jean-Marie Amato",
+        "Père Noël Poquito",
+        "Rosy Varte"
+      ],
+      "audio": "https://api.octopus.saooti.com/podcast/download/3188618.mp3?origin=rss&slug=itunes.apple.com",
+      "duree": 3081
+    },
+    {
       "titre": "[Parties de chasse] - À bout portant",
       "date": "2026-12-08",
       "noms": [
@@ -118,27 +134,22 @@
       ],
       "audio": "https://api.octopus.saooti.com/podcast/download/2848942.mp3?origin=rss&slug=itunes.apple.com",
       "duree": 2483
-    },
-    {
-      "titre": "[Parties de chasse] - La Flèche magique",
-      "date": "2026-11-10",
-      "noms": [
-        "En Guinée",
-        "Pierre Véry",
-        "Maurice Renault",
-        "René Guillot",
-        "Pierre Billard",
-        "André Popp",
-        "Gabriel de Rivage",
-        "Paris Inter"
-      ],
-      "audio": "https://api.octopus.saooti.com/podcast/download/2848932.mp3?origin=rss&slug=itunes.apple.com",
-      "duree": 2649
     }
   ],
-  "derniere_activite": "2026-12-08",
+  "derniere_activite": "2026-12-15",
   "frequence_jours": 7,
   "passages": [
+    {
+      "t": "[Joyeux Noël...] - Le Père Noël s'en va t'en guerre",
+      "d": "2026-12-15",
+      "n": [
+        "Joyeux Noël",
+        "Père Noël",
+        "Poquito Ramblas",
+        "Pierre Véry",
+        "Jean-Marie Amato"
+      ]
+    },
     {
       "t": "[Parties de chasse] - À bout portant",
       "d": "2026-12-08",
@@ -180,7 +191,7 @@
         "Pierre Véry",
         "Maurice Renault",
         "René Guillot",
-        "André Popp"
+        "Paris Inter"
       ]
     },
     {
@@ -191,7 +202,7 @@
         "Pierre Véry",
         "Maurice Renault",
         "René Guillot",
-        "André Popp"
+        "Gabriel de Rivage"
       ]
     },
     {
@@ -224,7 +235,7 @@
         "L'inspecteur Rivière",
         "Georges Vittel",
         "Georges Godebert",
-        "André Popp"
+        "Nicole Jamet"
       ]
     },
     {
@@ -233,9 +244,9 @@
       "n": [
         "Annie Vivien",
         "Jeanne Raylambert",
-        "André Popp",
         "Roger Régent",
-        "Jean Deloron"
+        "Jean Deloron",
+        "Silvia Monfort"
       ]
     },
     {
@@ -244,9 +255,9 @@
       "n": [
         "Marie Letore",
         "Bernard Latour",
-        "André Popp",
         "Raoul Guillet",
-        "Gaëtan Jor"
+        "Gaëtan Jor",
+        "Colette Ripert"
       ]
     },
     {
@@ -256,8 +267,8 @@
         "Barbara Mayo",
         "Joe Bushman",
         "Claude Dufresne",
-        "André Popp",
-        "Jacques Morel"
+        "Jacques Morel",
+        "Jean-Marie Fertey"
       ]
     },
     {
@@ -278,8 +289,8 @@
         "Grand Cirque Minervis",
         "André Domitien",
         "Jacques Fayet",
-        "André Popp",
-        "Louis Arbessier"
+        "Louis Arbessier",
+        "Marie-Jeanne Gardien"
       ]
     },
     {
@@ -289,8 +300,8 @@
         "Suzanne Fabiania",
         "Michel Baratier",
         "Jacques Fayet",
-        "André Popp",
-        "Roger Régent"
+        "Roger Régent",
+        "Charles Bassompierre"
       ]
     },
     {
@@ -310,9 +321,9 @@
       "n": [
         "Sœurs Bodin",
         "Jean-Pierre Ferrière",
-        "André Popp",
         "Madeleine Barbulée",
-        "Yvonne Clech"
+        "Yvonne Clech",
+        "Charlotte Clasis"
       ]
     },
     {
@@ -366,8 +377,8 @@
         "Sœurs Bodin",
         "Berthe Bodin",
         "Jean Pierre Ferriere",
-        "André Popp",
-        "Fanny Robiane"
+        "Fanny Robiane",
+        "Marie Jeanne Gardien"
       ]
     },
     {
@@ -553,8 +564,8 @@
         "Olivier Mesmin",
         "Francis Didelot",
         "Réalisation Pierre Billard",
-        "André Popp",
-        "Rosy Varte"
+        "Rosy Varte",
+        "Bernadette Lange"
       ]
     },
     {
@@ -563,9 +574,9 @@
       "n": [
         "Jacques Naucel",
         "Alain Franck",
-        "André Popp",
         "Inter Variétés",
-        "Jean Marie Fertey"
+        "Jean Marie Fertey",
+        "Jean Pierre Lituac"
       ]
     },
     {
@@ -574,9 +585,9 @@
       "n": [
         "Michel Gaineville",
         "Commissaire Parreau",
-        "André Popp",
         "Inter Variétés",
-        "Denise Bosc"
+        "Denise Bosc",
+        "Andrée Tainsy"
       ]
     },
     {
@@ -585,9 +596,9 @@
       "n": [
         "Jean Redon",
         "Monsieur Loudéac",
-        "André Popp",
         "Pierre Delbon",
-        "Arlette Thomas"
+        "Arlette Thomas",
+        "Julien Guiomar"
       ]
     },
     {
@@ -640,9 +651,9 @@
       "n": [
         "Mystère Mystère",
         "Jeannine Raylambert",
-        "André Popp",
         "Micheline Boudet",
-        "Dominique Paturel"
+        "Dominique Paturel",
+        "Robert Murzeau"
       ]
     },
     {
@@ -676,17 +687,6 @@
         "Fernand Privat",
         "Mystère Mystère",
         "Jeannine Raylambert"
-      ]
-    },
-    {
-      "t": "[Nourritures mortelles] - Cuisine bourgeoise",
-      "d": "2025-12-30",
-      "n": [
-        "Mystère Mystère",
-        "Cuisine Bourgeoise",
-        "Pierre Boileau",
-        "Thomas Narcejac",
-        "Réalisation Pierre Billard"
       ]
     }
   ]

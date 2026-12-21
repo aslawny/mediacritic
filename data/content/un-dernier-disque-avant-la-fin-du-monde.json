@@ -93,25 +93,29 @@
   "derniere_activite": "2026-12-06",
   "frequence_jours": 5,
   "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-21",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+    "source": "apple",
+    "boutique": "fr",
+    "tri": "mosthelpful",
+    "releve": "2026-12-21",
+    "extraits": [
+      {
+        "note": 5,
+        "auteur": "Pastaboxon",
+        "titre": "Excellent",
+        "texte": "C’est drôle, documenté, les sujets sont variés, et les anecdotes, nombreuses et parfois inédites. Keep up the good work"
+      },
+      {
+        "note": 5,
+        "auteur": "PierretteDeDie",
+        "titre": "J’adore",
+        "texte": "Intéressant, drôle, musical. J’ai pas besoin de plus. C’est génial"
+      },
+      {
+        "note": 5,
+        "auteur": "peteur pan",
+        "titre": "Super podcast",
+        "texte": "Un super podcast pour apprendre plein de choses sur la musique 😍"
+      }
     ]
   },
   "passages": [

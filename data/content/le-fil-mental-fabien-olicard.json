@@ -56,6 +56,12 @@
   },
   "episodes_recents": [
     {
+      "titre": "Soirée Annulée… Pourquoi ça nous Soulage Autant ?",
+      "date": "2026-12-14",
+      "audio": "https://sphinx.acast.com/p/open/s/6828908be8a66fad6d326f8c/e/6b1fb306015392f23f98c27e/media.mp3",
+      "duree": 1455
+    },
+    {
       "titre": "Pourquoi vous Redevenez un Ado chez vos Parents ?",
       "date": "2026-12-11",
       "audio": "https://sphinx.acast.com/p/open/s/6828908be8a66fad6d326f8c/e/6b0ea4ca4877b70392844f43/media.mp3",
@@ -78,17 +84,19 @@
       "date": "2026-11-30",
       "audio": "https://sphinx.acast.com/p/open/s/6828908be8a66fad6d326f8c/e/6b0941c1079ab0810cfcbc4f/media.mp3",
       "duree": 1343
-    },
-    {
-      "titre": "Vous dites S'il vous plaît à une Machine ?",
-      "date": "2026-11-27",
-      "audio": "https://sphinx.acast.com/p/open/s/6828908be8a66fad6d326f8c/e/6afedde0c838fad86f03251e/media.mp3",
-      "duree": 1394
     }
   ],
-  "derniere_activite": "2026-12-11",
-  "frequence_jours": 4,
+  "derniere_activite": "2026-12-14",
+  "frequence_jours": 3,
   "passages": [
+    {
+      "t": "Soirée Annulée… Pourquoi ça nous Soulage Autant ?",
+      "d": "2026-12-14",
+      "n": [
+        "Soirée Annulée",
+        "Soulage Autant"
+      ]
+    },
     {
       "t": "Pourquoi on ne Sait Jamais quoi Offrir… à ceux qu'on Aime ?",
       "d": "2026-12-04",
@@ -211,13 +219,6 @@
       "d": "2026-06-14",
       "n": [
         "Cache des Bouts"
-      ]
-    },
-    {
-      "t": "On ne Rit Presque pas parce que c’est Drôle",
-      "d": "2026-06-08",
-      "n": [
-        "Rit Presque"
       ]
     }
   ]
