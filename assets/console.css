@@ -149,6 +149,12 @@ html.mc-console .filter-btn.active,html.mc-console .sort-btn.active,html.mc-cons
 html.mc-console .filter-btn.indep-btn.active,html.mc-console .filter-btn.desirs-btn.active,
 html.mc-console .filter-btn.type-podcast.active,html.mc-console .filter-btn.type-youtube.active{
   background:var(--cs-noir)!important;color:var(--cs-led)!important;box-shadow:0 3px 0 #000!important}
+/* Filtre « Statut » : meme touche que le tri ; noire quand un statut est choisi */
+html.mc-console .mc-statut-filtre{background:var(--cs-touche);color:var(--cs-encre);border:0;border-radius:8px;box-shadow:var(--cs-touche-ombre)}
+html.mc-console .mc-statut-filtre select{color:var(--cs-encre)!important}
+html.mc-console .mc-statut-filtre option{background:var(--cs-touche);color:var(--cs-encre)}
+html.mc-console .mc-statut-filtre:has(option:checked:not([value=''])){background:var(--cs-noir);color:var(--cs-led);box-shadow:0 3px 0 #000}
+html.mc-console .mc-statut-filtre:has(option:checked:not([value=''])) select{color:var(--cs-led)!important}
 /* Action principale : touche orange, texte sombre (6:1) */
 html.mc-console .mcj-btn-1,html.mc-console .btn-mc,html.mc-console .ep-btn-episode,html.mc-console .mc-liste-pill{
   background:var(--cs-orange)!important;color:#121212!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 3px 0 #a8330a!important}

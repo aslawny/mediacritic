@@ -405,7 +405,14 @@ html.mc-app-ios .mch-logo span{display:none}
 .mc-statut-inactif{background:#4b5260;color:#fff}
 .mc-statut-cours{background:#34c77b;color:#062012}
 .mc-statut-date{align-self:center;margin:0 4px 0 6px;font-size:12px;color:var(--mc-text-2)}
-.mc-statut-filtre{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:12px 0}
+/* Filtre « Statut » : une pastille compacte, de la taille des boutons de tri */
+.mc-statut-filtre{display:inline-flex;align-items:center;gap:4px;margin:0;height:30px;padding:0 4px 0 11px;border-radius:20px;border:1px solid var(--mc-line-2);background:var(--mc-surface-2);color:var(--mc-text-2);font-size:12px;white-space:nowrap}
 .mc-statut-filtre[hidden]{display:none}
-.mc-statut-filtre label{font-size:14px;font-weight:600;color:var(--mc-text-2)}
-.mc-statut-filtre select{min-height:40px;max-width:100%;padding:0 12px;border-radius:8px;border:1px solid var(--mc-line-2);background:var(--mc-surface-2);color:var(--mc-text);font-size:14px;text-overflow:ellipsis}
+.mc-statut-filtre label{font-weight:500}
+.mc-statut-filtre select{height:28px;padding:0 2px;border:0;background:transparent;color:var(--mc-text);font-size:12px;font-weight:700;cursor:pointer}
+.mc-statut-filtre option{background:var(--mc-surface-2);color:var(--mc-text)}
+.mc-statut-filtre:focus-within{outline:2px solid var(--mc-orange,#e8622d);outline-offset:2px}
+.mc-statut-filtre select:focus{outline:0}
+.sort-bar .mc-statut-filtre{margin-left:auto}
+.mc-ligne-res{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px 16px;margin:8px 0 16px}
+.mc-ligne-res .results-info{margin:0}

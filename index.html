@@ -507,13 +507,6 @@
     <a class="mc-langue" href="catalogue.html?langue=pt" hreflang="pt"><img src="/assets/drapeaux/pt.svg" alt="" width="18" height="12" />Português</a>
     <a class="mc-langue" href="catalogue.html?langue=all">🌍 Toutes</a>
   </nav>
-  <p class="mc-statut-filtre"><label for="statut">Statut</label>
-    <select id="statut" autocomplete="off">
-      <option value="">Tous</option>
-      <option value="cours">En cours : un épisode depuis moins de 90 jours</option>
-      <option value="inactif">Inactif : aucun épisode depuis plus de 12 mois</option>
-      <option value="fini">Terminé : fin annoncée par le créateur</option>
-    </select></p>
   <div class="filters" id="filters-container">
     <button class="filter-btn active" data-cat="all">Tous</button>
     <button class="filter-btn mc-btn" data-cat="mc">⭐ Analysés par MediaCritic</button>
@@ -535,6 +528,13 @@
     <button class="sort-btn" data-sort="recent">🕐 Date</button>
     <button class="sort-btn" data-sort="rating">⭐ Note</button>
     <button class="sort-btn" data-sort="subs">👥 Abonnés</button>
+  <p class="mc-statut-filtre" title="En cours : un épisode depuis moins de 90 jours. Inactif : aucun épisode depuis plus de 12 mois. Terminé : fin annoncée par le créateur."><label for="statut">Statut</label>
+    <select id="statut" autocomplete="off">
+      <option value="">Tous</option>
+      <option value="cours">En cours</option>
+      <option value="inactif">Inactif</option>
+      <option value="fini">Terminé</option>
+    </select></p>
   </div>
 </div>
 
