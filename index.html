@@ -507,6 +507,13 @@
     <a class="mc-langue" href="catalogue.html?langue=pt" hreflang="pt"><img src="/assets/drapeaux/pt.svg" alt="" width="18" height="12" />Português</a>
     <a class="mc-langue" href="catalogue.html?langue=all">🌍 Toutes</a>
   </nav>
+  <p class="mc-statut-filtre"><label for="statut">Statut</label>
+    <select id="statut" autocomplete="off">
+      <option value="">Tous</option>
+      <option value="cours">En cours : un épisode depuis moins de 90 jours</option>
+      <option value="inactif">Inactif : aucun épisode depuis plus de 12 mois</option>
+      <option value="fini">Terminé : fin annoncée par le créateur</option>
+    </select></p>
   <div class="filters" id="filters-container">
     <button class="filter-btn active" data-cat="all">Tous</button>
     <button class="filter-btn mc-btn" data-cat="mc">⭐ Analysés par MediaCritic</button>
@@ -754,6 +761,8 @@ function mcVignette(u){
   let catalog=[],fuse=null,filtered=[],page=0,searchTerm='';
   // Multi-select: Set of active category keys. Empty = "Tous"
   let activeCats=new Set();
+  let statut='';   // filtre « Statut » ('' = tous), comme dans l'annuaire (21/12/2026)
+  const selStatut=document.getElementById('statut');
   let sortState={key:'none',dir:1}; // key='none' = ordre par défaut (MC en tête)
   const grid=document.getElementById('grid');
   const empty=document.getElementById('empty-state');
@@ -812,7 +821,7 @@ function mcVignette(u){
 
   function isPristine(){
     // MC en tête uniquement si le tri "Aucun" est sélectionné, sans filtre ni recherche
-    return sortState.key==='none' && activeCats.size===0 && searchTerm.length<2;
+    return sortState.key==='none' && activeCats.size===0 && !statut && searchTerm.length<2;
   }
 
   function sortFiltered(arr){
@@ -867,7 +876,7 @@ function mcVignette(u){
   }
   function applyFilters(){
     majRaccourci();
-    let base=catalog;
+    let base=statut?catalog.filter(i=>i.statut===statut):catalog;
     if(activeCats.size>0){
       const hasMc=activeCats.has('mc');
       const typeFilters=[...activeCats].filter(c=>c.startsWith('type:'));
@@ -909,7 +918,7 @@ function mcVignette(u){
     filtered=base._pertinence?base:sortFiltered(base);
     // Show/hide clear button
     const clearBtn=document.getElementById('clear-filters');
-    if(clearBtn) clearBtn.style.display=activeCats.size>0?'inline-flex':'none';
+    if(clearBtn) clearBtn.style.display=(activeCats.size>0||statut)?'inline-flex':'none';
     renderPage(true);
   }
 
@@ -968,7 +977,7 @@ function mcVignette(u){
   }
 
   window.clearAllFilters=function(){
-    activeCats.clear(); syncFilterUI(); page=0; applyFilters();
+    activeCats.clear(); statut=selStatut.value=''; syncFilterUI(); page=0; applyFilters();
   };
 
   // Chargement à la demande : le footer reste atteignable (plus de scroll infini)
@@ -989,6 +998,12 @@ function mcVignette(u){
     else{if(activeCats.has(cat))activeCats.delete(cat);else activeCats.add(cat);}
     syncFilterUI();
     page=0; applyFilters();
+  });
+
+  selStatut.addEventListener('change',()=>{
+    statut=selStatut.value; page=0; applyFilters();
+    loadFull();   // le catalogue leger n'a que 300 contenus : le total exact suit
+    try{if(window.gtag)gtag('event','statut_annuaire',{statut:statut||'tous',page:'accueil'});}catch(e){}
   });
 
   const urlQ=new URLSearchParams(location.search).get('q');
