@@ -414,3 +414,10 @@ if __name__ == "__main__":
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args()
     enrich(limit=a.limit, dry_run=a.dry_run)
+    if not a.dry_run:
+        # Statuts (21/12/2026) : une panne d'Apple ne bloque pas la nuit.
+        try:
+            import statuts
+            statuts.relire_apple()
+        except Exception as e:
+            print("  statuts : dates Apple non relues (%s)" % e)

@@ -21,6 +21,7 @@ from urllib.parse import quote
 import ecoute  # noqa: E402  lecteur du site (boutons Ecouter / + Ma liste)
 import rangs  # noqa: E402  bulletin du createur (encart « N° x », image de partage)
 import liens_episodes  # noqa: E402  « Aussi chez » sous les episodes (01/12/2026)
+import statuts  # noqa: E402  termine / inactif / en cours (21/12/2026)
 from desirs import section as desirs_section  # noqa: E402  categorie « Désirs & intimité »
 import fusion  # noqa: E402  fusion fiche + critique (pilote du 30/11/2026)
 import reco  # noqa: E402  « A decouvrir aussi » par ressemblance (06/12/2026)
@@ -1687,6 +1688,7 @@ def render_fiche(data):
 <script defer src="/assets/partage.js"></script>
 </body>
 </html>"""
+    html = statuts.poser(html, data)
     # Charte : en-tete et pied de page uniques, feuille mc.css (scripts/charte.py).
     html, _ = charte_appliquer(html, "annuaire", "b")
     return html
@@ -1965,6 +1967,11 @@ def update_catalog(all_data):
             catalog[-1]["twitch"] = True
         if desirs_section(d):   # page categories/podcasts-erotiques.html
             catalog[-1]["desirs"] = desirs_section(d)
+        _st, _j = statuts.statut(d)   # ruban des vignettes + filtre « Statut » (21/12/2026)
+        if _st:
+            catalog[-1]["statut"] = _st
+            if _st == "inactif":
+                catalog[-1]["depuis"] = _j.year
     with open(CATALOG, "w", encoding="utf-8") as f:
         json.dump(catalog, f, ensure_ascii=False, separators=(",", ":"))
     print(f"  catalog.json → {len(catalog)} entrées")
@@ -2226,6 +2233,9 @@ def main():
             generated += 1
 
     print(f"Generated: {generated}, Skipped: {skipped}, Updated: {updated}")
+
+    # Le statut depend de la date du jour : fiches non regenerees comprises.
+    statuts.poser_partout(all_data, FICHES_DIR)
 
     # Update catalog.json
     update_catalog(all_data)

@@ -628,6 +628,16 @@ elif _nm < 200:
     err(f"recherche : index data/mots incomplet ({_nm} fichiers)")
 else:
     print(f"  ✓ recherche : index des mots des descriptions ({_nm} fichiers), mots ignores identiques")
+# Statuts (21/12/2026) : « Termine » exige une preuve ecrite ; valeurs connues.
+_fins = json.loads((ROOT / "manifests" / "statuts-termines.json").read_text(encoding="utf-8"))
+_sans = [s for s, v in _fins.items() if not v.get("preuve") or not re.fullmatch(r"\d{4}-\d\d-\d\d", v.get("date", ""))]
+_cs = json.loads((ROOT / "data" / "catalog.json").read_text(encoding="utf-8"))
+_faux = [c["slug"] for c in _cs if c.get("statut") not in (None, "cours", "inactif", "fini")
+         or (c.get("statut") == "fini" and c["slug"] not in _fins) or (c.get("statut") == "inactif" and not c.get("depuis"))]
+if _sans or _faux:
+    err(f"statuts : fin sans preuve {_sans[:3]}, statut invalide {_faux[:3]}")
+else:
+    print(f"  ✓ statuts : {sum(1 for c in _cs if c.get('statut'))} contenus, {len(_fins)} fins annoncees avec preuve")
 # Rapport non bloquant : critique publiee mais pas encore traduite en anglais
 try:
     _en_pages = set(json.loads((ROOT / "i18n" / "en.json").read_text(encoding="utf-8")).get("pages", []))

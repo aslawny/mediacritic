@@ -929,7 +929,8 @@ function mcVignette(u){
       a.href=mc?mc.analyse:`fiches/${item.slug}.html`;
       const emoji=item.type==='youtube'?'📺':'🎙️';
       const cat1=item.categories&&item.categories[0]?esc(item.categories[0]):'';
-      const badge=(item.hasMediacritic?`<span class="mc-badge">MC Ép.${esc(mc?mc.ep:item.mcEpisode)}</span>`:'')
+      const badge=(item.statut==='fini'?'<span class="mc-ruban mc-ruban-fini"><b>Terminé</b></span>':item.statut==='inactif'?`<span class="mc-ruban mc-ruban-inactif"><b>Inactif</b><i>depuis ${+item.depuis}</i></span>`:'')
+        +(item.hasMediacritic?`<span class="mc-badge">MC Ép.${esc(mc?mc.ep:item.mcEpisode)}</span>`:'')
         +(item.independant?'<span class="mc-indep" title="Indépendant : hors médias, studios, marques et institutions">Indépendant</span>':'');
       function fmtSubs(n){if(!n)return'';if(n>=1e6)return(n/1e6).toFixed(1).replace('.0','')+'M abon.';if(n>=1e3)return Math.round(n/1e3)+'k abon.';return n+' abon.';}
       // Note de la plateforme (Apple ou abonnés YouTube) ET note MediaCritic

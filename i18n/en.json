@@ -135,6 +135,18 @@
   "podcast": "podcast"
  },
  "regles": [
+  ["^Dernier épisode le (\\d\\d/\\d\\d/\\d{4}) · Flux déclaré complet par l'émission$", "Last episode: $1 · Feed marked complete by the show"],
+  ["^Dernier épisode le (\\d\\d/\\d\\d/\\d{4}) · (.+)$", "Last episode: $1 · $2"],
+  ["^Dernière vidéo le (\\d\\d/\\d\\d/\\d{4}) · (.+)$", "Last video: $1 · $2"],
+  ["^depuis (\\d{4})$", "since $1"],
+  ["^Inactif depuis (\\d{4})$", "Inactive since $1"],
+  ["^Dernier épisode le (\\d\\d/\\d\\d/\\d{4})$", "Last episode: $1"],
+  ["^Dernière vidéo le (\\d\\d/\\d\\d/\\d{4})$", "Last video: $1"],
+  ["^Publiait chaque semaine environ — dernier contenu le (.+)\\.$", "Published roughly every week — latest content on $1."],
+  ["^Publiait quotidiennement — dernier contenu le (.+)\\.$", "Published daily — latest content on $1."],
+  ["^Publiait environ tous les (\\d+) jours — dernier contenu le (.+)\\.$", "Published roughly every $1 days — latest content on $2."],
+  ["^Publiait chaque mois environ — dernier contenu le (.+)\\.$", "Published roughly every month — latest content on $1."],
+  ["^Publiait environ deux fois par semaine — dernier contenu le (.+)\\.$", "Published about twice a week — latest content on $1."],
   [
    "^Anciennement « (.+) »$",
    "Formerly “$1”"
@@ -629,6 +641,16 @@
   ]
  ],
  "textes": {
+  "Fin annoncée par le créateur": "End announced by the creator",
+ "Statut": "Status",
+ "En cours : un épisode depuis moins de 90 jours": "Active: an episode in the last 90 days",
+ "Inactif : aucun épisode depuis plus de 12 mois": "Inactive: no episode for over 12 months",
+ "Terminé : fin annoncée par le créateur": "Ended: announced by the creator",
+ "Terminé": "Ended",
+ "Inactif": "Inactive",
+ "En cours": "Active",
+ "Aucun épisode depuis plus de 12 mois": "No episode for over 12 months",
+ "Un épisode publié dans les 90 derniers jours": "An episode published in the last 90 days",
   "Questions fréquentes": "Frequently asked questions",
   "Critique publiée le": "Review published on",
   "Ça monte ce mois-ci": "Rising this month",
