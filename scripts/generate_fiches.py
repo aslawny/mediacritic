@@ -1870,6 +1870,64 @@ def ecrire_descriptions(all_data, catalog):
     print(f"  data/desc : {len(par_cle)} sections, {ecrits} fichier(s) reecrit(s)")
 
 
+# Mots ignores par l'index des descriptions (meme liste que IGNORES dans
+# assets/moteur-recherche.js : controle dans ci_validate.py).
+MOTS_IGNORES = set("""alors apres au aussi autour autre autres aux avant avec avez avoir bien car ce cela ces cet cette ceux chaque chez com comme comment dans de depuis des donc du elle elles en encore entre es est et ete etre eux facon fait faire fois hebergeur html http https ici il ils informations je la le les leur leurs lui ma mais meme mes moi moins mon ne ni nos notre nous on ont ou par pas peu peut plus podcast podcasts pour pourquoi qu quand que quel quelle qui quoi sa sans se ses si son sont sous sur ta te tes toi ton tous tout toute toutes travers tres tu un une vers via voici vos votre vous www""".split())
+
+
+def norm_recherche(s):
+    """Meme normalisation que norm() d'assets/moteur-recherche.js."""
+    t = str(s or "").lower().replace("œ", "oe").replace("æ", "ae")
+    t = "".join(c for c in unicodedata.normalize("NFD", t) if not unicodedata.combining(c))
+    return re.sub(r"[^a-z0-9]+", " ", t).strip()
+
+
+def empreinte_slug(slug):
+    """FNV-1a 32 bits en base 36, 7 signes : identique a empreinte() du moteur."""
+    n = 0x811C9DC5
+    for o in slug.encode("ascii", "ignore"):
+        n = ((n ^ o) * 0x01000193) & 0xFFFFFFFF
+    s = ""
+    for _ in range(7):
+        n, r = divmod(n, 36)
+        s = "0123456789abcdefghijklmnopqrstuvwxyz"[r] + s
+    return s
+
+
+def ecrire_mots(all_data, catalog):
+    """data/mots/<2 lettres>.json = {mot: empreintes de slugs collees} pour les
+    mots des descriptions absents des 80 caracteres du catalogue (21/12/2026).
+    La recherche dans tout l'annuaire ne telecharge que le fichier du mot tape,
+    au lieu des 1,9 Mo de toutes les descriptions. Pas de texte ici, des mots."""
+    dossier = ROOT / "data" / "mots"
+    dossier.mkdir(exist_ok=True)
+    au_catalogue = {c["slug"]: c for c in catalog}
+    par_cle = {}
+    for d in all_data:
+        c = au_catalogue.get(d.get("slug"))
+        texte = d.get("description") or ""
+        if not c or len(texte) <= 80:
+            continue
+        # Adresses et mention de l'hebergeur : ni l'une ni l'autre ne decrit l'emission.
+        texte = re.sub(r"https?://\S+|www\.\S+", " ", texte)
+        texte = re.sub(r"(?:H[ée]berg[ée]|Hosted|Distribu[ée])[^.]{0,30}(?:par|by|on) .{0,40}?\. ?(?:Visitez|Visit|See) .{0,140}?(?:informations|information)\.?", " ", texte)
+        e = empreinte_slug(d["slug"])
+        for m in set(norm_recherche(texte).split()) - set(norm_recherche(c.get("description")).split()):
+            if 2 <= len(m) <= 24 and m not in MOTS_IGNORES:
+                par_cle.setdefault(m[:2], {}).setdefault(m, []).append(e)
+    ecrits = 0
+    for k, mots in par_cle.items():
+        sortie = dossier / f"{k}.json"
+        contenu = json.dumps({m: "".join(sorted(v)) for m, v in sorted(mots.items())}, separators=(",", ":")) + "\n"
+        if not sortie.exists() or sortie.read_text(encoding="utf-8") != contenu:
+            sortie.write_text(contenu, encoding="utf-8", newline="\n")
+            ecrits += 1
+    for p in dossier.glob("*.json"):
+        if p.stem not in par_cle:
+            p.unlink()
+    print(f"  data/mots : {len(par_cle)} fichiers, {ecrits} reecrit(s)")
+
+
 def update_catalog(all_data):
     catalog = []
     for d in sorted(all_data, key=lambda x: x.get("slug", "")):
@@ -1911,6 +1969,7 @@ def update_catalog(all_data):
         json.dump(catalog, f, ensure_ascii=False, separators=(",", ":"))
     print(f"  catalog.json → {len(catalog)} entrées")
     ecrire_descriptions(all_data, catalog)
+    ecrire_mots(all_data, catalog)
 
     # catalog-lite.json : sous-ensemble prioritaire chargé en premier par la
     # home (perf mobile). Contenus MC d'abord, puis les mieux notés/suivis.

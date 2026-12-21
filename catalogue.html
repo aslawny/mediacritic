@@ -563,7 +563,10 @@ function mcVignette(u){
 
     // Fuse search
     if (searchTerm.length >= 2 && fuse) {
-      const results = fuse.search(searchTerm, { limit: 200 });
+      // Descriptions entières (21/12/2026) : petit fichier du mot tapé, puis seconde passe.
+      const terme = searchTerm, attente = window.MCMoteur && MCMoteur.chargerMots ? MCMoteur.chargerMots(terme) : null;
+      if (attente) attente.then(ok => { if (ok && searchTerm === terme) applyFilters(); });
+      const results = fuse.search(searchTerm, { limit: fuse.chercher ? 20000 : 200, large: true });
       const slugSet = new Set(results.map(r => r.item.slug));
       base = base.filter(i => slugSet.has(i.slug));
       // Sort by fuse score

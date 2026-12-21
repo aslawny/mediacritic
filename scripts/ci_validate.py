@@ -616,6 +616,18 @@ if _perso:
     err(f"donnees personnelles : {len(_perso)} fichier(s) contiennent un identifiant du proprietaire : {_perso[:5]}")
 else:
     print("  ✓ donnees personnelles : aucun identifiant du proprietaire dans les fichiers publies")
+# Index des mots des descriptions (21/12/2026) : la liste des mots ignores doit
+# etre la meme dans le generateur et dans le moteur, sinon un mot tape ne
+# trouverait rien ; et l'index doit exister.
+_gm = re.search(r'MOTS_IGNORES = set\("""(.*?)"""', (ROOT / "scripts" / "generate_fiches.py").read_text(encoding="utf-8"), re.S)
+_jm = re.search(r'var IGNORES = \{\};\s*"(.*?)"\.split', (ROOT / "assets" / "moteur-recherche.js").read_text(encoding="utf-8"), re.S)
+_nm = len(list((ROOT / "data" / "mots").glob("*.json")))
+if not _gm or not _jm or _gm.group(1).split() != _jm.group(1).split():
+    err("recherche : mots ignores differents entre generate_fiches.py et moteur-recherche.js")
+elif _nm < 200:
+    err(f"recherche : index data/mots incomplet ({_nm} fichiers)")
+else:
+    print(f"  ✓ recherche : index des mots des descriptions ({_nm} fichiers), mots ignores identiques")
 # Rapport non bloquant : critique publiee mais pas encore traduite en anglais
 try:
     _en_pages = set(json.loads((ROOT / "i18n" / "en.json").read_text(encoding="utf-8")).get("pages", []))

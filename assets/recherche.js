@@ -318,6 +318,19 @@
     c.forEach(function (x, j) { x.classList.toggle('rq-actif', j === actifK); });
     c[actifK].scrollIntoView({ block: 'nearest' });
   }
+  // Les émissions trouvées plus loin dans les descriptions arrivent après coup,
+  // en fin de liste : on ne réaffiche que si elles ajoutent quelque chose.
+  function completerListe(q) {
+    var avant = resultats.length, k = actifK, haut = corps.scrollTop, vus = montres;
+    var f = FILTRES.filter(function (x) { return x[0] === filtre; })[0][2];
+    var r = fuse.chercher(q, { complet: dansSection && !!section, large: true }).filter(function (i) { return f(i) && enSection(i); });
+    if (r.length === avant) return;
+    resultats = r; majPuces(); afficher();
+    var ul = corps.querySelector('.rq-liste');
+    while (ul && montres < vus && montres < resultats.length) plus(ul);
+    coches(); tous(q);
+    corps.scrollTop = haut; if (k >= 0) surligner(k);
+  }
   function chercher() {
     actifK = -1;
     var q = champ.value.trim();
@@ -327,7 +340,10 @@
     var f = FILTRES.filter(function (x) { return x[0] === filtre; })[0][2];
     var avecDesc = dansSection && !!section;
     if (avecDesc && !descPret) { var att = chargerDesc(); if (att) att.then(function () { if (champ.value.trim() === q) chercher(); }); }
-    resultats = fuse.chercher(q, { complet: avecDesc }).filter(function (i) { return f(i) && enSection(i); });
+    // Tout l'annuaire : index des mots des descriptions (21/12/2026), chargé par petits fichiers.
+    var am = MCMoteur.chargerMots ? MCMoteur.chargerMots(q) : null;
+    if (am) am.then(function (ok) { if (ok && champ.value.trim() === q) completerListe(q); });
+    resultats = fuse.chercher(q, { complet: avecDesc, large: true }).filter(function (i) { return f(i) && enSection(i); });
     majPuces(); afficher(); coches();
     tous(q);
   }

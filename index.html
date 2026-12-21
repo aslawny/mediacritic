@@ -896,7 +896,10 @@ function mcVignette(u){
       });
     }
     if(searchTerm.length>=2&&fuse){
-      const res=fuse.search(searchTerm,{limit:300});
+      // Descriptions entières (21/12/2026) : petit fichier du mot tapé, puis seconde passe.
+      const terme=searchTerm,attente=window.MCMoteur&&MCMoteur.chargerMots?MCMoteur.chargerMots(terme):null;
+      if(attente)attente.then(ok=>{if(ok&&searchTerm===terme)applyFilters();});
+      const res=fuse.search(searchTerm,{limit:fuse.chercher?20000:300,large:true});
       const rang=new Map(res.map((r,k)=>[r.item.slug,k]));
       base=base.filter(i=>rang.has(i.slug));
       // Ordre par défaut + recherche : l'ordre du moteur (pertinence, puis
