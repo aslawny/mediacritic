@@ -52,6 +52,7 @@ ROOT = Path(__file__).parent.parent
 DATA = ROOT / "data"
 INTL = DATA / "content_intl"
 ETAT = DATA / "_intl_state.json"
+TOPS = DATA / "_tops_intl.json"
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"}
 
 LANGUES = ("en", "es", "de", "it", "pt")
@@ -168,6 +169,8 @@ def importer_top(etat, fr, intl, ids_fr, ids_intl, dry_run, duree=8 * 60):
     trackId du catalogue francais. Les fiches entrent avec note et episodes."""
     from concurrent.futures import ThreadPoolExecutor
     auj, fin, ajoutes, ecartes = date.today().isoformat(), time.time() + duree, 0, []
+    # Trackids du top de chaque pays : filtre « Pays » de l'annuaire (generate_fiches_intl).
+    tops = json.loads(TOPS.read_text(encoding="utf-8")) if TOPS.exists() else {}
     for pays in [p for lp in PAYS.values() for p in lp]:
         if time.time() > fin:
             print("  top : duree atteinte")
@@ -177,6 +180,7 @@ def importer_top(etat, fr, intl, ids_fr, ids_intl, dry_run, duree=8 * 60):
         if not entrees:
             print(f"  ! top {pays} illisible")
             continue
+        tops[pays.upper()] = [t for t in (((e.get("id") or {}).get("attributes") or {}).get("im:id") for e in entrees) if t]
         tids = [((e.get("id") or {}).get("attributes") or {}).get("im:id") for e in entrees]
         manque = [t for t in tids if t and t not in ids_fr and t not in ids_intl and t not in etat["vus"]]
         if not manque:
@@ -233,6 +237,8 @@ def importer_top(etat, fr, intl, ids_fr, ids_intl, dry_run, duree=8 * 60):
                 (INTL / f"{slug}.json").write_text(json.dumps(d, ensure_ascii=False, indent=2), encoding="utf-8")
         ajoutes += n
         print(f"  top {pays} : {n} ajoutees ({len(tids) - len(manque)} deja la)")
+    if not dry_run:
+        TOPS.write_text(json.dumps(tops, separators=(",", ":"), sort_keys=True), encoding="utf-8")
     for e in ecartes:
         print("    ecarte", e)
     print(f"  top {TOP} : {ajoutes} fiches ajoutees")

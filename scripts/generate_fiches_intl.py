@@ -83,6 +83,14 @@ def main():
         f, m = rendre(groupe, slugs_modifies)
         faits += f
         modifies += m
+    try:                             # pays dont l'emission est dans le top 50 Apple
+        tops = json.loads((ROOT / "data" / "_tops_intl.json").read_text(encoding="utf-8"))
+    except Exception:
+        tops = {}
+    par_tid = {}
+    for pays in sorted(tops):
+        for t in tops[pays]:
+            par_tid.setdefault(str(t), []).append(pays)
     catalogue = []
     for _, d in sorted(donnees, key=lambda x: x[1]["slug"]):
         ap = (d.get("platforms") or {}).get("apple") or {}
@@ -94,6 +102,8 @@ def main():
             "subscribers": ((d.get("platforms") or {}).get("youtube") or {}).get("subscribers"),
             "addedAt": d.get("addedAt") or "", "langue": d["langue"], "pays": d.get("pays", ""),
         })
+        if par_tid.get(str(ap.get("trackId"))):
+            catalogue[-1]["tops"] = par_tid[str(ap["trackId"])]
         if d.get("desirs"):
             catalogue[-1]["desirs"] = d["desirs"]
     neuf = json.dumps(catalogue, ensure_ascii=False, separators=(",", ":"))

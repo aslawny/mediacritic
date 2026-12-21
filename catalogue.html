@@ -413,6 +413,8 @@
     <button type="button" class="mc-langue" data-langue="de" aria-pressed="false"><img src="/assets/drapeaux/de.svg" alt="" width="18" height="12" />Deutsch</button>
     <button type="button" class="mc-langue" data-langue="it" aria-pressed="false"><img src="/assets/drapeaux/it.svg" alt="" width="18" height="12" />Italiano</button>
     <button type="button" class="mc-langue" data-langue="pt" aria-pressed="false"><img src="/assets/drapeaux/pt.svg" alt="" width="18" height="12" />Português</button>
+    <button type="button" class="mc-langue" data-langue="us" aria-pressed="false"><img src="/assets/drapeaux/us.svg" alt="" width="18" height="12" />USA</button>
+    <button type="button" class="mc-langue" data-langue="ca" aria-pressed="false"><img src="/assets/drapeaux/ca.svg" alt="" width="18" height="12" />Canada</button>
     <button type="button" class="mc-langue" data-langue="all" aria-pressed="false">🌍 Toutes</button>
   </div>
   <div class="filters" id="filters-container">
@@ -427,6 +429,8 @@
 
   <div class="mc-ligne-res">
   <div class="results-info" id="results-info"></div>
+  <p class="mc-statut-filtre mc-pays-filtre" hidden title="Podcasts : dans les classements Apple de ce pays. Chaînes YouTube : pays déclaré par la chaîne."><label for="pays">Pays</label>
+    <select id="pays" autocomplete="off"><option value="">Tous</option></select></p>
   <p class="mc-statut-filtre" title="En cours : un épisode depuis moins de 90 jours. Inactif : aucun épisode depuis plus de 12 mois. Terminé : fin annoncée par le créateur."><label for="statut">Statut</label>
     <select id="statut" autocomplete="off">
       <option value="">Tous</option>
@@ -573,6 +577,7 @@ function mcVignette(u){
     }
 
     if (statut) base = base.filter(i => i.statut === statut);
+    if (pays) base = parPopularite(base.filter(i => duPays(i, pays)), true);
 
     // Fuse search
     if (searchTerm.length >= 2 && fuse) {
@@ -643,7 +648,7 @@ function mcVignette(u){
             : `<div class="card-cover-placeholder">${emoji}</div>`
           }
           ${mcBadge}
-          <span class="card-langue" title="Langue de l'émission"><img src="/assets/drapeaux/${({en:'gb'})[item.langue] || item.langue || 'fr'}.svg" alt="" width="16" height="11">${String(item.langue || 'fr').toUpperCase()}</span>
+          <span class="card-langue" title="Langue de l'émission">${drapeau(item)}${String(item.langue || 'fr').toUpperCase()}</span>
         </div>
         <div class="card-body">
           <div class="card-title">${item.title}</div>
@@ -712,8 +717,45 @@ function mcVignette(u){
   // Langue parlee (23/11/2026) : le catalogue francais par defaut ; le
   // catalogue international (data/catalog-intl.json) n'est charge qu'a la
   // demande.
-  const LANGUES = ['fr', 'en', 'es', 'de', 'it', 'pt', 'all'];
+  // Drapeau des vignettes : la langue ; en anglais, le pays declare par la
+  // chaine YouTube, et rien pour un podcast (Apple ne donne pas son pays).
+  function drapeau(i){
+    const p=String(i.pays||'').toLowerCase(),l=i.langue||'fr';
+    const f=l!=='en'?l:(i.type==='youtube'&&['us','ca','gb','au','ie'].includes(p)?p:'');
+    return f?`<img src="/assets/drapeaux/${f}.svg" alt="" width="16" height="11">`:'';
+  }
+  // « USA » et « Canada » : raccourcis de pays, a cote des langues (21/12/2026).
+  const LANGUES = ['fr', 'en', 'es', 'de', 'it', 'pt', 'us', 'ca', 'all'];
   let langue = LANGUES.includes(urlParams.get('langue')) ? urlParams.get('langue') : 'fr';
+  const PAYS = { en: { US: 'États-Unis', CA: 'Canada', GB: 'Royaume-Uni', AU: 'Australie', IE: 'Irlande' },
+    es: { ES: 'Espagne', MX: 'Mexique', AR: 'Argentine', CO: 'Colombie', CL: 'Chili' },
+    de: { DE: 'Allemagne', AT: 'Autriche', CH: 'Suisse' }, pt: { BR: 'Brésil', PT: 'Portugal' } };
+  const selPays = document.getElementById('pays');
+  let pays = (urlParams.get('pays') || '').toUpperCase();
+  if (!(PAYS[langue] || {})[pays]) pays = '';
+  const duPays = (i, p) => i.pays === p || (i.tops || []).includes(p);
+  function majPays(l) {
+    const choix = PAYS[l] || {};
+    if (!choix[pays]) pays = '';
+    selPays.innerHTML = '<option value="">Tous</option>' + Object.keys(choix).map(p => `<option value="${p}">${choix[p]}</option>`).join('');
+    selPays.value = pays;
+    selPays.closest('p').hidden = !PAYS[l];
+    urlPays();
+  }
+  function urlPays() {
+    try {
+      const u = new URL(location.href);
+      if (pays) u.searchParams.set('pays', pays.toLowerCase()); else u.searchParams.delete('pays');
+      if (u.href !== location.href) history.replaceState(null, '', u.pathname + u.search);
+    } catch (e) {}
+  }
+  selPays.addEventListener('change', () => {
+    pays = selPays.value;
+    page = 0;
+    urlPays();
+    applyFilters();
+    try { if (window.gtag) gtag('event', 'pays_annuaire', { pays: pays || 'tous' }); } catch (e) {}
+  });
   let catalogFr = null, catalogIntl = null;
   const FUSE_OPTS = {
     keys: [
@@ -733,10 +775,12 @@ function mcVignette(u){
   // l'accueil : rang parmi les contenus du meme type (avis Apple, abonnes
   // YouTube), ici dans chaque langue. « Désirs & intimité » passe apres tout le
   // reste ; son filtre garde l'ordre de popularite.
-  function parPopularite(d) {
+  // `ensemble` : une seule liste (un pays) au lieu d'une par langue, pour que
+  // les chaines du pays montent en tete.
+  function parPopularite(d, ensemble) {
     const groupes = new Map(), note = new Map();
     d.forEach(i => {
-      const g = i.langue + (i.type === 'youtube' ? ':yt' : ':pod');
+      const g = (ensemble ? '' : i.langue) + (i.type === 'youtube' ? ':yt' : ':pod');
       if (!groupes.has(g)) groupes.set(g, []);
       groupes.get(g).push(i);
     });
@@ -760,7 +804,9 @@ function mcVignette(u){
       b.classList.toggle('active', on); b.setAttribute('aria-pressed', on ? 'true' : 'false');
     });
     catalog = l === 'fr' ? catalogFr : l === 'all' ? catalogFr.concat(catalogIntl)
+      : l === 'us' || l === 'ca' ? parPopularite(catalogIntl.filter(i => duPays(i, l.toUpperCase())), true)
       : catalogIntl.filter(i => i.langue === l);
+    majPays(l);
     fuse = indexRecherche(catalog);
     const aStatut = l === 'fr' || l === 'all';
     selStatut.closest('p').hidden = !aStatut;
