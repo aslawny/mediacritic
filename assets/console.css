@@ -371,10 +371,10 @@ html.cs-avec-barre .mc-apparence-bandeau{bottom:auto;top:70px}
 @media (max-width:560px){
   .cs-haut{padding-top:12px}
   .cs-haut .hero-left{padding:18px}
-  html.mc-console .mc-langues,html.mc-console .filters{flex-wrap:nowrap!important;overflow-x:auto;scrollbar-width:none;
+  html.mc-console .filters{flex-wrap:nowrap!important;overflow-x:auto;scrollbar-width:none;
     padding:2px 2px 6px;margin-left:-2px;margin-right:-2px}
-  html.mc-console .mc-langues::-webkit-scrollbar,html.mc-console .filters::-webkit-scrollbar{display:none}
-  html.mc-console .mc-langue,html.mc-console .filter-btn{flex:none}
+  html.mc-console .filters::-webkit-scrollbar{display:none}
+  html.mc-console .filter-btn{flex:none}
   .cs-dans-grille .mcj,.cs-dans-grille .mcj-cache{padding:16px}
 }
 @media (prefers-reduced-motion:reduce){html.cs-recherche-haut .cs-mini{animation:none}}

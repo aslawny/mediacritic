@@ -340,7 +340,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 .mc-langue.active{background:var(--mc-text);border-color:var(--mc-text);color:var(--mc-bg)}
 .mc-langue:focus-visible{outline:2px solid var(--mc-accent);outline-offset:2px}
 .card-langue{position:absolute;left:8px;top:8px;z-index:2;padding:2px 7px;border-radius:6px;background:rgba(10,14,22,.82);color:#fff;font-size:11px;font-weight:800;letter-spacing:.04em}
-@media (max-width:640px){.mc-langues{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.mc-langue{flex:none}}
+/* Mobile : langues et pays tous visibles, 3 par ligne (21/12/2026) */
+@media (max-width:640px){.mc-langues{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.mc-langues .mc-langue{justify-content:center;padding:0 4px;white-space:nowrap}}
 a.mc-langue,span.mc-langue{display:inline-flex;align-items:center;text-decoration:none}
 .filter-btn[hidden]{display:none!important}
 /* Langue du site : selecteur de l'en-tete (assets/i18n.js, 23/11/2026) */
