@@ -729,9 +729,28 @@ function mcVignette(u){
     if (window.MCMoteur) { try { return MCMoteur.creer(c); } catch (e) {} }
     return window.Fuse ? new Fuse(c, FUSE_OPTS) : null;
   }
+  // Hors francais : les plus populaires d'abord (21/12/2026). Meme mesure que
+  // l'accueil : rang parmi les contenus du meme type (avis Apple, abonnes
+  // YouTube), ici dans chaque langue. « Désirs & intimité » passe apres tout le
+  // reste ; son filtre garde l'ordre de popularite.
+  function parPopularite(d) {
+    const groupes = new Map(), note = new Map();
+    d.forEach(i => {
+      const g = i.langue + (i.type === 'youtube' ? ':yt' : ':pod');
+      if (!groupes.has(g)) groupes.set(g, []);
+      groupes.get(g).push(i);
+    });
+    const valeur = i => (i.type === 'youtube' ? i.subscribers : i.ratingCount) || 0;
+    groupes.forEach(l => {
+      l.sort((a, b) => valeur(b) - valeur(a));
+      l.forEach((i, k) => note.set(i, valeur(i) ? 1 - k / l.length : 0));
+    });
+    return d.slice().sort((a, b) => (a.desirs ? 1 : 0) - (b.desirs ? 1 : 0)
+      || note.get(b) - note.get(a) || (a.title || '').localeCompare(b.title || ''));
+  }
   function choisirLangue(l, depart) {
     if (l !== 'fr' && !catalogIntl) {
-      fetch('data/catalog-intl.json').then(r => r.json()).then(d => { catalogIntl = d; choisirLangue(l, depart); })
+      fetch('data/catalog-intl.json').then(r => r.json()).then(d => { catalogIntl = parPopularite(d); choisirLangue(l, depart); })
         .catch(() => { catalogIntl = []; choisirLangue(l, depart); });
       return;
     }
