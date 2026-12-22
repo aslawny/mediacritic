@@ -28,6 +28,17 @@
   "updatedAt": "2026-12-16",
   "episodes_recents": [
     {
+      "titre": "Hans Trapp : la vraie légende du croquemitaine de Noël en Alsace",
+      "date": "2026-12-13",
+      "noms": [
+        "Hans von Trotha",
+        "Hans Trapp",
+        "Casino du Vin"
+      ],
+      "audio": "https://sphinx.acast.com/p/open/s/64d0e973f39e080011494df0/e/6b1e526c418afd86e038b848/media.mp3",
+      "duree": 361
+    },
+    {
       "titre": "Saint Nicolas : le saloir, Hans Trapp et le Père Noël",
       "date": "2026-12-06",
       "noms": [
@@ -79,24 +90,9 @@
       ],
       "audio": "https://sphinx.acast.com/p/open/s/64d0e973f39e080011494df0/e/6aa286f97d9d1b1678b0dc89/media.mp3",
       "duree": 198
-    },
-    {
-      "titre": "Mathieu Wassler (Domaine Wassler, Blienschwiller) : l'Alsace bousculée par l'expérimentation",
-      "date": "2026-09-02",
-      "noms": [
-        "Mathieu Vassler",
-        "Château Henri Bonnaud",
-        "Grands Crus Vinzenberg",
-        "Sylvaner Tradition",
-        "Pinot Gris",
-        "Pinot Blanc",
-        "Pinot Noir"
-      ],
-      "audio": "https://sphinx.acast.com/p/open/s/64d0e973f39e080011494df0/e/6a969bd30cefab2730514570/media.mp3",
-      "duree": 2414
     }
   ],
-  "derniere_activite": "2026-12-06",
+  "derniere_activite": "2026-12-13",
   "frequence_jours": 7,
   "avis_publics": {
     "source": "apple",
@@ -125,6 +121,14 @@
     ]
   },
   "passages": [
+    {
+      "t": "Hans Trapp : la vraie légende du croquemitaine de Noël en Alsace",
+      "d": "2026-12-13",
+      "n": [
+        "Hans Trapp",
+        "Hans von Trotha"
+      ]
+    },
     {
       "t": "Saint Nicolas : le saloir, Hans Trapp et le Père Noël",
       "d": "2026-12-06",
@@ -552,13 +556,6 @@
       "n": [
         "Champagne Pierre Paillard",
         "Champagne Pierre Paillardduraisinetdespapilles"
-      ]
-    },
-    {
-      "t": "Jour 12: Le Noel de Zephir",
-      "d": "2025-12-12",
-      "n": [
-        "Noel de Zephir"
       ]
     }
   ]

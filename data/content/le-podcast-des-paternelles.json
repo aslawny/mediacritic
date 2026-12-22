@@ -30,6 +30,17 @@
   "updatedAt": "2026-12-16",
   "episodes_recents": [
     {
+      "titre": "Mathias Mlekuz : comment continuer à vivre après la perte de son fils ?",
+      "date": "2026-12-09",
+      "noms": [
+        "Mathias Mlekuz",
+        "Philippe Rebbot",
+        "Houssem Loussaief"
+      ],
+      "audio": "https://api.octopus.saooti.com/podcast/download/3212723.mp3?origin=rss",
+      "duree": 3242
+    },
+    {
       "titre": "Redouane Bougheraba : « La vraie réussite, c’est que ton enfant fasse ce qu’il aime »",
       "date": "2026-12-02",
       "noms": [
@@ -75,19 +86,9 @@
       ],
       "audio": "https://api.octopus.saooti.com/podcast/download/2882116.mp3?origin=rss",
       "duree": 2895
-    },
-    {
-      "titre": "Devenir père sans oublier d’où l’on vient : Abrège Frère se confie",
-      "date": "2026-10-07",
-      "noms": [
-        "Houssem Loussaïef",
-        "Abrège Frère"
-      ],
-      "audio": "https://api.octopus.saooti.com/podcast/download/2803197.mp3?origin=rss",
-      "duree": 2399
     }
   ],
-  "derniere_activite": "2026-12-02",
+  "derniere_activite": "2026-12-09",
   "frequence_jours": 11,
   "avis_publics": {
     "source": "apple",
@@ -116,6 +117,15 @@
     ]
   },
   "passages": [
+    {
+      "t": "Mathias Mlekuz : comment continuer à vivre après la perte de son fils ?",
+      "d": "2026-12-09",
+      "n": [
+        "Mathias Mlekuz",
+        "Philippe Rebbot",
+        "Houssem Loussaief"
+      ]
+    },
     {
       "t": "Redouane Bougheraba : « La vraie réussite, c’est que ton enfant fasse ce qu’il aime »",
       "d": "2026-12-02",
@@ -423,13 +433,6 @@
       "d": "2025-02-05",
       "n": [
         "Mathieu Madénian"
-      ]
-    },
-    {
-      "t": "[EXTRAIT] Le visage de Julien Cazarre en tant que papa",
-      "d": "2025-02-02",
-      "n": [
-        "Julien Cazarre"
       ]
     }
   ]

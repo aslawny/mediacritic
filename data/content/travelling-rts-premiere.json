@@ -28,6 +28,34 @@
   "updatedAt": "2026-12-16",
   "episodes_recents": [
     {
+      "titre": "Les chariots de feu (Chariots of Fire), Hugh Hudson, 1981",
+      "date": "2026-12-20",
+      "noms": [
+        "Hugh Hudson",
+        "Harold Abrahams",
+        "Eric Liddell",
+        "David Puttnam"
+      ],
+      "audio": "https://rts-aod-dd.akamaized.net/ww/d9cf4eb9-dcd8-3bfe-9c74-3264cb2f5f4d/ff4e06f2-a139-3f85-a6af-7b5e2e2e14c8.mp3",
+      "duree": 3360
+    },
+    {
+      "titre": "Love Actually, Richard Curtis, 2003",
+      "date": "2026-12-13",
+      "noms": [
+        "Love Actually de Richard Curtis",
+        "Love Actually",
+        "Hugh Grant",
+        "Liam Neeson",
+        "Emma Thompson",
+        "Colin Firth",
+        "Bill Nighy",
+        "Laura Linney"
+      ],
+      "audio": "https://rts-aod-dd.akamaized.net/ww/1a7c0c3b-1e05-35c9-ab31-799b676e6f55/9b86d1f5-bc1b-3a09-aa7b-be03fd39e3aa.mp3",
+      "duree": 3384
+    },
+    {
       "titre": "Ali G (Ali G Indahouse), Mark Mylod, 2002",
       "date": "2026-12-06",
       "noms": [
@@ -71,37 +99,9 @@
       ],
       "audio": "https://rts-aod-dd.akamaized.net/ww/bd60f39b-8181-32e2-9f11-2701d89d8f81/554f7091-ef7c-39f9-b624-08614ec8c137.mp3",
       "duree": 3362
-    },
-    {
-      "titre": "L'aile ou la cuisse, Claude Zidi, 1976",
-      "date": "2026-11-15",
-      "noms": [
-        "Louis de Funès",
-        "Claude Zidi",
-        "Charles Duchemin",
-        "Jacques Tricatel",
-        "Claude Gensac",
-        "Julien Guiomar"
-      ],
-      "audio": "https://rts-aod-dd.akamaized.net/ww/c10fe95a-5430-3441-b8bf-40811f8e9b8c/9345ac40-0ed7-37bc-90d4-b97a185cd0e8.mp3",
-      "duree": 3392
-    },
-    {
-      "titre": "Y a-t-il un pilote dans l'avion ? (Airplane!), David Zucker, Jerry Zucker et Jim Abrahams, 1980",
-      "date": "2026-11-08",
-      "noms": [
-        "Hot Shots",
-        "Scary Movie",
-        "Top Secret",
-        "Mel Brooks",
-        "Tour Montparnasse",
-        "Jim Abrahams"
-      ],
-      "audio": "https://rts-aod-dd.akamaized.net/ww/b0929c24-8784-3bcd-be8a-a6c75ca18a79/5ab862b1-b6aa-3bac-95fe-5378f4d1384f.mp3",
-      "duree": 3375
     }
   ],
-  "derniere_activite": "2026-12-06",
+  "derniere_activite": "2026-12-20",
   "frequence_jours": 6,
   "avis_publics": {
     "source": "apple",
@@ -130,6 +130,27 @@
     ]
   },
   "passages": [
+    {
+      "t": "Les chariots de feu (Chariots of Fire), Hugh Hudson, 1981",
+      "d": "2026-12-20",
+      "n": [
+        "Hugh Hudson",
+        "Harold Abrahams",
+        "Eric Liddell",
+        "David Puttnam"
+      ]
+    },
+    {
+      "t": "Love Actually, Richard Curtis, 2003",
+      "d": "2026-12-13",
+      "n": [
+        "Love Actually",
+        "Richard Curtis",
+        "Love Actually de Richard Curtis",
+        "Hugh Grant",
+        "Liam Neeson"
+      ]
+    },
     {
       "t": "Ali G (Ali G Indahouse), Mark Mylod, 2002",
       "d": "2026-12-06",
@@ -161,28 +182,6 @@
         "Barry Sonnenfeld",
         "Charles Addams",
         "Chas Addams"
-      ]
-    },
-    {
-      "t": "L'aile ou la cuisse, Claude Zidi, 1976",
-      "d": "2026-11-15",
-      "n": [
-        "Claude Zidi",
-        "Louis de Funès",
-        "Charles Duchemin",
-        "Jacques Tricatel",
-        "Claude Gensac"
-      ]
-    },
-    {
-      "t": "Y a-t-il un pilote dans l'avion ? (Airplane!), David Zucker, Jerry Zucker et Jim Abrahams, 1980",
-      "d": "2026-11-08",
-      "n": [
-        "David Zucker",
-        "Jerry Zucker",
-        "Jim Abrahams",
-        "Hot Shots",
-        "Scary Movie"
       ]
     }
   ]

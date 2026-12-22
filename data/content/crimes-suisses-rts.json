@@ -15,7 +15,7 @@
       "url": "https://podcasts.apple.com/fr/podcast/crimes-suisses-rts/id1725100587?uo=4",
       "trackId": 1725100587,
       "rating": 4.9,
-      "ratingCount": 73,
+      "ratingCount": 74,
       "episodeCount": 60
     }
   },
@@ -25,7 +25,7 @@
     "societe"
   ],
   "addedAt": "2026-10-14",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-22",
   "avis_publics": {
     "source": "apple",
     "boutique": "fr",
@@ -53,6 +53,16 @@
     ]
   },
   "episodes_recents": [
+    {
+      "titre": "Walter Stürm, le roi de l'évasion",
+      "date": "2026-12-10",
+      "noms": [
+        "Walter Stürm",
+        "Hans Wolff"
+      ],
+      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/04686730-b2bb-4818-b0a5-9939cc5cd0f4.mp3?_=1797549740",
+      "duree": 3411
+    },
     {
       "titre": "Le pervers meurtrier de Zollikerberg",
       "date": "2026-11-26",
@@ -89,20 +99,19 @@
       ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/0055f852-4e8f-48de-a3ae-f079a6a67b0e.mp3?_=1792707746",
       "duree": 3377
-    },
-    {
-      "titre": "Casse du siècle à Zurich",
-      "date": "2026-10-01",
-      "noms": [
-        "Andrea Pfalzgraf"
-      ],
-      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/2cdf9757-823d-419a-bd88-c0b77d01a22f.mp3?_=1791497251",
-      "duree": 3345
     }
   ],
-  "derniere_activite": "2026-11-26",
+  "derniere_activite": "2026-12-10",
   "frequence_jours": 14,
   "passages": [
+    {
+      "t": "Walter Stürm, le roi de l'évasion",
+      "d": "2026-12-10",
+      "n": [
+        "Walter Stürm",
+        "Hans Wolff"
+      ]
+    },
     {
       "t": "Le pervers meurtrier de Zollikerberg",
       "d": "2026-11-26",
@@ -493,15 +502,6 @@
       "n": [
         "Corinne Jaquet",
         "Chien Jaune"
-      ]
-    },
-    {
-      "t": "Quadruple meurtre de Noël en Argovie",
-      "d": "2024-10-17",
-      "n": [
-        "Christophe Champod",
-        "Université de Lausanne",
-        "Ecole de Sciences Criminelles"
       ]
     }
   ]

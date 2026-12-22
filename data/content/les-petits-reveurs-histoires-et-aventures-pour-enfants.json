@@ -17,7 +17,7 @@
       "url": "https://podcasts.apple.com/fr/podcast/les-petits-r%C3%AAveurs-histoires-et-aventures-pour-enfants/id1601852117?uo=2",
       "trackId": 1601852117,
       "rating": 3.6,
-      "ratingCount": 27,
+      "ratingCount": 28,
       "episodeCount": null
     }
   },
@@ -27,8 +27,26 @@
     "culture"
   ],
   "addedAt": "2026-07-15",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-22",
   "episodes_recents": [
+    {
+      "titre": "Suzon et le premier mot",
+      "date": "2026-12-16",
+      "noms": [
+        "Petits Rêveurs"
+      ],
+      "audio": "https://api.spreaker.com/download/episode/76983630/381346_suzon_et_le_premier_mot.mp3",
+      "duree": 215
+    },
+    {
+      "titre": "Ninon et la fenêtre numéro 24",
+      "date": "2026-12-09",
+      "noms": [
+        "Petits Rêveurs"
+      ],
+      "audio": "https://api.spreaker.com/download/episode/76896836/381078_ninon_et_la_fenetre_numero_24.mp3",
+      "duree": 445
+    },
     {
       "titre": "Saint Nicolas fait une pause",
       "date": "2026-12-02",
@@ -52,29 +70,9 @@
       "date": "2026-11-18",
       "audio": "https://api.spreaker.com/download/episode/76421199/309894_leonard_et_les_secrets_des_dieux_de_l_olympe.mp3",
       "duree": 578
-    },
-    {
-      "titre": "Oskar et le drakkar de la nuit",
-      "date": "2026-11-11",
-      "noms": [
-        "Petits Rêveurs",
-        "Sankt Hans"
-      ],
-      "audio": "https://api.spreaker.com/download/episode/76284346/378953_oskar_et_le_drakkar_de_la_nuit.mp3",
-      "duree": 510
-    },
-    {
-      "titre": "Le petit renard ose enfin !",
-      "date": "2026-11-04",
-      "noms": [
-        "Petits Rêveurs",
-        "Manon Memoli"
-      ],
-      "audio": "https://api.spreaker.com/download/episode/76154845/378601_le_petit_renard_ose_enfin.mp3",
-      "duree": 177
     }
   ],
-  "derniere_activite": "2026-12-02",
+  "derniere_activite": "2026-12-16",
   "frequence_jours": 7,
   "avis_publics": {
     "epuise": true,
@@ -279,13 +277,6 @@
       "d": "2026-01-21",
       "n": [
         "Home Run"
-      ]
-    },
-    {
-      "t": "Candice et son cousin grognon",
-      "d": "2025-12-31",
-      "n": [
-        "Alors Candice"
       ]
     }
   ]

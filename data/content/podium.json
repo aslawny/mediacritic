@@ -28,6 +28,15 @@
   "updatedAt": "2026-12-16",
   "episodes_recents": [
     {
+      "titre": "Podium #86 - Le parcours de Jean-Luc Hoffmann",
+      "date": "2026-12-08",
+      "noms": [
+        "Jean-Luc Hoffmann"
+      ],
+      "audio": "https://api.octopus.saooti.com/podcast/download/3201062.mp3?origin=rss",
+      "duree": 3344
+    },
+    {
       "titre": "Podium #85 - Le parcours de Roland Anstett",
       "date": "2026-10-23",
       "noms": [
@@ -62,20 +71,10 @@
       "date": "2026-06-26",
       "audio": "https://api.octopus.saooti.com/podcast/download/2592197.mp3?origin=rss",
       "duree": 3686
-    },
-    {
-      "titre": "Podium #81 - Le parcours de Cécile Sornin",
-      "date": "2026-06-05",
-      "noms": [
-        "Cécile Sornin",
-        "Charismatique Maire de Mulhouse"
-      ],
-      "audio": "https://api.octopus.saooti.com/podcast/download/2549830.mp3?origin=rss",
-      "duree": 3448
     }
   ],
-  "derniere_activite": "2026-10-23",
-  "frequence_jours": 35,
+  "derniere_activite": "2026-12-08",
+  "frequence_jours": 41,
   "avis_publics": {
     "source": "apple",
     "boutique": "fr",
@@ -103,6 +102,13 @@
     ]
   },
   "passages": [
+    {
+      "t": "Podium #86 - Le parcours de Jean-Luc Hoffmann",
+      "d": "2026-12-08",
+      "n": [
+        "Jean-Luc Hoffmann"
+      ]
+    },
     {
       "t": "Podium #85 - Le parcours de Roland Anstett",
       "d": "2026-10-23",
@@ -498,14 +504,6 @@
       "n": [
         "Pierre Meyer",
         "Royal Palace"
-      ]
-    },
-    {
-      "t": "PODIUM #38- LE PARCOURS DE SÉBASTIEN ROMÉ",
-      "d": "2022-01-31",
-      "n": [
-        "Chef Sébastien Romé",
-        "Burn Out"
       ]
     }
   ]

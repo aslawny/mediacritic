@@ -58,6 +58,38 @@
   },
   "episodes_recents": [
     {
+      "titre": "Les nouveautés de M. Castaing, marchand de jouets (en 1954)",
+      "date": "2026-12-19",
+      "noms": [
+        "Hélène Deudon",
+        "Lætitia Fourmond",
+        "Marie Laurence-Chérie",
+        "Ian Debeerst",
+        "Laurent Thomas",
+        "Julia Bousquet",
+        "Universal Production Music France",
+        "Céline Amadori"
+      ],
+      "audio": "https://api.octopus.saooti.com/podcast/download/3236211.mp3?origin=rss&slug=itunes.apple.com",
+      "duree": 321
+    },
+    {
+      "titre": "Hélène et Monique, lycéennes mobilisées et révoltées (en 1971)",
+      "date": "2026-12-12",
+      "noms": [
+        "Hélène Deudon",
+        "Lætitia Fourmond",
+        "Marie Laurence-Chérie",
+        "Ian Debeerst",
+        "Laurent Thomas",
+        "Julia Bousquet",
+        "Universal Production Music France",
+        "Céline Amadori"
+      ],
+      "audio": "https://api.octopus.saooti.com/podcast/download/3216381.mp3?origin=rss&slug=itunes.apple.com",
+      "duree": 469
+    },
+    {
       "titre": "Un jeune homme qui se cherche (en 1975)",
       "date": "2026-12-05",
       "noms": [
@@ -104,43 +136,33 @@
       ],
       "audio": "https://api.octopus.saooti.com/podcast/download/2931675.mp3?origin=rss&slug=itunes.apple.com",
       "duree": 403
-    },
-    {
-      "titre": "Un retraité s'est mis au patin à roulette (en 1975)",
-      "date": "2026-11-14",
-      "noms": [
-        "Jacques Paugam",
-        "Sandra Escamez",
-        "Lætitia Fourmond",
-        "Edith Monnier",
-        "Anouk Valverde",
-        "Ian Debeerst",
-        "Guillaume Solignat",
-        "Hugo Valentin"
-      ],
-      "audio": "https://api.octopus.saooti.com/podcast/download/2931647.mp3?origin=rss&slug=itunes.apple.com",
-      "duree": 250
-    },
-    {
-      "titre": "Sœur Marie du Saint-Esprit, une communiste entrée au couvent (en 1992)",
-      "date": "2026-11-07",
-      "noms": [
-        "Soeur Marie du Saint Esprit",
-        "Catherine Soullard",
-        "Sandra Escamez",
-        "Lætitia Fourmond",
-        "Ian Debeerst",
-        "Guillaume Solignat",
-        "Hugo Valentin",
-        "Universal Production Music France"
-      ],
-      "audio": "https://api.octopus.saooti.com/podcast/download/2931589.mp3?origin=rss&slug=itunes.apple.com",
-      "duree": 786
     }
   ],
-  "derniere_activite": "2026-12-05",
+  "derniere_activite": "2026-12-19",
   "frequence_jours": 7,
   "passages": [
+    {
+      "t": "Les nouveautés de M. Castaing, marchand de jouets (en 1954)",
+      "d": "2026-12-19",
+      "n": [
+        "Hélène Deudon",
+        "Marie Laurence-Chérie",
+        "Laurent Thomas",
+        "Julia Bousquet",
+        "Universal Production Music France"
+      ]
+    },
+    {
+      "t": "Hélène et Monique, lycéennes mobilisées et révoltées (en 1971)",
+      "d": "2026-12-12",
+      "n": [
+        "Hélène Deudon",
+        "Marie Laurence-Chérie",
+        "Laurent Thomas",
+        "Julia Bousquet",
+        "Universal Production Music France"
+      ]
+    },
     {
       "t": "Un jeune homme qui se cherche (en 1975)",
       "d": "2026-12-05",
@@ -637,28 +659,6 @@
         "Bernard Linginbühl",
         "Franck Couillard",
         "Clara De Antoni"
-      ]
-    },
-    {
-      "t": "1966 - Robert, collectionneur de vieux jouets",
-      "d": "2025-12-27",
-      "n": [
-        "Production Suzy Hannier",
-        "Stéphanie Place",
-        "Stéphane Rives",
-        "Guillaume Solignat",
-        "Clara De Antoni"
-      ]
-    },
-    {
-      "t": "1984 - Patricia et les sapins de noël de son enfance",
-      "d": "2025-12-20",
-      "n": [
-        "Traditions de Noël",
-        "Réalisation Raymond Oster",
-        "Stéphanie Place",
-        "Stéphane Rives",
-        "Guillaume Solignat"
       ]
     }
   ]

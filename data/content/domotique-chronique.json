@@ -28,6 +28,16 @@
   "updatedAt": "2026-12-16",
   "episodes_recents": [
     {
+      "titre": "orjson : la faille qui a fait trembler la domotique Home Assistant",
+      "date": "2026-12-14",
+      "noms": [
+        "Nabu Casa",
+        "Home Assistant Link"
+      ],
+      "audio": "https://www.buzzsprout.com/1961508/episodes/20269643-orjson-la-faille-qui-a-fait-trembler-la-domotique-home-assistant.mp3",
+      "duree": 618
+    },
+    {
       "titre": "Home Assistant : Créez un tableau de bord avec votre maison en 3D isométrique",
       "date": "2026-10-29",
       "noms": [
@@ -59,19 +69,9 @@
       ],
       "audio": "https://www.buzzsprout.com/1961508/episodes/19478330-la-domotique-en-vacances-checklist-et-simulation-de-presence-intelligente.mp3",
       "duree": 1025
-    },
-    {
-      "titre": "L'IA prend de contrôle de Home Assistant pour tout faire simplement avec HA MCP",
-      "date": "2026-06-29",
-      "noms": [
-        "Home Assistant",
-        "Domotique Chronique"
-      ],
-      "audio": "https://www.buzzsprout.com/1961508/episodes/19377351-l-ia-prend-de-controle-de-home-assistant-pour-tout-faire-simplement-avec-ha-mcp.mp3",
-      "duree": 1098
     }
   ],
-  "derniere_activite": "2026-10-29",
+  "derniere_activite": "2026-12-14",
   "frequence_jours": 33,
   "avis_publics": {
     "epuise": true,
@@ -96,6 +96,14 @@
     ]
   },
   "passages": [
+    {
+      "t": "orjson : la faille qui a fait trembler la domotique Home Assistant",
+      "d": "2026-12-14",
+      "n": [
+        "Nabu Casa",
+        "Home Assistant Link"
+      ]
+    },
     {
       "t": "Proxy Bluetooth ESPHome : le Bluetooth fiable dans Home Assistant",
       "d": "2026-09-29",

@@ -29,6 +29,29 @@
   "updatedAt": "2026-12-16",
   "episodes_recents": [
     {
+      "titre": "Hunger Games 1",
+      "date": "2026-12-20",
+      "noms": [
+        "Hunger Games",
+        "Alors Hunger Games",
+        "Katniss Everdeen",
+        "Tom Holland",
+        "Body Peint"
+      ],
+      "audio": "https://sphinx.acast.com/p/open/s/6474db720b87a300106602f9/e/6b269f9e27215b3ab4e8242c/media.mp3",
+      "duree": 8817
+    },
+    {
+      "titre": "X-Men (2000)",
+      "date": "2026-12-13",
+      "noms": [
+        "Avengers Doomsday",
+        "Charles Xavier"
+      ],
+      "audio": "https://sphinx.acast.com/p/open/s/6474db720b87a300106602f9/e/6b0f03a039ef93f6fbff1e8e/media.mp3",
+      "duree": 7245
+    },
+    {
       "titre": "La Plage",
       "date": "2026-12-06",
       "noms": [
@@ -59,32 +82,9 @@
       ],
       "audio": "https://sphinx.acast.com/p/open/s/6474db720b87a300106602f9/e/6af5094a13c30781a3ed2122/media.mp3",
       "duree": 5646
-    },
-    {
-      "titre": "Nos Etoiles Contraire",
-      "date": "2026-11-15",
-      "noms": [
-        "Etoiles Contraire",
-        "Hazel Grace",
-        "Augustus Waters"
-      ],
-      "audio": "https://sphinx.acast.com/p/open/s/6474db720b87a300106602f9/e/6af5088013c30781a3ecdf30/media.mp3",
-      "duree": 8268
-    },
-    {
-      "titre": "Spider-Man 2 (2004)",
-      "date": "2026-11-08",
-      "noms": [
-        "Peter Parker",
-        "Mary Jane",
-        "Harry Osborn",
-        "Otto Octavius"
-      ],
-      "audio": "https://sphinx.acast.com/p/open/s/6474db720b87a300106602f9/e/6ae330b66e82d8489f73eb89/media.mp3",
-      "duree": 6547
     }
   ],
-  "derniere_activite": "2026-12-06",
+  "derniere_activite": "2026-12-20",
   "frequence_jours": 7,
   "avis_publics": {
     "source": "apple",
@@ -113,6 +113,25 @@
     ]
   },
   "passages": [
+    {
+      "t": "Hunger Games 1",
+      "d": "2026-12-20",
+      "n": [
+        "Hunger Games",
+        "Alors Hunger Games",
+        "Katniss Everdeen",
+        "Tom Holland",
+        "Body Peint"
+      ]
+    },
+    {
+      "t": "X-Men (2000)",
+      "d": "2026-12-13",
+      "n": [
+        "Avengers Doomsday",
+        "Charles Xavier"
+      ]
+    },
     {
       "t": "La Plage",
       "d": "2026-12-06",
@@ -535,23 +554,6 @@
         "Basic Instinct",
         "Sharon Stone",
         "Michael Douglas"
-      ]
-    },
-    {
-      "t": "Jamais Plus - It Ends With Us",
-      "d": "2025-10-05",
-      "n": [
-        "Jamais Plus",
-        "It Ends With Us"
-      ]
-    },
-    {
-      "t": "Thor 3 - Ragnarok",
-      "d": "2025-09-28",
-      "n": [
-        "Thor Ragnarok",
-        "Poubelle City",
-        "Jeff Goldblum"
       ]
     }
   ]

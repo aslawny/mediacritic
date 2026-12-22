@@ -15,7 +15,7 @@
       "url": "https://podcasts.apple.com/fr/podcast/question-genre-rts-premi%C3%A8re/id1611519599?uo=4",
       "trackId": 1611519599,
       "rating": 4.9,
-      "ratingCount": 62,
+      "ratingCount": 64,
       "episodeCount": 60
     }
   },
@@ -25,8 +25,17 @@
     "psychologie"
   ],
   "addedAt": "2026-06-03",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-22",
   "episodes_recents": [
+    {
+      "titre": "Charlotte Finet, « La blague a assez duré »",
+      "date": "2026-12-18",
+      "noms": [
+        "Charlotte Finet"
+      ],
+      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/1f140c17-ea99-47f8-9c06-e983cd361c96.mp3?_=1797626250",
+      "duree": 2589
+    },
     {
       "titre": "Lakna, « Kiwi avec la peau »",
       "date": "2026-12-04",
@@ -63,18 +72,9 @@
       ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/30ec41c6-c46d-496e-9d24-490907fe229d.mp3?_=1793392659",
       "duree": 2837
-    },
-    {
-      "titre": "Peggy Avez, ce que le ménage fait à l’esprit",
-      "date": "2026-10-23",
-      "noms": [
-        "Peggy Avez"
-      ],
-      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/6b6a49d7-add3-46f2-bd5b-f93f9d19ca58.mp3?_=1792784265",
-      "duree": 2538
     }
   ],
-  "derniere_activite": "2026-12-04",
+  "derniere_activite": "2026-12-18",
   "frequence_jours": 7,
   "avis_publics": {
     "source": "apple",
@@ -103,6 +103,13 @@
     ]
   },
   "passages": [
+    {
+      "t": "Charlotte Finet, « La blague a assez duré »",
+      "d": "2026-12-18",
+      "n": [
+        "Charlotte Finet"
+      ]
+    },
     {
       "t": "Lakna, « Kiwi avec la peau »",
       "d": "2026-12-04",
@@ -453,13 +460,6 @@
       "d": "2025-05-09",
       "n": [
         "Marie Albert"
-      ]
-    },
-    {
-      "t": "La Carologie: une chambre à soi et une caméra",
-      "d": "2025-05-02",
-      "n": [
-        "Carolina Gonzalez"
       ]
     }
   ]

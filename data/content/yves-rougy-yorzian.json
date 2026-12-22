@@ -28,20 +28,47 @@
   "updatedAt": "2026-07-22",
   "episodes_recents": [
     {
-      "titre": "Que se passe-t-il avec la cryptographie ? On analyse la publication de la NSA",
-      "date": "2026-12-06",
+      "titre": "Live vacances avec @MemoireMorte",
+      "date": "2026-12-20",
       "noms": [
         "Yorzian Si"
       ],
-      "video": "uvTfJuF7Rjg"
+      "video": "rhPVMUqxFWA"
+    },
+    {
+      "titre": "On explore Qwen4 sous plusieurs quants, et on le teste un peu",
+      "date": "2026-12-13",
+      "noms": [
+        "Sparse Attention",
+        "Multi-Token Prediction",
+        "Tests Snake",
+        "Open Source Experience Paris"
+      ],
+      "video": "ATIChD-hy1c"
+    },
+    {
+      "titre": "Les US veulent bloquer la distribution de modèle d'IA ouverts ?",
+      "date": "2026-12-12",
+      "noms": [
+        "Open Source Experience Paris",
+        "Action Plan",
+        "Hugging Face"
+      ],
+      "video": "l2ueMS9a5VQ"
     },
     {
       "titre": "Que se passe-t-il avec la cryptographie ? On analyse la publication de la NSA",
       "date": "2026-12-06",
       "noms": [
-        "Yorzian Si"
+        "L'algorithme de Grover",
+        "Harvest Now",
+        "Decrypt Later",
+        "Filippo Valsorda",
+        "Bruce Schneier",
+        "Nadim Kobeissi",
+        "L'avis de Daniel"
       ],
-      "video": "l2ueMS9a5VQ"
+      "video": "uvTfJuF7Rjg"
     },
     {
       "titre": "Discussion libre et Questions/Réponses",
@@ -50,40 +77,30 @@
         "Yorzian Si"
       ],
       "video": "_uh_9oYh2ck"
-    },
-    {
-      "titre": "Papotage cyber: encore une semaine de fou",
-      "date": "2026-11-22",
-      "noms": [
-        "Yorzian Si"
-      ],
-      "video": "QqOOVtk1k2A"
-    },
-    {
-      "titre": "Actus tech: Kernel Linux, BSD, RHEL, Asahi, Bitwarden, Synaptics et RHEL",
-      "date": "2026-11-15",
-      "noms": [
-        "Noyau Linux",
-        "Red Hat",
-        "Sealed Images",
-        "Asahi Linux",
-        "Yorzian Si"
-      ],
-      "video": "QOsxsG4RlHM"
     }
   ],
-  "derniere_activite": "2026-12-06",
+  "derniere_activite": "2026-12-20",
   "frequence_jours": 5,
   "videos": [
+    {
+      "titre": "Live vacances avec @MemoireMorte",
+      "date": "2026-12-20",
+      "video": "rhPVMUqxFWA"
+    },
+    {
+      "titre": "On explore Qwen4 sous plusieurs quants, et on le teste un peu",
+      "date": "2026-12-13",
+      "video": "ATIChD-hy1c"
+    },
+    {
+      "titre": "Les US veulent bloquer la distribution de modèle d'IA ouverts ?",
+      "date": "2026-12-12",
+      "video": "l2ueMS9a5VQ"
+    },
     {
       "titre": "Que se passe-t-il avec la cryptographie ? On analyse la publication de la NSA",
       "date": "2026-12-06",
       "video": "uvTfJuF7Rjg"
-    },
-    {
-      "titre": "Que se passe-t-il avec la cryptographie ? On analyse la publication de la NSA",
-      "date": "2026-12-06",
-      "video": "l2ueMS9a5VQ"
     },
     {
       "titre": "Discussion libre et Questions/Réponses",
@@ -139,19 +156,39 @@
       "titre": "Analyse de l'attaque Supply-Chain Ledger",
       "date": "2026-10-12",
       "video": "NyQaqUoNjBo"
-    },
-    {
-      "titre": "Soirée papotage",
-      "date": "2026-10-10",
-      "video": "RwxYdN-4op0"
-    },
-    {
-      "titre": "Docker: Les images et les Dockerfiles",
-      "date": "2026-10-04",
-      "video": "E6oxn-kLlVY"
     }
   ],
   "passages": [
+    {
+      "t": "On explore Qwen4 sous plusieurs quants, et on le teste un peu",
+      "d": "2026-12-13",
+      "n": [
+        "Sparse Attention",
+        "Multi-Token Prediction",
+        "Tests Snake",
+        "Open Source Experience Paris"
+      ]
+    },
+    {
+      "t": "Les US veulent bloquer la distribution de modèle d'IA ouverts ?",
+      "d": "2026-12-12",
+      "n": [
+        "Open Source Experience Paris",
+        "Action Plan",
+        "Hugging Face"
+      ]
+    },
+    {
+      "t": "Que se passe-t-il avec la cryptographie ? On analyse la publication de la NSA",
+      "d": "2026-12-06",
+      "n": [
+        "L'algorithme de Grover",
+        "Harvest Now",
+        "Decrypt Later",
+        "Filippo Valsorda",
+        "Bruce Schneier"
+      ]
+    },
     {
       "t": "Actus tech: Kernel Linux, BSD, RHEL, Asahi, Bitwarden, Synaptics et RHEL",
       "d": "2026-11-15",
