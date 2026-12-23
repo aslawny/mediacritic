@@ -201,12 +201,13 @@ jobs:
       - name: Catalogue international
         working-directory: site
         continue-on-error: true
-        timeout-minutes: 15
+        timeout-minutes: 25
         run: |
           if [ -f "scripts/import_international.py" ]; then
-            # Section « Desire & intimacy » de chaque langue (23/11/2026)
-            python scripts/import_international.py --desirs --max 15 || true
-            python scripts/import_international.py --max 250
+            # Top 50 et genres D'ABORD : « --desirs » epuisait le quota Apple et
+            # bloquait tout le reste (24/12/2026). 40 par nuit : taille du site.
+            python scripts/import_international.py --max 40 || true
+            python scripts/import_international.py --desirs --max 2 || true
           fi
           if [ -f "scripts/generate_fiches_intl.py" ]; then
             python scripts/generate_fiches_intl.py
