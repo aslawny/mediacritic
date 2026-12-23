@@ -28,6 +28,7 @@ PAGES = {
     "qui-sommes-nous.html": ("equipe", None),
     "contact.html": (None, None),
     "mentions-legales.html": (None, "b"),
+    "signaler-un-contenu.html": (None, "b"),
     "fiche.html": ("annuaire", "b"),       # gabarit de secours (noindex)
     "404.html": (None, None),              # page introuvable (noindex)
     "hors-ligne.html": (None, None),       # page sans réseau, servie par sw.js (noindex)

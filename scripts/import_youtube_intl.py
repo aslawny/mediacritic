@@ -30,6 +30,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 import enrich_episodes  # noqa: E402
+import exclusions  # noqa: E402
 from import_international import INTL, DATA, ROOT, charger, slugify  # noqa: E402
 
 TOP = 50
@@ -191,6 +192,9 @@ def main():
         neufs = 0
         for d, eps, derniere, freq, vids, rub, lg in gardes:
             if d["cid"] in pris_fr or d["cid"] in pris:
+                continue
+            if exclusions.haut_risque(d["description"]):
+                rejets["plateforme adulte"] += 1
                 continue
             base = slugify(d["titre"]) or slugify(d["url"].rsplit("@", 1)[-1])
             for slug in (base, f"{base}-youtube", f"{base}-{p.lower()}", f"{base}-youtube-{p.lower()}"):

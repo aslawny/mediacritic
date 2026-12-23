@@ -80,6 +80,7 @@ PARENTS.update({1489: ["actualite", "news"], 1533: ["sciences", "vulgarisation"]
                 1511: ["societe", "politique"]})
 sys.path.insert(0, str(Path(__file__).parent))
 from apple_genre_map import categories_from_apple  # noqa: E402  libelles francais
+import exclusions  # noqa: E402  fiches a haut risque : jamais importees
 import desirs_intl  # noqa: E402  « Desire & intimacy » par langue (23/11/2026)
 
 
@@ -138,7 +139,10 @@ def flux(feed_url):
     m = re.search(r"<language>\s*(?:<!\[CDATA\[\s*)?([A-Za-z]{2})\b", tete)
     d = (re.search(r"<itunes:summary>(.*?)</itunes:summary>", tete, re.S)
          or re.search(r"<description>(.*?)</description>", tete, re.S))
-    return (m.group(1).lower() if m else None), (texte(d.group(1))[:1500] if d else "")
+    code = m.group(1).lower() if m else None
+    if code in LANGUES and exclusions.haut_risque(lire(feed_url, ko=512)):
+        return "exclu", ""       # lien vers une plateforme adulte : pas d'import
+    return code, (texte(d.group(1))[:1500] if d else "")
 
 
 def note_apple(track_id, pays):
@@ -434,7 +438,7 @@ def main():
 
     fr = charger(DATA / "content")
     intl = charger(INTL)
-    ids_fr = {str(((d.get("platforms") or {}).get("apple") or {}).get("trackId")) for d in fr.values()}
+    ids_fr = {str(((d.get("platforms") or {}).get("apple") or {}).get("trackId")) for d in fr.values()} | exclusions.EXCLUS
     ids_intl = {str(((d.get("platforms") or {}).get("apple") or {}).get("trackId")) for d in intl.values()}
     compte = {k: 0 for k in LANGUES}
     for d in intl.values():

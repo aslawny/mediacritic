@@ -354,6 +354,7 @@ def pied():
         '<li><a href="/contact.html">Contact</a></li>',
         '<li><a href="/contact.html#proposer">Proposer une émission</a></li>',  # 30/11/2026
         '<li><a href="/mentions-legales.html">Mentions légales</a></li>',
+        '<li><a href="/signaler-un-contenu.html">Signaler un contenu</a></li>',  # 23/12/2026
         '</ul></div>',
         '<div><p class="mcf-t">Catégories</p><ul>', cats, '</ul></div>',
         '<div><p class="mcf-t">Écouter</p><ul>', ecouter, '</ul></div>',

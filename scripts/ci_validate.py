@@ -638,6 +638,18 @@ if _sans or _faux:
     err(f"statuts : fin sans preuve {_sans[:3]}, statut invalide {_faux[:3]}")
 else:
     print(f"  ✓ statuts : {sum(1 for c in _cs if c.get('statut'))} contenus, {len(_fins)} fins annoncees avec preuve")
+# Fiches a haut risque (23/12/2026) : un identifiant exclu ne revient jamais.
+sys.path.insert(0, str(ROOT / "scripts"))
+import exclusions as _ex  # noqa: E402
+_rev = [p.name for _d in ("content", "content_intl") for p in (ROOT / "data" / _d).glob("*.json")
+        if _ex.est_exclu(json.loads(p.read_text(encoding="utf-8-sig")))]
+_rx_ex = re.compile(r"podcasts\.apple\.com/[^\"\s]*id(?:" + "|".join(sorted(_ex.EXCLUS)) + r")\b") if _ex.EXCLUS else None
+if _rx_ex:
+    _rev += [p.name for p in (ROOT / "fiches").glob("*.html") if _rx_ex.search(p.read_text(encoding="utf-8"))]
+if _rev:
+    err(f"exclusions : {len(_rev)} fiche(s) exclue(s) de retour, ex. {_rev[:3]}")
+else:
+    print(f"  ✓ exclusions : {len(_ex.EXCLUS)} identifiants a haut risque, aucun publie")
 # Rapport non bloquant : critique publiee mais pas encore traduite en anglais
 try:
     _en_pages = set(json.loads((ROOT / "i18n" / "en.json").read_text(encoding="utf-8")).get("pages", []))

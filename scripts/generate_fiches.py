@@ -20,6 +20,7 @@ from independance import INFOBULLE as INDEP_INFOBULLE, est_independant, libelle 
 from urllib.parse import quote
 import ecoute  # noqa: E402  lecteur du site (boutons Ecouter / + Ma liste)
 import rangs  # noqa: E402  bulletin du createur (encart « N° x », image de partage)
+import exclusions  # noqa: E402
 import liens_episodes  # noqa: E402  « Aussi chez » sous les episodes (01/12/2026)
 import statuts  # noqa: E402  termine / inactif / en cours (21/12/2026)
 from desirs import section as desirs_section  # noqa: E402  categorie « Désirs & intimité »
@@ -2146,6 +2147,7 @@ def ecrire_non_lisibles():
 # ─── Main ──────────────────────────────────────────────────────────────────────
 
 def main():
+    exclusions.purger(DATA_DIR)
     json_files = sorted(DATA_DIR.glob("*.json"))
     if not json_files:
         print("Aucun fichier JSON trouvé dans data/content/")

@@ -15,6 +15,7 @@ from lang_filter import (podcast_francophone, chaine_youtube_francophone,
                          langue_du_flux, est_code_francophone, ecriture_non_latine)
 from enrich_descriptions import enrich as enrich_descriptions
 from enrich_avis import enrich as enrich_avis
+import exclusions   # fiches a haut risque : jamais importees (23/12/2026)
 from snapshot_metrics import enregistrer as snapshot_metriques
 from enrich_episodes import enrich as enrich_episodes
 
@@ -501,6 +502,11 @@ def save_content(data):
     slug = data["slug"]
     if slug in BLOCKLIST:
         return  # slug blackliste, on ne cree/modifie jamais ce fichier
+    if exclusions.est_exclu(data):
+        return  # identifiant exclu (data/_exclusions.json)
+    if not (DATA_DIR / f"{slug}.json").exists() and exclusions.haut_risque(data.get("description")):
+        exclusions.exclure(exclusions.id_apple(data))
+        return  # nouvelle emission qui renvoie vers une plateforme adulte
 
     # Jamais de fiche jumelle d'un contenu analyse. Sans ce garde-fou, le bot
     # recreait une seconde fiche pour un podcast deja analyse (« L Heure du
@@ -566,7 +572,7 @@ def itunes_to_content(item, categories):
     if not slug: return None
     # Teste AVANT le filtre langue : la blocklist memorise les rejets, il serait
     # absurde de re-interroger chaque nuit le flux d'un podcast deja ecarte.
-    if slug in BLOCKLIST: return None
+    if slug in BLOCKLIST or str(item.get("collectionId") or item.get("trackId")) in exclusions.EXCLUS: return None
 
     existing = load_existing(slug)
     if not existing:
@@ -575,6 +581,9 @@ def itunes_to_content(item, categories):
         # fait ici, apres load_existing, pour n'interroger que les nouveautes.
         garder, code = podcast_francophone(item)
         if not garder:
+            return None
+        if exclusions.flux_a_risque(item.get("feedUrl")):
+            exclusions.exclure(item.get("collectionId") or item.get("trackId"))
             return None
 
     if existing:
@@ -1044,7 +1053,7 @@ def collect_itunes_top_charts():
                 if not name: continue
                 slug = slugify(name)
                 if not slug: continue
-                if slug in BLOCKLIST: continue   # avant tout appel reseau
+                if slug in BLOCKLIST or str(track_id) in exclusions.EXCLUS: continue   # avant tout appel reseau
                 if load_existing(slug): continue
 
                 # Filtre langue : le classement est francais, pas les podcasts

@@ -23,6 +23,7 @@ from pathlib import Path
 from urllib.parse import quote
 
 sys.path.insert(0, str(Path(__file__).parent))
+import exclusions  # noqa: E402
 import generate_fiches as gf  # noqa: E402
 
 ROOT = Path(__file__).parent.parent
@@ -54,6 +55,8 @@ def rendre(groupe, slugs_modifies):
 
 
 def main():
+    if INTL.exists():
+        exclusions.purger(INTL)
     fichiers = sorted(INTL.glob("*.json")) if INTL.exists() else []
     donnees = []
     for p in fichiers:
