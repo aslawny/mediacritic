@@ -428,6 +428,7 @@
   <a class="mc-raccourci" id="desirs-raccourci" href="categories/podcasts-erotiques.html" hidden>🌙 <strong>Désirs &amp; intimité</strong> : tous les podcasts érotiques, sensuels et sur la sexualité →</a>
 
   <div class="mc-ligne-res">
+  <p class="mc-legende" id="note-filtres" hidden></p>
   <div class="results-info" id="results-info"></div>
   <p class="mc-statut-filtre mc-pays-filtre" hidden title="Podcasts : dans les classements Apple de ce pays. Chaînes YouTube : pays déclaré par la chaîne."><label for="pays">Pays</label>
     <select id="pays" autocomplete="off"><option value="">Tous</option></select></p>
@@ -510,15 +511,13 @@ function mcVignette(u){
       document.title = DEFAULT_TITLE;
       if (metaDescEl)  metaDescEl.setAttribute('content', DEFAULT_DESC);
       if (canonicalEl) canonicalEl.href = BASE_URL;
-      history.replaceState(null, '', BASE_URL);
     } else {
       const catLabel = cat.charAt(0).toUpperCase() + cat.slice(1);
       document.title = `Podcasts & chaînes YouTube ${catLabel} | Catalogue MediaCritic`;
       if (metaDescEl)  metaDescEl.setAttribute('content', `Découvrez les meilleurs podcasts et chaînes YouTube francophones sur le thème "${cat}" — référencés et notés par MediaCritic.`);
-      const url = `${BASE_URL}?cat=${encodeURIComponent(cat)}`;
       if (canonicalEl) canonicalEl.href = BASE_URL;  // canonical toujours sur la page de base
-      history.replaceState(null, '', url);
     }
+    urlEtat();
   }
 
   // Build category buttons
@@ -543,10 +542,10 @@ function mcVignette(u){
       if(!btn) return;
       filtersCt.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
       btn.classList.add('active');
-      activecat = btn.dataset.cat;
+      activecat = catVoulue = btn.dataset.cat;
       page = 0;
       updateMeta(activecat);
-      urlStatut();
+      noterFiltres();
       applyFilters();
     });
   }
@@ -576,6 +575,7 @@ function mcVignette(u){
       base = base.filter(i => i.categories && i.categories.includes(activecat));
     }
 
+    if (type) base = base.filter(i => i.type === type);
     if (statut) base = base.filter(i => i.statut === statut);
     if (pays) base = parPopularite(base.filter(i => duPays(i, pays)), true);
 
@@ -681,6 +681,7 @@ function mcVignette(u){
     searchTimer = setTimeout(() => {
       searchTerm = searchInput.value.trim();
       page = 0;
+      urlEtat();
       applyFilters();
     }, 220);
   });
@@ -694,22 +695,53 @@ function mcVignette(u){
     searchTerm = urlQ.trim();
   }
   if (urlCat) activecat = urlCat;
+  // Les filtres se CUMULENT (24/12/2026) : changer de langue garde la section,
+  // la recherche, le type et le statut. Ce qui n'existe que pour le catalogue
+  // francais (analysés, indépendants, statut) est mis de cote, dit a l'ecran,
+  // et revient avec le francais. L'adresse porte tout l'etat (urlEtat).
+  let catVoulue = activecat, statutVoulu = '';
+  let type = ['podcast', 'youtube'].includes(urlParams.get('type')) ? urlParams.get('type') : '';
+  const SEUL_FR = ['mc', 'indep', 'twitch'];
+  const noteFiltres = document.getElementById('note-filtres');
+  function urlEtat() {
+    try {
+      const u = new URL(location.href);
+      const poser = (k, v) => { if (v) u.searchParams.set(k, v); else u.searchParams.delete(k); };
+      poser('cat', catVoulue === 'all' ? '' : catVoulue);
+      poser('langue', langue === 'fr' ? '' : langue);
+      poser('pays', pays.toLowerCase());
+      poser('type', type);
+      poser('statut', statutVoulu);
+      poser('q', searchTerm);
+      if (u.href !== location.href) history.replaceState(null, '', u.pathname + u.search);
+    } catch (e) {}
+  }
+  function noterFiltres() {
+    noteFiltres.textContent = '';
+    if (type) {
+      const b = document.createElement('button');
+      b.type = 'button'; b.className = 'filter-btn active';
+      b.textContent = type === 'podcast' ? '🎙️ Podcasts ✕' : '📺 Chaînes YouTube ✕';
+      b.setAttribute('aria-label', 'Retirer ce filtre');
+      b.addEventListener('click', () => { type = ''; page = 0; urlEtat(); noterFiltres(); applyFilters(); });
+      noteFiltres.append(b);
+    }
+    if (catVoulue !== activecat || statutVoulu !== statut) {
+      const s = document.createElement('span');
+      s.textContent = 'Votre filtre n’existe que pour les émissions en français : il reviendra avec elles.';
+      noteFiltres.append(s);
+    }
+    noteFiltres.hidden = !noteFiltres.firstChild;
+  }
 
   // Statut : en cours, inactif, termine (21/12/2026). Donnee du catalogue
   // francais seulement : la liste est cachee pour les autres langues.
   const selStatut = document.getElementById('statut');
-  if (['cours', 'inactif', 'fini'].includes(urlParams.get('statut'))) statut = selStatut.value = urlParams.get('statut');
-  function urlStatut() {
-    try {
-      const u = new URL(location.href);
-      if (statut) u.searchParams.set('statut', statut); else u.searchParams.delete('statut');
-      history.replaceState(null, '', u.pathname + u.search);
-    } catch (e) {}
-  }
+  if (['cours', 'inactif', 'fini'].includes(urlParams.get('statut'))) statut = statutVoulu = selStatut.value = urlParams.get('statut');
   selStatut.addEventListener('change', () => {
-    statut = selStatut.value;
+    statut = statutVoulu = selStatut.value;
     page = 0;
-    urlStatut();
+    urlEtat();
     applyFilters();
     try { if (window.gtag) gtag('event', 'statut_annuaire', { statut: statut || 'tous' }); } catch (e) {}
   });
@@ -740,19 +772,11 @@ function mcVignette(u){
     selPays.innerHTML = '<option value="">Tous</option>' + Object.keys(choix).map(p => `<option value="${p}">${choix[p]}</option>`).join('');
     selPays.value = pays;
     selPays.closest('p').hidden = !PAYS[l];
-    urlPays();
-  }
-  function urlPays() {
-    try {
-      const u = new URL(location.href);
-      if (pays) u.searchParams.set('pays', pays.toLowerCase()); else u.searchParams.delete('pays');
-      if (u.href !== location.href) history.replaceState(null, '', u.pathname + u.search);
-    } catch (e) {}
   }
   selPays.addEventListener('change', () => {
     pays = selPays.value;
     page = 0;
-    urlPays();
+    urlEtat();
     applyFilters();
     try { if (window.gtag) gtag('event', 'pays_annuaire', { pays: pays || 'tous' }); } catch (e) {}
   });
@@ -810,7 +834,7 @@ function mcVignette(u){
     fuse = indexRecherche(catalog);
     const aStatut = l === 'fr' || l === 'all';
     selStatut.closest('p').hidden = !aStatut;
-    if (!aStatut && statut) { statut = selStatut.value = ''; urlStatut(); }
+    statut = selStatut.value = aStatut ? statutVoulu : '';
     if (!depart) {
       const seuil = (l === 'fr' || l === 'all') ? 100 : 5;
       const poids = new Map();
@@ -818,25 +842,26 @@ function mcVignette(u){
       filtersCt.querySelectorAll('[data-cat]').forEach(b => {
         if (!['all', 'mc', 'indep', 'twitch', 'desirs'].includes(b.dataset.cat)) b.remove();
       });
-      buildFilters(new Set([...poids.entries()].filter(([, n]) => n >= seuil)
-        .sort((a, b) => b[1] - a[1]).map(([c]) => c)));
+      // La section choisie garde son bouton, meme peu fournie dans cette langue.
+      const visibles = new Set([...poids.entries()].filter(([, n]) => n >= seuil)
+        .sort((a, b) => b[1] - a[1]).map(([c]) => c));
+      const enFr = l === 'fr' || l === 'all', speciale = SEUL_FR.concat('all', 'desirs').includes(catVoulue);
+      const connue = speciale || [catalogFr, catalogIntl || []].some(c => c.some(i => (i.categories || []).includes(catVoulue)));
+      activecat = !connue || (SEUL_FR.includes(catVoulue) && !enFr) ? 'all' : catVoulue;
+      if (!connue) catVoulue = 'all';
+      if (!speciale && connue) visibles.add(catVoulue);
+      buildFilters(visibles);
       // Filtres propres au catalogue francais : caches pour une autre langue.
       // « Désirs & intimité » existe aussi dans chaque langue (23/11/2026) :
       // bouton visible des qu'un contenu de la langue en fait partie.
-      const aDesirs = catalog.some(i => i.desirs);
+      const aDesirs = activecat === 'desirs' || catalog.some(i => i.desirs);
       ['mc', 'indep', 'twitch', 'desirs'].forEach(c => {
         const b = filtersCt.querySelector(`[data-cat="${c}"]`);
         if (b) b.hidden = c === 'desirs' ? !aDesirs : !(l === 'fr' || l === 'all');
       });
-      if (['mc', 'indep', 'twitch'].includes(activecat) && !(l === 'fr' || l === 'all')) activecat = 'all';
-      if (activecat === 'desirs' && !aDesirs) activecat = 'all';
-      if (!filtersCt.querySelector(`[data-cat="${CSS.escape(activecat)}"]`)) activecat = 'all';
       filtersCt.querySelectorAll('.filter-btn').forEach(b => b.classList.toggle('active', b.dataset.cat === activecat));
-      try {
-        const u = new URL(location.href);
-        if (l === 'fr') u.searchParams.delete('langue'); else u.searchParams.set('langue', l);
-        history.replaceState(null, '', u.pathname + u.search);
-      } catch (e) {}
+      updateMeta(activecat);
+      noterFiltres();
       try { if (window.gtag) gtag('event', 'langue_annuaire', { langue: l }); } catch (e) {}
     }
     page = 0;
@@ -910,10 +935,9 @@ function mcVignette(u){
           filtersCt.scrollLeft += (rb.left - rf.left) - (rf.width - rb.width) / 2;
         }
         updateMeta(urlCat);
-        urlStatut();
       }
 
-      if (langue !== 'fr') choisirLangue(langue, false); else applyFilters();
+      if (langue !== 'fr') choisirLangue(langue, false); else { noterFiltres(); applyFilters(); }
     })
     .catch(() => {
       grid.innerHTML = '<p style="color:var(--c-muted);text-align:center;padding:40px;grid-column:1/-1">Erreur lors du chargement du catalogue.</p>';

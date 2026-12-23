@@ -780,6 +780,16 @@ function mcVignette(u){
       else btn.classList.toggle('active', activeCats.has(cat));
     });
   }
+  // Les liens de langue emportent les filtres en cours vers l'annuaire, ou ils
+  // se cumulent avec la langue (24/12/2026).
+  function liensLangues(){
+    const cats=[...activeCats], types=cats.filter(c=>c.startsWith('type:')), cat=cats.find(c=>!c.startsWith('type:'));
+    document.querySelectorAll('a.mc-langue').forEach(a=>{
+      const u=new URL(a.href), poser=(k,v)=>{if(v)u.searchParams.set(k,v);else u.searchParams.delete(k);};
+      poser('cat',cat); poser('type',types.length===1?types[0].slice(5):''); poser('statut',statut); poser('q',searchTerm);
+      a.href=u.href;
+    });
+  }
 
   function buildFilters(cats){
     const existing=filtersCt.querySelectorAll('[data-cat]');
@@ -878,6 +888,7 @@ function mcVignette(u){
   }
   function applyFilters(){
     majRaccourci();
+    liensLangues();
     let base=statut?catalog.filter(i=>i.statut===statut):catalog;
     if(activeCats.size>0){
       const hasMc=activeCats.has('mc');
