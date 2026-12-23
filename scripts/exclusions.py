@@ -4,9 +4,11 @@
 
 - data/_exclusions.json : identifiants Apple retires a la main. Aucun nom,
   aucun motif (le depot est public). Lu par l'import ET par la generation.
-- LIEN_ADULTE : une emission dont le flux (presentation ou episodes) porte un
-  LIEN vers une plateforme de contenu adulte payant n'est plus importee. Un
-  titre, un theme ou le seul nom d'une plateforme ne suffit jamais."""
+- flux_risque : une emission n'est plus importee si un LIEN vers une plateforme
+  de contenu adulte payant figure dans sa presentation, dans au moins 3 de ses
+  episodes, ou dans un seul si l'emission elle-meme parle de sexualite. Un lien
+  isole chez une emission generaliste ne compte pas (The Adam Buxton Podcast,
+  23/12/2026), ni un theme ou le seul nom d'une plateforme."""
 import json
 import re
 import urllib.request
@@ -45,14 +47,14 @@ def haut_risque(texte):
 
 
 def flux_a_risque(feed_url, timeout=15):
-    """True si le debut du flux (512 Ko) porte un lien adulte. Flux muet : False."""
+    """Lit 512 Ko du flux et applique flux_risque. Flux muet : False."""
     if not (feed_url or "").startswith("http"):
         return False
     try:
         req = urllib.request.Request(feed_url, headers={
             "User-Agent": "Mozilla/5.0 (compatible; MediaCriticBot/1.0)", "Range": "bytes=0-524287"})
         with urllib.request.urlopen(req, timeout=timeout) as r:
-            return haut_risque(r.read(524288).decode("utf-8", "ignore"))
+            return flux_risque(r.read(524288).decode("utf-8", "ignore"))
     except Exception:
         return False
 
@@ -62,6 +64,19 @@ def exclure(track_id):
     if track_id and str(track_id) not in EXCLUS:
         EXCLUS.add(str(track_id))
         FICHIER.write_text(json.dumps(sorted(EXCLUS), indent=0) + "\n", encoding="utf-8")
+
+
+THEME_ADULTE = re.compile(r'<itunes:category text="Sexuality"|(?<![a-z])(?:sex|sexual|sexuality|swing(?:er|ers|ing)|kinks?|kinky|bdsm'
+                          r'|fetish|erotic\w*|erotik\w*|er[oó]tic\w*|porn\w*|cuck\w*|non-?monogam\w*|sexo|sesso|gemidos)(?![a-z])', re.I)
+
+
+def flux_risque(xml):
+    """Verdict sur le debut d'un flux RSS deja lu."""
+    tete, *episodes = re.split(r"<item[\s>]", xml or "")
+    if haut_risque(tete):
+        return True
+    n = sum(1 for e in episodes if haut_risque(e))
+    return n >= 3 or (n >= 1 and bool(THEME_ADULTE.search(tete)))
 
 
 def _net(x, slugs):

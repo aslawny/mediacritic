@@ -23,8 +23,12 @@ relues sont mises a jour (note Apple, nombre d'episodes, pochette, derniers
 episodes). Une source muette N'EFFACE RIEN. Date dans `rafraichiLe` :
 `updatedAt` ne bouge pas (le tri « Date » lit `addedAt`).
 
-Apple bride les appels rapproches : reponse illisible = on attend et on
-reessaie, puis on s'arrete sans avancer dans la rotation.
+Apple bride les appels rapproches (lookup, search) : ils sont espaces de
+ESPACE secondes. Un classement illisible est saute, jamais redemande en boucle
+(24/12/2026 : la rotation est restee figee au n° 136 pendant des semaines, le
+quota etant epuise par « --desirs », lance avant et fiche par fiche). Trois
+refus de suite = arret. Ordre voulu : top 50, genres, relecture, puis --desirs
+EN DERNIER. Bilan des 14 dernieres nuits : cle « journal » de l'etat.
 
 Reseau : urllib, puis curl en secours (le Python de la machine locale echoue
 sur les certificats HTTPS).
@@ -42,6 +46,7 @@ import json
 import re
 import subprocess
 import sys
+import threading
 import time
 import unicodedata
 import urllib.request
@@ -57,7 +62,7 @@ UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.3
 
 LANGUES = ("en", "es", "de", "it", "pt")
 # Etape GitHub limitee a 15 min, tout compris : on s'arrete avant, etat ecrit.
-DUREE_IMPORT, DUREE_RAFRAICHIR = 6 * 60, 4 * 60
+DUREE_IMPORT, DUREE_RAFRAICHIR, DUREE_DESIRS = 4 * 60, 3 * 60, 60
 # Pays dont on lit les classements, par langue visee.
 PAYS = {"en": ["us", "gb", "ca", "au", "ie"], "es": ["es", "mx", "ar", "co", "cl"],
         "de": ["de", "at", "ch"], "it": ["it"], "pt": ["br", "pt"]}
@@ -100,7 +105,15 @@ def lire(url, binaire=False, ko=None, timeout=20):
     return b if binaire else b.decode("utf-8", "replace")
 
 
+ESPACE = 3.0          # secondes entre deux appels lookup/search (~20 par minute)
+_verrou, _dernier = threading.Lock(), [0.0]
+
+
 def lire_json(url):
+    if "itunes.apple.com/lookup" in url or "itunes.apple.com/search" in url:
+        with _verrou:
+            time.sleep(max(0.0, _dernier[0] + ESPACE - time.time()))
+            _dernier[0] = time.time()
     t = lire(url)
     try:
         return json.loads(t)
@@ -140,7 +153,7 @@ def flux(feed_url):
     d = (re.search(r"<itunes:summary>(.*?)</itunes:summary>", tete, re.S)
          or re.search(r"<description>(.*?)</description>", tete, re.S))
     code = m.group(1).lower() if m else None
-    if code in LANGUES and exclusions.haut_risque(lire(feed_url, ko=512)):
+    if code in LANGUES and exclusions.flux_risque(lire(feed_url, ko=512)):
         return "exclu", ""       # lien vers une plateforme adulte : pas d'import
     return code, (texte(d.group(1))[:1500] if d else "")
 
@@ -167,30 +180,50 @@ def charger(dossier):
 TOP = 50
 
 
+def noter(etat, **infos):
+    """Bilan du passage, garde 14 jours : les journaux GitHub exigent un compte."""
+    j = etat.setdefault("journal", {})
+    j.setdefault(date.today().isoformat(), {}).update(infos)
+    for vieux in sorted(j)[:-14]:
+        del j[vieux]
+
+
+def classement_general(pays):
+    """trackIds du top, dans l'ordre. Second flux officiel d'Apple en secours."""
+    feed = lire_json_patient(f"https://itunes.apple.com/{pays}/rss/toppodcasts/limit={TOP}/json", (3,))
+    tids = [((e.get("id") or {}).get("attributes") or {}).get("im:id") for e in (feed.get("feed") or {}).get("entry") or []]
+    if not any(tids):
+        feed = lire_json_patient(f"https://rss.marketingtools.apple.com/api/v2/{pays}/podcasts/top/{TOP}/podcasts.json", (3,))
+        tids = [r.get("id") for r in (feed.get("feed") or {}).get("results") or []]
+    return [str(t) for t in tids if t]
+
+
 def importer_top(etat, fr, intl, ids_fr, ids_intl, dry_run, duree=8 * 60):
     """Les 50 premieres emissions du classement general de chaque pays. Memes
     regles que l'import par genre : langue DECLAREE dans le flux, jamais un
     trackId du catalogue francais. Les fiches entrent avec note et episodes."""
     from concurrent.futures import ThreadPoolExecutor
-    auj, fin, ajoutes, ecartes = date.today().isoformat(), time.time() + duree, 0, []
+    auj, fin, ajoutes, ecartes, lus, refus = date.today().isoformat(), time.time() + duree, 0, [], 0, []
     # Trackids du top de chaque pays : filtre « Pays » de l'annuaire (generate_fiches_intl).
     tops = json.loads(TOPS.read_text(encoding="utf-8")) if TOPS.exists() else {}
     for pays in [p for lp in PAYS.values() for p in lp]:
         if time.time() > fin:
             print("  top : duree atteinte")
             break
-        feed = lire_json_patient(f"https://itunes.apple.com/{pays}/rss/toppodcasts/limit={TOP}/json", (3, 10))
-        entrees = (feed.get("feed") or {}).get("entry") or []
-        if not entrees:
+        tids = classement_general(pays)
+        if not tids:
             print(f"  ! top {pays} illisible")
             continue
-        tops[pays.upper()] = [t for t in (((e.get("id") or {}).get("attributes") or {}).get("im:id") for e in entrees) if t]
-        tids = [((e.get("id") or {}).get("attributes") or {}).get("im:id") for e in entrees]
+        tops[pays.upper()] = tids
+        lus += 1
         manque = [t for t in tids if t and t not in ids_fr and t not in ids_intl and t not in etat["vus"]]
         if not manque:
             continue
         lot = ",".join(manque)
         res = (lire_json_patient(f"https://itunes.apple.com/lookup?country={pays}&id=" + lot, (3, 10)).get("results") or [])
+        if not res:
+            refus.append(pays)       # fiches manquantes : redemandees la nuit suivante
+            continue
         genres_fr = {str(x.get("collectionId")): x.get("genres") or []
                      for x in (lire_json_patient("https://itunes.apple.com/lookup?country=fr&id=" + lot, (3, 10)).get("results") or [])}
 
@@ -245,7 +278,8 @@ def importer_top(etat, fr, intl, ids_fr, ids_intl, dry_run, duree=8 * 60):
         TOPS.write_text(json.dumps(tops, separators=(",", ":"), sort_keys=True), encoding="utf-8")
     for e in ecartes:
         print("    ecarte", e)
-    print(f"  top {TOP} : {ajoutes} fiches ajoutees")
+    noter(etat, tops_lus=lus, top_ajoutes=ajoutes, top_refus=refus)
+    print(f"  top {TOP} : {lus} classements lus, {ajoutes} fiches ajoutees")
 
 
 def importer_desirs(a, etat, fr, intl, ids_fr, ids_intl, compte, total):
@@ -256,8 +290,11 @@ def importer_desirs(a, etat, fr, intl, ids_fr, ids_intl, compte, total):
         if d.get("desirs") and d.get("langue") in deja:
             deja[d["langue"]] += 1
     print(f"  desirs : {deja} (quotas {desirs_intl.QUOTAS})")
-    ajoutes = 0
+    ajoutes, fin, bride = 0, time.time() + DUREE_DESIRS, False
     for lg, recherches in desirs_intl.RECHERCHES.items():
+        if bride or time.time() > fin:
+            print("  desirs : arret (Apple bride ou duree atteinte)")
+            break
         if deja[lg] >= desirs_intl.QUOTAS[lg]:
             continue
         candidats = []          # (trackId, pays)
@@ -274,14 +311,26 @@ def importer_desirs(a, etat, fr, intl, ids_fr, ids_intl, compte, total):
                 if r.get("collectionId"):
                     candidats.append((str(r["collectionId"]), pays))
         vus_ici, ici = set(), 0
-        for tid, pays in candidats:
+        candidats = [c for c in dict.fromkeys(candidats)
+                     if c[0] not in ids_fr and c[0] not in ids_intl and c[0] not in etat["vus"]]
+        infos, demandes, bride = {}, set(), False
+        for n, (tid, pays) in enumerate(candidats):
+            if time.time() > fin:
+                break
             if deja[lg] >= desirs_intl.QUOTAS[lg] or ici >= a.max:      # --max : par langue
                 break
             if tid in vus_ici or tid in ids_fr or tid in ids_intl or tid in etat["vus"]:
                 continue
             vus_ici.add(tid)
-            res = lire_json(f"https://itunes.apple.com/lookup?country={pays}&id={tid}")
-            r = (res.get("results") or [{}])[0]
+            if tid not in demandes:          # par lots de 100, jamais fiche par fiche
+                lot = [t for t, p in candidats[n:] if p == pays and t not in demandes][:100]
+                res = lire_json(f"https://itunes.apple.com/lookup?country={pays}&id=" + ",".join(lot))
+                if not res:
+                    bride = True
+                    break
+                demandes.update(lot)
+                infos.update({str(x.get("collectionId")): x for x in res.get("results") or []})
+            r = infos.get(tid) or {}
             if not r.get("collectionName"):
                 continue
             code, desc = flux(r.get("feedUrl"))
@@ -323,6 +372,7 @@ def importer_desirs(a, etat, fr, intl, ids_fr, ids_intl, compte, total):
             ici += 1
             print(f"    + [{lg}/{sec}] {nom[:60]} ({pays})")
             time.sleep(0.1)
+    noter(etat, desirs_ajoutes=ajoutes)
     print(f"  desirs : +{ajoutes}, maintenant {deja}")
 
 
@@ -453,7 +503,7 @@ def main():
             ETAT.write_text(json.dumps(etat, ensure_ascii=False, separators=(",", ":"), sort_keys=True), encoding="utf-8")
         return
 
-    importer_top(etat, fr, intl, ids_fr, ids_intl, a.dry_run, 8 * 60 if a.top else 3 * 60)
+    importer_top(etat, fr, intl, ids_fr, ids_intl, a.dry_run, 8 * 60 if a.top else 5 * 60)
     if not a.dry_run:
         ETAT.write_text(json.dumps(etat, ensure_ascii=False, separators=(",", ":"), sort_keys=True), encoding="utf-8")
     if a.top:
@@ -461,16 +511,19 @@ def main():
 
     # Genre par genre, tous les pays : chaque passage nourrit toutes les langues.
     combos = [(lg, pays, gid) for gid, _ in GENRES for lg, lp in PAYS.items() for pays in lp]
-    ajoutes, lus, fin = 0, 0, time.time() + DUREE_IMPORT
+    ajoutes, lus, fin, refus = 0, 0, time.time() + DUREE_IMPORT, 0
     for k in range(min(a.combinaisons, len(combos))):
         if time.time() > fin:
             print("  duree d'import atteinte")
             break
         lg_vise, pays, gid = combos[(etat["idx"] + k) % len(combos)]
-        feed = lire_json_patient(f"https://itunes.apple.com/{pays}/rss/toppodcasts/limit=200/genre={gid}/json")
+        feed = lire_json_patient(f"https://itunes.apple.com/{pays}/rss/toppodcasts/limit=200/genre={gid}/json", (3, 10))
         if not feed:
-            print(f"  ! classement illisible ({pays}/{gid}) : Apple bride, arret sans avancer")
-            break
+            print(f"  ! classement illisible ({pays}/{gid}) : saute")
+            lus, refus = lus + 1, refus + 1
+            if refus >= 3:
+                break
+            continue
         entrees = (feed.get("feed") or {}).get("entry") or []
         ids, pris, bride = [], 0, False
         for e in entrees:
@@ -479,12 +532,12 @@ def main():
                 ids.append(tid)
         for i in range(0, len(ids), 100):
             lot = ",".join(ids[i:i + 100])
-            res = lire_json_patient(f"https://itunes.apple.com/lookup?country={pays}&id=" + lot)
+            res = lire_json_patient(f"https://itunes.apple.com/lookup?country={pays}&id=" + lot, (5, 15))
             if not res:
                 bride = True
                 break
             genres_fr = {str(x.get("collectionId")): x.get("genres") or []
-                         for x in (lire_json_patient("https://itunes.apple.com/lookup?country=fr&id=" + lot).get("results") or [])}
+                         for x in (lire_json_patient("https://itunes.apple.com/lookup?country=fr&id=" + lot, (5,)).get("results") or [])}
             for r in res.get("results") or []:
                 tid = str(r.get("collectionId") or r.get("trackId") or "")
                 if not tid or tid in ids_intl:
@@ -538,12 +591,16 @@ def main():
             if ajoutes >= a.max or pris >= a.par_classement or time.time() > fin:
                 break
         if bride:
-            print(f"  ! fiches illisibles ({pays}/{gid}) : Apple bride, arret sans avancer")
-            break
-        lus += 1
+            print(f"  ! fiches illisibles ({pays}/{gid}) : saute")
+            lus, refus = lus + 1, refus + 1
+            if refus >= 3:
+                break
+            continue
+        lus, refus = lus + 1, 0
         if ajoutes >= a.max:
             break
     etat["idx"] = (etat["idx"] + lus) % len(combos)
+    noter(etat, genres_lus=lus, genres_ajoutes=ajoutes, genres_refus_fin=refus)
     if not a.dry_run:
         ETAT.write_text(json.dumps(etat, ensure_ascii=False, separators=(",", ":"), sort_keys=True), encoding="utf-8")
     print(f"  international : +{ajoutes} ({lus} classement(s) lu(s)), total {total} : {compte}")
