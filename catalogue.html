@@ -754,7 +754,7 @@ function mcVignette(u){
   function drapeau(i){
     const p=String(i.pays||'').toLowerCase(),l=i.langue||'fr';
     const f=l!=='en'?l:(i.type==='youtube'&&['us','ca','gb','au','ie'].includes(p)?p:'');
-    return f?`<img src="/assets/drapeaux/${f}.svg" alt="" width="16" height="11">`:'';
+    return ['fr','es','de','it','pt','us','ca','gb','au','ie'].includes(f)?`<img src="/assets/drapeaux/${f}.svg" alt="" width="16" height="11">`:'';
   }
   // « USA » et « Canada » : raccourcis de pays, a cote des langues (21/12/2026).
   const LANGUES = ['fr', 'en', 'es', 'de', 'it', 'pt', 'us', 'ca', 'all'];

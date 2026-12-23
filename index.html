@@ -970,7 +970,7 @@ function mcVignette(u){
         <div class="card-cover">
           ${imgSrc?`<img ${mcVignette(imgSrc)} alt="${esc(item.title)}" ${page===0&&k<8?'fetchpriority="high"':'loading="lazy"'} decoding="async">`:`<div class="card-cover-ph">${emoji}</div>`}
           ${badge}
-          <span class="card-langue" title="Langue de l'émission"><img src="/assets/drapeaux/${({en:'gb'})[item.langue] || item.langue || 'fr'}.svg" alt="" width="16" height="11">${String(item.langue || 'fr').toUpperCase()}</span>
+          <span class="card-langue" title="Langue de l'émission">${['fr','en','es','de','it','pt'].includes(item.langue || 'fr') ? `<img src="/assets/drapeaux/${({en:'gb'})[item.langue] || item.langue || 'fr'}.svg" alt="" width="16" height="11">` : ''}${String(item.langue || 'fr').toUpperCase()}</span>
         </div>
         <div class="card-body">
           <div class="card-title">${esc(item.title)}</div>

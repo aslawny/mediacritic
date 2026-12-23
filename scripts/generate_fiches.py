@@ -20,6 +20,7 @@ from independance import INFOBULLE as INDEP_INFOBULLE, est_independant, libelle 
 from urllib.parse import quote
 import ecoute  # noqa: E402  lecteur du site (boutons Ecouter / + Ma liste)
 import rangs  # noqa: E402  bulletin du createur (encart « N° x », image de partage)
+import langue_reelle  # noqa: E402
 import exclusions  # noqa: E402
 import liens_episodes  # noqa: E402  « Aussi chez » sous les episodes (01/12/2026)
 import statuts  # noqa: E402  termine / inactif / en cours (21/12/2026)
@@ -65,7 +66,15 @@ CATEGORY_ALIASES = {  # catégorie du catalogue → nom de la page
 }
 
 LANGUES_EMISSION = {"fr": ("fr", "Français"), "en": ("gb", "Anglais"), "es": ("es", "Espagnol"),
-                    "de": ("de", "Allemand"), "it": ("it", "Italien"), "pt": ("pt", "Portugais")}
+                    "de": ("de", "Allemand"), "it": ("it", "Italien"), "pt": ("pt", "Portugais"),
+                    # Sans drapeau dans assets/drapeaux : le nom seul (24/12/2026).
+                    "nl": ("", "Néerlandais"), "ca": ("", "Catalan"), "sv": ("", "Suédois"),
+                    "no": ("", "Norvégien"), "da": ("", "Danois"), "fi": ("", "Finnois"),
+                    "pl": ("", "Polonais"), "cs": ("", "Tchèque"), "sk": ("", "Slovaque"),
+                    "hu": ("", "Hongrois"), "ro": ("", "Roumain"), "id": ("", "Indonésien"),
+                    "tr": ("", "Turc"), "ru": ("", "Russe"), "ar": ("", "Arabe"), "he": ("", "Hébreu"),
+                    "ja": ("", "Japonais"), "ko": ("", "Coréen"), "zh": ("", "Chinois"),
+                    "el": ("", "Grec"), "hi": ("", "Hindi"), "th": ("", "Thaï")}
 
 
 # Bouton « Lire la critique … » quand le type de la fiche ne dit pas tout
@@ -1307,7 +1316,8 @@ def render_fiche(data):
             desc_meta = couper(f"{nom} : {texte}", 160 - len(fin)) + fin
         else:
             desc_meta = couper(f"{nom}, {t_label.lower() if t_label == 'Podcast' else t_label} "
-                               f"francophone dans l'annuaire MediaCritic.", 160 - len(fin)) + fin
+                               + ("francophone " if (data.get("langue") or "fr") == "fr" else "")
+                               + "dans l'annuaire MediaCritic.", 160 - len(fin)) + fin
     desc_full = description  # description complète pour la fiche (peut rester vide)
 
     # Cover block
@@ -1324,7 +1334,8 @@ def render_fiche(data):
     _lg = data.get("langue") or "fr"
     _dr, _nom = LANGUES_EMISSION.get(_lg, ("fr", "Français"))
     badges.append(f'<span class="badge badge-langue mc-langue-emission" title="Langue de l&#39;émission">'
-                  f'<img src="../assets/drapeaux/{_dr}.svg" alt="" width="18" height="12" />{_nom}</span>')
+                  + (f'<img src="../assets/drapeaux/{_dr}.svg" alt="" width="18" height="12" />' if _dr else "")
+                  + f'{_nom}</span>')
     if mediacritic:
         badges.append('<span class="badge badge-mc">✦ Analysé par MediaCritic</span>')
     if est_independant(data):
@@ -1527,7 +1538,7 @@ def render_fiche(data):
         "description": desc_meta,
         "url": f"{BASE_URL}/fiches/{slug}.html",
         "image": image or f"{BASE_URL}/assets/banner.png",
-        "inLanguage": "fr",
+        "inLanguage": data.get("langue") or "fr",
         "author": {"@type": "Person", "name": author_display},
     }
     if _anciens:
@@ -1964,6 +1975,8 @@ def update_catalog(all_data):
         # inutile d'alourdir les autres. Lu par les vignettes (label + filtre).
         if est_independant(d):
             catalog[-1]["independant"] = True
+        if d.get("langue"):      # langue reelle si ce n'est pas le francais (24/12/2026)
+            catalog[-1]["langue"] = d["langue"]
         if twitch_officiel(d):   # filtre « Sur Twitch » de l'annuaire (14/12/2026)
             catalog[-1]["twitch"] = True
         if desirs_section(d):   # page categories/podcasts-erotiques.html
@@ -2148,6 +2161,7 @@ def ecrire_non_lisibles():
 
 def main():
     exclusions.purger(DATA_DIR)
+    langue_reelle.passer(DATA_DIR)
     json_files = sorted(DATA_DIR.glob("*.json"))
     if not json_files:
         print("Aucun fichier JSON trouvé dans data/content/")
