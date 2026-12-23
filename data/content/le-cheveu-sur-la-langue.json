@@ -6,7 +6,6 @@
   "categories": [
     "loisirs"
   ],
-  "description": "Bienvenue sur la chaîne de podcasts de l'association journalistique étudiante de Sciences-Po Grenoble !",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/96/23/10/96231018-d4f3-6663-f734-351c5803e668/mza_16918045172445440687.jpg/600x600bb.jpg",
   "language": "Loisirs",
   "platforms": {
@@ -203,5 +202,17 @@
         "Sciences-Po Grenoble"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      null,
+      3.5,
+      1.1
+    ],
+    "noms": [
+      "Sciences-Po Grenoble"
+    ]
+  }
 }

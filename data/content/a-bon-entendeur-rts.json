@@ -7,7 +7,6 @@
     "cinema",
     "series"
   ],
-  "description": "ABE: L’émission de référence pour les consommateurs romands, présentée par Manuelle Pernoud. De nombreux tests, des reportages et les astuces des consommateurs, diffusés chaque mardi à 20h10 sur RTS Un. - Pour un usage privé exclusivement.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/6c/95/49/6c954971-71a7-2e7c-83ff-3dbf1009a4d8/mza_11258113755282629098.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -50,28 +49,6 @@
   ],
   "derniere_activite": "2026-12-15",
   "frequence_jours": 7,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-19",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Cadmium: faut-il s'inquiéter?",
@@ -94,5 +71,18 @@
         "Costa Tropical"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      8.3,
+      1.9
+    ],
+    "noms": [
+      "Manuelle Pernoud",
+      "RTS"
+    ]
+  }
 }

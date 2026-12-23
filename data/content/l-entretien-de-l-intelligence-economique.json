@@ -6,7 +6,6 @@
   "categories": [
     "actualite"
   ],
-  "description": "Une émission consacrée aux acteurs de la compétition économique. Le mardi à 11 h 45.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c6/42/f6/c642f6ca-0463-3798-457b-d38dae8b1176/mza_16663458680776924370.jpg/600x600bb.jpg",
   "language": "Actualités",
   "platforms": {
@@ -76,28 +75,6 @@
   ],
   "derniere_activite": "2025-07-14",
   "frequence_jours": 6,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-09",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Économie de guerre : quelle stratégie de production ?",
@@ -246,5 +223,14 @@
         "Dominique Chargé"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      4.5,
+      0.8
+    ]
+  }
 }

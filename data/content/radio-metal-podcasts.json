@@ -7,7 +7,6 @@
     "musique",
     "critique"
   ],
-  "description": "La webradio Radio Metal diffuse en ligne les musiques metal et hard rock dans toute leurs diversités, 24h/24, en un savoureux mélange de classiques, de nouveautés et de découvertes. Notre équipe vous propose un ensemble d'émissions thématiques diffusée en soirée que vous pouvez retrouver ici en podcast.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/d2/62/78/d2627893-d57f-b354-8659-d5adb4053cbe/mza_7258726119100670516.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -79,28 +78,6 @@
   ],
   "derniere_activite": "2026-12-20",
   "frequence_jours": 1,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-09",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Country Connection - Spéciale Southern Country Rock - Part One",
@@ -523,5 +500,18 @@
         "Paradise Lost"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      6.4,
+      2.8
+    ],
+    "noms": [
+      "Radio",
+      "Metal"
+    ]
+  }
 }

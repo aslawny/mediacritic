@@ -112,7 +112,7 @@ class Index:
             if not slug:
                 continue
             self.docs[slug] = d
-            textes = [d.get("description") or ""]
+            textes = [d.get("description") or "", d.get("description_mediacritic") or ""]
             for e in d.get("episodes_recents") or []:
                 if isinstance(e, dict):
                     textes.append(e.get("titre") or "")

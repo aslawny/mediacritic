@@ -9,7 +9,6 @@
     "actualite",
     "societe"
   ],
-  "description": "🎙️ Le podcast où tout le monde ose parler.Ici, on ne juge pas. On écoute, on rit, on pleure, on réfléchit.💌 Témoignages vrais, débats sincères, vérités qui bousculent.Chaque épisode explore ce que beaucoup vivent — mais que peu osent dire.Bienvenue dans ta safe place ❤️Contact partenariat : contact@propulse-media.com",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cd/92/44/cd92443b-f5f8-bf16-abc9-038528865d76/mza_16736980079356457052.jpg/600x600bb.jpg",
   "language": "fr",
   "platforms": {
@@ -30,28 +29,6 @@
   ],
   "addedAt": "2026-12-01",
   "updatedAt": "2026-12-16",
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-01",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "episodes_recents": [
     {
       "titre": "ELLE PARTAGE SON COMPAGNON AVEC D’AUTRES HOMMES : LEUR HISTOIRE D’AMOUR HORS NORME !",
@@ -548,5 +525,17 @@
         "Aurélien Babou Maquillage"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      10.2,
+      1.7
+    ],
+    "noms": [
+      "Témoignages"
+    ]
+  }
 }

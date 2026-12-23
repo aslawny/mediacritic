@@ -7,7 +7,6 @@
     "tech",
     "numerique"
   ],
-  "description": "Le podcast pour découvrir et comprendre les concepts et les technologies cloud natives ! Des interviews techniques hebdomadaires sur Kubernetes, les technologies cloud natives et la communauté open source. Hébergé par Audiomeans. Visitez audiomeans.fr/politique-de-confidentialite pour plus d'informations.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/e8/d9/1f/e8d91f09-4d2d-90a8-2cf4-efe4e5c8ae3a/mza_18443377798726495808.jpg/600x600bb.jpg",
   "language": "Technologies",
   "platforms": {
@@ -84,32 +83,6 @@
   ],
   "derniere_activite": "2026-11-01",
   "frequence_jours": 48,
-  "avis_publics": {
-    "source": "apple",
-    "boutique": "fr",
-    "tri": "mosthelpful",
-    "releve": "2026-12-02",
-    "extraits": [
-      {
-        "note": 5,
-        "auteur": "Moussadia",
-        "titre": "Excellent",
-        "texte": "Franchement j’ai beaucoup aimé ce podcast qui couvre tous les concepts depuis la création de java et jusqu’au dernières fonctionnalités de java.…"
-      },
-      {
-        "note": 5,
-        "auteur": "npcbsm",
-        "titre": "A écouter d’urgence!",
-        "texte": "Podcasts très intéressants. Beaucoup de sujets, traités avec clarté et simplicité. J’ai enfin trouvé des infos techniques qui restent compréhensibles même sur les sujets que je ne maitrise pas ! A écouter d’urgence !"
-      },
-      {
-        "note": 5,
-        "auteur": "Trecollo",
-        "titre": "Sympa et varié",
-        "texte": "Je recommande. Belle qualité de réalisation. Les interventions sont variées et sympa. On a parfois envie de plus d’interventions/de questions pour cadrer les invités mais globalement c est très bon"
-      }
-    ]
-  },
   "passages": [
     {
       "t": "Docker, le dernier rempart avant les IA barbares",
@@ -547,5 +520,18 @@
         "Itay Shakury"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      9.0,
+      1.9
+    ],
+    "noms": [
+      "Kubernetes",
+      "Audiomeans"
+    ]
+  }
 }

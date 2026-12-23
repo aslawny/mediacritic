@@ -8,7 +8,6 @@
     "culture geek",
     "loisirs"
   ],
-  "description": "La Caravane du JRPG c'est le podcast bimensuel de l'actualité du jeu de rôle japonais. Découvrez tous les 15 jours une sélection de news, articles, trailers et analyses… Accompagné d'une section musicale ainsi que d'une chronique, le tout bien entendu 100% dédié à l'actualité du J-RPG !",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a4/fe/0b/a4fe0b27-4ec5-8050-e646-deb55fc6348a/mza_736936873116269631.jpg/600x600bb.jpg",
   "language": "Jeux vidéo",
   "platforms": {
@@ -61,28 +60,6 @@
   ],
   "derniere_activite": "2026-01-26",
   "frequence_jours": 14,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-28",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Le J-RPG a-il besoin des Game Awards – #LCDJ 35",
@@ -181,5 +158,19 @@
         "Dragon's Dogma"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      15.9,
+      1.8
+    ],
+    "noms": [
+      "Caravane",
+      "JRPG",
+      "J-RPG"
+    ]
+  }
 }

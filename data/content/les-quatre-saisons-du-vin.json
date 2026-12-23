@@ -8,7 +8,6 @@
     "societe",
     "business"
   ],
-  "description": "Amateurs de vin, nos spécialistes César Compadre et Mathieu Hervé vous donnent rendez-vous au fil des saisons pour discuter bonnes bouteilles, vignoble bordelais et actualité viticole. Dans chaque épisode, ils vous guident sur les événements immanquables de la filière, décryptent ses enjeux et vous dévoilent leur bons plans (à consommer avec modération !). Ils reçoivent également des acteurs majeurs du monde viticole pour de longs entretiens.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts122/v4/16/17/b5/1617b595-56ce-d371-21a1-815ee3dbef2c/mza_10411923918048980128.jpeg/600x600bb.jpg",
   "language": "fr",
   "platforms": {
@@ -28,28 +27,6 @@
   ],
   "addedAt": "2026-11-25",
   "updatedAt": "2026-12-16",
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-25",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "episodes_recents": [
     {
       "titre": "Kees van Leeuwen. Vin et changement climatique : « Les solutions existent »",
@@ -553,5 +530,18 @@
         "Vignerons de Tutiac"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      17.7,
+      1.8
+    ],
+    "noms": [
+      "César Compadre",
+      "Mathieu Hervé"
+    ]
+  }
 }

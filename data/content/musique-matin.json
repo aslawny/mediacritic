@@ -6,7 +6,6 @@
   "categories": [
     "musique"
   ],
-  "description": "Cette saison, une nouvelle matinale en duo sur France Musique ! Du lundi au jeudi, Charlotte Landru-Chandès et Hippolyte Pérès accompagnent les auditeurs pour un réveil dynamique. Au programme : de l’actu, des jeux, des anecdotes, des chroniques, de la musique et bien d’autres rendez-vous...",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/fb/c4/11/fbc41119-e198-68ae-2cb3-b72876d61d4d/mza_6818207454552110412.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -25,28 +24,6 @@
   ],
   "addedAt": "2026-06-24",
   "updatedAt": "2026-12-19",
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-17",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "episodes_recents": [
     {
       "titre": "David Moreau : « Chaque concert en famille est un moment privilégié »",
@@ -504,5 +481,20 @@
     }
   ],
   "derniere_activite": "2026-12-09",
-  "frequence_jours": 0
+  "frequence_jours": 0,
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      13.4,
+      1.6
+    ],
+    "noms": [
+      "Charlotte Landru-Chandès",
+      "Hippolyte Pérès",
+      "France",
+      "Musique"
+    ]
+  }
 }

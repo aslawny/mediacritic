@@ -7,7 +7,6 @@
     "culture",
     "societe"
   ],
-  "description": "Votre podcast qui explore tout ce qui se trouve entre l’un peu insolite, le franchement étrange et le vraiment bizarre. Au programme : Paranormal, Magie, Esotérisme, Spiritisme, Communication Animale, Fantômes, mythes et légendes, et bien plus encore ! https://www.podcast-unautreregard.com/",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cd/8a/b6/cd8ab678-f861-8daf-6723-ac5e644ef711/mza_14752829788278682029.jpg/600x600bb.jpg",
   "language": "Culture et société",
   "platforms": {
@@ -70,28 +69,6 @@
   ],
   "derniere_activite": "2026-01-21",
   "frequence_jours": 23,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-29",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Le Père de la TCI : Friedrich Jürgenson",
@@ -360,5 +337,21 @@
         "Dame Blanche"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      9.5,
+      2.3
+    ],
+    "noms": [
+      "Communication Animale",
+      "Magie",
+      "Esotérisme",
+      "Spiritisme",
+      "Fantômes"
+    ]
+  }
 }

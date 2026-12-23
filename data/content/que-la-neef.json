@@ -7,7 +7,6 @@
     "musique",
     "interview"
   ],
-  "description": "Hello c'est Neefa, j'annonce rien d'incroyable. Je suis juste la même go sûre, capable de parler plus d'une heure, seule ou accompagnée. Hébergé par Ausha. Visitez ausha.co/fr/politique-de-confidentialite pour plus d'informations.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/0e/eb/84/0eeb8424-1ee2-4123-f887-0c347ba1e2ee/mza_10822454004191611665.jpeg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -69,28 +68,6 @@
   ],
   "derniere_activite": "2026-12-11",
   "frequence_jours": 8,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-11",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "QUE LA NEEF + 12/12 ADIOS BAHAMAS : Fresques Adios Bahamas et l'héritage de Népal",
@@ -148,5 +125,18 @@
         "Lila Nopre Merci"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      12.5,
+      1.1
+    ],
+    "noms": [
+      "Neefa",
+      "Ausha"
+    ]
+  }
 }

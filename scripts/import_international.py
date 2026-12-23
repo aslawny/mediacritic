@@ -86,6 +86,7 @@ PARENTS.update({1489: ["actualite", "news"], 1533: ["sciences", "vulgarisation"]
 sys.path.insert(0, str(Path(__file__).parent))
 from apple_genre_map import categories_from_apple  # noqa: E402  libelles francais
 import exclusions  # noqa: E402  fiches a haut risque : jamais importees
+import droits  # noqa: E402  textes de tiers
 import desirs_intl  # noqa: E402  « Desire & intimacy » par langue (23/11/2026)
 
 
@@ -270,6 +271,7 @@ def importer_top(etat, fr, intl, ids_fr, ids_intl, dry_run, duree=8 * 60):
             intl[slug] = d
             ids_intl.add(tid)
             n += 1
+            droits.normaliser(d)
             if not dry_run:
                 (INTL / f"{slug}.json").write_text(json.dumps(d, ensure_ascii=False, indent=2), encoding="utf-8")
         ajoutes += n
@@ -362,6 +364,7 @@ def importer_desirs(a, etat, fr, intl, ids_fr, ids_intl, compte, total):
                     "feedUrl": r.get("feedUrl")}},
                 "mediacritic": None, "addedAt": date.today().isoformat(), "updatedAt": date.today().isoformat(),
             }
+            droits.normaliser(d)
             if not a.dry_run:
                 (INTL / f"{slug}.json").write_text(json.dumps(d, ensure_ascii=False, indent=2), encoding="utf-8")
             intl[slug] = d
@@ -576,6 +579,7 @@ def main():
                     "mediacritic": None, "addedAt": date.today().isoformat(),
                     "updatedAt": date.today().isoformat(),
                 }
+                droits.normaliser(d)
                 if not a.dry_run:
                     (INTL / f"{slug}.json").write_text(json.dumps(d, ensure_ascii=False, indent=2), encoding="utf-8")
                 intl[slug] = d

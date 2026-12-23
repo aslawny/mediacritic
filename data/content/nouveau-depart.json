@@ -8,7 +8,6 @@
     "analyse",
     "business"
   ],
-  "description": "Le média de la transition www.nouveaudepart.co",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/40/46/91/404691f9-1a6f-47e4-3214-9ddbb32300ec/mza_13090948060513074521.jpg/600x600bb.jpg",
   "language": "Actualité : analyses",
   "platforms": {
@@ -25,5 +24,13 @@
     "cinéma",
     "séries"
   ],
-  "updatedAt": "2026-12-16"
+  "updatedAt": "2026-12-16",
+  "signaux": {
+    "lu": 1,
+    "lang": [
+      null,
+      0.8,
+      0.5
+    ]
+  }
 }

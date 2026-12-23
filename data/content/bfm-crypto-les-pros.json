@@ -6,7 +6,6 @@
   "categories": [
     "business"
   ],
-  "description": "Chaque vendredi à 16h35 dans BFM Bourse, retrouvez Charlie Perreau, Owen Simonin, Nicolas Chéron et Vincent Ganne au micro de Guillaume Sommerer pour décrypter l'actualité bitcoin et crypto du moment. Retrouvez l’émission tous les vendredi et réécoutez la en podcast.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/7b/b7/93/7bb793bc-4d2e-8ccc-1cc0-2d0604c77a25/mza_15032535601470764475.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -90,28 +89,6 @@
   ],
   "derniere_activite": "2026-10-02",
   "frequence_jours": 7,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-26",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "BFM Crypto, les Pros : MiCA, un tournant critique pour les plateformes – 03/07",
@@ -179,5 +156,23 @@
         "Gilles Santacreu"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      9.2,
+      1.6
+    ],
+    "noms": [
+      "Charlie Perreau",
+      "Owen Simonin",
+      "Nicolas Chéron",
+      "Vincent Ganne",
+      "Guillaume Sommerer",
+      "BFM",
+      "Bourse"
+    ]
+  }
 }

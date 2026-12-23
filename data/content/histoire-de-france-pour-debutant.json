@@ -6,7 +6,6 @@
   "categories": [
     "histoire"
   ],
-  "description": "Podcast by Takara jimii",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts122/v4/c9/23/1a/c9231a3a-74bb-5481-825e-4efc1c6bab52/mza_12623930536858741560.jpg/600x600bb.jpg",
   "language": "Histoire",
   "platforms": {
@@ -43,5 +42,17 @@
         "Ceci Es Tuntest"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      null,
+      1.0,
+      1.0
+    ],
+    "noms": [
+      "Takara"
+    ]
+  }
 }

@@ -8,7 +8,6 @@
     "histoire",
     "series"
   ],
-  "description": "Le Centre des arts d'Enghien-les-Bains est une Scène conventionnée d'intérêt national Art et Création. Il offre une programmation variée de concerts, expositions, danse et cinéma. www.cda95.fr/fr/cinema",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/b6/07/fd/b607fdd0-70a5-c36e-6de8-28537823db31/mza_12440815090877038633.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -98,28 +97,6 @@
   ],
   "derniere_activite": "2026-12-18",
   "frequence_jours": 6,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-26",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Dumb and Dumber (Peter et Bobby Farrelly, 1994) par Jean-Paul Lançon",
@@ -655,5 +632,20 @@
         "John Magaro"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      8.2,
+      1.0
+    ],
+    "noms": [
+      "Centre",
+      "Scène",
+      "Art",
+      "Création"
+    ]
+  }
 }

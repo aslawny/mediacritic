@@ -7,7 +7,6 @@
     "voyage",
     "culture"
   ],
-  "description": "Bienvenue Chez les gars, le podcast où on papote actu Disney, Disneyland Paris, Drag Race et culture pop sans se prendre trop au sérieux. Entre potins, coups de cœur et coups de gueule, on déballe tout autour d’un café (ou d’un Mickey beignet).",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/25/dc/28/25dc28f1-8314-f801-fedc-f6b46803dee2/mza_8220660200662893670.jpeg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -435,5 +434,20 @@
         "Disneyland Hotel"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      12.8,
+      1.9
+    ],
+    "noms": [
+      "Bienvenue Chez",
+      "Disneyland Paris",
+      "Drag Race",
+      "Mickey"
+    ]
+  }
 }

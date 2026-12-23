@@ -7,7 +7,6 @@
     "voyage",
     "culture"
   ],
-  "description": "Bienvenue dans le podcast Hublot ou Couloir. De New-york à Ushuaia en passant par Tromsø ou Sydney, tous les lundis, nous nous envolerons pour une anecdote drôle, émouvante, parfois effrayante et pas toujours avouable. J'aurai également le plaisir de recevoir des invités qui, pour certains, ont croisé ma route à l'autre bout du monde. ✨ Ce podcast se veut être une safe place, sans filtre, pour tous les amoureux des voyages. Si tu souhaites raconter une de tes anecdotes dans Hublot ou Couloir, n'hésite pas à m'écrire : Hublotoucouloir@gmail.com Tu peux également me suivre sur instagram -> https://www.instagram.com/hublotoucouloir/ (https://www.instagram.com/hublotoucouloir/) Et t'abonner pour ne louper aucun épisode 🎧 Mais surtout, n'oubliez pas, voyager c'est toujours la meilleure des options ! Bisous la team AnnSo",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/55/68/7c/55687c98-def2-149f-a24d-5118e6e74047/mza_14139537282583478637.jpeg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -233,26 +232,23 @@
       ]
     }
   ],
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-17",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      39.4,
+      4.6
+    ],
+    "noms": [
+      "Hublot",
+      "Couloir",
+      "New-york",
+      "Ushuaia",
+      "Tromsø",
+      "Sydney",
+      "Mais",
+      "AnnSo"
     ]
   }
 }

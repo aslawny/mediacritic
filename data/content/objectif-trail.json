@@ -6,7 +6,6 @@
   "categories": [
     "sport"
   ],
-  "description": "Objectif Trail, le podcast pour partager mes rencontres avec les gens passionnés par le trail. Découvrir les coulisses derrière les exploits, derrière les organisations pour mettre en valeur les aventures humaines",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/3e/20/93/3e20939b-85cb-b31b-2470-25d4a1393afe/mza_9304477194687169252.jpg/600x600bb.jpg",
   "language": "Sports",
   "platforms": {
@@ -59,28 +58,6 @@
   ],
   "derniere_activite": "2018-11-20",
   "frequence_jours": 2,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-10",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "OT_34_Halloween_Ultra Trail des Pics Maudits - Episode 4/4",
@@ -178,5 +155,17 @@
         "Ste Catherine"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      7.0,
+      3.2
+    ],
+    "noms": [
+      "Objectif Trail"
+    ]
+  }
 }

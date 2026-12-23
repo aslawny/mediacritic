@@ -7,7 +7,6 @@
     "cinema",
     "critique"
   ],
-  "description": "Critiques et discussions autour de films, séries et jeux vidéo. On ne s'arrête pas sur ce qui est bien et pas bien, mais on essaie de comprendre pourquoi les choses marchent ou non et ce qui aurait pu être fait ou ce qui pourra être fait.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/4d/f6/57/4df65737-123e-965b-dea1-4b6fda104409/mza_15588728223903414881.jpg/170x170bb.png",
   "language": "fr-fr",
   "platforms": {
@@ -514,5 +513,17 @@
         "Umbrella Corporation"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      21.8,
+      1.9
+    ],
+    "focus": [
+      "cinema-series"
+    ]
+  }
 }

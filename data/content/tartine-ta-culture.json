@@ -7,7 +7,6 @@
     "musique",
     "histoire"
   ],
-  "description": "Atelier de podcasts musicaux. On élabore des tartines, en cours ou en long, en narratif ou en discussions, pour vous raconter la musique et tout ce qui tourne autour. Au menu : Lights Out, une série de portraits sur les artistes qui ont fui la lumièreBlues from the News, un format narratif sur les morceaux inspirés de faits réelsLe Millésime, l'émission qui cherche la chanson qui définit l'annéeLa Boisson Chaude, le format court sur un sujet musical aléatoire Et plein d'anciens formats comme Le Goûter, la Tarteam, La même mais pas pareil, Quoi la Baise ?...",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/04/b3/ec/04b3ec24-29eb-5d0d-be87-7d65e512a969/mza_6690561989841601233.jpeg/600x600bb.jpg",
   "language": "Histoire de la musique",
   "platforms": {
@@ -83,32 +82,6 @@
   ],
   "derniere_activite": "2026-12-11",
   "frequence_jours": 18,
-  "avis_publics": {
-    "source": "apple",
-    "boutique": "fr",
-    "tri": "mosthelpful",
-    "releve": "2026-12-19",
-    "extraits": [
-      {
-        "note": 5,
-        "auteur": "MaximeLéo",
-        "titre": "De grands chefs derrière ces plats",
-        "texte": "Il y en a pour tous les goûts, c’est varié, toujours ultra documenté, foutrement bien écrit, et globalement toujours super intéressant. On y apprend à chaque fois forcément quelque chose. Du très très bon."
-      },
-      {
-        "note": 5,
-        "auteur": "XV2S",
-        "titre": "La tartine du petit dej",
-        "texte": "Super Podcast musical. Avec toutes ces tartines l'univers des reprises n'aura plus de secret pour personne. A continuer d'écouter"
-      },
-      {
-        "note": 5,
-        "auteur": "Pilou_5962",
-        "titre": "On découvre quelque chose à chaque fois",
-        "texte": "Sur un ton convivial on découvre à presque à chaque fois un artiste dans des styles variés. A recommander !"
-      }
-    ]
-  },
   "passages": [
     {
       "t": "L'inarrêtable OLE BULL",
@@ -490,5 +463,24 @@
         "Quieter Time"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      25.0,
+      4.3
+    ],
+    "noms": [
+      "Lights Out",
+      "Boisson Chaude",
+      "News",
+      "Millésime",
+      "Goûter",
+      "Tarteam",
+      "Quoi",
+      "Baise"
+    ]
+  }
 }

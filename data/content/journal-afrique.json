@@ -6,7 +6,6 @@
   "categories": [
     "actualite"
   ],
-  "description": "Retrouvez tous les journaux diffusés sur l’antenne de RFI pour suivre l’actualité africaine.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/f2/be/08/f2be0808-4970-dd7d-49d8-03f943a942b4/mza_10773969566555969258.jpg/600x600bb.jpg",
   "language": "Actualités",
   "platforms": {
@@ -59,27 +58,17 @@
   ],
   "derniere_activite": "2026-12-22",
   "frequence_jours": 0,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-09",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+  "passages": [],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      5.5,
+      0.7
+    ],
+    "noms": [
+      "RFI"
     ]
-  },
-  "passages": []
+  }
 }

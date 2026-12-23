@@ -6,7 +6,6 @@
   "categories": [
     "musique"
   ],
-  "description": "Figure de l’accordéon de la nouvelle génération de musiciens classiques, Félicien Brut décroche ses bretelles quelques minutes chaque semaine pour s’emparer du micro et conter l’histoire de cet instrument qu’il aime passionnément. Vous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/5a/39/2e/5a392ed5-1128-457a-43f9-417189e72693/mza_10909107151744205677.jpg/170x170bb.png",
   "language": "",
   "platforms": {
@@ -24,26 +23,18 @@
   ],
   "addedAt": "2026-09-17",
   "updatedAt": "2026-12-16",
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-11",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      15.4,
+      1.6
+    ],
+    "noms": [
+      "Félicien Brut",
+      "Radio",
+      "France"
     ]
   }
 }

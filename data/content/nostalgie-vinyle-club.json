@@ -7,7 +7,6 @@
     "musique",
     "interview"
   ],
-  "description": "Rendez-vous tous les dimanches à 20h pour votre nouveau rendez-vous hebdomadaire : \"Nostalgie Vinyle Club\" avec Philippe Vandel, une émission qui s'écoute et qui se regarde !",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/08/3e/38/083e38dd-e470-42b6-b680-aec4c052f75b/mza_14326742221932577788.jpg/170x170bb.png",
   "language": "fr-fr",
   "platforms": {
@@ -78,28 +77,6 @@
   ],
   "derniere_activite": "2026-12-20",
   "frequence_jours": 0,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-29",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Julien Clerc : ce secret d'enregistrement emprunté à Michael Jackson qu'il n'avait jamais révélé",
@@ -302,5 +279,18 @@
         "Philippe Vandel"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      10.2,
+      1.0
+    ],
+    "noms": [
+      "Nostalgie Vinyle Club",
+      "Philippe Vandel"
+    ]
+  }
 }

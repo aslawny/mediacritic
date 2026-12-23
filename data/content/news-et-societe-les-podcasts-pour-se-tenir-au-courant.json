@@ -7,7 +7,6 @@
     "actualite",
     "loisirs"
   ],
-  "description": "Comprendre le monde, décrypter l’actualité, entendre celles et ceux qu’on n’écoute pas assez. Cette sélection rassemble le meilleur des podcasts News & Société francophones hébergés par Acast. Enquêtes, débats, entretiens et récits éclairent les grandes questions de notre époque : politique, justice, écologie, travail, éducation, inégalités. Portés par des journalistes, des chercheurs et des voix indépendantes, ces programmes prennent le temps d’aller au fond des sujets, loin du bruit des réseaux et de l’info en continu. Une playlist pour s’informer autrement, aiguiser son regard critique et nourrir ses conversations. Abonnez-vous et laissez-vous surprendre.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ff/99/00/ff9900f1-d074-4b92-a016-e843ffbac02b/mza_15967805189740556685.jpg/600x600bb.jpg",
   "language": "fr",
   "platforms": {
@@ -558,5 +557,20 @@
         "Décodeurs du Monde"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      29.0,
+      2.7
+    ],
+    "annonce_fr": 1,
+    "noms": [
+      "News",
+      "Société",
+      "Acast"
+    ]
+  }
 }

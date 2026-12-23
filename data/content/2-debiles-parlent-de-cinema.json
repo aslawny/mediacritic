@@ -9,7 +9,6 @@
     "series",
     "coulisses"
   ],
-  "description": "En vrai, le titre est assez clair, non ?",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/1a/76/82/1a7682b1-d108-8030-8a8a-6de90ef12c67/mza_350641662323108523.jpeg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -68,28 +67,6 @@
   ],
   "derniere_activite": "2026-11-09",
   "frequence_jours": 14,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-29",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "S02E03 - On a regardé l'un des pires films de 2026 (selon Rotten Tomatoes)",
@@ -209,5 +186,14 @@
         "Star Wars"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      null,
+      1.5,
+      1.5
+    ]
+  }
 }

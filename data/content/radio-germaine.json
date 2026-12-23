@@ -6,7 +6,6 @@
   "categories": [
     "actualite"
   ],
-  "description": "Radio Germaine est la radio des étudiants de Sciences Po Paris. Animée par des étudiants, mordus du micro et de radio, nous vous proposons des programmes sur l’actualité politique, internationale, la culture, l'amour, le sport, l'humour... Radio Germaine est enfin une radio qui se penche sur la vie étudiante et institutionnelle de Sciences Po. À très vite, sur Radio Germaine !",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/4c/09/2f/4c092ffa-9cf1-0716-d2a4-2bce34ace807/mza_823549693775189756.jpg/600x600bb.jpg",
   "language": "Actualités",
   "platforms": {
@@ -81,28 +80,6 @@
   ],
   "derniere_activite": "2026-12-20",
   "frequence_jours": 6,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-06",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "PopCornS18E7 - Un bon petit soldat, Forty Love et nos recommandations pour Noël !",
@@ -544,5 +521,20 @@
         "Anne Hidalgo"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      16.4,
+      2.0
+    ],
+    "noms": [
+      "Sciences Po Paris",
+      "Sciences Po",
+      "Germaine",
+      "Radio"
+    ]
+  }
 }

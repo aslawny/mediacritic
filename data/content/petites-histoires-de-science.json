@@ -7,7 +7,6 @@
     "culture",
     "societe"
   ],
-  "description": "L’Académie des sciences lance sa première série de podcasts en partenariat avec Canal Académies. Au micro, Étienne Ghys, l’un de ses deux secrétaires perpétuels : « J’aime parler de science et donner la parole à ceux qui la font, en France ou ailleurs, mais aussi à ceux qui s’y intéressent, qui l’utilisent ou qui travaillent avec des scientifiques. Les thèmes seront choisis au gré de mes rencontres, de l’actualité, des questions que l’on me pose, des échanges et des conférences auxquelles j’assiste, de ce qui pique ma curiosité. » La musique du générique est une création du compositeur Laurent Petitgirard, secrétaire perpétuel de l’Académie des beaux-arts.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/ef/f1/74/eff17407-06d1-f00b-f17e-307fcdad275d/mza_2203699454828844305.png/600x600bb.jpg",
   "language": "Culture et société",
   "platforms": {
@@ -74,28 +73,6 @@
   ],
   "derniere_activite": "2026-12-16",
   "frequence_jours": 6,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-24",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Joseph Bertrand, futur secrétaire perpétuel, et la fausse démonstration du postulat d’Euclide",
@@ -181,5 +158,21 @@
         "Jean-Jacques Dortous de Mairan"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      32.5,
+      4.2
+    ],
+    "noms": [
+      "Canal Académies",
+      "Étienne Ghys",
+      "Laurent Petitgirard",
+      "J’aime",
+      "France"
+    ]
+  }
 }

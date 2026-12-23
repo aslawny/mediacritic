@@ -6,7 +6,6 @@
   "categories": [
     "actualite"
   ],
-  "description": "Panorama de la presse du monde entier autour d'une actualité, du lundi au samedi dans les Matins de France Culture. Interagissez via notre chaîne WhatsApp et notre mail 👉 fcrdpi@radiofrance.com 👈",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/de/65/e7/de65e752-b399-1f13-2f33-be5cbf0e6875/mza_4095870659187215576.jpg/600x600bb.jpg",
   "language": "Actualités",
   "platforms": {
@@ -25,30 +24,17 @@
   ],
   "addedAt": "2026-05-23",
   "updatedAt": "2026-12-22",
-  "avis_publics": {
-    "source": "apple",
-    "boutique": "fr",
-    "tri": "mosthelpful",
-    "releve": "2026-12-11",
-    "extraits": [
-      {
-        "note": 5,
-        "auteur": "Sacha baudinet",
-        "titre": "Vraiment bien fichu",
-        "texte": "Toujours prenant la revue de presse internationale s'avère indispensable pour profiter d'un tableau de la situation internationale aussi peut elle être habilement couplée à La rumeur du monde ou aux Enjeux internationaux que je conseille vivement."
-      },
-      {
-        "note": 1,
-        "auteur": "Emmanehess",
-        "titre": "Mauvais",
-        "texte": "Tout un plagiat inspiré de Courrier international dont on connait l’impartialité….. pathétique"
-      },
-      {
-        "note": 5,
-        "auteur": "Morgun",
-        "titre": "Pertinent",
-        "texte": "Ce n'est pas la seule chose à dire quand ce qui est proposé frise l'excellence ! Avec Bernard guetta, certainement l'une des meilleures découvertes du monde, avec de l'humour de surcroît. Bref, un délice !"
-      }
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      7.2,
+      1.6
+    ],
+    "noms": [
+      "Matins de France Culture",
+      "WhatsApp"
     ]
   }
 }

@@ -7,7 +7,6 @@
     "musique",
     "critique"
   ],
-  "description": "Chaque épisode de s+r fonctionne comme une expérience d'écoute guidée de la musique, à la croisée de la psychologie des émotions et de la culture musicale.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/9a/f5/82/9af5826e-3eac-b652-5fe4-6fbfe8b14dd4/mza_15833034037835845467.jpeg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -173,5 +172,14 @@
         "Outro Chills"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      5.7,
+      1.8
+    ]
+  }
 }

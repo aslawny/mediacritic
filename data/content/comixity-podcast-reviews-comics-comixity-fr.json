@@ -9,7 +9,6 @@
     "culture",
     "cinema"
   ],
-  "description": "A travers nos podcasts et nos articles, découvrez nos avis et conseils sur les dernières sorties et news comics VO et VF",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts4/v4/66/3c/0c/663c0c86-c63b-faeb-a69a-5ae521072b90/mza_5637260523478439649.png/600x600bb.jpg",
   "language": "Arts visuels",
   "platforms": {
@@ -72,32 +71,6 @@
   ],
   "derniere_activite": "2026-12-20",
   "frequence_jours": 2,
-  "avis_publics": {
-    "source": "apple",
-    "boutique": "fr",
-    "tri": "mosthelpful",
-    "releve": "2026-11-16",
-    "extraits": [
-      {
-        "note": 5,
-        "auteur": "Florent_deg",
-        "titre": "Très bon!",
-        "texte": "Même si, en tant que nouveau (mais très gourmand) lecteur de comics (enfin depuis avril quoi), je vous trouve parfois un peu grincheux, mais si c'était pas le cas, Sam et Steve ne seraient pas les vrais Sam et Steve :D (mais des Skrulls…hummm…).…"
-      },
-      {
-        "note": 1,
-        "auteur": "Synyster_gate",
-        "titre": "Inécoutable",
-        "texte": "Le mec tape sur son clavier comme un gogol , c’est insupportable"
-      },
-      {
-        "note": 5,
-        "auteur": "Jean-Lau",
-        "titre": "Le premier podcast français sur les comics !",
-        "texte": "J'écoute depuis les premiers épisodes, et l'émission ne cesse de s'améliorer. L'ambiance est conviviale, les propos sont pertinents, et les animateurs très disponibles pendant les différents festivals auxquels ils se rendent pour animer des panels ou interviewer des artistes.…"
-      }
-    ]
-  },
   "passages": [
     {
       "t": "Comixity of the Future Past #106",
@@ -155,5 +128,14 @@
         "Future Past"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      null,
+      3.8,
+      1.3
+    ]
+  }
 }

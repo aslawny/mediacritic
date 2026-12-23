@@ -7,7 +7,6 @@
     "humour",
     "interview"
   ],
-  "description": "Wake Up, c’est le talk matinal où Margot Coriolan (aka Lagomart) se réveille avec ses invités dans une ambiance... délicieusement inconfortable. Parce qu'au saut du lit, sans le filtre de la journée, c'est là qu'on est le plus authentique. Margot en profite pour lancer sa journée en bombardant ses convives de questions complètement aléatoires. Que ce soit le débrief de la soirée de la veille, les rêves décortiqués lors d'une séquence freudienne d'une (très) grande profondeur, ou encore leur fameuse routine matinale : rien n'échappe à Margot et à son sens aiguisé de la gêne. Enfin une matinale qui vous réveille sans stress, sans hurlement, mais avec un maximum de cringe. Rendez-vous tous les mardis pour vos meilleurs réveils ! Wake Up est un podcast original Konbini présentée par Margot Coriolan. Sur une idée de Louis Menegon. Direction des contenus : Simon Delpirou Head of Production : Émeline Chauvin & Jules Croissant Directeur de post-production & Montage : Pierre Debrouwer Direction artistique : Célie Gravalon Auteur : Louis Menegon Programmateur : Alexandre Duarte, Lisa Pronost, Josefa Richeux. Mix : Manuel Lormel",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e1/a2/5c/e1a25c92-7c5a-bac8-d7be-f2e60ad99ccc/mza_3012039408425338686.png/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -167,26 +166,32 @@
       ]
     }
   ],
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-19",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      43.4,
+      5.3
+    ],
+    "noms": [
+      "Wake Up",
+      "Margot Coriolan",
+      "Louis Menegon",
+      "Simon Delpirou Head",
+      "Émeline Chauvin",
+      "Jules Croissant Directeur",
+      "Pierre Debrouwer Direction",
+      "Célie Gravalon Auteur",
+      "Louis Menegon Programmateur",
+      "Alexandre Duarte",
+      "Lisa Pronost",
+      "Josefa Richeux",
+      "Manuel Lormel",
+      "Lagomart",
+      "Konbini",
+      "Production",
+      "Montage"
     ]
   }
 }

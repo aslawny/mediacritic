@@ -7,7 +7,6 @@
     "actualite",
     "analyse"
   ],
-  "description": "Avec Dominic Maurais, Dan Gravel et Nick Cloutier",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/80/d9/54/80d954f1-c035-8af5-accb-a88722da2aea/mza_7316564623396618002.jpg/600x600bb.jpg",
   "language": "Actualité : analyses",
   "platforms": {
@@ -105,5 +104,19 @@
         "École de Pintendre"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      null,
+      1.3,
+      1.0
+    ],
+    "noms": [
+      "Dominic Maurais",
+      "Dan Gravel",
+      "Nick Cloutier"
+    ]
+  }
 }

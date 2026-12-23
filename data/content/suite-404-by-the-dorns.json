@@ -9,7 +9,6 @@
     "business",
     "entrepreneuriat"
   ],
-  "description": "Bienvenue dans Suite 404, le podcast des conversations familiales à écouter tous les dimanches. Dans une suite d’exception, Mademoiselle Soph, Lola Dorn et Hugo Dorn échangent librement autour de sujets variés avec le regard de leurs générations respectives. Des points de vue qui se confrontent, se complètent, parfois s’opposent, toujours avec sincérité. Rendez-vous chaque dimanche pour un nouvel épisode.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/50/7c/00/507c0067-992a-fb58-76fd-1a4c26dd667b/mza_12493763241758668027.jpeg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -69,28 +68,6 @@
   ],
   "derniere_activite": "2026-06-28",
   "frequence_jours": 7,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-09",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "S1. E13. Dans les coulisses du Festival de Cannes",
@@ -209,5 +186,20 @@
         "Oréal Paris"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      15.2,
+      2.3
+    ],
+    "noms": [
+      "Mademoiselle Soph",
+      "Lola Dorn",
+      "Hugo Dorn",
+      "Suite"
+    ]
+  }
 }

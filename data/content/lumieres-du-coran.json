@@ -8,7 +8,6 @@
     "islam",
     "spiritualite"
   ],
-  "description": "Un podcast pour se réunir chaque semaine autour du Coran et y puiser la lumière qui éclairera notre chemin vers Allah. Présenté par votre frère Adam de \"Vivre l'Islam\", doctorant en Tafsir et sciences du Coran.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/fb/39/66/fb396664-84dc-b21a-603a-af8f9a56e56b/mza_16130155144416078521.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -64,28 +63,6 @@
   ],
   "derniere_activite": "2026-03-14",
   "frequence_jours": 7,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-25",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Comprends enfin sourate Al Fatiha [Republication Youtube]",
@@ -116,5 +93,20 @@
         "Lumières du Coran"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      7.3,
+      2.2
+    ],
+    "noms": [
+      "Coran",
+      "Allah",
+      "Adam",
+      "Tafsir"
+    ]
+  }
 }

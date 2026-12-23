@@ -7,7 +7,6 @@
     "tech",
     "numerique"
   ],
-  "description": "Signal sur bruit est un podcast qui explore la manipulation de l’information en se penchant sur les multiples disciplines qui interrogent ce phénomène omniprésent. En réunissant des expert.e.s et chercheur.se.s spécialistes des algorithmes, de l’intelligence artificielle, du droit, de la sociologie, et bien d’autres domaines, ce podcast, initialement centré sur le sens des données, aborde aujourd'hui les mécanismes de manipulation des idées, des esprits, et de l’information.Animé et produit par Anaïs Meunier, qui a développé une expertise dans la modélisation de la manipulation de l'information,, Signal sur bruit invite à une réflexion profonde et nuancée sur les enjeux de notre ère numérique.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/a7/5b/49/a75b4905-afcb-5608-f3f4-721f727679ef/mza_15714258439224400652.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -93,28 +92,6 @@
   ],
   "derniere_activite": "2026-04-06",
   "frequence_jours": 102,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-18",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "David Colon : l’ingénierie de la manipulation",
@@ -418,5 +395,18 @@
         "Night Walk"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      29.5,
+      4.7
+    ],
+    "noms": [
+      "Anaïs Meunier",
+      "Signal"
+    ]
+  }
 }

@@ -6,7 +6,6 @@
   "categories": [
     "actualite"
   ],
-  "description": "Les dernières informations développées par la rédaction de France Inter.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/7e/85/61/7e856132-1691-9ffb-3c65-fe35a781bbb2/mza_16802203298962241532.jpg/600x600bb.jpg",
   "language": "Actualités",
   "platforms": {
@@ -22,5 +21,18 @@
   "tags": [
     "gaming"
   ],
-  "updatedAt": "2026-05-03"
+  "updatedAt": "2026-05-03",
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      null,
+      1.5,
+      1.1
+    ],
+    "noms": [
+      "France",
+      "Inter"
+    ]
+  }
 }

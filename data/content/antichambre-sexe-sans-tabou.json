@@ -9,7 +9,6 @@
     "sante",
     "bien-etre"
   ],
-  "description": "Antichambre, c’est un podcast qui explore la sexualité sans tabou, pour toutes et tous. Avec Emmy, découvre à chaque épisode une conversation intime, curieuse autour des désirs, des corps, des fantasmes et des réalités qui traversent nos vies. Des échanges sincères avec des voix aux expériences multiples. Nouveaux épisodes deux fois par mois. En vidéo sur Youtube ! La discussion continue sur Instagram : @antichambre_podcast",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/49/15/09/4915090f-b155-1109-ecd6-ed528ee73181/mza_9436124914383498721.jpeg/600x600bb.jpg",
   "language": "fr",
   "platforms": {
@@ -79,28 +78,6 @@
   ],
   "derniere_activite": "2026-11-01",
   "frequence_jours": 15,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-18",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Au-delà de la séduction : masculinité, émotions et relations",
@@ -234,5 +211,16 @@
         "Twitch Antichambre"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      22.0,
+      1.3
+    ],
+    "sexe": 1,
+    "section": "sexualite"
+  }
 }

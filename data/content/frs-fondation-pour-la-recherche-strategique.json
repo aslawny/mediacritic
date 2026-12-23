@@ -6,7 +6,6 @@
   "categories": [
     "actualite"
   ],
-  "description": "La Fondation pour la recherche stratégique (FRS) vous propose un nouveau format d’émission mensuel : les Podcasts de la recherche stratégique. Cette nouvelle émission audio en accès libre est mise à la disposition du grand public, des journalistes, chercheurs, experts et autres professionnels de la défense. Chaque mois, un chercheur de la FRS vous présente une analyse sur une problématique de stratégie ou de sécurité internationale. Une série de Podcast réalisée et présentée par Fabien Herbert.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/2a/f0/b3/2af0b335-b494-20cd-dda9-cc6daba902ec/mza_1174301685725469724.jpg/600x600bb.jpg",
   "language": "Actualités",
   "platforms": {
@@ -333,26 +332,20 @@
       ]
     }
   ],
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-19",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      15.4,
+      4.1
+    ],
+    "noms": [
+      "Fabien Herbert",
+      "Fondation",
+      "Podcasts",
+      "FRS",
+      "Podcast"
     ]
   }
 }

@@ -22,6 +22,7 @@ import ecoute  # noqa: E402  lecteur du site (boutons Ecouter / + Ma liste)
 import rangs  # noqa: E402  bulletin du createur (encart « N° x », image de partage)
 import langue_reelle  # noqa: E402
 import exclusions  # noqa: E402
+import droits  # noqa: E402  textes de tiers (24/12/2026)
 import liens_episodes  # noqa: E402  « Aussi chez » sous les episodes (01/12/2026)
 import statuts  # noqa: E402  termine / inactif / en cours (21/12/2026)
 from desirs import section as desirs_section  # noqa: E402  categorie « Désirs & intimité »
@@ -273,6 +274,7 @@ footer a:hover{color:var(--c-orange)}
 .mc-crit-nav .btn span{font-size:.72rem;opacity:.75}
 .mc-crit-nav .mc-crit-suiv{margin-left:auto;align-items:flex-end}
 details.mc-officielle summary{cursor:pointer;font-weight:600;color:var(--c-muted);margin-bottom:8px}
+details.mc-officielle summary span{font-weight:400;font-size:.85em}
 .mc-faq h4{font-size:1rem;margin:16px 0 4px}.mc-faq p{margin:0 0 8px;line-height:1.6}
 details.mc-verbatim{margin-top:22px;border-top:1px solid var(--c-border2);padding-top:14px}
 details.mc-verbatim summary{cursor:pointer;font-weight:700}
@@ -280,7 +282,6 @@ details.mc-verbatim summary span{font-weight:400;font-size:.85em;color:var(--c-m
 .mc-verb-note{font-size:.85rem;color:var(--c-muted);margin:10px 0 14px}
 .mc-verbatim h4{font-size:.95rem;margin:18px 0 8px;text-transform:uppercase;letter-spacing:.03em}
 .mc-verbatim p{margin:0 0 10px;line-height:1.6;overflow-wrap:anywhere}
-details.mc-officielle summary span{font-weight:400;font-size:.85em}
 .mc-critique .trait-list{list-style:none;margin-top:16px;display:flex;flex-direction:column;gap:12px;padding:0}
 .mc-critique .trait-list li{background:rgba(255,255,255,.03);border:1px solid var(--c-border);border-radius:10px;padding:14px 18px}
 .mc-critique .trait-list li strong{color:var(--c-text);font-size:.95rem}
@@ -404,7 +405,6 @@ def titre_page(titre, t_label, data):
                 return t
         return titre
     yt = t_label != "Podcast"
-    avis = bool((data.get("avis_publics") or {}).get("extraits"))
     note_mc_ = note_mc(data)
     note_apple = (data.get("platforms", {}).get("apple") or {}).get("rating")
     if note_mc_ is not None:
@@ -416,19 +416,17 @@ def titre_page(titre, t_label, data):
         # 06/12/2026 : les recherches qui cliquent sont « X avis », « X fiable »,
         # « X c'est quoi ». Sans avis d'auditeurs, la fiche repond par ses
         # elements de jugement (abonnes, rythme, rang, chaines similaires).
-        complet = ("chaîne YouTube, avis, vidéos et abonnés" if avis
-                   else "que vaut cette chaîne YouTube ?")
+        complet = "que vaut cette chaîne YouTube ?"
         court = "chaîne YouTube"
-    elif desirs_section(data) and (data.get("description") or "").strip():
+    elif desirs_section(data) and (droits.signal(data, "lu") or (data.get("description") or "").strip()):
         # Categorie « Desirs & intimite » (16/11/2026) : les mots que tapent
         # les internautes (« audio erotique », « podcast sexualite »).
         fiction = desirs_section(data) == "fictions"
         complet = (("podcast audio érotique, " if fiction else "podcast sur la sexualité, ")
-                   + ("avis et épisodes" if avis else "écoute et épisodes"))
+                   + "écoute et épisodes")
         court = "podcast érotique" if fiction else "podcast sexualité"
     else:
-        complet = ("podcast, avis, note et épisodes" if avis
-                   else "que vaut ce podcast ?")
+        complet = "que vaut ce podcast ?"
         court = "podcast"
     # Vague 3 (19/12/2026) : les fiches « que vaut… » en 1re page sans clic
     # (Dirty Tommy 1 026 affichages, 0 clic) affichent en tete un chiffre que la
@@ -479,8 +477,6 @@ def accroche_meta(data, t_label):
         n = int(y["subscribers"])
         morceaux.append((f"{n / 1e6:.1f}".replace(".", ",").replace(",0", "") + " M d'abonnés") if n >= 1e6
                         else (f"{round(n / 1000)} k abonnés" if n >= 1000 else f"{n} abonnés"))
-    if (data.get("avis_publics") or {}).get("extraits"):
-        morceaux.append("avis d'auditeurs")
     if data.get("episodes_recents"):
         morceaux.append("dernières vidéos" if t_label != "Podcast" else "derniers épisodes")
     if not morceaux:
@@ -764,6 +760,8 @@ def bloc_personnes(data):
     apparaissent. « au micro de » seulement si le titre de l'episode le prouve
     (« avec X », « X : … ») ; sinon « on en parle aussi chez ». Titre de
     l'episode en infobulle : la preuve est toujours a portee de clic."""
+    if droits.sexualite(data):   # jamais de personne nommee sur ces fiches (24/12/2026)
+        return ""
     lignes = []
     for nom, autres in liens_episodes.personnes(data.get("slug"), data):
         micro = [a for a in autres if a[4]]
@@ -843,68 +841,6 @@ def bloc_presse(data):
         for a in articles)
     return ('  <div class="card"><h2>Ce qu\'en dit la presse</h2>'
             '<ul class="av-liste">%s</ul></div>' % items)
-
-
-def bloc_avis(data):
-    """Ce qu'en pense le public : avis REELS, cites et attribues.
-
-    Rien n'est redige ici : le texte cite est celui de l'auditeur, tronque et
-    attribue. Alimente par scripts/enrich_avis.py.
-
-    AUCUNE repartition de notes n'est affichee, et c'est deliberé : voir
-    avis_apple() dans enrich_avis.py. Le flux plafonne a 50 avis, ce qui ne
-    represente pas un podcast qui en compte 10 000 -- la moyenne, elle, est
-    deja affichee en haut de fiche. On ajoute ici des voix, pas des chiffres.
-
-    La source est nommee et liee, parce qu'on cite les mots d'autrui.
-
-    Ne s'affiche jamais sur une fiche analysee par MediaCritic : enrich_avis.py
-    les exclut a la collecte, et ce garde-fou ici evite qu'un reste de donnee
-    ancienne ne reapparaisse si une fiche devient MC apres coup.
-    """
-    if data.get("mediacritic"):
-        return ""
-    av = data.get("avis_publics") or {}
-    extraits = av.get("extraits") or []
-    if not extraits:
-        return ""
-
-    items = []
-    for e in extraits:
-        note = int(e.get("note") or 0)
-        etoiles = "★" * note + "☆" * (5 - note)
-        titre = h(e.get("titre") or "")
-        items.append(
-            '<li class="av-item"><div class="av-tete">'
-            '<span class="av-note">%s</span>'
-            '%s<span class="av-auteur">— %s</span></div>'
-            '<p class="av-texte">%s</p></li>'
-            % (etoiles,
-               '<span class="av-titre">%s</span>' % titre if titre else "",
-               h(e.get("auteur") or "Auditeur"),
-               h(e.get("texte") or "")))
-
-    # Cast entier plutot qu'echappement : le trackId part dans un attribut
-    # href, seul endroit du bloc ou une valeur inattendue pourrait compter.
-    # Un entier ne peut rien casser ; une valeur non numerique degrade
-    # proprement en texte sans lien.
-    try:
-        tid = int(((data.get("platforms") or {}).get("apple") or {})
-                  .get("trackId"))
-    except (TypeError, ValueError):
-        tid = None
-    lien = ('<a href="https://podcasts.apple.com/fr/podcast/id%d" '
-            'target="_blank" rel="noopener">Apple Podcasts</a>' % tid
-            if tid else "Apple Podcasts")
-
-    return ('  <div class="card"><h2>Ce qu\'en pense le public</h2>'
-            '<p>Quelques avis d\'auditeurs, repris tels quels :</p>'
-            '<ul class="av-liste">%s</ul>'
-            '<p class="av-source">Avis publiés par des auditeurs sur %s et '
-            'reproduits sans modification. MediaCritic n\'a analysé ce contenu '
-            'dans aucun de ses épisodes.</p></div>'
-            % ("".join(items), lien))
-
 
 
 # ── Partage social ───────────────────────────────────────────────────────────
@@ -1000,7 +936,6 @@ def bloc_badge(data):
     return badges.bloc_fiche(slug, data.get("title") or slug, n, slug in DU_JOUR, cible=cible)
 
 
-DESC_PARTAGEES = set()   # rempli par main() avant le rendu
 
 
 # ─── Fusion fiche + critique (lot 3, pilote du 30/11/2026) ─────────────────────
@@ -1094,7 +1029,7 @@ def preparer_liens_verbatim(all_data):
     import collections
     mots = collections.Counter()
     for d in all_data:
-        mots.update(re.findall(r"\b[a-zà-ÿœ']+\b", (d.get("description") or "")))   # mots ecrits en minuscules
+        mots.update(re.findall(r"\b[a-zà-ÿœ']+\b", " ".join([d.get("description") or ""] + [str(e.get("titre") or "") for e in d.get("episodes_recents") or [] if isinstance(e, dict)])))   # mots ecrits en minuscules
     personnes = _personnes()
     cand = collections.defaultdict(dict)       # nom en minuscules -> {slug: (nom, insensible, mc)}
     for d in all_data:
@@ -1221,9 +1156,7 @@ def og_hd(slug):
     return u if u.startswith("https://") else ""
 
 
-_TWITCH_RX = re.compile(r"twitch\.tv/([A-Za-z0-9_]{3,25})(?![A-Za-z0-9_/])", re.I)
-_TWITCH_PAS_COMPTE = {"videos", "directory", "settings", "subscriptions", "downloads", "jobs",
-                      "turbo", "store", "products", "team", "search", "p"}
+DESC_PARTAGEES = set()   # rempli par main() avant le rendu
 
 
 def twitch_officiel(data):
@@ -1231,8 +1164,7 @@ def twitch_officiel(data):
     dans les episodes : ce sont des invites). Un seul compte, sinon rien : on ne
     devine pas (decision de l'utilisateur, 14/12/2026 : lien Twitch sur les fiches,
     pas de type Twitch)."""
-    comptes = {m.lower() for m in _TWITCH_RX.findall(data.get("description") or "")} - _TWITCH_PAS_COMPTE
-    return comptes.pop() if len(comptes) == 1 else ""
+    return droits.twitch(data)
 
 
 def image_grande(url):
@@ -1256,12 +1188,10 @@ def render_fiche(data):
     # correspondait jamais a ce qu'on venait de generer, et deux fiches
     # (verino, melan-officiel) etaient reecrites a chaque passage du bot.
     # Porte son propre saut de ligne : vide, il ne doit rien laisser.
-    _avis = bloc_avis(data)
-    _avis = _avis + chr(10) if _avis else ""
     _presse = bloc_presse(data)
-    _avis = _avis + (_presse + chr(10) if _presse else "")
-    _d = data.get("description") or ""
-    description = _d.replace(chr(13) + chr(10), chr(10)).replace(chr(13), chr(10))
+    _presse = _presse + chr(10) if _presse else ""
+    # Jamais le texte de l'editeur : le notre, sinon des faits (droits.py).
+    desc_full = droits.texte(data)
     image = data.get("image")
     platforms = data.get("platforms", {})
     mediacritic = data.get("mediacritic")
@@ -1291,7 +1221,7 @@ def render_fiche(data):
         _aussi = aussi_meta(data, t_label)
         if len(fin + _aussi) <= 95:   # garder au moins 65 car. de vraie description
             fin += _aussi
-        texte = nettoyer_meta(description).replace('"', "'")
+        texte = nettoyer_meta(droits.court(data)).replace('"', "'")
         if texte.lower().startswith(nom.lower()):
             texte = texte[len(nom):].lstrip(" :—-,")
         # « Bienvenue sur Babel TV, le media… » repetait le nom deja en tete.
@@ -1318,7 +1248,6 @@ def render_fiche(data):
             desc_meta = couper(f"{nom}, {t_label.lower() if t_label == 'Podcast' else t_label} "
                                + ("francophone " if (data.get("langue") or "fr") == "fr" else "")
                                + "dans l'annuaire MediaCritic.", 160 - len(fin)) + fin
-    desc_full = description  # description complète pour la fiche (peut rester vide)
 
     # Cover block
     if image:
@@ -1581,7 +1510,8 @@ def render_fiche(data):
     fus = bool(mediacritic) and slug in fusion.FUSION and bool(fusion.critique(slug))
     episodes_html = bloc_episodes(data)
     similaires_html = bloc_personnes(data) + bloc_similaires(data)
-    desc_html = f"<p>{h(desc_full).replace(chr(10), '<br>')}</p>"
+    _cl = "" if data.get("type") == "youtube" or droits.maison(data) else ' class="mc-fiche-texte"'
+    desc_html = f"<p{_cl}>{h(desc_full).replace(chr(10), '<br>')}</p>"
     # Origine declaree par les createurs (champ `origine` : texte + lien), ex.
     # une chaine dont les chansons viennent d'une serie de livres (02/12/2026).
     _o = data.get("origine") or {}
@@ -1602,7 +1532,7 @@ def render_fiche(data):
         onglets_html = onglets_fusion(content_type, bool(episodes_html.strip()))
         critique_html = bloc_critique_fusion(slug, title)
         apropos_id = ' id="a-propos"'
-        if desc_full.strip():   # notre presentation est dans la critique ; la leur, repliee ici
+        if data.get("type") == "youtube" and desc_full.strip() and not droits.maison(data):
             desc_html = ('<details class="mc-officielle"><summary>Sa présentation officielle '
                          "<span>(texte de l'émission)</span></summary>" + desc_html + "</details>")
         if episodes_html.strip():
@@ -1679,7 +1609,7 @@ def render_fiche(data):
   </div>
 
 {episodes_html}
-{_avis}{similaires_html}
+{_presse}{similaires_html}
 {bloc_partage(data)}
 {bloc_badge(data)}
   <div class="card">
@@ -1843,6 +1773,17 @@ def cle_fichier_desc(cle):
     return re.sub(r"[^a-z0-9]+", " ", t).strip().replace(" ", "-")
 
 
+def texte_recherche(d):
+    """Texte cherche par le moteur au-dela du titre : le notre et les titres des
+    derniers episodes, deja affiches sur la fiche (23/12/2026 : plus jamais la
+    presentation de l'editeur)."""
+    if d.get("type") == "youtube":        # presentation YouTube : inchangee
+        t = d.get("description") or ""
+        return re.sub(r"\s+", " ", t).strip() if len(t) > 80 else ""
+    t = [droits.maison(d)] + [str(e.get("titre") or "") for e in d.get("episodes_recents") or [] if isinstance(e, dict)]
+    return re.sub(r"\s+", " ", " · ".join(x for x in t if x)).strip()
+
+
 def ecrire_descriptions(all_data, catalog):
     """data/desc/<cle>.json = {slug: description complete}, une par section
     (categorie, « desirs », « mc »), 20/12/2026. Le catalogue ne garde que 80
@@ -1860,8 +1801,8 @@ def ecrire_descriptions(all_data, catalog):
         c = au_catalogue.get(sl)
         if not c:
             continue
-        texte = re.sub(r"\s+", " ", d.get("description") or "").strip()
-        if len(texte) <= 80:   # deja entiere dans le catalogue
+        texte = texte_recherche(d)
+        if not texte:
             continue
         cles = list(c.get("categories") or [])
         if c.get("desirs"):
@@ -1919,8 +1860,8 @@ def ecrire_mots(all_data, catalog):
     par_cle = {}
     for d in all_data:
         c = au_catalogue.get(d.get("slug"))
-        texte = d.get("description") or ""
-        if not c or len(texte) <= 80:
+        texte = texte_recherche(d)
+        if not c or not texte:
             continue
         # Adresses et mention de l'hebergeur : ni l'une ni l'autre ne decrit l'emission.
         texte = re.sub(r"https?://\S+|www\.\S+", " ", texte)
@@ -1959,7 +1900,7 @@ def update_catalog(all_data):
             # recouvrement du top 10 de 9 a 10 sur 10.
             # Gain : 5,22 Mo -> 4,21 Mo (-19 %) sur la page d'accueil.
             # Anciens noms en tete : la recherche les retrouve (20/12/2026).
-            "description":    (" ".join(anciens_noms(d) + [d.get("description") or ""]))[:80 + sum(len(x) + 1 for x in anciens_noms(d))],
+            "description":    (" ".join(anciens_noms(d) + [droits.extrait(d)]))[:80 + sum(len(x) + 1 for x in anciens_noms(d))],
             "hasMediacritic": bool(d.get("mediacritic")),
             "mcEpisode":      (d.get("mediacritic") or {}).get("episodeNumber") or (d.get("mediacritic") or {}).get("ep"),
             "mcNote":         MC_REVIEWS.get(str((d.get("mediacritic") or {}).get("episodeNumber") or (d.get("mediacritic") or {}).get("ep")), {}).get("note"),
@@ -2161,6 +2102,7 @@ def ecrire_non_lisibles():
 
 def main():
     exclusions.purger(DATA_DIR)
+    droits.normaliser_dossier(DATA_DIR)
     langue_reelle.passer(DATA_DIR)
     json_files = sorted(DATA_DIR.glob("*.json"))
     if not json_files:
@@ -2212,10 +2154,10 @@ def main():
     construire_index(all_data)
     preparer_liens_verbatim(all_data)
     liens_episodes.construire(all_data)   # « Aussi chez » : index des noms communs
-    # Descriptions d'editeur partagees par plusieurs fiches (voir render_fiche).
+    # Descriptions partagees par plusieurs fiches (voir render_fiche).
     _vues = {}
     for _d in all_data:
-        _desc = (_d.get("description") or "").strip()
+        _desc = droits.extrait(_d).strip()
         if _desc and note_mc(_d) is None:
             _m = couper(_desc.replace('"', "'"), 160)
             _vues[_m] = _vues.get(_m, 0) + 1

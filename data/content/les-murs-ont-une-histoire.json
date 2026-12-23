@@ -9,7 +9,6 @@
     "societe",
     "arts"
   ],
-  "description": "Le podcast des grandes sagas immobilières, raconté par Martin & Valentin Kretz. Au croisement de l’immobilier d’exception et des récits méconnus, Les murs ont une histoire vous ouvre les portes des propriétés les plus exclusives du monde : châteaux historiques, villas somptueuses, hôtels particuliers et demeures secrètes. Derrière chaque mur, des personnages hors du commun, des événements inattendus et des destins fascinants. Autant d’histoires cachées, inaccessibles au grand public, que les frères Kretz dévoilent en plongeant dans les coulisses de ces lieux d’exception. Un podcast immobilier immersif où chaque propriété révèle la petite histoire qui se cache derrière la grande. Hébergé par Audion. Visitez https://www.audion.fm/fr/privacy-policy pour plus d’informations.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c6/f4/3c/c6f43c64-504e-b00a-70b2-954686654d54/mza_14907065890129260211.png/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -111,28 +110,6 @@
   ],
   "derniere_activite": "2025-08-28",
   "frequence_jours": 6,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-03",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "La Villa Montmorency, la copropriété la plus select du 16e arr. de Paris",
@@ -222,5 +199,20 @@
         "Albin Michel"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      30.1,
+      4.6
+    ],
+    "noms": [
+      "Valentin Kretz",
+      "Martin",
+      "Les",
+      "Audion"
+    ]
+  }
 }

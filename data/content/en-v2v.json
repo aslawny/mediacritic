@@ -7,7 +7,6 @@
     "developpement personnel",
     "bien-etre"
   ],
-  "description": "Vos co-host Ozuwa Beauty et Leslie Lawson vous présente \"En V2V\", votre FaceTime entre copines où on parle de sujets deep comme futiles !",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a1/fd/f6/a1fdf698-4009-de92-2342-bbc904b9ade0/mza_791332077709718657.jpeg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -125,26 +124,19 @@
       ]
     }
   ],
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-19",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      5.7,
+      2.3
+    ],
+    "noms": [
+      "Ozuwa Beauty",
+      "Leslie Lawson",
+      "V2V",
+      "FaceTime"
     ]
   }
 }

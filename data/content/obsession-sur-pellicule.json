@@ -7,7 +7,6 @@
     "cinema",
     "series"
   ],
-  "description": "Bonjour et bienvenue sur Obsession sur Pellicule, le podcast qui vous fait vivre le cinéma. Gwen, Julien, Thibault et Flavien sont là pour entretenir votre obsession pour le cinéma grâce à leurs retours sur les sorties hebdomadaires, leurs interviews et invités exclusifs, ainsi qu'à leurs dossiers consacrés à des thèmes variés. Votre soif de septième art ne sera jamais rassasiée, et tant mieux, car c’est aussi leur cas !",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/PodcastSource221/v4/67/7d/30/677d3052-dfdf-41cf-88fe-045cbe1879cc/970439ee-48a5-467e-b572-f24c400c7532.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -67,28 +66,6 @@
   ],
   "derniere_activite": "2026-12-20",
   "frequence_jours": 14,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-29",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Capsule #8 Club Kid - Le meilleur film de cette fin d'année ?",
@@ -315,5 +292,21 @@
         "Dominik Moll"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      21.3,
+      2.0
+    ],
+    "noms": [
+      "Obsession",
+      "Pellicule",
+      "Julien",
+      "Thibault",
+      "Flavien"
+    ]
+  }
 }

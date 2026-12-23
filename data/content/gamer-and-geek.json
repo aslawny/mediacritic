@@ -8,7 +8,6 @@
     "culture geek",
     "loisirs"
   ],
-  "description": "Le podcast des amateurs de tech et de jeu vidéo",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ee/20/31/ee20317e-5fc2-2f98-ea65-0fb2b5faa820/mza_2264586226287775792.jpg/600x600bb.jpg",
   "language": "Jeux vidéo",
   "platforms": {
@@ -83,32 +82,6 @@
   ],
   "derniere_activite": "2026-11-07",
   "frequence_jours": 28,
-  "avis_publics": {
-    "source": "apple",
-    "boutique": "fr",
-    "tri": "mosthelpful",
-    "releve": "2026-12-12",
-    "extraits": [
-      {
-        "note": 5,
-        "auteur": "homeprod",
-        "titre": "Podcast passionnant",
-        "texte": "Bravo pour ce super podcast. Je ne rate aucun épisode. Ancien « atariste » j’apprécie les interventions de Steuph. Malheureusement son micro laisse à désirer et sa connexion internet aussi.…"
-      },
-      {
-        "note": 3,
-        "auteur": "Pppauullll",
-        "titre": "Pas mal",
-        "texte": "J’aime beaucoup votre podcast, mais vous devriez tous prendre des micros digne de ce nom, mais surtout arrêter les invités qui interviennent depuis leur cave. La qualité de l’audio est parfois insupportable"
-      },
-      {
-        "note": 5,
-        "auteur": "Nalaardo",
-        "titre": "Quelle merveille auditive !",
-        "texte": "Avant toute chose, je dois préciser avoir trouvé ce podcast totalement par hasard. À présent, je remercie sincèrement toute l’équipe pour ces moments si passionnants …"
-      }
-    ]
-  },
   "passages": [
     {
       "t": "Paris Games Week 2026 : que valait vraiment le plus grand salon de jeux vidéo français ?",
@@ -253,5 +226,14 @@
         "Dream Team"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      null,
+      1.8,
+      1.0
+    ]
+  }
 }

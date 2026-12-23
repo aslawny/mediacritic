@@ -6,7 +6,6 @@
   "categories": [
     "musique"
   ],
-  "description": "Vous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/67/e1/9d/67e19d2c-2277-25e1-d603-6fed1ec6a847/mza_8144549984473992353.jpg/170x170bb.png",
   "language": "",
   "platforms": {
@@ -162,26 +161,17 @@
   ],
   "derniere_activite": "2026-12-05",
   "frequence_jours": 7,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-17",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      8.6,
+      1.2
+    ],
+    "noms": [
+      "Radio",
+      "France"
     ]
   }
 }

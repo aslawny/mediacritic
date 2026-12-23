@@ -7,7 +7,6 @@
     "tech",
     "numerique"
   ],
-  "description": "Double Slash, un podcast avec 2 animateurs qui se retrouvent pour discuter des outils et des techniques pour le développement moderne de site web et d’application web. Retrouvez-nous régulièrement pour parler de sujets variés tels que la JAMStack, l’accessibilité, l’écoconception, React JS, Vue JS et des retours d’expériences sur des implémentations. Également, des débats autour de sujets polémiques tels que la communication entre développeurs/designers ou comment avoir un discours compréhensible par les clients. Nous serons accompagnés de temps en temps par des invités experts dans leur domaine pour approfondir un sujet et avoir des retours d’expériences. Faites-nous vos retours par mail sur contact@double-slash.dev",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/e3/e4/9b/e3e49b60-ad86-410e-ec68-660baf35c18b/mza_5894538954215929093.png/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -78,32 +77,6 @@
   ],
   "derniere_activite": "2026-11-25",
   "frequence_jours": 8,
-  "avis_publics": {
-    "source": "apple",
-    "boutique": "fr",
-    "tri": "mosthelpful",
-    "releve": "2026-12-23",
-    "extraits": [
-      {
-        "note": 5,
-        "auteur": "kev0629",
-        "titre": "Super Podcast",
-        "texte": "Hello les gars Merci pour le podcast, vos participez grandement à ma vielle technologique. Continuez comme ça, très heureux de voir que vous êtes de retour pour la rentrée !! 😁 Ps : super intéressé par l’invitation figue si il vous en reste 🤞🏼 Kevin"
-      },
-      {
-        "note": 5,
-        "auteur": "La Taupe Masquée",
-        "titre": "Passionnant !",
-        "texte": "J’attendais depuis longtemps un podcast comme celui-ci sur des sujets qui vont compter et comptent déjà pour le web : jamstack, éco-conception. Le ton est parfait et apporte un bel éclairage. Bravo !"
-      },
-      {
-        "note": 5,
-        "auteur": "Don Pat 61",
-        "titre": "Ma veille préf",
-        "texte": "Bien que je préfère dire barre oblique barre oblique, double slash me permet de devenir un meilleur dev alors pour ça et pour vos conseils et aides merci beaucoup ✌🏼"
-      }
-    ]
-  },
   "passages": [
     {
       "t": "News novembre 2026, Discord lâche Electron, OVH lance son premier LLM et Cactus met l'IA dans une montre",
@@ -386,5 +359,20 @@
         "Local First"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      32.8,
+      3.2
+    ],
+    "noms": [
+      "Double Slash",
+      "JAMStack",
+      "React",
+      "Vue"
+    ]
+  }
 }

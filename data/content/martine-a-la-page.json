@@ -7,7 +7,6 @@
     "litterature",
     "culture"
   ],
-  "description": "Le podcast dans lequel on lit des livres, et on en parle.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/1b/bb/cd/1bbbcd6f-ea16-7826-3444-17e059dc838e/mza_7967045348091153571.jpg/170x170bb.png",
   "language": "",
   "platforms": {
@@ -163,5 +162,14 @@
         "Octavia Butler"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      null,
+      3.5,
+      1.3
+    ]
+  }
 }

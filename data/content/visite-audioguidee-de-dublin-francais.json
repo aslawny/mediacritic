@@ -7,7 +7,6 @@
     "voyage",
     "culture"
   ],
-  "description": "Explorez Dublin avec notre audioguide complet en français ! Un voyage à travers des cathédrales médiévales, des châteaux, des musées, des prisons historiques, des universités, la mémoire nationale et des symboles de l'identité irlandaise, conçu pour découvrir la ville de manière simple, claire et engageante.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/93/26/e2/9326e284-e667-cf5e-4a54-c18c9b958b38/mza_1374963317558322295.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -183,5 +182,18 @@
         "Christ Church"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      10.7,
+      1.5
+    ],
+    "annonce_fr": 1,
+    "noms": [
+      "Explorez Dublin"
+    ]
+  }
 }

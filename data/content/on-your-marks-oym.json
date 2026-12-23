@@ -7,7 +7,6 @@
     "running",
     "sport"
   ],
-  "description": "Le podcast qui s&apos;intéresse aux coulisses de l&apos;athlétisme, du demi-fond et de la course à pied. Que l&apos;on soit bon ou mauvais, tant qu&apos;il y a de l&apos;engagement c&apos;est tout ce qui compte ! Le but, à travers plusieurs formats originaux : vous faire découvrir et kiffer la course à pied sous toutes ses formes ✌️ Merci à DISTANCE de soutenir ON YOUR MARKS. Recorded For All Runners",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/36/48/76/364876ec-8161-2e41-b543-c606a892f5b0/mza_13181274209545414804.jpg/600x600bb.jpg",
   "language": "Course à pied",
   "platforms": {
@@ -82,28 +81,6 @@
   ],
   "derniere_activite": "2026-07-13",
   "frequence_jours": 19,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-08",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "1H59 AU MARATHON : QUE NOUS RESTE-T-IL A REVER ?",
@@ -537,5 +514,21 @@
         "Antoine Charvolin"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      18.4,
+      4.2
+    ],
+    "noms": [
+      "Recorded For All Runners",
+      "Merci",
+      "DISTANCE",
+      "YOUR",
+      "MARKS"
+    ]
+  }
 }

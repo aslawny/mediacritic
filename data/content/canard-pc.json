@@ -8,7 +8,6 @@
     "culture geek",
     "loisirs"
   ],
-  "description": "Canard PC est un magazine mensuel consacré aux jeux vidéo paraissant chaque début de mois depuis le 26 novembre 2003. Il a été créé en 2003 par Presse Non Stop, société de presse indépendante qui publie également le magazine trimestriel Canard PC Hardware et le site web www.canardpc.com. Canard PC est également disponible sur Youtube et Twitch. Vous retrouverez ici principalement des replay d'émissions sur Twitch retransmis sous forme de podcasts.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/49/79/ee/4979eef8-f1ed-5374-6ba2-5b39272426e6/mza_1824801306002477929.jpg/600x600bb.jpg",
   "language": "Jeux vidéo",
   "platforms": {
@@ -78,32 +77,6 @@
   ],
   "derniere_activite": "2026-12-06",
   "frequence_jours": 1,
-  "avis_publics": {
-    "source": "apple",
-    "boutique": "fr",
-    "tri": "mosthelpful",
-    "releve": "2026-11-16",
-    "extraits": [
-      {
-        "note": 5,
-        "auteur": "4lragan",
-        "titre": "Pour tous les frérots & les frérottes",
-        "texte": "Ce podcast à changé ma vie ! Je veux dire vraiment. Canard Pc sur twitch c'est du JV, de l'humour et de l'actu donc en somme que du bonheur. Emissions rigoureuses & intellectuelles qui ne se prennent pas au sérieux.…"
-      },
-      {
-        "note": 3,
-        "auteur": "Jaypharrell2302",
-        "titre": "Partagé et déçu",
-        "texte": "Faire un podcast sur ubisoft, en omettant de parler des problèmes principaux de cette boîte (wokisme, d’ailleurs affiché et revendiqué lors des piquets de grève, du niveau en chute libre des dev, au vu de leurs dernières productions, du fait qu’ils se mettent tous leurs joueurs à…"
-      },
-      {
-        "note": 5,
-        "auteur": "Tiné",
-        "titre": "LA référence",
-        "texte": "Canard PC est un îlot d’indépendance, d’humour, de rigueur, d’intelligence et de passion. Les podcasts complètent ainsi avec bonheur les magazines et le contenu numérique.…"
-      }
-    ]
-  },
   "passages": [
     {
       "t": "[LA PETITE ÉMISSION #7] Privés de Steam Néo Fest | La course au portage non officiel de GTA VI",
@@ -314,5 +287,21 @@
         "Steam Machine"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      12.7,
+      3.2
+    ],
+    "noms": [
+      "Presse Non Stop",
+      "Canard",
+      "Hardware",
+      "Youtube",
+      "Twitch"
+    ]
+  }
 }

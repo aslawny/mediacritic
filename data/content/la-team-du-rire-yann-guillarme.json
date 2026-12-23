@@ -6,7 +6,6 @@
   "categories": [
     "humour"
   ],
-  "description": "L’humoriste Yann Guillarme décortique l’actu... à sa manière !",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/db/83/9e/db839e2e-20a5-aa64-9888-38e034306ebb/mza_2908634923793597874.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -83,28 +82,6 @@
   ],
   "derniere_activite": "2024-06-21",
   "frequence_jours": 9,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-13",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Yann Guillarme : Bonne fête de la musique et votez, bordel !",
@@ -273,5 +250,17 @@
         "L'humoriste Yann Guillarme"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      null,
+      2.2,
+      1.3
+    ],
+    "noms": [
+      "L’humoriste Yann Guillarme"
+    ]
+  }
 }

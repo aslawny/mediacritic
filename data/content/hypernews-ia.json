@@ -7,7 +7,6 @@
     "tech",
     "numerique"
   ],
-  "description": "La version audio d'Hypernews IA, la newsletter française dédiée à l'intelligence artificielle éditée par Flavien Chervet. Chaque jeudi, les 3 actualités IA majeures de la semaine en 5-6 minutes, avec sources primaires et angle éditorial sans hype. Pour les CTO, chercheurs, fondateurs et dirigeants qui veulent rester au courant sans y passer 10h.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/8a/82/57/8a825765-f579-bbdf-674f-6b8d4a373026/mza_7190623086423084559.jpg/170x170bb.png",
   "language": "fr-fr",
   "platforms": {
@@ -281,5 +280,18 @@
         "Mistral Forge"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      10.7,
+      2.1
+    ],
+    "noms": [
+      "Flavien Chervet",
+      "CTO"
+    ]
+  }
 }

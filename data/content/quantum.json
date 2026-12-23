@@ -9,7 +9,6 @@
     "culture",
     "societe"
   ],
-  "description": "L'actualité Quantique au fil des annonces pour tenter de décrypter ce qui se passe sur un sujet qui va changer le monde.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/19/47/ac/1947ac80-09e1-f063-455d-12c249723f81/mza_11209517534889907431.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -421,5 +420,17 @@
         "Boris Bourdoncle"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      8.0,
+      0.9
+    ],
+    "noms": [
+      "L'actualité Quantique"
+    ]
+  }
 }

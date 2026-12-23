@@ -6,7 +6,6 @@
   "categories": [
     "business"
   ],
-  "description": "Aujourd'hui l'économie, présenté par Stéphane Geneste, vous propose un rendez-vous quotidien pour décrypter un fait marquant de l'actualité économique, du lundi au vendredi à 06h16 TU, toutes cibles.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ee/cd/4c/eecd4c0f-7723-8326-5251-dfd7aadbe04a/mza_7054713925999591178.jpg/600x600bb.jpg",
   "language": "Affaires",
   "platforms": {
@@ -68,28 +67,6 @@
   ],
   "derniere_activite": "2026-12-21",
   "frequence_jours": 1,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-09",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Netflix, Amazon, Apple: les plateformes de streaming à la conquête du sport",
@@ -201,5 +178,17 @@
         "Grand Theft Auto"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      8.7,
+      1.2
+    ],
+    "noms": [
+      "Stéphane Geneste"
+    ]
+  }
 }

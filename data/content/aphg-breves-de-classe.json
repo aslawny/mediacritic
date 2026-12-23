@@ -6,7 +6,6 @@
   "categories": [
     "histoire"
   ],
-  "description": "Podcast officiel de l’APHG. Dans chaque épisode, un universitaire vient présenter un chapitre des nouveaux programmes de lycée. Le podcast se divise en 2 parties. Tout d’abord une présentation des grands enjeux du chapitre puis ensuite un personnage et un document, directement réutilisables en classe avec les élèves.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/34/9d/db/349ddb3c-a1d1-d9fa-d740-bd8993531e12/mza_8506351342378359588.jpg/600x600bb.jpg",
   "language": "Histoire",
   "platforms": {
@@ -85,28 +84,6 @@
   ],
   "derniere_activite": "2021-09-21",
   "frequence_jours": 14,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-19",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "29 Mers et océans avec Elise Dallier",
@@ -507,5 +484,14 @@
         "Cristina Di Belgioso"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      10.5,
+      2.4
+    ]
+  }
 }

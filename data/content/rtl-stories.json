@@ -8,7 +8,6 @@
     "societe",
     "histoire"
   ],
-  "description": "Retrouvez dans \"RTL Stories\" les plus grands récits des podcasts RTL : les plus grands destins historiques, les plus grandes affaires criminelles, les plus grands mystères médicaux. Voyagez dans le temps avec \"Entrez dans l’Histoire\". Cléopâtre, Marie-Antoinette, Mozart ou encore Napoléon... Lorànt Deutsch vous dira tout sur les grands personnages historiques. Le mystère Dupont de Ligonnès, l'affaire Maëlys, les meurtres de Michel Fourniret... Plongez dans les arcanes de la police et de la justice grâce à \"L’Heure du crime\" de Jean-Alphonse Richard. Écoutez les témoins privilégiés des grandes affaires criminelles dans \"Les Voix du crime\". Enfin, découvrez les énigmes médicales les plus étonnantes dans \"Symptômes\" avec Éléonore Merlin. (Re)découvrez les grandes personnalités de notre époque à travers les portraits passionnants de \"Confidentiel\". Hébergé par Audiomeans. Visitez audiomeans.fr/politique-de-confidentialite pour plus d'informations.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/fa/96/c4/fa96c4e4-5bca-71dc-d7ac-7578c58fa30e/mza_15782106048270761797.jpg/600x600bb.jpg",
   "language": "Criminologie",
   "platforms": {
@@ -92,28 +91,6 @@
   ],
   "derniere_activite": "2026-12-23",
   "frequence_jours": 0,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-29",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "L'INTÉGRALE - Sylvester Stallone : \"Rocky\", ou la revanche d'un destin",
@@ -602,5 +579,29 @@
         "Jean-Alphonse Richard"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      34.2,
+      8.6
+    ],
+    "noms": [
+      "Lorànt Deutsch",
+      "Dupont de Ligonnès",
+      "Michel Fourniret",
+      "Jean-Alphonse Richard",
+      "Éléonore Merlin",
+      "Stories",
+      "RTL",
+      "Marie-Antoinette",
+      "Mozart",
+      "Napoléon",
+      "Maëlys",
+      "Voix",
+      "Audiomeans"
+    ]
+  }
 }

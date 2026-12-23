@@ -7,7 +7,6 @@
     "cinema",
     "series"
   ],
-  "description": "Soigner les petits bobos par le cinéma ! Vous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/7e/6a/1b/7e6a1ba7-8312-853a-9296-4c3de22a70a6/mza_4316310049999350055.jpg/170x170bb.png",
   "language": "",
   "platforms": {
@@ -25,5 +24,18 @@
     "series"
   ],
   "addedAt": "2026-09-11",
-  "updatedAt": "2026-12-16"
+  "updatedAt": "2026-12-16",
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      8.0,
+      1.0
+    ],
+    "noms": [
+      "Radio",
+      "France"
+    ]
+  }
 }

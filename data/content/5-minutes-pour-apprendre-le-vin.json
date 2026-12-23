@@ -7,7 +7,6 @@
     "gastronomie",
     "cuisine"
   ],
-  "description": "Que vous soyez novice, amateur ou expert, l'oenologue de la maison dVine vous invite à découvrir le monde du vin de manière ludique. Des thématiques courtes pour développer vos connaissances !",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/86/49/ec/8649ecf4-fd44-a59e-02bc-a7a7a7d60b5f/mza_8419662521543806249.jpeg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -26,28 +25,6 @@
   ],
   "addedAt": "2026-12-01",
   "updatedAt": "2026-12-16",
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-01",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "episodes_recents": [
     {
       "titre": "S5 Épisode 4 - Vins, Chocolats & Origines",
@@ -424,5 +401,14 @@
         "Meilleur Ouvrier de France Sommelier"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      9.4,
+      1.2
+    ]
+  }
 }

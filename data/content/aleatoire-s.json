@@ -7,7 +7,6 @@
     "culture",
     "societe"
   ],
-  "description": "Aléatoire(s) c'est le podcast chaleureux qui laisse le hasard choisir la prochaine question et où on ne sait jamais ce qui va tomber.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/cb/92/ee/cb92ee9a-94de-317f-23a0-da72e65e9604/mza_17441020285469390999.png/600x600bb.jpg",
   "language": "Culture et société",
   "platforms": {
@@ -76,28 +75,6 @@
   ],
   "derniere_activite": "2026-12-04",
   "frequence_jours": 45,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-14",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "#79 - \"Top 3 des films à regarder dans son bain\" - Yndi Da Silva",
@@ -540,5 +517,14 @@
         "Insta Graphiste"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      7.8,
+      1.7
+    ]
+  }
 }

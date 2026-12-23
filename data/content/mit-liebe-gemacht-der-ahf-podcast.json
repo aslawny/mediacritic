@@ -9,7 +9,6 @@
     "sante",
     "bien-etre"
   ],
-  "description": "Der Podcast der AIDS-Hilfe Frankfurt e.V. (AHF)",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts122/v4/42/59/4f/42594f51-1752-d290-8de3-27a03efc7d9a/mza_4691912667434667767.jpg/600x600bb.jpg",
   "language": "",
   "platforms": {
@@ -648,5 +647,18 @@
       ]
     }
   ],
-  "langue": "de"
+  "langue": "de",
+  "signaux": {
+    "lu": 1,
+    "lang": [
+      "de",
+      4.0,
+      2.5
+    ],
+    "noms": [
+      "Hilfe Frankfurt",
+      "Podcast",
+      "AIDS-Hilfe"
+    ]
+  }
 }

@@ -7,7 +7,6 @@
     "religion",
     "spiritualite"
   ],
-  "description": "Seyed Ali Mousavi, Spécialiste dans les sciences islamiques",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts122/v4/3d/11/21/3d11215e-4f1d-3c5c-2979-4ecaee2c8441/mza_787646048520323522.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -86,28 +85,6 @@
   ],
   "derniere_activite": "2026-12-21",
   "frequence_jours": 2,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-09",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Pourquoi Karbala est si peu évoqué dans les sources sunnites ?",
@@ -507,5 +484,18 @@
         "Pages Le Chiisme"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      null,
+      3.0,
+      0.5
+    ],
+    "noms": [
+      "Seyed Ali Mousavi",
+      "Spécialiste"
+    ]
+  }
 }

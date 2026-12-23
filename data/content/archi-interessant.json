@@ -8,7 +8,6 @@
     "culture",
     "histoire"
   ],
-  "description": "Bienvenue dans Archi intéressant, le podcast du Monde sur l'architecture, réalisé en partenariat avec la Cité de l'architecture et du patrimoine. Partez à la découverte de bâtiments, dont l'histoire et la conception méritent qu'on s'y attarde un instant, à travers des reportages sur le terrain et des interviews d'experts.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/cc/31/19/cc311914-109c-1210-d3cb-bd6f40c45ae9/mza_11790301045557504815.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -108,28 +107,6 @@
   ],
   "derniere_activite": "2024-03-18",
   "frequence_jours": 0,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-03",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "\"L'ambiance au stade Bollaert-Delelis, c'est quasi religieux\"",
@@ -358,5 +335,19 @@
         "Francis Rambert"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      14.1,
+      2.6
+    ],
+    "noms": [
+      "Archi",
+      "Monde",
+      "Cité"
+    ]
+  }
 }

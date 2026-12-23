@@ -6,7 +6,6 @@
   "categories": [
     "sport"
   ],
-  "description": "Bienvenue dans 100% Vélo, le podcast de la rédaction sportive de Ouest-France consacré au cyclisme. On se retrouve chaque lundi afin d’aborder l’actualité du cyclisme, mais aussi des entretiens avec celles et ceux qui participent à l'excellence de ce sport et le récit d’exploits réalisés au cours de la grande histoire des courses cyclistes. 100 % Vélo, c'est un rendez-vous destiné aux passionnés de la petite reine qui en veulent toujours plus.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/af/b2/71/afb27186-e918-9d79-9117-7ee711a0136a/mza_16014309441000618283.jpg/600x600bb.jpg",
   "language": "Sports",
   "platforms": {
@@ -81,28 +80,6 @@
   ],
   "derniere_activite": "2026-10-22",
   "frequence_jours": 10,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-15",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Alors ces Tours de France 2027 ? On débriefe les parcours avec le traceur de l’épreuve",
@@ -526,5 +503,18 @@
         "France Télévision"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      21.2,
+      2.5
+    ],
+    "noms": [
+      "Vélo",
+      "Ouest-France"
+    ]
+  }
 }

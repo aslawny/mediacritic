@@ -8,7 +8,6 @@
     "critique",
     "series"
   ],
-  "description": "Microciné est une revue de cinéma et de télévision dont l'objectif est d'aller à la rencontre de celles et ceux qui regardent autrement \"les images qu'on dit, les images qu'on fait\" et de les convier dans un nouvel espace, un nouveau laboratoire où la parole serait omniprésente et entourée de contradicteurs -trices. Mais aussi et surtout de répliques, de passing-shot et de volée. Hébergé par Ausha. Visitez ausha.co/fr/politique-de-confidentialite pour plus d'informations.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/65/2a/3b/652a3bad-2c1f-772d-5f06-51f65632a41a/mza_7089109718693944700.jpeg/600x600bb.jpg",
   "language": "Cinéma : les critiques",
   "platforms": {
@@ -59,28 +58,6 @@
   ],
   "derniere_activite": "2026-12-16",
   "frequence_jours": 1,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-25",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "C'était mieux avant (Episode 3) - Les Amants du Pont-Neuf (Leos Carax)",
@@ -374,5 +351,17 @@
         "Antoine Guillot"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      19.0,
+      5.0
+    ],
+    "noms": [
+      "Ausha"
+    ]
+  }
 }

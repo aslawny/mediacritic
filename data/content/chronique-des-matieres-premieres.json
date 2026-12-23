@@ -6,7 +6,6 @@
   "categories": [
     "business"
   ],
-  "description": "Céréales, minerais ou pétrole, les ressources naturelles sont au cœur de l’économie. Chaque jour, la chronique des matières premières décrypte les tendances de ces marchés souvent méconnus.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/e1/e5/de/e1e5de6e-2c9f-965f-bb7a-aacd52d3db23/mza_12849251949302980955.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -69,28 +68,6 @@
   ],
   "derniere_activite": "2026-12-22",
   "frequence_jours": 1,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-15",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Pourquoi la crise gazière s'aggrave-t-elle en Colombie?",
@@ -230,5 +207,14 @@
         "Charles Thiémélé"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      10.0,
+      1.6
+    ]
+  }
 }

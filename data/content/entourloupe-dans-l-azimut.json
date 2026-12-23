@@ -7,7 +7,6 @@
     "cinema",
     "histoire"
   ],
-  "description": "Une fois par mois, Entourloupe dans l'azimut se propose de discuter avec un invité d'une oeuvre méconnue, mésestimée ou tout simplement oubliée, perdue dans le flot infini des sorties Cinéma et Jeux vidéo.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/b4/e8/13/b4e81306-21b6-3781-3441-bbbecd9e824b/mza_13197135769026273441.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -26,28 +25,6 @@
   ],
   "addedAt": "2026-12-01",
   "updatedAt": "2026-12-16",
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-01",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "episodes_recents": [
     {
       "titre": "After Loot: Eloge au Normandy",
@@ -551,5 +528,19 @@
         "Alexis Roux"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      12.8,
+      0.8
+    ],
+    "noms": [
+      "Entourloupe",
+      "Cinéma",
+      "Jeux"
+    ]
+  }
 }

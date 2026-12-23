@@ -7,7 +7,6 @@
     "automobile",
     "loisirs"
   ],
-  "description": "Sur ce podcast, retrouvez les lives Youtube en version audio de LaChaineEV !",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/a9/aa/39/a9aa393d-3da8-241b-f0e7-0315742e07ba/mza_2021467372384414560.jpg/600x600bb.jpg",
   "language": "Automobile",
   "platforms": {
@@ -74,32 +73,6 @@
   ],
   "derniere_activite": "2026-10-10",
   "frequence_jours": 11,
-  "avis_publics": {
-    "source": "apple",
-    "boutique": "fr",
-    "tri": "mosthelpful",
-    "releve": "2026-11-27",
-    "extraits": [
-      {
-        "note": 5,
-        "auteur": "broutelune",
-        "titre": "Super intéressant, pleins de vraies infos sur les voitures électriques !",
-        "texte": "Je viens d’écouter le talk EV épisode 1, très intéressant comme tous les autres podcast et vidéos de la chaîne. J’avais une question pour vous alex et jc: que pensez-vous du point de vue de Toyota sur les voitures électriques? J’ai lu il y a peu qu’un ingénieur de Toyota ne croya…"
-      },
-      {
-        "note": 5,
-        "auteur": "Jessblog",
-        "titre": "Des personnes formidables pour un podcast formidable",
-        "texte": "Sans vous mentir, je suis plutôt le Talk EV sur YouTube, mais quand je veux l’écouter dans ma voiture (électrique, bien sûr lol), la version podcast est bienvenue! Des chroniqueurs sympa et compétents (même si #ToujoursPasPro 😘), des thèmes sympas, de l’info utile, et des débats…"
-      },
-      {
-        "note": 5,
-        "auteur": "jfkca01",
-        "titre": "Super cet épisode",
-        "texte": "Super cette formule et bien venu au modérateur. Et c’est vrai que les tarifs de recharge rapide en Italie c’est vraiment un frein pour l’adoption des ce en Italie. Lors de mes trajets italiens c’est superchargeur tesla Et Electra s’il garde le tarif de 0,39 cts via application"
-      }
-    ]
-  },
   "passages": [
     {
       "t": "Quelle carte de recharge choisir ?",
@@ -227,5 +200,18 @@
         "Station-e Denis Schoelens"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      null,
+      2.5,
+      2.0
+    ],
+    "noms": [
+      "Youtube",
+      "LaChaineEV"
+    ]
+  }
 }

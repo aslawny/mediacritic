@@ -7,7 +7,6 @@
     "cinema",
     "series"
   ],
-  "description": "Star Wars en Direct est un podcast animé par des fans passionnés qui commentent l'actualité et différents aspects de l'univers de notre saga préférée! La voix du fandom Star Wars depuis 2001",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/9b/dc/b0/9bdcb0eb-20f0-14ba-f7ec-2f10e5bb7fe1/mza_11520860563914962287.jpg/600x600bb.jpg",
   "language": "Télévision et cinéma",
   "platforms": {
@@ -89,32 +88,6 @@
   ],
   "derniere_activite": "2026-12-14",
   "frequence_jours": 7,
-  "avis_publics": {
-    "source": "apple",
-    "boutique": "fr",
-    "tri": "mosthelpful",
-    "releve": "2026-11-21",
-    "extraits": [
-      {
-        "note": 5,
-        "auteur": "Joss Mandal",
-        "titre": "En attendant The Force Awakens",
-        "texte": "Si vous êtes accros à l’univers Star Wars, venez écouter le seul et unique podcast qui en parle en Français. Attention certaines émissions ne sont pas à mettre entre toutes les oreilles car elles contiennent des informations indiscrètes sur le futur de la Saga et notamment sur Th…"
-      },
-      {
-        "note": 1,
-        "auteur": "les légendes d Harry Potter",
-        "titre": "Mouais",
-        "texte": "Ils ne parlent pas vraiment des livres mais ils donnent que leurs avis du coup c’est NAZ !!!!!!!!!!!!!!!"
-      },
-      {
-        "note": 5,
-        "auteur": "Nayaree",
-        "titre": "Par les fans pour les fans",
-        "texte": "Pour qui souhaite s'immerger au sein de la galaxie Star Wars, voici le podcast francophone qu'il faut. Tout y est abordé, les produits dérivés, les romans, BD, séries télé, conventions et bien sûr, les films. Fort sympathique."
-      }
-    ]
-  },
   "passages": [
     {
       "t": "Critique du jeu Star Wars: Galactic Racer",
@@ -454,5 +427,18 @@
         "Star Tours Last Launch"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      6.5,
+      1.2
+    ],
+    "noms": [
+      "Star Wars",
+      "Direct"
+    ]
+  }
 }

@@ -7,7 +7,6 @@
     "tech",
     "numerique"
   ],
-  "description": "Les apps ne se construisent pas toutes seules. Les gens, oui. Des conversations sur l'économie des apps, le craft produit et celles et ceux qui se cachent derrière les logiciels.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/aa/4e/ca/aa4ecab7-93ba-b6ab-4b69-8ba17b5c6fea/mza_10155141626400806735.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -83,28 +82,6 @@
   ],
   "derniere_activite": "2026-07-01",
   "frequence_jours": 2,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-25",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Avec Baptiste Dajon・Des tentes à la détente.",
@@ -217,5 +194,14 @@
         "Suivez Command"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      8.7,
+      1.7
+    ]
+  }
 }

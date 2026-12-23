@@ -7,7 +7,6 @@
     "culture",
     "societe"
   ],
-  "description": "Podcast by Moïse No Fap",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/d2/e1/7f/d2e17fdf-e91b-1229-3279-8109f92e0c59/mza_33189683530956019.jpg/600x600bb.jpg",
   "language": "fr",
   "platforms": {
@@ -60,28 +59,6 @@
   ],
   "derniere_activite": "2021-04-15",
   "frequence_jours": 0,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-19",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Arretons le Porno - Mon Histoire",
@@ -90,5 +67,15 @@
         "Arretons le Porno"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "lang": [
+      null,
+      1.0,
+      1.0
+    ],
+    "sexe": 1,
+    "section": "sexualite"
+  }
 }

@@ -7,7 +7,6 @@
     "cinema",
     "series"
   ],
-  "description": "<p>Parmi toutes les séries et films qui sortent sur vos écrans, il n’est pas toujours facile de choisir. Dans \"Sur vos écrans\", le podcast ciné/séries de L'Indépendant, retrouvez chaque semaine de nouvelles chroniques consacrées aux fictions du moment !</p><p></p><p>Une émission de Frédéric Bonet, produite par le journal L'Indépendant, le quotidien de l'Aude et des Pyrénées-Orientales.</p><p></p>",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/bd/40/f5/bd40f52c-e377-85f8-38d5-b65e084a76ac/mza_6072836655013395023.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -426,5 +425,22 @@
         "Steven Spielberg"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      21.4,
+      2.0
+    ],
+    "focus": [
+      "cinema-series"
+    ],
+    "noms": [
+      "Frédéric Bonet",
+      "L'Indépendant",
+      "Pyrénées-Orientales"
+    ]
+  }
 }

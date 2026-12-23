@@ -142,7 +142,7 @@
   /* Textes rediges a partir de modeles (podcast du jour, indices du Mystere) :
    * regles de paragraphe, sinon phrase par phrase. Une phrase sans regle
    * (description d'editeur, titre cite) reste dans sa langue d'origine. */
-  var PHRASES = '.mcj-s-p,.mcj-pourquoi,.mys-indice-texte';
+  var PHRASES = '.mcj-s-p,.mcj-pourquoi,.mys-indice-texte,.mc-fiche-texte';
   var reglesPara = [], reglesPhrase = [];
   function appliquerRegles(t, liste) {
     for (var i = 0; i < liste.length; i++) {

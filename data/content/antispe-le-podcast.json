@@ -6,7 +6,6 @@
   "categories": [
     "education"
   ],
-  "description": "Le podcast sur l’Antispécisme par Laury Dr.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/34/7e/e6/347ee64a-995b-2971-3b37-9a3a6cf424b9/mza_2067363196797430406.jpeg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -79,28 +78,6 @@
     }
   ],
   "derniere_activite": "2026-11-30",
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-08",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "frequence_jours": 14,
   "passages": [
     {
@@ -141,5 +118,16 @@
         "Conclusion Hébergé"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "lang": [
+      null,
+      3.0,
+      2.0
+    ],
+    "noms": [
+      "Laury Dr"
+    ]
+  }
 }

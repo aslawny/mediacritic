@@ -7,7 +7,6 @@
     "culture",
     "societe"
   ],
-  "description": "L’unique syndicat professionnel en France dédié à la défense des intérêts des scénaristes écrivant pour le cinéma, l'animation et la fiction (TV &amp; web).",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/28/da/2b/28da2b7a-633a-02ce-7058-d241acb80af9/mza_164882469931730234.jpg/600x600bb.jpg",
   "language": "Culture et société",
   "platforms": {
@@ -46,28 +45,6 @@
     }
   ],
   "derniere_activite": "2020-02-28",
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-28",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "SECRETS DE SCÉNARISTES #SAISON3ÉPISODE3 / L. Karmann & S. B. Karine / \"La Dernière Vie de Simon\"",
@@ -83,5 +60,17 @@
         "Marc Kressmann"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      6.8,
+      1.2
+    ],
+    "noms": [
+      "France"
+    ]
+  }
 }

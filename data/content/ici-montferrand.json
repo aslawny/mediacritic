@@ -7,7 +7,6 @@
     "rugby",
     "sport"
   ],
-  "description": "Le podcast 100% rugby consacré à l'actualité de l'ASM Clermont.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/97/7a/9f/977a9ff8-d4c2-d86a-ce31-de3b9265c96f/mza_2887857267151822322.jpg/600x600bb.jpg",
   "language": "Rugby",
   "platforms": {
@@ -95,32 +94,6 @@
   ],
   "derniere_activite": "2026-12-21",
   "frequence_jours": 7,
-  "avis_publics": {
-    "source": "apple",
-    "boutique": "fr",
-    "tri": "mosthelpful",
-    "releve": "2026-11-05",
-    "extraits": [
-      {
-        "note": 5,
-        "auteur": "Inside USA",
-        "titre": "Allez ASM",
-        "texte": "Belle découverte. Le duo de podcasts Ici Montferrand & Clermont Foot Club est un must pour les Auvergnats! Merci La Montagne."
-      },
-      {
-        "note": 5,
-        "auteur": "Edgas63",
-        "titre": "Jaunard",
-        "texte": "Je recommande ! Pointu dans l’analyse, on en apprend toujours plus sur le club, et merci de parler des espoirs ❤️"
-      },
-      {
-        "note": 5,
-        "auteur": "Felinois26",
-        "titre": "Bravo, continuez!",
-        "texte": "Bel esprit! Du contenu de qualité, des infos pertinentes et un format agréable."
-      }
-    ]
-  },
   "passages": [
     {
       "t": "Ici Montferrand S09EP16 : \"Alivereti Raka peut-il devenir le meilleur marqueur d'essais de l'histoire de l'ASM",
@@ -541,5 +514,17 @@
         "Thierry Mordefroy"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      null,
+      2.5,
+      1.3
+    ],
+    "noms": [
+      "Clermont"
+    ]
+  }
 }

@@ -9,7 +9,6 @@
     "series",
     "critique"
   ],
-  "description": "Les Cinéphages, le podcast qui prend le temps du cinéma",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/1a/f1/e2/1af1e279-79fd-3c4e-a761-aa8cda4bdc36/mza_3541613015405675603.jpeg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -91,28 +90,6 @@
   ],
   "derniere_activite": "2026-12-19",
   "frequence_jours": 6,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-16",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "[SÉANCE SPÉCIALE] La bola negra - Javier Ambrossi & Javier Calvo",
@@ -547,5 +524,17 @@
         "Prince des Ténèbres"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      null,
+      3.2,
+      1.0
+    ],
+    "noms": [
+      "Cinéphages"
+    ]
+  }
 }

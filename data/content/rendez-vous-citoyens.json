@@ -7,7 +7,6 @@
     "culture",
     "societe"
   ],
-  "description": "Rendez vous citoyens ! sur radio FPP 106.3 FM",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts122/v4/98/e0/57/98e05771-d1c3-096e-0436-5379c9a52fc8/mza_2310139075439214507.jpg/600x600bb.jpg",
   "language": "Culture et société",
   "platforms": {
@@ -333,5 +332,17 @@
         "Sel de Nanterre"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      null,
+      3.0,
+      0
+    ],
+    "noms": [
+      "FPP"
+    ]
+  }
 }

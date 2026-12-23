@@ -7,7 +7,6 @@
     "tech",
     "numerique"
   ],
-  "description": "Dev'Obs Le magazine et observatoire du DevOps",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/4d/b7/d9/4db7d95b-7868-46ae-bf3a-bd65880ffdb6/mza_12070345746577275485.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -369,5 +368,17 @@
         "Canary Deployment"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      null,
+      1.0,
+      0.5
+    ],
+    "noms": [
+      "DevOps"
+    ]
+  }
 }

@@ -6,7 +6,6 @@
   "categories": [
     "education"
   ],
-  "description": "Un podcast signé César Culture G Je t'emmène dans les coulisses d'univers hors du commun !",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/fc/77/51/fc7751a3-2166-8d40-3c86-b21039c41bae/mza_426374551912202146.jpeg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -79,28 +78,6 @@
   ],
   "derniere_activite": "2026-10-28",
   "frequence_jours": 14,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-29",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Jigmé : sa nouvelle vie en Dordogne",
@@ -190,5 +167,17 @@
         "Asma Mhalla"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      null,
+      3.0,
+      1.2
+    ],
+    "noms": [
+      "César Culture"
+    ]
+  }
 }

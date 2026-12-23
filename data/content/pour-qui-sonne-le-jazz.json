@@ -7,7 +7,6 @@
     "musique",
     "histoire"
   ],
-  "description": "Un disque culte, une voix oubliée, une archive inédite : du lundi au vendredi à 9h30, David Koperhant explore cent ans d’histoire(s) du jazz pour une ballade sonore d’un quart d’heure, mixée et habillée par Eric Holstein. A podcaster sans retenue. Hébergé par Ausha. Visitez ausha.co/fr/politique-de-confidentialite pour plus d'informations.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/69/9b/bc/699bbc4d-422d-4dc4-83ba-4628b63171c8/mza_7845667803300332392.jpeg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -84,28 +83,6 @@
   ],
   "derniere_activite": "2026-12-18",
   "frequence_jours": 1,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-27",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "GLENN MILLER, MORT AU-DESSUS DE LA MANCHE",
@@ -567,5 +544,19 @@
         "Paris des Années Folles"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      15.6,
+      1.3
+    ],
+    "noms": [
+      "David Koperhant",
+      "Eric Holstein",
+      "Ausha"
+    ]
+  }
 }

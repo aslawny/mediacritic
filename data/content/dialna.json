@@ -7,7 +7,6 @@
     "arts",
     "culture"
   ],
-  "description": "Jamais Sans Mon Livre, Paroles de Femmes, ou encore les Conversations Dialna sont les podcasts réalisés par l'équipe du magazine culturel en ligne, Dialna.fr, dédié aux personnes issues de l'immigration post-coloniale. Tous les mois, des lecteurs et lectrices nous parlent de leur rapport à la lecture, des femmes d'origine nord -africaine échangent sur leurs expériences.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts124/v4/f2/f3/88/f2f38843-51a2-6712-9ffd-de716658bc8a/mza_9038559681432881878.jpg/600x600bb.jpg",
   "language": "Arts",
   "platforms": {
@@ -100,28 +99,6 @@
   ],
   "derniere_activite": "2026-10-21",
   "frequence_jours": 56,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-11",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "[Podcast] Jamais sans mon livre, avec Maïram Guissé",
@@ -664,5 +641,19 @@
         "Jacques Prévert"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      16.0,
+      2.5
+    ],
+    "noms": [
+      "Jamais Sans Mon Livre",
+      "Paroles de Femmes",
+      "Conversations Dialna"
+    ]
+  }
 }

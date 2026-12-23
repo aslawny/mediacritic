@@ -7,7 +7,6 @@
     "arts",
     "culture"
   ],
-  "description": "Des interviews, des discussions taurines, des anecdotes et des invités prestigieux ! Le tout dans une ambiance chaleureuse, bienveillante et positive. Abonne-toi pour écouter tous les épisodes !",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c8/b5/4d/c8b54daf-72fe-ef6c-011b-08705897f50a/mza_4306528947155518929.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -77,28 +76,6 @@
   ],
   "derniere_activite": "2026-12-14",
   "frequence_jours": 21,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-12",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Episode 10 - Julien Lescarret",
@@ -191,5 +168,14 @@
         "Marco Perez"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      10.7,
+      1.0
+    ]
+  }
 }

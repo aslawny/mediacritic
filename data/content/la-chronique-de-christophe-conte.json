@@ -6,7 +6,6 @@
   "categories": [
     "musique"
   ],
-  "description": "Vous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/5c/e2/69/5ce269f7-4c1c-88c8-379c-4e73f4b15d1b/mza_10710620665497771266.jpg/170x170bb.png",
   "language": "",
   "platforms": {
@@ -158,5 +157,18 @@
     }
   ],
   "derniere_activite": "2026-12-07",
-  "frequence_jours": 7
+  "frequence_jours": 7,
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      7.0,
+      1.0
+    ],
+    "noms": [
+      "Radio",
+      "France"
+    ]
+  }
 }

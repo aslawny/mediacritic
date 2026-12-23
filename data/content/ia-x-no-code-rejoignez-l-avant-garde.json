@@ -7,7 +7,6 @@
     "tech",
     "actualite"
   ],
-  "description": "Un podcast quotidien qui décrypte la technologie sous le prisme de l'IA et du no-code",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/37/08/a9/3708a975-64e3-0555-c67f-8422de55a1b2/mza_13381345338185840471.png/600x600bb.jpg",
   "language": "Actualités technologiques",
   "platforms": {
@@ -85,28 +84,6 @@
   ],
   "derniere_activite": "2026-12-18",
   "frequence_jours": 4,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-12",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "AI Game #21 : bilan 2026, agents, no-code et prédictions",
@@ -481,5 +458,14 @@
         "Rejoindre Moltbook"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      4.0,
+      2.0
+    ]
+  }
 }

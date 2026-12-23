@@ -9,7 +9,6 @@
     "culture",
     "sante"
   ],
-  "description": "mid life crisis podcast @pourleplotpodcast hot hosts @jade_duong @emilieissart",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/04/fe/d0/04fed089-e612-43da-9ff0-40eb3635bb38/mza_1291829383716855967.jpeg/600x600bb.jpg",
   "language": "Journaux personnels",
   "platforms": {
@@ -65,28 +64,6 @@
   ],
   "derniere_activite": "2024-03-21",
   "frequence_jours": 13,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-01",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Le TDAH avec Juan",
@@ -197,5 +174,14 @@
         "Jili Martin"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      null,
+      1.5,
+      1.0
+    ]
+  }
 }

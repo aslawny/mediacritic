@@ -8,7 +8,6 @@
     "societe",
     "actualite"
   ],
-  "description": "Chaque lundi soir, sur lundimatin, une discussion, une rencontre, un débat...",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/04/0f/a1/040fa12c-faf6-ed36-652d-5f4242f34b28/mza_3962030141577233476.jpg/600x600bb.jpg",
   "language": "fr",
   "platforms": {
@@ -28,32 +27,6 @@
   ],
   "addedAt": "2026-10-14",
   "updatedAt": "2026-12-16",
-  "avis_publics": {
-    "source": "apple",
-    "boutique": "fr",
-    "tri": "mosthelpful",
-    "releve": "2026-11-13",
-    "extraits": [
-      {
-        "note": 5,
-        "auteur": "ad.venus",
-        "titre": "diversité",
-        "texte": "chaque episode est un baume au coeur rouge er noir, pourriez-vous cependant de temps à autre inviter une non doctorante à s’exprimer, comme un appel d’air à la grande bourgeoisie éduquée, de gauche mais bourgeoise, ça serait une action gravement anarchiste"
-      },
-      {
-        "note": 5,
-        "auteur": "Virginie6801",
-        "titre": "Très intéressant",
-        "texte": "Le format est parfois un peu difficile à écouter en podcast. Sinon, contenu et invité-es vraiment passionnants, et… si, il y a bien des femmes invitées !!!"
-      },
-      {
-        "note": 5,
-        "auteur": "LBELLYNCK",
-        "titre": "Merci",
-        "texte": "De votre travail. Merci de préparer vos entretiens. Merci de votre ligne éditoriale. Courage continuez!"
-      }
-    ]
-  },
   "episodes_recents": [
     {
       "titre": "Le livre des souterrains - Phœbe Hadjimarkos Clarke",
@@ -475,5 +448,14 @@
         "Sébastien Charbonnier"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      4.0,
+      0.2
+    ]
+  }
 }

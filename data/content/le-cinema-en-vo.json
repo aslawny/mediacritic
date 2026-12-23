@@ -7,7 +7,6 @@
     "cinema",
     "series"
   ],
-  "description": "Le 7è art vue d'ailleurs Vous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/6f/17/46/6f1746cd-a6f9-4a68-727f-4e199fcc688b/mza_11700128020749854058.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -25,5 +24,19 @@
     "series"
   ],
   "addedAt": "2026-05-25",
-  "updatedAt": "2026-12-16"
+  "updatedAt": "2026-12-16",
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      9.0,
+      1.5
+    ],
+    "noms": [
+      "Vous",
+      "Radio",
+      "France"
+    ]
+  }
 }

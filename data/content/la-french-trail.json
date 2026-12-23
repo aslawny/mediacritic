@@ -8,7 +8,6 @@
     "sport",
     "actualite"
   ],
-  "description": "La french trail, c’est le podcast qui plonge au cœur du trail et de l’ultra, du quotidien des coureurs aux coulisses des grands rendez-vous comme l’utmb. Avec Stan Van Kemmel au micro, découvre la culture trail sous toutes ses formes.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/45/3f/0e/453f0e15-77ac-7c61-3eed-8fadda3bbddb/mza_15710427446427486484.jpg/600x600bb.jpg",
   "language": "Course à pied",
   "platforms": {
@@ -454,5 +453,17 @@
         "Salt Lake City"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      16.2,
+      1.2
+    ],
+    "noms": [
+      "Stan Van Kemmel"
+    ]
+  }
 }

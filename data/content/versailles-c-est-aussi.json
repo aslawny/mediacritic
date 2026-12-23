@@ -8,7 +8,6 @@
     "culture",
     "societe"
   ],
-  "description": "Bienvenue dans Versailles, c’est aussi… le podcast qui donne la parole à ceux qui font bouger cette ville chargée d’histoire. Chaque épisode est l’occasion de découvrir des parcours inspirants, des projets passionnants, et de mieux comprendre ce qui anime ces personnes qui sont attachées à Versailles, y ont grandi, ou y vivent encore. Si vous êtes curieux de connaître les visages et les histoires qui font la richesse de Versailles, ce podcast est fait pour vous. Bonne écoute !",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/6c/74/56/6c7456b1-a69a-d1a4-88a2-ce9870444796/mza_11123647047246417233.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -93,28 +92,6 @@
   ],
   "derniere_activite": "2026-12-01",
   "frequence_jours": 48,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-26",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Jean-Baptiste Lavergne-Morazzani, chef du restaurant étoilé la Table du 11",
@@ -254,5 +231,17 @@
         "Stéphanie Sanchez Incera"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      28.2,
+      3.3
+    ],
+    "noms": [
+      "Versailles"
+    ]
+  }
 }

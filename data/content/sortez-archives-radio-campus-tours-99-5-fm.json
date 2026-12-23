@@ -7,7 +7,6 @@
     "musique",
     "education"
   ],
-  "description": "Actualités sociales, culturelles et universitaires locales, découvertes musicales, documentaires sonores et ateliers radio.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/7b/33/4a/7b334a36-87a7-a6d9-7e13-c1eef45e16b0/mza_17755396448451146018.png/600x600bb.jpg",
   "language": "Musique",
   "platforms": {
@@ -586,5 +585,14 @@
         "Miki Vin"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      null,
+      0.7,
+      0.7
+    ]
+  }
 }

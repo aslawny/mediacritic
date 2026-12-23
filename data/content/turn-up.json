@@ -6,7 +6,6 @@
   "categories": [
     "musique"
   ],
-  "description": "Serom balance sa sélection de nouveautés, de classiques Rap, R&B & Dancehall.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/88/2f/92/882f928a-5d8d-ae2e-d148-315928f70027/mza_3428991995355818647.jpg/170x170bb.png",
   "language": "",
   "platforms": {
@@ -142,5 +141,17 @@
     }
   ],
   "derniere_activite": "2025-08-23",
-  "frequence_jours": 7
+  "frequence_jours": 7,
+  "signaux": {
+    "lu": 1,
+    "lang": [
+      null,
+      1.0,
+      0.4
+    ],
+    "noms": [
+      "Rap",
+      "Dancehall"
+    ]
+  }
 }

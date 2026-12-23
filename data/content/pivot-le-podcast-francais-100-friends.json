@@ -7,7 +7,6 @@
     "cinema",
     "series"
   ],
-  "description": "Le podcast français 100 % Friends ! Avec deux fans de Friends qui parlent de Friends ! Un podcast co-produit par Critic-Factory & Studio Nawake. http://critic-factory.fr/ https://studionawake.com/ Musique du générique : Musique : Titre: Spark Auteur: Vexento Source: https://soundcloud.com/vexento Licence: https://creativecommons.org/licenses/by/3.0/deed.fr",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/bd/7b/51/bd7b5109-61c3-4b7b-d126-2ad413d1284f/mza_6816268592834486175.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -78,32 +77,6 @@
   ],
   "derniere_activite": "2026-02-15",
   "frequence_jours": 1,
-  "avis_publics": {
-    "source": "apple",
-    "boutique": "fr",
-    "tri": "mosthelpful",
-    "releve": "2026-11-07",
-    "extraits": [
-      {
-        "note": 5,
-        "auteur": "polozamlou",
-        "titre": "J’adore",
-        "texte": "Ce podcast est super cool mais il reste quand même quelques défaut !sinon c’est 😊 bien"
-      },
-      {
-        "note": 3,
-        "auteur": "FloweRomane",
-        "titre": "Absences trop longues !",
-        "texte": "Bon podcast quand on veut se replonger dans la série, mais des absences trop longues sans explication.. voir un arrêt ?"
-      },
-      {
-        "note": 4,
-        "auteur": "Emmallnd",
-        "titre": "Impatiente",
-        "texte": "J’ai adoré les 2 premières saisons, étant une grande fan de friends et ayant vu et revue la série une bonne dizaines de fois, votre podcast me permet de devenir une spectatrice des oreilles ;) de friends …"
-      }
-    ]
-  },
   "passages": [
     {
       "t": "Pivot ! Saison 10 Episode 14",
@@ -182,5 +155,24 @@
         "Vexento Source"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      null,
+      3.3,
+      3.2
+    ],
+    "annonce_fr": 1,
+    "noms": [
+      "Studio Nawake",
+      "Spark Auteur",
+      "Vexento Source",
+      "Friends",
+      "Critic-Factory",
+      "Musique",
+      "Licence"
+    ]
+  }
 }

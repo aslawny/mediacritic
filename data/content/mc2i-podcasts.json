@@ -7,7 +7,6 @@
     "tech",
     "numerique"
   ],
-  "description": "Plongez dans l’univers du conseil, un mélange d’expérience et d’éclairage stratégique où mc2i se différencie par la force de son collectif. Culture numérique, veille sur les tendances ou encore la découverte de nos métiers rythment les thématiques explorées au sein de mc2i podcast. #HumanFirst #DigitalExplorers 🚀",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/8c/12/1c/8c121c32-4808-9578-eb14-6b0890d1e377/mza_11592527565187488710.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -75,28 +74,6 @@
   ],
   "derniere_activite": "2026-10-07",
   "frequence_jours": 17,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-11",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Le Schéma Directeur IT (SDSI) à l'ère de l'Intelligence Artificielle",
@@ -351,5 +328,14 @@
         "Supply Chain"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      10.2,
+      3.4
+    ]
+  }
 }

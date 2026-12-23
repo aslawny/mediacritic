@@ -7,7 +7,6 @@
     "religion",
     "christianisme"
   ],
-  "description": "Tous les offices liturgiques (laudes, messes, vêpres...) retransmis chaque jour en direct depuis l'église de Saint Pierre de Colombier. Retrouvez aussi tous les enregistrements de la semaine écoulée.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/22/43/e6/2243e68f-7f9b-1a7e-3df6-ef7a3bf4aae9/mza_5599739321918536277.jpg/170x170bb.png",
   "language": "fr-fr",
   "platforms": {
@@ -60,27 +59,17 @@
   ],
   "derniere_activite": "2026-12-21",
   "frequence_jours": 0,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-08",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+  "passages": [],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      7.0,
+      2.5
+    ],
+    "noms": [
+      "Saint Pierre de Colombier"
     ]
-  },
-  "passages": []
+  }
 }

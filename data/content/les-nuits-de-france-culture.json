@@ -7,7 +7,6 @@
     "culture",
     "societe"
   ],
-  "description": "Toute l'année, le choix des meilleures archives de Radio France qui composent une mémoire radiophonique, en collaboration avec l'antenne Ina.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/58/6b/0b/586b0b16-ef9d-d160-5593-eee87d567358/mza_4954724521098021025.jpg/600x600bb.jpg",
   "language": "Culture et société",
   "platforms": {
@@ -25,32 +24,6 @@
     "société"
   ],
   "updatedAt": "2026-12-16",
-  "avis_publics": {
-    "source": "apple",
-    "boutique": "fr",
-    "tri": "mosthelpful",
-    "releve": "2026-11-07",
-    "extraits": [
-      {
-        "note": 5,
-        "auteur": "bruno gilbert",
-        "titre": "LIVRY et non IVRY",
-        "texte": "Madame de Sévigné, une excellente série de podcast, avec juste une petite erreur, du présentateur lorsqu’il parle de l’envoi de sa lettre lue,elle habitait à Livry maintenant Livry-Gargan, une demeure près d’un petit étang Que l’on appelle le lac de SEVIGNE Pas loin du château, D…"
-      },
-      {
-        "note": 1,
-        "auteur": "Leaaaslg",
-        "titre": "Lecture robotique",
-        "texte": "Je ne trouve pas Agréable d’entendre lire la chroniqueuse d’une voix robotique"
-      },
-      {
-        "note": 5,
-        "auteur": "LaForceDuTemps",
-        "titre": "Avec un Grand Plaisir",
-        "texte": "Savoir savoir Nourriture terrestre Des centaines de Madeleines une clef USB complète de bijoux Paul Leautaud, Gustav Jung Susie Manthe Proust, et tant et tant, Un exemple Fançois Mauriac, que j'aimais tant enfant, et que j'aime encore plus adulte.…"
-      }
-    ]
-  },
   "episodes_recents": [
     {
       "titre": "Récital en sous-sol, les voix ensevelies de l'Opéra de Paris (1ère diffusion : 24/03/2009)",
@@ -516,5 +489,19 @@
     }
   ],
   "derniere_activite": "2026-12-11",
-  "frequence_jours": 0
+  "frequence_jours": 0,
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      7.0,
+      1.1
+    ],
+    "noms": [
+      "Radio",
+      "France",
+      "Ina"
+    ]
+  }
 }

@@ -9,7 +9,6 @@
     "arts",
     "societe"
   ],
-  "description": "Depuis 2019, Les Belles Lettres proposent de découvrir leur catalogue à travers des extraits sonores de chacune de leurs parutions. Hébergé par Ausha. Visitez ausha.co/fr/politique-de-confidentialite pour plus d'informations.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/76/b7/ea/76b7eaa5-4b82-d60d-03fd-6170ad6cbfa6/mza_15407993594597992781.jpeg/600x600bb.jpg",
   "language": "Livres",
   "platforms": {
@@ -68,28 +67,6 @@
   ],
   "derniere_activite": "2026-12-10",
   "frequence_jours": 0,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-16",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Elizabeth Von Arnim - Fraulein Schmidt et Monsieur Anstruther",
@@ -424,5 +401,19 @@
         "Albert Camus"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      6.0,
+      1.8
+    ],
+    "noms": [
+      "Belles Lettres",
+      "Les",
+      "Ausha"
+    ]
+  }
 }

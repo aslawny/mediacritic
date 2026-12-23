@@ -6,7 +6,6 @@
   "categories": [
     "musique"
   ],
-  "description": "Les 200 derniers podcasts sur Radio Patrimoine",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/f5/38/84/f5388407-527b-4127-317b-5082b2dd38fe/mza_17052786814718599638.png/600x600bb.jpg",
   "language": "Musique",
   "platforms": {
@@ -47,5 +46,18 @@
     }
   ],
   "derniere_activite": "2026-09-09",
-  "frequence_jours": 11
+  "frequence_jours": 11,
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      null,
+      2.5,
+      0.5
+    ],
+    "noms": [
+      "Radio",
+      "Patrimoine"
+    ]
+  }
 }

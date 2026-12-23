@@ -6,7 +6,6 @@
   "categories": [
     "musique"
   ],
-  "description": "Le magazine des musiques de tradition orale, des rencontres et des partages.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/18/40/0a/18400ae0-84b8-2bdc-2a9f-dc0906d63d0a/mza_1042313224516289331.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -25,28 +24,6 @@
   ],
   "addedAt": "2026-06-15",
   "updatedAt": "2026-12-16",
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-23",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "episodes_recents": [
     {
       "titre": "Une célébration du folklore avec le flamboyant duo occitan Cocanha",
@@ -183,5 +160,14 @@
     }
   ],
   "derniere_activite": "2026-12-05",
-  "frequence_jours": 7
+  "frequence_jours": 7,
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      4.0,
+      0.5
+    ]
+  }
 }

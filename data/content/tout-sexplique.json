@@ -9,7 +9,6 @@
     "sante",
     "bien-etre"
   ],
-  "description": "Le podcast de 20 Minutes qui parle de sexualité, de santé et de société. Par Anne-Laëtitia Béraud",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts122/v4/fb/95/31/fb953136-e895-0887-2080-148f6d1ce6c4/mza_9068434425917766342.jpeg/600x600bb.jpg",
   "language": "fr",
   "platforms": {
@@ -30,28 +29,6 @@
   ],
   "addedAt": "2026-12-01",
   "updatedAt": "2026-12-16",
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-01",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "episodes_recents": [
     {
       "titre": "Les « sextoys » masculins, par Clémence Chung, testeuse de « sextoys »",
@@ -572,5 +549,18 @@
         "Olivier Baroux"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      null,
+      2.8,
+      1.0
+    ],
+    "noms": [
+      "Anne-Laëtitia Béraud",
+      "Minutes"
+    ]
+  }
 }

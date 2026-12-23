@@ -8,7 +8,6 @@
     "culture",
     "arts"
   ],
-  "description": "Si vous aimez la littérature, le podcast Le livre à lire est fait pour vous ! Le chroniqueur littéraire Bernard Lehut vous donne rendez-vous une fois par mois pour évoquer la sortie d'un livre en compagnie de son auteur ou de son autrice. Un podcast en collaboration avec Ouest-France et Lire Magazine.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/03/dd/32/03dd3204-01f2-1bad-0942-6ac1bfec491e/mza_7359063172982329510.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -85,28 +84,6 @@
   ],
   "derniere_activite": "2026-10-29",
   "frequence_jours": 34,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-28",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "William Boyd : les secrets d’un espion malgré lui",
@@ -265,5 +242,19 @@
         "Pierre Lemaître"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      15.0,
+      3.2
+    ],
+    "noms": [
+      "Bernard Lehut",
+      "Lire Magazine",
+      "Ouest-France"
+    ]
+  }
 }

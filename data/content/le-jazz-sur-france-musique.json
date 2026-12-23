@@ -6,7 +6,6 @@
   "categories": [
     "musique"
   ],
-  "description": "Vous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/52/98/63/52986395-b451-c974-4781-a1aad9bf09c5/mza_2035646446873974817.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -25,24 +24,17 @@
   ],
   "addedAt": "2026-05-25",
   "updatedAt": "2026-12-16",
-  "avis_publics": {
-    "source": "apple",
-    "boutique": "fr",
-    "tri": "mosthelpful",
-    "releve": "2026-11-19",
-    "extraits": [
-      {
-        "note": 5,
-        "auteur": "mamie 47",
-        "titre": "Carrefour de l’Odeon",
-        "texte": "Je suis ravie d’avoir retrouvé cette émission,Frédéric je vous aime....n’ayez aucune crainte j’ai 75ans......."
-      },
-      {
-        "note": 5,
-        "auteur": "lucio35",
-        "titre": "@laquenn69",
-        "texte": "Et oui c’est gratuit ça s’appelle le service public !!! Enfin pour l’instant..."
-      }
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      8.5,
+      1.0
+    ],
+    "noms": [
+      "Radio",
+      "France"
     ]
   }
 }

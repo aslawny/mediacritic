@@ -7,7 +7,6 @@
     "culture",
     "societe"
   ],
-  "description": "Faut il regarder la Casa de Papel ? Se couper les cheveux soi-même ? Regarder des émissions de cuisine ? Interdire les You Tubeuses beauté ? Quand ils ont le temps, Alain Mattei, Raphaël Masmejean et leurs invités répondent à des questions brulantes.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/9e/9c/3f/9e9c3f6b-9553-3d95-0f0d-7ad668ea0708/mza_4304327765907046266.jpg/600x600bb.jpg",
   "language": "Culture et société",
   "platforms": {
@@ -81,28 +80,6 @@
   ],
   "derniere_activite": "2021-05-06",
   "frequence_jours": 14,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-01",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Faut-il s'expatrier ?",
@@ -222,5 +199,20 @@
         "Casa de Papel"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      5.3,
+      1.6
+    ],
+    "noms": [
+      "Casa de Papel",
+      "You Tubeuses",
+      "Alain Mattei",
+      "Raphaël Masmejean"
+    ]
+  }
 }

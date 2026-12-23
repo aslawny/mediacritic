@@ -7,7 +7,6 @@
     "education",
     "cours"
   ],
-  "description": "Le podcast incontournable pour découvrir le droit. 🥇 des analyses claires, des conseils pratiques et des explications détaillées sur les concepts clés de tes cours.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/47/b7/4b/47b74b70-ffbf-ed73-07bc-f653795ede0c/mza_10279800776844581360.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -75,28 +74,6 @@
   ],
   "derniere_activite": "2026-09-18",
   "frequence_jours": 3,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-11",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Droit Administratif : L'Arrêt Daudignac",
@@ -452,5 +429,14 @@
         "Droit Civil"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      6.8,
+      1.2
+    ]
+  }
 }

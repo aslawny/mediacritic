@@ -8,7 +8,6 @@
     "divertissement",
     "actualite"
   ],
-  "description": "WebTV sur Twitch, on vous régale en direct de 16h à 20h tous les jours ! Hébergé par Audion. Visitez https://www.audion.fm/fr/privacy-policy pour plus d’informations.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/f9/99/2c/f9992c7c-fee1-6122-d394-d8f555f22ba2/mza_3771853529623557297.jpg/600x600bb.jpg",
   "language": "Actualité du divertissement",
   "platforms": {
@@ -77,20 +76,6 @@
   ],
   "derniere_activite": "2023-05-31",
   "frequence_jours": 0,
-  "avis_publics": {
-    "source": "apple",
-    "boutique": "fr",
-    "tri": "mosthelpful",
-    "releve": "2026-11-11",
-    "extraits": [
-      {
-        "note": 5,
-        "auteur": "Couki69",
-        "titre": "Super",
-        "texte": "Le plaisir de retrouver la fine équipe du streaming qui m’accompagne tous au long de mes trajets ou pendant mon jardin"
-      }
-    ]
-  },
   "passages": [
     {
       "t": "NOS MEILLEURS SOUVENIRS DE LA CHAÎNE | LE DERNIER RéCAP EVER #759",
@@ -447,5 +432,18 @@
         "Récap du Mercredi"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      6.8,
+      0.9
+    ],
+    "noms": [
+      "Twitch",
+      "Audion"
+    ]
+  }
 }

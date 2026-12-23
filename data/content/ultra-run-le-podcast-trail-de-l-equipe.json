@@ -7,7 +7,6 @@
     "sport",
     "actualite"
   ],
-  "description": "Chaque mois, plongez dans l'univers captivant du trail et des courses d'endurance avec Ultra Run. David Michel vous emmène à la rencontre des acteurs emblématiques du trail et des courses comme Kilian Jornet ou Stéphanie Gicquel. Hébergé par Ausha. Visitez ausha.co/fr/politique-de-confidentialite pour plus d'informations.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f3/fd/d1/f3fdd131-2f84-6e46-3eed-9d7b026e00f0/mza_10903406947368635671.jpeg/600x600bb.jpg",
   "language": "Actualités sportives",
   "platforms": {
@@ -93,28 +92,6 @@
   ],
   "derniere_activite": "2026-08-25",
   "frequence_jours": 30,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-25",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "L’UTMB, de la course de quartier à l’ultra-trail le plus prestigieux du monde",
@@ -316,5 +293,21 @@
         "Mickaël Busson"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      16.6,
+      1.7
+    ],
+    "noms": [
+      "Ultra Run",
+      "David Michel",
+      "Kilian Jornet",
+      "Stéphanie Gicquel",
+      "Ausha"
+    ]
+  }
 }

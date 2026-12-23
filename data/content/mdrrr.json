@@ -7,7 +7,6 @@
     "cinema",
     "series"
   ],
-  "description": "MDRRR est un podcast de passionnés de cinéma. Tous les cinémas. Des comédies populaires oubliées par les gros médias aux blockbusters qui tâchent en passant par le cinéma indien, on ne recule devant rien dans la joie et la bonne humeur. Hosté par Jérôme Lachasse et Daniel Andreyev. On n'est pas à l'abri de tops impromptus et bien sentis.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/71/2a/54/712a5433-0209-b197-a0b8-c5e2f0d01e64/mza_17156791220618266740.jpeg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -79,28 +78,6 @@
     }
   ],
   "derniere_activite": "2026-12-22",
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-27",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "L'Avengers Doomsday de Tarantino et Fincher",
@@ -146,5 +123,18 @@
       ]
     }
   ],
-  "frequence_jours": 24
+  "frequence_jours": 24,
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      13.2,
+      2.5
+    ],
+    "noms": [
+      "Jérôme Lachasse",
+      "Daniel Andreyev"
+    ]
+  }
 }

@@ -7,7 +7,6 @@
     "cinema",
     "series"
   ],
-  "description": "Dans ce podcast mensuel, nous parlons de toutes les nouveautés concernant le service de SVOD Netflix en France, ainsi que de toutes les infos autour de ce secteur en pleine expansion.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/02/40/7e/02407eb6-2afa-e3ca-634f-95c0c8971949/mza_12000311224356714084.jpg/600x600bb.jpg",
   "language": "Télévision et cinéma",
   "platforms": {
@@ -93,32 +92,6 @@
   ],
   "derniere_activite": "2026-11-14",
   "frequence_jours": 28,
-  "avis_publics": {
-    "source": "apple",
-    "boutique": "fr",
-    "tri": "mosthelpful",
-    "releve": "2026-11-18",
-    "extraits": [
-      {
-        "note": 5,
-        "auteur": "Stonewall.Jackson",
-        "titre": "Un podcast plaisant et indispensable sur l’actu SVOD",
-        "texte": "J’ai découvert récemment ce podcast et ai écouté tous les enregistrements chronologiquement depuis le premier numéro. Ce podcast a beaucoup progressé depuis ses débuts (aidé par le développement de la SVOD), les animateurs ont pris de l’assurance, les commentaires sont pertinents…"
-      },
-      {
-        "note": 3,
-        "auteur": "dofidotoinou",
-        "titre": "Nouveau tarif Netflix….",
-        "texte": "Attention Netflix est à 1€ de l’abo Amazon avec son pass ligue1….certes l’offre Prime est moins importante ( en quantité, pas en qualité ) sur les séries et films mais il y a le service livraison en plus dans le site marchand…à mon avis, pas mal d’abonnements annuels vont se tran…"
-      },
-      {
-        "note": 5,
-        "auteur": "Elenn92",
-        "titre": "SVOD",
-        "texte": "Source d'infos sur Netflix et ses conccurents, mensuel permettant d'avoir les news et des bons conseils sur les films et séries diffusés sur Netflix."
-      }
-    ]
-  },
   "passages": [
     {
       "t": "Netflix s'affole pour de bon. (#115 - Septembre-Octobre 2026)",
@@ -642,5 +615,19 @@
         "Tiger King"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      5.8,
+      2.4
+    ],
+    "noms": [
+      "SVOD",
+      "Netflix",
+      "France"
+    ]
+  }
 }

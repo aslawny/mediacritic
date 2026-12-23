@@ -7,7 +7,6 @@
     "religion",
     "spiritualite"
   ],
-  "description": "Un Podcast spécialement consacré aux études astronomiques , islamique et scientifique du Professeur Madiama Fall , savant sénégalais , multidimensionnel . modougueye1311@gmail.com",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/7c/c2/a7/7cc2a732-99af-6978-52f3-a59fd8c6329f/mza_12296594749192961781.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -63,28 +62,6 @@
   ],
   "derniere_activite": "2026-12-12",
   "frequence_jours": 2,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-23",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "TRAJECTOIRE",
@@ -297,5 +274,18 @@
         "Prophete Idriss"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      null,
+      1.5,
+      1.0
+    ],
+    "noms": [
+      "Professeur Madiama Fall",
+      "Podcast"
+    ]
+  }
 }

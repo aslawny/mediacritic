@@ -14,8 +14,8 @@ from apple_genre_map import categories_from_apple
 from lang_filter import (podcast_francophone, chaine_youtube_francophone,
                          langue_du_flux, est_code_francophone, ecriture_non_latine)
 from enrich_descriptions import enrich as enrich_descriptions
-from enrich_avis import enrich as enrich_avis
 import exclusions   # fiches a haut risque : jamais importees (23/12/2026)
+import droits   # textes de tiers : lus, jamais enregistres (24/12/2026)
 from snapshot_metrics import enregistrer as snapshot_metriques
 from enrich_episodes import enrich as enrich_episodes
 
@@ -507,6 +507,7 @@ def save_content(data):
     if not (DATA_DIR / f"{slug}.json").exists() and exclusions.haut_risque(data.get("description")):
         exclusions.exclure(exclusions.id_apple(data))
         return  # nouvelle emission qui renvoie vers une plateforme adulte
+    droits.normaliser(data)   # la presentation de l'editeur n'est pas enregistree
 
     # Jamais de fiche jumelle d'un contenu analyse. Sans ce garde-fou, le bot
     # recreait une seconde fiche pour un podcast deja analyse (« L Heure du
@@ -1300,7 +1301,7 @@ def generate_catalog():
             # affichee. Mesure sur 11 requetes : premier resultat identique,
             # recouvrement du top 10 de 9 a 10 sur 10.
             # Gain : 5,22 Mo -> 4,21 Mo (-19 %) sur la page d'accueil.
-            "description":   (d.get("description") or "")[:80],
+            "description":   droits.extrait(d)[:80],
             "hasMediacritic":bool(d.get("mediacritic")),
             "mcEpisode":     d.get("mediacritic", {}).get("episodeNumber") if d.get("mediacritic") else None,
             "rating":        d.get("platforms", {}).get("apple", {}).get("rating"),
@@ -1393,15 +1394,6 @@ if __name__ == "__main__":
         enrich_descriptions(limit=800)   # 400 -> 800 le 28/10/2026
     except Exception as e:
         print(f"  ! enrichissement des descriptions ignore : {e}")
-
-    # Avis publics des auditeurs, sur les fiches NON analysees par MediaCritic
-    # uniquement : la ou nous n'avons pas d'avis, ce sont les seules voix que
-    # la page peut offrir. Avis reels cites et attribues, jamais de synthese
-    # redigee -- voir l'en-tete de enrich_avis.py.
-    try:
-        enrich_avis(limit=600)   # 300 -> 600 le 28/10/2026
-    except Exception as e:
-        print(f"  ! collecte des avis publics ignoree : {e}")
 
     # Releve d'audience du jour. Sans historique, « les contenus qui montent »
     # est impossible -- et chaque nuit sans capture est perdue pour toujours.

@@ -8,7 +8,6 @@
     "culture",
     "education"
   ],
-  "description": "Les Enquêtes du Centre Pompidou prennent la suite d’Un podcast, une œuvre et vous proposent d’explorer en profondeur la vie et l’œuvre de grands artistes de la collection, en découvrant leurs lieux de création et leurs voix.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/20/24/57/202457e6-8146-7529-20f5-a309c40228f5/mza_6794275897309946273.jpeg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -111,28 +110,6 @@
   ],
   "derniere_activite": "2026-10-13",
   "frequence_jours": 0,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-01",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Alexander Calder - Mettre en scène le paysage #4",
@@ -653,5 +630,17 @@
         "Jean-Jacques Lebel"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      7.4,
+      2.9
+    ],
+    "noms": [
+      "Enquêtes du Centre Pompidou"
+    ]
+  }
 }

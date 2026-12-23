@@ -9,7 +9,6 @@
     "sciences",
     "vulgarisation"
   ],
-  "description": "Deeply researched interviews www.dwarkesh.com",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/e8/fe/ce/e8fece6e-c97f-8dd5-19a2-5c3b1f93f8e4/mza_726727706016079768.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -86,28 +85,6 @@
   ],
   "derniere_activite": "2026-12-22",
   "frequence_jours": 7,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-27",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Sergey Levine – Will we unlock general-purpose robotics in 2027?",
@@ -484,5 +461,13 @@
       ]
     }
   ],
-  "langue": "en"
+  "langue": "en",
+  "signaux": {
+    "lu": 1,
+    "lang": [
+      null,
+      1.0,
+      0
+    ]
+  }
 }

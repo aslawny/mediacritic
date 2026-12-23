@@ -7,7 +7,6 @@
     "education",
     "business"
   ],
-  "description": "Une série de podcasts à l’intersection de 3 sujets : l’âge, l’argent, les femmes www.vieillesenpuissance.com",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/79/53/ee/7953eed0-0c90-10d1-418e-4d4b08b554a2/mza_4338561406812263582.jpeg/600x600bb.jpg",
   "language": "Éducation",
   "platforms": {
@@ -26,28 +25,6 @@
   ],
   "addedAt": "2026-06-03",
   "updatedAt": "2026-12-16",
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-26",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "episodes_recents": [
     {
       "titre": "Les vieilles pauvres : un sujet politique",
@@ -201,5 +178,14 @@
     }
   ],
   "derniere_activite": "2024-10-03",
-  "frequence_jours": 13
+  "frequence_jours": 13,
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      4.5,
+      1.3
+    ]
+  }
 }

@@ -8,7 +8,6 @@
     "philosophie",
     "societe"
   ],
-  "description": "Cours méthodique et populaire de philosophie en version audio",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/1c/99/c4/1c99c437-3667-84f7-98e4-1ec7ea2572a6/mza_4141144679470145776.jpg/600x600bb.jpg",
   "language": "Philosophie",
   "platforms": {
@@ -76,28 +75,6 @@
   ],
   "derniere_activite": "2020-02-21",
   "frequence_jours": 0,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-09",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Bande annonce - Entendre le théâtre",
@@ -486,5 +463,14 @@
         "Patrick Hochart"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      null,
+      0.6,
+      0.6
+    ]
+  }
 }

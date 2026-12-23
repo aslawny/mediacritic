@@ -17,7 +17,7 @@ de plateforme -- trackId Apple ou channelId YouTube.
 
 Regle de conservation, dans l'ordre :
   1. la fiche analysee par MediaCritic (regle posee par l'utilisateur) ;
-  2. a defaut, la fiche la mieux renseignee (description la plus longue) ;
+  2. a defaut, la fiche la mieux renseignee (notre texte, puis ses episodes) ;
   3. a defaut, la plus recemment mise a jour, puis le slug le plus court.
 
 Les slugs supprimes rejoignent data/blocklist.json, sinon le bot les recree.
@@ -50,7 +50,8 @@ def rang_conservation(item):
     """Plus la cle est petite, plus la fiche merite d'etre conservee."""
     path, d = item
     return (0 if d.get("mediacritic") else 1,
-            -len((d.get("description") or "").strip()),
+            -len(d.get("description_mediacritic") or d.get("description") or ""),
+            -len(d.get("episodes_recents") or []),
             (d.get("updatedAt") or ""),
             len(d.get("slug") or ""))
 

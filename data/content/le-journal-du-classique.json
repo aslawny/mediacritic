@@ -7,7 +7,6 @@
     "musique",
     "interview"
   ],
-  "description": "Chaque soir, Laure Mézan partage avec nous son agenda musical et reçoit les artistes les plus prestigieux de la scène classique. Pour ne rater aucun épisode du Journal du Classique, n'hésitez pas à vous abonner. Hébergé par Audiomeans. Visitez audiomeans.fr/politique-de-confidentialite pour plus d'informations.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/5e/02/32/5e023247-4b7f-055a-8b9f-9300f1e1bdbd/mza_15700033764280812781.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -102,28 +101,6 @@
   ],
   "derniere_activite": "2026-12-22",
   "frequence_jours": 1,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-23",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Benjamin Levy et Julien Ferrando redonnent vie aux musiques de Marcel Pagnol.",
@@ -636,5 +613,20 @@
         "Eurydice de Gluck"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      13.8,
+      2.0
+    ],
+    "noms": [
+      "Laure Mézan",
+      "Journal",
+      "Classique",
+      "Audiomeans"
+    ]
+  }
 }

@@ -7,7 +7,6 @@
     "automobile",
     "loisirs"
   ],
-  "description": "\"Le Café\", c'est le podcast de la Mini Classique : des portraits, des sujets pour refaire le monde de la Mini. miniclassique.substack.com",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/56/ec/61/56ec6173-75eb-3076-8ec8-ca02e7f6b6d9/mza_16165243783139093160.jpeg/600x600bb.jpg",
   "language": "Automobile",
   "platforms": {
@@ -24,5 +23,18 @@
     "rénovation",
     "DIY"
   ],
-  "updatedAt": "2026-12-16"
+  "updatedAt": "2026-12-16",
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      7.0,
+      2.5
+    ],
+    "noms": [
+      "Mini Classique",
+      "Café"
+    ]
+  }
 }

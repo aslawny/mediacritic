@@ -8,7 +8,6 @@
     "culture",
     "societe"
   ],
-  "description": "Cap Australie, c'est le podcast de ceux qui ont tout plaqué pour partir vivre l'aventure en Australie. Des histoires vraies de backpackers, des galères, des rencontres et des moments qui donnent envie de réserver son billet. Un podcast par l'équipe de Départ Australie, pour inspirer tous ceux qui veulent se lancer.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c0/a2/e7/c0a2e7ca-0a2a-7720-503b-1c1fd6a81a93/mza_17776349906007033948.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -82,28 +81,6 @@
   ],
   "derniere_activite": "2026-07-07",
   "frequence_jours": 14,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-11",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Travailler sur le GP Formule 1 en Australie - L'expérience de Mae",
@@ -472,5 +449,18 @@
         "Australie Dans"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      16.2,
+      2.3
+    ],
+    "noms": [
+      "Cap Australie",
+      "Départ Australie"
+    ]
+  }
 }

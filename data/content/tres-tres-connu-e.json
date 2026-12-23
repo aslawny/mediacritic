@@ -8,7 +8,6 @@
     "culture",
     "societe"
   ],
-  "description": "Le podcast qui ausculte la célébrité avec les gens célèbres. À chaque émission, une interview d'un invité qui nous livre ses confidences sur la façon dont il vit sa notoriété. Présenté par François Léger et Pierre-François Caillaud Merci de noter le podcast (cinq étoiles, évidemment !) et de vous abonner, ça nous aidera énormément. Abonnez-vous également à nos réseaux sociaux https://allmylinks.com/trestresconnu Hébergé par Ausha. Visitez ausha.co/fr/politique-de-confidentialite pour plus d'informations.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/79/d9/a9/79d9a920-b035-a0d6-3930-25723f54850e/mza_522994483421873726.jpeg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -191,18 +190,19 @@
       ]
     }
   ],
-  "avis_publics": {
-    "source": "apple",
-    "boutique": "fr",
-    "tri": "mostrecent",
-    "releve": "2026-12-19",
-    "extraits": [
-      {
-        "note": 5,
-        "auteur": "fantomas444",
-        "titre": "Super découverte",
-        "texte": "Très belle surprise de découvrir Jérémy Ferrari sous un jour nouveau et concept excellent ! Hâte d’écouter plus d’épisodes, bravo !"
-      }
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      18.0,
+      3.0
+    ],
+    "noms": [
+      "François Léger",
+      "Pierre-François Caillaud Merci",
+      "Hébergé",
+      "Ausha"
     ]
   }
 }

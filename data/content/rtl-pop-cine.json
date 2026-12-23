@@ -7,7 +7,6 @@
     "cinema",
     "interview"
   ],
-  "description": "Dans \"RTL pop ciné\", Vincent Perrot est votre guide pour comprendre le monde du cinéma, avec des critiques, des interviews et une immersion dans les films du moment. Un rendez-vous essentiel pour tous les passionnés de cinéma.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/da/64/d0/da64d046-5615-49c9-96e2-c12acde817f1/mza_4028964133734842147.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -519,5 +518,20 @@
         "Petit Matin Week-end"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      14.2,
+      1.4
+    ],
+    "focus": [
+      "cinema-series"
+    ],
+    "noms": [
+      "Vincent Perrot"
+    ]
+  }
 }

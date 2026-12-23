@@ -8,7 +8,6 @@
     "philosophie",
     "societe"
   ],
-  "description": "Cours méthodique et populaire de philosophie en version vidéo",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/29/e1/a2/29e1a2d4-b224-22e8-ed59-845ea90b5247/mza_10618193505301285767.jpg/600x600bb.jpg",
   "language": "Philosophie",
   "platforms": {
@@ -65,28 +64,6 @@
   ],
   "derniere_activite": "2019-06-17",
   "frequence_jours": 0,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-27",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Tantôt je pense, tantôt je vis ? par François Jullien",
@@ -468,5 +445,14 @@
         "Bernard Sichère"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      null,
+      0.6,
+      0.6
+    ]
+  }
 }

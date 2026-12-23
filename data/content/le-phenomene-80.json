@@ -6,7 +6,6 @@
   "categories": [
     "musique"
   ],
-  "description": "Le phénomène 80 ! Les artistes, les lieux, les styles musicaux qui ont marqué les années 80, cette décennie sans limite !",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/d1/74/92/d1749259-3bc1-8e24-a2eb-1589a0a83605/mza_18328209287562630509.jpg/170x170bb.png",
   "language": "fr-fr",
   "platforms": {
@@ -67,28 +66,6 @@
   ],
   "derniere_activite": "2022-07-05",
   "frequence_jours": 7,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-25",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Le phénomène 80... Kylie Minogue",
@@ -307,5 +284,14 @@
         "Fine Young Cannibals"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      6.0,
+      2.0
+    ]
+  }
 }

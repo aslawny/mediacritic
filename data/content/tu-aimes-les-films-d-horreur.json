@@ -7,7 +7,6 @@
     "cinema",
     "series"
   ],
-  "description": "Chaque semaine, la fine équipe Talfho regarde un film d'horreur, puis vous le raconte, dans la bonne humeur, avec quelques anecdotes et extraits pour enfin vous donner leur avis sur l'œuvre !",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c1/73/59/c1735948-c1c4-ebbb-d670-7bba57075dd6/mza_16235099038703525058.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -26,32 +25,6 @@
   ],
   "addedAt": "2026-05-23",
   "updatedAt": "2026-12-16",
-  "avis_publics": {
-    "source": "apple",
-    "boutique": "fr",
-    "tri": "mosthelpful",
-    "releve": "2026-11-16",
-    "extraits": [
-      {
-        "note": 5,
-        "auteur": "Oni95666",
-        "titre": "Un grand merci à l’équipe TALFHO",
-        "texte": "Chère membre de TALFHO, Je suis tombé sur votre Podcast il y a déjà de ça, un peu plus d’un an. Ayant le goût pour les sagas audios tel que le Donjon de Naheulbeuk, les films de manière générale et les histoires creepy, je cherchais quelque chose de proche de ses univers.…"
-      },
-      {
-        "note": 1,
-        "auteur": "ArwenArya",
-        "titre": "Passez votre chemin.",
-        "texte": "Passez votre chemin. Ces gens n’aiment pas le cinéma d’horreur et n’y connaissent rien. On se sent presque insulté d’avoir apprécié un film qu’ils détruisent sans argument constructif.…"
-      },
-      {
-        "note": 5,
-        "auteur": "Julien Roche",
-        "titre": "Podcast of the dead",
-        "texte": "Malgré l’humour vaseux de fin de bbq avec des rednecks Texans et la longueur du contenu, j’ose avouer que je prends un grand plaisir à écouter le visionnage de mes films préférés ou détestés, avec ces anecdotes, ces avis divergents, infos etc… et même des fois je rigole …"
-      }
-    ]
-  },
   "episodes_recents": [
     {
       "titre": "The Faculty",
@@ -311,5 +284,20 @@
         "Victoire Envie"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      12.8,
+      1.2
+    ],
+    "focus": [
+      "cinema-series"
+    ],
+    "noms": [
+      "Talfho"
+    ]
+  }
 }

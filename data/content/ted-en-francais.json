@@ -9,7 +9,6 @@
     "sciences",
     "vulgarisation"
   ],
-  "description": "\"TED en Français\" est le podcast officiel de la communauté TED francophone, animé par Michel Levy Provençal. Chaque épisode vous invite à plonger dans l'univers d'un intervenant TED ou TEDx. Découvrez les coulisses de leur talk, explorez l'évolution de leurs projets et projetez-vous dans l'avenir de leur domaine d'expertise. Que vous soyez passionné par les sciences et technologies, les arts ou les transformations de la société \"TED en Français\" vous offre une perspective unique sur les idées qu",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/e0/86/fd/e086fd3e-685d-1a4e-d491-ebaed531389b/mza_16558552561708503462.jpeg/600x600bb.jpg",
   "language": "Culture et société",
   "platforms": {
@@ -27,28 +26,6 @@
     "société"
   ],
   "updatedAt": "2026-12-16",
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-17",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "episodes_recents": [
     {
       "titre": "S'habiter pleinement | Mounia Nassangar",
@@ -547,5 +524,21 @@
         "University College de Londres"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      23.9,
+      5.0
+    ],
+    "annonce_fr": 1,
+    "noms": [
+      "Michel Levy Provençal",
+      "Français",
+      "TED",
+      "TEDx"
+    ]
+  }
 }

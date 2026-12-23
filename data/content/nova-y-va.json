@@ -7,7 +7,6 @@
     "musique",
     "critique"
   ],
-  "description": "Nos reportages sonores immersifs produits in situ pour faire vivre l'évènement comme si vous y étiez, avec entretiens, micro-trottoirs, musiques et ambiances.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b6/c2/67/b6c26779-dcdd-4121-b6ba-662e2f9d0b99/mza_11654063369561722550.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -586,5 +585,14 @@
         "Horace Vernet"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      6.7,
+      2.3
+    ]
+  }
 }

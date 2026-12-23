@@ -9,7 +9,6 @@
     "bien-etre",
     "cuisine"
   ],
-  "description": "PODCAST’AFU est le podcast dédié aux professionnels et propulsé par l’Association Française d’Urologie. En trois questions, trouvez les réponses à toutes vos questions ! Musique du générique : AudioNetwork Responsable projet AFU : Alexandra Devillers Supervision AFU : Benjamin Pradère Responsable de projet La Toile : Lucie Coquart Supervision La Toile : Pénélope Boeuf Production : Agence La Toile",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/3e/85/6e/3e856e83-41b7-2e33-c14a-c058439a3b27/mza_6835492539895368849.jpeg/600x600bb.jpg",
   "language": "fr",
   "platforms": {
@@ -448,5 +447,23 @@
         "Hôpital Tenon"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      6.5,
+      3.3
+    ],
+    "noms": [
+      "Association Française",
+      "Alexandra Devillers Supervision",
+      "Benjamin Pradère Responsable",
+      "Lucie Coquart Supervision La",
+      "Pénélope Boeuf Production",
+      "Agence La Toile",
+      "AFU"
+    ]
+  }
 }

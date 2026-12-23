@@ -7,7 +7,6 @@
     "cinema",
     "interview"
   ],
-  "description": "Face B est un podcast dans lequel je reçois, tous les mois, un professionnel du cinéma pour échanger ensemble sur son parcours, sa vision du cinéma, son métier... Vous pouvez retrouver Face B sur YouTube en version vidéo et sur toutes les plateformes d’écoutes en audio.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/66/1c/29/661c29c1-0ae6-435b-7519-6aa388f83da7/mza_12158660071405149796.jpeg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -213,5 +212,18 @@
         "Maxence Gibault"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      11.7,
+      2.5
+    ],
+    "noms": [
+      "Face",
+      "YouTube"
+    ]
+  }
 }

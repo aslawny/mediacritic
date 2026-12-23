@@ -7,7 +7,6 @@
     "cinema",
     "series"
   ],
-  "description": "Un podcast pour accompagner les cinéastes tout au long du chemin solitaire de la réalisation d'un film. Peu importe qui tu es, si tu veux faire des films, fais des films.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/7e/ae/bb/7eaebbdc-5d14-f1b0-b217-32aeb9360fd4/mza_15721142659563996841.jpg/170x170bb.png",
   "language": "",
   "platforms": {
@@ -52,5 +51,14 @@
         "Film Rebellion"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      9.7,
+      2.2
+    ]
+  }
 }

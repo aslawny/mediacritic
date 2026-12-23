@@ -168,13 +168,13 @@ def personnes(slug, donnees_fiche):
     d'abord (un invite rare parle plus qu'un president cite partout)."""
     # Animateurs et equipe : cites dans la description ou l'auteur de la
     # fiche. Ils ne sont pas « passes » chez eux.
-    soi = cle((donnees_fiche.get("description") or "") + " " + (donnees_fiche.get("author") or ""))
+    soi = cle((donnees_fiche.get("description") or "") + " " + " | ".join((donnees_fiche.get("signaux") or {}).get("noms") or []) + " " + (donnees_fiche.get("author") or ""))
     propre = cle(donnees_fiche.get("title") or "")
     auteur = cle(donnees_fiche.get("author") or "")
     # Prenom seul dans l'auteur ou la description (« le podcast de Patrick » :
     # Patrick Beja sur AppLoad, 07/12/2026) : sans doute l'animateur. Mieux
     # vaut oublier un invite qu'en inventer un.
-    mots_soi = set(re.findall(r"[a-zà-ÿ]+", ((donnees_fiche.get("description") or "") + " "
+    mots_soi = set(re.findall(r"[a-zà-ÿ]+", ((donnees_fiche.get("description") or "") + " " + " ".join((donnees_fiche.get("signaux") or {}).get("noms") or []) + " "
                                              + (donnees_fiche.get("author") or "")).lower()))
     ici = {}
     for e in _episodes(donnees_fiche):

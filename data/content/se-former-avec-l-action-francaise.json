@@ -7,7 +7,6 @@
     "culture",
     "societe"
   ],
-  "description": "Podcast by Action française",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/85/ea/97/85ea9707-a4b2-1c9b-21e2-fd17de87a00d/mza_2771351999938489718.jpg/600x600bb.jpg",
   "language": "Culture et société",
   "platforms": {
@@ -119,5 +118,17 @@
         "Francis Venciton"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      null,
+      2.0,
+      1.3
+    ],
+    "noms": [
+      "Action"
+    ]
+  }
 }

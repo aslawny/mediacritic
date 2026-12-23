@@ -7,7 +7,6 @@
     "tech",
     "numerique"
   ],
-  "description": "Restez informé des dernières actualités et des insights AWS pour les développeurs, où que vous soyez, quand vous le souhaitez.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/64/ec/29/64ec291b-ac04-0aa7-a549-59ee3fe1fdb7/mza_4672828775226881854.png/600x600bb.jpg",
   "language": "Technologies",
   "platforms": {
@@ -65,28 +64,6 @@
   ],
   "derniere_activite": "2026-08-28",
   "frequence_jours": 7,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-01",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Série d'été : le mic-mac — Mach, XNU, Darwin",
@@ -488,5 +465,17 @@
         "Agent Core Memory"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      8.1,
+      1.0
+    ],
+    "noms": [
+      "AWS"
+    ]
+  }
 }

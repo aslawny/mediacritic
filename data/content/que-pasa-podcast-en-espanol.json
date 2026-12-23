@@ -7,7 +7,6 @@
     "langues",
     "education"
   ],
-  "description": "¡Qué pasa! Somos Jon (Madrid ) y Joan (Barcelona) ¡Bienvenido al podcast favorito de los estudiantes de español! ¿Aprender? ¡SÍ! ¿Divertirte? MUCHO. Síguenos en www.patreon.com/quepasa para no perderte ningún episodio. ¡Relájate y escúchanos!",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/6f/1c/15/6f1c1519-edb9-700f-96a4-c47b799c7bc7/mza_7749382774121772138.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -272,27 +271,17 @@
       ]
     }
   ],
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-17",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+  "langue": "es",
+  "signaux": {
+    "lu": 1,
+    "lang": [
+      "es",
+      5.1,
+      2.2
+    ],
+    "noms": [
+      "Somos Jon",
+      "Joan"
     ]
-  },
-  "langue": "es"
+  }
 }

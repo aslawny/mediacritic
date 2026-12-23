@@ -7,7 +7,6 @@
     "cinema",
     "series"
   ],
-  "description": "100% Star Wars, c'est votre talk-show sur l'univers Star Wars (films, séries et jeux vidéo) ! Au programme ? De l'actu, des théories, reviews, et bien +",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts122/v4/f8/5e/36/f85e360f-223f-c203-c699-25901ab84cbf/mza_14125161390489482737.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -60,26 +59,16 @@
   ],
   "derniere_activite": "2023-04-20",
   "frequence_jours": 7,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-14",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      8.9,
+      0.9
+    ],
+    "noms": [
+      "Star Wars"
     ]
   }
 }

@@ -7,7 +7,6 @@
     "religion",
     "spiritualite"
   ],
-  "description": "Un simple Podcast 100% féminin et porté par des étudiantes en Quran, pour t'aider à te sentir moins seule dans ton cheminement.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/bc/5f/5b/bc5f5b16-4ee6-bc2f-b825-023c8b8ce7fd/mza_14172823025722856353.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -51,28 +50,6 @@
   ],
   "derniere_activite": "2026-09-13",
   "frequence_jours": 51,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-19",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Mémoriser le Qur'an lorsqu'on est convertie et maman de 3 enfants - Ep.2",
@@ -82,5 +59,18 @@
         "Oum Malik"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      null,
+      3.3,
+      2.3
+    ],
+    "noms": [
+      "Podcast",
+      "Quran"
+    ]
+  }
 }

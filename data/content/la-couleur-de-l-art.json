@@ -7,7 +7,6 @@
     "arts",
     "culture"
   ],
-  "description": "Et pour vous, quelle est la couleur de l'art ?",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a8/4d/cc/a84dcc30-843f-4231-b734-897642ddffab/mza_7388619831883320520.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -106,28 +105,6 @@
   ],
   "derniere_activite": "2025-06-05",
   "frequence_jours": 75,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-04",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Episode Hors Série avec LK Imany. Utopies, dystopies et uchronies décoloniales.",
@@ -266,5 +243,14 @@
         "Laura Nsafou"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      5.3,
+      0.9
+    ]
+  }
 }

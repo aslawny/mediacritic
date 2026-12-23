@@ -6,7 +6,6 @@
   "categories": [
     "musique"
   ],
-  "description": "90 minutes de programmation gaies et décontractées pour retrouver toutes les musiques que l’on aime, en découvrir de nouvelles, se divertir, s’amuser, apprendre, rêver aussi... Vous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/e5/16/32/e5163263-ae95-f56d-d304-34e6db49b76d/mza_15037564686807747713.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -25,28 +24,6 @@
   ],
   "addedAt": "2026-05-16",
   "updatedAt": "2026-12-16",
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-15",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "episodes_recents": [
     {
       "titre": "Concerto en fa de George Gershwin par Arthur Fiedler et le Boston Pops (1961)",
@@ -478,5 +455,18 @@
     }
   ],
   "derniere_activite": "2026-12-09",
-  "frequence_jours": 0
+  "frequence_jours": 0,
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      10.8,
+      1.8
+    ],
+    "noms": [
+      "Radio",
+      "France"
+    ]
+  }
 }

@@ -8,7 +8,6 @@
     "sciences",
     "sport"
   ],
-  "description": "Wheelie – Der Podcast zur MotoGP vom Motorsportmagazin PITWALK",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts124/v4/12/f7/2d/12f72d03-ff32-53ad-b064-293bed8e6ef0/mza_405973673507258597.jpg/600x600bb.jpg",
   "language": "Nature",
   "platforms": {
@@ -339,5 +338,19 @@
         "Social Media-Kanäle"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "lang": [
+      null,
+      3.0,
+      1.0
+    ],
+    "noms": [
+      "Podcast",
+      "MotoGP",
+      "Motorsportmagazin",
+      "PITWALK"
+    ]
+  }
 }

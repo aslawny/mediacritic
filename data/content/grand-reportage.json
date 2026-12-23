@@ -6,7 +6,6 @@
   "categories": [
     "actualite"
   ],
-  "description": "Micro en main, partir et prendre le temps du reportage, pour revenir sur l'un des grands sujets d'actualité du moment. Avec une série audio en 5 volets au fil de la semaine, le matin, avant l'intégrale le vendredi à 17h. Présenté par Aurélie Kieffer et réalisé par Annie Brault.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts122/v4/cf/fa/61/cffa6106-f515-00a4-8567-9fb0c856ad8a/mza_3641746637001459004.jpg/600x600bb.jpg",
   "language": "Actualités",
   "platforms": {
@@ -25,28 +24,6 @@
   ],
   "addedAt": "2026-05-23",
   "updatedAt": "2026-12-16",
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-17",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "episodes_recents": [
     {
       "titre": "Dedans, dehors, la traque des journalistes ouest-africains 5/5 : Pourchassés jusque dans l'exil : la traque sa",
@@ -409,5 +386,18 @@
     }
   ],
   "derniere_activite": "2026-12-11",
-  "frequence_jours": 1
+  "frequence_jours": 1,
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      11.6,
+      2.0
+    ],
+    "noms": [
+      "Aurélie Kieffer",
+      "Annie Brault"
+    ]
+  }
 }

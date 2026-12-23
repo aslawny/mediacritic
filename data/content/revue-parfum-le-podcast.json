@@ -7,7 +7,6 @@
     "mode",
     "lifestyle"
   ],
-  "description": "Le podcast de Revue Parfum. Gwendal vous raconte la haute parfumerie de niche et de luxe : les maisons, les parfumeurs, les matières, les histoires que les flacons ne racontent pas. Un épisode, une histoire.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/77/97/ec/7797ece3-25a3-64fa-c3e1-5ca8134d7c27/mza_12529565344046956960.jpg/170x170bb.png",
   "language": "",
   "platforms": {
@@ -80,26 +79,6 @@
     }
   ],
   "derniere_activite": "2026-12-11",
-  "avis_publics": {
-    "source": "apple",
-    "boutique": "fr",
-    "tri": "mosthelpful",
-    "releve": "2026-12-09",
-    "extraits": [
-      {
-        "note": 5,
-        "auteur": "Visha.jess",
-        "titre": "Instructif et documenté",
-        "texte": "Quel plaisir d’écouter l’histoire du parfum de manière simple, intelligible et documentée. Merci Gwendal."
-      },
-      {
-        "note": 5,
-        "auteur": "Admiratrice de parfum",
-        "titre": "Merci Revue Parfum",
-        "texte": "On apprend et on voyage dans le temps ! C’est très agréable de t’écouter 🫶🏻"
-      }
-    ]
-  },
   "frequence_jours": 15,
   "passages": [
     {
@@ -148,5 +127,17 @@
         "Edmond Roudnitska"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      7.1,
+      3.9
+    ],
+    "noms": [
+      "Revue Parfum"
+    ]
+  }
 }

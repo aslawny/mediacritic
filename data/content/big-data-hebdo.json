@@ -9,7 +9,6 @@
     "business",
     "management"
   ],
-  "description": "Toute l'actualité du Bigdata et surtout de sa communauté francophone dans un podcast.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/f3/ca/fb/f3cafb1b-7029-4569-4726-3b53ea3fb641/mza_1507657791759120472.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -91,26 +90,6 @@
   ],
   "derniere_activite": "2026-10-15",
   "frequence_jours": 25,
-  "avis_publics": {
-    "source": "apple",
-    "boutique": "fr",
-    "tri": "mosthelpful",
-    "releve": "2026-11-06",
-    "extraits": [
-      {
-        "note": 5,
-        "auteur": "xmoulin",
-        "titre": "Courage les gars",
-        "texte": "C'est top ce que vous faites. Pas de souci de passer à un format mensuel, tous les 2 mois s'il faut. Mais c'est tellement bien d'entendre parler des gens qui savent de quoi ils parlent sur ce sujet. Merci en tt cas !"
-      },
-      {
-        "note": 5,
-        "auteur": "VSwid",
-        "titre": "Au top",
-        "texte": "Merci pour ce moment d’information éclairée et toujours avec humour et franc parler. J’adore!"
-      }
-    ]
-  },
   "passages": [
     {
       "t": "Episode 232 - DuckDB avec Michel Caradec",
@@ -444,5 +423,18 @@
         "Large Language Model Abstractions"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      null,
+      2.5,
+      1.0
+    ],
+    "annonce_fr": 1,
+    "noms": [
+      "Bigdata"
+    ]
+  }
 }

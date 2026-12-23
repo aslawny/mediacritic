@@ -7,7 +7,6 @@
     "cinema",
     "series"
   ],
-  "description": "Podcast sur la série Buffy contre les vampires. Présenté par Alex & Sam !",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ad/80/5e/ad805e80-885d-66fe-c0da-a5f99f5674e0/mza_17675362586728675569.jpg/170x170bb.png",
   "language": "",
   "platforms": {
@@ -115,5 +114,19 @@
         "She Was Bad"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      null,
+      2.8,
+      1.0
+    ],
+    "noms": [
+      "Buffy",
+      "Alex",
+      "Sam"
+    ]
+  }
 }

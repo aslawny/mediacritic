@@ -8,7 +8,6 @@
     "temoignage",
     "culture"
   ],
-  "description": "Nico Reagit vous file la banane en vous racontant dans un pêle-mêle incompréhensible des tranches de ses vies.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/9d/b0/5d/9db05df6-0a71-859d-abe8-889a961e825b/mza_5686665431428990370.png/600x600bb.jpg",
   "language": "Journaux personnels",
   "platforms": {
@@ -27,26 +26,16 @@
   ],
   "addedAt": "2026-05-20",
   "updatedAt": "2026-10-28",
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-02",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      5.0,
+      0.9
+    ],
+    "noms": [
+      "Nico Reagit"
     ]
   }
 }

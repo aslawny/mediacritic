@@ -7,7 +7,6 @@
     "culture",
     "societe"
   ],
-  "description": "Le podcast de l'association des Jeunes IHEDN",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts124/v4/1c/bb/b6/1cbbb6b3-8f6c-2800-c7fd-dc65b30fd53f/mza_1826603611685494657.jpg/600x600bb.jpg",
   "language": "Culture et société",
   "platforms": {
@@ -86,20 +85,6 @@
   ],
   "derniere_activite": "2026-12-07",
   "frequence_jours": 14,
-  "avis_publics": {
-    "source": "apple",
-    "boutique": "fr",
-    "tri": "mosthelpful",
-    "releve": "2026-12-01",
-    "extraits": [
-      {
-        "note": 5,
-        "auteur": "Hyffaid",
-        "titre": "Enfin !!!",
-        "texte": "Enfin un podcast qui parle de nos réalités de terrain !!!! J’ai découvert trop tardivement, 1000 pardons. Je vais m’écouter ça en continu ce week-end (Mme et les enfants sont en vacances pendant que je suis de service)"
-      }
-    ]
-  },
   "passages": [
     {
       "t": "Agrégat d'information : quand des données publiques révèlent des secrets stratégiques",
@@ -538,5 +523,18 @@
         "Khan Younès"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      null,
+      2.5,
+      1.0
+    ],
+    "noms": [
+      "Jeunes",
+      "IHEDN"
+    ]
+  }
 }

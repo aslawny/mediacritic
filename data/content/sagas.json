@@ -9,7 +9,6 @@
     "series",
     "histoire"
   ],
-  "description": "SAGAS, c’est le podcast qui démonte les grandes franchises du cinéma populaire : Star Wars, Alien, Indiana Jones… Un regard pop et sans filtre sur les blockbusters cultes (ou ratés) qui ont marqué notre imaginaire. Un podcast pop, mordant, et sans filtre pour les amoureux du 7e art. Hébergé par Audiomeans. Visitez audiomeans.fr/politique-de-confidentialite pour plus d'informations.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/2c/ae/c2/2caec2da-c5dc-f2fc-4945-663dabbb202a/mza_4064499637035672096.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -104,5 +103,20 @@
         "Jar Jar Binks"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      16.1,
+      2.2
+    ],
+    "noms": [
+      "Star Wars",
+      "Indiana Jones",
+      "Alien",
+      "Audiomeans"
+    ]
+  }
 }

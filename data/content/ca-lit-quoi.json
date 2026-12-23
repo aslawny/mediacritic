@@ -9,7 +9,6 @@
     "arts",
     "fiction"
   ],
-  "description": "Ça lit quoi ? pour un petit moment littéraire. Des interviews, des explications & des infos concernant l'édition, des avis de romans lus ou encore des catégories d'épisodes tels que : « Du livre à l'écran », « Qui est... » et du développement personnel. « Ça lit quoi » était initialement une communauté de lectrices créée en début d'année 2024 par Kiara (@unequestiondemots). Hébergé par Ausha. Visitez ausha.co/fr/politique-de-confidentialite pour plus d'informations.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/b2/bc/fb/b2bcfb28-23fc-67bb-d129-d88d5a7fd811/mza_1574521357135333420.jpeg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -88,28 +87,6 @@
   ],
   "derniere_activite": "2026-12-21",
   "frequence_jours": 20,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-11",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "#75 J'ai lu : Marseille essuie tes larmes d'Amine Kessaci",
@@ -465,5 +442,19 @@
         "Delinda Dane"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      18.0,
+      3.9
+    ],
+    "noms": [
+      "Qui",
+      "Kiara",
+      "Ausha"
+    ]
+  }
 }

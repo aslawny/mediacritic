@@ -9,7 +9,6 @@
     "loisirs",
     "actualite"
   ],
-  "description": "Chaque jour de la semaine le journal de JVCOM vous tient au courant de l’essentiel de l’actu du jeu vidéo en direct sur Twitch. Nos journalistes et chroniqueurs vous proposent leurs décryptages à chaud sur tous les sujets du moment, avec toute l’expertise et le sérieux de la rédaction. Le Journal de JVCOM vous est présenté par&nbsp; @SalomeLagresle , host et animatrice de jeuxvideo.com, et @Alvin_Stick , responsable des news et des soluces de jeuxvideo.com. Retrouvez nous sur jeuxvideo.com et tw",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/94/a7/cc/94a7cce6-6809-5894-2ba0-dfa040c696de/mza_7812198967755815798.png/600x600bb.jpg",
   "language": "Jeux vidéo",
   "platforms": {
@@ -63,28 +62,6 @@
   ],
   "derniere_activite": "2021-04-06",
   "frequence_jours": 0,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-28",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "JV le journal le 26/03/21",
@@ -199,5 +176,19 @@
         "Next Level Games"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      22.2,
+      4.5
+    ],
+    "noms": [
+      "JVCOM",
+      "Twitch",
+      "Journal"
+    ]
+  }
 }

@@ -7,7 +7,6 @@
     "cinema",
     "series"
   ],
-  "description": "The unofficial podcast of Hollywood. Movie reviews, recommendations, trivia, games, and chaos, hosted by Chris Collins, Josh Rodriguez, and Alex Wilshin. © 2026 There Are Too Many Movies LLC. All Rights Reserved.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/40/cd/f4/40cdf47d-25a3-c5c6-e4f7-532352e09cef/mza_5729515053428988421.jpg/170x170bb.png",
   "language": "",
   "platforms": {
@@ -639,5 +638,23 @@
       ]
     }
   ],
-  "langue": "en"
+  "langue": "en",
+  "signaux": {
+    "lu": 1,
+    "lang": [
+      "en",
+      8.0,
+      1.0
+    ],
+    "noms": [
+      "Chris Collins",
+      "Josh Rodriguez",
+      "Alex Wilshin",
+      "There Are Too Many",
+      "All Rights Reserved",
+      "Hollywood",
+      "Movies",
+      "LLC"
+    ]
+  }
 }

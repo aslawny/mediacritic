@@ -659,6 +659,42 @@ try:
 except (OSError, ValueError):
     pass
 
+# Textes de tiers (24/12/2026), bloquant : podcasts sans presentation d'editeur,
+# aucun avis d'auditeur, dans les donnees comme sur les fiches ; pas de personnes
+# citees sur les fiches liees a la sexualite (droits.py).
+sys.path.insert(0, str(ROOT / "scripts"))
+import droits as _dr  # noqa: E402
+_tx, _pg, _ps = [], [], []
+_FAITS = re.compile(r"(?: (?:Rythme de publication :|Le catalogue compte|À écouter :|Dernière parution relevée en|"
+                    r"[\d\s]+ épisodes)[^.]{0,90}\.)*")
+for _dos in ("content", "content_intl"):
+    for _p in (ROOT / "data" / _dos).glob("*.json"):
+        _d = json.loads(_p.read_text(encoding="utf-8-sig"))
+        _pod = _d.get("type") != "youtube"
+        if "avis_publics" in _d or (_pod and "description" in _d):
+            _tx.append(_p.stem)
+        _f = ROOT / "fiches" / f"{_p.stem}.html"
+        if not _f.exists():
+            continue
+        _h = _f.read_text(encoding="utf-8")
+        if "Ce qu'en pense le public" in _h:
+            _tx.append(_p.stem)
+        if "Ailleurs dans l'annuaire" in _h and _dr.sexualite(_d):
+            _ps.append(_p.stem)
+        if _pod and not _dr.maison(_d):
+            _m = re.search(r'<p class="mc-fiche-texte">(.*?)</p>', _h, re.S)
+            _vu = " ".join(_html.unescape(_m.group(1)).split()) if _m else ""
+            # Un compteur mis a jour apres la generation ne bloque pas le robot.
+            _tete = " ".join(_dr._phrases(_d)[0].split())
+            if not (_vu.startswith(_tete) and _FAITS.fullmatch(_vu[len(_tete):])):
+                _pg.append(_p.stem)
+for _nom, _l in (("texte d'editeur ou avis enregistre", _tx), ("presentation differente de nos faits", _pg),
+                 ("personnes citees sur une fiche liee a la sexualite", _ps)):
+    if _l:
+        err(f"textes de tiers : {_nom}, {len(_l)} cas, ex. {sorted(set(_l))[:4]}")
+if not (_tx or _pg or _ps):
+    print("  ✓ textes de tiers : aucune presentation d'editeur de podcast, aucun avis d'auditeur")
+
 if errors:
     print(f"\n{len(errors)} erreur(s).")
     sys.exit(1)

@@ -7,7 +7,6 @@
     "tech",
     "numerique"
   ],
-  "description": "Interviews, débats et actualités sur le Bitcoin en France et à l'international.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ed/40/89/ed408919-c7eb-aef7-b205-649adbab8e32/mza_5102478754717711188.jpg/170x170bb.png",
   "language": "",
   "platforms": {
@@ -365,5 +364,18 @@
         "Gilles Cadignan"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      null,
+      3.2,
+      1.3
+    ],
+    "noms": [
+      "Bitcoin",
+      "France"
+    ]
+  }
 }

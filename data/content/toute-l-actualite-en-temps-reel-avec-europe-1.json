@@ -9,7 +9,6 @@
     "actualite",
     "histoire"
   ],
-  "description": "Les intégrales des émissions d'info d'Europe 1. Hébergé par Audiomeans. Visitez audiomeans.fr/politique-de-confidentialite pour plus d'informations.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/b9/ad/8e/b9ad8ed9-ee24-7215-6aea-df354e20e043/mza_13605698704645881789.jpg/600x600bb.jpg",
   "language": "Politique",
   "platforms": {
@@ -62,28 +61,6 @@
   ],
   "derniere_activite": "2026-12-21",
   "frequence_jours": 0,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-08",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Réforme de l’enseignement supérieur : «Il faut revoir tout le système», selon Georges Fenech",
@@ -160,5 +137,17 @@
         "Alexis de La Fléchère"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      8.5,
+      0.9
+    ],
+    "noms": [
+      "Audiomeans"
+    ]
+  }
 }

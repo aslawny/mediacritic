@@ -7,7 +7,6 @@
     "cinema",
     "critique"
   ],
-  "description": "Bienvenue sur le podcast chill d'un couple qui discute à chaud d'un film asiatique : japonais, coréen et hongkongais. Ici pas de spoil, juste des reviews à chaud, histoire de vous donner envie de découvrir ou redécouvrir des classiques ou des pépites méconnues du cinéma asiatique.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c5/71/ac/c571ac51-4f25-4ee3-471c-7340532bab43/mza_18389324014406790603.jpeg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -212,5 +211,14 @@
         "Kiyoshi Kurosawa"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      12.0,
+      1.7
+    ]
+  }
 }

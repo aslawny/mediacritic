@@ -9,7 +9,6 @@
     "societe",
     "arts"
   ],
-  "description": "20 Minutes se met à l’heure des vacances, et vous propose ses séries audio, avec de l'histoire, de la musique et des étoiles... Par Anne-Laetitia Béraud audio@20minutes.fr",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts122/v4/fc/36/dc/fc36dc15-ae0c-c620-13b7-2a2a5256470e/mza_5716827187275834032.jpeg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -99,28 +98,6 @@
   ],
   "derniere_activite": "2023-10-06",
   "frequence_jours": 2,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-08",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "« Se prouver qu’on est capable » : l’Erasmus en situation de handicap",
@@ -604,5 +581,18 @@
         "Étienne Roda-Gil"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      10.7,
+      1.4
+    ],
+    "noms": [
+      "Anne-Laetitia Béraud",
+      "Minutes"
+    ]
+  }
 }

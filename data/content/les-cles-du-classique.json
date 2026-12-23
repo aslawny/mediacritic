@@ -8,7 +8,6 @@
     "critique",
     "histoire"
   ],
-  "description": "La série Les Clés du classique vous fait découvrir les grandes œuvres du répertoire musical. Par Charlotte Landru-Chandès. Réalisation : Taïssia Froidure.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/83/e5/df/83e5df04-dd78-3c49-e983-bdb75f176a1b/mza_17394021125836189782.jpeg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -75,28 +74,6 @@
   ],
   "derniere_activite": "2026-11-23",
   "frequence_jours": 28,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-02",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Le Concerto pour piano n° 2 de Brahms | Les Clés du classique #64",
@@ -406,5 +383,20 @@
         "Opéra de Paris"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      4.1,
+      1.8
+    ],
+    "noms": [
+      "Charlotte Landru-Chandès",
+      "Taïssia Froidure",
+      "Les",
+      "Clés"
+    ]
+  }
 }

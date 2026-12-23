@@ -8,7 +8,6 @@
     "culture",
     "arts"
   ],
-  "description": "Écoutez des livres audios gratuits francophones. Redécouvrez les livres classiques français au format audio. Bonne écoute !",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/f8/3d/05/f83d0599-a098-9f76-da6b-0de76bd426d9/mza_10540459168401058297.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -42,32 +41,6 @@
     }
   ],
   "derniere_activite": "2020-12-06",
-  "avis_publics": {
-    "source": "apple",
-    "boutique": "fr",
-    "tri": "mosthelpful",
-    "releve": "2026-11-17",
-    "extraits": [
-      {
-        "note": 3,
-        "auteur": "Kumitegirl",
-        "titre": "Pas d’idée pour le titre ÓvÒ",
-        "texte": "Cc moi mon avis c’est que j’y comprend rien mais je donnerai un autre avis quand j’aurais compris TwT"
-      },
-      {
-        "note": 1,
-        "auteur": "Halloween#",
-        "titre": "Livres gratuits",
-        "texte": "Je trouve que les livres audio gratuits ne sont pas adaptés aux enfants et il y a derrière une musique alors que on en veut pas et il y a pas beaucoup de choix !!"
-      },
-      {
-        "note": 3,
-        "auteur": "f'ukuf'ku",
-        "titre": "Δβσβδβρο δντ",
-        "texte": "Σηρβ το δε εν ΔΟΕ εκδ ε διεκδικεί της ρ δ τήρησης. Φόρος δ Ρόδος. Δοεγρωτω τ Ρόδο ΔΟΕ. Σκάνδαλο τ."
-      }
-    ]
-  },
   "passages": [
     {
       "t": "Émile Zola, J'accuse - Livre audio gratuit",
@@ -79,5 +52,15 @@
         "Bach Cello Suite No"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      null,
+      2.5,
+      0.5
+    ],
+    "annonce_fr": 1
+  }
 }

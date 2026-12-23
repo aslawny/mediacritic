@@ -8,7 +8,6 @@
     "economie",
     "business"
   ],
-  "description": "Un podcast transparent pour guider chacun·e dans ses choix financiers et d’investissement. Épargne, ETF, actions, immobilier, stratégies patrimoniales, investissements alternatifs : ici, on parle d’argent sans tabou. Chaque épisode décrypte des concepts financiers, partage des retours d’expérience et donne des clés concrètes pour investir avec lucidité, méthode et autonomie. L’objectif : comprendre la finance pour prendre des décisions éclairées. Hébergé par Ausha. Visitez ausha.co/fr/politique-de-confidentialite pour plus d'informations.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/63/20/04/63200452-205c-ae58-1aa5-32207320f986/mza_13310634453076881141.jpeg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -81,28 +80,6 @@
   ],
   "derniere_activite": "2026-12-15",
   "frequence_jours": 7,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-08",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "IMPÔTS : 5 CROYANCES QUI TE COÛTENT DES MILLIERS D'EUROS (SCI À L'IS, PER, MICRO-FONCIER)",
@@ -370,5 +347,18 @@
         "Audemars Piguet"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      20.3,
+      2.3
+    ],
+    "noms": [
+      "ETF",
+      "Ausha"
+    ]
+  }
 }

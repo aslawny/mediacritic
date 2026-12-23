@@ -8,7 +8,6 @@
     "culture",
     "arts"
   ],
-  "description": "Chaque mois une vingtaine de poèmes classiques ou contemporains sont lus par des comédiens choisis et présentés par un passeur qui partage ainsi son goût pour la poésie.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/6a/d5/ce/6ad5ce58-04d6-ec1b-faba-319f165ac649/mza_3182608148303295293.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -27,28 +26,6 @@
   ],
   "addedAt": "2026-05-16",
   "updatedAt": "2026-12-16",
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-01",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "episodes_recents": [
     {
       "titre": "L'Instant poésie de Pomme 20/20 : \"Le Château fort\" de Victor Hugo, l'ambivalence des forteresses",
@@ -261,5 +238,14 @@
     }
   ],
   "derniere_activite": "2026-12-18",
-  "frequence_jours": 1
+  "frequence_jours": 1,
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      9.7,
+      1.0
+    ]
+  }
 }

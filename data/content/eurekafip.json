@@ -7,7 +7,6 @@
     "carriere",
     "business"
   ],
-  "description": "Chaque voix raconte une histoire. Dans EurêkaFiP, les agents des Finances publiques partagent leurs parcours, leurs défis et leurs réussites. Un voyage sonore au cœur d’un service public qui se transforme et qui donne du sens à l’action de chacun.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/63/da/27/63da2756-445f-c1ce-bf42-7a7b3083a8de/mza_6341373908460745263.png/170x170bb.png",
   "language": "",
   "platforms": {
@@ -59,5 +58,18 @@
     }
   ],
   "derniere_activite": "2026-11-03",
-  "frequence_jours": 21
+  "frequence_jours": 21,
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      11.4,
+      1.2
+    ],
+    "noms": [
+      "EurêkaFiP",
+      "Finances"
+    ]
+  }
 }

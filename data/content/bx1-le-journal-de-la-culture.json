@@ -6,7 +6,6 @@
   "categories": [
     "actualite"
   ],
-  "description": "Le journal de la Culture, présenté par Juliette Nesson et Safouane Abdessalem dans Le Brunch, vous donne les dernières informations quotidiennes sur le monde culturel, à Bruxelles et ailleurs.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/7f/9c/79/7f9c790d-472d-5bec-1da2-5241e2052067/mza_7297083718775219326.jpg/600x600bb.jpg",
   "language": "Actualités",
   "platforms": {
@@ -48,5 +47,21 @@
     }
   ],
   "derniere_activite": "2024-01-10",
-  "frequence_jours": 1
+  "frequence_jours": 1,
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      6.2,
+      2.5
+    ],
+    "noms": [
+      "Juliette Nesson",
+      "Safouane Abdessalem",
+      "Culture",
+      "Brunch",
+      "Bruxelles"
+    ]
+  }
 }

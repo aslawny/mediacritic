@@ -6,7 +6,6 @@
   "categories": [
     "musique"
   ],
-  "description": "La version audio des livres de Sciences Islamiques de Cheikh Ahmadou Bamba",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/7b/42/f5/7b42f5f9-1ffe-fe72-6a24-be6ec16bcfa2/mza_2275107214813371458.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -74,28 +73,6 @@
   ],
   "derniere_activite": "2016-10-23",
   "frequence_jours": 0,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-01",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Tasawudu Sighaar 1/12",
@@ -440,5 +417,18 @@
         "Nahju Qadaa Il Haj"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      null,
+      1.0,
+      0.7
+    ],
+    "noms": [
+      "Sciences Islamiques de Cheikh Ahmadou",
+      "Bamba"
+    ]
+  }
 }

@@ -7,7 +7,6 @@
     "natation",
     "sport"
   ],
-  "description": "&lt;p&gt;Trimes et La Chaine du Triathlon se sont associés pour vous offrir votre podcast ! Un podcast en Français 100% Triathlon.&lt;/p&gt;",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a7/3d/b9/a73db9d5-6fc9-4b98-69af-a32451e78db4/mza_8113951018806775047.jpg/600x600bb.jpg",
   "language": "Natation",
   "platforms": {
@@ -98,28 +97,6 @@
   ],
   "derniere_activite": "2025-11-21",
   "frequence_jours": 8,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-25",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "S3 - Ep14 - Félix Forissier",
@@ -596,5 +573,20 @@
         "Cercle Performance"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      5.0,
+      2.3
+    ],
+    "annonce_fr": 1,
+    "noms": [
+      "Chaine",
+      "Triathlon",
+      "Français"
+    ]
+  }
 }

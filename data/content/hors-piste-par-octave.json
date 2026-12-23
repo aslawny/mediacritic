@@ -7,7 +7,6 @@
     "musique",
     "critique"
   ],
-  "description": "Je suis Octave, créateur de podcasts produits au coeur du Limousin, roulés sous les aisselles et garantis bio, consacrés aux musiques populaires de tous genres et de toutes époques : Rock, Metal, Pop, Électro, Chanson française... En rayon, je vous propose des biographies (Joe Jackson, William Sheller, Black Sabbath, Depeche Mode, Alain Souchon, Yello, BRMC, Maxime le Forestier et plein d’autres à venir…) ainsi que des chroniques de parutions récentes et quelques thématiques rafraîchissantes.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/7e/74/33/7e74332f-9b0a-f40f-bad6-bfe1403912c3/mza_934093791782872673.jpeg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -431,5 +430,30 @@
     }
   ],
   "derniere_activite": "2026-11-24",
-  "frequence_jours": 0
+  "frequence_jours": 0,
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      11.3,
+      1.7
+    ],
+    "noms": [
+      "Joe Jackson",
+      "William Sheller",
+      "Black Sabbath",
+      "Depeche Mode",
+      "Alain Souchon",
+      "Maxime le Forestier",
+      "Octave",
+      "Limousin",
+      "Metal",
+      "Pop",
+      "Électro",
+      "Chanson",
+      "Yello",
+      "BRMC"
+    ]
+  }
 }

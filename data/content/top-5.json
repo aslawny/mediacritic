@@ -9,7 +9,6 @@
     "culture",
     "societe"
   ],
-  "description": "Toutes les 2 semaines, je reçois un.e nouvel.le invité.e pour parler de son Top 5 d'un sujet choisi par ses soins.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/11/9f/96/119f9643-72af-b9ed-f1fc-e897210cb1e9/mza_9528335945719264393.png/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -87,5 +86,17 @@
         "Sorties Du Four"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      4.6,
+      2.0
+    ],
+    "noms": [
+      "Top"
+    ]
+  }
 }

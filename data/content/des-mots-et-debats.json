@@ -8,7 +8,6 @@
     "culture",
     "arts"
   ],
-  "description": "Emission de critique littéraire. Tous les mois nous analysons deux livres et une BD, choisis au hasard parmi l'ensemble de vos propositions. Envoyez-nous vos listes à podcastdmed@gmail.com",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/7e/43/df/7e43df35-799d-83a0-7fd3-b57a522d6cd0/mza_6895469597234088334.jpg/600x600bb.jpg",
   "language": "Livres",
   "platforms": {
@@ -84,28 +83,6 @@
   ],
   "derniere_activite": "2026-11-26",
   "frequence_jours": 38,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-22",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Episode 98 : Des ostracisés et d'une génération",
@@ -568,5 +545,14 @@
         "Mona Chollet Continuez"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      10.2,
+      0.9
+    ]
+  }
 }

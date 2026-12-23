@@ -8,7 +8,6 @@
     "culture geek",
     "loisirs"
   ],
-  "description": "A biweekly podcast where we discuss anime and animation!",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/70/51/fe/7051fef0-2d51-1528-ead4-e4ccea5a1577/mza_16364946092120287646.jpg/600x600bb.jpg",
   "language": "Animation et manga",
   "platforms": {
@@ -603,5 +602,13 @@
       ]
     }
   ],
-  "langue": "en"
+  "langue": "en",
+  "signaux": {
+    "lu": 1,
+    "lang": [
+      null,
+      2.3,
+      1.5
+    ]
+  }
 }

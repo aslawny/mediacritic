@@ -7,7 +7,6 @@
     "musique",
     "interview"
   ],
-  "description": "Chaque samedi à 14h30, \"Le Grand Studio RTL\", c'est l’émission radio de musique live la plus écoutée de France. Passage obligé des plus grandes stars de la musique d'aujourd'hui et de demain. Au programme : musique live et interviews. Avec cette année encore la promesse de moments d’exception, rares et privilégiés. Hébergé par Audiomeans. Visitez audiomeans.fr/politique-de-confidentialite pour plus d'informations.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/01/30/b7/0130b7dd-484d-3e0d-2399-fa90c5f15df3/mza_16951877262549298674.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -84,28 +83,6 @@
   ],
   "derniere_activite": "2026-12-16",
   "frequence_jours": 6,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-04",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Marc Lavoine en live dans \"Le Grand Studio RTL\"",
@@ -439,5 +416,20 @@
         "Ecoutez Le Grand Studio"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      17.0,
+      1.9
+    ],
+    "noms": [
+      "Grand Studio",
+      "RTL",
+      "France",
+      "Audiomeans"
+    ]
+  }
 }

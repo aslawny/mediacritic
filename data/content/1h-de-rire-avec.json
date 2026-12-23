@@ -6,7 +6,6 @@
   "categories": [
     "humour"
   ],
-  "description": "Chaque semaine, passez une heure avec un invité qui fait l’actualité du rire, sur scène, sur les écrans ou en ligne.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/63/77/8e/63778e24-70d5-389c-8d01-fea6fe27a998/mza_16805815730737621928.jpg/170x170bb.png",
   "language": "fr-fr",
   "platforms": {
@@ -24,28 +23,6 @@
   ],
   "addedAt": "2026-11-05",
   "updatedAt": "2026-12-16",
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-05",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "episodes_recents": [
     {
       "titre": "Partie 1 sur 6 : 1 heure de rire avec JeanFi Janssens, Antonia De Rendinger, Claire Méchin, William Pilet, Eri",
@@ -526,5 +503,14 @@
         "Grégory Boutboul"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      10.7,
+      1.1
+    ]
+  }
 }

@@ -87,9 +87,10 @@ def score(d):
     if d.get("mediacritic") or d.get("slug") in PAS_COMPLOTISTE:
         return 0, []
     desc = d.get("description") or ""
-    if DEMONTE.search(desc) or GRANDS_MEDIAS.search(f"{d.get('author') or ''} {d.get('title') or ''}"):
+    sig = d.get("signaux") or {}
+    if sig.get("demonte") or DEMONTE.search(desc) or GRANDS_MEDIAS.search(f"{d.get('author') or ''} {d.get('title') or ''}"):
         return 0, []
-    s, preuves, vus = _points(desc), [], set()
+    s, preuves, vus = _points(desc) + int(sig.get("points") or 0), [], set()
     for e in d.get("episodes_recents") or []:
         t = (e.get("titre") or "").strip()
         if not t or t.lower() in vus:

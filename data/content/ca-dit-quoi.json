@@ -7,7 +7,6 @@
     "sante",
     "bien-etre"
   ],
-  "description": "Le meilleur podcast français selon 95% de tes amis ! (les chiffres ne sont pas vérifiés) Vincent Issartel reçoit sportifs, artistes, entrepreneurs avec pour seuls objectifs l'inspiration et la motivation. Hébergé par Ausha. Visitez ausha.co/fr/politique-de-confidentialite pour plus d'informations.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/57/9f/02/579f0232-ec33-a1d5-27d4-e693bfd34098/mza_10139142948411638535.jpeg/600x600bb.jpg",
   "language": "Forme et santé",
   "platforms": {
@@ -84,32 +83,6 @@
   ],
   "derniere_activite": "2026-12-07",
   "frequence_jours": 9,
-  "avis_publics": {
-    "source": "apple",
-    "boutique": "fr",
-    "tri": "mostrecent",
-    "releve": "2026-11-08",
-    "extraits": [
-      {
-        "note": 5,
-        "auteur": "Beun14",
-        "titre": "Un podcast de qualité",
-        "texte": "Je te félicite pour la qualité du contenu du podcast et également pour la qualité de tes invités."
-      },
-      {
-        "note": 5,
-        "auteur": "Flowrianh",
-        "titre": "un des meilleurs",
-        "texte": "Monsieur Vincent Issartel ça régal podcast quali invité top propre net précis merci 🙏"
-      },
-      {
-        "note": 5,
-        "auteur": "Le Squad de la Performance 🚀",
-        "titre": "Épisode avec Guillaume Peltier",
-        "texte": "2h sans langue de bois et très explicite sur son métier ! Très cool 🥊"
-      }
-    ]
-  },
   "passages": [
     {
       "t": "ÇA DIT QUOI ? #40 - THOMAS BENAYOUN",
@@ -458,5 +431,19 @@
         "Fitness Boutique"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      9.3,
+      1.6
+    ],
+    "annonce_fr": 1,
+    "noms": [
+      "Vincent Issartel",
+      "Ausha"
+    ]
+  }
 }

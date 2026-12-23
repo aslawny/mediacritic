@@ -8,7 +8,6 @@
     "sciences",
     "vulgarisation"
   ],
-  "description": "Chaque Dimanche dans RTL Soir, Jean-Marc Jancovici, Virginie Garin et Allain Bougrain-Dubourg abordent les grands défis environnementaux de notre époque. Ensemble, ils discutent des enjeux cruciaux pour préserver notre planète et protéger ses habitants. Hébergé par Audiomeans. Visitez audiomeans.fr/politique-de-confidentialite pour plus d'informations.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/eb/ca/04/ebca046e-fde8-968d-6f1b-81058e6db3b0/mza_9144613113894029553.png/600x600bb.jpg",
   "language": "Nature",
   "platforms": {
@@ -86,28 +85,6 @@
   ],
   "derniere_activite": "2026-07-06",
   "frequence_jours": 7,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-09",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Les plus jeunes enfants sont-ils capables de ressentir des émotions face à la nature ? Rencontre avec Fanny Hu",
@@ -437,5 +414,23 @@
         "Virginie Garin"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      11.5,
+      1.1
+    ],
+    "noms": [
+      "Chaque Dimanche",
+      "Jean-Marc Jancovici",
+      "Virginie Garin",
+      "Allain Bougrain-Dubourg",
+      "RTL",
+      "Soir",
+      "Audiomeans"
+    ]
+  }
 }

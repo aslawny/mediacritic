@@ -7,7 +7,6 @@
     "cinema",
     "series"
   ],
-  "description": "Belmondo ou Bébel ? Le nom et le surnom de Jean-Paul Belmondo sont devenus comme des prises de position : il y aurait le Belmondo de Godard, Truffaut ou Melville et le Bebel de Lautner, Verneuil et Audiard. Cet été Laurent Delmas vous raconte les deux.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/ab/22/39/ab2239c0-a757-45a7-f0d9-9f307182788d/mza_2804258527552824753.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -26,26 +25,24 @@
   ],
   "addedAt": "2026-07-03",
   "updatedAt": "2026-12-16",
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-12",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      10.0,
+      2.8
+    ],
+    "noms": [
+      "Jean-Paul Belmondo",
+      "Belmondo de Godard",
+      "Bebel de Lautner",
+      "Laurent Delmas",
+      "Bébel",
+      "Truffaut",
+      "Melville",
+      "Verneuil",
+      "Audiard"
     ]
   }
 }

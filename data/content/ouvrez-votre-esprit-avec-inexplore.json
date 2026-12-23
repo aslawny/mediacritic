@@ -7,7 +7,6 @@
     "spiritualite",
     "religion"
   ],
-  "description": "Découvrez les extraits gratuits des podcasts d'Inexploré digital, entre dossiers audio et séries thématiques.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/f5/ea/7f/f5ea7fe1-9d85-aa2b-dcb8-081a7171d8f0/mza_8278575904398896701.png/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -77,28 +76,6 @@
   ],
   "derniere_activite": "2026-12-16",
   "frequence_jours": 4,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-25",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Sortir de l'ombre quand on travaille avec l'invisible, avec Camille Soustra",
@@ -477,5 +454,14 @@
         "Nassrine Reza"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      4.8,
+      0.5
+    ]
+  }
 }

@@ -25,6 +25,7 @@ from urllib.parse import quote
 sys.path.insert(0, str(Path(__file__).parent))
 import exclusions  # noqa: E402
 import langue_reelle  # noqa: E402
+import droits  # noqa: E402
 import generate_fiches as gf  # noqa: E402
 
 ROOT = Path(__file__).parent.parent
@@ -58,6 +59,7 @@ def rendre(groupe, slugs_modifies):
 def main():
     if INTL.exists():
         exclusions.purger(INTL)
+        droits.normaliser_dossier(INTL)
         langue_reelle.passer(INTL, tuple(LANGUES))
     fichiers = sorted(INTL.glob("*.json")) if INTL.exists() else []
     donnees = []
@@ -102,7 +104,7 @@ def main():
         catalogue.append({
             "slug": d["slug"], "title": d.get("title"), "author": d.get("author", ""),
             "type": d.get("type"), "categories": d.get("categories", []), "image": d.get("image"),
-            "description": (d.get("description") or "")[:80], "hasMediacritic": False,
+            "description": droits.extrait(d)[:80], "hasMediacritic": False,
             "rating": ap.get("rating"), "ratingCount": ap.get("ratingCount"),
             "subscribers": ((d.get("platforms") or {}).get("youtube") or {}).get("subscribers"),
             "addedAt": d.get("addedAt") or "", "langue": d["langue"], "pays": d.get("pays", ""),

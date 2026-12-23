@@ -7,7 +7,6 @@
     "cinema",
     "coulisses"
   ],
-  "description": "Retrouvez les meilleurs entretiens menés par SensCritique au fil des semaines et des sorties !",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/80/bc/b6/80bcb658-a59f-6fb3-09c9-406c48f342ed/mza_16706087689402388216.jpeg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -160,5 +159,17 @@
         "Anthony Hopkins"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      4.8,
+      0.5
+    ],
+    "noms": [
+      "SensCritique"
+    ]
+  }
 }

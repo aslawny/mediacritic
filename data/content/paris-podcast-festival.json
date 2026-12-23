@@ -7,7 +7,6 @@
     "culture",
     "societe"
   ],
-  "description": "Rencontres, découvertes, écoutes en avant-premières, enregistrements publics, ateliers, développement de projets, masterclass et compétition officielle. Hébergé par Ausha. Visitez ausha.co/fr/politique-de-confidentialite pour plus d'informations.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/51/88/f2/5188f2cc-206f-5eae-d33f-e4604fd15242/mza_2553257957863696349.jpeg/600x600bb.jpg",
   "language": "Culture et société",
   "platforms": {
@@ -81,28 +80,6 @@
   ],
   "derniere_activite": "2024-11-25",
   "frequence_jours": 0,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-10",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Cérémonie de remise des prix avec Alexia Sena",
@@ -576,5 +553,17 @@
         "Michaëla Cancela-Kieffer"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      null,
+      3.3,
+      1.3
+    ],
+    "noms": [
+      "Ausha"
+    ]
+  }
 }

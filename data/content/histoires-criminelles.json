@@ -8,7 +8,6 @@
     "societe",
     "actualite"
   ],
-  "description": "Présentateur : Philippe Gaudin Témoignages inédits et interventions de spécialistes, avec l’éclairage de Guillaume Farde et Alain Bauer qui apportent méthode et expertise. Hébergé par Audiomeans. Visitez audiomeans.fr/politique-de-confidentialite pour plus d'informations.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/e9/89/ea/e989eab4-b22a-971c-7e31-25a1a1683252/mza_12330237551406453265.jpg/600x600bb.jpg",
   "language": "Criminologie",
   "platforms": {
@@ -77,28 +76,6 @@
   ],
   "derniere_activite": "2026-12-20",
   "frequence_jours": 7,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-12",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Histoires criminelles du dimanche 20 décembre 2026 : Crans-Montana, un an après le drame.",
@@ -428,5 +405,20 @@
         "Cédric Jubillar"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      7.0,
+      1.0
+    ],
+    "noms": [
+      "Philippe Gaudin Témoignages",
+      "Guillaume Farde",
+      "Alain Bauer",
+      "Audiomeans"
+    ]
+  }
 }

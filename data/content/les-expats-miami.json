@@ -8,7 +8,6 @@
     "culture",
     "societe"
   ],
-  "description": "Podcast en Français qui parle principalement des expatriés a Miami mais pas que… Ici on ne se prend pas la tête on parle de tout et de rien. Un bon moment de détente entre potes et invités surprises.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/be/f8/4f/bef84fca-baa2-daa3-5581-ee359c0b16be/mza_17495554424077341183.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -83,28 +82,6 @@
   ],
   "derniere_activite": "2023-08-01",
   "frequence_jours": 26,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-25",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Cory Finot | De Buena Vista à Café Crème il consacre sa réussite à l'aide à l'enfance et ouvre: Nomi Kids Foun",
@@ -158,5 +135,19 @@
         "Site Internet"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      7.6,
+      2.0
+    ],
+    "annonce_fr": 1,
+    "noms": [
+      "Français",
+      "Miami"
+    ]
+  }
 }

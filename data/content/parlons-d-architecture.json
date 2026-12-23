@@ -8,7 +8,6 @@
     "arts",
     "culture"
   ],
-  "description": "Des discussions sans filtres avec les acteurs du monde de l'architecture et de la construction",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/9e/f6/56/9ef65656-287d-d824-8b42-a991be2ac732/mza_67635819672774373.png/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -73,28 +72,6 @@
   ],
   "derniere_activite": "2026-03-08",
   "frequence_jours": 49,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-24",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Le Génie égyptien oublié de l'architecture : Hassan Fathy",
@@ -179,5 +156,14 @@
         "Peter Zumthor"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      6.0,
+      1.1
+    ]
+  }
 }

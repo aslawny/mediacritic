@@ -8,7 +8,6 @@
     "culture",
     "societe"
   ],
-  "description": "\"Raconte-moi l'Amérique\" est un podcast captivant qui vous plonge au cœur de l'histoire, de la diversité culturelle, et des anecdotes fascinantes qui façonnent le paysage américain. Chaque épisode vous emmène dans un voyage à travers le temps et l'espace, explorant les différentes facettes de l'Amérique, des premières civilisations autochtones aux moments clés de l'histoire, en passant par les figures emblématiques qui ont laissé leur empreinte indélébile.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/73/08/cb/7308cb82-96fc-39aa-3bf9-b339b0d2afd7/mza_7668661768342181479.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -81,28 +80,6 @@
   ],
   "derniere_activite": "2024-06-05",
   "frequence_jours": 41,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-24",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "S01E05 - L'attaque de Pearl Harbor",
@@ -140,5 +117,14 @@
         "Yankees de New York"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      22.7,
+      2.7
+    ]
+  }
 }

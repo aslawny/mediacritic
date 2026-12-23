@@ -7,7 +7,6 @@
     "cinema",
     "series"
   ],
-  "description": "AnakinWeb TV : en live... était la première émission télévisée consacrée à l'univers STARWARS. De 2008 à 2009, Jérémie et Sébastien vous ont donné rendez-vous tous les mois pour des émissions de basse qualité en direct. En 2009, AnakinWeb a relancé cette émission avec un nouveau concept : 20 minutes de talk show enregistré en Haute Définition... AnakinWeb est maintenant devenu Planète Star Wars !",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/e0/5e/c3/e05ec35f-e5c6-e934-facc-5a76eb3ecc2b/mza_8995740852169931485.jpg/170x170bb.png",
   "language": "fr-fr",
   "platforms": {
@@ -111,5 +110,22 @@
         "Haute Définition"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      9.8,
+      2.4
+    ],
+    "noms": [
+      "Haute Définition",
+      "Planète Star Wars",
+      "STARWARS",
+      "Jérémie",
+      "Sébastien",
+      "AnakinWeb"
+    ]
+  }
 }

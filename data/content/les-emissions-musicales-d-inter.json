@@ -6,7 +6,6 @@
   "categories": [
     "musique"
   ],
-  "description": "La musique d'Inter Vous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/85/1a/d1/851ad1c3-40c3-3215-6d56-6d93648000ae/mza_1834250575922983782.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -25,30 +24,18 @@
   ],
   "addedAt": "2026-05-16",
   "updatedAt": "2026-12-16",
-  "avis_publics": {
-    "source": "apple",
-    "boutique": "fr",
-    "tri": "mosthelpful",
-    "releve": "2026-11-26",
-    "extraits": [
-      {
-        "note": 5,
-        "auteur": "Thomas.Lilin",
-        "titre": "Dates de mise en ligne",
-        "texte": "Je suppose que France Inter n’est pour rien dans cette affaire. Le souci vient sans doute de Apple : Ce que j’aimerais bien c’est que les podcasts soient annoncés avant leur diffusion.…"
-      },
-      {
-        "note": 3,
-        "auteur": "ericdiets",
-        "titre": "Les concerts d’inter",
-        "texte": "Le lien ne fonctionne plus... impossible d’écouter le concert de The Cure à Rock en Seine 😔"
-      },
-      {
-        "note": 3,
-        "auteur": "Chabrol24",
-        "titre": "Où sont les concerts d’Inter",
-        "texte": "L’appli Concerts d’Inter n’est plus active. Donc pas d’accès possible au concert de Cure et autres concerts de l’été. Quelle en est la raison svp ? Merci."
-      }
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      9.5,
+      1.2
+    ],
+    "noms": [
+      "Inter Vous",
+      "Radio",
+      "France"
     ]
   }
 }

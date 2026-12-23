@@ -7,7 +7,6 @@
     "culture",
     "societe"
   ],
-  "description": "Podcast hebdomadaire animé et produit par Mounir alias Maire de Laval",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts114/v4/1c/ae/2b/1cae2bac-d6fe-5de3-81db-e079c9e0f5de/mza_16057145733790379565.jpg/600x600bb.jpg",
   "language": "Culture et société",
   "platforms": {
@@ -387,5 +386,17 @@
         "Naïla Rabel"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "lang": [
+      null,
+      1.0,
+      0.3
+    ],
+    "noms": [
+      "Maire de Laval",
+      "Mounir"
+    ]
+  }
 }

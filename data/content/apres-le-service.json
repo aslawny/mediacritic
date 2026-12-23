@@ -7,7 +7,6 @@
     "gastronomie",
     "cuisine"
   ],
-  "description": "Après le Service, le podcast de Jean-François Têtedoie. Des conversations autour de la cuisine, de la restauration et surtout de celles et ceux qui la font vivre. Chefs, producteurs, artisans, restaurateurs et personnalités partagent leurs parcours, leurs rencontres, leurs expériences et leur vision du métier. Des échanges simples et spontanés, pour parler de gastronomie autrement.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/62/be/86/62be86e9-34e1-2aea-f7d6-4b4c72cc6a65/mza_11939294821546817042.jpeg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -70,5 +69,18 @@
       ]
     }
   ],
-  "frequence_jours": 35
+  "frequence_jours": 35,
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      8.4,
+      2.2
+    ],
+    "noms": [
+      "Après le Service",
+      "Jean-François Têtedoie"
+    ]
+  }
 }

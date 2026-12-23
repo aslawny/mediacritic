@@ -7,7 +7,6 @@
     "culture",
     "societe"
   ],
-  "description": "Découvrez l&apos;explicateur, le podcast proposé par Rafael B. Coutinho, élève au lycée français Charles Lepierre de Lisbonne.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/38/ec/42/38ec4267-5682-32db-add0-0ec85cdac62b/mza_12791706874073931096.jpg/600x600bb.jpg",
   "language": "Culture et société",
   "platforms": {
@@ -98,5 +97,19 @@
         "Charles Lepierre"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      null,
+      3.5,
+      1.0
+    ],
+    "annonce_fr": 1,
+    "noms": [
+      "Charles Lepierre de Lisbonne",
+      "Rafael"
+    ]
+  }
 }

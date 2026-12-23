@@ -7,7 +7,6 @@
     "cinema",
     "series"
   ],
-  "description": "Podcast du fameux site de critiques ciné : Cinématraque ! On avait mal aux doigts à force d'écrire, alors on passe aussi à l'oral ! Le podcast Cinématraque c'est tous les mois, des actus, une critique, un débat et des recommandations. Et toujours l'esprit Cinématraque, bien sûr.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/1c/cb/c5/1ccbc544-fb6a-f9da-98e4-fffff2439395/mza_763100073096875359.jpg/600x600bb.jpg",
   "language": "Télévision et cinéma",
   "platforms": {
@@ -274,5 +273,20 @@
         "Ruben Ostlund"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      14.0,
+      3.7
+    ],
+    "focus": [
+      "cinema-series"
+    ],
+    "noms": [
+      "Cinématraque"
+    ]
+  }
 }

@@ -6,7 +6,6 @@
   "categories": [
     "musique"
   ],
-  "description": "Chaque jour, Émilie et Rodolphe vous invitent à la découverte d'un disque de musique classique qui a particulièrement retenu leur attention. Parmi les albums qui font l'actualité, le disque du jour est celui qui va vous étonner ! Vous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/ae/b0/78/aeb078c5-d08f-9766-4171-3d5c9226391d/mza_2488713089614007742.jpg/170x170bb.png",
   "language": "",
   "platforms": {
@@ -24,28 +23,6 @@
   ],
   "addedAt": "2026-08-17",
   "updatedAt": "2026-12-16",
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-07",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "episodes_recents": [
     {
       "titre": "Mozart : the Complete Wind Concertos - Gli Angeli Genève, Stephan Macleod",
@@ -471,5 +448,20 @@
     }
   ],
   "derniere_activite": "2026-12-09",
-  "frequence_jours": 0
+  "frequence_jours": 0,
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      19.2,
+      1.7
+    ],
+    "noms": [
+      "Émilie",
+      "Rodolphe",
+      "Radio",
+      "France"
+    ]
+  }
 }

@@ -8,7 +8,6 @@
     "sport",
     "football americain"
   ],
-  "description": "<h2><strong>Route du Rhum : la mythique course au large</strong></h2><p>Créé en 1978, la Route du Rhum est une course incontournable. Les plus grands skippers ont accroché leurs noms au palmarès : Mike Birch, Marc Pajot, Philippe Poupon, Florence Arthaud, Laurent Bourgnon. Tous les quatre ans, c'est le même engouement, la même folie. Pourtant les conditions sont extrêmes : un seul marin à bord, pas d'équipage pour aider à manœuvrer, réparer ou dormir. Et 6500 km à parcourir entre Saint-Malo et Pointe-à-Pitre en Guadeloupe.</p><p>Entre histoire, météo imprévisible et obsession du détail, Gaël Robic et Charles Caudrelier, le dernier vainqueur dans la catégorie Ultim, nous racontent les nuits sans sommeil, la complexité de piloter seul un géant des mers de 32 m de long et 23 m de large.</p>",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/23/4b/36/234b36e0-909e-2a19-2668-be5b9869bec3/mza_16417621983730367136.jpg/600x600bb.jpg",
   "language": "fr",
   "platforms": {
@@ -96,28 +95,6 @@
   ],
   "derniere_activite": "2026-12-15",
   "frequence_jours": 7,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-14",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Coupe de France : la magie du Petit Poucet face aux géants des clubs pro",
@@ -620,5 +597,28 @@
         "Dimitri Yachvili"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      27.3,
+      4.9
+    ],
+    "noms": [
+      "Route du Rhum",
+      "Mike Birch",
+      "Marc Pajot",
+      "Philippe Poupon",
+      "Florence Arthaud",
+      "Laurent Bourgnon",
+      "Gaël Robic",
+      "Charles Caudrelier",
+      "Saint-Malo",
+      "Pointe-à-Pitre",
+      "Guadeloupe",
+      "Ultim"
+    ]
+  }
 }

@@ -6,7 +6,6 @@
   "categories": [
     "actualite"
   ],
-  "description": "Backseat : l'émission politique de Jean Massiet, tous les jeudis soirs à 18H30 sur twitch.tv/jeanmassiet",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/39/92/41/3992412b-ef90-fc30-b009-b39e16292aaf/mza_3651962133866713844.jpg/600x600bb.jpg",
   "language": "Actualités",
   "platforms": {
@@ -87,32 +86,6 @@
   ],
   "derniere_activite": "2026-12-20",
   "frequence_jours": 2,
-  "avis_publics": {
-    "source": "apple",
-    "boutique": "fr",
-    "tri": "mosthelpful",
-    "releve": "2026-11-17",
-    "extraits": [
-      {
-        "note": 5,
-        "auteur": "Sowilo fr",
-        "titre": "Le renouveau du talk show politique",
-        "texte": "Bonne émission venue de Twitch, avec des invités de qualité. Ca renouvelle le genre. Ok, c’est clairement orienté à gauche, mais vu la droitisation de tous les équivalents TV, il serait bien démago de le leur reprocher, d’autant plus qu’ils essaient de diversifier les invités mai…"
-      },
-      {
-        "note": 1,
-        "auteur": "Chacal rayé",
-        "titre": "Le melon du type",
-        "texte": "Toujours à se faire l’avocat du diable et se croire plus malin que tout le monde"
-      },
-      {
-        "note": 4,
-        "auteur": "rss_nico",
-        "titre": "Le CNEWS de la gauche",
-        "texte": "Je suis partagé quant à ce podcast. Je l'écoute chaque semaine et j'aime beaucoup le contenu sur la forme. Toutefois, je trouve que l'appartenance de certains chroniqueurs à une gauche Melanchoniste et parfois trop marquée.…"
-      }
-    ]
-  },
   "passages": [
     {
       "t": "Edwy Plenel : soyons clair sur l'antisémitisme",
@@ -559,5 +532,18 @@
         "Léa Moukanas"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      null,
+      3.5,
+      0.7
+    ],
+    "twitch": "jeanmassiet",
+    "noms": [
+      "Jean Massiet"
+    ]
+  }
 }

@@ -65,12 +65,20 @@ def detecter(texte, mini=4):
 
 
 # Une emission qui annonce du francais se garde en l'etat, meme bilingue.
-_FRANCAIS = re.compile(r"\b(?:en|du|le) fran[cç]ais\b|francophone|fran[cç]ais[- ]|\bfrench[- /&]+(?:english|anglais)", re.I)
+FRANCAIS = re.compile(r"\b(?:en|du|le) fran[cç]ais\b|francophone|fran[cç]ais[- ]|\bfrench[- /&]+(?:english|anglais)", re.I)
+
+
+def _presentation(d):
+    """Mesure sur le texte s'il est la, sinon celle gardee par droits.signaux."""
+    garde = (d.get("signaux") or {}).get("lang")
+    if garde and not d.get("description"):
+        return tuple(garde)
+    return detecter(f"{d.get('title') or ''}. {d.get('description') or ''}")
 
 
 def langue_fiche(d):
     """(langue ou None, langue de la presentation, langue des titres)."""
-    pres = detecter(f"{d.get('title') or ''}. {d.get('description') or ''}")
+    pres = _presentation(d)
     titres = detecter(" . ".join(str(e.get("titre") or e.get("title") or "") for e in
                                  (d.get("videos") or d.get("episodes_recents") or [])), 3)
     a, b = pres[0], titres[0]
@@ -82,7 +90,7 @@ def langue_fiche(d):
     # faut que ses titres de videos le confirment.
     if d.get("type") == "youtube" and not (a and b):
         return None, a, b
-    if _FRANCAIS.search(f"{d.get('title') or ''} {d.get('description') or ''}"):
+    if (d.get("signaux") or {}).get("annonce_fr") or FRANCAIS.search(f"{d.get('title') or ''} {d.get('description') or ''}"):
         return None, a, b
     return a or b, a, b
 
@@ -110,7 +118,7 @@ def corriger_intl(d, langues):
     presentation seule est sans ambiguite et les titres muets."""
     if d.get("langue_verifiee"):
         return False
-    a, p1, p2 = detecter(f"{d.get('title') or ''}. {d.get('description') or ''}")
+    a, p1, p2 = _presentation(d)
     _, _, b = langue_fiche(d)
     if a and a in langues and a != d.get("langue") and (b == a or (not b and p1 >= 2.5 * p2)):
         d["langue"] = a

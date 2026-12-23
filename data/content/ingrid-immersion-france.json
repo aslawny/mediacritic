@@ -7,7 +7,6 @@
     "langues",
     "education"
   ],
-  "description": "Podcast en français facile sur l'actualité et la société française. Découvrez aussi nos séjours linguistiques, dans notre Nid Douillet à Toulouse ! Podcast in easy French on current events and French society. Also discover our language stays, in our \"Nid Douillet\" in Toulouse!",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/2a/e5/8c/2ae58c17-e5d3-a3da-6723-8ff261b8b0a4/mza_9128919985042398388.jpeg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -120,5 +119,20 @@
         "Français Langue Étrangère"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      5.0,
+      3.3
+    ],
+    "annonce_fr": 1,
+    "noms": [
+      "Nid Douillet",
+      "Toulouse",
+      "French"
+    ]
+  }
 }

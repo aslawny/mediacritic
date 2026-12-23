@@ -6,7 +6,6 @@
   "categories": [
     "actualite"
   ],
-  "description": "An overview of the stories making the French and international newspaper headlines. From Monday to Friday live at 7:20am and 9:20am Paris time.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/27/d6/41/27d6418d-3dd8-08dd-bc7d-f6dacc28154f/mza_14356400056715393038.jpg/600x600bb.jpg",
   "language": "Actualités",
   "platforms": {
@@ -359,5 +358,20 @@
       ]
     }
   ],
-  "langue": "en"
+  "langue": "en",
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "en",
+      7.6,
+      2.0
+    ],
+    "noms": [
+      "From Monday",
+      "French",
+      "Friday",
+      "Paris"
+    ]
+  }
 }

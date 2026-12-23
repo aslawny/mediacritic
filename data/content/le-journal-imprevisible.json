@@ -6,7 +6,6 @@
   "categories": [
     "actualite"
   ],
-  "description": "Durant toute le semaine, Marc Bourreau décrypte l'actualité. Pour ne rater aucun épisode du Journal Imprévisible, n'hésitez pas à vous abonner. Générique de l'émission : The Beatles, Come Together Hébergé par Audiomeans. Visitez audiomeans.fr/politique-de-confidentialite pour plus d'informations.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/7b/87/67/7b8767e1-906c-5144-9f6a-8027fab159ca/mza_17530453682591986024.jpg/600x600bb.jpg",
   "language": "Actualités",
   "platforms": {
@@ -73,28 +72,6 @@
   ],
   "derniere_activite": "2026-12-21",
   "frequence_jours": 1,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-09",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Toulouse devient la 3ème ville de France : la Ville Rose, entre croissance, rugby et chanson",
@@ -441,5 +418,22 @@
         "Anne Goscinny"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      10.2,
+      2.0
+    ],
+    "noms": [
+      "Marc Bourreau",
+      "Come Together Hébergé",
+      "Journal",
+      "Imprévisible",
+      "Beatles",
+      "Audiomeans"
+    ]
+  }
 }

@@ -8,7 +8,6 @@
     "education",
     "famille"
   ],
-  "description": "Les enfants ont des choses à dire. Ecoutons-les ! Vous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/66/ba/9d/66ba9df2-a563-d4ac-847d-b5e087183af9/mza_14517144711808167185.jpg/600x600bb.jpg",
   "language": "",
   "platforms": {
@@ -27,5 +26,18 @@
     "famille"
   ],
   "addedAt": "2026-11-08",
-  "updatedAt": "2026-11-08"
+  "updatedAt": "2026-11-08",
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      10.0,
+      1.7
+    ],
+    "noms": [
+      "Radio",
+      "France"
+    ]
+  }
 }

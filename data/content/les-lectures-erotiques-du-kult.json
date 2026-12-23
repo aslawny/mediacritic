@@ -9,7 +9,6 @@
     "arts",
     "sante"
   ],
-  "description": "Juste un livre, lu à voix nue.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/67/33/dc/6733dc35-0a89-d906-3959-8b4c2b8530a7/mza_4132752115312825557.jpeg/600x600bb.jpg",
   "language": "fr",
   "platforms": {
@@ -177,5 +176,16 @@
         "Bijoux Indiscrets de Diderot"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      null,
+      0.8,
+      0.7
+    ],
+    "sexe": 1,
+    "section": "fictions"
+  }
 }

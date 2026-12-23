@@ -7,7 +7,6 @@
     "cinema",
     "series"
   ],
-  "description": "Chaque semaine, Nova fait le tri pour vous dans les sorties en salles, et sélectionne les deux films de la semaine.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c2/e7/32/c2e73260-627d-69ad-6d94-8357223c3249/mza_16925718875090848735.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -298,5 +297,17 @@
         "Marie Rémond"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      6.8,
+      1.6
+    ],
+    "noms": [
+      "Nova"
+    ]
+  }
 }

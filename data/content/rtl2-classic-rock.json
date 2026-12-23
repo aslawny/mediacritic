@@ -7,7 +7,6 @@
     "musique",
     "histoire"
   ],
-  "description": "Une heure de programmation RTL2 Classic Rock. Hébergé par Audiomeans. Visitez audiomeans.fr/politique-de-confidentialite pour plus d'informations.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/bc/0c/46/bc0c4687-fc03-7cde-757f-7ca4551ed7b3/mza_3383239263048960754.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -661,5 +660,19 @@
         "Fast Lane"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      4.0,
+      0.4
+    ],
+    "noms": [
+      "Classic Rock",
+      "RTL2",
+      "Audiomeans"
+    ]
+  }
 }

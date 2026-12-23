@@ -8,7 +8,6 @@
     "critique",
     "series"
   ],
-  "description": "Le podcast cinéma des films qui se sont plantés.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/37/96/85/3796854c-59f2-0ad9-6e33-2ccfa3604b5b/mza_6881862840169788907.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -236,5 +235,14 @@
         "Présentation de Rest In Pellicule"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      null,
+      3.5,
+      1.3
+    ]
+  }
 }

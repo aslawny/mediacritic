@@ -7,7 +7,6 @@
     "cinema",
     "series"
   ],
-  "description": "L'émission cinéma qui réveille notre nostalgie pour redécouvrir les œuvres qui ont marqué nos écrans.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/9d/54/d8/9d54d8a0-1ac4-258c-7f6e-72e934dd9d04/mza_13132635958555066287.jpg/170x170bb.png",
   "language": "",
   "platforms": {
@@ -50,5 +49,14 @@
         "Tony Stark"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      5.8,
+      0.5
+    ]
+  }
 }

@@ -6,7 +6,6 @@
   "categories": [
     "actualite"
   ],
-  "description": "L'émission sur la présidentielle avec l'esprit web.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts4/v4/b2/f7/14/b2f71415-6c42-39e4-6ce0-60606e498ec3/mza_8707250758419112845.jpg/600x600bb.jpg",
   "language": "Actualités",
   "platforms": {
@@ -96,24 +95,6 @@
   ],
   "derniere_activite": "2012-02-17",
   "frequence_jours": 20,
-  "avis_publics": {
-    "source": "apple",
-    "releve": "2026-09-06",
-    "extraits": [
-      {
-        "note": 5,
-        "auteur": "T-Brutus",
-        "titre": "J'aime",
-        "texte": "Publication très irrégulière mais d'assez bonne facture. Rare pour les podcasteurs amateurs."
-      },
-      {
-        "note": 4,
-        "auteur": "Azameba",
-        "titre": "Un ton nouveau!",
-        "texte": "Voilà un ton rafraichissant pour un tour d'horizon de l'actualité qui décoiffe. Vivement le prochain!"
-      }
-    ]
-  },
   "passages": [
     {
       "t": "#9: P. Jorion : Quel avenir pour l’économie ?",
@@ -214,5 +195,14 @@
         "Invités Lemeb"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      5.0,
+      0.2
+    ]
+  }
 }

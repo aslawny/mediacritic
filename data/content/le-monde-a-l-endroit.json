@@ -6,7 +6,6 @@
   "categories": [
     "actualite"
   ],
-  "description": "Vous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/2c/33/af/2c33af98-4350-76f8-df41-30fe1a8039a6/mza_13867074743070504301.jpg/600x600bb.jpg",
   "language": "Actualités",
   "platforms": {
@@ -23,5 +22,18 @@
     "géopolitique",
     "international"
   ],
-  "updatedAt": "2026-12-16"
+  "updatedAt": "2026-12-16",
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      8.5,
+      1.3
+    ],
+    "noms": [
+      "Radio",
+      "France"
+    ]
+  }
 }

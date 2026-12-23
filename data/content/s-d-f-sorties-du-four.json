@@ -8,7 +8,6 @@
     "critique",
     "interview"
   ],
-  "description": "Le rap français est beaucoup trop productif, personne ne sait plus où donner de l'oreille. On a donc décidé de se sacrifier pour écouter toutes les sorties, chaque vendredi, et vous partager nos analyses. Que faut-il écouter ? Que peut-on zapper ? Sur quelle pépite miser ? Avec Mekolo, Yérim, Golgo et Genono (et parfois des invités)",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ab/56/f4/ab56f422-97ab-7806-1f18-e536c9d89ccd/mza_13474796742332410799.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -86,28 +85,6 @@
   ],
   "derniere_activite": "2026-12-21",
   "frequence_jours": 6,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-09",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "SDF : AK, Josman, Alpha Wann, Kai du M, Laylow",
@@ -527,5 +504,21 @@
         "Boite Noire"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      15.5,
+      1.6
+    ],
+    "annonce_fr": 1,
+    "noms": [
+      "Mekolo",
+      "Yérim",
+      "Golgo",
+      "Genono"
+    ]
+  }
 }

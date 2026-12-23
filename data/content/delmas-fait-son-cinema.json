@@ -7,7 +7,6 @@
     "cinema",
     "series"
   ],
-  "description": "La prescription cinéma de Laurent Delmas",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/20/be/cb/20becb0f-d16c-0488-bbb5-b7f4367d7950/mza_5768693969588167355.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -26,28 +25,6 @@
   ],
   "addedAt": "2026-05-25",
   "updatedAt": "2026-12-22",
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-08",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "episodes_recents": [
     {
       "titre": "L'exposition \"Ecrans sous contraintes le cinéma pendant l’occupation\" à la Fondation Pathé",
@@ -147,5 +124,17 @@
     }
   ],
   "derniere_activite": "2026-12-05",
-  "frequence_jours": 7
+  "frequence_jours": 7,
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      null,
+      1.3,
+      0.8
+    ],
+    "noms": [
+      "Laurent Delmas"
+    ]
+  }
 }

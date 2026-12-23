@@ -8,7 +8,6 @@
     "bien-etre",
     "education"
   ],
-  "description": "Un podcast sérieux pour les adultes qui ne se prennent pas au sérieux.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/8b/43/dc/8b43dc9e-51a5-4e0d-81a1-594cb24e8913/mza_561463068523389263.jpg/600x600bb.jpg",
   "language": "Développement personnel",
   "platforms": {
@@ -284,5 +283,14 @@
         "Création de Contenu"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      4.5,
+      1.3
+    ]
+  }
 }

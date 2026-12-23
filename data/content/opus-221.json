@@ -7,7 +7,6 @@
     "musique",
     "histoire"
   ],
-  "description": "Bienvenue dans OPUS 221, le podcast de l’Orchestre de chambre de Paris, enregistré dans ses coulisses au 221 avenue Jean Jaurès. Pas besoin d’être au premier rang pour être aux premières loges ! Plongez vous dans nos programmes de salles audio. https://www.orchestredechambredeparis.com/",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/35/c5/3b/35c53b71-af0a-f6e6-270e-25e79be61966/mza_13696812317892163118.jpeg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -141,5 +140,19 @@
         "Philipp von Steinaecker"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      14.8,
+      1.1
+    ],
+    "noms": [
+      "Jean Jaurès",
+      "OPUS",
+      "Paris"
+    ]
+  }
 }

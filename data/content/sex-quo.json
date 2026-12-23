@@ -9,7 +9,6 @@
     "culture",
     "sante"
   ],
-  "description": "Sex-Æquo : Le podcast de Wyylde où les fantasmes n’ont pas de limites. Chaque mois, Lucile Bellan invite 2 Wylders à dévoiler leurs désirs, explorer la sexualité libre et casser les tabous. Vous êtes prêt.s à écouter des histoires sans filtres ?",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/bd/4d/77/bd4d7704-2569-6276-a6f8-14180a0d7c38/mza_12602287019699973308.jpeg/600x600bb.jpg",
   "language": "fr",
   "platforms": {
@@ -84,28 +83,6 @@
   ],
   "derniere_activite": "2026-07-17",
   "frequence_jours": 35,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-19",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Munch libertin : comment trouver sa tribu kinky ?",
@@ -179,5 +156,16 @@
         "Wyylder Mathieu"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      9.2,
+      2.0
+    ],
+    "sexe": 1,
+    "section": "sexualite"
+  }
 }

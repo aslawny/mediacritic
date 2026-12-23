@@ -6,7 +6,6 @@
   "categories": [
     "actualite"
   ],
-  "description": "Le journal des solutions - Partout en France, la parole est à celles et ceux qui se retroussent les manches : des initiatives locales, citoyennes, collectives, solidaires, durables, etc. Et pour leur itinéraire, les « Carnets de Campagne » suivent à la trace le « Jeu des mille euros » ! Vous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/d3/ea/b5/d3eab5e1-1173-7410-d5c0-7f1bd5663221/mza_11838614033380083964.jpg/600x600bb.jpg",
   "language": "Actualités",
   "platforms": {
@@ -23,28 +22,6 @@
     "gaming"
   ],
   "updatedAt": "2026-12-16",
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-14",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "episodes_recents": [
     {
       "titre": "Société coopérative du Val Fleuri : des producteurs de gruyère résistent à la crise du bio",
@@ -239,5 +216,20 @@
     }
   ],
   "derniere_activite": "2026-12-09",
-  "frequence_jours": 1
+  "frequence_jours": 1,
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      16.7,
+      2.6
+    ],
+    "noms": [
+      "Carnets de Campagne",
+      "France",
+      "Jeu",
+      "Radio"
+    ]
+  }
 }

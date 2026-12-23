@@ -7,7 +7,6 @@
     "cinema",
     "series"
   ],
-  "description": "Podcast mensuel de discussions autour du cinéma, animé par Paul, Eliaz et Noc Tous les derniers jours du mois à 10h !",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/5c/01/3e/5c013eac-2a04-29ba-2126-a54e58afdde9/mza_1655397935150572513.png/170x170bb.png",
   "language": "",
   "platforms": {
@@ -47,5 +46,19 @@
     }
   ],
   "derniere_activite": "2026-11-04",
-  "frequence_jours": 31
+  "frequence_jours": 31,
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      null,
+      2.2,
+      1.3
+    ],
+    "noms": [
+      "Noc Tous",
+      "Paul",
+      "Eliaz"
+    ]
+  }
 }

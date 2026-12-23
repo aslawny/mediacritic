@@ -7,7 +7,6 @@
     "football",
     "sport"
   ],
-  "description": "Le Sombrero c’est un podcast qui traite du football. De son actualité, du décryptage tactique de différents projets de jeu intéressants. Mais c’est aussi des entretiens avec des professionnels du métier ! Présenté par Mathis & Lino, deux étudiants en journalisme à l'Académie de l'ESJ Lille.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/0c/9b/dc/0c9bdc1a-3836-e86f-621d-cea93352e58c/mza_2915645940364504602.jpg/600x600bb.jpg",
   "language": "Football",
   "platforms": {
@@ -343,5 +342,20 @@
         "Ligue des Nations"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      12.4,
+      1.6
+    ],
+    "noms": [
+      "Sombrero",
+      "Mathis",
+      "Lino",
+      "Lille"
+    ]
+  }
 }

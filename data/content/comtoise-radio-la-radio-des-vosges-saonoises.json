@@ -6,7 +6,6 @@
   "categories": [
     "loisirs"
   ],
-  "description": "Comtoise radio, c'est la radio des Vosges Saônoises. 107.1 (FM) - Appli mobile - site internet - Réseaux sociaux",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/1a/bc/17/1abc1703-b11c-153f-01ce-62deaab790b7/mza_10662327523172654143.png/600x600bb.jpg",
   "language": "Loisirs",
   "platforms": {
@@ -90,5 +89,17 @@
         "Saint Colomban"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      4.0,
+      0.5
+    ],
+    "noms": [
+      "Vosges Saônoises"
+    ]
+  }
 }

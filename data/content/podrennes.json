@@ -9,7 +9,6 @@
     "arts",
     "loisirs"
   ],
-  "description": "Tous les enregistrements réalisés lors des éditions de PodRennes !",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/97/6b/9a/976b9a41-4572-eac0-d114-fb7afe9fd623/mza_12901528070074625061.jpg/600x600bb.jpg",
   "language": "Livres",
   "platforms": {
@@ -27,5 +26,17 @@
     "societe"
   ],
   "addedAt": "2026-05-16",
-  "updatedAt": "2026-12-16"
+  "updatedAt": "2026-12-16",
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      null,
+      2.5,
+      0.7
+    ],
+    "noms": [
+      "PodRennes"
+    ]
+  }
 }

@@ -7,7 +7,6 @@
     "tech",
     "numerique"
   ],
-  "description": "Toute ce qu'il faut savoir sur la voiture électrique. Actu, tutos, guides, conseils, essais et opinions.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/30/83/6d/30836d26-ec2f-a59b-6602-eaa907d62fa4/mza_7046651879135357407.jpeg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -71,5 +70,14 @@
         "One Pedal"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      null,
+      3.3,
+      0.8
+    ]
+  }
 }

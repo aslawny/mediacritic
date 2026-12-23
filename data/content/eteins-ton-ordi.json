@@ -7,7 +7,6 @@
     "culture",
     "societe"
   ],
-  "description": "Le podcast culture pop, science, coup de gueule. Retrouvez Eteins ton ordi sur podCloud : https://podcloud.fr/podcast/eteins-ton-ordi?55c3c0eb6e7334258ebc7700",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/83/7f/4f/837f4fd7-41e1-d283-9cd7-4d4722088cb8/mza_11229752890651526419.png/600x600bb.jpg",
   "language": "Culture et société",
   "platforms": {
@@ -171,5 +170,16 @@
         "Retrouvez Eteins"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "lang": [
+      null,
+      1.5,
+      1.0
+    ],
+    "noms": [
+      "Retrouvez Eteins"
+    ]
+  }
 }

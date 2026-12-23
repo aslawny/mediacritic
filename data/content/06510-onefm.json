@@ -7,7 +7,6 @@
     "voyage",
     "culture"
   ],
-  "description": "06510, le podcast de Carros et son territoire. Toutes les deux semaines, rencontres avec les habitants, commerçants et acteurs associatifs de Carros et des six communes voisines (Gattières, Le Broc, Colomars, St Martin du Var...). Chroniques locales, interviews et actus à venir, dans un format convivial.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/fb/0c/c8/fb0cc8b2-0ad5-89b6-5015-1a9dc91236c1/mza_16455870701958905244.jpeg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -160,5 +159,20 @@
         "Juliette Gréco"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      6.9,
+      2.0
+    ],
+    "noms": [
+      "St Martin du Var",
+      "Carros",
+      "Broc",
+      "Colomars"
+    ]
+  }
 }

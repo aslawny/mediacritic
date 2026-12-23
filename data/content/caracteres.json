@@ -8,7 +8,6 @@
     "culture",
     "societe"
   ],
-  "description": "Chaque mois, retrouvez un entretien avec un invité qui a vécu en Chine.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/aa/77/dc/aa77dc06-ac34-4c1a-12d6-dc27a0af7273/mza_16009722285169745164.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -401,5 +400,17 @@
         "Liu Cixin"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      null,
+      3.0,
+      0.7
+    ],
+    "noms": [
+      "Chine"
+    ]
+  }
 }

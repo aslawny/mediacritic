@@ -7,7 +7,6 @@
     "cinema",
     "histoire"
   ],
-  "description": "🎬 Média cinéma & pop culture 🎙️ Podcasts, actualités et culture cinématographique",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/76/33/a0/7633a092-5746-9883-1cd6-bea9c43ae665/mza_1838742941713872339.jpeg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -236,5 +235,17 @@
         "Ba Culpa"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "lang": [
+      null,
+      0.3,
+      0.3
+    ],
+    "noms": [
+      "Média",
+      "Podcasts"
+    ]
+  }
 }

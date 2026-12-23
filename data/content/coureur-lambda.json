@@ -7,7 +7,6 @@
     "running",
     "sport"
   ],
-  "description": "Bienvenue sur le podcast du coureur lambda! Ici on va aller à la rencontre de coureurs amateurs, d'anonymes du peloton pour essayer de répondre ensemble à la question qu'on pose à tous les coureurs : et toi pourquoi tu cours?",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/66/a6/12/66a6124d-525b-c9a3-4df5-7ecba080d745/mza_8040978926711041972.jpg/600x600bb.jpg",
   "language": "Course à pied",
   "platforms": {
@@ -74,28 +73,6 @@
   ],
   "derniere_activite": "2026-12-12",
   "frequence_jours": 21,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-27",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "#70 Bertrand, retrouver les sentiers à 50 ans",
@@ -170,5 +147,14 @@
         "Mont Blanc"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      8.9,
+      2.0
+    ]
+  }
 }

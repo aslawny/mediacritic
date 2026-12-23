@@ -9,7 +9,6 @@
     "investissement",
     "economie"
   ],
-  "description": "Découvrez ici les parcours et quotidiens de dirigeants de renom, d'entrepreneurs et d'investisseurs passionnés.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/3c/91/6f/3c916fd0-27b1-9ee3-3e8f-9d0ae2c40a95/mza_16743589268783882487.jpeg/600x600bb.jpg",
   "language": "Entreprenariat",
   "platforms": {
@@ -61,28 +60,6 @@
   ],
   "derniere_activite": "2026-12-03",
   "frequence_jours": 1156,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-19",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Gabriel Attal : son plan pour redresser les finances publiques",
@@ -107,5 +84,14 @@
         "Founders Future"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      null,
+      3.2,
+      0.9
+    ]
+  }
 }

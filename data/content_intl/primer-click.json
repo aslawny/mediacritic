@@ -11,7 +11,6 @@
     "economie",
     "actualite"
   ],
-  "description": "Lo que necesitas saber al comenzar la mañana. Un podcast de Diario Financiero.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e6/91/4c/e6914cac-7adb-40e7-b6ba-f3da66162c1f/mza_8818996768423433398.jpg/600x600bb.jpg",
   "langue": "es",
   "language": "es",
@@ -63,5 +62,16 @@
   ],
   "derniere_activite": "2026-12-21",
   "frequence_jours": 1,
-  "rafraichiLe": "2026-12-21"
+  "rafraichiLe": "2026-12-21",
+  "signaux": {
+    "lu": 1,
+    "lang": [
+      null,
+      1.8,
+      1.3
+    ],
+    "noms": [
+      "Diario Financiero"
+    ]
+  }
 }

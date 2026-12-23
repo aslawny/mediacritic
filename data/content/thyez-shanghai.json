@@ -7,7 +7,6 @@
     "voyage",
     "culture"
   ],
-  "description": "Un podcast en quatre épisodes qui me suis dans un périple de presque 6 mois en Chine à la veille de la Covid-19...",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/00/d4/85/00d48595-0136-838d-e4c3-b9c719e85769/mza_8763046408831201955.png/170x170bb.png",
   "language": "",
   "platforms": {
@@ -71,5 +70,18 @@
     }
   ],
   "derniere_activite": "2021-11-12",
-  "frequence_jours": 1
+  "frequence_jours": 1,
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      null,
+      2.0,
+      1.7
+    ],
+    "noms": [
+      "Chine",
+      "Covid-19"
+    ]
+  }
 }

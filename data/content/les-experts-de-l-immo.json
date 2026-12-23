@@ -9,7 +9,6 @@
     "business",
     "loisirs"
   ],
-  "description": "Retrouvez Les experts de l'immo en replay.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/87/99/87/87998707-8bc4-2056-3d55-fbbe866c7e1a/mza_2828653689509432338.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -76,5 +75,17 @@
   ],
   "derniere_activite": "2026-12-22",
   "frequence_jours": 1,
-  "passages": []
+  "passages": [],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      null,
+      3.0,
+      1.6
+    ],
+    "noms": [
+      "Retrouvez Les"
+    ]
+  }
 }

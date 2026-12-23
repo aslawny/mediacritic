@@ -7,7 +7,6 @@
     "cinema",
     "series"
   ],
-  "description": "Le Podcast de la Prod' est le premier podcast Français sur la production audiovisuelle et ses acteurs. Je suis Jean-Baptiste Lalot, producteur, et dans chaque épisode je vous propose de rencontrer des actrices et des acteurs du monde de la production. Dans les domaines de la Pub, du Clip, de la Fiction et des autres formats vidéos. On parle de leur parcours, de leur métier...et de la production. contact : lepodcastdelaprod@gmail.com",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/54/21/9b/54219b79-af5a-5edf-5124-7dc38bfa0aad/mza_1453101712660626124.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -89,28 +88,6 @@
   ],
   "derniere_activite": "2023-03-30",
   "frequence_jours": 22,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-28",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "#27 - David Tomaszewski - Réaliser des clips pour Orelsan et M",
@@ -426,5 +403,24 @@
         "Romain Gavras"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      16.9,
+      4.1
+    ],
+    "annonce_fr": 1,
+    "noms": [
+      "Jean-Baptiste Lalot",
+      "Podcast",
+      "Prod'",
+      "Français",
+      "Pub",
+      "Clip",
+      "Fiction"
+    ]
+  }
 }

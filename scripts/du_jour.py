@@ -48,6 +48,7 @@ from email.utils import parsedate_to_datetime
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
+import droits  # noqa: E402  textes factuels, exclusions
 from enrich_episodes import _lire, _texte  # noqa: E402
 from independance import _mots, est_independant  # noqa: E402
 import evenements  # noqa: E402  calendrier d'evenements (interne)
@@ -330,7 +331,9 @@ def est_complotiste(c):
         return True
     f = fiche(c.get("slug") or "") or {}
     titres = " ".join(e.get("titre") or "" for e in f.get("episodes_recents") or [])
-    return bool(MARQUEURS_COMPLOT.search(titres + " " + (f.get("description") or "")))
+    # Points releves dans la presentation a l'import (2 = un marqueur franc).
+    return int((f.get("signaux") or {}).get("points") or 0) >= 2 or bool(
+        MARQUEURS_COMPLOT.search(titres + " " + (f.get("description") or "")))
 
 
 def est_info(c):
@@ -557,7 +560,17 @@ def plan_b(cat, hist, jour, theme_interdit=None):
 
 
 def phrase_description(slug, maxi=230):
-    d = ((fiche(slug) or {}).get("description") or "").strip()
+    """Presentation en une phrase : podcast, la notre sinon des faits, jamais le
+    texte de l'editeur (droits.py, 24/12/2026) ; chaine YouTube, la sienne."""
+    f = fiche(slug)
+    if not f:
+        return ""
+    m = droits.maison(f)
+    if m and len(m) <= maxi:
+        return m
+    if f.get("type") != "youtube":
+        return droits.faits(f)
+    d = (f.get("description") or "").strip()
     d = re.sub(r"https?://\S+", "", d)
     # On garde le texte de presentation, pas les mentions pratiques des
     # descriptions YouTube (reseaux sociaux, adresse de contact, partenariats).
@@ -653,8 +666,8 @@ def entree_episode(jour, slug, num, url, note=None, verdict=None, ecrire=True):
     tete = f"{titre} — " + ("chaîne YouTube" if type_ == "youtube" else "podcast") \
         + (f" de {auteur}" if auteur and norm(auteur) != norm(titre) else "")
     pres = html.unescape(phrase_description(slug, maxi=200))
-    if pres.startswith("Critique et analyse"):
-        pres = ""
+    if pres.startswith(("Critique et analyse", "Thème")):
+        pres = ""            # jour de sortie : notre verdict suffit
     n_ep = f"l'épisode {num}" if num else "un nouvel épisode"
     pourquoi = f"Parce que nous venons de lui consacrer {n_ep} de MediaCritic, à écouter dès aujourd'hui."
     if note:
@@ -899,10 +912,12 @@ def main():
         pres = html.unescape(phrase_description(c["slug"], maxi=200))
         # Les fiches deja critiquees portent NOTRE texte de referencement
         # (« Critique et analyse du podcast… ») : on montre notre verdict.
-        if not pres or pres.startswith("Critique et analyse"):
-            verdict = next((v.get("verdict") for v in MC_REVIEWS.values()
-                            if v.get("slug") == c["slug"] and v.get("verdict")), None)
-            pres = f"Notre verdict : « {verdict} »" if verdict else ""
+        verdict = next((v.get("verdict") for v in MC_REVIEWS.values()
+                        if v.get("slug") == c["slug"] and v.get("verdict")), None)
+        if verdict:
+            pres = f"Notre verdict : « {verdict} »"
+        elif pres.startswith("Critique et analyse"):
+            pres = ""
         return f"{tete}. {pres}" if pres else f"{tete}."
 
     def qualites(c):

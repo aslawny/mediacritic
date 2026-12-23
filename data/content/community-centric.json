@@ -7,7 +7,6 @@
     "marketing",
     "business"
   ],
-  "description": "Deux fois par mois, découvrez les secrets qui se cachent derrière l'une des plus belles communautés francophones... 👀",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/4f/9d/76/4f9d76d4-b6d1-6494-b551-eb5cfa7ed82e/mza_16374311905835899278.jpg/600x600bb.jpg",
   "language": "Marketing",
   "platforms": {
@@ -81,28 +80,6 @@
   ],
   "derniere_activite": "2024-03-26",
   "frequence_jours": 14,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-24",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "#32 - Passer de 0 à 1 dans son projet grâce à la communauté",
@@ -352,5 +329,15 @@
         "Community Centric"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      5.5,
+      0.5
+    ],
+    "annonce_fr": 1
+  }
 }

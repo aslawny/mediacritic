@@ -7,7 +7,6 @@
     "cinema",
     "series"
   ],
-  "description": "Les sorties des films de la semaine, les coups de cœur et les critiques de Thierry Fiorile et Matteu Maestracci, avec le service culture de franceinfo. Vous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/a0/c9/69/a0c96941-e174-5b41-5d8e-c7bb08c89e20/mza_5249914082285495270.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -171,5 +170,23 @@
     }
   ],
   "derniere_activite": "2026-12-05",
-  "frequence_jours": 7
+  "frequence_jours": 7,
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      13.2,
+      3.6
+    ],
+    "focus": [
+      "cinema-series"
+    ],
+    "noms": [
+      "Thierry Fiorile",
+      "Matteu Maestracci",
+      "Radio",
+      "France"
+    ]
+  }
 }

@@ -9,7 +9,6 @@
     "actualite",
     "business"
   ],
-  "description": "Fini de scroller dans fin votre appli de podcasts à la recherche d'un épisode qui vous tente ! Tous les jeudis, Génération Podcast vous propose un nouvel épisode : des interviews d'acteur•ices de l'écosystème du podcast francophone, des recommandations de podcasts et des jeux autour du podcast. Présenté par Anne-Fleur Andrle & Vincent Zuresco Retrouvez Génération Podcast sur Instagram @generationpodcast",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/00/07/15/000715d0-41bf-2087-8e51-0c88de38e373/mza_325118222240364582.jpeg/600x600bb.jpg",
   "language": "Actualité du divertissement",
   "platforms": {
@@ -83,32 +82,6 @@
   ],
   "derniere_activite": "2024-01-10",
   "frequence_jours": 27,
-  "avis_publics": {
-    "source": "apple",
-    "boutique": "fr",
-    "tri": "mosthelpful",
-    "releve": "2026-11-26",
-    "extraits": [
-      {
-        "note": 5,
-        "auteur": "Florence Podcast",
-        "titre": "La caverne d’Ali Baba",
-        "texte": "Quels que soient vos formats ou vos sujets de prédilection, Anne-Fleur aura toujours un nouveau podcast à vous proposer. Et si vous ne savez pas vers quoi vous tourner, elle saura vous orienter. Je lui suis très reconnaissante de m’avoir appris à ouvrir mes oreilles à l’inconnu.…"
-      },
-      {
-        "note": 5,
-        "auteur": "Stereolab",
-        "titre": "Le plaisir de partager",
-        "texte": "Anne-Fleur produit des podcasts, en écoute aussi (beaucoup), et prend manifestement plaisir à partager ses découvertes. Mais ici, au-delà des conseils, on découvre des extraits des différentes productions et surtout, on prend le temps de faire connaissance avec les podcasteurs·eu…"
-      },
-      {
-        "note": 5,
-        "auteur": "DerrièreLesSourires.Podcast",
-        "titre": "Pour faire de belles découvertes sonores!",
-        "texte": "Si on aime les podcasts, celui ci est un incontournable car il permet d’en découvrir tout un tas d’autres, récents ou pas. Anne-Fleur propose des descriptions très bien construites de ses recommandations, et ce format court est très agréable.…"
-      }
-    ]
-  },
   "passages": [
     {
       "t": "COMMENCEZ PAR ICI ! - Le clap de fin de Génération Podcast",
@@ -577,5 +550,21 @@
         "Alice Krief Hébergé"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      14.2,
+      5.3
+    ],
+    "annonce_fr": 1,
+    "noms": [
+      "Anne-Fleur Andrle",
+      "Vincent Zuresco Retrouvez Génération",
+      "Podcast",
+      "Instagram"
+    ]
+  }
 }

@@ -7,7 +7,6 @@
     "culture",
     "societe"
   ],
-  "description": "MediaStory, le podcast qui raconte les médias ! #Histoires #Portraits #Affaires",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/e1/ca/c9/e1cac93a-e195-dbd6-f462-be8489dbbbed/mza_10651426709283758552.jpeg/600x600bb.jpg",
   "language": "fr",
   "platforms": {
@@ -324,5 +323,14 @@
         "L'affaire Morandini"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      null,
+      2.0,
+      1.0
+    ]
+  }
 }

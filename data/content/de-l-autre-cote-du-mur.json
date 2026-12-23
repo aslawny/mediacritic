@@ -8,7 +8,6 @@
     "societe",
     "actualite"
   ],
-  "description": "Vous viviez tranquillement dans votre prairie à débattre de l'âge de la retraite, jusqu'à ce que vous découvriez le Mur. Il y a tout un monde derrière le mur, oserais-vous le découvrir ?",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/0e/65/58/0e655833-b4ed-abfb-96e6-534e18d94060/mza_2272004718792958746.jpg/600x600bb.jpg",
   "language": "Politique",
   "platforms": {
@@ -27,26 +26,15 @@
   ],
   "addedAt": "2026-05-23",
   "updatedAt": "2026-12-16",
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-30",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+  "signaux": {
+    "lu": 1,
+    "lang": [
+      "fr",
+      10.9,
+      2.5
+    ],
+    "noms": [
+      "Mur"
     ]
   }
 }

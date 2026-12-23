@@ -9,7 +9,6 @@
     "societe",
     "histoire"
   ],
-  "description": "Explore Berlin avec notre audioguide complet en français ! Un voyage à travers musées, monuments, mémoire historique, architecture prussienne, Guerre froide et symboles de l'Allemagne moderne, conçu pour découvrir la ville de manière simple, claire et engageante.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/77/04/c2/7704c278-cb02-a7a4-931c-65193d6ea09b/mza_2288807305706438586.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -216,5 +215,19 @@
         "Île des Musées"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      4.7,
+      1.3
+    ],
+    "annonce_fr": 1,
+    "noms": [
+      "Explore Berlin",
+      "Guerre"
+    ]
+  }
 }

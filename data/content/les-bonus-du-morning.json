@@ -6,7 +6,6 @@
   "categories": [
     "humour"
   ],
-  "description": "Retrouve ici les bonus du Morning de Difool",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/bc/f6/25/bcf6250d-2e80-8bb6-bd75-aef440fa6da6/mza_12511039050558875810.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -65,28 +64,6 @@
   ],
   "derniere_activite": "2026-12-18",
   "frequence_jours": 0,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-11",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Les confessions des auditeurs",
@@ -212,5 +189,17 @@
         "David Lisnard"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      null,
+      1.4,
+      1.2
+    ],
+    "noms": [
+      "Morning de Difool"
+    ]
+  }
 }

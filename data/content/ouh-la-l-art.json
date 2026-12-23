@@ -7,7 +7,6 @@
     "arts",
     "culture"
   ],
-  "description": "Dans Ouh là l’Art !, Adèle Van Reeth vous raconte une anecdote qui a enclenché chez un artiste son désir de créer une oeuvre ou une série d’oeuvre",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/2a/77/24/2a7724c1-6bfe-4e8b-41da-91553a496bed/mza_6314288741294930407.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -26,26 +25,17 @@
   ],
   "addedAt": "2026-05-16",
   "updatedAt": "2026-12-16",
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-25",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      11.3,
+      1.3
+    ],
+    "noms": [
+      "Adèle Van Reeth",
+      "Ouh"
     ]
   }
 }

@@ -7,7 +7,6 @@
     "cinema",
     "series"
   ],
-  "description": "Podcast de critiques ciné et littéraire avec l'écrivain François Bégaudeau. L'idée est de parler d'un film ou d'un livre, après sa sortie, pour laisser le temps aux intéressés de le voir/lire et d'y penser.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts113/v4/e8/f4/87/e8f487dd-f3b8-410d-0da3-8b27aade4752/mza_15642910676233578968.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -104,32 +103,6 @@
   ],
   "derniere_activite": "2025-04-12",
   "frequence_jours": 21,
-  "avis_publics": {
-    "source": "apple",
-    "boutique": "fr",
-    "tri": "mosthelpful",
-    "releve": "2026-11-11",
-    "extraits": [
-      {
-        "note": 5,
-        "auteur": "Canard WC the Slayer",
-        "titre": "Le plaisir occasionné",
-        "texte": "Merci. Pour ces moments, pour ce podcast. Begaudeau signe et confirme à chaque épisode qu’il est un de nos intellectuels « multi facettes » les plus excitants du paysage média français. J’avais adoré son essai sur la bourgeoisie et (quasi) toute ses interventions télé-radios.…"
-      },
-      {
-        "note": 1,
-        "auteur": "Tonaie",
-        "titre": "Analyse de cinéma ???",
-        "texte": "Podcast effectivement gênant ! M. Bégaudeau est insupportable. Il a réponse à tout, s’écoute parler et déroule des analyses balourdes. Fuyé !"
-      },
-      {
-        "note": 5,
-        "auteur": "Mère de dragons",
-        "titre": "Des armes pour réfléchir",
-        "texte": "Merci à vous deux pour ce podcast plein de finesse, de réflexions, de références et d’humour (même si parfois je reste sur le bas côté). Il y a là non seulement un partage de personnes passionnées, mais aussi, j’en soupçonne lourdement M.…"
-      }
-    ]
-  },
   "passages": [
     {
       "t": "Episode 81 : Tardes de soledad",
@@ -645,5 +618,20 @@
         "William Tyler"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      11.7,
+      2.3
+    ],
+    "focus": [
+      "cinema-series"
+    ],
+    "noms": [
+      "François Bégaudeau"
+    ]
+  }
 }

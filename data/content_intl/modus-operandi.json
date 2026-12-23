@@ -11,7 +11,6 @@
     "true crime",
     "societe"
   ],
-  "description": "Podcast de true crime feito por Carol Moreira e Mabê Bonafé.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/06/d8/0c/06d80c01-9805-92be-3014-15110a5fa23f/mza_15419489522249389235.jpeg/600x600bb.jpg",
   "langue": "pt",
   "language": "pt",
@@ -63,5 +62,17 @@
   ],
   "derniere_activite": "2026-12-10",
   "frequence_jours": 5,
-  "rafraichiLe": "2026-12-21"
+  "rafraichiLe": "2026-12-21",
+  "signaux": {
+    "lu": 1,
+    "lang": [
+      null,
+      1.0,
+      1.0
+    ],
+    "noms": [
+      "Carol Moreira",
+      "Mabê Bonafé"
+    ]
+  }
 }

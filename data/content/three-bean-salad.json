@@ -6,7 +6,6 @@
   "categories": [
     "humour"
   ],
-  "description": "A podcast from comedians Mike Wozniak, Henry Paker and Benjamin Partridge. Each week the three beans tackle a different theme, suggested by the listening audience.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/1f/7e/f9/1f7ef972-6a12-cad8-92ce-71dd8e52ddc4/mza_16918634316176320447.jpg/170x170bb.png",
   "language": "",
   "platforms": {
@@ -80,28 +79,6 @@
   ],
   "derniere_activite": "2026-12-23",
   "frequence_jours": 7,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-24",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Ratmas 2026",
@@ -463,5 +440,18 @@
       ]
     }
   ],
-  "langue": "en"
+  "langue": "en",
+  "signaux": {
+    "lu": 1,
+    "lang": [
+      "en",
+      5.0,
+      1.7
+    ],
+    "noms": [
+      "Mike Wozniak",
+      "Henry Paker",
+      "Benjamin Partridge"
+    ]
+  }
 }

@@ -183,7 +183,7 @@ def main():
         # Filet AVANT tout autre test : des podcasts francais portent un
         # sous-titre en alphabet etranger, et certains flux declarent mal leur
         # langue. Un texte manifestement francais prime sur les deux signaux.
-        if texte_manifestement_francais(titre, d.get("description")):
+        if (d.get("signaux") or {}).get("fr") or texte_manifestement_francais(titre, d.get("description")):
             conserves["rattrape"] += 1
             continue
 

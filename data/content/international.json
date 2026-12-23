@@ -6,7 +6,6 @@
   "categories": [
     "actualite"
   ],
-  "description": "Toutes les émissions et chroniques qui vous parlent d'ailleurs Vous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/80/72/41/807241fb-f3f1-6970-cced-dab6694259b7/mza_11754261104384210651.jpg/600x600bb.jpg",
   "language": "Actus du jour",
   "platforms": {
@@ -25,26 +24,18 @@
   ],
   "addedAt": "2026-06-03",
   "updatedAt": "2026-12-16",
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-22",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      10.8,
+      1.0
+    ],
+    "noms": [
+      "Vous",
+      "Radio",
+      "France"
     ]
   }
 }

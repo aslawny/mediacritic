@@ -8,7 +8,6 @@
     "critique",
     "cinema"
   ],
-  "description": "Retour sur une série après la diffusion de son final. En deux parties : FACE A : Sans spoilers / FACE B : Avec spoilers Une émission créée et animée par Charles Bosson Contact : 7minutesdereflexion@gmail.com Hébergé par Ausha. Visitez ausha.co/fr/politique-de-confidentialite pour plus d'informations.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ca/ac/c1/caacc10d-85bc-270c-d473-be199fbbe276/mza_8420782114594649784.jpeg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -232,26 +231,20 @@
       ]
     }
   ],
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-17",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      10.2,
+      1.7
+    ],
+    "noms": [
+      "Charles Bosson Contact",
+      "FACE",
+      "Une",
+      "Hébergé",
+      "Ausha"
     ]
   }
 }

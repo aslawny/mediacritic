@@ -7,7 +7,6 @@
     "sante",
     "bien-etre"
   ],
-  "description": "La Radio du Chat est un podcast invitant l’auditeur au milieu de discussions et témoignages de parcours de vies inspirants, motivants..",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts123/v4/d5/4d/1f/d54d1f5a-2286-ec94-7e0e-a35f4d110958/mza_7257056028704674381.jpg/600x600bb.jpg",
   "language": "Forme et santé",
   "platforms": {
@@ -118,5 +117,18 @@
         "Selim Lounis"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      null,
+      3.7,
+      1.3
+    ],
+    "noms": [
+      "Radio",
+      "Chat"
+    ]
+  }
 }

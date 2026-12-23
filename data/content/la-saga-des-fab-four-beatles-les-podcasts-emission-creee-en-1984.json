@@ -6,7 +6,6 @@
   "categories": [
     "musique"
   ],
-  "description": "John, Paul, George et Ringo de 1962 à nos jours pendant 2 heures. Chaque mercredi de 20h à 22h, sur 90.7 Mhz ou www.rigfm.fr",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/6c/53/77/6c537716-d144-cd83-520c-a6e817a62cd5/mza_12720463630842796555.jpg/170x170bb.png",
   "language": "",
   "platforms": {
@@ -646,5 +645,20 @@
         "Club Band"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      5.2,
+      1.3
+    ],
+    "noms": [
+      "Paul",
+      "George",
+      "Ringo",
+      "Mhz"
+    ]
+  }
 }

@@ -6,7 +6,6 @@
   "categories": [
     "actualite"
   ],
-  "description": "Mathieu Bock-Côté propose un décryptage de l’actualité des deux côtés de l’Atlantique dans #FaceABockCote",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/21/b4/f6/21b4f613-271e-f717-d1c2-a7d7571e616c/mza_6962242529924012990.jpeg/600x600bb.jpg",
   "language": "Actualités",
   "platforms": {
@@ -74,27 +73,17 @@
   ],
   "derniere_activite": "2026-12-19",
   "frequence_jours": 7,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-26",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+  "passages": [],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      4.0,
+      0.7
+    ],
+    "noms": [
+      "Mathieu Bock-Côté"
     ]
-  },
-  "passages": []
+  }
 }

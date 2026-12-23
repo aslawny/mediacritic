@@ -8,7 +8,6 @@
     "bien-etre",
     "education"
   ],
-  "description": "\"Humains\" est un podcast conversationnel animé par Laurent Goldstein qui va à la rencontre de personnalités qui acceptent durant une heure de partager la singularité de leurs parcours et de leurs chemins de vie. Hébergé par Ausha. Visitez ausha.co/fr/politique-de-confidentialite pour plus d'informations.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/bf/8f/de/bf8fdea3-157c-79de-799c-acc29232bf76/mza_2151715603677804259.jpeg/600x600bb.jpg",
   "language": "Développement personnel",
   "platforms": {
@@ -83,28 +82,6 @@
   ],
   "derniere_activite": "2022-09-27",
   "frequence_jours": 11,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-28",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "#46 - Claude Berghmans - Psychologue, chercheur et auteur de nombreux ouvrages",
@@ -547,5 +524,18 @@
         "Editions Deboeck Supérieur"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      7.3,
+      1.9
+    ],
+    "noms": [
+      "Laurent Goldstein",
+      "Ausha"
+    ]
+  }
 }

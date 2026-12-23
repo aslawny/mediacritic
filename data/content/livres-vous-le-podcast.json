@@ -8,7 +8,6 @@
     "culture",
     "arts"
   ],
-  "description": "Une discussion intime sur les livres avec ceux qui les ont écrits et ceux qui les ont construits. Un partenariat entre Public Sénat et France Culture, en podcast chaque mois. Animé par Guillaume Erner. Vous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/d8/e9/34/d8e934c0-da96-07d4-e59a-edd96b753de3/mza_1816492134459015513.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -27,28 +26,6 @@
   ],
   "addedAt": "2026-07-21",
   "updatedAt": "2026-12-16",
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-24",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "episodes_recents": [
     {
       "titre": "Les premiers temps de la colonisation, avec Camille Lefebvre, lauréate du Prix du Sénat du livre d'Histoire",
@@ -544,5 +521,21 @@
     }
   ],
   "derniere_activite": "2022-06-27",
-  "frequence_jours": 7
+  "frequence_jours": 7,
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      16.7,
+      3.0
+    ],
+    "noms": [
+      "Public Sénat",
+      "Guillaume Erner",
+      "France",
+      "Culture",
+      "Radio"
+    ]
+  }
 }

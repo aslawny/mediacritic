@@ -8,7 +8,6 @@
     "numerique",
     "actualite"
   ],
-  "description": "Le Comptoir Sécu est un podcast traitant de la cybersécurité à travers des dossiers thématiques et des revues de l'actualité spécialisée.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts62/v4/b2/42/08/b24208b8-531a-16b9-d64e-41b2bb8e6670/mza_5631642082305213581.jpg/600x600bb.jpg",
   "language": "Technologies",
   "platforms": {
@@ -57,32 +56,6 @@
       "audio": "https://podcasts.comptoirsecu.fr/podcasts/SECHebdo/CSEC.SECHebdo.2023-10-29.m4a"
     }
   ],
-  "avis_publics": {
-    "source": "apple",
-    "boutique": "fr",
-    "tri": "mosthelpful",
-    "releve": "2026-12-21",
-    "extraits": [
-      {
-        "note": 5,
-        "auteur": "Olivier_N_",
-        "titre": "Podcast bien fait avec un bon esprit",
-        "texte": "L’ambiance est très sympathique. Les chroniqueurs ont l’air compétents et fiables : ils savent de quoi ils parlent. Attention, il faut être un minimum informé niveau Hi-tech avant d’aborder ce podcast.…"
-      },
-      {
-        "note": 5,
-        "auteur": "Ironmano",
-        "titre": "Super sympa !",
-        "texte": "Podcast découvert suite à une recommandation de NipDev … et je ne le regrette pas ! Le ton est très sympa, l’ambiance superbe (ça donne envie d’en être et de trinquer avec eux !) et ça parle tech, sans être trop pointu, en bref, c’est à la porté de toutes et tous …"
-      },
-      {
-        "note": 5,
-        "auteur": "wtma",
-        "titre": "Super contenu.",
-        "texte": "Super podcast, intéressant et le tout dans la bonne humeur. Je n’en rate pas un. Je vous encourage cependant à travailler la qualité du son, car malheureusement c’est souvent inécoutable en voiture quand il y a un peu de bruit de fond.…"
-      }
-    ]
-  },
   "passages": [
     {
       "t": "[SECActu] 12 Nov 2023",
@@ -326,5 +299,17 @@
         "Corner Vuln"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      5.3,
+      1.5
+    ],
+    "noms": [
+      "Comptoir Sécu"
+    ]
+  }
 }

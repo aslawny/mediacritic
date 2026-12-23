@@ -6,7 +6,6 @@
   "categories": [
     "business"
   ],
-  "description": "Podcast by Business en Ligne - Maxence RIGOTTIER",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts113/v4/6c/53/25/6c5325f5-fb72-5b01-ce28-26c4e7145a66/mza_7810765861442004474.jpg/600x600bb.jpg",
   "language": "Affaires",
   "platforms": {
@@ -47,26 +46,17 @@
   ],
   "derniere_activite": "2018-08-13",
   "frequence_jours": 0,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-22",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+  "signaux": {
+    "lu": 1,
+    "lang": [
+      null,
+      1.0,
+      1.0
+    ],
+    "noms": [
+      "Business",
+      "Ligne",
+      "RIGOTTIER"
     ]
   }
 }

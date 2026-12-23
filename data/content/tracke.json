@@ -6,7 +6,6 @@
   "categories": [
     "musique"
   ],
-  "description": "Chaque vendredi, dans le podcast Tracké, Stéphane Basset décortique piste par piste un titre culte en compagnie de son auteur. De Nikola Sirkis, à Julien Doré en passant par Calogero, découvrez le processus de création artistique des plus grands tubes Pop-Rock.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/19/f3/ab/19f3ab2a-b731-4f7f-cafe-1442110be8f9/mza_5856006050684800368.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -169,5 +168,22 @@
         "Julien Doré"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      5.3,
+      1.5
+    ],
+    "noms": [
+      "Stéphane Basset",
+      "Nikola Sirkis",
+      "Julien Doré",
+      "Tracké",
+      "Calogero",
+      "Pop-Rock"
+    ]
+  }
 }

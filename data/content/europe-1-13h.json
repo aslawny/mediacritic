@@ -7,7 +7,6 @@
     "actualite",
     "analyse"
   ],
-  "description": "Céline Géraud vous donne rendez-vous pour une heure d’information approfondie. Au programme : reportages exclusifs, invités de marque et analyses d’experts et journalistes en studio. Un décryptage complet de l’actualité pour mieux comprendre les enjeux du moment et prendre du recul sur les faits marquants. Hébergé par Audiomeans. Visitez audiomeans.fr/politique-de-confidentialite pour plus d'informations.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b0/1b/7a/b01b7a12-2341-d419-d907-38964e7b6b3d/mza_9686956694689881896.jpg/600x600bb.jpg",
   "language": "Actus du jour",
   "platforms": {
@@ -73,28 +72,6 @@
   ],
   "derniere_activite": "2026-08-26",
   "frequence_jours": 0,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-30",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Présidentielle 2027 : La droite et le centre doivent-ils organiser une primaire ?",
@@ -522,5 +499,18 @@
         "Figaro Économie Hébergé"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      15.4,
+      2.0
+    ],
+    "noms": [
+      "Céline Géraud",
+      "Audiomeans"
+    ]
+  }
 }

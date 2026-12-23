@@ -39,6 +39,7 @@ CSS = re.search(r"<style>.*?</style>", _model, re.DOTALL).group(0)
 # En-tete, pied de page et regles mobiles : charte.py + assets/mc.css.
 sys.path.insert(0, str(Path(__file__).parent))
 from charte import src_vignette, appliquer as charte_appliquer  # noqa: E402
+import droits  # noqa: E402
 
 BURGER_BTN = ('<button class="nav-burger" aria-label="Ouvrir le menu" aria-expanded="false" '
               'onclick="var l=document.querySelector(\'.nav-links\');l.classList.toggle(\'open\');'
@@ -396,15 +397,6 @@ def bloc_top(cfg, classement, plancher, nb_eligibles):
               for i, x in enumerate(classement)]}
     return bloc, ld
 
-def _extrait(txt, n=120):
-    txt = re.sub(r"(https?://|www\.)\S+|\S+@\S+|[@#][\w.]+", " ", txt or "")
-    txt = " ".join(txt.split())
-    if len(txt) <= n:
-        return txt
-    b = txt[:n - 1]
-    return b[:b.rfind(" ")].rstrip(" ,;:—-") + "…"
-
-
 def bloc_focus(cfg, items):
     """Sections « critique » d'une categorie : contenus dont la presentation
     (les 300 premiers caracteres, ecrits par l'emission elle-meme) parle de
@@ -424,9 +416,10 @@ def bloc_focus(cfg, items):
         if d.get("retiree") or (d.get("language") or "fr") != "fr":
             continue
         tete = (d.get("title") or "") + " " + (d.get("description") or "")[:300]
-        if not (rc.search(tete) and rs.search(tete)):
+        if cfg["slug"] not in ((d.get("signaux") or {}).get("focus") or []) \
+                and not (rc.search(tete) and rs.search(tete)):
             continue
-        x = dict(x, _extrait=_extrait(d.get("description")))
+        x = dict(x, _extrait=droits.court(d, 120))
         if x.get("type") == "youtube":
             if (x.get("subscribers") or 0) >= 1000:
                 yts.append(x)

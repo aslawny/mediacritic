@@ -8,7 +8,6 @@
     "culture geek",
     "loisirs"
   ],
-  "description": "Podcast that discusses various topics related to Anime and Manga",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/40/d8/7d/40d87d64-48d5-0540-e0b7-dbc3012199a8/mza_1103118703252439706.jpg/600x600bb.jpg",
   "language": "",
   "platforms": {
@@ -429,5 +428,17 @@
   ],
   "derniere_activite": "2026-12-17",
   "frequence_jours": 34,
-  "langue": "en"
+  "langue": "en",
+  "signaux": {
+    "lu": 1,
+    "lang": [
+      null,
+      3.2,
+      2.2
+    ],
+    "noms": [
+      "Anime",
+      "Manga"
+    ]
+  }
 }

@@ -6,7 +6,6 @@
   "categories": [
     "humour"
   ],
-  "description": "Le podcast sans transition Taous Merakchi et Lucien Maine.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/b7/2f/2d/b72f2d7c-f69c-ccb4-a0c2-bd7167e24934/mza_10888873493887930654.jpeg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -80,28 +79,6 @@
   ],
   "derniere_activite": "2026-12-14",
   "frequence_jours": 14,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-26",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Scagarelle, Girofle et Chlamydia",
@@ -164,5 +141,18 @@
         "Jacques Villeret"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      null,
+      1.8,
+      1.0
+    ],
+    "noms": [
+      "Taous Merakchi",
+      "Lucien Maine"
+    ]
+  }
 }

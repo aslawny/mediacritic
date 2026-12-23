@@ -8,7 +8,6 @@
     "business",
     "management"
   ],
-  "description": "Toutes les semaines retrouvez les pratiques RH des plus belles RH dans le Podcast The Human Factor by Yaniro.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/28/63/cf/2863cf02-f0c1-0dd4-8e59-c5dfab6865f6/mza_3188828737440044570.jpg/600x600bb.jpg",
   "language": "Entrepreneuriat",
   "platforms": {
@@ -81,28 +80,6 @@
   ],
   "derniere_activite": "2026-12-21",
   "frequence_jours": 5,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-14",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "[SNACK Replay] - Nadia Ghodhban de JENNYFER : Son expérience chez Jennyfer",
@@ -422,5 +399,21 @@
         "Maxime Le Bras"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      4.5,
+      3.0
+    ],
+    "noms": [
+      "Podcast",
+      "The",
+      "Human",
+      "Factor",
+      "Yaniro"
+    ]
+  }
 }

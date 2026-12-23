@@ -8,7 +8,6 @@
     "societe",
     "actualite"
   ],
-  "description": "Retrouvez les conférences de l&apos;iReMMO: des réflexions rigoureuses et engagées qui analysent les grandes questions politiques de la Méditerranée et du Moyen-Orient",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/21/c0/1d/21c01d7c-3306-37cc-f059-1c2748da76f8/mza_17477276221744870321.jpg/600x600bb.jpg",
   "language": "Politique",
   "platforms": {
@@ -92,28 +91,6 @@
   ],
   "derniere_activite": "2026-12-09",
   "frequence_jours": 8,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-09",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Le Moyen-Orient face au vote aux États-Unis [Controverse]",
@@ -602,5 +579,18 @@
         "Mara Grimminger"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      4.9,
+      1.6
+    ],
+    "noms": [
+      "Méditerranée",
+      "Moyen-Orient"
+    ]
+  }
 }

@@ -7,7 +7,6 @@
     "musique",
     "critique"
   ],
-  "description": "Apprendre, divertir et inspirer au travers de la musique, la mode, la Pop Culture, et le Sport : La Youth Culture",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/da/f3/be/daf3be19-fc87-3220-244a-cb8797dbd56b/mza_12488345884641878499.png/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -64,28 +63,6 @@
   ],
   "derniere_activite": "2026-12-15",
   "frequence_jours": 8,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-21",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Cette interview a changé mon avis sur Tupac",
@@ -319,5 +296,18 @@
         "Demon Slayer"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "lang": [
+      null,
+      2.2,
+      1.5
+    ],
+    "noms": [
+      "Pop Culture",
+      "Youth Culture",
+      "Sport"
+    ]
+  }
 }

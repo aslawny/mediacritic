@@ -7,7 +7,6 @@
     "cinema",
     "series"
   ],
-  "description": "Podcast 100% cinéma de genre Horreur • Action • SF ⟁ Des cerveaux cramés à la VHS 📼 𝙽𝚘𝚝𝚛𝚎 𝚌𝚛é𝚗𝚎𝚊𝚞 ? 𝙲'𝚎𝚜𝚝 𝚕𝚎 𝚌𝚒𝚗é𝚖𝚊 𝚍𝚎 𝚐𝚎𝚗𝚛𝚎 𝚋𝚘𝚛𝚍𝚎𝚕",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/72/21/3e/72213e34-4b6b-8c72-c5ed-bdf638573a80/mza_4534886565147967599.jpeg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -77,28 +76,6 @@
   ],
   "derniere_activite": "2026-12-13",
   "frequence_jours": 14,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-21",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "ALIEN, la saga partie 3 I E32",
@@ -395,5 +372,19 @@
         "Barbara Crampton"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      null,
+      1.3,
+      1.2
+    ],
+    "noms": [
+      "Horreur",
+      "Des",
+      "VHS"
+    ]
+  }
 }

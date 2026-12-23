@@ -8,7 +8,6 @@
     "numerique",
     "actualite"
   ],
-  "description": "Vous êtes en Blue Team ou en Red Team ? Vous cherchez à affiner vos détections, renforcer vos défenses, ou perfectionner vos offensives ? Purple Voice est le podcast pensé pour vous : les pros de la cybersécurité de terrain. 🎯 Animé par Nabil Diab et Raphaël Ellouz, ce podcast expose sans fard les techniques les plus utilisées par les attaquants – vol d’identifiants, élévation de privilèges, mouvement latéral... – et vous offre une vision claire, pratique et concrète pour les comprendre, les prévenir, les détecter. 🔍 Chaque série d’épisodes s’articule autour d’une tactique d’attaque : On commence par un épisode d’introduction qui pose le décor : contexte, enjeux et méthode des attaquants. On enchaîne avec une plongée côté offensif, en compagnie d’experts Red Team : techniques, outils, objectifs, entre efficacité brute et furtivité maîtrisée. Puis on passe côté défensif : prévention, hygiène technique, stratégie de durcissement… avant de conclure avec la détection : logs utiles, scénarios d’attaque, chasse aux faux positifs. 💡 Purple Voice, c’est plus qu’un podcast : c’est un outil de montée en compétence pour les opérationnels.…",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/PodcastSource211/v4/33/66/42/336642fa-5bfe-0d7a-6ba0-2332c4304894/d029b772-668e-4167-b0b0-7052bf978624.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -83,32 +82,6 @@
   ],
   "derniere_activite": "2026-07-23",
   "frequence_jours": 7,
-  "avis_publics": {
-    "source": "apple",
-    "boutique": "fr",
-    "tri": "mosthelpful",
-    "releve": "2026-11-09",
-    "extraits": [
-      {
-        "note": 5,
-        "auteur": "Pascal Petit.",
-        "titre": "Un podcast technique secu pédagogique et actuel",
-        "texte": "Un point de détail : ça serait bien que vos intervenants utilisent un vocabulaire faisant la différence entre le mot de passe en clair et son hash. Ex.: dans le registre, on trouve le mot de passe (non, c’est son hash)"
-      },
-      {
-        "note": 5,
-        "auteur": "Techpunx",
-        "titre": "Le bon niveau",
-        "texte": "Au top ! Merci pour ces podcastes complets ! Continuez je suis accroc :)"
-      },
-      {
-        "note": 4,
-        "auteur": "Bastish",
-        "titre": "Pas mal mais…",
-        "texte": "Les interviews et les sujets sont intéressants mais sur les épisodes récents on a l’impression que c’est une IA avec vos voix qui parle à votre place (ou alors vous lisez un texte généré par IA). L’intonation plus naturelle (comme dans les interviews) reste à privilégier"
-      }
-    ]
-  },
   "passages": [
     {
       "t": "Saison 2, Épisode 6 : Les fondamentaux de la prévention",
@@ -259,5 +232,23 @@
         "Purple Voice"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      45.5,
+      7.1
+    ],
+    "noms": [
+      "Blue Team",
+      "Red Team",
+      "Purple Voice",
+      "Nabil Diab",
+      "Raphaël Ellouz",
+      "Animé",
+      "Chaque"
+    ]
+  }
 }

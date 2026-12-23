@@ -9,7 +9,6 @@
     "culture",
     "psychologie"
   ],
-  "description": "VRAI, le Podcast qui fait parler les stars de télé-réalité. Amour, rupture, famille, succès, échec, silences… tout ce qu’on n’ose jamais dire. Et si vous pouviez découvrir les messages qui ont marqué la vie de vos personnalités préférées ? Chaque mercredi, Jesta Hillmann reçoit une personnalité qui se confie à travers SMS, vocaux et messages intimes. VRAI vous plonge au cœur de l’intimité des stars. #VRAI #PodcastTéléRéalité #Confidences",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/fe/40/0d/fe400d98-17c4-5070-b838-ff8fc76fc330/mza_13412208770781118309.jpeg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -89,28 +88,6 @@
   ],
   "derniere_activite": "2026-07-01",
   "frequence_jours": 7,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-01",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Sa relation avec Seb, sa nouvelle vie de maman et son rapport aux réseaux sociaux : Cloé Cooper se livre dans ",
@@ -183,5 +160,19 @@
         "Vincent Queijo"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      19.5,
+      2.9
+    ],
+    "noms": [
+      "Jesta Hillmann",
+      "Podcast",
+      "SMS"
+    ]
+  }
 }

@@ -8,7 +8,6 @@
     "critique",
     "series"
   ],
-  "description": "L’arène du podcast cinéma et pop culture. À travers nos épisodes et invités, nous retraçons des films, des genres, qui ont marqué et façonné notre cinéphilie. Rétrospectives, anecdotes, pépites méconnues, coups de cœur, coups de gueule. \"Raconte pas ta vie, raconte nous des films\".",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/82/09/50/8209505d-4507-9529-c9df-fce91b8d5e6c/mza_11210648430413021534.jpg/600x600bb.jpg",
   "language": "Cinéma : les critiques",
   "platforms": {
@@ -408,5 +407,17 @@
         "Sylvester Stallone"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      12.0,
+      1.3
+    ],
+    "focus": [
+      "cinema-series"
+    ]
+  }
 }

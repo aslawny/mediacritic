@@ -9,7 +9,6 @@
     "investissement",
     "economie"
   ],
-  "description": "Charles Gave reçoit les indésirés des médias, ceux qui ont des choses à dire mais qu&#039;on ne laisse jamais s&#039;exprimer, pour discuter de la France, de l&#039;Europe, de la situation actuelle et du monde à venir.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/a1/08/85/a10885a9-d58e-962c-9b3d-f859d4c86b40/mza_16422844623011049558.png/600x600bb.jpg",
   "language": "Actualités",
   "platforms": {
@@ -87,28 +86,6 @@
   ],
   "derniere_activite": "2026-12-11",
   "frequence_jours": 14,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-27",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "#182 - « Quand l'Europe se réveillera » ： Jan Emeryk Rościszewski et Charles Gave face au piège de l'euro",
@@ -543,5 +520,18 @@
         "Etats Suivez-nous"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      8.7,
+      2.3
+    ],
+    "noms": [
+      "Charles Gave",
+      "France"
+    ]
+  }
 }

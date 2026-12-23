@@ -7,7 +7,6 @@
     "culture",
     "societe"
   ],
-  "description": "L'atelier des médias, présenté par Steven Jambot, est une émission qui analyse les r/évolutions du journalisme et des médias à l'ère numérique. Elle est diffusée en podcast chaque samedi matin. Contact : atelier@rfi.fr",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/de/cf/6e/decf6e47-9692-e386-9e3f-b87ea95ab715/mza_13076373343386157420.jpg/600x600bb.jpg",
   "language": "fr",
   "platforms": {
@@ -92,28 +91,6 @@
   ],
   "derniere_activite": "2026-12-19",
   "frequence_jours": 7,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-11",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Quelques podcasts à écouter en cette fin d'année 2026, avec Matilde Meslin",
@@ -339,5 +316,17 @@
         "New Yorker Le"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      12.0,
+      1.3
+    ],
+    "noms": [
+      "Steven Jambot"
+    ]
+  }
 }

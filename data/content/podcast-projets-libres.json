@@ -7,7 +7,6 @@
     "tech",
     "numerique"
   ],
-  "description": "Le podcast de LinuxFr.org, pour découvrir le logiciel libre, l’open data et les communs numériques.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/3c/37/65/3c376572-fc44-0dd6-e137-d560f5dba73b/mza_14077995135526460171.png/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -497,5 +496,17 @@
         "Jerry Do It Together"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      null,
+      3.8,
+      2.0
+    ],
+    "noms": [
+      "LinuxFr"
+    ]
+  }
 }

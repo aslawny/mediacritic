@@ -7,7 +7,6 @@
     "langues",
     "education"
   ],
-  "description": "Écoute, apprends, vis le français à travers ce podcast dédié à la lecture en français. Tournons ensemble les pages de cette aventure !",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/1d/bc/99/1dbc99ec-90fd-9829-4982-21e7e4c16875/mza_12282888044027677256.jpg/600x600bb.jpg",
   "language": "Apprentissage des langues",
   "platforms": {
@@ -124,5 +123,15 @@
         "Costa Rica"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      null,
+      3.0,
+      2.7
+    ],
+    "annonce_fr": 1
+  }
 }

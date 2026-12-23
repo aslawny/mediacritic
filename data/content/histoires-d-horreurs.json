@@ -8,7 +8,6 @@
     "critique",
     "cinema"
   ],
-  "description": "Plein d'histoires D'horreur a ne pas domir quit vous fait frissonner.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/d8/e5/b5/d8e5b531-784c-a844-4ab3-344e365a888a/mza_13450144835915650294.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -36,28 +35,6 @@
     }
   ],
   "derniere_activite": "2021-05-19",
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-24",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Histoires D'horreurs (Trailer)",
@@ -66,5 +43,17 @@
         "Histoires D'horreurs"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      6.0,
+      1.0
+    ],
+    "noms": [
+      "D'horreur"
+    ]
+  }
 }

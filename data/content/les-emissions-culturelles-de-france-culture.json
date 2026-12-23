@@ -7,7 +7,6 @@
     "arts",
     "culture"
   ],
-  "description": "Écoutez ce bouquet d'émissions et de podcasts culturels : littérature, cinéma, arts plastiques, musique, danse, théâtre et bien d'autres sujets. Des entretiens inédits avec les artistes et les créateurs passés au micro de France Culture. Vous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d4/77/88/d47788ca-bc8f-e15a-eae4-c1662d0a20f3/mza_8881298839450214647.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -26,26 +25,18 @@
   ],
   "addedAt": "2026-05-16",
   "updatedAt": "2026-12-16",
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-24",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      15.0,
+      2.6
+    ],
+    "noms": [
+      "France",
+      "Culture",
+      "Radio"
     ]
   }
 }

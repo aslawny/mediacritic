@@ -8,7 +8,6 @@
     "culture",
     "societe"
   ],
-  "description": "Pourquoi on est tous stressés ? Pourquoi acheter un appart devient presque impossible ? Le bac est-il devenu trop facile ? Et qu’est-ce qui se passe vraiment quand on ne marche pas assez ? Sur Elan, nos journalistes Laurie et Arnisa explorent ces sujets du quotidien, pour mieux les comprendre et avancer un peu plus sereinement. Décryptages, histoires, conseils, interviews : bienvenue sur Elan, un podcast d'HugoDécrypte. Abonnez-vous ❤️",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/5c/ef/a8/5cefa8b8-d859-20c8-cd78-3dd247924d31/mza_14878946543915369448.jpeg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -101,28 +100,6 @@
   ],
   "derniere_activite": "2026-12-11",
   "frequence_jours": 24,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-09",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Tu te brosses mal les dents.",
@@ -396,5 +373,19 @@
         "Voiles Dehors"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      20.5,
+      1.8
+    ],
+    "noms": [
+      "Elan",
+      "Laurie",
+      "Arnisa"
+    ]
+  }
 }

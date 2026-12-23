@@ -7,7 +7,6 @@
     "enfants",
     "fiction"
   ],
-  "description": "Mission info, c'est le nouveau podcast d'Okoo ! Chaque semaine, Myriam, Raphäl et Elise décryptent l'actualité : reportages, enquêtes et quiz, toujours dans la bonne humeur !",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/10/34/e6/1034e6e3-02f4-8791-650c-8d0759f685cc/mza_333292429214578736.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -109,5 +108,19 @@
         "Sophie Adenot"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      7.2,
+      1.0
+    ],
+    "noms": [
+      "Myriam",
+      "Raphäl",
+      "Elise"
+    ]
+  }
 }

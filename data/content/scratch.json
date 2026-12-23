@@ -7,7 +7,6 @@
     "musique",
     "critique"
   ],
-  "description": "Podcast animé par Golgoseize. On vous parle des mixtapes du rap français, américains ou venant d'autres pays (et d'autres types de projets hors albums, peut-être), depuis le début du mouvement jusqu'à aujourd'hui. Retrouvez-nous sur Twitter et Instagram",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/0f/34/02/0f3402cd-857d-85df-d104-db9bfd0fa75e/mza_997055284837984259.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -85,26 +84,6 @@
   ],
   "derniere_activite": "2026-11-04",
   "frequence_jours": 14,
-  "avis_publics": {
-    "source": "apple",
-    "boutique": "fr",
-    "tri": "mosthelpful",
-    "releve": "2026-12-23",
-    "extraits": [
-      {
-        "note": 5,
-        "auteur": "DoDo Pseu",
-        "titre": "LAL",
-        "texte": "Je l’attendais sans l’attendre l’épisode avec Lalcko, tellement de choses à dire que vous auriez pu en parler encore pendant une heure. Merci"
-      },
-      {
-        "note": 5,
-        "auteur": "BooskaSOS",
-        "titre": "Incroyable",
-        "texte": "Un concept incroyable qui traite d’un sujet très important dans le rap !!!!"
-      }
-    ]
-  },
   "passages": [
     {
       "t": "E72 : La Fouine - Capitale Du Crime Vol. 2 (avec Genono et Draper The Dopeman)",
@@ -556,5 +535,19 @@
         "Paroles Véritables"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      9.9,
+      1.3
+    ],
+    "noms": [
+      "Golgoseize",
+      "Twitter",
+      "Instagram"
+    ]
+  }
 }

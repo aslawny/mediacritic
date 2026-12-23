@@ -7,7 +7,6 @@
     "cinema",
     "series"
   ],
-  "description": "Jess et Storm vous parlent de films d'horreur.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/52/69/3f/52693fc0-4004-86ff-0aa6-cb5d053c39e4/mza_14350698255320749150.jpg/170x170bb.png",
   "language": "",
   "platforms": {
@@ -84,28 +83,6 @@
   ],
   "derniere_activite": "2026-10-24",
   "frequence_jours": 49,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-21",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "[PALATE CLEANSER] - Citrouille",
@@ -198,5 +175,17 @@
         "Dream Home"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      null,
+      3.3,
+      0.7
+    ],
+    "noms": [
+      "Storm"
+    ]
+  }
 }

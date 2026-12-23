@@ -7,7 +7,6 @@
     "tech",
     "numerique"
   ],
-  "description": "Le Podcast tech et produit pour comprendre comment réussir des projets IT. Hébergé par Ausha. Visitez ausha.co/fr/politique-de-confidentialite pour plus d'informations.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/ae/e0/b4/aee0b4b8-5376-50bd-a07c-fff8525b0e56/mza_7383568364146876416.jpeg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -91,28 +90,6 @@
   ],
   "derniere_activite": "2026-12-11",
   "frequence_jours": 14,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-11",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Avec l’IA, on va enfin construire le logiciel qu’on mérite. Julien Lefebvre #53",
@@ -603,5 +580,18 @@
         "Street Fighter"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      7.2,
+      1.3
+    ],
+    "noms": [
+      "Podcast",
+      "Ausha"
+    ]
+  }
 }

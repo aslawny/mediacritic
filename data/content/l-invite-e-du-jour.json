@@ -8,7 +8,6 @@
     "divertissement",
     "actualite"
   ],
-  "description": "Un(e) ou invité(e) artiste - musicien mais aussi cinéaste, comédien, écrivain, plasticien... - tous les jours à 12h dans Autour de midi",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/59/29/e9/5929e92e-7563-ec36-3118-4c4e9534a7f2/mza_5730196470532624002.jpg/600x600bb.jpg",
   "language": "Actualité du divertissement",
   "platforms": {
@@ -27,28 +26,6 @@
   ],
   "addedAt": "2026-06-06",
   "updatedAt": "2026-12-16",
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-22",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "episodes_recents": [
     {
       "titre": "Nathan Mierdl : \"J'ai passé ma vingtaine avec Richard Strauss, qui est pour moi l'un des maîtres de l'orchestr",
@@ -528,5 +505,17 @@
     }
   ],
   "derniere_activite": "2026-12-10",
-  "frequence_jours": 0
+  "frequence_jours": 0,
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      5.2,
+      2.0
+    ],
+    "noms": [
+      "Autour"
+    ]
+  }
 }

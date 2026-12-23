@@ -8,7 +8,6 @@
     "critique",
     "series"
   ],
-  "description": "Le podcast cinéma qui parle vite mais prend quand même le temps de débattre des sorties de la semaine ! Hébergé par Acast. Visitez acast.com/privacy pour plus d'informations.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/f7/ff/01/f7ff013d-1e3a-2f42-ed7e-8ff8bb01ec17/mza_2366229863245860050.jpeg/600x600bb.jpg",
   "language": "Cinéma : les critiques",
   "platforms": {
@@ -79,32 +78,6 @@
   ],
   "derniere_activite": "2026-12-17",
   "frequence_jours": 7,
-  "avis_publics": {
-    "source": "apple",
-    "boutique": "fr",
-    "tri": "mosthelpful",
-    "releve": "2026-11-03",
-    "extraits": [
-      {
-        "note": 5,
-        "auteur": "melanie_lt",
-        "titre": "Un super podcast sur le cinéma !",
-        "texte": "J’écoute La Perche depuis quelques mois maintenant, et il figure désormais parmi mes écoutes favorites. Je peux suivre l’actualité cinéma, et les différentes critiques m’incitent à aller voir certains films en salle.…"
-      },
-      {
-        "note": 3,
-        "auteur": "No se falta",
-        "titre": "Un peu décu",
-        "texte": "Je suis moins enthousiaste que les autres avis. Les opinions sont intéressantes certes mais le débit et la langue laissent franchement à désirer (sauf la présentatrice). Beaucoup d’à-peu-près et d’anglicismes, de l’énervement, des faux débats.…"
-      },
-      {
-        "note": 5,
-        "auteur": "Marie-Ophélie",
-        "titre": "Mon nouveau RDV cinéma !",
-        "texte": "Merci de ce podcast, je cherchais des gens chill mais connaisseurs pour parler des films et de l’actualité cinéma. Un vrai plaisir pour mes oreilles même en étant dans le milieu de l’exploitation (ce qui met la barre un peu haute) vous avez trouvé la juste mesure entre initiés et…"
-      }
-    ]
-  },
   "passages": [
     {
       "t": "LA BOLA NEGRA, DUNE, DOOMSDAY, et JE VOIS DES IMMEUBLES TOMBER COMME LA FOUDRE",
@@ -489,5 +462,20 @@
         "Shonda Rhimes"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      10.0,
+      3.0
+    ],
+    "focus": [
+      "cinema-series"
+    ],
+    "noms": [
+      "Acast"
+    ]
+  }
 }

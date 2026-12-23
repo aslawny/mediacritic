@@ -8,7 +8,6 @@
     "culture",
     "societe"
   ],
-  "description": "Pour suivre l'actualité, se cultiver ou s'évader, retrouvez-ici tous les contenus audio de la rédaction de 20 Minutes France.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/c5/8a/57/c58a5740-3be4-db61-50cd-496715bc2c5b/mza_13586660434942606415.png/600x600bb.jpg",
   "language": "fr",
   "platforms": {
@@ -481,5 +480,17 @@
         "P'tites Histoires"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      5.3,
+      1.6
+    ],
+    "noms": [
+      "Minutes France"
+    ]
+  }
 }

@@ -7,7 +7,6 @@
     "cinema",
     "series"
   ],
-  "description": "Bienvenue, vous écoutez le podcast filles faciles ! Le principe est simple. Mia, Julie sont deux filles faciles, qui cherchent les red flags de la pop culture. Installez-vous, prenez du pop corn, l'épisode va bientôt commencer.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cb/6c/35/cb6c3542-7732-f6ec-def5-27c7f7e3d317/mza_13526874427430569194.jpg/170x170bb.png",
   "language": "",
   "platforms": {
@@ -118,5 +117,17 @@
         "Bridget Jones"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      7.7,
+      1.2
+    ],
+    "noms": [
+      "Julie"
+    ]
+  }
 }

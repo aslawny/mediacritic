@@ -7,7 +7,6 @@
     "culture",
     "societe"
   ],
-  "description": "La radio libre et sociale de Radio Campus Paris, 93.9 FM.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/fe/ad/b4/feadb46d-38fa-a241-bb4d-bdcae14897d5/mza_15329531224741050513.jpg/600x600bb.jpg",
   "language": "Culture et société",
   "platforms": {
@@ -239,5 +238,18 @@
         "Être Sobre"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "lang": [
+      null,
+      0.5,
+      0.5
+    ],
+    "noms": [
+      "Radio",
+      "Campus",
+      "Paris"
+    ]
+  }
 }

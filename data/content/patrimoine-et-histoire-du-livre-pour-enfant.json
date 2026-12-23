@@ -8,7 +8,6 @@
     "culture",
     "arts"
   ],
-  "description": "Une sélection d'articles parus dans la Revue des livres pour enfants ou dans Takam-Tikou, consacrés à l'Histoire et au patrimoine de la littérature de jeunesse.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/5b/9c/a1/5b9ca18a-5d9f-9c29-33bc-1ac583f70987/mza_13558541753292054269.jpg/600x600bb.jpg",
   "language": "Livres",
   "platforms": {
@@ -64,28 +63,6 @@
   ],
   "derniere_activite": "2017-05-09",
   "frequence_jours": 55,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-26",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Retour sur Périnette - \"Histoire surprenante de cinq moineaux\", du Dr Candèze",
@@ -209,5 +186,18 @@
         "Comtesse de Ségur"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      10.9,
+      0.9
+    ],
+    "noms": [
+      "Revue",
+      "Takam-Tikou"
+    ]
+  }
 }

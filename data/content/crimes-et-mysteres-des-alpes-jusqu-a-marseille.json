@@ -9,7 +9,6 @@
     "culture",
     "documentaire"
   ],
-  "description": "Les grandes affaires criminelles de nos régions, les grands procès, les cold cases, des témoignages, des décryptages, des récits. \"Crimes et mystères, des Alpes jusqu'à Marseille\", c'est le podcast \"faits divers\" du Dauphiné Libéré.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/56/ac/df/56acdfeb-c596-af5f-653f-51d01751d414/mza_13543143412480972562.jpeg/600x600bb.jpg",
   "language": "Criminologie",
   "platforms": {
@@ -75,28 +74,6 @@
   ],
   "derniere_activite": "2025-04-18",
   "frequence_jours": 7,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-09",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "La fusillade du Marly : récit d’un règlement de compte sanglant à Grenoble",
@@ -294,5 +271,19 @@
         "Paul Weisbuch"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      10.2,
+      1.7
+    ],
+    "noms": [
+      "Dauphiné Libéré",
+      "Alpes",
+      "Marseille"
+    ]
+  }
 }

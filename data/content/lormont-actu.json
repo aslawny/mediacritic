@@ -7,7 +7,6 @@
     "politique",
     "societe"
   ],
-  "description": "Lormont Actu, 6 fois par an vous propose une multitude de petits reportages pour découvrir Lormont et ses habitants.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/09/2e/5d/092e5d4c-2f1c-5886-2fbd-f76129778b29/mza_3802618704493309981.jpg/600x600bb.jpg",
   "language": "Gouvernement",
   "platforms": {
@@ -101,5 +100,17 @@
         "Coronavirus Infos"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      4.3,
+      1.0
+    ],
+    "noms": [
+      "Lormont Actu"
+    ]
+  }
 }

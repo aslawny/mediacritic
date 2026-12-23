@@ -7,7 +7,6 @@
     "education",
     "cours"
   ],
-  "description": "Découvrez le podcast qui vous accompagne dans vos révisions du Code de la route ! Cassandra, votre enseignante Ornikar et Lucie, élève de l'auto-école, vous aident à faire le point sur les notions-clés du code et de la conduite. Mises en situations, quiz, conseils, anecdotes et bonnes ondes garanties 😉 Ecoutez, apprenez, conduisez ! Et retrouvez l'ensemble des supports pédagogiques sur www.ornikar.com Hébergé par Audiomeans. Visitez audiomeans.fr/politique-de-confidentialite pour plus d'informations.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/93/f4/28/93f428f5-c2b9-71d1-f37f-ff07931aaa94/mza_7792820645806450586.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -68,26 +67,21 @@
       ]
     }
   ],
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-19",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      18.2,
+      2.0
+    ],
+    "noms": [
+      "Code",
+      "Ornikar",
+      "Lucie",
+      "Ecoutez",
+      "Hébergé",
+      "Audiomeans"
     ]
   }
 }

@@ -68,6 +68,10 @@ def section(d):
         return None
     titre, desc = _n(d.get("title")), _n(d.get("description"))
     tout = f"{titre} {desc}"
+    # Presentation lue a l'import, puis jetee (droits.py) : son verdict est garde.
+    s = d.get("signaux") or {}
+    if s.get("lu") and not desc:
+        return None if EXCLU_TITRE.search(titre) else s.get("section")
     if EXCLU_TITRE.search(titre) or EXCLU_DESC.search(desc):
         return None
     forts = set(FORT.findall(desc))

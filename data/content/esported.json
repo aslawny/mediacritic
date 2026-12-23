@@ -8,7 +8,6 @@
     "culture geek",
     "loisirs"
   ],
-  "description": "Bienvenue dans ESPORTED, un podcast (sympa) qui traite de l'actualité de l'esport en français à travers des interviews. Présenté par Corentin Phalip - twitter.com/Coco_VLR.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/41/d0/80/41d080ff-41d7-4ee3-0774-93dcbbeca3e2/mza_1702487362949619942.jpg/600x600bb.jpg",
   "language": "Jeux vidéo",
   "platforms": {
@@ -201,5 +200,19 @@
         "Esports World Cup"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      5.0,
+      1.3
+    ],
+    "annonce_fr": 1,
+    "noms": [
+      "Corentin Phalip",
+      "ESPORTED"
+    ]
+  }
 }

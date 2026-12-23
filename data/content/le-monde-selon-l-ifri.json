@@ -7,7 +7,6 @@
     "actualite",
     "analyse"
   ],
-  "description": "Bienvenue dans « Le monde selon l’Ifri », un podcast de l’Institut français des relations internationales, présenté par Marc Hecker, directeur adjoint de l'Ifri. Depuis sa création en 1979, l’Ifri (https://www.ifri.org/fr) s’évertue à décrypter le monde. Au fil des décennies, il est devenu l’un des principaux think tanks européens. Chaque année, nous éditons environ 150 publications et organisons autant d’événements qui permettent de mieux appréhender les dynamiques géopolitiques d’aujourd’hui e",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/bc/18/df/bc18df87-a398-8bd5-4632-3a243462324b/mza_17346437074699344089.jpeg/600x600bb.jpg",
   "language": "Actualité : analyses",
   "platforms": {
@@ -83,28 +82,6 @@
   ],
   "derniere_activite": "2026-12-21",
   "frequence_jours": 13,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-04",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Tech, IA et géopolitique : le tournant de 2026",
@@ -557,5 +534,18 @@
         "Africa Corps"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      20.2,
+      3.0
+    ],
+    "annonce_fr": 1,
+    "noms": [
+      "Marc Hecker"
+    ]
+  }
 }

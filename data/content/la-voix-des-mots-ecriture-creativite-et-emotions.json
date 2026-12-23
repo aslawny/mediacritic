@@ -9,7 +9,6 @@
     "arts",
     "fiction"
   ],
-  "description": "La Voix des Mots est un podcast et une newsletter dans lesquels je vous partage mes réflexions, mon quotidien, et mes romans. Je suis Mahuna Vigam (alias Mahuna Poésie), poétesse, romancière, podcasteuse et animatrice d’ateliers d’écriture créatifs et émotionnels. Ici on parlera donc écriture, lecture, bien-être et édition car je vous partagerai aussi ma vie d’autrice. Bienvenue ! mahunapoesie.substack.com",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/f3/15/4b/f3154b22-2242-7082-5fc6-5955c59ab048/mza_16898561393495906261.jpeg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -28,26 +27,18 @@
   ],
   "addedAt": "2026-06-12",
   "updatedAt": "2026-12-16",
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-24",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      16.6,
+      2.2
+    ],
+    "noms": [
+      "Voix des Mots",
+      "Mahuna Vigam",
+      "Mahuna Poésie"
     ]
   }
 }

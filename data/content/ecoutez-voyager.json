@@ -9,7 +9,6 @@
     "societe",
     "sciences"
   ],
-  "description": "Chaque semaine, Lonely Planet explore avec un invité une thématique liée au voyage et propose des idées pour vous donner envie de partir et voyager autrement. À vos casques, écoutez, partez !",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/59/ea/39/59ea390e-ab77-448a-637a-b07879b47ba1/mza_2427866925974310457.jpeg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -112,28 +111,6 @@
   ],
   "derniere_activite": "2021-08-06",
   "frequence_jours": 7,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-22",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "La France hors des sentiers battus",
@@ -214,5 +191,17 @@
         "Charles De Cillia Prise"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      8.7,
+      0.7
+    ],
+    "noms": [
+      "Lonely Planet"
+    ]
+  }
 }

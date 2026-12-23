@@ -8,7 +8,6 @@
     "critique",
     "cinema"
   ],
-  "description": "Le SEUL podcast recap de Canada's Drag Race EN FRANÇAIS!",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/7a/fa/af/7afaaf2d-97e8-bf01-744d-3339888146a4/mza_5233440230883806656.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -464,5 +463,20 @@
         "Canada's Drag Race"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      null,
+      1.3,
+      1.0
+    ],
+    "annonce_fr": 1,
+    "noms": [
+      "Canada's Drag Race",
+      "SEUL",
+      "FRANÇAIS"
+    ]
+  }
 }

@@ -7,7 +7,6 @@
     "sciences",
     "vulgarisation"
   ],
-  "description": "Tous les jours à 15h30 (rediffusion à minuit), retransmission en direct du Chapelet depuis la grotte de Lourdes, en partenariat avec les Sanctuaires. Chaque jour, l'une des quatre méditations des mystères du Rosaire est proposée en communion de prière avec les pèlerins à Lourdes.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/9c/ce/7e/9cce7e31-b39b-14fd-bd1e-18630afe3a59/mza_7570268688289363734.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -48,27 +47,20 @@
   ],
   "derniere_activite": "2026-12-21",
   "frequence_jours": 1,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-19",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+  "passages": [],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      10.9,
+      2.7
+    ],
+    "noms": [
+      "Chapelet",
+      "Lourdes",
+      "Sanctuaires",
+      "Rosaire"
     ]
-  },
-  "passages": []
+  }
 }

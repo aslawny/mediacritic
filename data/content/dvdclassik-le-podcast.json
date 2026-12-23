@@ -9,7 +9,6 @@
     "series",
     "critique"
   ],
-  "description": "Avec le podcast DVDClassik retrouvez des analyses et discussions autour de films marquants du patrimoine cinématographique de tout horizon, ainsi qu'un focus sur les éditions vidéos permettant à ces films d'être à nouveau accessibles aux cinéphiles. Depuis 2003 DVDClassik est le site français de référence du cinéma de patrimoine, référençant plus de 4000 films dans des chroniques écrites et souvent accompagnés de tests vidéos. Retrouvez tous nos tests et chroniques de films ici : https://www.dvdclassik.com/ Hébergé par Ausha. Visitez ausha.co/fr/politique-de-confidentialite pour plus d'informations.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/03/3b/eb/033beb04-da2c-a233-7922-41d11e293acd/mza_17999980545917081914.jpeg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -101,28 +100,6 @@
   ],
   "derniere_activite": "2026-11-23",
   "frequence_jours": 7,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-01",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Novembre 2026 - Robert Altman, Les dernières années",
@@ -518,5 +495,23 @@
         "Companeros de Sergio Corbucci"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      21.7,
+      3.0
+    ],
+    "annonce_fr": 1,
+    "focus": [
+      "cinema-series"
+    ],
+    "noms": [
+      "DVDClassik",
+      "Hébergé",
+      "Ausha"
+    ]
+  }
 }

@@ -235,6 +235,13 @@ def main():
     else:
         die(f"data/content/{slug}.json absent et pas de bloc 'content' dans le manifest")
     if cdata is not None:
+        # Le texte du manifest est le notre : champ prioritaire, jamais ecrase
+        # par l'import (droits.py, 23/12/2026).
+        notre = ((m.get("content") or {}).get("description_mediacritic")
+                 or (m.get("content") or {}).get("description"))
+        if notre and not cdata.get("description_mediacritic"):
+            cdata["description_mediacritic"] = notre
+        cdata.pop("description", None)
         cdata["mediacritic"] = {"ep": ep, "url": f"{BASE}/episodes/{page}"}
         cdata["updatedAt"] = date.today().isoformat()
         cpath.write_text(json.dumps(cdata, ensure_ascii=False, indent=2), encoding="utf-8")

@@ -7,7 +7,6 @@
     "tech",
     "numerique"
   ],
-  "description": "Bienvenue sur le répondeur de Human Coders, le podcast où les développeuses et développeurs donnent leur avis. Dans chaque épisode, je vous pose une question et vous pourrez me répondre par vocales. Que vous soyez dev, étudiant·e, chercheur·euse, retrouvez des témoignages et des partages d'expériences. Pour participer, laisser un message après le bip…",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/be/d6/a7/bed6a7a2-8803-9976-7e6c-f70208309592/mza_17945090412691995885.jpg/600x600bb.jpg",
   "language": "Technologies",
   "platforms": {
@@ -93,28 +92,6 @@
   ],
   "derniere_activite": "2026-11-23",
   "frequence_jours": 27,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-28",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Baromètre PHP 2026 : l'année où l'IA a tout changé - SMALLTALK #11",
@@ -489,5 +466,17 @@
         "Neural Style Transfer"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      16.5,
+      2.2
+    ],
+    "noms": [
+      "Human Coders"
+    ]
+  }
 }

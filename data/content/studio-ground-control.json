@@ -7,7 +7,6 @@
     "culture",
     "societe"
   ],
-  "description": "libres & curieux Studio Ground Control 81, rue du Charolais 75012 Paris",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts123/v4/6c/09/83/6c0983ae-adc2-f691-d8e2-aba22f1b4105/mza_3208547727270998859.jpg/600x600bb.jpg",
   "language": "Culture et société",
   "platforms": {
@@ -91,28 +90,6 @@
   ],
   "derniere_activite": "2024-02-13",
   "frequence_jours": 111,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-11",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Place Des Mobilités",
@@ -214,5 +191,19 @@
         "Service Civique"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      null,
+      0.2,
+      0.2
+    ],
+    "noms": [
+      "Studio Ground Control",
+      "Charolais",
+      "Paris"
+    ]
+  }
 }

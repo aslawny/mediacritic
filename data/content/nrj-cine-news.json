@@ -7,7 +7,6 @@
     "cinema",
     "series"
   ],
-  "description": "Tous les mercredis et les samedis à 12h30 sur NRJ, Bertrand Lesquillons vous prépare aux petits oignons sa sélection de films à voir absolument au cinéma ! Redécouvrez tous les épisodes immédiatement en podcasts !",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/fe/7b/23/fe7b2304-744f-7607-b371-9770bd1a6b57/mza_13806598204197358266.jpg/170x170bb.png",
   "language": "fr-fr",
   "platforms": {
@@ -527,5 +526,18 @@
         "Kyan Kojandi"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      7.8,
+      1.9
+    ],
+    "noms": [
+      "Bertrand Lesquillons",
+      "NRJ"
+    ]
+  }
 }

@@ -7,7 +7,6 @@
     "tech",
     "numerique"
   ],
-  "description": "Bienvenue sur le podcast francophone Hack'n Speak ! Notre but est de partager la voix de nos 'hacker' à travers leurs outils / recherches.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/ec/9e/f0/ec9ef0f4-22f1-fb8f-8a7a-ce9ba5eb699f/mza_17037321942364211259.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -64,28 +63,6 @@
   ],
   "derniere_activite": "2026-08-24",
   "frequence_jours": 33,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-09",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "0x38 Mizu | Recherche de 0days et XSS dans dompurify",
@@ -190,5 +167,18 @@
         "Amat Cama"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      5.8,
+      1.3
+    ],
+    "annonce_fr": 1,
+    "noms": [
+      "Hack'n Speak"
+    ]
+  }
 }

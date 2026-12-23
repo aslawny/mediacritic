@@ -7,7 +7,6 @@
     "running",
     "sport"
   ],
-  "description": "Petit patotage entre amis, ou une autre vision du podcast... Ou quand deux passionnés échangent sur l'univers de la course à pied sous toutes ses formes ! Hébergé par Ausha. Visitez ausha.co/fr/politique-de-confidentialite pour plus d'informations.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/bb/9b/60/bb9b605f-40cd-d576-2578-c586b41c7352/mza_11076857141123676621.jpeg/600x600bb.jpg",
   "language": "Course à pied",
   "platforms": {
@@ -73,28 +72,6 @@
   ],
   "derniere_activite": "2026-12-20",
   "frequence_jours": 31,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-13",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Podcast : petit papotage entre amies avec Gaëlle Terrisse",
@@ -338,5 +315,17 @@
         "Mont Blanc"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      9.7,
+      2.7
+    ],
+    "noms": [
+      "Ausha"
+    ]
+  }
 }

@@ -13,7 +13,6 @@
     "politique",
     "societe"
   ],
-  "description": "Il podcast quotidiano sui fatti più importanti per orientarsi nel mondo, con le voci dei giornalisti del Corriere della Sera.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/67/22/18/672218e0-9ac3-ca3d-e6ae-0a98c122d816/mza_13765113294021382142.jpg/600x600bb.jpg",
   "langue": "it",
   "language": "it",
@@ -65,5 +64,17 @@
   ],
   "derniere_activite": "2026-12-22",
   "frequence_jours": 1,
-  "rafraichiLe": "2026-12-23"
+  "rafraichiLe": "2026-12-23",
+  "signaux": {
+    "lu": 1,
+    "lang": [
+      "it",
+      6.8,
+      1.3
+    ],
+    "noms": [
+      "Corriere",
+      "Sera"
+    ]
+  }
 }

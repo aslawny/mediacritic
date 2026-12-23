@@ -7,7 +7,6 @@
     "aviation",
     "loisirs"
   ],
-  "description": "Le nouveau podcast du \"Journal de l'Aviation\" dédié à l'actualité aéronautique.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f3/c6/f3/f3c6f371-f692-2b7e-2d07-c6e670b60392/mza_2935935911888500717.jpg/600x600bb.jpg",
   "language": "Aviation",
   "platforms": {
@@ -92,28 +91,6 @@
   ],
   "derniere_activite": "2025-12-18",
   "frequence_jours": 0,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-08",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Diriger chez Safran, rêver grand & oser : rencontre avec Florence Minisclou",
@@ -499,5 +476,14 @@
         "Vincent Bamberger"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      4.2,
+      2.3
+    ]
+  }
 }

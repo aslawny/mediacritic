@@ -7,7 +7,6 @@
     "musique",
     "interview"
   ],
-  "description": "Get Busy, fanzine historique du Hip Hop francais, devenu ensuite magazine, revient sous la forme d'un talk show Musique et société.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/14/95/d5/1495d515-f67f-b57c-fdec-0a54c277f27e/mza_16257647922331932925.jpg/600x600bb.jpg",
   "language": "Musique : les interviews",
   "platforms": {
@@ -442,5 +441,19 @@
         "Lou Reed"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      null,
+      1.5,
+      0.5
+    ],
+    "noms": [
+      "Get Busy",
+      "Hip Hop",
+      "Musique"
+    ]
+  }
 }

@@ -8,7 +8,6 @@
     "culture geek",
     "loisirs"
   ],
-  "description": "Podcast Québécois sur les jeux vidéo et la technologie présenté par l'équipe de M2 GAMING.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/61/12/05/6112057e-d70c-63ee-b3c5-100a3d3fb668/mza_4286037485148105405.jpg/600x600bb.jpg",
   "language": "",
   "platforms": {
@@ -584,5 +583,18 @@
         "Game Awards"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      null,
+      3.8,
+      2.0
+    ],
+    "noms": [
+      "Québécois",
+      "GAMING"
+    ]
+  }
 }

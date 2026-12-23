@@ -8,7 +8,6 @@
     "divertissement",
     "actualite"
   ],
-  "description": "Les plus beaux moments culturels de l'antenne sur France Inter. Vous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/44/08/d9/4408d92b-6428-1a05-304e-6e52a202410c/mza_16368369005567908629.jpg/600x600bb.jpg",
   "language": "Actualité du divertissement",
   "platforms": {
@@ -26,26 +25,18 @@
     "séries"
   ],
   "updatedAt": "2026-12-16",
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-09",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      12.0,
+      1.7
+    ],
+    "noms": [
+      "France",
+      "Inter",
+      "Radio"
     ]
   }
 }

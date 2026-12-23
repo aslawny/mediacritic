@@ -8,7 +8,6 @@
     "culture",
     "societe"
   ],
-  "description": "Chaque matin, Marion Gagnot déniche l'histoire folle, la perle, la pépite du jour qui vous fera briller devant vos collègues ou vos amis. Autour d'un café, d'un verre, ou d'une table, vous serez la personne aux mille histoires invraisemblables. Hébergé par Audiomeans. Visitez audiomeans.fr/politique-de-confidentialite pour plus d'informations.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/d6/16/88/d61688c3-67ef-c28c-93de-91fc3001401c/mza_14300996230009516856.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -76,28 +75,6 @@
   ],
   "derniere_activite": "2026-07-03",
   "frequence_jours": 1,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-16",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Un couple grimpe l'Empire State Building pour célébrer l'amour",
@@ -228,5 +205,18 @@
         "Yandra Mahoué"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      18.2,
+      1.4
+    ],
+    "noms": [
+      "Marion Gagnot",
+      "Audiomeans"
+    ]
+  }
 }

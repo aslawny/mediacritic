@@ -8,7 +8,6 @@
     "psychologie",
     "culture"
   ],
-  "description": "Découvre un pote, c'est un podcast animé par Tanguy Joubert et Simon Gasquet dans lequel ils invitent leurs potes pour parler de sujets divers et variés.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/43/f3/ab/43f3ab4c-5051-9445-1f35-67ab06e1d342/mza_800165988178670723.jpg/600x600bb.jpg",
   "language": "Relations",
   "platforms": {
@@ -366,5 +365,18 @@
         "Clément Coulet"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      4.7,
+      1.0
+    ],
+    "noms": [
+      "Tanguy Joubert",
+      "Simon Gasquet"
+    ]
+  }
 }

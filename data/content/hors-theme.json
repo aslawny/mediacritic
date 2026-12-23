@@ -7,7 +7,6 @@
     "developpement personnel",
     "bien-etre"
   ],
-  "description": "Deux copines, mille sujets, zéro fil conducteur. On devait parler d’un truc, mais on s'est complètement égarées… Bref, bienvenue sur Hors Thème. Nouvel épisode un mardi sur deux",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/84/82/4e/84824e05-f61b-3817-c1bf-abb176faba98/mza_1299244070778153891.jpeg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -59,28 +58,19 @@
     }
   ],
   "derniere_activite": "2026-12-15",
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-10",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "frequence_jours": 14,
-  "passages": []
+  "passages": [],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      5.5,
+      0.7
+    ],
+    "noms": [
+      "Hors",
+      "Thème"
+    ]
+  }
 }

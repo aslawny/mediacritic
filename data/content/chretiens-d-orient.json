@@ -7,7 +7,6 @@
     "religion",
     "spiritualite"
   ],
-  "description": "Des émissions religieuses consacrées aux chrétiens d'Orient, diffusées en alternance. Vous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/51/83/15/518315c6-cafd-f652-72e4-f9bdf127117a/mza_5051639552008206735.jpg/170x170bb.png",
   "language": "",
   "platforms": {
@@ -26,28 +25,6 @@
   ],
   "addedAt": "2026-09-14",
   "updatedAt": "2026-12-16",
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-01",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "episodes_recents": [
     {
       "titre": "L'Orient dessiné, avec Jacques Ferrandez",
@@ -177,5 +154,18 @@
     }
   ],
   "derniere_activite": "2026-11-29",
-  "frequence_jours": 14
+  "frequence_jours": 14,
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      11.0,
+      1.0
+    ],
+    "noms": [
+      "Radio",
+      "France"
+    ]
+  }
 }

@@ -6,7 +6,6 @@
   "categories": [
     "business"
   ],
-  "description": "Coup de projecteur sur une actualité économique de la semaine. Pour que tout s’éclaire… ou se complique !",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts122/v4/e7/53/46/e75346dc-0086-53e2-edcc-6341315fd09b/mza_6547900655615239595.jpg/600x600bb.jpg",
   "language": "Affaires",
   "platforms": {
@@ -24,26 +23,13 @@
     "business"
   ],
   "updatedAt": "2026-12-16",
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-04",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      5.6,
+      1.5
     ]
   }
 }

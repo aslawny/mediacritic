@@ -9,7 +9,6 @@
     "actualite",
     "societe"
   ],
-  "description": "Un podcast et cinq voix qui se succèdent pour vous parler de cinéma, musique, littérature, podcast, spectacle. Des chroniques ciselées pour chaque univers. Bienvenue dans Puzzle",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/9e/10/24/9e102409-179a-97e0-3dc4-5b447d1b390c/mza_17755212056915322942.jpeg/600x600bb.jpg",
   "language": "Actualité du divertissement",
   "platforms": {
@@ -96,32 +95,6 @@
   ],
   "derniere_activite": "2025-04-18",
   "frequence_jours": 58,
-  "avis_publics": {
-    "source": "apple",
-    "boutique": "fr",
-    "tri": "mosthelpful",
-    "releve": "2026-12-21",
-    "extraits": [
-      {
-        "note": 5,
-        "auteur": "JeanZeid",
-        "titre": "Pour les curieux",
-        "texte": "C’est vif, parfois drôle, varié, rythme, un ton très chouette pour parler culture, ça fait du bien en ce moment."
-      },
-      {
-        "note": 5,
-        "auteur": "Mirage2002",
-        "titre": "Bravo Puzzle",
-        "texte": "J’aime beaucoup le principe de plusieurs chroniqueurs pour parler de l’actualité culturelle. Bravo Puzzle!"
-      },
-      {
-        "note": 5,
-        "auteur": "ElsaToinou83",
-        "titre": "Enfin de l’actu culturelle !",
-        "texte": "Super idée que de compiler en un podcast le ciné les livres le théâtre les podcast et les artistes ! 👌👌👌"
-      }
-    ]
-  },
   "passages": [
     {
       "t": "Retrouvez « J’ai rêvé trop fort », le nouveau podcast de Bababam",
@@ -604,5 +577,20 @@
         "Aaron Sorkin"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      7.3,
+      2.3
+    ],
+    "focus": [
+      "cinema-series"
+    ],
+    "noms": [
+      "Puzzle"
+    ]
+  }
 }

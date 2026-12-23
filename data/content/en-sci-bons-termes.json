@@ -9,7 +9,6 @@
     "sciences",
     "vulgarisation"
   ],
-  "description": "Bienvenue sur ce podcast portant sur la communication de la science. La version vidéo est disponible sur la chaine YouTube Sci+",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts122/v4/54/2b/08/542b08b7-ab39-c93e-cd54-9c406ce24b99/mza_5680565141289230235.jpeg/600x600bb.jpg",
   "language": "Cours",
   "platforms": {
@@ -87,28 +86,6 @@
   ],
   "derniere_activite": "2025-01-13",
   "frequence_jours": 14,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-07",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Compter, c'est simple, mais pas pendant une pandémie. Voici pourquoi",
@@ -351,5 +328,18 @@
         "Pierre Kerner"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      4.5,
+      1.7
+    ],
+    "noms": [
+      "YouTube",
+      "Sci"
+    ]
+  }
 }

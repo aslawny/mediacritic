@@ -8,7 +8,6 @@
     "societe",
     "actualite"
   ],
-  "description": "Le podcast indépendant fun et politique par Julien Paniac, avec des discussions sur l'actu et des jeux.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/0a/c6/82/0ac68220-eb31-a440-9c23-d3f852851f24/mza_2314900171821651220.jpg/600x600bb.jpg",
   "language": "Politique",
   "platforms": {
@@ -86,28 +85,6 @@
   ],
   "derniere_activite": "2026-11-13",
   "frequence_jours": 14,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-01",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "57 - D’ultra-gauche, de méga-gauche, de gôgôgôche",
@@ -522,5 +499,17 @@
         "Assemblée Nationale"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      6.7,
+      1.0
+    ],
+    "noms": [
+      "Julien Paniac"
+    ]
+  }
 }

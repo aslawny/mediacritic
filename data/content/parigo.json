@@ -8,7 +8,6 @@
     "societe",
     "actualite"
   ],
-  "description": "&lt;p&gt;Métro, RER, voiture, vélo, trottinette... Chaque semaine, Bertrand Lambert explore les évolutions et révolutions de la mobilité urbaine.&lt;/p&gt;&lt;p&gt;🎙️Un nouvel épisode en version podcast tous les lundis matins.&lt;/p&gt;&lt;p&gt;📺 Vous pouvez également retrouver Parigo en vidéo sur france·tv : &lt;a rel=\"nofollow\" href=\"https://www.france.tv/france-3/paris-ile-de-france/parigo/\"&gt;https://www.france.tv/france-3/paris-ile-de-france/parigo/&lt;/a&gt;&lt;/p&gt;",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ba/e7/87/bae787e1-694c-dc85-b20f-1eb5b4ce3a15/mza_10424232951817623029.jpg/600x600bb.jpg",
   "language": "Culture et société",
   "platforms": {
@@ -60,28 +59,6 @@
   ],
   "derniere_activite": "2026-12-21",
   "frequence_jours": 7,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-10",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "L’histoire de la gare de l’Est, de la Grande guerre à la grande vitesse",
@@ -289,5 +266,20 @@
         "Bertrand Lambert"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      5.3,
+      2.0
+    ],
+    "noms": [
+      "Bertrand Lambert",
+      "RER",
+      "Vous",
+      "Parigo"
+    ]
+  }
 }

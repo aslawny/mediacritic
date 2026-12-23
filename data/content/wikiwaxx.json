@@ -8,7 +8,6 @@
     "critique",
     "histoire"
   ],
-  "description": "WikiWaxx un nouveau podcast RTL2 où à chaque épisode Waxx nous raconte un instant, un album ou un morceau d'un artiste culte. Hébergé par Audiomeans. Visitez audiomeans.fr/politique-de-confidentialite pour plus d'informations.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/72/35/f5/7235f593-bcd6-b659-d1ba-f20293a05410/mza_10396033899100538350.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -85,28 +84,6 @@
   ],
   "derniere_activite": "2026-12-14",
   "frequence_jours": 7,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-05",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Link Wray : le guitariste qui a changé le son du rock",
@@ -455,5 +432,19 @@
         "Jeff Bridges"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      8.0,
+      1.4
+    ],
+    "noms": [
+      "RTL2",
+      "Waxx",
+      "Audiomeans"
+    ]
+  }
 }

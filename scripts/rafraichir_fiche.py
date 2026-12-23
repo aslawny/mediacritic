@@ -2,18 +2,18 @@
 # -*- coding: utf-8 -*-
 """
 Met a jour la fiche d'une emission a la demande : note Apple et nombre de
-notes, avis d'auditeurs, abonnes YouTube, derniers episodes. Appele par
+notes, abonnes YouTube, derniers episodes. Appele par
 du_jour.py sur l'emission retenue, juste avant sa publication (demande de
 l'utilisateur, 08/11/2026) : le podcast du jour ne doit pas afficher des
 chiffres vieux de plusieurs semaines.
 
 Garde-fous :
   - une source muette ou bridee N'EFFACE RIEN : Apple renvoie parfois zero avis
-    pour un podcast qui en a des milliers (voir enrich_avis.py) ;
+    pour un podcast qui en a des milliers ;
   - memes sources que les enrichisseurs : note Apple seulement, jamais celle
     d'une autre plateforme ;
-  - fiche critiquee par MediaCritic : pas d'avis du public (regle
-    d'enrich_avis.py et de bloc_avis : notre verdict prime).
+  - jamais de texte d'auditeur ni d'editeur : seulement des chiffres et des
+    titres d'episodes (droits.py, 23/12/2026).
 
 Usage :
   python scripts/rafraichir_fiche.py slug1 slug2 ...
@@ -91,7 +91,6 @@ def stats_youtube(channel_id):
 def rafraichir(slug, ecrire=True):
     """Met a jour la fiche ; renvoie {champ: (avant, apres)} des changements."""
     from collect_data import fetch_apple_rating_page
-    from enrich_avis import avis_apple
     from enrich_episodes import episodes_podcast, episodes_youtube
 
     p = DATA / "content" / f"{slug}.json"
@@ -112,13 +111,6 @@ def rafraichir(slug, ecrire=True):
         note, nb = fetch_apple_rating_page(tid)
         poser(apple, "rating", note)
         poser(apple, "ratingCount", nb)
-        if not d.get("mediacritic"):
-            bloc, _ = avis_apple(int(tid), timeout=10)
-            if bloc:                    # rien trouve : on garde l'existant
-                anciens = (d.get("avis_publics") or {}).get("extraits")
-                d["avis_publics"] = bloc
-                if bloc["extraits"] != anciens:
-                    faits["avis"] = (len(anciens or []), len(bloc["extraits"]))
 
     yt = pf.get("youtube") or {}
     cid = yt.get("channelId")

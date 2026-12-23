@@ -8,7 +8,6 @@
     "culture",
     "societe"
   ],
-  "description": "Une webTV pour decouvrir le Canada sous tous ses aspects - A webTV to discover Canada in all its ways.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/10/9c/b4/109cb438-685e-97a7-a352-41298e1d62f4/mza_7692831136917786861.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -400,5 +399,17 @@
         "Au Canada"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      5.5,
+      1.2
+    ],
+    "noms": [
+      "Canada"
+    ]
+  }
 }

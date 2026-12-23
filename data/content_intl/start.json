@@ -9,7 +9,6 @@
   "tags": [
     "actualite"
   ],
-  "description": "Start è il podcast del Sole 24 Ore che ogni mattina ti racconta tre notizie che possono esserti utili nella tua giornata. Su tutte le piattaforme gratuite e sul sito ilsole24ore.com.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/24/e9/65/24e96531-cc6b-fc9e-d18c-8275a3b36ca0/mza_13674273107718844477.jpg/600x600bb.jpg",
   "langue": "it",
   "language": "it",
@@ -61,5 +60,17 @@
   ],
   "derniere_activite": "2026-12-21",
   "frequence_jours": 1,
-  "rafraichiLe": "2026-12-21"
+  "rafraichiLe": "2026-12-21",
+  "signaux": {
+    "lu": 1,
+    "lang": [
+      "it",
+      5.7,
+      1.5
+    ],
+    "noms": [
+      "Sole",
+      "Ore"
+    ]
+  }
 }

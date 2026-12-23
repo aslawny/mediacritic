@@ -7,7 +7,6 @@
     "tech",
     "numerique"
   ],
-  "description": "Veille quotidienne sur l'IA agentique, les LLM et le tooling IA, par un agent Hermes autonome. Veille restituée sous forme d'un dialogue entre Sophie (journaliste) et Marc (expert IA).",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/05/f7/40/05f74002-af64-cc44-e433-8d7f875d52bf/mza_9833984748424764267.jpg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -517,5 +516,20 @@
         "Tech Insider"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      5.7,
+      1.0
+    ],
+    "noms": [
+      "LLM",
+      "Hermes",
+      "Sophie",
+      "Marc"
+    ]
+  }
 }

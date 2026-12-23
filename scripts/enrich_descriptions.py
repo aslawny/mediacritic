@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Remplit au fil de l'eau les descriptions manquantes des fiches du catalogue.
+Lit au fil de l'eau la presentation des emissions pour en tirer des SIGNAUX
+(langue, section, noms propres : droits.signaux). Depuis le 23/12/2026, le texte
+de l'editeur n'est ni enregistre ni publie. Historique ci-dessous.
 
 Constat a l'origine : 5 991 fiches sur 8 377 (71 %) avaient une description
 totalement vide. Leur page affichait un titre « A propos de X » suivi de rien
@@ -28,6 +30,9 @@ import urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import date, timedelta
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).parent))
+import droits  # noqa: E402
 
 ROOT = Path(__file__).parent.parent
 DATA = ROOT / "data" / "content"
@@ -211,7 +216,7 @@ def enrich(limit=400, dry_run=False, verbose=True):
         except Exception:
             continue
         slug = d.get("slug")
-        if not slug or len((d.get("description") or "").strip()) >= MIN_UTILE:
+        if not slug or d.get("signaux"):
             continue
         marque = etat.get(slug)
         if marque == "ok" or (isinstance(marque, str) and marque > seuil):
@@ -252,6 +257,7 @@ def enrich(limit=400, dry_run=False, verbose=True):
         if not dry_run:
             path, d = fiches[slug]
             d["description"] = txt
+            droits.normaliser(d)       # signaux gardes, texte jete (23/12/2026)
             path.write_text(json.dumps(d, ensure_ascii=False, indent=2),
                             encoding="utf-8")
 
@@ -326,7 +332,7 @@ def _est_vide(f):
         d = json.loads(open(f, encoding="utf-8-sig").read())
     except Exception:
         return False
-    return len((d.get("description") or "").strip()) < MIN_UTILE
+    return not d.get("signaux")
 
 
 def main():

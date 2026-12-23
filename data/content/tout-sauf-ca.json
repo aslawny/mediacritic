@@ -9,7 +9,6 @@
     "actualite",
     "culture"
   ],
-  "description": "Bienvenue dans Tout sauf ça 🌟 Nous c’est Khala et Juliette ! Chaque semaine, on se retrouve en live pour commenter des actus, débattre de sujets improbables et partager nos opinions (souvent) non sollicitées. Amour, sport, internet, société, gossip ou tendances du moment : on prend des sujets très “cold” et on essaie de les rendre un peu plus “hot”. Entre deux, on goûte une sucrerie, on tire les cartes avec un jeu random, et on laisse aussi intervenir notre ministre de l’intérieur (le chat de Khala).",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/14/fa/fd/14fafd75-476f-04fb-46f3-33d0869553f5/mza_14672536387555942848.png/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -84,28 +83,6 @@
   ],
   "derniere_activite": "2026-12-11",
   "frequence_jours": 7,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-21",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Lujipeka : est-il bon cuisinier, sa night routine, futur réalisateur ?",
@@ -143,5 +120,20 @@
         "Zachz Winner"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      21.4,
+      3.3
+    ],
+    "noms": [
+      "Tout",
+      "Nous",
+      "Khala",
+      "Juliette"
+    ]
+  }
 }

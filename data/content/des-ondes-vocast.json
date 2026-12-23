@@ -9,7 +9,6 @@
     "actualite",
     "tech"
   ],
-  "description": "La radio d'hier, d'aujourd'hui et de demain, en un podcast. Des archives qui ont marqué la bande FM aux discussions autour des futurs possibles du média, \"Des Ondes Vocast\" est dédié aux passionnés de radio. Retrouvez le projet Vocast sur https://vocast.fr",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d6/3a/0c/d63a0c5f-fb7a-258a-94e8-cfec47c8f3b5/mza_1716847291133938137.jpg/600x600bb.jpg",
   "language": "Actualité du divertissement",
   "platforms": {
@@ -99,28 +98,6 @@
   ],
   "derniere_activite": "2026-12-08",
   "frequence_jours": 0,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-11-30",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
-    ]
-  },
   "passages": [
     {
       "t": "Interview Sophie Gaillard",
@@ -549,5 +526,17 @@
         "Marion Gagnot"
       ]
     }
-  ]
+  ],
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      12.0,
+      1.3
+    ],
+    "noms": [
+      "Ondes Vocast"
+    ]
+  }
 }

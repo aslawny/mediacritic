@@ -20,7 +20,7 @@ LIEN_ADULTE = re.compile(
     r"(?<![a-z0-9-])(?:onlyfans\.com|fansly\.com|manyvids\.com|mym\.fans|justfor\.fans|loyalfans\.com|fanvue\.com"
     r"|fancentro\.com|clips4sale\.com|chaturbate\.com|stripchat\.com)(?![a-z0-9-])", re.I)
 TRACES = ["sujets_archive", "sujets_fiches", "_dates_apple", "_desc_state", "_eps_state", "_feed_langs",
-          "_feed_urls", "_avis_state", "_avis_epuises", "_apple_genres", "_apple_sans_episodes"]
+          "_feed_urls", "_apple_genres", "_apple_sans_episodes"]
 
 
 def _lire():

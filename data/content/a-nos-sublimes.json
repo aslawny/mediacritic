@@ -7,7 +7,6 @@
     "arts",
     "culture"
   ],
-  "description": "Depuis toujours, je suis fascinée par ce que l’art ou la nature peut procurer. La force que l’on peut ressentir face à un tableau, à l’écoute d’une musique ou devant la grandeur d’un ciel. À 20 ans, je décidais de consacrer mon temps à ce sujet, en philosophie esthétique: le sublime Aujourd’hui, dans ma vie de peintre, c’est la rencontre avec les visiteurs, dans mon atelier qui devient ma plus belle expérience. C’est d’entrevoir dans leur regard ce qu’ils ressentent, ce qui les émeut, ce qu’ils retrouvent dans l’abstrait... Alors j’ai décidé d’inviter à ces moments, de converser sur le sensible,et de revenir à nos sublimes.​",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/fc/d6/bb/fcd6bbad-9161-c81e-21a5-43dcbea89325/mza_9600303074647712995.jpeg/170x170bb.png",
   "language": "fr",
   "platforms": {
@@ -97,26 +96,16 @@
     }
   ],
   "frequence_jours": 7,
-  "avis_publics": {
-    "epuise": true,
-    "releve": "2026-12-17",
-    "sources_tentees": [
-      "apple:fr/mosthelpful",
-      "apple:fr/mostrecent",
-      "apple:be/mosthelpful",
-      "apple:be/mostrecent",
-      "apple:ch/mosthelpful",
-      "apple:ch/mostrecent",
-      "apple:ca/mosthelpful",
-      "apple:ca/mostrecent",
-      "apple:lu/mosthelpful",
-      "apple:lu/mostrecent",
-      "apple:gb/mosthelpful",
-      "apple:gb/mostrecent",
-      "apple:us/mosthelpful",
-      "apple:us/mostrecent",
-      "apple:mc/mosthelpful",
-      "apple:mc/mostrecent"
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      "fr",
+      38.8,
+      4.8
+    ],
+    "noms": [
+      "Aujourd’hui"
     ]
   }
 }
