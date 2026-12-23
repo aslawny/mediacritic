@@ -30,6 +30,16 @@
   "updatedAt": "2026-12-16",
   "episodes_recents": [
     {
+      "titre": "Sergey Levine – Will we unlock general-purpose robotics in 2027?",
+      "date": "2026-12-22",
+      "noms": [
+        "Sergey Levine",
+        "Physical Intelligence"
+      ],
+      "audio": "https://api.substack.com/feed/podcast/230458923/0ecfe437405b853df27db74ebbda5dbe.mp3",
+      "duree": 4246
+    },
+    {
       "titre": "Anthropic & OpenAI should release their secret internal models",
       "date": "2026-12-02",
       "audio": "https://api.substack.com/feed/podcast/227563037/a15bd71eb890f0948f07c812a593a50e.mp3",
@@ -72,15 +82,9 @@
       ],
       "audio": "https://api.substack.com/feed/podcast/225196123/e31fdeb36d2d8a60f107c733c706a545.mp3",
       "duree": 5925
-    },
-    {
-      "titre": "The avalanche that hit math is coming for AI development",
-      "date": "2026-11-13",
-      "audio": "https://api.substack.com/feed/podcast/224624765/6681869400340558d9a7bc295e9a3127.mp3",
-      "duree": 2666
     }
   ],
-  "derniere_activite": "2026-12-02",
+  "derniere_activite": "2026-12-22",
   "frequence_jours": 7,
   "avis_publics": {
     "epuise": true,
@@ -105,6 +109,14 @@
     ]
   },
   "passages": [
+    {
+      "t": "Sergey Levine – Will we unlock general-purpose robotics in 2027?",
+      "d": "2026-12-22",
+      "n": [
+        "Sergey Levine",
+        "Physical Intelligence"
+      ]
+    },
     {
       "t": "AI researchers debate what we should do next – Daniel Kokotajlo and Ege Erdil",
       "d": "2026-11-27",
@@ -469,15 +481,6 @@
         "Casey Handmer",
         "Terraform Industries",
         "Physical Intelligence"
-      ]
-    },
-    {
-      "t": "Artificial meat is harder than artificial intelligence — Lewis Bollard",
-      "d": "2025-08-07",
-      "n": [
-        "Lewis Bollard",
-        "Open Philanthropy’s",
-        "Farmed Animal Welfare"
       ]
     }
   ]

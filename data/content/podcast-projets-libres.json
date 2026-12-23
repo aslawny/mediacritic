@@ -28,6 +28,20 @@
   "updatedAt": "2026-12-19",
   "episodes_recents": [
     {
+      "titre": "80 - [Associations] Réensauvager internet avec Framasoft !",
+      "date": "2026-12-13",
+      "noms": [
+        "Big Tech",
+        "L’histoire de Peertube Framasoft",
+        "Cory Doctorow",
+        "Fediday Berlin",
+        "Projets Libres",
+        "Bluesky Vidéos Agenda Email"
+      ],
+      "audio": "https://op3.dev/e,pg=e2796a73-b1c4-5dbd-8a5c-bf05949b10d0/podcast.projets-libres.org/audio/@projetslibres/80-associations-reensauvager-internet-avec-framasoft.mp3",
+      "duree": 4467
+    },
+    {
       "titre": "79 - [Associations] L'association Wordpress France (WPFR)",
       "date": "2026-11-30",
       "noms": [
@@ -78,22 +92,21 @@
       ],
       "audio": "https://op3.dev/e,pg=e2796a73-b1c4-5dbd-8a5c-bf05949b10d0/podcast.projets-libres.org/audio/@projetslibres/76-fediverse-wordpress-ta-maison-dans-le-web-social.mp3",
       "duree": 1236
-    },
-    {
-      "titre": "75 - [AI et Open Source] L'IA générative, opportunité ou menace pour l'Open Source ?",
-      "date": "2026-09-28",
-      "noms": [
-        "Marie-Alice Blete",
-        "Projets Libres",
-        "Bluesky Vidéos Agenda Email"
-      ],
-      "audio": "https://op3.dev/e,pg=e2796a73-b1c4-5dbd-8a5c-bf05949b10d0/podcast.projets-libres.org/audio/@projetslibres/75-ai-et-open-source-dialogues-ia-episode-1.mp3",
-      "duree": 4645
     }
   ],
-  "derniere_activite": "2026-11-30",
-  "frequence_jours": 14,
+  "derniere_activite": "2026-12-13",
+  "frequence_jours": 13,
   "passages": [
+    {
+      "t": "80 - [Associations] Réensauvager internet avec Framasoft !",
+      "d": "2026-12-13",
+      "n": [
+        "Big Tech",
+        "L’histoire de Peertube Framasoft",
+        "Cory Doctorow",
+        "Fediday Berlin"
+      ]
+    },
     {
       "t": "79 - [Associations] L'association Wordpress France (WPFR)",
       "d": "2026-11-30",
@@ -435,7 +448,7 @@
       ]
     },
     {
-      "t": "35 - Une introduction au projet OpenStreetMap",
+      "t": "35 - [Communs] Une introduction au projet OpenStreetMap",
       "d": "2024-12-10",
       "n": [
         "Christian Quest"
@@ -482,16 +495,6 @@
       "d": "2024-09-01",
       "n": [
         "Jerry Do It Together"
-      ]
-    },
-    {
-      "t": "03 [REDIFF] Le métier de Technical Writer - Fabrice Flore-Thébault - RED HAT",
-      "d": "2024-08-04",
-      "n": [
-        "Technical Writer",
-        "Fabrice Flore-Thébault",
-        "Red Hat",
-        "Art Libre"
       ]
     }
   ]

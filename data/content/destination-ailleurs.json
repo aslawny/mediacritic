@@ -28,13 +28,51 @@
   "updatedAt": "2026-12-16",
   "episodes_recents": [
     {
+      "titre": "La Vendée de Céline Landreau",
+      "date": "2026-12-20",
+      "noms": [
+        "Céline Landreau",
+        "Adrien Dagbert"
+      ],
+      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/abe92ff7-6cf7-40e8-8268-6ccb61fe672d.mp3?_=1797498781",
+      "duree": 1237
+    },
+    {
+      "titre": "Vauville trésor du Cotentin",
+      "date": "2026-12-13",
+      "noms": [
+        "Éric Pellerin de Turckheim",
+        "Jardin de Vauville",
+        "Jacques Prévert",
+        "Marine Rivière",
+        "Plantation Petite Rivière"
+      ],
+      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/c3adfdad-0df9-48cf-bce7-10119bdddb1f.mp3?_=1796650981",
+      "duree": 1322
+    },
+    {
+      "titre": "Irlande à pas de géant",
+      "date": "2026-12-13",
+      "noms": [
+        "Mick Langan",
+        "Wild Atlantic Way",
+        "Chaussée des Géants",
+        "Irlande du Nord",
+        "Joseph Doverman"
+      ],
+      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/9ed26476-a1f9-482d-8b90-600ab37c82bd.mp3?_=1796650081",
+      "duree": 1277
+    },
+    {
       "titre": "Morvan, terre de sapins",
       "date": "2026-12-06",
       "noms": [
+        "Martin Naudet",
         "Codirigeant des Pépinières Naudet",
         "Noël du Morvan",
         "Maud Domingues",
         "L'échappée Morvan",
+        "Pierre Marchand",
         "Sophie Jovillard"
       ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/cd128919-a14a-421b-8fac-d76623f1dd57.mp3?_=1796483881",
@@ -44,52 +82,56 @@
       "titre": "Week-end à Prague",
       "date": "2026-12-06",
       "noms": [
+        "Jehanne Feildel",
+        "Katka Neveu",
         "Prague Accueil",
         "Café Slavia",
+        "Ecoutez Destination",
         "Sophie Jovillard"
       ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/1bf80411-3fff-40d8-b449-021b7ea78c38.mp3?_=1796483281",
       "duree": 1581
-    },
-    {
-      "titre": "Savoie, 20.000 lieues sous les glaces",
-      "date": "2026-11-29",
-      "noms": [
-        "Persillé de Tignes"
-      ],
-      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/17f6d7dd-e7f4-4280-bbed-7aff4b202218.mp3?_=1796025781",
-      "duree": 1383
-    },
-    {
-      "titre": "Islande, terre de feu",
-      "date": "2026-11-29",
-      "noms": [
-        "Sophie Jovillard"
-      ],
-      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/647e9079-ef47-4695-a325-aba58534c9c8.mp3?_=1795827181",
-      "duree": 1380
-    },
-    {
-      "titre": "Mexique et mariachis",
-      "date": "2026-11-22",
-      "noms": [
-        "Alicia Leos",
-        "Arriera Somos",
-        "Indra Carrillo",
-        "Écoutez Destination",
-        "Sophie Jovillard"
-      ],
-      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/e64c87f9-a5f7-448e-9341-6bad91a7be87.mp3?_=1795424883",
-      "duree": 1352
     }
   ],
-  "derniere_activite": "2026-12-06",
-  "frequence_jours": 0,
+  "derniere_activite": "2026-12-20",
+  "frequence_jours": 6,
   "passages": [
+    {
+      "t": "La Vendée de Céline Landreau",
+      "d": "2026-12-20",
+      "n": [
+        "Vendée de Céline Landreau",
+        "Céline Landreau",
+        "Adrien Dagbert"
+      ]
+    },
+    {
+      "t": "Vauville trésor du Cotentin",
+      "d": "2026-12-13",
+      "n": [
+        "Éric Pellerin de Turckheim",
+        "Jardin de Vauville",
+        "Jacques Prévert",
+        "Marine Rivière",
+        "Plantation Petite Rivière"
+      ]
+    },
+    {
+      "t": "Irlande à pas de géant",
+      "d": "2026-12-13",
+      "n": [
+        "Mick Langan",
+        "Wild Atlantic Way",
+        "Chaussée des Géants",
+        "Irlande du Nord",
+        "Joseph Doverman"
+      ]
+    },
     {
       "t": "Morvan, terre de sapins",
       "d": "2026-12-06",
       "n": [
+        "Martin Naudet",
         "Codirigeant des Pépinières Naudet",
         "Noël du Morvan",
         "Maud Domingues",
@@ -100,15 +142,29 @@
       "t": "Week-end à Prague",
       "d": "2026-12-06",
       "n": [
+        "Jehanne Feildel",
+        "Katka Neveu",
         "Prague Accueil",
-        "Café Slavia"
+        "Café Slavia",
+        "Ecoutez Destination"
       ]
     },
     {
       "t": "Savoie, 20.000 lieues sous les glaces",
       "d": "2026-11-29",
       "n": [
+        "Alban Michon",
+        "Anémone Marmottan",
         "Persillé de Tignes"
+      ]
+    },
+    {
+      "t": "Islande, terre de feu",
+      "d": "2026-11-29",
+      "n": [
+        "Ael Kermarec",
+        "Olivier Gruau",
+        "Ecoutez Destination"
       ]
     },
     {

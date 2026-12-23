@@ -30,13 +30,38 @@
   "updatedAt": "2026-12-22",
   "episodes_recents": [
     {
+      "titre": "[SÉANCE SPÉCIALE] La bola negra - Javier Ambrossi & Javier Calvo",
+      "date": "2026-12-19",
+      "noms": [
+        "Bola Negra",
+        "Javier Ambrossi",
+        "Javier Calvo",
+        "Golden Globes"
+      ],
+      "audio": "https://sphinx.acast.com/p/open/s/673216d09e7b27e0ace836f4/e/6b243e1c0651d777db572384/media.mp3",
+      "duree": 3643
+    },
+    {
+      "titre": "[SÉANCE SPÉCIALE] Uncut gems - Josh & Benny Safdie - avec Nicolas Moreno",
+      "date": "2026-12-11",
+      "noms": [
+        "Nicolas Moreno",
+        "Uncut Gems",
+        "Marty Supreme",
+        "Smashing Machine"
+      ],
+      "audio": "https://sphinx.acast.com/p/open/s/673216d09e7b27e0ace836f4/e/6b19f4fd337dbc83eed20b2c/media.mp3",
+      "duree": 7244
+    },
+    {
       "titre": "[SÉANCE SPÉCIALE] Fatherland - Paweł Pawlikowski",
       "date": "2026-12-04",
       "noms": [
         "Après Ida",
         "Cold War",
         "Festival de Cannes",
-        "Thomas Mann"
+        "Thomas Mann",
+        "Adolf Hitler"
       ],
       "audio": "https://sphinx.acast.com/p/open/s/673216d09e7b27e0ace836f4/e/6b11c56bc67dfb838024467e/media.mp3",
       "duree": 3806
@@ -62,31 +87,10 @@
       ],
       "audio": "https://sphinx.acast.com/p/open/s/673216d09e7b27e0ace836f4/e/6af659dc79bddcbf539c880f/media.mp3",
       "duree": 3433
-    },
-    {
-      "titre": "[SÉANCE SPÉCIALE] Moulin - László Nemes",
-      "date": "2026-10-31",
-      "noms": [
-        "Seconde Guerre",
-        "Après Les Rayons",
-        "Fils de Saul",
-        "Jean Moulin"
-      ],
-      "audio": "https://sphinx.acast.com/p/open/s/673216d09e7b27e0ace836f4/e/6ae3e9b3309881b50b0618ab/media.mp3",
-      "duree": 3788
-    },
-    {
-      "titre": "[HORS-SERIE] Festival Lumière 2026 #5 - Les frères Coen - Partie 2",
-      "date": "2026-10-18",
-      "noms": [
-        "Inside Llewyn Davis"
-      ],
-      "audio": "https://sphinx.acast.com/p/open/s/673216d09e7b27e0ace836f4/e/6ad3fef39b01a2afaef2b3b5/media.mp3",
-      "duree": 5579
     }
   ],
-  "derniere_activite": "2026-12-04",
-  "frequence_jours": 3,
+  "derniere_activite": "2026-12-19",
+  "frequence_jours": 6,
   "avis_publics": {
     "epuise": true,
     "releve": "2026-12-16",
@@ -111,13 +115,35 @@
   },
   "passages": [
     {
+      "t": "[SÉANCE SPÉCIALE] La bola negra - Javier Ambrossi & Javier Calvo",
+      "d": "2026-12-19",
+      "n": [
+        "Javier Ambrossi",
+        "Javier Calvo",
+        "Bola Negra",
+        "Golden Globes"
+      ]
+    },
+    {
+      "t": "[SÉANCE SPÉCIALE] Uncut gems - Josh & Benny Safdie - avec Nicolas Moreno",
+      "d": "2026-12-11",
+      "n": [
+        "Benny Safdie",
+        "Nicolas Moreno",
+        "Uncut Gems",
+        "Marty Supreme",
+        "Smashing Machine"
+      ]
+    },
+    {
       "t": "[SÉANCE SPÉCIALE] Fatherland - Paweł Pawlikowski",
       "d": "2026-12-04",
       "n": [
         "Après Ida",
         "Cold War",
         "Festival de Cannes",
-        "Thomas Mann"
+        "Thomas Mann",
+        "Adolf Hitler"
       ]
     },
     {
@@ -519,13 +545,6 @@
         "John Carpenter",
         "Big John",
         "Prince des Ténèbres"
-      ]
-    },
-    {
-      "t": "[RETROSPECTIVE] John Carpenter #1 - Maitre de nos peurs et des imaginaires",
-      "d": "2024-08-05",
-      "n": [
-        "John Carpenter"
       ]
     }
   ]

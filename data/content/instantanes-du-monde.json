@@ -30,6 +30,38 @@
   "updatedAt": "2026-12-16",
   "episodes_recents": [
     {
+      "titre": "Instantanés du monde à Trou Chenille (Île Maurice)",
+      "date": "2026-12-20",
+      "noms": [
+        "Morne Brabant",
+        "Tristan Bréville",
+        "Denis Deygout",
+        "Corinne Valarino",
+        "Anne Bonneau",
+        "Hugues de Courson",
+        "Pierre Akedengue",
+        "Mansour Seck"
+      ],
+      "audio": "https://api.octopus.saooti.com/podcast/download/2241619.mp3?origin=rss",
+      "duree": 1200
+    },
+    {
+      "titre": "Instantanés du monde sur les Ghats occidentaux ( Inde)",
+      "date": "2026-12-13",
+      "noms": [
+        "Sud Ouest",
+        "Anne Bonneau",
+        "Seven Heaven",
+        "Dhol Foundation",
+        "Ghanam Ghanam",
+        "Nusrat Fateh Ali Khan",
+        "Mumbai Film Choir",
+        "Sonu Nigam"
+      ],
+      "audio": "https://api.octopus.saooti.com/podcast/download/1953820.mp3?origin=rss",
+      "duree": 1206
+    },
+    {
       "titre": "Instantanés du monde à Petite Butte ( Île Rodrigues )",
       "date": "2026-12-06",
       "noms": [
@@ -73,40 +105,33 @@
       ],
       "audio": "https://api.octopus.saooti.com/podcast/download/1953793.mp3?origin=rss",
       "duree": 1203
-    },
-    {
-      "titre": "Instantanés du monde à Durban ( Afrique du Sud )",
-      "date": "2026-11-21",
-      "noms": [
-        "Ruth Benghu",
-        "Julian Kruger",
-        "Anne Bonneau",
-        "Mahotella Queens",
-        "Ray Lema"
-      ],
-      "audio": "https://api.octopus.saooti.com/podcast/download/1953834.mp3?origin=rss",
-      "duree": 1211
-    },
-    {
-      "titre": "Instantanés du monde à Moerai ( Archipel des Australes, Polynésie )",
-      "date": "2026-11-15",
-      "noms": [
-        "Christian David",
-        "Gisèle Tavita",
-        "Daniel Arachtingi",
-        "Anne Bonneau",
-        "Ragdoll Riches",
-        "Tabbo Tu",
-        "Arthur Lyman",
-        "Aku Aku"
-      ],
-      "audio": "https://api.octopus.saooti.com/podcast/download/2241548.mp3?origin=rss",
-      "duree": 1200
     }
   ],
-  "derniere_activite": "2026-12-06",
+  "derniere_activite": "2026-12-20",
   "frequence_jours": 7,
   "passages": [
+    {
+      "t": "Instantanés du monde à Trou Chenille (Île Maurice)",
+      "d": "2026-12-20",
+      "n": [
+        "Trou Chenille",
+        "Île Maurice",
+        "Morne Brabant",
+        "Tristan Bréville",
+        "Denis Deygout"
+      ]
+    },
+    {
+      "t": "Instantanés du monde sur les Ghats occidentaux ( Inde)",
+      "d": "2026-12-13",
+      "n": [
+        "Sud Ouest",
+        "Seven Heaven",
+        "Dhol Foundation",
+        "Ghanam Ghanam",
+        "Nusrat Fateh Ali Khan"
+      ]
+    },
     {
       "t": "Instantanés du monde à Petite Butte ( Île Rodrigues )",
       "d": "2026-12-06",
@@ -615,28 +640,6 @@
         "Thierry Belmont",
         "Johnson Marigiri",
         "Daniel Arachtingi"
-      ]
-    },
-    {
-      "t": "Instantanés du monde à Zura ( Kutch, Gujarat, Inde )",
-      "d": "2026-01-11",
-      "n": [
-        "Hadji Ali Maman Souleiman",
-        "Hadji Ali Maman",
-        "Fatima Bahan",
-        "Alain Rosalie",
-        "Martin Baumer"
-      ]
-    },
-    {
-      "t": "Instantanés du monde à Aranthangi ( Chettinad, Tamil Nadu, Inde )",
-      "d": "2026-01-04",
-      "n": [
-        "Tamil Nadu",
-        "Koudrai du Chettinad",
-        "Maya Krishnan",
-        "Alexandre le Quéré",
-        "Alain Rosalie"
       ]
     }
   ]

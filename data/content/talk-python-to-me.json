@@ -28,6 +28,34 @@
   "updatedAt": "2026-12-16",
   "episodes_recents": [
     {
+      "titre": "#574: AI Agents + Python vs. Black Hole Jets",
+      "date": "2026-12-22",
+      "noms": [
+        "Narek Sahakyan"
+      ],
+      "audio": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/talkpython.fm/episodes/download/574/ai-agents-python-vs.-black-hole-jets.mp3?v=2",
+      "duree": 3766
+    },
+    {
+      "titre": "#573: Polars 2.0 and the Nanook Release",
+      "date": "2026-12-17",
+      "noms": [
+        "Ritchie Vink"
+      ],
+      "audio": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/talkpython.fm/episodes/download/573/polars-2.0-and-the-nanook-release.mp3?v=2",
+      "duree": 3574
+    },
+    {
+      "titre": "#572: Stario - Real-Time Hypermedia Apps in Python",
+      "date": "2026-12-11",
+      "noms": [
+        "Adam Bobowski",
+        "Then Datastar"
+      ],
+      "audio": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/talkpython.fm/episodes/download/572/stario-real-time-hypermedia-apps-in-python.mp3?v=2",
+      "duree": 3808
+    },
+    {
       "titre": "#571: Hello Python 3.15, now we can use 3.11",
       "date": "2026-12-04",
       "noms": [
@@ -45,41 +73,9 @@
       ],
       "audio": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/talkpython.fm/episodes/download/570/free-threaded-python.mp3?v=2",
       "duree": 3709
-    },
-    {
-      "titre": "#569: Connecting Agents to Data via MCP, CLI, and More",
-      "date": "2026-11-16",
-      "noms": [
-        "Pamela Fox"
-      ],
-      "audio": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/talkpython.fm/episodes/download/569/connecting-agents-to-data-via-mcp-cli-and-more.mp3?v=2",
-      "duree": 3764
-    },
-    {
-      "titre": "#568: Cloudflare Python Workers",
-      "date": "2026-11-03",
-      "noms": [
-        "Python Workers",
-        "Hood Chatham",
-        "Gyeongjae Choi",
-        "Dominik Picheta",
-        "Cloudflare Workers"
-      ],
-      "audio": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/talkpython.fm/episodes/download/568/cloudflare-python-workers.mp3?v=2",
-      "duree": 3731
-    },
-    {
-      "titre": "#567: Personal AI Agents for Pythonistas",
-      "date": "2026-10-27",
-      "noms": [
-        "It's Hermes",
-        "Jeff Triplett"
-      ],
-      "audio": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/talkpython.fm/episodes/download/567/personal-ai-agents-for-pythonistas.mp3?v=2",
-      "duree": 3998
     }
   ],
-  "derniere_activite": "2026-12-04",
+  "derniere_activite": "2026-12-22",
   "frequence_jours": 8,
   "avis_publics": {
     "source": "apple",
@@ -108,6 +104,31 @@
     ]
   },
   "passages": [
+    {
+      "t": "#574: AI Agents + Python vs. Black Hole Jets",
+      "d": "2026-12-22",
+      "n": [
+        "Black Hole Jets",
+        "Narek Sahakyan"
+      ]
+    },
+    {
+      "t": "#573: Polars 2.0 and the Nanook Release",
+      "d": "2026-12-17",
+      "n": [
+        "Nanook Release",
+        "Ritchie Vink"
+      ]
+    },
+    {
+      "t": "#572: Stario - Real-Time Hypermedia Apps in Python",
+      "d": "2026-12-11",
+      "n": [
+        "Real-Time Hypermedia Apps",
+        "Adam Bobowski",
+        "Then Datastar"
+      ]
+    },
     {
       "t": "#571: Hello Python 3.15, now we can use 3.11",
       "d": "2026-12-04",
@@ -541,31 +562,6 @@
         "Nice Guy",
         "Rodja Trappe",
         "Falko Schindler"
-      ]
-    },
-    {
-      "t": "#524: 38 things Python developers should learn in 2025",
-      "d": "2025-10-20",
-      "n": [
-        "Peter Wang",
-        "Calvin Hendrix-Parker"
-      ]
-    },
-    {
-      "t": "#523: Pyrefly: Fast, IDE-friendly typing for Python",
-      "d": "2025-10-13",
-      "n": [
-        "Abby Mitchell",
-        "Danny Yang",
-        "Kyle Into"
-      ]
-    },
-    {
-      "t": "#522: Data Sci Tips and Tricks from CodeCut.ai",
-      "d": "2025-10-06",
-      "n": [
-        "Data Sci Tips",
-        "Khuyen Tran"
       ]
     }
   ]

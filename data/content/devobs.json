@@ -28,6 +28,32 @@
   "updatedAt": "2026-12-16",
   "episodes_recents": [
     {
+      "titre": "Dans le rétro : Kubernetes 1.38, agents IA et Nabaztag",
+      "date": "2026-12-18",
+      "noms": [
+        "Inkling Interaction",
+        "Physical Intelligence",
+        "Cloud Native Days France",
+        "Discord Dev"
+      ],
+      "audio": "https://op3.dev/e/media.transistor.fm/7d405d42/3d4ac2d2.mp3",
+      "duree": 4573
+    },
+    {
+      "titre": "Dans le rétro : SQLite Cloud, Talos et agents IA",
+      "date": "2026-12-11",
+      "noms": [
+        "Sidero Labs",
+        "Talos Linux",
+        "Better Stack Cloud",
+        "Côté Kubernetes",
+        "Better Stack",
+        "Discord Dev"
+      ],
+      "audio": "https://op3.dev/e/media.transistor.fm/e40e0047/ed0adfc3.mp3",
+      "duree": 1550
+    },
+    {
       "titre": "Dans le rétro : cryptographie post-quantique, Kubernetes et agents IA",
       "date": "2026-12-04",
       "noms": [
@@ -62,27 +88,32 @@
       ],
       "audio": "https://op3.dev/e/media.transistor.fm/506e7b05/c6dfda93.mp3",
       "duree": 3992
-    },
-    {
-      "titre": "Dev'Obs #34 / Dans ton rétro : NVIDIA et Kyverno",
-      "date": "2026-11-15",
-      "noms": [
-        "Jensen Huang",
-        "Discord Dev"
-      ],
-      "audio": "https://op3.dev/e/media.transistor.fm/eb80a05f/98589827.mp3",
-      "duree": 2053
-    },
-    {
-      "titre": "Dev'Obs #33 / Bootstrapping",
-      "date": "2024-10-28",
-      "audio": "https://op3.dev/e/media.transistor.fm/8f540727/bd2360e3.mp3",
-      "duree": 4734
     }
   ],
-  "derniere_activite": "2026-12-04",
-  "frequence_jours": 28,
+  "derniere_activite": "2026-12-18",
+  "frequence_jours": 22,
   "passages": [
+    {
+      "t": "Dans le rétro : Kubernetes 1.38, agents IA et Nabaztag",
+      "d": "2026-12-18",
+      "n": [
+        "Inkling Interaction",
+        "Physical Intelligence",
+        "Cloud Native Days France",
+        "Discord Dev"
+      ]
+    },
+    {
+      "t": "Dans le rétro : SQLite Cloud, Talos et agents IA",
+      "d": "2026-12-11",
+      "n": [
+        "Sidero Labs",
+        "Talos Linux",
+        "Better Stack Cloud",
+        "Côté Kubernetes",
+        "Better Stack"
+      ]
+    },
     {
       "t": "Dans le rétro : cryptographie post-quantique, Kubernetes et agents IA",
       "d": "2026-12-04",

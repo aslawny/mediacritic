@@ -27,6 +27,24 @@
   "updatedAt": "2026-12-16",
   "episodes_recents": [
     {
+      "titre": "Joseph Bertrand, futur secrétaire perpétuel, et la fausse démonstration du postulat d’Euclide",
+      "date": "2026-12-16",
+      "noms": [
+        "Étienne Ghys"
+      ],
+      "audio": "https://api.podcasts.institutdefrance.fr/sites/default/files/audios/phds198.mp3",
+      "duree": 777
+    },
+    {
+      "titre": "Condorcet, le Secrétaire perpétuel qui voulait changer le nom des nombres",
+      "date": "2026-12-09",
+      "noms": [
+        "Étienne Ghys"
+      ],
+      "audio": "https://api.podcasts.institutdefrance.fr/sites/default/files/audios/phds197.mp3",
+      "duree": 714
+    },
+    {
       "titre": "Comment prévoir le retour d'une comète ? Une histoire de l'Académie des sciences",
       "date": "2026-12-01",
       "noms": [
@@ -52,27 +70,9 @@
       ],
       "audio": "https://api.podcasts.institutdefrance.fr/sites/default/files/audios/phds194.mp3",
       "duree": 1022
-    },
-    {
-      "titre": "Les atouts de la cryptographie française",
-      "date": "2026-11-10",
-      "noms": [
-        "Étienne Ghys"
-      ],
-      "audio": "https://api.podcasts.institutdefrance.fr/sites/default/files/audios/phds193bis.mp3",
-      "duree": 1129
-    },
-    {
-      "titre": "Étudier le patrimoine sans l’abîmer : un atout de la recherche française",
-      "date": "2026-11-05",
-      "noms": [
-        "Étienne Ghys"
-      ],
-      "audio": "https://api.podcasts.institutdefrance.fr/sites/default/files/audios/phds192%20%281%29.mp3",
-      "duree": 996
     }
   ],
-  "derniere_activite": "2026-12-01",
+  "derniere_activite": "2026-12-16",
   "frequence_jours": 6,
   "avis_publics": {
     "epuise": true,
@@ -97,6 +97,13 @@
     ]
   },
   "passages": [
+    {
+      "t": "Joseph Bertrand, futur secrétaire perpétuel, et la fausse démonstration du postulat d’Euclide",
+      "d": "2026-12-16",
+      "n": [
+        "Joseph Bertrand"
+      ]
+    },
     {
       "t": "Sauver la science française : la mission de Louis Rapkine (8/13)",
       "d": "2026-08-20",
@@ -172,20 +179,6 @@
       "d": "2026-01-01",
       "n": [
         "Jean-Jacques Dortous de Mairan"
-      ]
-    },
-    {
-      "t": "Quand un religieux interprétait le flocon de neige",
-      "d": "2025-12-25",
-      "n": [
-        "Johannes Florentius Martinet"
-      ]
-    },
-    {
-      "t": "Quand Descartes observe la neige",
-      "d": "2025-12-16",
-      "n": [
-        "René Descartes"
       ]
     }
   ]

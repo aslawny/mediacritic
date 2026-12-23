@@ -28,6 +28,15 @@
   "updatedAt": "2026-12-16",
   "episodes_recents": [
     {
+      "titre": "Bumblebee & The Smith, Simple Mind",
+      "date": "2026-12-16",
+      "noms": [
+        "Simple Mind"
+      ],
+      "audio": "https://api.octopus.saooti.com/podcast/download/3201091.mp3?origin=rss&slug=itunes.apple.com",
+      "duree": 441
+    },
+    {
       "titre": "Nous finirons ensemble & Baba O'Riley de The Who - 021226",
       "date": "2026-12-02",
       "noms": [
@@ -59,20 +68,18 @@
       "date": "2026-10-14",
       "audio": "https://api.octopus.saooti.com/podcast/download/2808073.mp3?origin=rss&slug=itunes.apple.com",
       "duree": 553
-    },
-    {
-      "titre": "Le Silence des agneaux & American Girl de Tom Petty - 300926",
-      "date": "2026-09-30",
-      "noms": [
-        "American Girl de Tom Petty"
-      ],
-      "audio": "https://api.octopus.saooti.com/podcast/download/2773892.mp3?origin=rss&slug=itunes.apple.com",
-      "duree": 421
     }
   ],
-  "derniere_activite": "2026-12-02",
+  "derniere_activite": "2026-12-16",
   "frequence_jours": 14,
   "passages": [
+    {
+      "t": "Bumblebee & The Smith, Simple Mind",
+      "d": "2026-12-16",
+      "n": [
+        "Simple Mind"
+      ]
+    },
     {
       "t": "Nous finirons ensemble & Baba O'Riley de The Who - 021226",
       "d": "2026-12-02",
@@ -313,17 +320,17 @@
       ]
     },
     {
-      "t": "Moi, Tonya & ZZ Top, Dire Straits - 10/03/25",
-      "d": "2025-03-10",
-      "n": [
-        "Dire Straits"
-      ]
-    },
-    {
       "t": "Moi Tonya & ZZ top et Dire Straits - 10/03/25",
       "d": "2025-03-10",
       "n": [
         "Moi Tonya",
+        "Dire Straits"
+      ]
+    },
+    {
+      "t": "Moi, Tonya & ZZ Top, Dire Straits - 10/03/25",
+      "d": "2025-03-10",
+      "n": [
         "Dire Straits"
       ]
     },
@@ -409,14 +416,6 @@
       "n": [
         "Five Nights At Freddy's",
         "Talking In Your Sleep"
-      ]
-    },
-    {
-      "t": "Hair & The Flesh Failures (Let's The Sunshine In) - 18/11/24",
-      "d": "2024-11-18",
-      "n": [
-        "Flesh Failures",
-        "Let's The Sunshine In"
       ]
     }
   ]
