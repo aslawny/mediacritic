@@ -26,6 +26,38 @@
   "updatedAt": "2026-12-16",
   "episodes_recents": [
     {
+      "titre": "OFF : Jean Reno",
+      "date": "2026-12-20",
+      "noms": [
+        "Ophélie Meunier",
+        "Jean Reno",
+        "Johnny Hallyday",
+        "Rolling Stones",
+        "Say What You Want",
+        "I'll See It Through",
+        "Hey Jude",
+        "Stevie Wonder"
+      ],
+      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/d989d0ad-6e54-4a4b-8fe1-ed72da855c0f.mp3?_=1797769982",
+      "duree": 3035
+    },
+    {
+      "titre": "OFF : Frédéric Lopez",
+      "date": "2026-12-13",
+      "noms": [
+        "Ophélie Meunier",
+        "Frédéric Lopez",
+        "Jean-Jacques Goldman",
+        "Sweet Dreams",
+        "Robbie Williams",
+        "Céline Dion",
+        "Melody Gardot",
+        "Baby I'm"
+      ],
+      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/433a5e96-1f0a-45a2-b604-ccd476f74e53.mp3?_=1797164582",
+      "duree": 3006
+    },
+    {
       "titre": "OFF : Caroline Anglade",
       "date": "2026-12-06",
       "noms": [
@@ -33,7 +65,10 @@
         "Ophélie Meunier",
         "Tina Turner",
         "Bruce Springsteen",
-        "Michel Berger"
+        "Michel Berger",
+        "Stevie Wonder",
+        "Isn't She Lovely",
+        "Radical Face"
       ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/5f1f5753-6449-4705-b9dc-84a6b277c520.mp3?_=1796560385",
       "duree": 2929
@@ -69,43 +104,33 @@
       ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/e763fc8e-a32a-4a10-aa8e-b37b99e2376a.mp3?_=1795350785",
       "duree": 2920
-    },
-    {
-      "titre": "OFF : Anne Marivin (15/11/26)",
-      "date": "2026-11-15",
-      "noms": [
-        "Ophélie Meunier",
-        "Anne Marivin",
-        "Five Minutes",
-        "Never Tear Us Apart",
-        "Massive Drum",
-        "Little Bit",
-        "Gangnam Style",
-        "Barbara Streisand"
-      ],
-      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/5856140c-bdc7-439c-b319-03339de8899e.mp3?_=1794827287",
-      "duree": 2924
-    },
-    {
-      "titre": "OFF : Guillaume de Tonquédec",
-      "date": "2026-11-08",
-      "noms": [
-        "Ophélie Meunier",
-        "Guillaume de Tonquédec",
-        "David Bowie",
-        "Wolfgang Amadeus Mozart",
-        "Sidney Bechet",
-        "Petite Fleur",
-        "Georges Brassens",
-        "Petit Cheval"
-      ],
-      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/237c0617-459e-4949-b97b-75dfbc6950ea.mp3?_=1794140282",
-      "duree": 2944
     }
   ],
-  "derniere_activite": "2026-12-06",
+  "derniere_activite": "2026-12-20",
   "frequence_jours": 6,
   "passages": [
+    {
+      "t": "OFF : Jean Reno",
+      "d": "2026-12-20",
+      "n": [
+        "Jean Reno",
+        "Johnny Hallyday",
+        "Rolling Stones",
+        "Say What You Want",
+        "I'll See It Through"
+      ]
+    },
+    {
+      "t": "OFF : Frédéric Lopez",
+      "d": "2026-12-13",
+      "n": [
+        "Frédéric Lopez",
+        "Jean-Jacques Goldman",
+        "Sweet Dreams",
+        "Robbie Williams",
+        "Céline Dion"
+      ]
+    },
     {
       "t": "OFF : Caroline Anglade",
       "d": "2026-12-06",
@@ -113,7 +138,8 @@
         "Caroline Anglade",
         "Tina Turner",
         "Bruce Springsteen",
-        "Michel Berger"
+        "Michel Berger",
+        "Stevie Wonder"
       ]
     },
     {
@@ -631,28 +657,6 @@
         "Juliette Armanet",
         "Leonard Cohen",
         "Happy Together"
-      ]
-    },
-    {
-      "t": "L'intégrale - Sylvie Testud en OFF (02/11/25)",
-      "d": "2025-11-02",
-      "n": [
-        "Sylvie Testud",
-        "Duran Duran",
-        "Ordinary World",
-        "Nicolas Sirkis",
-        "Lady Gaga"
-      ]
-    },
-    {
-      "t": "L'intégrale - Cédric Pioline en OFF (26/10/25)",
-      "d": "2025-10-26",
-      "n": [
-        "Cédric Pioline",
-        "Sunday Bloody Sunday",
-        "Imagine Dragons",
-        "Dua Lipa",
-        "These Walls"
       ]
     }
   ],

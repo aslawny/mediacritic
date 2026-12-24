@@ -26,11 +26,42 @@
   "updatedAt": "2026-12-16",
   "episodes_recents": [
     {
+      "titre": "Teknik - Série l'IA dans les CtF - BlackAlps - Parce que... c'est l'épisode 0x376!",
+      "date": "2026-12-15",
+      "noms": [
+        "Préambule Pour",
+        "Description Cette",
+        "L'événement Black Alps",
+        "Sylvain Pasini",
+        "Black Alps"
+      ],
+      "audio": "https://polysecure.ca/episodes/PolySecure-0x376.m4a",
+      "duree": 1514
+    },
+    {
+      "titre": "Actu - 13 décembre 2026 - Parce que... c'est l'épisode 0x375!",
+      "date": "2026-12-14",
+      "noms": [
+        "Description Cette"
+      ],
+      "audio": "https://polysecure.ca/episodes/PolySecure-0x375.m4a",
+      "duree": 3761
+    },
+    {
+      "titre": "Vincetopia - Terrible fours - Parce que... c'est l'épisode 0x374!",
+      "date": "2026-12-09",
+      "noms": [
+        "Description Cette",
+        "Vincent Groleau"
+      ],
+      "audio": "https://polysecure.ca/episodes/PolySecure-0x374.m4a",
+      "duree": 4818
+    },
+    {
       "titre": "Parce que... c'est la fin du monde selon Cyber Citoyen et Polysécure - Parce que... c'est l'épisode 0x373!",
       "date": "2026-12-08",
       "noms": [
-        "Dazio Description Cette",
-        "En Allemagne"
+        "Description Cette"
       ],
       "audio": "https://polysecure.ca/episodes/PolySecure-0x373.m4a",
       "duree": 3647
@@ -39,57 +70,38 @@
       "titre": "Actu - 06 décembre 2026 - Parce que... c'est l'épisode 0x372!",
       "date": "2026-12-07",
       "noms": [
-        "Dazio Description Cette",
+        "Description Cette",
         "Jensen Huang"
       ],
       "audio": "https://polysecure.ca/episodes/PolySecure-0x372.m4a",
       "duree": 3317
-    },
-    {
-      "titre": "Teknik - Série l'IA dans les CtF - Hackfest 2026 - Parce que... c'est l'épisode 0x371!",
-      "date": "2026-12-03",
-      "noms": [
-        "Dazio Description Cette",
-        "Hackfest Enregistré",
-        "Nicolas Bédard",
-        "Alex Tardif",
-        "Palo Alto Networks"
-      ],
-      "audio": "https://polysecure.ca/episodes/PolySecure-0x371.m4a",
-      "duree": 2542
-    },
-    {
-      "titre": "Teknik - Toute la puissance d'un SOC cloud, mais sur site et souverain - Parce que... c'est l'épisode 0x370!",
-      "date": "2026-12-02",
-      "noms": [
-        "Dazio Description Cette",
-        "Antoine Heuzé",
-        "Georges Bossert",
-        "L’origine de Sekoia"
-      ],
-      "audio": "https://polysecure.ca/episodes/PolySecure-0x370.m4a",
-      "duree": 2629
-    },
-    {
-      "titre": "Teknik - Deepfake. Où te caches-tu? - Parce que... c'est l'épisode 0x36F!",
-      "date": "2026-12-01",
-      "noms": [
-        "Dazio Description Cette",
-        "Nicolas Baudin"
-      ],
-      "audio": "https://polysecure.ca/episodes/PolySecure-0x36F.m4a",
-      "duree": 3577
     }
   ],
-  "derniere_activite": "2026-12-08",
+  "derniere_activite": "2026-12-15",
   "frequence_jours": 1,
   "passages": [
+    {
+      "t": "Teknik - Série l'IA dans les CtF - BlackAlps - Parce que... c'est l'épisode 0x376!",
+      "d": "2026-12-15",
+      "n": [
+        "Préambule Pour",
+        "L'événement Black Alps",
+        "Sylvain Pasini",
+        "Black Alps"
+      ]
+    },
+    {
+      "t": "Vincetopia - Terrible fours - Parce que... c'est l'épisode 0x374!",
+      "d": "2026-12-09",
+      "n": [
+        "Vincent Groleau"
+      ]
+    },
     {
       "t": "Parce que... c'est la fin du monde selon Cyber Citoyen et Polysécure - Parce que... c'est l'épisode 0x373!",
       "d": "2026-12-08",
       "n": [
-        "Cyber Citoyen",
-        "En Allemagne"
+        "Cyber Citoyen"
       ]
     },
     {
@@ -114,8 +126,7 @@
       "d": "2026-12-02",
       "n": [
         "Antoine Heuzé",
-        "Georges Bossert",
-        "L’origine de Sekoia"
+        "Georges Bossert"
       ]
     },
     {
@@ -131,8 +142,7 @@
       "n": [
         "Nvidia L’épisode",
         "Université Laval",
-        "Boost Security",
-        "Red Team"
+        "Boost Security"
       ]
     },
     {
@@ -140,7 +150,8 @@
       "d": "2026-11-26",
       "n": [
         "European Cyber Week L’épisode",
-        "Yassir Kazar"
+        "Yassir Kazar",
+        "European Cyber Week"
       ]
     },
     {
@@ -155,16 +166,16 @@
       "t": "Teknik - Les abreuvoirs d'APT29 ciblent les appareils mobiles à l'aide d'exploits « zero-day » - Parce que... ",
       "d": "2026-11-24",
       "n": [
-        "Lucky Mouse"
+        "European Cyber Week"
       ]
     },
     {
       "t": "Actu - 22 novembre 2026 - Parce que... c'est l'épisode 0x36A!",
       "d": "2026-11-23",
       "n": [
+        "European Cyber Week",
         "Université Laval",
-        "Dazzio de Boost Security",
-        "Exchange Commission"
+        "Dazzio de Boost Security"
       ]
     },
     {
@@ -186,40 +197,8 @@
       "t": "Actu - 15 novembre 2026 - Parce que... c'est l'épisode 0x367!",
       "d": "2026-11-16",
       "n": [
+        "European Cyber Week",
         "Def Con de Montréal"
-      ]
-    },
-    {
-      "t": "Teknik - L'histoire d'un honeypot GenAI - Parce que... c'est l'épisode 0x366!",
-      "d": "2026-11-11",
-      "n": [
-        "Jérémy Scion"
-      ]
-    },
-    {
-      "t": "Actu - 08 novembre 2026 - Parce que... c'est l'épisode 0x364!",
-      "d": "2026-11-09",
-      "n": [
-        "Europe Cyber Week"
-      ]
-    },
-    {
-      "t": "Teknik - Sur l'IA dans le SOC - va t'elle le sauver ? Déconstruction des croyances, réalités du terrain, quest",
-      "d": "2026-11-04",
-      "n": [
-        "Open Mic Montréal",
-        "Description Cette",
-        "Jordan Theodore",
-        "Amérique du Nord"
-      ]
-    },
-    {
-      "t": "Vincetopia - Jamais deux sans trois - Parce que... c'est l'épisode 0x362!",
-      "d": "2026-11-03",
-      "n": [
-        "Open Mic Montréal",
-        "Description Cette",
-        "Venstopia Cet"
       ]
     }
   ],

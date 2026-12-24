@@ -25,6 +25,27 @@
   "updatedAt": "2026-09-11",
   "episodes_recents": [
     {
+      "titre": "1515 : La rencontre de François Ier avec le pape à Bologne",
+      "date": "2026-12-22",
+      "noms": [
+        "Aude Giger",
+        "François Premier",
+        "Concordat de Bologne"
+      ],
+      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/89b1ad31-a9aa-4a49-8834-2d7d5f8cb6f6/9d655c07-49c5-4a41-a82a-0e57b134f8b9/28710-22.12.2026-ITEMA_24802450-2026M55517S0356-NET_MFM_54E80771-E558-4D96-A53C-064E5FA55838-25-e8e743365be7fd09229bae3e56207bd4.m4a",
+      "duree": 453
+    },
+    {
+      "titre": "1799 : la Constitution de l'an VIII ou la fin de la Révolution française",
+      "date": "2026-12-15",
+      "noms": [
+        "Aude Giger",
+        "Napoléon Bonaparte"
+      ],
+      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/89b1ad31-a9aa-4a49-8834-2d7d5f8cb6f6/a311f32a-e10f-47b3-b2ac-a7ce5ac278f2/28710-15.12.2026-ITEMA_24793277-2026M55517S0349-NET_MFM_A4861ABE-EFF2-48B6-9137-0A09AEB73655-25-a7689eb72259b5fa3a2c8caf2c924af3.m4a",
+      "duree": 369
+    },
+    {
       "titre": "1955 : Rosa Parks refuse de céder sa place à un passager blanc",
       "date": "2026-12-08",
       "noms": [
@@ -51,29 +72,25 @@
       ],
       "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/89b1ad31-a9aa-4a49-8834-2d7d5f8cb6f6/0d383e69-4560-4f0a-95ac-d6f1f24be729/28710-24.11.2026-ITEMA_24764843-2026M55517S0328-NET_MFM_DFB3C35C-5F78-46BD-AA66-D61012A8310F-25-cef5c70b4e355a2014377c8cf9c5eec2.m4a",
       "duree": 381
-    },
-    {
-      "titre": "1989 : la révolution de Velours à Prague",
-      "date": "2026-11-17",
-      "noms": [
-        "Aude Giger",
-        "Printemps de Prague"
-      ],
-      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/89b1ad31-a9aa-4a49-8834-2d7d5f8cb6f6/f7e9c476-8a4e-44a0-9958-2a40fb12471d/28710-17.11.2026-ITEMA_24755514-2026M55517S0321-ITE_00163213_RSCE-25-4675dd4b8d13a725c0cffbd1e066a2b5.m4a",
-      "duree": 387
-    },
-    {
-      "titre": "1918, l'Armistice du 11 novembre",
-      "date": "2026-11-10",
-      "noms": [
-        "Aude Giger",
-        "Première Guerre"
-      ],
-      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/89b1ad31-a9aa-4a49-8834-2d7d5f8cb6f6/5e393f87-064f-4940-9c83-637c788a7760/28710-10.11.2026-ITEMA_24746634-2026M55517S0314-NET_MFM_0F852975-83C2-4038-B4CD-59D812194FD5-25-a3febfe6b9c2df0f0f7dea37d0c71464.m4a",
-      "duree": 382
     }
   ],
   "passages": [
+    {
+      "t": "1515 : La rencontre de François Ier avec le pape à Bologne",
+      "d": "2026-12-22",
+      "n": [
+        "François Ier",
+        "François Premier",
+        "Concordat de Bologne"
+      ]
+    },
+    {
+      "t": "1799 : la Constitution de l'an VIII ou la fin de la Révolution française",
+      "d": "2026-12-15",
+      "n": [
+        "Napoléon Bonaparte"
+      ]
+    },
     {
       "t": "1955 : Rosa Parks refuse de céder sa place à un passager blanc",
       "d": "2026-12-08",
@@ -102,16 +119,9 @@
         "Jan Ladislav Dussek",
         "Étienne Nicolas Méhul"
       ]
-    },
-    {
-      "t": "1685 : L'édit de Fontainebleau",
-      "d": "2026-10-13",
-      "n": [
-        "L'édit de Fontainebleau"
-      ]
     }
   ],
-  "derniere_activite": "2026-12-08",
+  "derniere_activite": "2026-12-22",
   "frequence_jours": 7,
   "signaux": {
     "lu": 1,

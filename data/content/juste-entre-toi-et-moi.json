@@ -26,6 +26,19 @@
   "updatedAt": "2026-12-22",
   "episodes_recents": [
     {
+      "titre": "Robert Charlebois",
+      "date": "2026-12-21",
+      "noms": [
+        "Serge Gainsbourg",
+        "Frank Zappa",
+        "Réjean Ducharme",
+        "Robert Charlebois",
+        "Angine de Poitrine"
+      ],
+      "audio": "https://traffic.omny.fm/d/clips/5a9ced8d-f1ea-411c-9631-b3f600ce38a9/0a7ee5fd-1929-4ee6-8efe-b46000dd6299/81bb89f3-7aa9-4287-bd17-b524013a806c/audio.mp3?utm_source=Podcast&in_playlist=a70cfa7c-ff6c-4bc9-9d33-b46000dd62a8",
+      "duree": 4636
+    },
+    {
       "titre": "Isabelle Brouillette",
       "date": "2026-11-02",
       "noms": [
@@ -65,20 +78,22 @@
       ],
       "audio": "https://traffic.omny.fm/d/clips/5a9ced8d-f1ea-411c-9631-b3f600ce38a9/0a7ee5fd-1929-4ee6-8efe-b46000dd6299/bfe9cf08-3bcc-4a95-9f2d-b4b90144ec3d/audio.mp3?utm_source=Podcast&in_playlist=a70cfa7c-ff6c-4bc9-9d33-b46000dd62a8",
       "duree": 4565
-    },
-    {
-      "titre": "Lou-Adriane Cassidy",
-      "date": "2026-08-03",
-      "noms": [
-        "Lou-Adriane Cassidy"
-      ],
-      "audio": "https://traffic.omny.fm/d/clips/5a9ced8d-f1ea-411c-9631-b3f600ce38a9/0a7ee5fd-1929-4ee6-8efe-b46000dd6299/fac2fa79-952e-4d58-9204-b49801100baf/audio.mp3?utm_source=Podcast&in_playlist=a70cfa7c-ff6c-4bc9-9d33-b46000dd62a8",
-      "duree": 3921
     }
   ],
-  "derniere_activite": "2026-11-02",
-  "frequence_jours": 30,
+  "derniere_activite": "2026-12-21",
+  "frequence_jours": 31,
   "passages": [
+    {
+      "t": "Robert Charlebois",
+      "d": "2026-12-21",
+      "n": [
+        "Robert Charlebois",
+        "Serge Gainsbourg",
+        "Frank Zappa",
+        "Réjean Ducharme",
+        "Angine de Poitrine"
+      ]
+    },
     {
       "t": "Isabelle Brouillette",
       "d": "2026-11-02",
@@ -451,16 +466,6 @@
       "d": "2023-06-19",
       "n": [
         "France Beaudoin"
-      ]
-    },
-    {
-      "t": "Richard Séguin",
-      "d": "2023-06-12",
-      "n": [
-        "Richard Séguin",
-        "Florent Vollant",
-        "Richard Desjardins",
-        "Neil Young"
       ]
     }
   ],

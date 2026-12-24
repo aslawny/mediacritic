@@ -29,6 +29,35 @@
   "updatedAt": "2026-12-16",
   "episodes_recents": [
     {
+      "titre": "Do Models Think Like Us? with Andrew Lampinen (Anthropic)",
+      "date": "2026-12-18",
+      "noms": [
+        "Andrew Lampinen"
+      ],
+      "audio": "https://api.riverside.com/hosting-analytics/media/082328f6b843de9014fc103046814c0309baa8b39f4c34d418c9d5ce4fee3260/eyJlcGlzb2RlSWQiOiI3MTY5N2Y3ZS0wMzdjLTRkZmYtYTBmZi1kNmE1ZjE3NGUyY2IiLCJwb2RjYXN0SWQiOiJlZWJmYWM4Zi0yMzY5LTRhODktOTI0Yi1iZTI3OWI1N2YxOTAiLCJhY2NvdW50SWQiOiI2OGE1ZjAzMzFkNjQ0MTNlODhlN2FkMmYiLCJwYXRoIjoibWVkaWEvY2xpcHMvNmIxZWM3ZmE5MDExMjcyZjE1YmM3NWIxL3JhdmlkLXNod2FydHoteml2cy1zdHVkaW8tMjAyNi0xMi0xM19fMTYtMjktNDYubXAzIn0=.mp3",
+      "duree": 4214
+    },
+    {
+      "titre": "Why Normalizing Flows Are Back | Jiatao Gu (AMI, UPenn)",
+      "date": "2026-12-15",
+      "noms": [
+        "Jiatao Gu"
+      ],
+      "audio": "https://api.riverside.com/hosting-analytics/media/36a47481cd91fc9b3e396d2ffab1a038d5d3e459b5ee05b023efee1bd2c10d12/eyJlcGlzb2RlSWQiOiIyNThjYTcyOC01NWMyLTQwMTktYjA5NC1iODk1OGE3MGM1YjQiLCJwb2RjYXN0SWQiOiJlZWJmYWM4Zi0yMzY5LTRhODktOTI0Yi1iZTI3OWI1N2YxOTAiLCJhY2NvdW50SWQiOiI2OGE1ZjAzMzFkNjQ0MTNlODhlN2FkMmYiLCJwYXRoIjoibWVkaWEvY2xpcHMvNmIxZjc1ZjM3MmM5NmQwMzMzNzY0NTgyL3JhdmlkLXNod2FydHoteml2cy1zdHVkaW8tMjAyNi0xMi0xNF9fNC01Mi0zLm1wMyJ9.mp3",
+      "duree": 3777
+    },
+    {
+      "titre": "Léon Bottou on Pre-training, Math for AI, and the Price of Good Questions",
+      "date": "2026-12-11",
+      "noms": [
+        "Léon Bottou",
+        "Bell Labs",
+        "Flatiron Institute"
+      ],
+      "audio": "https://api.riverside.com/hosting-analytics/media/0c1266e98cb47889b61940bed01dec528f6409f3fe61b37d3567060317c516a9/eyJlcGlzb2RlSWQiOiI1N2VkNDhjMS0xNGVjLTQxYjktOWU5NC1iOWI3ZjgyMWE1YTAiLCJwb2RjYXN0SWQiOiJlZWJmYWM4Zi0yMzY5LTRhODktOTI0Yi1iZTI3OWI1N2YxOTAiLCJhY2NvdW50SWQiOiI2OGE1ZjAzMzFkNjQ0MTNlODhlN2FkMmYiLCJwYXRoIjoibWVkaWEvY2xpcHMvNmIxYzI5ZTExNWQ3NWMxZGQ2ZjVhNmNlL3JhdmlkLXNod2FydHoteml2cy1zdHVkaW8tMjAyNi0xMi0xMV9fMTYtNTAtNDEubXAzIn0=.mp3",
+      "duree": 2988
+    },
+    {
       "titre": "Why We Still Need to Understand What AI Knows | David Bau",
       "date": "2026-12-08",
       "noms": [
@@ -52,42 +81,37 @@
       ],
       "audio": "https://api.riverside.com/hosting-analytics/media/559060066c6e1d38672fa351f9b09d0f0c7bda81c2b4effdb139d14156b86b1d/eyJlcGlzb2RlSWQiOiI4M2U4YzcxOC01MWM3LTQxZDgtOGMxNy1lMGRjNzAxMzJiNjkiLCJwb2RjYXN0SWQiOiJlZWJmYWM4Zi0yMzY5LTRhODktOTI0Yi1iZTI3OWI1N2YxOTAiLCJhY2NvdW50SWQiOiI2OGE1ZjAzMzFkNjQ0MTNlODhlN2FkMmYiLCJwYXRoIjoibWVkaWEvY2xpcHMvNmIxMWUzNzAwNTFiZjI1ZWU4OTY1NDE1L3JhdmlkLXNod2FydHoteml2cy1zdHVkaW8tMjAyNi0xMi0zX18yMS00Ny0yOC5tcDMifQ==.mp3",
       "duree": 4257
-    },
-    {
-      "titre": "Recursive Language Models, Swarms, and AI Slop | Alex Zhang (MIT)",
-      "date": "2026-11-30",
-      "noms": [
-        "Alex Zhang",
-        "Recursive Language Models"
-      ],
-      "audio": "https://api.riverside.com/hosting-analytics/media/7e52bf39d2877babd6617f43059fe4ae54d628463a874e4d48c37eeb23539500/eyJlcGlzb2RlSWQiOiJjY2JjOTc2MC1lZGIwLTQ5ODItOWEzMC0xYzkwMWIzZjllN2EiLCJwb2RjYXN0SWQiOiJlZWJmYWM4Zi0yMzY5LTRhODktOTI0Yi1iZTI3OWI1N2YxOTAiLCJhY2NvdW50SWQiOiI2OGE1ZjAzMzFkNjQ0MTNlODhlN2FkMmYiLCJwYXRoIjoibWVkaWEvY2xpcHMvNmIwZDY4ZDc1ODBkZWUyNDM4NmRjNzMyL3JhdmlkLXNod2FydHoteml2cy1zdHVkaW8tMjAyNi0xMS0zMF9fMTItMTUtMTkubXAzIn0=.mp3",
-      "duree": 4371
-    },
-    {
-      "titre": "Why Local AI Has to Win | Ahmad Osman (Osmantic)",
-      "date": "2026-11-25",
-      "noms": [
-        "Ahmad Osman",
-        "Will China"
-      ],
-      "audio": "https://api.riverside.com/hosting-analytics/media/b0e5e10f2e66c67092fb6dc046265f08a18c1b120a6f4b2fd63debe897aef4ac/eyJlcGlzb2RlSWQiOiJjZjcwYTFhNS1jYTQxLTQ4YTctOTgwNC03NTM2MTE5YWQ3MTkiLCJwb2RjYXN0SWQiOiJlZWJmYWM4Zi0yMzY5LTRhODktOTI0Yi1iZTI3OWI1N2YxOTAiLCJhY2NvdW50SWQiOiI2OGE1ZjAzMzFkNjQ0MTNlODhlN2FkMmYiLCJwYXRoIjoibWVkaWEvY2xpcHMvNmIwNjdiMTdjY2ExODEzOWM0MDU2YjYyL3JhdmlkLXNod2FydHoteml2cy1zdHVkaW8tMjAyNi0xMS0yNV9fNi03LTE5Lm1wMyJ9.mp3",
-      "duree": 3806
-    },
-    {
-      "titre": "What a VC Actually Looks For in AI Founders | Sarah Catanzaro",
-      "date": "2026-11-20",
-      "noms": [
-        "Sarah Catanzaro",
-        "Amplify Partners",
-        "Taste Labs"
-      ],
-      "audio": "https://api.riverside.com/hosting-analytics/media/d18f9dc6db95a8ce5ad2ec744aa09db6b34ff455ad793638f0c34728340fe5a1/eyJlcGlzb2RlSWQiOiI4MGU5MTQ5Zi0wYTU1LTQ1ZTEtYThkYy1hZDVkMmVjODEyM2MiLCJwb2RjYXN0SWQiOiJlZWJmYWM4Zi0yMzY5LTRhODktOTI0Yi1iZTI3OWI1N2YxOTAiLCJhY2NvdW50SWQiOiI2OGE1ZjAzMzFkNjQ0MTNlODhlN2FkMmYiLCJwYXRoIjoibWVkaWEvY2xpcHMvNmIwMDQ4Njc4NmY5YmYzYWVlYzU1YTRjL3JhdmlkLXNod2FydHoteml2cy1zdHVkaW8tMjAyNi0xMS0yMF9fMTMtMTctMjkubXAzIn0=.mp3",
-      "duree": 3913
     }
   ],
-  "derniere_activite": "2026-12-08",
-  "frequence_jours": 4,
+  "derniere_activite": "2026-12-18",
+  "frequence_jours": 3,
   "passages": [
+    {
+      "t": "Do Models Think Like Us? with Andrew Lampinen (Anthropic)",
+      "d": "2026-12-18",
+      "n": [
+        "Do Models Think Like",
+        "Andrew Lampinen"
+      ]
+    },
+    {
+      "t": "Why Normalizing Flows Are Back | Jiatao Gu (AMI, UPenn)",
+      "d": "2026-12-15",
+      "n": [
+        "Normalizing Flows Are",
+        "Jiatao Gu"
+      ]
+    },
+    {
+      "t": "Léon Bottou on Pre-training, Math for AI, and the Price of Good Questions",
+      "d": "2026-12-11",
+      "n": [
+        "Léon Bottou",
+        "Good Questions",
+        "Bell Labs",
+        "Flatiron Institute"
+      ]
+    },
     {
       "t": "Why We Still Need to Understand What AI Knows | David Bau",
       "d": "2026-12-08",
@@ -542,38 +566,6 @@
         "Tal Linzen",
         "Associate Professor",
         "Research Scientist"
-      ]
-    },
-    {
-      "t": "The Principles of Diffusion Models - with Jesse Lai (Sony AI)",
-      "d": "2026-05-10",
-      "n": [
-        "Diffusion Models",
-        "Jesse Lai",
-        "Staff Research Scientist",
-        "National Yang Ming Chiao",
-        "Tung University"
-      ]
-    },
-    {
-      "t": "Inside xAI, and the Bet on AI Math - with Christian Szegedy (Math Inc)",
-      "d": "2026-05-04",
-      "n": [
-        "Christian Szegedy",
-        "Math Inc",
-        "Batch Normalization",
-        "François Chollet",
-        "Math Inc's Gauss"
-      ]
-    },
-    {
-      "t": "Reasoning Models and Planning - with Rao Kambhampati (Arizona State)",
-      "d": "2026-04-29",
-      "n": [
-        "Reasoning Models",
-        "Rao Kambhampati",
-        "Arizona State",
-        "Arizona State University"
       ]
     }
   ],

@@ -25,6 +25,12 @@
   "updatedAt": "2026-12-16",
   "episodes_recents": [
     {
+      "titre": "La Matinale - 11/12/26 - L'interview avec Ségolène Royal & Nacer Kettane !",
+      "date": "2026-12-11",
+      "audio": "https://api.octopus.saooti.com/podcast/download/3243545.mp3?origin=rss&slug=itunes.apple.com",
+      "duree": 664
+    },
+    {
       "titre": "La Matinale - 02/12/26 - Vanessa Edberg, Avocate en droit étranger !",
       "date": "2026-12-02",
       "audio": "https://api.octopus.saooti.com/podcast/download/3178511.mp3?origin=rss&slug=itunes.apple.com",
@@ -43,21 +49,23 @@
       "duree": 1566
     },
     {
-      "titre": "La Matinale - 23/11/26 - Hadjira NAÏT BAHLOUL, Propriétaire de la Librairie Aïcha !",
-      "date": "2026-11-23",
-      "audio": "https://api.octopus.saooti.com/podcast/download/3087155.mp3?origin=rss&slug=itunes.apple.com",
-      "duree": 1598
-    },
-    {
       "titre": "La Matinale - 23/11/26 - Le Festivale du Film de Marakech présenté par Kenza",
       "date": "2026-11-23",
       "audio": "https://api.octopus.saooti.com/podcast/download/3111657.mp3?origin=rss&slug=itunes.apple.com",
       "duree": 273
     }
   ],
-  "derniere_activite": "2026-12-02",
+  "derniere_activite": "2026-12-11",
   "frequence_jours": 1,
   "passages": [
+    {
+      "t": "La Matinale - 11/12/26 - L'interview avec Ségolène Royal & Nacer Kettane !",
+      "d": "2026-12-11",
+      "n": [
+        "Ségolène Royal",
+        "Nacer Kettane"
+      ]
+    },
     {
       "t": "La Matinale - 02/12/26 - Vanessa Edberg, Avocate en droit étranger !",
       "d": "2026-12-02",
@@ -73,17 +81,17 @@
       ]
     },
     {
-      "t": "La Matinale - 23/11/26 - Hadjira NAÏT BAHLOUL, Propriétaire de la Librairie Aïcha !",
-      "d": "2026-11-23",
-      "n": [
-        "Librairie Aïcha"
-      ]
-    },
-    {
       "t": "La Matinale - 23/11/26 - Le Festivale du Film de Marakech présenté par Kenza",
       "d": "2026-11-23",
       "n": [
         "Festivale du Film de Marakech"
+      ]
+    },
+    {
+      "t": "La Matinale - 23/11/26 - Hadjira NAÏT BAHLOUL, Propriétaire de la Librairie Aïcha !",
+      "d": "2026-11-23",
+      "n": [
+        "Librairie Aïcha"
       ]
     },
     {
@@ -190,17 +198,17 @@
       ]
     },
     {
-      "t": "La Matinale - 09/09/25 - Adnan Azzam, La Syrie paye très fort sa position géographique !",
-      "d": "2025-09-09",
-      "n": [
-        "Adnan Azzam"
-      ]
-    },
-    {
       "t": "La Matinale - 09/09/25 - Yanis Taleb, virtuose du piano : de la passion à la reconnaissance présidentielle !",
       "d": "2025-09-09",
       "n": [
         "Yanis Taleb"
+      ]
+    },
+    {
+      "t": "La Matinale - 09/09/25 - Adnan Azzam, La Syrie paye très fort sa position géographique !",
+      "d": "2025-09-09",
+      "n": [
+        "Adnan Azzam"
       ]
     },
     {
@@ -269,10 +277,10 @@
       ]
     },
     {
-      "t": "La Matinale - 13/06/25 - Sabrina Sebaihi (députée EELV) : \"La réalité c'est qu'on va regarder le peuple palest",
+      "t": "La Matinale - 13/06/25 - Edwy Plenel (journaliste et cofondateur de Mediapart) : \"Les responsables de ces abom",
       "d": "2025-06-13",
       "n": [
-        "Sabrina Sebaihi"
+        "Edwy Plenel"
       ]
     },
     {
@@ -280,20 +288,6 @@
       "d": "2025-06-13",
       "n": [
         "Dieynaba Diop"
-      ]
-    },
-    {
-      "t": "La Matinale - 13/06/25 - Rachida Kaaout (élue Renaissance et présidente du HCDAF) : \"Nous appelons de nos vœux",
-      "d": "2025-06-13",
-      "n": [
-        "Rachida Kaaout"
-      ]
-    },
-    {
-      "t": "La Matinale - 13/06/25 - Edwy Plenel (journaliste et cofondateur de Mediapart) : \"Les responsables de ces abom",
-      "d": "2025-06-13",
-      "n": [
-        "Edwy Plenel"
       ]
     },
     {
@@ -305,19 +299,33 @@
       ]
     },
     {
-      "t": "La Matinale - 13/06/25 - Meriem Laribi (journaliste et auteure) : \"Ils tirent des balles dans la tête d'enfant",
-      "d": "2025-06-13",
-      "n": [
-        "Meriem Laribi"
-      ]
-    },
-    {
       "t": "La Matinale - 13/06/25 - Richard Ramos (député Mouvement Démocrate et président du Groupe d'amitié France Pale",
       "d": "2025-06-13",
       "n": [
         "Richard Ramos",
         "Mouvement Démocrate",
         "France Pale"
+      ]
+    },
+    {
+      "t": "La Matinale - 13/06/25 - Rachida Kaaout (élue Renaissance et présidente du HCDAF) : \"Nous appelons de nos vœux",
+      "d": "2025-06-13",
+      "n": [
+        "Rachida Kaaout"
+      ]
+    },
+    {
+      "t": "La Matinale - 13/06/25 - Sabrina Sebaihi (députée EELV) : \"La réalité c'est qu'on va regarder le peuple palest",
+      "d": "2025-06-13",
+      "n": [
+        "Sabrina Sebaihi"
+      ]
+    },
+    {
+      "t": "La Matinale - 13/06/25 - Meriem Laribi (journaliste et auteure) : \"Ils tirent des balles dans la tête d'enfant",
+      "d": "2025-06-13",
+      "n": [
+        "Meriem Laribi"
       ]
     },
     {
@@ -343,13 +351,6 @@
       ]
     },
     {
-      "t": "La Matinale - 10/06/25 - Akram Mag se confie, son titre avec DJ Kim, sa musique et ses projets !",
-      "d": "2025-06-10",
-      "n": [
-        "Akram Mag"
-      ]
-    },
-    {
       "t": "La Matinale - 10/06/25 - Akli Mellouli : \"Ils sont en train d’essayer de briser la dignité d’un peuple !\"",
       "d": "2025-06-10",
       "n": [
@@ -357,17 +358,17 @@
       ]
     },
     {
+      "t": "La Matinale - 10/06/25 - Akram Mag se confie, son titre avec DJ Kim, sa musique et ses projets !",
+      "d": "2025-06-10",
+      "n": [
+        "Akram Mag"
+      ]
+    },
+    {
       "t": "La Matinale - 05/06/25 - Rima Hassan",
       "d": "2025-06-05",
       "n": [
         "Rima Hassan"
-      ]
-    },
-    {
-      "t": "La Matinale - 30/05/25 - Hassiba Amrouche : une artiste plurielle, une passion kabyle !",
-      "d": "2025-05-30",
-      "n": [
-        "Hassiba Amrouche"
       ]
     }
   ]

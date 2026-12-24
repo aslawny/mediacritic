@@ -29,8 +29,33 @@
     "gastronomie",
     "cuisine"
   ],
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "episodes_recents": [
+    {
+      "titre": "Réveillons le réveillon",
+      "date": "2026-12-20",
+      "noms": [
+        "François-Régis Gaudry",
+        "Anne Etorre",
+        "Fabrice Rivaud",
+        "Lola Costantini",
+        "Anne Etorre Autrice",
+        "Hachette Cuisine",
+        "Festival du Livre Gourmand de Périgueux",
+        "Elvira Masson Chroniqueuse"
+      ],
+      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/bc42377a-4654-4428-98df-1d16b748e580/332b7246-a81f-4c74-8507-71325435f0af/23135-20.12.2026-ITEMA_24800403-2026F15924S0354-NET_MFI_6A4558B9-CA25-4230-9B10-14963640C449-27-035fcd80a86c92981f98f97f30e1c72e.m4a",
+      "duree": 3458
+    },
+    {
+      "titre": "Zimtsterne - étoiles à la cannelle",
+      "date": "2026-12-20",
+      "noms": [
+        "François-Régis Gaudry"
+      ],
+      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/bc42377a-4654-4428-98df-1d16b748e580/35b6ed67-7c92-425b-bd60-404e1bcb7ff5/23135-20.12.2026-ITEMA_24800403-2026F33226S0354-NET_MFI_F84DF0EB-D0CE-4BAE-9D1B-BB71A60C9987-27-044f3fa59f8c5e4aba763a7aeb5873f5.m4a",
+      "duree": 271
+    },
     {
       "titre": "Maury, le grenache en version velours",
       "date": "2026-12-13",
@@ -59,29 +84,20 @@
       ],
       "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/bc42377a-4654-4428-98df-1d16b748e580/aba2b7aa-9f47-4937-951b-472444d4a3ee/26693-13.12.2026-ITEMA_24790704-2026F27411S0347-NET_MFI_428EA4D2-5048-45BF-A727-D148116921EC-27-11997955616f818be1df81ee3a0dafb7.m4a",
       "duree": 232
-    },
-    {
-      "titre": "Les gâteaux maison d'Alice Roca",
-      "date": "2026-12-13",
-      "noms": [
-        "François-Régis Gaudry",
-        "Fabrice Rivaud",
-        "Lola Costantini Vous"
-      ],
-      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/bc42377a-4654-4428-98df-1d16b748e580/61568817-3d34-44d4-8e7e-39c23d9e7c9b/26847-13.12.2026-ITEMA_24790731-2026F15924S0347-NET_MFI_BF96F7DD-65C7-49F4-AFFF-31642F92DFF7-27-57a415e493a45d13a1d16510aa6ec3c7.m4a",
-      "duree": 3310
-    },
-    {
-      "titre": "Le latte art",
-      "date": "2026-12-13",
-      "noms": [
-        "François-Régis Gaudry"
-      ],
-      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/bc42377a-4654-4428-98df-1d16b748e580/9c0143a2-2a88-4870-915d-b39bca424bb8/26701-13.12.2026-ITEMA_24790707-2026F33226S0347-NET_MFI_EDFF6C72-9B09-42F6-B624-2C66D24C8C34-27-85068f796f7fee2f95063957215a8268.m4a",
-      "duree": 243
     }
   ],
   "passages": [
+    {
+      "t": "Réveillons le réveillon",
+      "d": "2026-12-20",
+      "n": [
+        "Anne Etorre",
+        "Fabrice Rivaud",
+        "Lola Costantini",
+        "Anne Etorre Autrice",
+        "Hachette Cuisine"
+      ]
+    },
     {
       "t": "Maury, le grenache en version velours",
       "d": "2026-12-13",
@@ -280,27 +296,21 @@
         "Lola Costantini",
         "Leandro Varison Auteur Vous"
       ]
-    },
-    {
-      "t": "Praliné et pralinato",
-      "d": "2026-10-18",
-      "n": [
-        "Alessandra Pierini",
-        "Alessandra Pierini Vous"
-      ]
-    },
-    {
-      "t": "Saveurs pralinées",
-      "d": "2026-10-18",
-      "n": [
-        "Brendon Dehan",
-        "Loïc Bienassis",
-        "Fabrice Rivaud",
-        "Lauranne Thomas Vous"
-      ]
     }
   ],
-  "derniere_activite": "2026-12-13",
+  "derniere_activite": "2026-12-20",
   "frequence_jours": 0,
-  "description_mediacritic": "Critique et analyse du podcast On va déguster de France Inter par MediaCritic. Épisode 18 — podcast gastronomie."
+  "description_mediacritic": "Critique et analyse du podcast On va déguster de France Inter par MediaCritic. Épisode 18 — podcast gastronomie.",
+  "signaux": {
+    "lu": 1,
+    "fr": 1,
+    "lang": [
+      null,
+      3.5,
+      0.9
+    ],
+    "noms": [
+      "François-Régis Gaudry"
+    ]
+  }
 }

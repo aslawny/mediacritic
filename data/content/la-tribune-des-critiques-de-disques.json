@@ -26,6 +26,37 @@
   "updatedAt": "2026-12-16",
   "episodes_recents": [
     {
+      "titre": "Concerto pour piano n°1 de Johannes Brahms dans les oreilles de la Tribune",
+      "date": "2026-12-20",
+      "noms": [
+        "Jérémie Rousseau",
+        "Lars Vogt",
+        "Francesco Piemontesi",
+        "Bertrand Boissard",
+        "Geoffroy Couteau",
+        "Melissa Khong",
+        "Johannes Brahms",
+        "Camille Joste"
+      ],
+      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/a50dac1d-f689-4928-b3bb-62fb6136e925/0b9727aa-84a4-4798-b4e9-76ecde00b052/24613-20.12.2026-ITEMA_24800822-2026M1154E0038-ITE_00164150_RSCE-25-893f3902863fdd9ef6f518e53c01728a.m4a",
+      "duree": 7104
+    },
+    {
+      "titre": "Apollon musagète d'Igor Stravinsky dans les oreilles de la Tribune",
+      "date": "2026-12-13",
+      "noms": [
+        "Jérémie Rousseau",
+        "Yannick Millon",
+        "Élisabeth Platel",
+        "Chloë Rouge",
+        "Igor Stravinsky",
+        "Camille Joste",
+        "Delphine Keravec Vous"
+      ],
+      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/a50dac1d-f689-4928-b3bb-62fb6136e925/02addf84-9e7f-4252-97a1-8617460664ed/26895-13.12.2026-ITEMA_24790914-2026M1154E0037-NET_MFM_2D8CD057-EBA8-418F-939F-D5CE02F455E6-25-5626a82b202301d752f5b2ebd68af267.m4a",
+      "duree": 7120
+    },
+    {
       "titre": "Concerto pour piano n°3 de Ludwig van Beethoven dans les oreilles de la Tribune",
       "date": "2026-12-06",
       "noms": [
@@ -72,41 +103,31 @@
       ],
       "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/a50dac1d-f689-4928-b3bb-62fb6136e925/aecaeb1c-2071-4c88-9bea-8bf096dd8a09/26895-22.11.2026-ITEMA_24762655-2026M1154E0035-NET_MFM_7B241F34-FCC3-4759-82CC-61526B786B5E-25-7525a40c3f9d9c05dd8607faf339c8ee.m4a",
       "duree": 7117
-    },
-    {
-      "titre": "Ma mère l'Oye de Maurice Ravel dans les oreilles de la Tribune",
-      "date": "2026-11-15",
-      "noms": [
-        "Jérémie Rousseau",
-        "Jos van Immerseel",
-        "Stéphane Denève",
-        "Sophie Bourdais",
-        "Julien Masmondet",
-        "Yannick Millon",
-        "Maurice Ravel",
-        "Camille Joste"
-      ],
-      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/a50dac1d-f689-4928-b3bb-62fb6136e925/a8448009-e960-4235-9f76-6008677e68cd/26895-15.11.2026-ITEMA_24753147-2026M1154E0034-NET_MFM_6BE341A1-90CA-4D0E-B877-A6FBFBEDF8FB-25-3f60b0deed6b8ad38d74c288088604d4.m4a",
-      "duree": 7113
-    },
-    {
-      "titre": "Manon Lescaut de Giacomo Puccini dans les oreilles de la Tribune",
-      "date": "2026-11-08",
-      "noms": [
-        "Jérémie Rousseau",
-        "Jussi Björling-Licia Albanese",
-        "Maria Guleghina",
-        "José Cura",
-        "Roberto Alagna",
-        "Pauline Sommelet",
-        "Jean-Philippe Thiellay",
-        "Manon Lescaut de Puccini"
-      ],
-      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/a50dac1d-f689-4928-b3bb-62fb6136e925/ff7fea10-7783-4aa5-9780-6226402559a6/26895-08.11.2026-ITEMA_24743860-2026M1154S0312-NET_MFM_2AC2FA0A-D70C-4C7E-884B-3C374D21DB03-25-3ad3dde32f03b873fdfb14596e920081.m4a",
-      "duree": 7122
     }
   ],
   "passages": [
+    {
+      "t": "Concerto pour piano n°1 de Johannes Brahms dans les oreilles de la Tribune",
+      "d": "2026-12-20",
+      "n": [
+        "Johannes Brahms",
+        "Lars Vogt",
+        "Francesco Piemontesi",
+        "Bertrand Boissard",
+        "Geoffroy Couteau"
+      ]
+    },
+    {
+      "t": "Apollon musagète d'Igor Stravinsky dans les oreilles de la Tribune",
+      "d": "2026-12-13",
+      "n": [
+        "Igor Stravinsky",
+        "Yannick Millon",
+        "Élisabeth Platel",
+        "Chloë Rouge",
+        "Delphine Keravec Vous"
+      ]
+    },
     {
       "t": "Concerto pour piano n°3 de Ludwig van Beethoven dans les oreilles de la Tribune",
       "d": "2026-12-06",
@@ -183,31 +204,9 @@
         "Jérémie Cahen",
         "Emmanuelle Giuliani"
       ]
-    },
-    {
-      "t": "Sonate pour piano en si mineur de Franz Liszt dans les oreilles de la Tribune",
-      "d": "2026-10-18",
-      "n": [
-        "Franz Liszt",
-        "Jean-Yves Clément",
-        "Melissa Khong",
-        "Célia Oneto Bensaid",
-        "Delphine Keravec Vous"
-      ]
-    },
-    {
-      "t": "Le Crépuscule des dieux de Richard Wagner (2/2) dans les oreilles de la Tribune",
-      "d": "2026-10-11",
-      "n": [
-        "Richard Wagner",
-        "Bernard Haitink",
-        "Georg Solti",
-        "Emmanuelle Giuliani",
-        "Piotr Kaminsky"
-      ]
     }
   ],
-  "derniere_activite": "2026-12-06",
+  "derniere_activite": "2026-12-20",
   "frequence_jours": 7,
   "signaux": {
     "lu": 1,

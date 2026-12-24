@@ -27,6 +27,21 @@
   "updatedAt": "2026-12-16",
   "episodes_recents": [
     {
+      "titre": "Spéciale Marché de Noël",
+      "date": "2026-12-14",
+      "noms": [
+        "Marché de Noel de Morangis",
+        "Stéphane de Miel Angelitas",
+        "Internet Consulter",
+        "Facebook Consulter",
+        "Céline de Mes",
+        "Georgina de Comité de Jumelage de Morangis",
+        "Fatimata du Lycée Marguerite Yourcenar"
+      ],
+      "audio": "https://episodes.captivate.fm/episode/f0598fd6-c45a-4fd1-a2a8-39ac429c34a8.mp3",
+      "duree": 3598
+    },
+    {
       "titre": "Spéciale Papilles d'Or 2026",
       "date": "2026-12-07",
       "noms": [
@@ -77,24 +92,22 @@
       ],
       "audio": "https://episodes.captivate.fm/episode/a923dd55-f3d5-45ac-934a-58af07431f9d.mp3",
       "duree": 4551
-    },
-    {
-      "titre": "Lundi 28 Septembre 2026",
-      "date": "2026-09-28",
-      "noms": [
-        "Chloé de Chloé Hoquet Artisan",
-        "Internet Consulter",
-        "Facebook Consulter",
-        "Carole de Le Chemin des Fleurs",
-        "Alexandra de Pemberley Salon de Thé"
-      ],
-      "audio": "https://episodes.captivate.fm/episode/4e9637b6-703a-4bf1-b121-7a09a87d60fa.mp3",
-      "duree": 4975
     }
   ],
-  "derniere_activite": "2026-12-07",
+  "derniere_activite": "2026-12-14",
   "frequence_jours": 14,
   "passages": [
+    {
+      "t": "Spéciale Marché de Noël",
+      "d": "2026-12-14",
+      "n": [
+        "Spéciale Marché de Noël",
+        "Marché de Noel de Morangis",
+        "Stéphane de Miel Angelitas",
+        "Céline de Mes",
+        "Georgina de Comité de Jumelage de Morangis"
+      ]
+    },
     {
       "t": "Spéciale Papilles d'Or 2026",
       "d": "2026-12-07",
@@ -489,13 +502,6 @@
       "d": "2025-05-18",
       "n": [
         "Monsieur le Maire"
-      ]
-    },
-    {
-      "t": "Teapots Upcycl'in",
-      "d": "2025-05-18",
-      "n": [
-        "Teapots Upcycl'in"
       ]
     }
   ],

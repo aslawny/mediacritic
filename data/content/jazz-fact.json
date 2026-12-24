@@ -26,6 +26,32 @@
   "updatedAt": "2026-12-16",
   "episodes_recents": [
     {
+      "titre": "Du jazz à la radio, Épisode 2 : Kenny Washington, le mordu de jazz",
+      "date": "2026-12-19",
+      "noms": [
+        "Benny Goodman",
+        "Dizzy Gillespie",
+        "Lionel Hampton",
+        "Ahmad Jamal",
+        "Betty Carter",
+        "Phil Woods",
+        "Tommy Flanagan",
+        "Thomas Curbillon Vous"
+      ],
+      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/f2a600c0-f6d6-4753-aa6f-23f97b6c61f3/30403d86-5a50-4447-a6cb-c1fb640211c8/26750-19.12.2026-ITEMA_24799796-2026Y54226S0353-ZEN_7_87D4EC8C-4386-401D-A355-F686F9E79D9C-25-f8ef80ad3ff232a0a544e2a04a384d88.m4a",
+      "duree": 530
+    },
+    {
+      "titre": "Du jazz à la radio 1 : Marian McPartland",
+      "date": "2026-12-12",
+      "noms": [
+        "Piano Jazz",
+        "Thomas Curbillon Vous"
+      ],
+      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/f2a600c0-f6d6-4753-aa6f-23f97b6c61f3/138cf26f-9f5f-4420-bbac-d4f4a340ca02/26750-12.12.2026-ITEMA_24790086-2026Y54226S0346-ITE_00163865_RSCE-25-0c5530c05d2a35dd9a5b920ee4fbad48.m4a",
+      "duree": 677
+    },
+    {
       "titre": "« Blow Maceo ! » dit James Brown à Maceo Parker",
       "date": "2026-12-05",
       "noms": [
@@ -56,29 +82,27 @@
       ],
       "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/f2a600c0-f6d6-4753-aa6f-23f97b6c61f3/b553bf17-bfe3-4543-a98b-a71826cfc3fb/26750-21.11.2026-ITEMA_24761818-2026Y54226S0325-NET_MFP_DC05319A-1F7D-4488-A39E-8259CFD90D44-25-8063e78075e04d03c5e11e275a399220.m4a",
       "duree": 543
-    },
-    {
-      "titre": "\"Un jour tu joueras au Carnegie Hall mon fils\"",
-      "date": "2026-11-14",
-      "noms": [
-        "Harry Connick Jr",
-        "Thomas Curbillon Vous"
-      ],
-      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/f2a600c0-f6d6-4753-aa6f-23f97b6c61f3/3afb9c6d-f179-4a09-b68f-70c657cd7f7f/26750-14.11.2026-ITEMA_24752349-2026Y54226S0318-NET_MFP_DAE9D462-6B5F-4274-AAD2-C0FB3E920457-25-00965694ffa35cc13668c60a2d2c426b.m4a",
-      "duree": 756
-    },
-    {
-      "titre": "Sacha Distel et la Caravelle Air France",
-      "date": "2026-11-07",
-      "noms": [
-        "Thomas Curbillon",
-        "Thomas Curbillon Programmateur"
-      ],
-      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/f2a600c0-f6d6-4753-aa6f-23f97b6c61f3/554c0c42-fdae-4b45-ba4c-c0ce09197c92/26750-07.11.2026-ITEMA_24743056-2026Y54226S0311-NET_MFP_B7102A09-8E03-4956-8A64-C94C06235C19-25-027b6bd76d7bdfcac91ac063b705c2f1.m4a",
-      "duree": 534
     }
   ],
   "passages": [
+    {
+      "t": "Du jazz à la radio, Épisode 2 : Kenny Washington, le mordu de jazz",
+      "d": "2026-12-19",
+      "n": [
+        "Kenny Washington",
+        "Benny Goodman",
+        "Dizzy Gillespie",
+        "Lionel Hampton",
+        "Ahmad Jamal"
+      ]
+    },
+    {
+      "t": "Du jazz à la radio 1 : Marian McPartland",
+      "d": "2026-12-12",
+      "n": [
+        "Piano Jazz"
+      ]
+    },
     {
       "t": "« Blow Maceo ! » dit James Brown à Maceo Parker",
       "d": "2026-12-05",
@@ -102,7 +126,8 @@
       "t": "Tal Farlow : le guitariste qu’on surnommait « la pieuvre »",
       "d": "2026-11-21",
       "n": [
-        "Tal Farlow"
+        "Tal Farlow",
+        "Thomas Curbillon"
       ]
     },
     {
@@ -119,6 +144,7 @@
       "n": [
         "Sacha Distel",
         "Caravelle Air France",
+        "Thomas Curbillon",
         "Thomas Curbillon Programmateur"
       ]
     },
@@ -135,25 +161,12 @@
       "d": "2026-10-24",
       "n": [
         "Erroll Garner",
+        "Thomas Curbillon",
         "Thomas Curbillon Programmateur"
-      ]
-    },
-    {
-      "t": "Bonjour le phonographe, au revoir Tin Pan Alley !",
-      "d": "2026-10-17",
-      "n": [
-        "Tin Pan Alley"
-      ]
-    },
-    {
-      "t": "Bienvenue à Tin Pan Alley : le royaume de la chanson américaine !",
-      "d": "2026-10-10",
-      "n": [
-        "Tin Pan Alley"
       ]
     }
   ],
-  "derniere_activite": "2026-12-05",
+  "derniere_activite": "2026-12-19",
   "frequence_jours": 7,
   "signaux": {
     "lu": 1,

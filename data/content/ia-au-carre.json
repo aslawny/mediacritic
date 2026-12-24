@@ -27,62 +27,172 @@
   "updatedAt": "2026-12-16",
   "episodes_recents": [
     {
-      "titre": "IA au Carré #154 — 09/12/2026",
-      "date": "2026-12-09",
+      "titre": "IA au Carré #168 — 23/12/2026",
+      "date": "2026-12-23",
       "noms": [
-        "World Internet Conference",
-        "Brolly Academy"
+        "Red Team",
+        "New York Post",
+        "Université Copenhague",
+        "Asia Materials"
       ],
-      "audio": "https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/veille_ia_20261209.mp3",
+      "audio": "https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/veille_ia_20261223.mp3",
       "duree": 900
     },
     {
-      "titre": "IA au Carré #153 — 08/12/2026",
-      "date": "2026-12-08",
+      "titre": "IA au Carré #167 — 22/12/2026",
+      "date": "2026-12-22",
+      "noms": [
+        "Microsoft Security Blog"
+      ],
+      "audio": "https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/veille_ia_20261222.mp3",
+      "duree": 900
+    },
+    {
+      "titre": "IA au Carré #166 — 21/12/2026",
+      "date": "2026-12-21",
+      "audio": "https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/veille_ia_20261221.mp3",
+      "duree": 900
+    },
+    {
+      "titre": "IA au Carré #165 — 20/12/2026",
+      "date": "2026-12-20",
       "noms": [
         "Automation News",
-        "Bureau Sénateur Josh Becker"
+        "Global Times",
+        "Science Daily"
       ],
-      "audio": "https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/veille_ia_20261208.mp3",
+      "audio": "https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/veille_ia_20261220.mp3",
       "duree": 900
     },
     {
-      "titre": "IA au Carré #152 — 07/12/2026",
-      "date": "2026-12-07",
+      "titre": "IA au Carré #164 — 19/12/2026",
+      "date": "2026-12-19",
       "noms": [
-        "Bangkok Post",
-        "Crypto Briefing",
-        "Yahoo Tech",
-        "Gray Swan"
+        "Google Blog",
+        "Yahoo Finance",
+        "Automation News",
+        "Stony Brook University"
       ],
-      "audio": "https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/veille_ia_20261207.mp3",
-      "duree": 900
-    },
-    {
-      "titre": "IA au Carré #151 — 06/12/2026",
-      "date": "2026-12-06",
-      "noms": [
-        "Music Business Worldwide",
-        "Gates Notes"
-      ],
-      "audio": "https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/veille_ia_20261206.mp3",
-      "duree": 900
-    },
-    {
-      "titre": "IA au Carré #150 — 05/12/2026",
-      "date": "2026-12-05",
-      "noms": [
-        "Planet Money",
-        "Gates Notes",
-        "Yahoo Tech"
-      ],
-      "audio": "https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/veille_ia_20261205.mp3",
+      "audio": "https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/veille_ia_20261219.mp3",
       "duree": 900
     }
   ],
-  "derniere_activite": "2026-12-09",
+  "derniere_activite": "2026-12-23",
   "frequence_jours": 1,
   "passages": [
+    {
+      "t": "IA au Carré #168 — 23/12/2026",
+      "d": "2026-12-23",
+      "n": [
+        "Red Team",
+        "New York Post",
+        "Université Copenhague",
+        "Asia Materials"
+      ]
+    },
+    {
+      "t": "IA au Carré #167 — 22/12/2026",
+      "d": "2026-12-22",
+      "n": [
+        "Microsoft Security Blog"
+      ]
+    },
+    {
+      "t": "IA au Carré #165 — 20/12/2026",
+      "d": "2026-12-20",
+      "n": [
+        "Automation News",
+        "Global Times",
+        "Science Daily"
+      ]
+    },
+    {
+      "t": "IA au Carré #164 — 19/12/2026",
+      "d": "2026-12-19",
+      "n": [
+        "Google Blog",
+        "Yahoo Finance",
+        "Automation News",
+        "Stony Brook University"
+      ]
+    },
+    {
+      "t": "IA au Carré #163 — 18/12/2026",
+      "d": "2026-12-18",
+      "n": [
+        "Zero Networks",
+        "Davis Wright Tremaine",
+        "Security Boulevard"
+      ]
+    },
+    {
+      "t": "IA au Carré #162 — 17/12/2026",
+      "d": "2026-12-17",
+      "n": [
+        "Gemini Titanium de Google",
+        "Blog Google",
+        "Google Workspace Blog",
+        "Adobe News"
+      ]
+    },
+    {
+      "t": "IA au Carré #161 — 16/12/2026",
+      "d": "2026-12-16",
+      "n": [
+        "Financial Times",
+        "Tom's Hardware",
+        "Simons Foundation"
+      ]
+    },
+    {
+      "t": "IA au Carré #160 — 15/12/2026",
+      "d": "2026-12-15",
+      "n": [
+        "Deutsche Telekom",
+        "Google Blog",
+        "Management Information Systems"
+      ]
+    },
+    {
+      "t": "IA au Carré #159 — 14/12/2026",
+      "d": "2026-12-14",
+      "n": [
+        "Practical Ecommerce"
+      ]
+    },
+    {
+      "t": "IA au Carré #158 — 13/12/2026",
+      "d": "2026-12-13",
+      "n": [
+        "University World News"
+      ]
+    },
+    {
+      "t": "IA au Carré #157 — 12/12/2026",
+      "d": "2026-12-12",
+      "n": [
+        "People's Daily Online",
+        "Science News"
+      ]
+    },
+    {
+      "t": "IA au Carré #156 — 11/12/2026",
+      "d": "2026-12-11",
+      "n": [
+        "Detroit Free Press",
+        "Next Web",
+        "Yahoo Finance"
+      ]
+    },
+    {
+      "t": "IA au Carré #155 — 10/12/2026",
+      "d": "2026-12-10",
+      "n": [
+        "Google Cloud Blog",
+        "Developers Forum",
+        "Infosecurity Magazine"
+      ]
+    },
     {
       "t": "IA au Carré #154 — 09/12/2026",
       "d": "2026-12-09",
@@ -397,123 +507,6 @@
       "n": [
         "Futurum Group",
         "Dark Reading"
-      ]
-    },
-    {
-      "t": "IA au Carré #118 — 03/11/2026",
-      "d": "2026-11-03",
-      "n": [
-        "Technology Review",
-        "Yahoo Finance"
-      ]
-    },
-    {
-      "t": "IA au Carré #117 — 02/11/2026",
-      "d": "2026-11-02",
-      "n": [
-        "Fintech Times",
-        "Tech Insider"
-      ]
-    },
-    {
-      "t": "IA au Carré #116 — 01/11/2026",
-      "d": "2026-11-01",
-      "n": [
-        "Jerusalem Post"
-      ]
-    },
-    {
-      "t": "IA au Carré #115 — 31/10/2026",
-      "d": "2026-10-31",
-      "n": [
-        "News Medical",
-        "Borneo Post",
-        "Singularity Hub"
-      ]
-    },
-    {
-      "t": "IA au Carré #114 — 30/10/2026",
-      "d": "2026-10-30",
-      "n": [
-        "Model Spec",
-        "Biometric Update",
-        "Kitsap Sun"
-      ]
-    },
-    {
-      "t": "IA au Carré #113 — 29/10/2026",
-      "d": "2026-10-29",
-      "n": [
-        "Carbon de Google",
-        "Cisco Blogs",
-        "Google Blog",
-        "Endor Labs",
-        "Business Wire"
-      ]
-    },
-    {
-      "t": "IA au Carré #112 — 28/10/2026",
-      "d": "2026-10-28",
-      "n": [
-        "Google Genie",
-        "Agent Store"
-      ]
-    },
-    {
-      "t": "IA au Carré #111 — 27/10/2026",
-      "d": "2026-10-27",
-      "n": [
-        "Moines Register",
-        "Techzine Global"
-      ]
-    },
-    {
-      "t": "IA au Carré #110 — 26/10/2026",
-      "d": "2026-10-26",
-      "n": [
-        "Next Web"
-      ]
-    },
-    {
-      "t": "IA au Carré #109 — 25/10/2026",
-      "d": "2026-10-25",
-      "n": [
-        "Biosecurity Lab",
-        "Markets Insider",
-        "Sky News",
-        "Design Week",
-        "Indian Television Dot Com"
-      ]
-    },
-    {
-      "t": "IA au Carré #108 — 24/10/2026",
-      "d": "2026-10-24",
-      "n": [
-        "Orchestra Bio",
-        "Mirage News"
-      ]
-    },
-    {
-      "t": "IA au Carré #107 — 23/10/2026",
-      "d": "2026-10-23",
-      "n": [
-        "Dark Reading",
-        "Machine Learning Blog"
-      ]
-    },
-    {
-      "t": "IA au Carré #106 — 22/10/2026",
-      "d": "2026-10-22",
-      "n": [
-        "Microsoft Security Blog"
-      ]
-    },
-    {
-      "t": "IA au Carré #105 — 21/10/2026",
-      "d": "2026-10-21",
-      "n": [
-        "Insurance Times",
-        "Tech Insider"
       ]
     }
   ],
