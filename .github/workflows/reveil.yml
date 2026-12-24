@@ -43,12 +43,14 @@ jobs:
           # Creneaux en heure UTC (une heure de plus a Paris l'hiver, deux l'ete) :
           #   3h00 -> enrichissement du catalogue (enrich.yml, ~15 min) ;
           #   4h30, 5h30, 6h30, 7h30, 9h00 -> podcast du jour (les passages
-          #   suivants s'arretent seuls si le choix du jour est fait).
+          #   suivants s'arretent seuls si le choix du jour est fait) ;
+          #   10h00 -> signalement a Bing des pages changees (indexnow.yml).
           python3 - > attente.txt <<'PY'
           import datetime as dt
           now = dt.datetime.now(dt.timezone.utc)
           creneaux = [(3, 0, "enrich.yml"), (4, 30, "du-jour.yml"), (5, 30, "du-jour.yml"),
-                      (6, 30, "du-jour.yml"), (7, 30, "du-jour.yml"), (9, 0, "du-jour.yml")]
+                      (6, 30, "du-jour.yml"), (7, 30, "du-jour.yml"), (9, 0, "du-jour.yml"),
+                      (10, 0, "indexnow.yml")]
           cibles = []
           for d in (0, 1):
               j = (now + dt.timedelta(days=d)).date()

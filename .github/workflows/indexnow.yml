@@ -1,0 +1,41 @@
+name: Signalement a Bing
+
+# IndexNow : signale chaque jour a Bing les pages nouvelles, modifiees ou
+# retirees (scripts/indexnow.py, branche gh-pages). Lance par reveil.yml a
+# 10 h UTC, apres l'enrichissement et le podcast du jour. Lecture seule : ne
+# modifie jamais le site. Aucun compte, aucun secret.
+# Point de depart = dernier passage REUSSI : un echec est rattrape le lendemain.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read
+
+concurrency:
+  group: indexnow
+  cancel-in-progress: false
+
+jobs:
+  indexnow:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout gh-pages (historique sans le contenu des fichiers)
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          ref: gh-pages
+          fetch-depth: 0
+          filter: blob:none
+          sparse-checkout: scripts
+          persist-credentials: false
+
+      - name: Envoyer les pages changees
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          DEPUIS=$(gh run list --repo "$REPO" --workflow indexnow.yml --status success --limit 1 --json createdAt --jq '.[0].createdAt // ""')
+          echo "Dernier envoi reussi : ${DEPUIS:-aucun}"
+          python3 scripts/indexnow.py --depuis "$DEPUIS"
