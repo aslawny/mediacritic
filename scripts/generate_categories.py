@@ -40,6 +40,7 @@ CSS = re.search(r"<style>.*?</style>", _model, re.DOTALL).group(0)
 sys.path.insert(0, str(Path(__file__).parent))
 from charte import src_vignette, appliquer as charte_appliquer  # noqa: E402
 import droits  # noqa: E402
+import reponses  # noqa: E402
 
 BURGER_BTN = ('<button class="nav-burger" aria-label="Ouvrir le menu" aria-expanded="false" '
               'onclick="var l=document.querySelector(\'.nav-links\');l.classList.toggle(\'open\');'
@@ -486,10 +487,17 @@ def build_page(cfg, catalog, moyenne):
     total = len(items)
     shown_others = others
 
+    # Reponse courte et vraie date (24/12/2026) : voir reponses.py.
+    page_rel = f'categories/{cfg["slug"]}.html'
+    phrases = (reponses.mieux_note(classement, "de la catégorie " + html.unescape(cfg["name"]),
+                                   nb_eligibles, plancher, "de cette catégorie")
+               + reponses.meilleure_critique(mc))
+    maj = reponses.dater(page_rel, phrases, classement, mc, others)
+
     mc_titles = ", ".join(x["title"] for x in mc[:5])
     # « Annuaire » en tete : ces 13 pages sont indexees et portent, elles aussi,
     # l identite d annuaire -- pas seulement celle d un blog de critiques.
-    desc = f'Annuaire de {total}+ podcasts et chaînes YouTube {cfg["name"].lower()} francophones'
+    desc = f'Annuaire de {total}+ podcasts et chaînes YouTube {html.unescape(cfg["name"]).lower()} francophones'
     if mc:
         desc += f', dont {len(mc)} analysé{"s" if len(mc)>1 else ""} par MediaCritic : {mc_titles}.'
     else:
@@ -507,6 +515,7 @@ def build_page(cfg, catalog, moyenne):
     # isPartOf rattache la page a l annuaire declare sur l accueil : sans ce
     # lien, chaque page categorie n est qu une liste isolee aux yeux d un moteur.
     itemlist = {"@context": "https://schema.org", "@graph": ([top_ld] if top_ld else []) + focus_ld + [
+        reponses.noeud_page(page_rel, cfg["h1"], maj),
         {"@type": "ItemList", "name": cfg["h1"], "numberOfItems": len(elements),
          "itemListElement": elements,
          "isPartOf": {"@id": BASE + "/#annuaire"}},
@@ -616,8 +625,8 @@ def build_page(cfg, catalog, moyenne):
 <div class="stat-bar">
 <span><span class="num">{total}</span> contenus référencés</span>
 <span><span class="num">{len(mc)}</span> analysés par MediaCritic</span>
-<span>Mis à jour {MONTH}</span>
 </div>
+{reponses.bloc(phrases, maj)}
 </header>
 {mc_section}
 {focus_section}{top_section}

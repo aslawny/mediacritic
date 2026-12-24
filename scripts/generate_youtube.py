@@ -19,6 +19,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 from charte import appliquer as charte_appliquer  # noqa: E402
+import reponses  # noqa: E402
 from generate_classement import _css, _nombre, h, section  # noqa: E402
 
 ROOT = Path(__file__).parent.parent
@@ -86,12 +87,18 @@ def main():
                 args[0], args[1].replace("Les meilleures chaînes YouTube ", "").capitalize())
             sommaire.append(f'<a href="#{args[0]}">{h(court)}</a>')
 
+    phrases = (reponses.plus_suivie(yt)
+               + (reponses.plus_suivie(indep[:1], "La chaîne YouTube indépendante la plus suivie")
+                  if indep and yt and indep[0]["slug"] != yt[0]["slug"] else [])
+               + reponses.meilleure_critique(critiquees))
+    maj = reponses.dater(PAGE, phrases, *(a[3] for a in specs))
+
     titre = "Annuaire des chaînes YouTube francophones | MediaCritic"
     desc = (f"L'annuaire de {_nombre(len(yt) // 100 * 100)}+ chaînes YouTube francophones : les plus "
             f"suivies, les indépendantes, les meilleures par thème et nos critiques.")
     ld = {"@context": "https://schema.org", "@graph": listes + [
         {"@type": "CollectionPage", "@id": f"{BASE}/{PAGE}", "url": f"{BASE}/{PAGE}",
-         "name": "Annuaire des chaînes YouTube francophones", "description": desc,
+         "name": "Annuaire des chaînes YouTube francophones", "description": desc, "dateModified": maj,
          "inLanguage": "fr-FR", "isPartOf": {"@id": BASE + "/#annuaire"}},
         {"@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "MediaCritic", "item": BASE + "/"},
@@ -153,6 +160,7 @@ def main():
   histoire, sciences, tech, cuisine, sport… Classées par nombre d'abonnés, avec les chaînes
   indépendantes et celles que nous avons critiquées dans notre podcast. Mis à jour
   automatiquement.</p>
+  {reponses.bloc(phrases, maj)}
   <div class="cl-somm">{"".join(sommaire)}</div>
 </header>
 {"".join(sections)}

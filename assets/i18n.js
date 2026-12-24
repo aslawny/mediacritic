@@ -17,7 +17,7 @@
   };
   var NE_PAS = 'script,style,noscript,textarea,code,pre,[data-i18n-non],[data-i18n-fait],.card-title,.card-author,' +
     '.sim-title,.sim-author,.cl-titre,.cl-auteur,.top-titre,.top-auteur,.rank-title,.mcj-titre,' +
-    '.ep-titre,.fiche-desc,.mys-essais,.ecl-titre,.ecl-emission,.mch-lang';
+    '.ep-titre,.sj-t,.sj-o,.sj-em-t,.fiche-desc,.mys-essais,.ecl-titre,.ecl-emission,.mch-lang';
 
   function lireChoix() {
     try {
@@ -142,7 +142,7 @@
   /* Textes rediges a partir de modeles (podcast du jour, indices du Mystere) :
    * regles de paragraphe, sinon phrase par phrase. Une phrase sans regle
    * (description d'editeur, titre cite) reste dans sa langue d'origine. */
-  var PHRASES = '.mcj-s-p,.mcj-pourquoi,.mys-indice-texte,.mc-fiche-texte';
+  var PHRASES = '.mcj-s-p,.mcj-pourquoi,.mys-indice-texte,.mc-fiche-texte,.mc-reponse';
   var reglesPara = [], reglesPhrase = [];
   function appliquerRegles(t, liste) {
     for (var i = 0; i < liste.length; i++) {
@@ -190,7 +190,7 @@
     return s.match(/^\s*/)[0] + r + s.match(/\s*$/)[0];
   }
   function attributs(n) {
-    ['placeholder', 'aria-label', 'title'].forEach(function (a) {
+    ['placeholder', 'aria-label', 'title', 'aria-valuetext'].forEach(function (a) {
       if (!n.hasAttribute(a)) return;
       var v = n.getAttribute(a), r = traduire(v);
       if (r != null && r.trim() !== v) n.setAttribute(a, r.trim());   // jamais de boucle
@@ -213,6 +213,11 @@
   }
   function appliquer() {
     document.documentElement.lang = 'en';
+    // Fenetres du navigateur (vider, renommer, supprimer une liste) : hors du DOM.
+    ['confirm', 'prompt'].forEach(function (f) {
+      var natif = window[f];
+      window[f] = function (m, v) { return natif.call(window, String(traduire(String(m)) || m).trim(), v); };
+    });
     var t = traduire(document.title); if (t) document.title = t.trim();
     var d = document.querySelector('meta[name="description"]');
     if (d) { var dt = traduire(d.content); if (dt) d.content = dt.trim(); }
@@ -229,7 +234,7 @@
         if (m.type === 'attributes') { if (!exclu(m.target)) attributs(m.target); return; }
         m.addedNodes.forEach(function (n) { if (n.nodeType === 1) appliquerBlocs(n); noeud(n); });
       });
-    }).observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ['placeholder', 'aria-label', 'title'] });
+    }).observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ['placeholder', 'aria-label', 'title', 'aria-valuetext'] });
     montrer();
   }
   function demarrer() {

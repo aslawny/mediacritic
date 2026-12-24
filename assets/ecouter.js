@@ -574,6 +574,7 @@
       var url = location.origin + '/ecouter.html#l=' + code;
       var txt = '🎧 « ' + l.nom + ' » : ' + l.items.length + ' épisode' + (l.items.length > 1 ? 's' : '') +
         ' à écouter sur MediaCritic';
+      if (window.MCLangue && window.MCLangue.langue === 'en') txt = window.MCLangue.traduire(txt);
       var mobile = window.matchMedia && window.matchMedia('(pointer:coarse)').matches;
       if (navigator.share && mobile) {
         navigator.share({ title: l.nom, text: txt, url: url }).catch(function () {});

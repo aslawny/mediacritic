@@ -16,6 +16,9 @@
   var d = document, CLE = 'mc-stats-v1';
   var MOIS = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
 
+  // Texte dessine dans l'image ou envoye au partage : hors du DOM, traduit ici.
+  function T(s) { return window.MCLangue && window.MCLangue.langue === 'en' ? window.MCLangue.traduire(s) : s; }
+
   function lire() {
     try {
       var s = JSON.parse(localStorage.getItem(CLE) || 'null');
@@ -251,21 +254,21 @@
     x.fillStyle = '#ff5a1f'; x.fillRect(0, 0, W, 14); x.fillRect(0, H - 14, W, 14);
     x.textBaseline = 'alphabetic';
     x.fillStyle = '#ff5a1f'; x.font = '700 34px ' + MONO; x.fillText('MEDIACRITIC', 80, 130);
-    x.fillStyle = '#f3f1ec'; x.font = '800 64px ' + INTER; x.fillText('Mon mois d\'écoute', 80, 230);
-    x.fillStyle = '#a8a397'; x.font = '600 40px ' + INTER; x.fillText(majuscule(MOIS[m]) + ' ' + an, 80, 290);
+    x.fillStyle = '#f3f1ec'; x.font = '800 64px ' + INTER; x.fillText(T('Mon mois d\'écoute'), 80, 230);
+    x.fillStyle = '#a8a397'; x.font = '600 40px ' + INTER; x.fillText(majuscule(T(MOIS[m])) + ' ' + an, 80, 290);
     // grand chiffre
     x.fillStyle = '#ff7a45'; x.font = '900 170px ' + DOTO; x.fillText(duree(ms.t), 72, 500);
-    x.fillStyle = '#f3f1ec'; x.font = '600 38px ' + INTER; x.fillText('d\'écoute', 84, 560);
+    x.fillStyle = '#f3f1ec'; x.font = '600 38px ' + INTER; x.fillText(T('d\'écoute'), 84, 560);
     // trois chiffres
     var pa = ms.t ? Math.round(100 * ms.a / ms.t) : 0;
     [[String(ms.f), 'épisodes finis'], [String(ms.jours), 'jours d\'écoute'], [pa + ' %', 'podcasts · ' + (100 - pa) + ' % YouTube']].forEach(function (v, k) {
       var y0 = 650 + k * 110;
       x.fillStyle = '#ff7a45'; x.font = '800 60px ' + MONO; x.fillText(v[0], 80, y0);
       var lg = x.measureText(v[0]).width;
-      x.fillStyle = '#c9c5bc'; x.font = '600 34px ' + INTER; x.fillText(v[1], 80 + Math.max(150, lg + 30), y0);
+      x.fillStyle = '#c9c5bc'; x.font = '600 34px ' + INTER; x.fillText(T(v[1]), 80 + Math.max(150, lg + 30), y0);
     });
     if (top.length) {
-      x.fillStyle = '#ff5a1f'; x.font = '700 30px ' + MONO; x.fillText('MES ÉMISSIONS DU MOIS', 80, 1010);
+      x.fillStyle = '#ff5a1f'; x.font = '700 30px ' + MONO; x.fillText(T('MES ÉMISSIONS DU MOIS'), 80, 1010);
       top.forEach(function (e, k) {
         x.fillStyle = '#f3f1ec'; x.font = '700 42px ' + INTER;
         x.fillText((k + 1) + '. ' + couper(x, e.t || 'Émission', 880), 80, 1075 + k * 62);
@@ -292,7 +295,7 @@
         if (fichier && navigator.canShare && navigator.canShare({ files: [fichier] })) {
           var p = el('button', 'mc-st-bil-btn mc-st-plein', 'Partager'); p.type = 'button';
           p.addEventListener('click', function () {
-            navigator.share({ files: [fichier], title: 'Mon mois d\'écoute', text: 'Mon mois d\'écoute de podcasts et de YouTube, sur mediacritic.fr' })
+            navigator.share({ files: [fichier], title: T('Mon mois d\'écoute'), text: T('Mon mois d\'écoute de podcasts et de YouTube, sur mediacritic.fr') })
               .then(function () { ga('bilan_partage', { mode: 'partage' }); }, function () {});
           });
           acts.insertBefore(p, acts.firstChild);

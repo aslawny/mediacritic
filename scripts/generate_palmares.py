@@ -15,6 +15,7 @@ from pathlib import Path
 import sys as _sys_charte
 _sys_charte.path.insert(0, str(Path(__file__).parent))
 from charte import src_vignette, appliquer as charte_appliquer  # noqa: E402  en-tete/pied uniques
+import reponses  # noqa: E402
 from fusion import lien_critique  # noqa: E402  fusion fiche + critique (pilote 30/11/2026)
 
 ROOT = Path(__file__).parent.parent
@@ -114,8 +115,9 @@ def build():
     rows.sort(key=lambda x: (-x["note"], x["ep"]))
 
     today = date.today()
-    months = ["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"]
-    updated = f"{months[today.month-1]} {today.year}"
+    # Reponse courte et vraie date (24/12/2026) : voir reponses.py.
+    phrases = reponses.moyenne_critiques([r["note"] for r in rows]) + reponses.meilleure_critique(rows, "note")
+    maj = reponses.dater("palmares.html", phrases, rows)
 
     # Google tronque les titres au-dela de ~60 caracteres et les descriptions
     # vers 160 : au-dela, la fin du texte n'est jamais lue en resultat.
@@ -166,6 +168,7 @@ def build():
 
     # JSON-LD ItemList + Breadcrumb
     ld = {"@context": "https://schema.org", "@graph": [
+        reponses.noeud_page("palmares.html", "Palmarès des critiques de podcasts et chaînes YouTube", maj),
         {"@type": "ItemList", "name": "Palmarès MediaCritic : critiques de podcasts et chaînes YouTube francophones",
          "numberOfItems": len(rows), "itemListOrder": "https://schema.org/ItemListOrderDescending",
          "itemListElement": [
@@ -225,8 +228,9 @@ def build():
 <header class="page-header" style="text-align:center;max-width:760px;">
 <div class="breadcrumb"><a href="./">MediaCritic</a> · <strong>Palmarès</strong></div>
 <h1>🏆 Palmarès des critiques de podcasts et chaînes YouTube</h1>
-<p class="lede" style="margin:0 auto;">{len(rows)} critiques publiées : autant de podcasts et chaînes YouTube francophones écoutés, décortiqués et <strong>notés sur 10</strong> par Alex, Lolo et leurs invité·e·s. Pas d'algorithme, pas de sponsor — juste des oreilles exigeantes et des avis assumés. Mis à jour {updated}.</p>
+<p class="lede" style="margin:0 auto;">{len(rows)} critiques publiées : autant de podcasts et chaînes YouTube francophones écoutés, décortiqués et <strong>notés sur 10</strong> par Alex, Lolo et leurs invité·e·s. Pas d'algorithme, pas de sponsor — juste des oreilles exigeantes et des avis assumés.</p>
 </header>
+{reponses.bloc(phrases, maj)}
 <div class="podium">{podium}</div>
 <div class="pal-filters">{filters}</div>
 <div class="rank-list" id="rank-list">{rank_rows}</div>

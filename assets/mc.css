@@ -417,3 +417,12 @@ html.mc-app-ios .mch-logo span{display:none}
 .sort-bar .mc-statut-filtre{margin-left:auto}
 .mc-ligne-res{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px 16px;margin:8px 0 16px}
 .mc-ligne-res .results-info{margin:0}
+
+/* Réponse courte datée en tête des pages de liste (scripts/reponses.py) */
+.mc-bref{max-width:760px;margin:22px auto 26px;padding:16px 20px;border:1px solid var(--mc-line);border-left:3px solid var(--mc-accent);border-radius:12px;background:var(--mc-surface);text-align:left;box-sizing:border-box}
+.mc-bref p{margin:0;max-width:none}
+.mc-bref-t{font-size:13px;font-weight:700;color:var(--mc-text)}
+.mc-bref .mc-reponse{margin:6px 0 8px;font-size:16px;line-height:1.6;color:var(--mc-text)}
+.mc-bref-d{font-size:13px;color:var(--mc-text-2)}
+@media(max-width:820px){.mc-bref{margin-left:16px;margin-right:16px}}
+.stat-bar + .mc-bref{max-width:none;margin-left:0;margin-right:0}

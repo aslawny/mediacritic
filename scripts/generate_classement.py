@@ -34,6 +34,7 @@ from pathlib import Path
 import sys as _sys_charte
 _sys_charte.path.insert(0, str(Path(__file__).parent))
 from charte import src_vignette, appliquer as charte_appliquer  # noqa: E402  en-tete/pied uniques
+import reponses  # noqa: E402
 
 ROOT = Path(__file__).parent.parent
 BASE = "https://www.mediacritic.fr"
@@ -251,6 +252,12 @@ def main():
             sections.append(bloc)
             listes.append(ld)
 
+    phrases = (reponses.mieux_note(mieux_notes, "", len(eligibles), PLANCHER_AVIS)
+               + reponses.plus_populaire(populaires) + reponses.plus_suivie(chaines)
+               + reponses.meilleure_critique(pepites))
+    maj = reponses.dater("classement.html", phrases, mieux_notes, monte_pods, monte_yt,
+                         populaires, chaines, pepites)
+
     total = (len(cat) // 100) * 100
     # 49 caracteres : au-dela de 60, Google tronque.
     # La page classe aussi les chaines YouTube (section abonnes) : le titre le dit.
@@ -259,6 +266,7 @@ def main():
             f"les mieux notés, ceux qui montent, les plus populaires et nos pépites.")
 
     ld = {"@context": "https://schema.org", "@graph": listes + [
+        reponses.noeud_page("classement.html", titre, maj),
         {"@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "MediaCritic", "item": BASE + "/"},
             {"@type": "ListItem", "position": 2, "name": "Classement",
@@ -352,6 +360,7 @@ def main():
     et les audiences viennent des plateformes ; les pépites, de nos propres critiques.
     Mis à jour automatiquement. À lire aussi :
     <a href="bilan-podcast-francophone-2026.html">Le bilan 2026 du podcast francophone en chiffres</a>.</p>
+  {reponses.bloc(phrases, maj)}
   <div class="cl-somm">
     <a href="#mieux-notes">Les mieux notés</a>
     <a href="#populaires">Les plus populaires</a>

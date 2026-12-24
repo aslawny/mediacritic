@@ -27,6 +27,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 from charte import appliquer as charte_appliquer  # noqa: E402
+import reponses  # noqa: E402
 from generate_classement import _css, _nombre, h, section  # noqa: E402
 from independance import est_independant  # noqa: E402  source unique
 
@@ -88,6 +89,12 @@ def main():
             sections.append(bloc)
             listes.append(ld)
 
+    phrases = (reponses.mieux_note(mieux_notes, "indépendants", len(eligibles), PLANCHER_AVIS)
+               + reponses.plus_populaire(populaires, "podcast indépendant")
+               + reponses.plus_suivie(chaines[:1], "La chaîne YouTube indépendante la plus suivie")
+               + reponses.meilleure_critique(pepites))
+    maj = reponses.dater(PAGE, phrases, mieux_notes, populaires, chaines, pepites)
+
     titre = "Podcasts et chaînes YouTube indépendants"
     desc = (f"Le guide des indépendants : {_nombre(len(indep))} podcasts et "
             f"{_nombre(len(indep_yt))} chaînes YouTube francophones hors médias, studios "
@@ -95,7 +102,7 @@ def main():
 
     ld = {"@context": "https://schema.org", "@graph": listes + [
         {"@type": "CollectionPage", "@id": f"{BASE}/{PAGE}", "url": f"{BASE}/{PAGE}",
-         "name": titre, "description": desc, "inLanguage": "fr-FR",
+         "name": titre, "description": desc, "inLanguage": "fr-FR", "dateModified": maj,
          "isPartOf": {"@id": BASE + "/#annuaire"}},
         {"@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "MediaCritic", "item": BASE + "/"},
@@ -174,6 +181,7 @@ def main():
   audiences des podcasts viennent d'Apple Podcasts, celles des chaînes de YouTube ; les
   pépites, de nos propres critiques. Mis à jour automatiquement. À lire aussi :
   <a href="bilan-podcast-francophone-2026.html">Le bilan 2026 du podcast francophone en chiffres</a>.</p>
+  {reponses.bloc(phrases, maj)}
   <div class="cl-somm">
     <a href="#mieux-notes">Les mieux notés</a>
     <a href="#populaires">Les plus écoutés</a>

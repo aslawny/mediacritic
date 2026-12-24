@@ -184,14 +184,14 @@
   }
 
   function texteDePartage() {
-    var p = partie();
-    var num = mystere.n >= 1 ? 'n°' + mystere.n : '(avant-première)';
+    var p = partie(), en = window.MCLangue && window.MCLangue.langue === 'en';
+    var num = mystere.n >= 1 ? (en ? '#' : 'n°') + mystere.n : (en ? '(preview)' : '(avant-première)');
     if (mystere.son) {
-      return '👂 L\'Oreille ' + num + ' · ' + (p.gagne ? 'trouvé en ' + PALIERS[p.essais.length - 1] + ' s' : 'pas trouvé') +
+      return '👂 L\'Oreille ' + num + ' · ' + (p.gagne ? (en ? 'found in ' : 'trouvé en ') + PALIERS[p.essais.length - 1] + ' s' : (en ? 'not found' : 'pas trouvé')) +
         '\n' + carres(p) + '\nmediacritic.fr/mystere';
     }
     var score = p.gagne ? p.essais.length : 'X';
-    return '👂 L\'Oreille ' + num + ' (sans le son) 🕵️ ' + score + '/6\n' + carres(p) + '\nmediacritic.fr/mystere';
+    return '👂 L\'Oreille ' + num + (en ? ' (no sound) 🕵️ ' : ' (sans le son) 🕵️ ') + score + '/6\n' + carres(p) + '\nmediacritic.fr/mystere';
   }
   function copier(texte, retour) {
     function ok() { retour.textContent = 'Copié ! Colle-le où tu veux.'; }
