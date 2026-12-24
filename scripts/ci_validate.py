@@ -695,6 +695,12 @@ for _nom, _l in (("texte d'editeur ou avis enregistre", _tx), ("presentation dif
 if not (_tx or _pg or _ps):
     print("  ✓ textes de tiers : aucune presentation d'editeur de podcast, aucun avis d'auditeur")
 
+# Cle IndexNow (Bing) : sans ce fichier a la racine, tous les envois sont refuses.
+import indexnow as _in  # noqa: E402
+_kf = ROOT / f"{_in.CLE}.txt"
+if not _kf.exists() or _kf.read_text(encoding="utf-8").strip() != _in.CLE:
+    err("IndexNow : fichier de cle absent ou different de scripts/indexnow.py")
+
 if errors:
     print(f"\n{len(errors)} erreur(s).")
     sys.exit(1)
