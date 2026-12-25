@@ -26,6 +26,16 @@
   "updatedAt": "2026-06-03",
   "episodes_recents": [
     {
+      "titre": "Fender Stratocaster 1961-Richard Lloyd - Television",
+      "date": "2026-12-11",
+      "noms": [
+        "Fender Stratocaster",
+        "Richard Lloyd"
+      ],
+      "audio": "https://api.octopus.saooti.com/podcast/download/3219755.mp3?origin=rss&slug=itunes.apple.com",
+      "duree": 73
+    },
+    {
       "titre": "Fender Telecaster 1966-Rick Parfitt-Status Quo",
       "date": "2026-12-04",
       "noms": [
@@ -63,21 +73,19 @@
       ],
       "audio": "https://api.octopus.saooti.com/podcast/download/2974171.mp3?origin=rss&slug=itunes.apple.com",
       "duree": 331
-    },
-    {
-      "titre": "Ibanez Iceman 1979 de Steve Miller (04/11/26)",
-      "date": "2026-11-04",
-      "noms": [
-        "Ibanez Iceman",
-        "Steve Miller"
-      ],
-      "audio": "https://api.octopus.saooti.com/podcast/download/2930433.mp3?origin=rss&slug=itunes.apple.com",
-      "duree": 383
     }
   ],
-  "derniere_activite": "2026-12-04",
+  "derniere_activite": "2026-12-11",
   "frequence_jours": 7,
   "passages": [
+    {
+      "t": "Fender Stratocaster 1961-Richard Lloyd - Television",
+      "d": "2026-12-11",
+      "n": [
+        "Fender Stratocaster",
+        "Richard Lloyd"
+      ]
+    },
     {
       "t": "Fender Telecaster 1966-Rick Parfitt-Status Quo",
       "d": "2026-12-04",
@@ -442,14 +450,6 @@
       "d": "2025-11-11",
       "n": [
         "Geordie Walker Killing Joke"
-      ]
-    },
-    {
-      "t": "Fender Basse Precision Paul Simonon The Clash - 04/11/25",
-      "d": "2025-11-04",
-      "n": [
-        "Fender Basse Precision Paul",
-        "Simonon The Clash"
       ]
     }
   ],

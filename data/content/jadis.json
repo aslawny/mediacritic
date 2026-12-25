@@ -26,52 +26,73 @@
   "updatedAt": "2026-12-11",
   "episodes_recents": [
     {
+      "titre": "Comment Noël était vraiment célébré dans un village médiéval",
+      "date": "2026-12-23",
+      "noms": [
+        "Père Noël",
+        "Officium Pastorum",
+        "Douze Jours"
+      ],
+      "video": "FZ0MZq_sGuE"
+    },
+    {
+      "titre": "Ni terreur ni rites : comment un village médiéval vivait vraiment le solstice",
+      "date": "2026-12-19",
+      "noms": [
+        "Moyen Âge",
+        "Mesnie Hellequin",
+        "Préparer Noël"
+      ],
+      "video": "0dtyCOBaVuU"
+    },
+    {
+      "titre": "Dot, anneau et charivari : se marier au Moyen Âge",
+      "date": "2026-12-16",
+      "noms": [
+        "Moyen Âge"
+      ],
+      "video": "lDHQVgJkUJQ"
+    },
+    {
+      "titre": "Le seigneur était absent : qui dirigeait le village médiéval ?",
+      "date": "2026-12-12",
+      "noms": [
+        "Moyen Âge",
+        "Royaume de France",
+        "Robert Fossier"
+      ],
+      "video": "tHm_8_PC0nY"
+    },
+    {
       "titre": "Comment les paysans bâtissaient leur maison sans un seul clou",
       "date": "2026-12-07",
       "noms": [
         "Moyen Âge"
       ],
       "video": "uEWnZugZjtY"
-    },
-    {
-      "titre": "Montaillou : Quand l'Inquisition interrogeait tout un village",
-      "date": "2026-12-04",
-      "noms": [
-        "Jacques Fournier",
-        "Bernard Gui",
-        "Moyen Âge",
-        "Comté de Foix"
-      ],
-      "video": "dMe0L5pt3bE"
-    },
-    {
-      "titre": "Un jour de marché au Moyen Âge : péages, mesures et fraudeurs au pilori",
-      "date": "2026-12-02",
-      "noms": [
-        "Moyen Âge"
-      ],
-      "video": "kiS0jrFs_y0"
-    },
-    {
-      "titre": "Le bourreau au Moyen Âge : un métier entre mépris et savoir médical",
-      "date": "2026-11-30",
-      "noms": [
-        "Au Moyen Âge",
-        "Jacques Delarue"
-      ],
-      "video": "ogEgEYV7Lko"
-    },
-    {
-      "titre": "Fuir sa terre au Moyen Âge : le pari de la liberté en ville",
-      "date": "2026-11-27",
-      "noms": [
-        "Au Moyen Âge",
-        "Royaume de France"
-      ],
-      "video": "FGQQ-stCXf8"
     }
   ],
   "videos": [
+    {
+      "titre": "Comment Noël était vraiment célébré dans un village médiéval",
+      "date": "2026-12-23",
+      "video": "FZ0MZq_sGuE"
+    },
+    {
+      "titre": "Ni terreur ni rites : comment un village médiéval vivait vraiment le solstice",
+      "date": "2026-12-19",
+      "video": "0dtyCOBaVuU"
+    },
+    {
+      "titre": "Dot, anneau et charivari : se marier au Moyen Âge",
+      "date": "2026-12-16",
+      "video": "lDHQVgJkUJQ"
+    },
+    {
+      "titre": "Le seigneur était absent : qui dirigeait le village médiéval ?",
+      "date": "2026-12-12",
+      "video": "tHm_8_PC0nY"
+    },
     {
       "titre": "Comment les paysans bâtissaient leur maison sans un seul clou",
       "date": "2026-12-07",
@@ -126,29 +147,34 @@
       "titre": "Comment les gens trouvaient leur conjoint au Moyen Âge",
       "date": "2026-11-14",
       "video": "88dovN1HNug"
-    },
-    {
-      "titre": "Qu'arrivait-il vraiment aux paysans qui devenaient vieux ?",
-      "date": "2026-11-12",
-      "video": "OoUsAW99fAA"
-    },
-    {
-      "titre": "Que se passait-il vraiment le 11 novembre dans un village médiéval ?",
-      "date": "2026-11-10",
-      "video": "9Pf5lo9jRQU"
-    },
-    {
-      "titre": "Pourquoi une poignée de sel valait une fortune au Moyen Âge",
-      "date": "2026-11-09",
-      "video": "gRm4ZCekI6s"
-    },
-    {
-      "titre": "Pourquoi dormait-on à plusieurs dans le même lit au Moyen Âge ?",
-      "date": "2026-11-04",
-      "video": "L8OdHnwU0zA"
     }
   ],
   "passages": [
+    {
+      "t": "Comment Noël était vraiment célébré dans un village médiéval",
+      "d": "2026-12-23",
+      "n": [
+        "Père Noël",
+        "Officium Pastorum",
+        "Douze Jours"
+      ]
+    },
+    {
+      "t": "Ni terreur ni rites : comment un village médiéval vivait vraiment le solstice",
+      "d": "2026-12-19",
+      "n": [
+        "Mesnie Hellequin",
+        "Préparer Noël"
+      ]
+    },
+    {
+      "t": "Le seigneur était absent : qui dirigeait le village médiéval ?",
+      "d": "2026-12-12",
+      "n": [
+        "Royaume de France",
+        "Robert Fossier"
+      ]
+    },
     {
       "t": "Montaillou : Quand l'Inquisition interrogeait tout un village",
       "d": "2026-12-04",
@@ -207,44 +233,8 @@
       "n": [
         "Royaume de France"
       ]
-    },
-    {
-      "t": "Qu'arrivait-il vraiment aux paysans qui devenaient vieux ?",
-      "d": "2026-11-12",
-      "n": [
-        "Georges Minois"
-      ]
-    },
-    {
-      "t": "Que se passait-il vraiment le 11 novembre dans un village médiéval ?",
-      "d": "2026-11-10",
-      "n": [
-        "Saint Martin",
-        "Sulpice Sévère",
-        "Jacques Fontaine",
-        "Bruno Laurioux",
-        "Hachette Littératures"
-      ]
-    },
-    {
-      "t": "Pourquoi une poignée de sel valait une fortune au Moyen Âge",
-      "d": "2026-11-09",
-      "n": [
-        "Au Moyen Âge",
-        "Royaume de France"
-      ]
-    },
-    {
-      "t": "Pourquoi dormait-on à plusieurs dans le même lit au Moyen Âge ?",
-      "d": "2026-11-04",
-      "n": [
-        "Jean Verdon",
-        "Roger Ekirch",
-        "Grande Transformation",
-        "Éditions Amsterdam"
-      ]
     }
   ],
-  "derniere_activite": "2026-12-07",
+  "derniere_activite": "2026-12-23",
   "frequence_jours": 2
 }

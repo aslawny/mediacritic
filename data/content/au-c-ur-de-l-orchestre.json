@@ -26,6 +26,31 @@
   "updatedAt": "2026-12-22",
   "episodes_recents": [
     {
+      "titre": "Grands premiers violon d’aujourd’hui (1/3)",
+      "date": "2026-12-20",
+      "noms": [
+        "Christian Merlin",
+        "Au Cœur",
+        "Soizic Noël",
+        "Marie Grout Vous"
+      ],
+      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/9bb6eb09-6dce-4b81-9aa7-35f882b3e221/b86bf2e7-18b1-4a48-aa70-5bfd70e6f090/26906-20.12.2026-ITEMA_24800628-2026M32814E0135-ITE_00163481_RSCE-25-d2d5a28e4f6e0758a3b8a9e5f38381a3.m4a",
+      "duree": 7120
+    },
+    {
+      "titre": "Les 60 ans de l'Orchestre de Paris (2/6) : la fondation",
+      "date": "2026-12-13",
+      "noms": [
+        "Christian Merlin",
+        "Charles Munch",
+        "Orchestre de Paris",
+        "Soizic Noël",
+        "Marie Grout Vous"
+      ],
+      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/9bb6eb09-6dce-4b81-9aa7-35f882b3e221/45267dae-d8af-4430-abf9-4c1610ebf62a/26906-13.12.2026-ITEMA_24790912-2026M32814E0134-ITE_00163444_RSCE-25-995caabdf72211d42e60350d45a12b39.m4a",
+      "duree": 7125
+    },
+    {
       "titre": "Chefs oubliés (XI) : Albert Wolff, Joseph Keilberth, Otto Ackermann",
       "date": "2026-12-06",
       "noms": [
@@ -65,36 +90,24 @@
       ],
       "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/9bb6eb09-6dce-4b81-9aa7-35f882b3e221/4e4d14ae-97ca-4b33-9fc5-b109179943c0/26906-22.11.2026-ITEMA_24762653-2026M32814E0131-ITE_00162961_RSCE-25-14f1de608bb3704b3e554a78636391f9.m4a",
       "duree": 7117
-    },
-    {
-      "titre": "Herbert Blomstedt",
-      "date": "2026-11-08",
-      "noms": [
-        "Christian Merlin",
-        "Soizic Noël",
-        "Marie Grout Vous"
-      ],
-      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/9bb6eb09-6dce-4b81-9aa7-35f882b3e221/ba5d5ee8-9e8e-4293-8793-67b2ee9a042b/19657-29.10.2023-ITEMA_23534671-2023M32814E0194-ITE_00136098_RSCE-25-fbe0435b91e6b189af2648f4c5e21117.m4a",
-      "duree": 7103
-    },
-    {
-      "titre": "Sir Adrian Boult le gentleman",
-      "date": "2026-11-01",
-      "noms": [
-        "Christian Merlin",
-        "Sir Thomas Beecham",
-        "Sir John Barbirolli",
-        "Sir Adrian Boult",
-        "Soizic Noël",
-        "Désirée Ristorto",
-        "Marie Grout",
-        "Adrian Boult Chef"
-      ],
-      "audio": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/9bb6eb09-6dce-4b81-9aa7-35f882b3e221/e2032382-b6b4-42df-a776-1f67894cbdcc/26906-01.11.2026-ITEMA_24734461-2026M32814E0129-ITE_00162681_RSCE-25-606c5de71985d8ec748b82b4e6ddac08.m4a",
-      "duree": 7127
     }
   ],
   "passages": [
+    {
+      "t": "Grands premiers violon d’aujourd’hui (1/3)",
+      "d": "2026-12-20",
+      "n": [
+        "Au Cœur"
+      ]
+    },
+    {
+      "t": "Les 60 ans de l'Orchestre de Paris (2/6) : la fondation",
+      "d": "2026-12-13",
+      "n": [
+        "Orchestre de Paris",
+        "Charles Munch"
+      ]
+    },
     {
       "t": "Chefs oubliés (XI) : Albert Wolff, Joseph Keilberth, Otto Ackermann",
       "d": "2026-12-06",
@@ -142,16 +155,9 @@
         "Désirée Ristorto",
         "Marie Grout"
       ]
-    },
-    {
-      "t": "Les 60 ans de l'Orchestre de Paris (1/6) : la Société des concerts du conservatoire",
-      "d": "2026-10-18",
-      "n": [
-        "Orchestre de Paris"
-      ]
     }
   ],
-  "derniere_activite": "2026-12-06",
+  "derniere_activite": "2026-12-20",
   "frequence_jours": 7,
   "signaux": {
     "lu": 1,

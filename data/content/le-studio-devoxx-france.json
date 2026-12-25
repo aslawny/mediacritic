@@ -29,6 +29,31 @@
   "updatedAt": "2026-12-16",
   "episodes_recents": [
     {
+      "titre": "Analytics, réplication et IA chez Supabase avec Benjamin Coenen – partie 2",
+      "date": "2026-12-21",
+      "noms": [
+        "Benjamin Coenen",
+        "Open Table Formats",
+        "Studio Devoxx France",
+        "Emmanuel Bernard"
+      ],
+      "audio": "https://media.blubrry.com/3957754/content.blubrry.com/3957754/cbr_I8KVi3OoKks.mp3",
+      "duree": 2979
+    },
+    {
+      "titre": "PostgreSQL sous le capot : MVCC, WAL et requêtes avec Benjamin Coenen (Supabase) – partie 1",
+      "date": "2026-12-17",
+      "noms": [
+        "Benjamin Coenen",
+        "Write-Ahead Log",
+        "Studio Devoxx France",
+        "Emmanuel Bernard",
+        "Apprendre Rust"
+      ],
+      "audio": "https://media.blubrry.com/3957754/content.blubrry.com/3957754/cbr_olIIwQFp5-I.mp3",
+      "duree": 3027
+    },
+    {
       "titre": "MCP : le Far West des specs IA, vu par un mainteneur du SDK Java | Daniel Garnier-Moiroux",
       "date": "2026-12-10",
       "noms": [
@@ -63,41 +88,30 @@
       ],
       "audio": "https://media.blubrry.com/3957754/content.blubrry.com/3957754/cbr_AkSdRN1Hjyo.mp3",
       "duree": 1490
-    },
-    {
-      "titre": "Le compilateur Rust : d'abord mon ennemi, puis mon professeur - Sylvain Wallez",
-      "date": "2026-10-12",
-      "noms": [
-        "Sylvain Wallez",
-        "Principal Engineer",
-        "Studio Devoxx France",
-        "Apache Arrow",
-        "Présentation de Sylvain Wallez",
-        "Importance des Conférences",
-        "Connexions Sociales",
-        "Apprentissage de Rust"
-      ],
-      "audio": "https://media.blubrry.com/3957754/content.blubrry.com/3957754/cbr_Kx4_k4EhSKY.mp3",
-      "duree": 1625
-    },
-    {
-      "titre": "L'IA va-t-elle nous sauver ou nous épuiser ? Interview d'Albane Fagot-Veyron partie 2",
-      "date": "2026-10-09",
-      "noms": [
-        "Albane Fagot-Veyron",
-        "Emmanuel Bernard",
-        "Studio Devoxx",
-        "Devoxx France",
-        "Hartmut Rosa",
-        "Éditions La Découverte"
-      ],
-      "audio": "https://media.blubrry.com/3957754/content.blubrry.com/3957754/cbr_qD3161f2-qU.mp3",
-      "duree": 3754
     }
   ],
-  "derniere_activite": "2026-12-10",
-  "frequence_jours": 12,
+  "derniere_activite": "2026-12-21",
+  "frequence_jours": 6,
   "passages": [
+    {
+      "t": "Analytics, réplication et IA chez Supabase avec Benjamin Coenen – partie 2",
+      "d": "2026-12-21",
+      "n": [
+        "Benjamin Coenen",
+        "Open Table Formats",
+        "Emmanuel Bernard"
+      ]
+    },
+    {
+      "t": "PostgreSQL sous le capot : MVCC, WAL et requêtes avec Benjamin Coenen (Supabase) – partie 1",
+      "d": "2026-12-17",
+      "n": [
+        "Benjamin Coenen",
+        "Write-Ahead Log",
+        "Emmanuel Bernard",
+        "Apprendre Rust"
+      ]
+    },
     {
       "t": "MCP : le Far West des specs IA, vu par un mainteneur du SDK Java | Daniel Garnier-Moiroux",
       "d": "2026-12-10",

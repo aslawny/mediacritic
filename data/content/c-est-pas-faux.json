@@ -26,6 +26,15 @@
   "updatedAt": "2026-05-03",
   "episodes_recents": [
     {
+      "titre": "La chronobiologie",
+      "date": "2026-12-08",
+      "noms": [
+        "Caen Normandie"
+      ],
+      "audio": "https://phenix.fm/wp-content/uploads/2026/12/cpf-261208.mp3",
+      "duree": 2954
+    },
+    {
       "titre": "L’histoire de l’humanité à travers la mer",
       "date": "2026-12-01",
       "noms": [
@@ -37,7 +46,13 @@
       "duree": 2959
     },
     {
-      "titre": "Procès fictif : Crise sanitaire, Quelles responsabilités ?",
+      "titre": "La dette patriarcale",
+      "date": "2026-11-24",
+      "audio": "https://phenix.fm/wp-content/uploads/2026/12/cpf-261124.mp3",
+      "duree": 2737
+    },
+    {
+      "titre": "Procès fictif : Crise sanitaire, quelles responsabilités ?",
       "date": "2026-11-17",
       "noms": [
         "Amandine Cayol"
@@ -54,30 +69,18 @@
       ],
       "audio": "https://phenix.fm/wp-content/uploads/2026/11/cpf-261110.mp3",
       "duree": 3062
-    },
-    {
-      "titre": "La pauvreté chez les enfants",
-      "date": "2026-11-03",
-      "noms": [
-        "En France"
-      ],
-      "audio": "https://phenix.fm/wp-content/uploads/2026/11/cpf-les-enfants-pauvres-ok.mp3",
-      "duree": 2827
-    },
-    {
-      "titre": "Les Vikings et les satellites",
-      "date": "2026-10-27",
-      "noms": [
-        "Théâtre des Cordes",
-        "Frédéric Ferrer"
-      ],
-      "audio": "https://phenix.fm/wp-content/uploads/2026/11/cpf-261027.mp3",
-      "duree": 1885
     }
   ],
-  "derniere_activite": "2026-12-01",
+  "derniere_activite": "2026-12-08",
   "frequence_jours": 7,
   "passages": [
+    {
+      "t": "La chronobiologie",
+      "d": "2026-12-08",
+      "n": [
+        "Caen Normandie"
+      ]
+    },
     {
       "t": "L’histoire de l’humanité à travers la mer",
       "d": "2026-12-01",
@@ -88,7 +91,7 @@
       ]
     },
     {
-      "t": "Procès fictif : Crise sanitaire, Quelles responsabilités ?",
+      "t": "Procès fictif : Crise sanitaire, quelles responsabilités ?",
       "d": "2026-11-17",
       "n": [
         "Amandine Cayol"
@@ -471,24 +474,6 @@
         "Julie Amand",
         "Arnaud Rioual",
         "Romane Gallanti",
-        "Adobe Stock"
-      ]
-    },
-    {
-      "t": "Les sciences cognitives pour l’éducation",
-      "d": "2025-04-15",
-      "n": [
-        "Sandrine Rossi",
-        "Laboratoire de Psychologie Caen Normandie",
-        "Adobe Stock"
-      ]
-    },
-    {
-      "t": "L’obésité",
-      "d": "2025-04-08",
-      "n": [
-        "Véronique Savey",
-        "Centre Spécialisé",
         "Adobe Stock"
       ]
     }

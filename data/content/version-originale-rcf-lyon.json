@@ -26,10 +26,31 @@
   "updatedAt": "2026-12-16",
   "episodes_recents": [
     {
-      "titre": "Nicolas de Tavernost en version originale (version antenne)",
+      "titre": "Jean-Paul Lacombe : « la cuisine m'a tout pris et m'a tout donné »",
+      "date": "2026-12-04",
+      "noms": [
+        "Léon de Lyon",
+        "Bistrot de Lyon",
+        "Jean-Paul Lacombe",
+        "Guide Michelin",
+        "Bill Clinton",
+        "Jacques Chirac",
+        "Helmut Kohl"
+      ],
+      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/583e039d-428e-4ad5-bee5-6ff69e77f828.mp3?_=1797945913",
+      "duree": 3521
+    },
+    {
+      "titre": "Nicolas de Tavernost, la télévision comme miroir de la société",
       "date": "2026-11-06",
-      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/a6bae28f-b876-4a70-97c4-c94de30b827c.mp3?_=1793986109",
-      "duree": 3464
+      "noms": [
+        "Nicolas de Tavernost",
+        "Loft Story",
+        "Girondins de Bordeaux",
+        "Dame Lyon"
+      ],
+      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/4f7c2294-1ec7-4561-9d5c-44e5f7f61f83.mp3?_=1797945301",
+      "duree": 3782
     },
     {
       "titre": "Liliane Daligand, une vie à l'écoute des victimes",
@@ -63,28 +84,30 @@
       ],
       "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/b5596759-aa5e-4067-b2b3-f2dfc70c8637.mp3?_=1783094985",
       "duree": 3482
-    },
-    {
-      "titre": "Eric-Emmanuel Schmitt : « la joie est l'autre nom de ma foi »",
-      "date": "2026-06-05",
-      "noms": [
-        "Monsieur Ibrahim",
-        "Eric-Emmanuel Schmitt",
-        "Après Dieu",
-        "Albin Michel"
-      ],
-      "audio": "https://audio.audiomeans.fr/file/tOaYOEDSpc/ba7f6fff-f21b-4327-8998-188a3df1174f.mp3?_=1780674421",
-      "duree": 3852
     }
   ],
-  "derniere_activite": "2026-11-06",
-  "frequence_jours": 35,
+  "derniere_activite": "2026-12-04",
+  "frequence_jours": 28,
   "passages": [
     {
-      "t": "Nicolas de Tavernost en version originale (version antenne)",
+      "t": "Jean-Paul Lacombe : « la cuisine m'a tout pris et m'a tout donné »",
+      "d": "2026-12-04",
+      "n": [
+        "Jean-Paul Lacombe",
+        "Léon de Lyon",
+        "Bistrot de Lyon",
+        "Guide Michelin",
+        "Bill Clinton"
+      ]
+    },
+    {
+      "t": "Nicolas de Tavernost, la télévision comme miroir de la société",
       "d": "2026-11-06",
       "n": [
-        "Nicolas de Tavernost"
+        "Nicolas de Tavernost",
+        "Loft Story",
+        "Girondins de Bordeaux",
+        "Dame Lyon"
       ]
     },
     {
@@ -483,14 +506,6 @@
       "d": "2022-03-04",
       "n": [
         "Michel Neyret"
-      ]
-    },
-    {
-      "t": "Bernard Lacombe, l'OL au cœur",
-      "d": "2022-02-04",
-      "n": [
-        "Bernard Lacombe",
-        "Olympique Lyonnais Bernard Lacombe"
       ]
     }
   ],
