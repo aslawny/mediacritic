@@ -27,6 +27,25 @@
   "updatedAt": "2026-07-24",
   "episodes_recents": [
     {
+      "titre": "Why most Databricks pipelines don't need an always-on stream (and what to run instead)",
+      "date": "2026-12-21",
+      "noms": [
+        "Structured Streaming",
+        "Auto Loader"
+      ],
+      "audio": "https://anchor.fm/s/110cfe0fc/podcast/play/129911858/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-22%2F99df55e4-4f82-97d9-8315-6e0e93ec14ce.mp3",
+      "duree": 598
+    },
+    {
+      "titre": "The junk-drawer tax - why small files slow Databricks, and what OPTIMIZE can't fix",
+      "date": "2026-12-14",
+      "noms": [
+        "Follow The Databricks Data"
+      ],
+      "audio": "https://anchor.fm/s/110cfe0fc/podcast/play/129911831/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-22%2Fe01b8b23-d90b-2970-de2e-7c7212fd1c8a.mp3",
+      "duree": 599
+    },
+    {
       "titre": "Why a decade of good Databricks pipelines can add up to almost nothing",
       "date": "2026-12-07",
       "noms": [
@@ -53,26 +72,19 @@
       ],
       "audio": "https://anchor.fm/s/110cfe0fc/podcast/play/128636892/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-2%2Fa545ad39-8e57-a828-7edb-487478aa22d5.mp3",
       "duree": 648
-    },
-    {
-      "titre": "Leave or stay? The 4 questions Databricks engineers keep asking (and the 10-minute test that answers them)",
-      "date": "2026-11-16",
-      "audio": "https://anchor.fm/s/110cfe0fc/podcast/play/128636827/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-2%2F3e5d5e91-b81e-19a9-52e2-4a719900b87f.mp3",
-      "duree": 701
-    },
-    {
-      "titre": "Medallion architecture vs. reality - when your Databricks bronze, silver and gold are just folders",
-      "date": "2026-11-09",
-      "noms": [
-        "Follow The Databricks Data"
-      ],
-      "audio": "https://anchor.fm/s/110cfe0fc/podcast/play/128636775/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-2%2F2f44aecb-26e4-940b-db4c-2743b064f52e.mp3",
-      "duree": 736
     }
   ],
-  "derniere_activite": "2026-12-07",
+  "derniere_activite": "2026-12-21",
   "frequence_jours": 7,
   "passages": [
+    {
+      "t": "Why most Databricks pipelines don't need an always-on stream (and what to run instead)",
+      "d": "2026-12-21",
+      "n": [
+        "Structured Streaming",
+        "Auto Loader"
+      ]
+    },
     {
       "t": "Why a decade of good Databricks pipelines can add up to almost nothing",
       "d": "2026-12-07",

@@ -27,6 +27,21 @@
   "updatedAt": "2026-05-20",
   "episodes_recents": [
     {
+      "titre": "Node.js 2026 Wrapped: AI Changed the Job, Rust Rewrites Went Too Far",
+      "date": "2026-12-23",
+      "audio": "https://anchor.fm/s/10623bd40/podcast/play/131640387/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F439739126-44100-2-1d892c08a89e58.mp3",
+      "duree": 1625
+    },
+    {
+      "titre": "Apps With No Servers: How Peer-to-Peer Actually Works (with David Mark Clements)",
+      "date": "2026-12-16",
+      "noms": [
+        "David Mark Clements"
+      ],
+      "audio": "https://anchor.fm/s/10623bd40/podcast/play/131101166/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2F438997997-44100-2-9a3dae9cb89848.mp3",
+      "duree": 1496
+    },
+    {
       "titre": "Peer-to-Peer Is Not Crypto: Why AI Agents Need It (with David Mark Clements)",
       "date": "2026-12-09",
       "noms": [
@@ -49,28 +64,27 @@
       "date": "2026-11-25",
       "audio": "https://anchor.fm/s/10623bd40/podcast/play/129767068/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-19%2F437165967-44100-2-44154a19b2a4c8.mp3",
       "duree": 1801
-    },
-    {
-      "titre": "One Agent Is Easy. Ten Is a Management Problem",
-      "date": "2026-11-18",
-      "audio": "https://anchor.fm/s/10623bd40/podcast/play/129575746/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-16%2F436908657-44100-2-68c0f28595a79.mp3",
-      "duree": 2867
-    },
-    {
-      "titre": "Dependencies Are Not the Problem",
-      "date": "2026-11-11",
-      "noms": [
-        "Jarred Sumner",
-        "Matteo Collina",
-        "Luca Maraschi"
-      ],
-      "audio": "https://anchor.fm/s/10623bd40/podcast/play/129204669/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-10%2F436416680-44100-2-0fbcf5c1e28218.mp3",
-      "duree": 1963
     }
   ],
-  "derniere_activite": "2026-12-09",
+  "derniere_activite": "2026-12-23",
   "frequence_jours": 7,
   "passages": [
+    {
+      "t": "Node.js 2026 Wrapped: AI Changed the Job, Rust Rewrites Went Too Far",
+      "d": "2026-12-23",
+      "n": [
+        "Rust Rewrites Went Too"
+      ]
+    },
+    {
+      "t": "Apps With No Servers: How Peer-to-Peer Actually Works (with David Mark Clements)",
+      "d": "2026-12-16",
+      "n": [
+        "Apps With No Servers",
+        "Peer-to-Peer Actually Works",
+        "David Mark Clements"
+      ]
+    },
     {
       "t": "Peer-to-Peer Is Not Crypto: Why AI Agents Need It (with David Mark Clements)",
       "d": "2026-12-09",
@@ -461,25 +475,6 @@
         "Async Hooks",
         "Nobody Expected",
         "React Server Components"
-      ]
-    },
-    {
-      "t": "Inside the React RCE: What the Flight Vulnerability Really Reveals",
-      "d": "2025-12-17",
-      "n": [
-        "Flight Vulnerability Really Reveals",
-        "React Server Functions",
-        "React Flight Protocol",
-        "React Flight",
-        "Flight Protocol"
-      ]
-    },
-    {
-      "t": "The Node.js (R)evolution started - AWS just made it official",
-      "d": "2025-12-10",
-      "n": [
-        "Running Node",
-        "Lambda Managed Instances"
       ]
     }
   ],

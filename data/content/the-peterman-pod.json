@@ -27,6 +27,28 @@
   "updatedAt": "2026-05-23",
   "episodes_recents": [
     {
+      "titre": "Internet Co-Creator: What He’d Change, Agent Swarms, Interplanetary Networks | Vint Cerf",
+      "date": "2026-12-21",
+      "noms": [
+        "Vint Cerf",
+        "Enterprise Ready",
+        "Google Antigravity"
+      ],
+      "audio": "https://anchor.fm/s/106346b90/podcast/play/131881685/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F440070364-44100-2-52a63933a3f558.mp3",
+      "duree": 2881
+    },
+    {
+      "titre": "How To Be A Great Engineer In The AI Era | Mitchell Hashimoto",
+      "date": "2026-12-14",
+      "noms": [
+        "Mitchell Hashimoto",
+        "Enterprise Ready",
+        "Google Antigravity"
+      ],
+      "audio": "https://anchor.fm/s/106346b90/podcast/play/131256127/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-12%2F439207770-44100-2-b8b99f2f406ab8.mp3",
+      "duree": 4395
+    },
+    {
       "titre": "Head of Model Training: A Primer On Key Concepts In AI Research | Charlie O’Neill",
       "date": "2026-12-07",
       "noms": [
@@ -37,7 +59,7 @@
       "duree": 4205
     },
     {
-      "titre": "Ex-OpenAI Eng Lead: Building Sora, IG’s Algorithm, Career Growth & Promos",
+      "titre": "Ex-OpenAI Eng Lead: Building Sora, IG’s Algorithm, Career Growth & Promos | Thomas Dimson",
       "date": "2026-11-30",
       "noms": [
         "Thomas Dimson",
@@ -60,34 +82,31 @@
       ],
       "audio": "https://anchor.fm/s/106346b90/podcast/play/129816407/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-20%2F437233796-44100-2-3d19d1a82f3cd8.mp3",
       "duree": 3939
-    },
-    {
-      "titre": "How Two First-Timers Created the World’s Most Popular Processor | Steve Furber",
-      "date": "2026-11-16",
-      "noms": [
-        "Steve Furber",
-        "Sophie Wilson",
-        "Enterprise Ready"
-      ],
-      "audio": "https://anchor.fm/s/106346b90/podcast/play/129446274/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-14%2F436741870-44100-2-e65e8988c44738.mp3",
-      "duree": 3338
-    },
-    {
-      "titre": "Nobel Prize Winner: AI’s Impact On Drug Discovery And Biology | Venki Ramakrishnan",
-      "date": "2026-11-09",
-      "noms": [
-        "Venki Ramakrishnan",
-        "Nobel Prize",
-        "Demis Hassabis' Isomorphic Labs",
-        "Enterprise Ready"
-      ],
-      "audio": "https://anchor.fm/s/106346b90/podcast/play/128901561/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-6%2F436031837-44100-2-6aa368ddbd7c48.mp3",
-      "duree": 2559
     }
   ],
-  "derniere_activite": "2026-12-07",
+  "derniere_activite": "2026-12-21",
   "frequence_jours": 7,
   "passages": [
+    {
+      "t": "Internet Co-Creator: What He’d Change, Agent Swarms, Interplanetary Networks | Vint Cerf",
+      "d": "2026-12-21",
+      "n": [
+        "Internet Co-Creator",
+        "He’d Change",
+        "Agent Swarms",
+        "Interplanetary Networks",
+        "Vint Cerf"
+      ]
+    },
+    {
+      "t": "How To Be A Great Engineer In The AI Era | Mitchell Hashimoto",
+      "d": "2026-12-14",
+      "n": [
+        "Great Engineer In The",
+        "Mitchell Hashimoto",
+        "Google Antigravity"
+      ]
+    },
     {
       "t": "Head of Model Training: A Primer On Key Concepts In AI Research | Charlie O’Neill",
       "d": "2026-12-07",
@@ -98,7 +117,7 @@
       ]
     },
     {
-      "t": "Ex-OpenAI Eng Lead: Building Sora, IG’s Algorithm, Career Growth & Promos",
+      "t": "Ex-OpenAI Eng Lead: Building Sora, IG’s Algorithm, Career Growth & Promos | Thomas Dimson",
       "d": "2026-11-30",
       "n": [
         "Eng Lead",
@@ -185,6 +204,7 @@
       "n": [
         "Programming Interviews",
         "Quitting Big Tech",
+        "Impromptu Leetcode",
         "Quitting Amazon",
         "Testing Neetcode"
       ]
@@ -251,10 +271,9 @@
       ]
     },
     {
-      "t": "Creator of TypeScript: 10x Faster Typescript, Why AI Won't Replace SWEs | Anders Hejlsberg",
+      "t": "Creator of TypeScript: 10x Faster TypeScript, Why AI Won't Replace SWEs | Anders Hejlsberg",
       "d": "2026-08-17",
       "n": [
-        "Faster Typescript",
         "Won't Replace",
         "Anders Hejlsberg"
       ]
@@ -304,8 +323,7 @@
         "Turing Award Winner",
         "Computer Architecture",
         "David Patterson",
-        "Turing Award",
-        "David Patterson's"
+        "Turing Award"
       ]
     },
     {
@@ -352,12 +370,11 @@
       ]
     },
     {
-      "t": "Co-Creator of Haskell: Functional Programming, Thinking in Types, Useless Languages | Simon Jones",
+      "t": "Co-Creator of Haskell: Functional Programming, Thinking in Types, Useless Languages | Simon Peyton Jones",
       "d": "2026-06-08",
       "n": [
         "Functional Programming",
         "Useless Languages",
-        "Simon Jones",
         "Simon Peyton Jones"
       ]
     },
@@ -379,7 +396,8 @@
         "Dropbox’s Former Most Senior",
         "Building Great Systems",
         "James Cowling",
-        "Senior Staff"
+        "Senior Staff",
+        "Silicon Vall"
       ]
     },
     {
@@ -441,7 +459,8 @@
         "Distinguished Eng",
         "Learning From",
         "Incidents And How Engineering",
-        "Marc Brooker"
+        "Marc Brooker",
+        "Designing Data-Intensive Applications"
       ]
     },
     {
@@ -465,7 +484,7 @@
       ]
     },
     {
-      "t": "The Co-Creator of Kubernetes On Convincing Google, Building It, and Scaling for LLMs",
+      "t": "The Co-Creator of Kubernetes On Convincing Google, Building It, and Scaling for LLMs | Brendan Burns",
       "d": "2026-03-23",
       "n": [
         "Kubernetes On Convincing Google",
@@ -475,7 +494,7 @@
       ]
     },
     {
-      "t": "Meta Hiring Lead On Behind The Scenes of Senior+ Eng Hiring",
+      "t": "Meta Hiring Lead On Behind The Scenes of Senior+ Eng Hiring | Austen McDonald",
       "d": "2026-03-16",
       "n": [
         "Meta Hiring Lead On",
@@ -503,8 +522,7 @@
         "Distinguished Eng On Stack",
         "Bryan Cantrill",
         "Sun Microsystems",
-        "Oxide Computer Company",
-        "Personal Website"
+        "Oxide Computer Company"
       ]
     },
     {
@@ -519,18 +537,18 @@
       ]
     },
     {
-      "t": "Retired Netflix Engineering Director On Regrets, Video Engineering, Hiring Stories",
+      "t": "Retired Netflix Engineering Director On Regrets, Video Engineering, Hiring Stories | David Ronca",
       "d": "2026-02-16",
       "n": [
         "Retired Netflix Engineering Director",
         "Video Engineering",
         "Hiring Stories",
         "David Ronca",
-        "Personal Website"
+        "Simple Secrets"
       ]
     },
     {
-      "t": "Meta Distinguished Eng (IC9) On Influencing Engs, Failures, and Learnings",
+      "t": "Meta Distinguished Eng (IC9) On Influencing Engs, Failures, and Learnings | Adam Ernst",
       "d": "2026-02-09",
       "n": [
         "Meta Distinguished Eng",
@@ -541,7 +559,7 @@
       ]
     },
     {
-      "t": "Instagram Principal Eng (IC8) On Building IG Stories, 1 Promo Per Half, Small Teams",
+      "t": "Instagram Principal Eng (IC8) On Building IG Stories, 1 Promo Per Half, Small Teams | Ryan Olson",
       "d": "2026-02-02",
       "n": [
         "Instagram Principal Eng",
@@ -552,7 +570,7 @@
       ]
     },
     {
-      "t": "Honest Big Tech Layoff Story After 25 Year Career",
+      "t": "Honest Big Tech Layoff Story After 25 Year Career | Asian Dad Energy",
       "d": "2026-01-30",
       "n": [
         "Honest Big Tech Layoff",
@@ -562,7 +580,7 @@
       ]
     },
     {
-      "t": "Ex-Citadel Quant and AI Researcher On Breaking In, Tech vs Finance Careers",
+      "t": "Ex-Citadel Quant and AI Researcher On Breaking In, Tech vs Finance Careers | Nimit Sohoni",
       "d": "2026-01-26",
       "n": [
         "Ex-Citadel Quant",
@@ -572,34 +590,13 @@
       ]
     },
     {
-      "t": "Meta Senior Staff (IC7) Eng's Honest Demotion Story",
+      "t": "Meta Senior Staff (IC7) Eng's Honest Demotion Story | Igor Tsvetkov",
       "d": "2026-01-23",
       "n": [
         "Meta Senior Staff",
         "Eng's Honest Demotion Story",
+        "Igor Tsvetkov",
         "Senior Staff"
-      ]
-    },
-    {
-      "t": "Airbnb Staff Eng on How To Not Get Stuck at Senior and Untold Rules of Calibrations",
-      "d": "2026-01-19",
-      "n": [
-        "Airbnb Staff Eng",
-        "To Not Get",
-        "Untold Rules",
-        "Laurent Charignon",
-        "Joining Airbnb"
-      ]
-    },
-    {
-      "t": "New Grad to Principal Engineer (IC8) at Meta (Career Story)",
-      "d": "2026-01-12",
-      "n": [
-        "New Grad",
-        "Principal Engineer",
-        "Career Story",
-        "Adrien Friggeri",
-        "Personal Website"
       ]
     }
   ],

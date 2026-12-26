@@ -28,6 +28,29 @@
   "updatedAt": "2026-05-03",
   "episodes_recents": [
     {
+      "titre": "Sauver l'industrie : l'IA fait-elle mieux que nos politiques ?",
+      "date": "2026-12-23",
+      "noms": [
+        "Emmanuel Macron",
+        "Laurent Champaney",
+        "François Coulloudon",
+        "Pierre-Antoine Leforestier",
+        "Planète Ingénieur"
+      ],
+      "audio": "https://audio.ausha.co/vVmYdh6VgY9J.mp3?t=1797969293",
+      "duree": 1040
+    },
+    {
+      "titre": "Le camion électrique est-il vraiment l'avenir en France ? | Eric Ronco, Equans",
+      "date": "2026-12-15",
+      "noms": [
+        "Eric Ronco",
+        "Planète Ingénieur"
+      ],
+      "audio": "https://audio.ausha.co/Mnw8Otx8YKYj.mp3?t=1796975028",
+      "duree": 2520
+    },
+    {
       "titre": "Qui manipule réellement le prix de notre électricité ? | Hélène Laroche Bonfils, Octopus Energy France",
       "date": "2026-12-08",
       "noms": [
@@ -61,31 +84,28 @@
       ],
       "audio": "https://audio.ausha.co/3mQrRcQ1dpXZ.mp3?t=1795098318",
       "duree": 463
-    },
-    {
-      "titre": "De l'avocat à l'IA de défense | François Bourrier-Soifer, Safran.AI",
-      "date": "2026-11-17",
-      "noms": [
-        "François Bourrier-Soifer",
-        "Planète Ingénieur"
-      ],
-      "audio": "https://audio.ausha.co/00QkJSYVLQV7.mp3?t=1794816835",
-      "duree": 4555
-    },
-    {
-      "titre": "IA de défense : pourquoi ce n'est pas ChatGPT",
-      "date": "2026-11-09",
-      "noms": [
-        "Randstad Professional",
-        "Planète Ingénieur"
-      ],
-      "audio": "https://audio.ausha.co/d0keNSVjPDl8.mp3?t=1793460776",
-      "duree": 569
     }
   ],
-  "derniere_activite": "2026-12-08",
+  "derniere_activite": "2026-12-23",
   "frequence_jours": 7,
   "passages": [
+    {
+      "t": "Sauver l'industrie : l'IA fait-elle mieux que nos politiques ?",
+      "d": "2026-12-23",
+      "n": [
+        "Emmanuel Macron",
+        "Laurent Champaney",
+        "François Coulloudon",
+        "Pierre-Antoine Leforestier"
+      ]
+    },
+    {
+      "t": "Le camion électrique est-il vraiment l'avenir en France ? | Eric Ronco, Equans",
+      "d": "2026-12-15",
+      "n": [
+        "Eric Ronco"
+      ]
+    },
     {
       "t": "Qui manipule réellement le prix de notre électricité ? | Hélène Laroche Bonfils, Octopus Energy France",
       "d": "2026-12-08",
@@ -325,13 +345,6 @@
       "d": "2026-02-13",
       "n": [
         "Sophie Adenot"
-      ]
-    },
-    {
-      "t": "Bulle IA : le krach historique annoncé à Davos ?",
-      "d": "2026-01-23",
-      "n": [
-        "Après Davos"
       ]
     }
   ],

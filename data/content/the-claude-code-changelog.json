@@ -28,55 +28,146 @@
   "updatedAt": "2026-06-09",
   "episodes_recents": [
     {
-      "titre": "Claude Code 2.1.345: Auto Mode Tightens Sandboxed Bash and Hook Approvals",
-      "date": "2026-12-11",
+      "titre": "Fixing MCP Auth Footguns and Hook Guardrails in Claude Code 2.1.354",
+      "date": "2026-12-25",
       "noms": [
-        "Claude Code"
+        "Microsoft Entra"
       ],
-      "audio": "https://op3.dev/e,pg=1aa7f8e2-7619-4233-a132-1b78e0d23caa/media.jellypod.com/storage/v1/object/public/Podcasts/org_01KB11FNVFKQ28576CGFP6B05G/a2d0e70b-c65c-4cef-b896-91ca6f6a3c25/published/741f323c-db2c-4471-a697-f4d1685228f1.mp3?v=741f323c-db2c-4471-a697-f4d1685228f1",
-      "duree": 205
+      "audio": "https://op3.dev/e,pg=1aa7f8e2-7619-4233-a132-1b78e0d23caa/media.jellypod.com/storage/v1/object/public/Podcasts/org_01KB11FNVFKQ28576CGFP6B05G/265916c7-9e18-447d-a812-a23a49d8ebdb/published/4ffcb89d-50a6-4c3d-838d-0e870e8ab1c8.mp3?v=4ffcb89d-50a6-4c3d-838d-0e870e8ab1c8",
+      "duree": 312
     },
     {
-      "titre": "Claude Code 2.1.341: Dynamic Gateway Auth with customHeadersHelper",
-      "date": "2026-12-10",
+      "titre": "Claude Code 2.1.358: Smarter Auto Mode for Git Bash rm",
+      "date": "2026-12-24",
       "noms": [
-        "Claude Code"
+        "Git Bash"
       ],
-      "audio": "https://op3.dev/e,pg=1aa7f8e2-7619-4233-a132-1b78e0d23caa/media.jellypod.com/storage/v1/object/public/Podcasts/org_01KB11FNVFKQ28576CGFP6B05G/ff48624e-fb0a-488f-a444-8be20cf9f300/published/f7c5d12b-b116-46ae-b80c-edeacde5723e.mp3?v=f7c5d12b-b116-46ae-b80c-edeacde5723e",
-      "duree": 232
+      "audio": "https://op3.dev/e,pg=1aa7f8e2-7619-4233-a132-1b78e0d23caa/media.jellypod.com/storage/v1/object/public/Podcasts/org_01KB11FNVFKQ28576CGFP6B05G/fc196d7d-7b46-448f-9eb9-4e180bf2c825/published/7bca48d2-0e02-41ec-95af-d0ab0fcb0c1b.mp3?v=7bca48d2-0e02-41ec-95af-d0ab0fcb0c1b",
+      "duree": 257
     },
     {
-      "titre": "Claude Code 2.1.340: Fixing Stalled mv Jobs & Background Computer Use",
-      "date": "2026-12-09",
-      "noms": [
-        "In Claude Code",
-        "Code Mode"
-      ],
-      "audio": "https://op3.dev/e,pg=1aa7f8e2-7619-4233-a132-1b78e0d23caa/media.jellypod.com/storage/v1/object/public/Podcasts/org_01KB11FNVFKQ28576CGFP6B05G/df312425-2d74-429f-8307-fde06048939a/published/f71a2468-a35e-4e6f-bec6-b264a89b3d84.mp3?v=f71a2468-a35e-4e6f-bec6-b264a89b3d84",
-      "duree": 174
+      "titre": "Eight Headless claude -p Fixes in 2.1.354 and Patches to 2.1.357",
+      "date": "2026-12-23",
+      "audio": "https://op3.dev/e,pg=1aa7f8e2-7619-4233-a132-1b78e0d23caa/media.jellypod.com/storage/v1/object/public/Podcasts/org_01KB11FNVFKQ28576CGFP6B05G/230637a4-a829-48ae-a56e-326ae30a6d0b/published/8c9d8a48-bbe4-427e-ac00-b3f7821082ed.mp3?v=8c9d8a48-bbe4-427e-ac00-b3f7821082ed",
+      "duree": 327
     },
     {
-      "titre": "Claude Code 2.1.339: AOT Binaries, System Limits, and QoL Fixes",
-      "date": "2026-12-08",
+      "titre": "Claude Code 2.1.354: Opus 5.6 & Sonnet 5.6 Defaults and Migration Gotchas",
+      "date": "2026-12-22",
       "noms": [
-        "Anthropic's Claude Code"
+        "Claude Opus",
+        "Google Cloud",
+        "Microsoft Foundry"
       ],
-      "audio": "https://op3.dev/e,pg=1aa7f8e2-7619-4233-a132-1b78e0d23caa/media.jellypod.com/storage/v1/object/public/Podcasts/org_01KB11FNVFKQ28576CGFP6B05G/581a1601-49ca-47e2-8826-8d2caa07482f/published/e6721e22-fb14-4134-bf6a-ee37e2e6daac.mp3?v=e6721e22-fb14-4134-bf6a-ee37e2e6daac",
-      "duree": 204
+      "audio": "https://op3.dev/e,pg=1aa7f8e2-7619-4233-a132-1b78e0d23caa/media.jellypod.com/storage/v1/object/public/Podcasts/org_01KB11FNVFKQ28576CGFP6B05G/a49d4d3f-dc9f-4097-a644-cfcf5ac0afbd/published/b604d59d-a0ca-4296-a20a-4280dad4c9a5.mp3?v=b604d59d-a0ca-4296-a20a-4280dad4c9a5",
+      "duree": 276
     },
     {
-      "titre": "Claude Code 2.1.337: File Navigation and Mod UI Upgrades",
-      "date": "2026-12-07",
+      "titre": "Claude Code 2.1.353: User Safety Overrides Project Configs",
+      "date": "2026-12-21",
       "noms": [
-        "Claude Code"
+        "In Claude Code"
       ],
-      "audio": "https://op3.dev/e,pg=1aa7f8e2-7619-4233-a132-1b78e0d23caa/media.jellypod.com/storage/v1/object/public/Podcasts/org_01KB11FNVFKQ28576CGFP6B05G/0aeebd26-e0cb-48e3-92ba-49878ca850ec/published/0fd9f8e5-b145-4439-8d55-d0557174f065.mp3?v=0fd9f8e5-b145-4439-8d55-d0557174f065",
-      "duree": 205
+      "audio": "https://op3.dev/e,pg=1aa7f8e2-7619-4233-a132-1b78e0d23caa/media.jellypod.com/storage/v1/object/public/Podcasts/org_01KB11FNVFKQ28576CGFP6B05G/e64c6351-3012-4493-8eae-1b8e977d71f8/published/39db11b4-be9d-48c7-81b7-3f35107dfe7b.mp3?v=39db11b4-be9d-48c7-81b7-3f35107dfe7b",
+      "duree": 265
     }
   ],
-  "derniere_activite": "2026-12-11",
+  "derniere_activite": "2026-12-25",
   "frequence_jours": 0,
   "passages": [
+    {
+      "t": "Fixing MCP Auth Footguns and Hook Guardrails in Claude Code 2.1.354",
+      "d": "2026-12-25",
+      "n": [
+        "Auth Footguns",
+        "Hook Guardrails",
+        "Microsoft Entra"
+      ]
+    },
+    {
+      "t": "Claude Code 2.1.358: Smarter Auto Mode for Git Bash rm",
+      "d": "2026-12-24",
+      "n": [
+        "Smarter Auto Mode",
+        "Git Bash"
+      ]
+    },
+    {
+      "t": "Eight Headless claude -p Fixes in 2.1.354 and Patches to 2.1.357",
+      "d": "2026-12-23",
+      "n": [
+        "Eight Headless"
+      ]
+    },
+    {
+      "t": "Claude Code 2.1.354: Opus 5.6 & Sonnet 5.6 Defaults and Migration Gotchas",
+      "d": "2026-12-22",
+      "n": [
+        "Migration Gotchas",
+        "Claude Opus",
+        "Google Cloud",
+        "Microsoft Foundry"
+      ]
+    },
+    {
+      "t": "Claude Code 2.1.353: User Safety Overrides Project Configs",
+      "d": "2026-12-21",
+      "n": [
+        "User Safety Overrides Project",
+        "In Claude Code"
+      ]
+    },
+    {
+      "t": "Claude Code 2.1.353: Self-Hosted Agent Proxy & Token Hiding",
+      "d": "2026-12-20",
+      "n": [
+        "Self-Hosted Agent Proxy",
+        "Token Hiding",
+        "Anthropic's December",
+        "Code Review"
+      ]
+    },
+    {
+      "t": "Claude Code 2.1.353 Adds earlier_results for Headless JSON",
+      "d": "2026-12-19",
+      "n": [
+        "Claude Opus"
+      ]
+    },
+    {
+      "t": "Claude Code v2.1.349: MCP Event Subscriptions",
+      "d": "2026-12-17",
+      "n": [
+        "Event Subscriptions",
+        "Anthropic's Claude Code",
+        "Claude Platform"
+      ]
+    },
+    {
+      "t": "Claude Code 2.1.346: Gateway Tracking and Billing Fixes",
+      "d": "2026-12-14",
+      "n": [
+        "Gateway Tracking",
+        "Billing Fixes"
+      ]
+    },
+    {
+      "t": "Claude Code 2.1.346: Linux Sandbox & Read-Only Protections",
+      "d": "2026-12-13",
+      "n": [
+        "Linux Sandbox",
+        "Read-Only Protections"
+      ]
+    },
+    {
+      "t": "Claude Code 2.1.346: OpenTelemetry Error Spans & Prompt Logging",
+      "d": "2026-12-12",
+      "n": [
+        "Error Spans",
+        "Prompt Logging",
+        "Windows Grep"
+      ]
+    },
     {
       "t": "Claude Code 2.1.345: Auto Mode Tightens Sandboxed Bash and Hook Approvals",
       "d": "2026-12-11",
@@ -330,118 +421,6 @@
       "d": "2026-11-05",
       "n": [
         "Tuning Reasoning Effort"
-      ]
-    },
-    {
-      "t": "Preventing Silent Auth Expirations in Claude Code 2.1.318",
-      "d": "2026-11-04",
-      "n": [
-        "Preventing Silent Auth Expirations"
-      ]
-    },
-    {
-      "t": "Failing Closed with Agent SDK Hooks in Claude Code 2.1.317",
-      "d": "2026-11-03",
-      "n": [
-        "Failing Closed"
-      ]
-    },
-    {
-      "t": "Locking Down Write Boundaries in Claude Code",
-      "d": "2026-11-02",
-      "n": [
-        "Locking Down Write Boundaries",
-        "Claude Code's"
-      ]
-    },
-    {
-      "t": "Silent Managed Settings and Verification in Claude Code 2.1.316",
-      "d": "2026-11-01",
-      "n": [
-        "Silent Managed Settings",
-        "In Claude Code",
-        "Show Notes Releases"
-      ]
-    },
-    {
-      "t": "Taming Worker Thinking with CLAUDE_CODE_SUBAGENT_EFFORT",
-      "d": "2026-10-31",
-      "n": [
-        "Taming Worker Thinking"
-      ]
-    },
-    {
-      "t": "Locking Down Subagent Tools and Environment Variables in 2.1.313",
-      "d": "2026-10-30",
-      "n": [
-        "Locking Down Subagent Tools",
-        "Environment Variables"
-      ]
-    },
-    {
-      "t": "Preventing Premature Runner Shutdowns in Claude Code 2.1.311",
-      "d": "2026-10-29",
-      "n": [
-        "Preventing Premature Runner Shutdowns",
-        "Show Notes Self-hosted",
-        "Claude Code Docs"
-      ]
-    },
-    {
-      "t": "Custom Deployment Prompts and Guardrails in Claude Code 2.1.312",
-      "d": "2026-10-28",
-      "n": [
-        "Custom Deployment Prompts"
-      ]
-    },
-    {
-      "t": "Why Ultrathink Now Triggers xHigh Effort in Claude Code 2.1.311",
-      "d": "2026-10-27",
-      "n": [
-        "Ultrathink Now Triggers",
-        "In Claude Code"
-      ]
-    },
-    {
-      "t": "Managing Auto Mode Read Permissions in Claude Code 2.1.310",
-      "d": "2026-10-26",
-      "n": [
-        "Managing Auto Mode Read"
-      ]
-    },
-    {
-      "t": "Claude Code’s Windows Hooks Could Fail Open—Test Yours",
-      "d": "2026-10-25",
-      "n": [
-        "Claude Code’s Windows Hooks",
-        "Could Fail Open",
-        "Test Yours"
-      ]
-    },
-    {
-      "t": "Claude Code 2.1.310: Replace Polling with Monitor",
-      "d": "2026-10-24",
-      "n": [
-        "Replace Polling",
-        "Amazon Bedrock",
-        "Google Vertex",
-        "Microsoft Foundry",
-        "Remote Control"
-      ]
-    },
-    {
-      "t": "Claude Code 2.1.309: Trust Checks for Ultrareview",
-      "d": "2026-10-23",
-      "n": [
-        "Trust Checks",
-        "Show Notes"
-      ]
-    },
-    {
-      "t": "Track Claude Code Guardrails with OpenTelemetry",
-      "d": "2026-10-22",
-      "n": [
-        "Track Claude Code Guardrails"
       ]
     }
   ],
