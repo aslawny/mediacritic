@@ -28,6 +28,16 @@
   "updatedAt": "2026-11-22",
   "episodes_recents": [
     {
+      "titre": "Software factory IA : une squad de bots Orca code une feature de A à Z",
+      "date": "2026-12-13",
+      "noms": [
+        "Agentic Squad",
+        "Claude Code",
+        "Liens Agentic Squad"
+      ],
+      "video": "sp7LZNp_Mak"
+    },
+    {
       "titre": "Symfony 8.2 : 5 nouveautés qui suppriment du code",
       "date": "2026-11-29",
       "video": "ALrKmAbfo3g"
@@ -54,18 +64,14 @@
         "Installer Skillcrew"
       ],
       "video": "pZj4QagADrc"
-    },
-    {
-      "titre": "EmDash : Cloudflare veut tuer WordPress (avec l'IA)",
-      "date": "2026-10-04",
-      "noms": [
-        "Claude Code",
-        "Brancher Claude"
-      ],
-      "video": "zsTcKDptdSI"
     }
   ],
   "videos": [
+    {
+      "titre": "Software factory IA : une squad de bots Orca code une feature de A à Z",
+      "date": "2026-12-13",
+      "video": "sp7LZNp_Mak"
+    },
     {
       "titre": "Symfony 8.2 : 5 nouveautés qui suppriment du code",
       "date": "2026-11-29",
@@ -130,16 +136,19 @@
       "titre": "Ember rend l'observabilité de FrankenPHP RIDICULEMENT simple",
       "date": "2026-04-26",
       "video": "idUuIId2aZA"
-    },
-    {
-      "titre": "Claude Code m'a déployé une App Symfony sur Kubernetes tout seul 😱",
-      "date": "2026-04-19",
-      "video": "f7LKK9q7gIc"
     }
   ],
-  "derniere_activite": "2026-11-29",
+  "derniere_activite": "2026-12-13",
   "frequence_jours": 7,
   "passages": [
+    {
+      "t": "Software factory IA : une squad de bots Orca code une feature de A à Z",
+      "d": "2026-12-13",
+      "n": [
+        "Agentic Squad",
+        "Liens Agentic Squad"
+      ]
+    },
     {
       "t": "Vos audits de sécurité ne voient pas tout : je lance Stackalarm (open source)",
       "d": "2026-11-22",
@@ -211,15 +220,6 @@
       "n": [
         "Grafana Que",
         "Alexandre Daubois"
-      ]
-    },
-    {
-      "t": "Claude Code m'a déployé une App Symfony sur Kubernetes tout seul 😱",
-      "d": "2026-04-19",
-      "n": [
-        "Let's Encrypt",
-        "Bundle Symfony",
-        "Sponsoring Vous"
       ]
     }
   ]

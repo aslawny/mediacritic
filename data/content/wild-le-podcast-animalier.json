@@ -29,6 +29,28 @@
   "updatedAt": "2026-12-25",
   "episodes_recents": [
     {
+      "titre": "L'Alpaga : doux, propre et macho !",
+      "date": "2026-12-23",
+      "noms": [
+        "Hautes Alpes",
+        "Ambre Gaudet",
+        "Heritage Media"
+      ],
+      "audio": "https://sphinx.acast.com/p/open/s/64b6753c923f19001147e161/e/66726b645d053f5ca3811bc1/media.mp3",
+      "duree": 886
+    },
+    {
+      "titre": "Tous unis pour sauver la Salamandre !",
+      "date": "2026-12-16",
+      "noms": [
+        "Laure Garrigue",
+        "Fleurus Press",
+        "Unique Heritage Media Hébergé"
+      ],
+      "audio": "https://sphinx.acast.com/p/open/s/64b6753c923f19001147e161/e/6b2247693453b83326cf8664/media.mp3",
+      "duree": 672
+    },
+    {
       "titre": "Il faut sauver le Caribou !",
       "date": "2026-12-09",
       "noms": [
@@ -57,33 +79,27 @@
       ],
       "audio": "https://sphinx.acast.com/p/open/s/64b6753c923f19001147e161/e/6b05570fa1933fc906bee078/media.mp3",
       "duree": 415
-    },
-    {
-      "titre": "Sur les traces de l'adorable Renard Arctique",
-      "date": "2026-11-18",
-      "noms": [
-        "Ambre Gaudet",
-        "Heritage Media"
-      ],
-      "audio": "https://sphinx.acast.com/p/open/s/64b6753c923f19001147e161/e/dd51a3c5b2ea5e0ba93451684953e250c27dd804/media.mp3",
-      "duree": 594
-    },
-    {
-      "titre": "Une chouette, un village",
-      "date": "2026-11-11",
-      "noms": [
-        "François Jeanne",
-        "Bouches du Rhône",
-        "Ambre Gaudet",
-        "Morgane Peyrot Hébergé"
-      ],
-      "audio": "https://sphinx.acast.com/p/open/s/64b6753c923f19001147e161/e/6af41e9a7d020b369b9a1b9b/media.mp3",
-      "duree": 524
     }
   ],
-  "derniere_activite": "2026-12-09",
+  "derniere_activite": "2026-12-23",
   "frequence_jours": 7,
   "passages": [
+    {
+      "t": "L'Alpaga : doux, propre et macho !",
+      "d": "2026-12-23",
+      "n": [
+        "Hautes Alpes"
+      ]
+    },
+    {
+      "t": "Tous unis pour sauver la Salamandre !",
+      "d": "2026-12-16",
+      "n": [
+        "Laure Garrigue",
+        "Fleurus Press",
+        "Unique Heritage Media Hébergé"
+      ]
+    },
     {
       "t": "Les magiques Rennes de Noël !",
       "d": "2026-12-02",
@@ -324,13 +340,6 @@
       "d": "2026-01-21",
       "n": [
         "Requin Blanc"
-      ]
-    },
-    {
-      "t": "Les chèvres, quelles bavardes !",
-      "d": "2026-01-14",
-      "n": [
-        "Marie Victoire"
       ]
     }
   ],

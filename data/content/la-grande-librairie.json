@@ -26,6 +26,20 @@
   "updatedAt": "2026-12-25",
   "episodes_recents": [
     {
+      "titre": "Tous en librairie !",
+      "date": "2026-12-17",
+      "noms": [
+        "Grande Librairie",
+        "Marie-Hélène Lafon",
+        "Riad Sattouf",
+        "Tiffany Tavernier",
+        "Yasmina Reza",
+        "Retrouvez La Grande Librairie"
+      ],
+      "audio": "https://api.octopus.saooti.com/podcast/download/3240518.mp3?origin=rss",
+      "duree": 5824
+    },
+    {
       "titre": "Les docs de La Grande Librairie - Stendhal",
       "date": "2026-12-11",
       "noms": [
@@ -69,26 +83,22 @@
       ],
       "audio": "https://api.octopus.saooti.com/podcast/download/3166785.mp3?origin=rss",
       "duree": 160
-    },
-    {
-      "titre": "Souffrance et soin",
-      "date": "2026-11-26",
-      "noms": [
-        "Augustin Trapenard",
-        "Jérôme Garcin",
-        "Salomé Saqué",
-        "Baptiste Beaulieu",
-        "Fleur Breteau",
-        "Laurence Huc",
-        "Retrouvez La Grande Librairie"
-      ],
-      "audio": "https://api.octopus.saooti.com/podcast/download/3122430.mp3?origin=rss",
-      "duree": 5493
     }
   ],
-  "derniere_activite": "2026-12-11",
+  "derniere_activite": "2026-12-17",
   "frequence_jours": 3,
   "passages": [
+    {
+      "t": "Tous en librairie !",
+      "d": "2026-12-17",
+      "n": [
+        "Grande Librairie",
+        "Marie-Hélène Lafon",
+        "Riad Sattouf",
+        "Tiffany Tavernier",
+        "Yasmina Reza"
+      ]
+    },
     {
       "t": "Les docs de La Grande Librairie - Stendhal",
       "d": "2026-12-11",
@@ -529,15 +539,6 @@
       "d": "2026-02-16",
       "n": [
         "Gisèle Pelicot"
-      ]
-    },
-    {
-      "t": "Émission spéciale : le livre événement de Gisèle Pelicot",
-      "d": "2026-02-12",
-      "n": [
-        "Gisèle Pelicot",
-        "Judith Perrignon",
-        "Grande Librairie"
       ]
     }
   ],

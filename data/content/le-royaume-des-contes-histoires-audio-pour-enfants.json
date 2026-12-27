@@ -28,6 +28,35 @@
   "updatedAt": "2026-12-22",
   "episodes_recents": [
     {
+      "titre": "Le carnet d’adresses du Père Noël",
+      "date": "2026-12-25",
+      "noms": [
+        "Frères Grimm",
+        "Charles Perrault",
+        "Petit Poucet",
+        "Chat Botté",
+        "Père Noël",
+        "Jean-Jacques Vacher"
+      ],
+      "audio": "https://api.octopus.saooti.com/podcast/download/2219798.mp3?origin=rss",
+      "duree": 315
+    },
+    {
+      "titre": "Au secours du Père Noël",
+      "date": "2026-12-19",
+      "noms": [
+        "Frères Grimm",
+        "Charles Perrault",
+        "Petit Poucet",
+        "Chat Botté",
+        "Père Noël",
+        "Catherine de Lasa",
+        "Contes de Noël"
+      ],
+      "audio": "https://api.octopus.saooti.com/podcast/download/3240213.mp3?origin=rss",
+      "duree": 272
+    },
+    {
       "titre": "Le Loup bossu",
       "date": "2026-12-12",
       "noms": [
@@ -63,35 +92,28 @@
       ],
       "audio": "https://api.octopus.saooti.com/podcast/download/3134812.mp3?origin=rss",
       "duree": 958
-    },
-    {
-      "titre": "Le Fantôme de la chambre 13",
-      "date": "2026-10-28",
-      "noms": [
-        "Charles Perrault",
-        "Petit Poucet",
-        "Chat Botté",
-        "Ronan Coquelin Lion"
-      ],
-      "audio": "https://api.octopus.saooti.com/podcast/download/2874662.mp3?origin=rss",
-      "duree": 934
-    },
-    {
-      "titre": "7, rue Mirabelle : lauréat du Prix Ouest-France Dimoitou",
-      "date": "2026-10-03",
-      "noms": [
-        "Charles Perrault",
-        "Vincent Cuvellier",
-        "Galllimard Jeunesse Giboulées",
-        "Prix Ouest-France Dimoitou"
-      ],
-      "audio": "https://api.octopus.saooti.com/podcast/download/2794935.mp3?origin=rss",
-      "duree": 296
     }
   ],
-  "derniere_activite": "2026-12-12",
-  "frequence_jours": 14,
+  "derniere_activite": "2026-12-25",
+  "frequence_jours": 8,
   "passages": [
+    {
+      "t": "Le carnet d’adresses du Père Noël",
+      "d": "2026-12-25",
+      "n": [
+        "Père Noël",
+        "Jean-Jacques Vacher"
+      ]
+    },
+    {
+      "t": "Au secours du Père Noël",
+      "d": "2026-12-19",
+      "n": [
+        "Père Noël",
+        "Catherine de Lasa",
+        "Contes de Noël"
+      ]
+    },
     {
       "t": "Le Loup bossu",
       "d": "2026-12-12",
@@ -218,21 +240,6 @@
       "n": [
         "Petite Fille",
         "Hans Christian Andersen"
-      ]
-    },
-    {
-      "t": "Casse-Noisette",
-      "d": "2025-12-24",
-      "n": [
-        "Ernst Theodor Amadeus Hoffmann"
-      ]
-    },
-    {
-      "t": "Le carnet d’adresses du Père Noël",
-      "d": "2025-12-19",
-      "n": [
-        "Père Noël",
-        "Jean-Jacques Vacher"
       ]
     },
     {
