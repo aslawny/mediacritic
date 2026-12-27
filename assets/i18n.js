@@ -213,6 +213,9 @@
   }
   function appliquer() {
     document.documentElement.lang = 'en';
+    // Repere PERMANENT : « mc-i18n » disparait des que la page est traduite, et la
+    // recherche, chargee apres, se croyait en francais (27/12/2026).
+    document.documentElement.classList.add('mc-en');
     // Fenetres du navigateur (vider, renommer, supprimer une liste) : hors du DOM.
     ['confirm', 'prompt'].forEach(function (f) {
       var natif = window[f];

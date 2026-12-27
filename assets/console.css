@@ -768,7 +768,7 @@ html.mc-console .rq .mc-ec-carte.rq-plus.rq-deja{color:var(--cs-orange-txt);bord
   html.mc-console .mch-actions a.mch-ic::before{order:1;content:"QUE VEUT-ON ÉCOUTER ?";color:#ffb547;font:700 13px var(--cs-mono);letter-spacing:.12em;
     white-space:nowrap;overflow:hidden;text-shadow:0 0 6px rgba(255,170,60,.75);padding-right:3px;border-right:9px solid #ffb547;
     animation:cs-curseur 1.1s steps(1) infinite}
-  html.mc-i18n.mc-console .mch-actions a.mch-ic::before{content:"WHAT SHALL WE LISTEN TO?"}
+  html.mc-en.mc-console .mch-actions a.mch-ic::before,html.mc-i18n.mc-console .mch-actions a.mch-ic::before{content:"WHAT SHALL WE LISTEN TO?"}
   html.mc-console .mch-actions a.mch-ic::after{order:2;content:"/";margin-left:auto;flex:none;width:22px;height:22px;display:grid;place-items:center;
     border:1px solid #4a3a22;border-radius:4px;color:#b98a45;font:700 12px var(--cs-mono)}
   html.mc-console .mch-actions a.mch-ic:hover::before{color:#ffd28a;text-shadow:0 0 9px rgba(255,190,90,.95)}

@@ -35,7 +35,7 @@
     s.src = 'https://www.googletagmanager.com/gtag/js?id=' + ID;
     d.head.appendChild(s);
   }
-  function en() { return h.classList.contains('mc-i18n'); }
+  function en() { return h.classList.contains('mc-en') || h.classList.contains('mc-i18n'); }
 
   function style() {
     if (d.getElementById('mc-cs-style')) return;
