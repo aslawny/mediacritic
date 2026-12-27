@@ -207,6 +207,10 @@ html.mc-console .cs-bande .plat-btn{font-size:0!important;gap:0;width:42px;heigh
 .cs-bande .hero-socials .label,.cs-bande .hero-right-more{display:none}
 html.mc-console .cs-bande .hero-socials a{width:32px;height:32px}
 html.cs-accueil .controls{max-width:1200px;padding-top:14px}
+/* Une seule recherche sur ordinateur (27/12/2026) : l'afficheur « Que veut-on
+   écouter ? » de l'en-tête, toujours visible. Le champ de l'accueil ouvrait la
+   même fenêtre ; il reste sous 1040 px, et pour un lien partagé ?q=. */
+@media (min-width:1040px){html.cs-accueil:not(.cs-q) .search-wrap{display:none}}
 @media (max-width:1000px){.cs-bande{flex-wrap:wrap}.cs-bande>p{flex-basis:100%;order:3}}
 @media (max-width:900px){.cs-haut{grid-template-columns:1fr}}
 /* Accueil (30/11, decisions de l'utilisateur) : le petit bloc L'Oreille fait

@@ -163,15 +163,31 @@ def _pc(x):
 
 
 TEASER_N = 3
-TEASER_CSS = (".mcm{max-width:1200px;margin:0 auto;padding:12px clamp(16px,4vw,48px) 0;display:flex;"
-              "flex-wrap:wrap;align-items:center;gap:6px 14px;font-size:.88rem;overflow:hidden}"
-              ".mcm-t{font-weight:700;color:var(--c-text,inherit);text-decoration:none}"
-              ".mcm ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px 14px;min-width:0}"
-              ".mcm li{display:flex;gap:6px;align-items:baseline;min-width:0;max-width:100%}"
-              ".mcm li a{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:24ch}"
-              ".mcm b{color:#1f9d55;font-weight:700;white-space:nowrap}"
-              ".mcm-plus{white-space:nowrap}"
-              "@media(max-width:560px){.mcm li:nth-child(n+3),.mcm-plus{display:none}.mcm li a{max-width:15ch}}")
+# 27/12/2026 : trois grandes touches (jaquette, nom entier, hausse) au lieu de
+# liens de 17 px de haut, illisibles et impossibles a viser au doigt.
+TEASER_CSS = (".mcm{max-width:1200px;margin:0 auto;padding:14px clamp(16px,4vw,48px) 0;box-sizing:border-box}"
+              ".mcm-h{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:8px}"
+              ".mcm-t{font-weight:700;font-size:1rem;color:var(--c-text,inherit);margin:0}"
+              ".mcm-plus{display:inline-flex;align-items:center;min-height:44px;font-weight:700;font-size:.85rem;color:var(--c-orange,inherit);white-space:nowrap}"
+              ".mcm ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}"
+              ".mcm li a{display:flex;align-items:center;gap:12px;min-height:64px;padding:8px 12px 8px 8px;border-radius:10px;"
+              "background:var(--cs-touche,var(--c-glass));border:1px solid var(--c-border2);box-shadow:var(--cs-touche-ombre,none);"
+              "color:var(--c-text,inherit);text-decoration:none}"
+              ".mcm li a:hover{border-color:var(--c-orange)}.mcm li a:active{transform:translateY(2px)}"
+              ".mcm li img{width:48px;height:48px;border-radius:6px;object-fit:cover;flex:none}"
+              ".mcm-n{flex:1;min-width:0;font-weight:700;font-size:.95rem;line-height:1.25;overflow-wrap:anywhere}"
+              ".mcm-p{flex:none;text-align:right;line-height:1.15}.mcm-p b{display:block;font-size:1.05rem;color:#157a41}"
+              ".mcm-p small{font-size:.75rem;color:var(--c-muted)}html.cs-sombre .mcm-p b{color:#4cd58a}"
+              ".mcm.cs-dans-grille{grid-column:1/-1;padding:6px 0 10px;width:100%}"
+              "@media(max-width:760px){.mcm ul{grid-template-columns:1fr;gap:8px}}")
+
+
+def _vignette(u):
+    """Petite jaquette : meme regle que mcVignette (charte.py), en 100 px."""
+    u = u or ""
+    if re.match(r"https://is\d-ssl\.mzstatic\.com/", u):
+        return re.sub(r"/\d{2,4}x\d{2,4}(bb|bf|sr|cc)?\.(jpg|jpeg|png|webp)$", "/100x100bb.webp", u)
+    return u
 
 
 def teaser_accueil(monte_pods):
@@ -188,11 +204,16 @@ def teaser_accueil(monte_pods):
                       "<!-- ca-monte --><!-- /ca-monte -->\n<!-- SEARCH + FILTERS -->", 1)
     bloc = ""
     if monte_pods:
-        lis = "".join(f'<li><a href="fiches/{h(x["slug"])}.html">{h(x.get("title"))}</a>'
-                      f'<b>{h(_pc(x))}</b></li>' for x in monte_pods[:TEASER_N])
+        lis = "".join(f'<li><a href="fiches/{h(x["slug"])}.html" data-mc-plus="">'
+                      + (f'<img src="{h(_vignette(x.get("image")))}" alt="" width="48" height="48" loading="lazy" decoding="async" />'
+                         if x.get("image") else "")
+                      + f'<span class="mcm-n">{h(x.get("title"))}</span>'
+                      f'<span class="mcm-p"><b>{h(_pc(x))}</b><small>d\'avis Apple</small></span></a></li>'
+                      for x in monte_pods[:TEASER_N])
         bloc = (f'<section class="mcm" aria-label="Ça monte"><style>{TEASER_CSS}</style>'
-                f'<a class="mcm-t" href="classement.html#ca-monte">Ça monte ce mois-ci</a>'
-                f'<ul>{lis}</ul><a class="mcm-plus" href="classement.html#ca-monte">Tout le classement →</a></section>')
+                f'<div class="mcm-h"><h2 class="mcm-t">Ça monte ce mois-ci</h2>'
+                f'<a class="mcm-plus" href="classement.html#ca-monte">Tout le classement →</a></div>'
+                f'<ul>{lis}</ul></section>')
     neuf = re.sub(r"<!-- ca-monte -->.*?<!-- /ca-monte -->",
                   lambda m: f"<!-- ca-monte -->{bloc}<!-- /ca-monte -->", t, count=1, flags=re.S)
     if neuf != idx.read_text(encoding="utf-8"):

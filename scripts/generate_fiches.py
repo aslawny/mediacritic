@@ -1075,6 +1075,36 @@ def preparer_liens_verbatim(all_data):
         re.I) if choix else None
 
 
+def precharger_accueil(lite, n=8):
+    """Accueil : les n premieres jaquettes (nos dernieres critiques) et la liste
+    legere sont demandees des le debut de la page, sans attendre les scripts
+    (27/12/2026). Memes adresses que mcVignette (charte.JS_VIGNETTE), sinon
+    l'image serait telechargee deux fois."""
+    idx = ROOT / "index.html"
+    t = idx.read_text(encoding="utf-8")
+    if "<!--mc-pre-->" not in t:
+        t = t.replace("</title>", "</title>\n  <!--mc-pre--><!--/mc-pre-->", 1)
+    par = {c["slug"]: c.get("image") or "" for c in lite}
+    eps = sorted(((int(e), s) for s, e in re.findall(r'^\s*"([a-z0-9-]+)":\{ep:(\d+),', t, re.M) if s in par), key=lambda x: -x[0])
+    liens = ['<link rel="preload" href="data/catalog-lite.json" as="fetch" crossorigin="anonymous" />']
+    for _, s in eps[:n]:
+        u, ref = par[s], ""
+        if re.match(r"https://is\d-ssl\.mzstatic\.com/", u):
+            u = re.sub(r"/(\d{2,4})x\1(bb|bf|sr|cc)?\.(jpg|jpeg|png|webp)$",
+                       lambda m: "/{0}x{0}{1}.webp".format(min(int(m[1]), 300), m[2] or "bb"), u)
+        elif re.match(r"https://yt3\.(googleusercontent|ggpht)\.com/", u):
+            v = re.sub(r"=s(\d{3,4})(-.*?)?(-rj)?$",
+                       lambda m: f"=s300{m[2] or ''}{'-rj-l75' if m[3] else ''}" if int(m[1]) > 300 else m[0], u)
+            ref = ' referrerpolicy="no-referrer"' if v != u else ""
+            u = v
+        if u:
+            liens.append(f'<link rel="preload" as="image" href="{h(u)}"{ref} fetchpriority="high" />')
+    neuf = re.sub(r"<!--mc-pre-->.*?<!--/mc-pre-->", lambda m: "<!--mc-pre-->" + "".join(liens) + "<!--/mc-pre-->", t, count=1, flags=re.S)
+    if neuf != idx.read_text(encoding="utf-8"):
+        idx.write_text(neuf, encoding="utf-8")
+        print(f"  index.html : {len(liens) - 1} jaquettes préchargées")
+
+
 def _lier(texte, soi, deja, maxi=20):
     """Texte brut -> HTML echappe, premiere mention de chaque fiche liee.
     Pas de lien en debut de phrase pour un titre fait de mots ordinaires
@@ -1947,6 +1977,7 @@ def update_catalog(all_data):
     with open(CATALOG.with_name("catalog-lite.json"), "w", encoding="utf-8") as f:
         json.dump(lite, f, ensure_ascii=False, separators=(",", ":"))
     print(f"  catalog-lite.json → {len(lite)} entrées")
+    precharger_accueil(lite)
     # Delegue a sync_compteurs : ce fichier avait sa PROPRE copie de la
     # logique (update_counters), qui ecrivait l'arrondi dans
     # numberOfItems la ou les donnees structurees veulent le compte

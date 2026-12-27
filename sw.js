@@ -10,7 +10,7 @@
  *    Une image qui change chez l'hébergeur change d'adresse : rechargée d'office.
  *  - Fichiers fixes du site (polices, drapeaux, logo) : réserve + mise à jour
  *    en tâche de fond (GitHub Pages ne les garde que 10 min).
- *  - Au plus MAX images (les plus anciennes sortent), ~25 Mo.
+ *  - Au plus MAX images (les plus anciennes sortent), ~40 Mo (800 avant le 27/12/2026).
  * Les hébergeurs autorisent la lecture croisée (Access-Control-Allow-Origin: *),
  * donc les réponses sont « normales » (pas opaques) et pèsent leur vrai poids.
  *
@@ -33,7 +33,7 @@ var A_GARDER = ['/assets/mc.css', '/assets/console.css', '/assets/ecouter.css', 
   '/assets/barre.js', '/assets/app.js', '/assets/suivis.js', '/assets/stats.js', '/assets/boussole.js', '/assets/ecouter.js', '/assets/i18n.js', '/assets/partage.js', '/assets/vendor/fuse-7.2.0.min.js',
   '/data/catalog-lite.json', '/data/non-lisible.json', '/manifest.webmanifest'];
 var FIXES_RE = /^\/(assets\/[\w.\/-]+\.(js|css)|assets\/app\/[\w.-]+|data\/(catalog-lite|non-lisible|mc_reviews)\.json|manifest\.webmanifest)$/;
-var MAX = 800;
+var MAX = 1500;
 var DELAI_PAGE = 3000, DELAI_FIXE = 2000;     // ms avant de servir la copie gardée
 var TRENTE_JOURS = 30 * 24 * 3600 * 1000;
 var HOTES = /^https:\/\/(is\d-ssl\.mzstatic\.com|yt3\.(ggpht|googleusercontent)\.com|i\.ytimg\.com|image-cdn-(ak|fa)\.spotifycdn\.com|i\.scdn\.co)\//;
