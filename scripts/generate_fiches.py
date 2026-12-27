@@ -1088,6 +1088,8 @@ def _lier(texte, soi, deja, maxi=20):
         cible, nom, insensible, _mc = LIENS_VERB["slug"][vu.lower()]
         if vu != nom and not (insensible and re.search(r"[A-ZÀ-Ý]", vu)):
             continue
+        if re.match(r" [A-ZÀ-Ý]", texte[m.end():]):
+            continue          # nom plus long : « chez Michel » Lafon n'est pas « Chez Michel »
         avant = texte[:m.start()].rstrip()
         debut_phrase = not avant or avant[-1] in ".!?…:—–«\"“"
         interne = re.search(r"[a-zà-ÿ0-9][A-ZÀ-Ý]|\s[A-ZÀ-Ý]|^[A-Z0-9]{4,}$", vu)
