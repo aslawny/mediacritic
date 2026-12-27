@@ -32,7 +32,9 @@
   function telephone() { return mobile.matches || h.classList.contains('mc-app'); }
   function actif() { return true; }
   function ga(n, p) { try { if (window.gtag) window.gtag('event', n, p || {}); } catch (e) {} }
-  var EN = h.classList.contains('mc-en') || h.classList.contains('mc-i18n');
+  var EN = (function () {   // meme regle que lireChoix d'i18n.js : adresse, puis choix memorise
+    try { var m = location.search.match(/[?&]lang=(fr|en)\b/); return (m ? m[1] : localStorage.getItem('mc-langue-site')) === 'en'; } catch (e) { return false; }
+  })();
   function T(fr, en) { return EN ? en : fr; }
   function el(t, c, x) { var n = d.createElement(t); if (c) n.className = c; if (x != null) n.textContent = x; return n; }
 

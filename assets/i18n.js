@@ -29,6 +29,10 @@
     return 'fr';
   }
   var langue = lireChoix();
+  // Repere PERMANENT, pose des le choix lu (27/12/2026) : « mc-i18n » disparait
+  // une fois la page traduite et manque a la premiere visite en ?lang=en ; la
+  // recherche et la barre du haut restaient alors en francais.
+  document.documentElement.classList.toggle('mc-en', langue === 'en');
 
   function montrer() { document.documentElement.classList.remove('mc-i18n'); }
 
@@ -213,9 +217,6 @@
   }
   function appliquer() {
     document.documentElement.lang = 'en';
-    // Repere PERMANENT : « mc-i18n » disparait des que la page est traduite, et la
-    // recherche, chargee apres, se croyait en francais (27/12/2026).
-    document.documentElement.classList.add('mc-en');
     // Fenetres du navigateur (vider, renommer, supprimer une liste) : hors du DOM.
     ['confirm', 'prompt'].forEach(function (f) {
       var natif = window[f];
@@ -258,7 +259,7 @@
         return fetch('/i18n/en/pages/' + chemin + '.json', { cache: 'no-cache' })
           .then(function (r) { return r.ok ? r.json() : {}; })
           .then(function (p) { for (var k in p) blocs[k] = p[k]; appliquer(); }, appliquer);
-      }).catch(montrer);
+      }).catch(function () { document.documentElement.classList.remove('mc-en'); montrer(); });
   }
   window.MCLangue = { langue: langue, traduire: function (s) { return dico ? (traduire(s) || s) : s; } };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', demarrer); else demarrer();

@@ -35,7 +35,10 @@
     s.src = 'https://www.googletagmanager.com/gtag/js?id=' + ID;
     d.head.appendChild(s);
   }
-  function en() { return h.classList.contains('mc-en') || h.classList.contains('mc-i18n'); }
+  var EN = (function () {   // meme regle que lireChoix d'i18n.js : adresse, puis choix memorise
+    try { var m = location.search.match(/[?&]lang=(fr|en)\b/); return (m ? m[1] : localStorage.getItem('mc-langue-site')) === 'en'; } catch (e) { return false; }
+  })();
+  function en() { return EN; }
 
   function style() {
     if (d.getElementById('mc-cs-style')) return;
