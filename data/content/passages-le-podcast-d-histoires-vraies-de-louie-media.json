@@ -16,7 +16,7 @@
       "url": "https://podcasts.apple.com/fr/podcast/passages-le-podcast-dhistoires-vraies-de-louie-media/id1534412600?uo=2",
       "trackId": 1534412600,
       "rating": 4.6,
-      "ratingCount": 1674,
+      "ratingCount": 1676,
       "episodeCount": null
     }
   },
@@ -26,8 +26,21 @@
     "news"
   ],
   "addedAt": "2026-05-16",
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-28",
   "episodes_recents": [
+    {
+      "titre": "L'amour sur le spectre",
+      "date": "2026-12-22",
+      "noms": [
+        "Florence Trédez",
+        "Tiphaine Pioger",
+        "Théo Boulenger",
+        "Emilie Hussenot",
+        "Louie Creative"
+      ],
+      "audio": "https://sphinx.acast.com/p/acast/s/passages/e/6b22b1b50cfc0e8ec3616a60/media.mp3",
+      "duree": 2109
+    },
     {
       "titre": "Enquête sous menace",
       "date": "2026-12-16",
@@ -88,24 +101,22 @@
       ],
       "audio": "https://sphinx.acast.com/p/acast/s/passages/e/6b06f68713595908a8132b3e/media.mp3",
       "duree": 4054
-    },
-    {
-      "titre": "Au fond de la grotte",
-      "date": "2026-11-18",
-      "noms": [
-        "Philippe Jaenada",
-        "Véronique Le Guen",
-        "Babeth de Firmas",
-        "Jérôme Massela",
-        "Thomas Rozès"
-      ],
-      "audio": "https://sphinx.acast.com/p/acast/s/passages/e/6afb1bdb8ed174b34928cb35/media.mp3",
-      "duree": 2214
     }
   ],
-  "derniere_activite": "2026-12-16",
+  "derniere_activite": "2026-12-22",
   "frequence_jours": 7,
   "passages": [
+    {
+      "t": "L'amour sur le spectre",
+      "d": "2026-12-22",
+      "n": [
+        "Florence Trédez",
+        "Tiphaine Pioger",
+        "Théo Boulenger",
+        "Emilie Hussenot",
+        "Louie Creative"
+      ]
+    },
     {
       "t": "Enquête sous menace",
       "d": "2026-12-16",
@@ -598,16 +609,6 @@
         "Tiphaine Pioger",
         "Simon Zrak",
         "Suivez Passages"
-      ]
-    },
-    {
-      "t": "Cauchemar en Atlantique",
-      "d": "2025-09-24",
-      "n": [
-        "Julie Deltheil-Tourrenc",
-        "Simon Zrak",
-        "Suivez Passages",
-        "Suivez Louie Media"
       ]
     }
   ],

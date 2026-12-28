@@ -14,7 +14,7 @@
       "url": "https://podcasts.apple.com/fr/podcast/underscore/id1556250107?uo=4",
       "trackId": 1556250107,
       "rating": 4.8,
-      "ratingCount": 1962,
+      "ratingCount": 1963,
       "episodeCount": 230
     }
   },
@@ -26,8 +26,29 @@
     "sciences",
     "vulgarisation"
   ],
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-28",
   "episodes_recents": [
+    {
+      "titre": "OpenStreetMap : comment des bénévoles ont recartographié le monde face à Google Maps | François Lacombe [EXCLU",
+      "date": "2026-12-24",
+      "noms": [
+        "Google Maps",
+        "Pokémon Go",
+        "Michaël de Marliave",
+        "François Lacombe"
+      ],
+      "audio": "https://sphinx.acast.com/p/acast/s/micode-underscore/e/6b2543180651d777dbdc866f/media.mp3",
+      "duree": 1990
+    },
+    {
+      "titre": "J’ai infiltré une pyramide de Ponzi — Micode (rediff)",
+      "date": "2026-12-21",
+      "noms": [
+        "Michaël de Marliave"
+      ],
+      "audio": "https://sphinx.acast.com/p/acast/s/micode-underscore/e/6b28964c4dfb12bd95cd1f11/media.mp3",
+      "duree": 3970
+    },
     {
       "titre": "La trouvaille d'un hacker sur la vérification d'identité | vmfunc [EXCLU]",
       "date": "2026-12-17",
@@ -48,32 +69,20 @@
       ],
       "audio": "https://sphinx.acast.com/p/acast/s/micode-underscore/e/6b1a15c10e67912470469812/media.mp3",
       "duree": 2116
-    },
-    {
-      "titre": "Pourquoi les devs réécrivent tout avec ce langage ? — Sylvestre Ledru (Mozilla) (rediff)",
-      "date": "2026-12-07",
-      "noms": [
-        "Sylvestre Ledru",
-        "Sources Vidéo",
-        "Michaël de Marliave",
-        "Matthieu Lambda"
-      ],
-      "audio": "https://sphinx.acast.com/p/acast/s/micode-underscore/e/6b16214475ec06d4376e4fc1/media.mp3",
-      "duree": 1938
-    },
-    {
-      "titre": "Comment blanchir de l’argent ? — Micode (rediff)",
-      "date": "2026-12-03",
-      "noms": [
-        "Michaël de Marliave"
-      ],
-      "audio": "https://sphinx.acast.com/p/acast/s/micode-underscore/e/6b10db4d84e4ae0794ee25d5/media.mp3",
-      "duree": 2598
     }
   ],
-  "derniere_activite": "2026-12-17",
+  "derniere_activite": "2026-12-24",
   "frequence_jours": 3,
   "passages": [
+    {
+      "t": "OpenStreetMap : comment des bénévoles ont recartographié le monde face à Google Maps | François Lacombe [EXCLU",
+      "d": "2026-12-24",
+      "n": [
+        "Google Maps",
+        "François Lacombe",
+        "Pokémon Go"
+      ]
+    },
     {
       "t": "La trouvaille inquiétante d'un crypto-bro dans son Ledger | chronique Matthieu Lambda",
       "d": "2026-12-14",
@@ -145,7 +154,7 @@
       ]
     },
     {
-      "t": "Il a laissé l'IA gérer sa vie pendant 6 mois | Maxime Gaudin",
+      "t": "Ce qu'il laisse l'IA faire à sa place (et ce qu'il garde pour lui) | Maxime Gaudin",
       "d": "2026-10-22",
       "n": [
         "Maxime Gaudin"
@@ -160,7 +169,7 @@
       ]
     },
     {
-      "t": "Il marchande avec les pires criminels (et ils sont très polis) | Geert Baudewijns",
+      "t": "Il a négocié 600 rançons avec les pires criminels | Geert Baudewijns",
       "d": "2026-10-12",
       "n": [
         "Geert Baudewijns"
@@ -415,22 +424,6 @@
         "Louis Quéguiner",
         "Matthieu Lambda",
         "Jean-Louis Quéguiner"
-      ]
-    },
-    {
-      "t": "Le jour où la CIA a tenté d’influencer VLC — Jean-Baptiste Kempf (rediff)",
-      "d": "2026-02-05",
-      "n": [
-        "Jean-Baptiste Kempf",
-        "Baptiste Kempf"
-      ]
-    },
-    {
-      "t": "Drones à fibre optique: la guerre a changé — Xavier Tytelman & Guilhem de Marliave",
-      "d": "2026-02-02",
-      "n": [
-        "Xavier Tytelman",
-        "Guilhem de Marliave"
       ]
     }
   ],

@@ -16,7 +16,7 @@
       "url": "https://podcasts.apple.com/fr/podcast/silicon-carne-un-peu-de-picante-dans-un-monde-de-tech/id1485527777?uo=4",
       "trackId": 1485527777,
       "rating": 4.7,
-      "ratingCount": 507,
+      "ratingCount": 509,
       "episodeCount": 280
     }
   },
@@ -29,8 +29,32 @@
     "tech",
     "humour"
   ],
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2026-12-28",
   "episodes_recents": [
+    {
+      "titre": "Jancovici vs Data Centers : Qui freine l’IA en France ?",
+      "date": "2026-12-22",
+      "noms": [
+        "Aux États-Unis",
+        "En France",
+        "Marine Tondelier",
+        "Jean-Marc Jancovici",
+        "Shift Project"
+      ],
+      "audio": "https://audio.ausha.co/yJZ0zph8JPDr.mp3?t=1797954894",
+      "duree": 2671
+    },
+    {
+      "titre": "SpaceX vs LeCun : qui a raison sur l'IA spatiale ?",
+      "date": "2026-12-21",
+      "noms": [
+        "Elon Musk",
+        "Loft Orbital",
+        "Voice Typing"
+      ],
+      "audio": "https://audio.ausha.co/E0NzkHzJ8Zpa.mp3?t=1797847069",
+      "duree": 2459
+    },
     {
       "titre": "L’AFTER : 9 prédictions choc pour 2027 !",
       "date": "2026-12-18",
@@ -59,36 +83,31 @@
       ],
       "audio": "https://audio.ausha.co/z5DWdia8jGA6.mp3?t=1797330997",
       "duree": 2436
-    },
-    {
-      "titre": "GPT-6.3 Astra : OpenAI reprend le pouvoir !",
-      "date": "2026-12-14",
-      "noms": [
-        "Epic Games"
-      ],
-      "audio": "https://audio.ausha.co/jzrNXuxJYGKG.mp3?t=1797265585",
-      "duree": 2175
-    },
-    {
-      "titre": "L’AFTER : La French Tech humiliée, l’Europe à la traîne, la Chine domine la robotique !",
-      "date": "2026-12-11",
-      "noms": [
-        "French Tech",
-        "Au-delà du French",
-        "Wallerrand Moullé-Berteaux",
-        "Pierre Entremont",
-        "Stéphanie Hospital",
-        "Anji Ismail",
-        "Fabrice Epelboin",
-        "Léo Amar"
-      ],
-      "audio": "https://audio.ausha.co/gkNpMtKD0ZRY.mp3?t=1797010171",
-      "duree": 7461
     }
   ],
-  "derniere_activite": "2026-12-18",
+  "derniere_activite": "2026-12-22",
   "frequence_jours": 1,
   "passages": [
+    {
+      "t": "Jancovici vs Data Centers : Qui freine l’IA en France ?",
+      "d": "2026-12-22",
+      "n": [
+        "Data Centers",
+        "Aux États-Unis",
+        "En France",
+        "Marine Tondelier",
+        "Jean-Marc Jancovici"
+      ]
+    },
+    {
+      "t": "SpaceX vs LeCun : qui a raison sur l'IA spatiale ?",
+      "d": "2026-12-21",
+      "n": [
+        "Elon Musk",
+        "Loft Orbital",
+        "Voice Typing"
+      ]
+    },
     {
       "t": "Italian Brain Rot : L'IA est-elle en train de lobotomiser internet ?",
       "d": "2026-12-17",
@@ -472,24 +491,6 @@
         "Silicon Valley",
         "Alpha School",
         "Andreessen Horowitz"
-      ]
-    },
-    {
-      "t": "Jev vs LLM : qui est le meilleur pour l'automatisation !",
-      "d": "2026-10-05",
-      "n": [
-        "Silicon Valley"
-      ]
-    },
-    {
-      "t": "L'AFTER : Le grand ménage dans la tech !",
-      "d": "2026-10-02",
-      "n": [
-        "Big Tech",
-        "Dario Amodei",
-        "Silicon Valley",
-        "Premium Security",
-        "Anji Ismail"
       ]
     }
   ],
