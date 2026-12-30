@@ -701,6 +701,23 @@ _kf = ROOT / f"{_in.CLE}.txt"
 if not _kf.exists() or _kf.read_text(encoding="utf-8").strip() != _in.CLE:
     err("IndexNow : fichier de cle absent ou different de scripts/indexnow.py")
 
+# Ordre de l'accueil (30/12/2026) : les 60 premieres entrees de la liste legere
+# sont les cartes affichees. 4 dernieres critiques, puis une sur quatre au plus.
+import ordre_accueil as _oa  # noqa: E402
+_ep = {s: int(e) for s, e in re.findall(r'^\s*"([a-z0-9-]+)":\{ep:(\d+),',
+                                        (ROOT / "index.html").read_text(encoding="utf-8"), re.M)}
+_une = data.get("catalog-lite.json", [])[:_oa.PAGE]
+_tete = [_ep.get(c["slug"], 0) for c in _une[:_oa.TETE]]
+_nb = sum(c["slug"] in _ep for c in _une)
+if _tete != sorted(set(_ep.values()), reverse=True)[:_oa.TETE]:
+    err(f"accueil : la 1re rangee n'est pas celle des dernieres critiques (episodes {_tete})")
+if len(_une) < _oa.PAGE or _nb > _oa.TETE + (_oa.PAGE - _oa.TETE) // _oa.RYTHME:
+    err(f"accueil : {_nb} critiques sur les {len(_une)} premieres cartes")
+if any(c.get("desirs") for c in _une):
+    err("accueil : fiche « Desirs » parmi les premieres cartes")
+if not any(e.startswith("accueil : ") for e in errors):
+    print(f"  ✓ accueil : {_nb} critiques sur les {len(_une)} premieres cartes")
+
 if errors:
     print(f"\n{len(errors)} erreur(s).")
     sys.exit(1)

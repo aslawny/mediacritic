@@ -28,6 +28,7 @@ import statuts  # noqa: E402  termine / inactif / en cours (21/12/2026)
 from desirs import section as desirs_section  # noqa: E402  categorie « Désirs & intimité »
 import fusion  # noqa: E402  fusion fiche + critique (pilote du 30/11/2026)
 import reco  # noqa: E402  « A decouvrir aussi » par ressemblance (06/12/2026)
+import ordre_accueil  # noqa: E402  ordre des vignettes de l'accueil (30/12/2026)
 
 # ─── Chemins ──────────────────────────────────────────────────────────────────
 ROOT       = Path(__file__).parent.parent
@@ -1075,8 +1076,14 @@ def preparer_liens_verbatim(all_data):
         re.I) if choix else None
 
 
+def episodes_accueil():
+    """{slug: numero} des critiques affichees comme telles par l'accueil (MC_EP)."""
+    t = (ROOT / "index.html").read_text(encoding="utf-8")
+    return {s: int(e) for s, e in re.findall(r'^\s*"([a-z0-9-]+)":\{ep:(\d+),', t, re.M)}
+
+
 def precharger_accueil(lite, n=8):
-    """Accueil : les n premieres jaquettes (nos dernieres critiques) et la liste
+    """Accueil : les n premieres jaquettes (ordre de ordre_accueil.py) et la liste
     legere sont demandees des le debut de la page, sans attendre les scripts
     (27/12/2026). Memes adresses que mcVignette (charte.JS_VIGNETTE), sinon
     l'image serait telechargee deux fois."""
@@ -1084,11 +1091,9 @@ def precharger_accueil(lite, n=8):
     t = idx.read_text(encoding="utf-8")
     if "<!--mc-pre-->" not in t:
         t = t.replace("</title>", "</title>\n  <!--mc-pre--><!--/mc-pre-->", 1)
-    par = {c["slug"]: c.get("image") or "" for c in lite}
-    eps = sorted(((int(e), s) for s, e in re.findall(r'^\s*"([a-z0-9-]+)":\{ep:(\d+),', t, re.M) if s in par), key=lambda x: -x[0])
     liens = ['<link rel="preload" href="data/catalog-lite.json" as="fetch" crossorigin="anonymous" />']
-    for _, s in eps[:n]:
-        u, ref = par[s], ""
+    for c in lite[:n]:
+        u, ref = c.get("image") or "", ""
         if re.match(r"https://is\d-ssl\.mzstatic\.com/", u):
             u = re.sub(r"/(\d{2,4})x\1(bb|bf|sr|cc)?\.(jpg|jpeg|png|webp)$",
                        lambda m: "/{0}x{0}{1}.webp".format(min(int(m[1]), 300), m[2] or "bb"), u)
@@ -1965,15 +1970,11 @@ def update_catalog(all_data):
     ecrire_descriptions(all_data, catalog)
     ecrire_mots(all_data, catalog)
 
-    # catalog-lite.json : sous-ensemble prioritaire chargé en premier par la
-    # home (perf mobile). Contenus MC d'abord, puis les mieux notés/suivis.
-    mc_items = [c for c in catalog if c["hasMediacritic"]]
-    others = sorted(
-        (c for c in catalog if not c["hasMediacritic"]),
-        key=lambda c: (c.get("rating") or 0, c.get("subscribers") or 0),
-        reverse=True,
-    )
-    lite = mc_items + others[: max(0, 300 - len(mc_items))]
+    # catalog-lite.json : charge en premier par l'accueil (perf mobile), dans
+    # l'ordre d'affichage. La regle est dans ordre_accueil.py, nulle part ailleurs.
+    lite = ordre_accueil.ordonner(
+        catalog, episodes_accueil(),
+        {d["slug"] for d in all_data if d.get("avertissement")})
     with open(CATALOG.with_name("catalog-lite.json"), "w", encoding="utf-8") as f:
         json.dump(lite, f, ensure_ascii=False, separators=(",", ":"))
     print(f"  catalog-lite.json → {len(lite)} entrées")
