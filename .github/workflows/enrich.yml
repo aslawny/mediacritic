@@ -208,6 +208,17 @@ jobs:
             python scripts/presse_flux.py
           fi
 
+      # 5f. « Presentation par l emission » : court extrait du flux officiel,
+      #     350 flux par nuit, soit tout le catalogue chaque mois.
+      - name: Presentations des emissions
+        working-directory: site
+        continue-on-error: true
+        timeout-minutes: 5
+        run: |
+          if [ -f "scripts/presentations.py" ]; then
+            python scripts/presentations.py --max 350
+          fi
+
       # 6. Régénération des fiches HTML individuelles
       - name: Generate fiches HTML
         working-directory: site
