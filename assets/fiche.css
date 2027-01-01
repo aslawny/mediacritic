@@ -205,7 +205,3 @@ html.mc-console:not(.cs-sombre) .mca-btn:not(.mca-sec){background:var(--cs-noir)
 .mca .mca-secours p{margin:0 0 8px;color:var(--mc-text)}
 .mca .mca-secours{margin-bottom:12px}
 @media(max-width:600px){.mca-qui .mca-pos{margin-left:0}.mca-btn{width:100%}}
-/* Extrait de la présentation écrite par l'émission (01/01/2027) : une citation, pas notre texte. */
-.mc-presentation{margin:14px 0 4px;padding:2px 0 2px 14px;border-left:3px solid var(--mc-orange,#e8622d)}
-.mc-presentation blockquote{margin:0;font-style:italic;overflow-wrap:anywhere}
-.mc-presentation-source{font-size:.85em;color:var(--c-muted);margin:0 0 12px 17px}

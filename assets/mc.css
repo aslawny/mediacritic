@@ -426,3 +426,7 @@ html.mc-app-ios .mch-logo span{display:none}
 .mc-bref-d{font-size:13px;color:var(--mc-text-2)}
 @media(max-width:820px){.mc-bref{margin-left:16px;margin-right:16px}}
 .stat-bar + .mc-bref{max-width:none;margin-left:0;margin-right:0}
+/* Extrait de la présentation écrite par l'émission (01/01/2027) : une citation, pas notre texte. */
+.mc-presentation{margin:14px 0 6px;padding:2px 0 2px 14px;border-left:3px solid var(--mc-orange,#e8622d)}
+.mc-presentation blockquote{margin:0;font-style:italic;line-height:1.6;color:var(--mc-text);overflow-wrap:anywhere}
+.mc-presentation-source{margin:0 0 14px 17px;font-size:13px;color:var(--mc-text-2)}

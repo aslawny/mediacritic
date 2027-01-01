@@ -695,13 +695,16 @@ for _dos in ("content", "content_intl"):
             _pn += 1
             _q = _html.unescape((re.search(r'<figure class="mc-presentation" data-i18n-non><blockquote>(.*?)</blockquote>', _h, re.S) or [0, ""])[1])
             if (not _pz.autorisee(_d) or not _q or len(_q) > _pz.MAXI or re.search(r"https?:|www\.|<", _q)
-                    or 'class="mc-presentation-source"' not in _h or _q[:60] in _html.unescape(_h.split("</head>")[0])):
+                    or 'class="mc-presentation-source"' not in _h or (_q[:60] in _html.unescape(_h.split("</head>")[0]) and " ".join(_pz._plat(_q[:60])[:-1]) not in " ".join(_pz._plat(" ".join([_d.get("title") or "", _d.get("author") or ""] + [str(_e.get("titre") or "") for _e in _d.get("episodes_recents") or [] if isinstance(_e, dict)]))))):
                 _pe.append(_p.stem)
         if "Ce qu'en pense le public" in _h:
             _tx.append(_p.stem)
         if "Ailleurs dans l'annuaire" in _h and _dr.sexualite(_d):
             _ps.append(_p.stem)
-        if _pod and not _dr.maison(_d):
+        if 'class="mc-presentation"' in _h:
+            if 'class="mc-fiche-texte"' in _h:      # l'extrait est seul
+                _pe.append(_p.stem)
+        elif _pod and not _dr.maison(_d):
             _m = re.search(r'<p class="mc-fiche-texte">(.*?)</p>', _h, re.S)
             _vu = " ".join(_html.unescape(_m.group(1)).split()) if _m else ""
             # Un compteur mis a jour apres la generation ne bloque pas le robot.

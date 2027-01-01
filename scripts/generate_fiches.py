@@ -1553,7 +1553,8 @@ def render_fiche(data):
     similaires_html = bloc_personnes(data) + bloc_similaires(data)
     _cl = "" if data.get("type") == "youtube" or droits.maison(data) else ' class="mc-fiche-texte"'
     desc_html = f"<p{_cl}>{h(desc_full).replace(chr(10), '<br>')}</p>"
-    desc_html += presentations.bloc(data)   # extrait du flux officiel (01/01/2027)
+    # Extrait du flux officiel : il remplace nos phrases (utilisateur, 01/01/2027).
+    desc_html = presentations.bloc(data) or desc_html
     # Origine declaree par les createurs (champ `origine` : texte + lien), ex.
     # une chaine dont les chansons viennent d'une serie de livres (02/12/2026).
     _o = data.get("origine") or {}

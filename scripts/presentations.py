@@ -11,8 +11,9 @@ Garde-fous :
   - affiche comme une citation, source nommee, retrait sur demande ;
   - fiche seulement : ni balises Google et reseaux, ni JSON-LD, ni catalogue,
     ni recherche (ces textes restent les notres, droits.py) ;
-  - rien sur une fiche liee a la sexualite, signalee, retiree ou exclue, ni
-    quand `description_mediacritic` existe (notre texte passe devant) ;
+  - rien sur une fiche liee a la sexualite, signalee, retiree ou exclue ;
+  - quand l'extrait existe, il est SEUL dans « A propos » (utilisateur,
+    01/01/2027) ; sans extrait, nos phrases factuelles restent ;
   - flux qui refuse l'annuaire (itunes:block) ou qui porte un autre nom : rien.
 
 Retrait demande par une emission : ajouter son identifiant Apple (sans nom ni
@@ -65,7 +66,7 @@ REFUSES = {str(x) for x in _json(REFUS, [])}
 
 def autorisee(d):
     """Cette fiche peut-elle porter un extrait ? (lecture ET affichage)"""
-    return not (d.get("type") == "youtube" or d.get("retiree") or d.get("avertissement") or droits.maison(d)
+    return not (d.get("type") == "youtube" or d.get("retiree") or d.get("avertissement")
                 or exclusions.est_exclu(d) or exclusions.id_apple(d) in REFUSES or droits.sexualite(d))
 
 
@@ -144,6 +145,11 @@ def tete_du_flux(url, ko=64):
         return brut.decode("utf-8", "replace")
 
 
+def repete(t, titre):
+    """L'extrait ne dit rien de plus que le nom de l'emission."""
+    return set(_plat(t)) <= set(_plat(titre)) | {"podcast", "le", "the", "der", "il", "el", "o", "un", "a"}
+
+
 def lire(url, titre):
     """Extrait ; "" = flux lu, rien a montrer ; None = flux injoignable."""
     x = re.split(r"<item[\s>]", tete_du_flux(url))[0]
@@ -155,7 +161,7 @@ def lire(url, titre):
     for rx in (r"<description[^>]*>(.*?)</description>", r"<itunes:summary[^>]*>(.*?)</itunes:summary>"):
         for m in re.finditer(rx, x, re.S | re.I):
             s = nettoyer(m.group(1))
-            if s and not droits.SEXE.search(s) and not exclusions.haut_risque(m.group(1)) and _plat(s) != _plat(titre):
+            if s and not droits.SEXE.search(s) and not exclusions.haut_risque(m.group(1)) and not repete(s, titre):
                 return s
     return ""
 
