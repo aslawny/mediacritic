@@ -183,6 +183,31 @@ jobs:
             python scripts/detect_complot.py
           fi
 
+      # 5d. Abonnes de TOUTES les chaines, francaises et etrangeres (01/01/2027) :
+      #     collect_data ne relit qu une liste fixe. 300 par nuit = 6 unites de
+      #     quota sur 10 000 ; tout le catalogue en une dizaine de nuits.
+      - name: Abonnes YouTube (rotation)
+        working-directory: site
+        continue-on-error: true
+        timeout-minutes: 4
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: |
+          if [ -f "scripts/rafraichir_youtube.py" ]; then
+            python scripts/rafraichir_youtube.py --max 300
+          fi
+
+      # 5e. « Ce qu en dit la presse », six langues : flux RSS des medias
+      #     compares aux noms des emissions (titre, media, date et lien seulement).
+      - name: Revue de presse
+        working-directory: site
+        continue-on-error: true
+        timeout-minutes: 4
+        run: |
+          if [ -f "scripts/presse_flux.py" ]; then
+            python scripts/presse_flux.py
+          fi
+
       # 6. Régénération des fiches HTML individuelles
       - name: Generate fiches HTML
         working-directory: site
