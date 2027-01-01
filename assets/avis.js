@@ -33,7 +33,7 @@
       "J'ai 15 ans ou plus, ce texte est de moi et j'accepte qu'il soit publié sur cette fiche avec mon pseudo."].join('\r\n');
     mesure('avis_preparer');
     $('mca-secours').hidden = false;
-    location.href = 'mailto:' + f.dataset.contact + '?subject=' + encodeURIComponent('Avis : ' + nom) +
+    location.href = 'mailto:' + f.dataset.contact + '?subject=' + encodeURIComponent('Avis auditeur : ' + nom) +
       '&body=' + encodeURIComponent(corps);
   });
   $('mca-copier').addEventListener('click', function () {
