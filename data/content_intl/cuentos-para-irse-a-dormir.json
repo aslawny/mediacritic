@@ -17,8 +17,8 @@
     "apple": {
       "url": "https://podcasts.apple.com/cl/podcast/cuentos-para-irse-a-dormir/id1731227661",
       "trackId": 1731227661,
-      "rating": null,
-      "ratingCount": null,
+      "rating": 5.0,
+      "ratingCount": 1,
       "episodeCount": 430,
       "feedUrl": "https://feeds.ivoox.com/feed_fg_f1256340_filtro_1.xml"
     }
@@ -36,5 +36,40 @@
     "noms": [
       "Lara"
     ]
-  }
+  },
+  "episodes_recents": [
+    {
+      "titre": "El Cuento de los Musicos de Bremen",
+      "date": "2026-03-02",
+      "audio": "https://www.ivoox.com/cuento-musicos-bremen_mf_169361255_feed_1.mp3",
+      "duree": 884
+    },
+    {
+      "titre": "El Cuento de David y Goliat",
+      "date": "2026-01-10",
+      "audio": "https://www.ivoox.com/cuento-david-goliat_mf_166393756_feed_1.mp3?d=1768085721",
+      "duree": 760
+    },
+    {
+      "titre": "El Cuento de Alibaba y los 40 ladrones",
+      "date": "2025-03-25",
+      "audio": "https://www.ivoox.com/cuento-alibaba-40-ladrones_mf_143767423_feed_1.mp3",
+      "duree": 1701
+    },
+    {
+      "titre": "Lara Lee El Libro: EL TRAGASUEÑOS",
+      "date": "2025-02-04",
+      "audio": "https://www.ivoox.com/lara-lee-el-libro-el-tragasuenos_mf_139345106_feed_1.mp3",
+      "duree": 791
+    },
+    {
+      "titre": "El Cuento de BENHUR",
+      "date": "2025-01-20",
+      "audio": "https://www.ivoox.com/cuento-benhur_mf_137953007_feed_1.mp3?d=1768908593",
+      "duree": 2041
+    }
+  ],
+  "derniere_activite": "2026-03-02",
+  "frequence_jours": 14,
+  "rafraichiLe": "2027-01-01"
 }
