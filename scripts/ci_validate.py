@@ -718,6 +718,30 @@ if any(c.get("desirs") for c in _une):
 if not any(e.startswith("accueil : ") for e in errors):
     print(f"  ✓ accueil : {_nb} critiques sur les {len(_une)} premieres cartes")
 
+# Avis des auditeurs (01/01/2027) : champs autorises seulement, et le bloc sur
+# toutes les fiches critiquees, nulle part ailleurs, sans donnee structuree.
+import avis_auditeurs as _av  # noqa: E402
+_mc = {_v["slug"] for _v in json.loads((ROOT / "data" / "mc_reviews.json").read_text(encoding="utf-8")).values()
+       if _v.get("note") is not None and _v.get("slug")}
+try:
+    _avis = _av.lire()
+    _da = _av.erreurs(_avis, _mc)
+except (OSError, ValueError, AttributeError) as _e:
+    _avis, _da = {}, [f"fichier illisible ({_e})"]
+_vus = 0
+for _p in (ROOT / "fiches").glob("*.html"):
+    _h = _p.read_text(encoding="utf-8")
+    _a_bloc = 'id="avis-auditeurs"' in _h
+    _vus += _a_bloc
+    if _a_bloc != ('id="critique"' in _h):
+        _da.append(f"{_p.stem} : bloc absent ou de trop")
+    elif _a_bloc and _h.count('class="mca-avis"') != len(_avis.get(_p.stem) or []):
+        _da.append(f"{_p.stem} : avis affichés différents du fichier")
+if _da:
+    err(f"avis des auditeurs : {len(_da)} défaut(s), ex. {_da[:3]}")
+else:
+    print(f"  ✓ avis des auditeurs : {sum(map(len, _avis.values()))} avis, bloc sur {_vus} fiches critiquées")
+
 if errors:
     print(f"\n{len(errors)} erreur(s).")
     sys.exit(1)

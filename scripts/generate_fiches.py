@@ -295,6 +295,7 @@ details.mc-verbatim summary span{font-weight:400;font-size:.85em;color:var(--c-m
 # l'ecriture de fiche.css (charte.nettoyer_feuille).
 from charte import nettoyer_feuille as charte_nettoyer_feuille  # noqa: E402
 import badges  # noqa: E402  badges MediaCritic pour les editeurs (vague 2 SEO)
+import avis_auditeurs  # noqa: E402  avis recus par e-mail, relus (01/01/2027)
 CSS_AVERT = """
 .mc-avert{border:1px solid rgba(232,98,45,.55);background:rgba(232,98,45,.07)}
 .mc-avert ul{margin:10px 0 12px 18px;display:flex;flex-direction:column;gap:6px}
@@ -303,7 +304,7 @@ CSS_AVERT = """
 .mc-avert .av-sources{font-size:.88rem}
 .mc-avert .av-sources a{color:var(--c-orange)}
 """
-CSS_BLOCK = charte_nettoyer_feuille(CSS_BLOCK + badges.CSS + CSS_AVERT)
+CSS_BLOCK = charte_nettoyer_feuille(CSS_BLOCK + badges.CSS + CSS_AVERT + avis_auditeurs.CSS)
 
 
 # ─── Helpers ──────────────────────────────────────────────────────────────────
@@ -1568,6 +1569,8 @@ def render_fiche(data):
         og_image = rangs.og(slug, image_grande(og_hd(slug) or image) or BASE_URL + '/assets/banner.png')
         onglets_html = onglets_fusion(content_type, bool(episodes_html.strip()))
         critique_html = bloc_critique_fusion(slug, title)
+        if critique_html:   # avis des auditeurs, juste apres (01/01/2027)
+            critique_html += avis_auditeurs.bloc(slug, (MC_REVIEWS.get(str(fusion.critique(slug)["ep"])) or {}).get("note"))
         apropos_id = ' id="a-propos"'
         if data.get("type") == "youtube" and desc_full.strip() and not droits.maison(data):
             desc_html = ('<details class="mc-officielle"><summary>Sa présentation officielle '

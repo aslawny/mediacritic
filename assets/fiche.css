@@ -167,3 +167,41 @@ details.mc-verbatim summary span{font-weight:400;font-size:.85em;color:var(--c-m
 .mc-avert .av-date{color:var(--c-muted2);font-size:.82rem;margin-left:6px}
 .mc-avert .av-sources{font-size:.88rem}
 .mc-avert .av-sources a{color:var(--c-orange)}
+
+/* Avis des auditeurs (scripts/avis_auditeurs.py) */
+#avis-auditeurs{scroll-margin-top:130px}
+.mca [hidden]{display:none!important}
+.mca-tete{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center}
+.mca .mca-tete p{margin:0;flex:1 1 260px}
+.mca-bilan,.mca-liste{list-style:none;margin:16px 0 0;padding:0}
+.mca-bilan{display:flex;flex-wrap:wrap;gap:8px}
+.mca-liste{display:grid;gap:12px}
+.mca-pos{display:inline-flex;align-items:center;font-size:13px;font-weight:700;padding:5px 10px;border-radius:8px;border:1px solid var(--mc-line-2);color:var(--mc-text)}
+.mca-avis{background:var(--mc-surface-2);border:1px solid var(--mc-line);border-radius:12px;padding:16px;overflow-wrap:anywhere}
+.mca-qui{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;margin-bottom:8px;color:var(--mc-text)}
+.mca-qui time{font-size:13px;color:var(--mc-text-3)}
+.mca-qui .mca-pos{margin-left:auto}
+.mca .mca-avis p{margin:0;color:var(--mc-text);font-size:16px;line-height:1.6;white-space:pre-line}
+.mca-rep{margin-top:12px;padding-left:12px;border-left:3px solid var(--mc-accent)}
+.mca .mca-rep p{font-size:15px;color:var(--mc-text-2)}
+.mca-rep strong{display:block;font-size:13px;color:var(--mc-text)}
+.mca-btn{min-height:44px;padding:10px 18px;border:0;border-radius:8px;cursor:pointer;font-size:15px;font-weight:700;background:var(--mc-accent);color:#121212}
+html.mc-console:not(.cs-sombre) .mca-btn:not(.mca-sec){background:var(--cs-noir);color:#f3f1ec;box-shadow:0 3px 0 var(--mc-accent)}
+.mca-btn.mca-sec{background:none;color:var(--mc-text);box-shadow:inset 0 0 0 1.5px var(--mc-line-2)}
+.mca-btn:focus-visible,.mca-form :focus-visible{outline:3px solid var(--mc-accent);outline-offset:2px}
+.mca-form{margin-top:16px;padding-top:16px;border-top:1px solid var(--mc-line-2)}
+.mca-form label,.mca-form legend{display:block;font-size:15px;font-weight:700;color:var(--mc-text);margin:0 0 6px;padding:0}
+.mca-form fieldset{border:0;margin:0 0 16px;padding:0;min-width:0}
+.mca-choix,.mca-actions{display:flex;flex-wrap:wrap;gap:8px}
+.mca-choix label{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;margin:0;border-radius:8px;background:var(--mc-surface-2);border:1px solid var(--mc-line-2);cursor:pointer}
+.mca-choix label:has(:checked){border-color:var(--mc-accent);box-shadow:inset 0 0 0 1px var(--mc-accent)}
+.mca-form input[type=text],.mca-form textarea{display:block;width:100%;box-sizing:border-box;padding:12px;margin:0 0 16px;border-radius:8px;border:1px solid var(--mc-text-3);background:var(--mc-surface-2);color:var(--mc-text);font-size:16px}
+.mca-form textarea{min-height:120px;resize:vertical;margin-bottom:4px}
+.mca-form .mca-ok{display:flex;gap:10px;align-items:flex-start;font-weight:400;margin-bottom:16px;line-height:1.5}
+.mca-ok input,.mca-choix input{width:20px;height:20px;flex:none;margin:0;accent-color:var(--mc-accent)}
+.mca .mca-aide,.mca .mca-pied{font-size:13px;color:var(--mc-text-3);margin:0 0 16px}
+.mca .mca-actions+.mca-aide{margin-top:12px}
+.mca .mca-pied{margin:16px 0 0}
+.mca .mca-secours p{margin:0 0 8px;color:var(--mc-text)}
+.mca .mca-secours{margin-bottom:12px}
+@media(max-width:600px){.mca-qui .mca-pos{margin-left:0}.mca-btn{width:100%}}
