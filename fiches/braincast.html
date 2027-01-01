@@ -91,6 +91,25 @@
     <nav class="mc-crit-nav" aria-label="Autres critiques"><a class="btn mc-crit-prec" href="/fiches/le-rendez-vous-tech.html#critique"><span>← Critique précédente</span>Ép. 7 — Le Rendez-vous Tech</a><a class="btn mc-crit-suiv" href="/fiches/fin-du-game.html#critique"><span>Critique suivante →</span>Ép. 9 — Fin du Game</a></nav>
   </section>
 <script type="application/json" class="mc-ecoute-data">{"9b95cd1b7cfd":{"id":"9b95cd1b7cfd","type":"audio","src":"https://audio.ausha.co/5AWlMfKPrAz3.mp3?t=1767546648","titre":"S01-Ep08 Braincast","emission":"MediaCritic","lien":"/episodes/braincast.html","image":"https://www.mediacritic.fr/assets/logo.png","date":"21 Dec 2025","duree":310}}</script>
+  <section class="card mca" id="avis-auditeurs">
+    <h2>Avis des auditeurs</h2>
+    <div class="mca-tete"><p>Êtes-vous d'accord avec notre note ? Soyez la première personne à donner votre avis.</p><button type="button" class="mca-btn" id="mca-ouvrir" aria-expanded="false" aria-controls="mca-form" hidden>Donner mon avis</button></div>
+    <form class="mca-form" id="mca-form" data-note="8" data-contact="mediacriticinc@gmail.com" hidden>
+      <fieldset><legend>Avec notre note de 8/10, vous êtes…</legend><div class="mca-choix"><label><input type="radio" name="mca-position" value="D'accord" required /> <span>D'accord</span></label><label><input type="radio" name="mca-position" value="En partie" required /> <span>En partie</span></label><label><input type="radio" name="mca-position" value="Pas d'accord" required /> <span>Pas d'accord</span></label></div></fieldset>
+      <label for="mca-texte">Votre avis</label>
+      <textarea id="mca-texte" maxlength="500" required aria-describedby="mca-reste"></textarea>
+      <p class="mca-aide" id="mca-reste">500 caractères au maximum</p>
+      <label for="mca-pseudo">Votre prénom ou pseudo</label>
+      <input type="text" id="mca-pseudo" maxlength="30" autocomplete="nickname" required />
+      <label class="mca-ok"><input type="checkbox" required /> <span>J'ai 15 ans ou plus, ce texte est de moi et j'accepte qu'il soit publié sur cette fiche avec mon pseudo.</span></label>
+      <div class="mca-actions"><button type="submit" class="mca-btn">Préparer mon e-mail</button><button type="button" class="mca-btn mca-sec" id="mca-fermer">Annuler</button></div>
+      <p class="mca-aide">Votre messagerie s'ouvre avec l'avis déjà écrit : il ne reste qu'à l'envoyer. Votre adresse e-mail n'est jamais publiée.</p>
+      <div class="mca-secours" id="mca-secours" hidden><p>Rien ne s'ouvre ? Copiez votre avis et envoyez-le à cette adresse :</p><p><strong data-i18n-non>mediacriticinc@gmail.com</strong></p><button type="button" class="mca-btn mca-sec" id="mca-copier">Copier mon avis</button></div>
+      <p class="mca-aide" id="mca-etat" role="status"></p>
+    </form>
+    <p class="mca-pied">Avis relus avant publication, positifs comme négatifs, du plus récent au plus ancien. Nous ne pouvons pas vérifier que l'auteur a écouté l'émission. Pour modifier ou retirer votre avis, <a href="mailto:mediacriticinc@gmail.com">écrivez-nous</a>.</p>
+  </section>
+  <script defer src="/assets/avis.js"></script>
   <div class="card" id="a-propos">
     <h2>À propos de BrainCast</h2>
     <p>Critique et analyse du podcast Braincast par MediaCritic. Épisode 8 — podcast neurosciences et sciences.</p>
