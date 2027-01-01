@@ -664,13 +664,23 @@ except (OSError, ValueError):
 # citees sur les fiches liees a la sexualite (droits.py).
 sys.path.insert(0, str(ROOT / "scripts"))
 import droits as _dr  # noqa: E402
-_tx, _pg, _ps = [], [], []
+_tx, _pg, _ps, _pr, _npr = [], [], [], [], 0
 _FAITS = re.compile(r"(?: (?:Rythme de publication :|Le catalogue compte|À écouter :|Dernière parution relevée en|"
                     r"[\d\s]+ épisodes)[^.]{0,90}\.)*")
 for _dos in ("content", "content_intl"):
     for _p in (ROOT / "data" / _dos).glob("*.json"):
         _d = json.loads(_p.read_text(encoding="utf-8-sig"))
         _pod = _d.get("type") != "youtube"
+        # Revue de presse : media, titre, date et lien ; rien d'autre, jamais le
+        # texte de l'article ; ajout automatique interdit sur les fiches sensibles.
+        for _a in _d.get("presse") or []:
+            _npr += 1
+            if (set(_a) - {"source", "titre", "url", "date", "jour", "resume"}
+                    or not all(str(_a.get(_k) or "").strip() for _k in ("source", "titre", "url", "date"))
+                    or not _a["url"].startswith("https://") or "news.google." in _a["url"] or "bing.com" in _a["url"]
+                    or len(_a["titre"]) > 250 or len(_a.get("resume") or "") > 400
+                    or (not _a.get("resume") and (_dr.sexualite(_d) or _d.get("avertissement")))):
+                _pr.append(_p.stem)
         if "avis_publics" in _d or (_pod and "description" in _d):
             _tx.append(_p.stem)
         _f = ROOT / "fiches" / f"{_p.stem}.html"
@@ -692,6 +702,10 @@ for _nom, _l in (("texte d'editeur ou avis enregistre", _tx), ("presentation dif
                  ("personnes citees sur une fiche liee a la sexualite", _ps)):
     if _l:
         err(f"textes de tiers : {_nom}, {len(_l)} cas, ex. {sorted(set(_l))[:4]}")
+if _pr:
+    err(f"revue de presse : {len(_pr)} article(s) non conforme(s), ex. {sorted(set(_pr))[:4]}")
+else:
+    print(f"  ✓ revue de presse : {_npr} article(s), source, date et lien presents")
 if not (_tx or _pg or _ps):
     print("  ✓ textes de tiers : aucune presentation d'editeur de podcast, aucun avis d'auditeur")
 

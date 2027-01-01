@@ -828,7 +828,8 @@ def bloc_episodes(data):
 
 
 def bloc_presse(data):
-    """Articles publies SUR l'emission (champ `presse`, saisi a la main) :
+    """Articles publies SUR l'emission (champ `presse`, saisi a la main avec un
+    `resume`, ou ajoute la nuit par presse_flux.py : titre et lien seulement) :
     source nommee et liee, date, et un resume NEUTRE ecrit par nous -- jamais
     le texte de l'article. Une critique s'accompagne de la reponse de
     l'interesse quand l'article la publie. Ajoute le 14/11/2026."""
@@ -838,8 +839,9 @@ def bloc_presse(data):
     items = "".join(
         '<li class="av-item"><div class="av-tete"><span class="av-titre">'
         '<a href="%s" rel="noopener" target="_blank">%s</a></span>'
-        '<span class="av-auteur">— %s, %s</span></div><p class="av-texte">%s</p></li>'
-        % (h(a["url"]), h(a["titre"]), h(a["source"]), h(a["date"]), h(a["resume"]))
+        '<span class="av-auteur">— %s, %s</span></div>%s</li>'
+        % (h(a["url"]), h(a["titre"]), h(a["source"]), h(a["date"]),
+           '<p class="av-texte">%s</p>' % h(a["resume"]) if a.get("resume") else "")
         for a in articles)
     return ('  <div class="card"><h2>Ce qu\'en dit la presse</h2>'
             '<ul class="av-liste">%s</ul></div>' % items)
