@@ -23,6 +23,7 @@ import rangs  # noqa: E402  bulletin du createur (encart « N° x », image de p
 import langue_reelle  # noqa: E402
 import exclusions  # noqa: E402
 import droits  # noqa: E402  textes de tiers (24/12/2026)
+import presentations  # noqa: E402
 import liens_episodes  # noqa: E402  « Aussi chez » sous les episodes (01/12/2026)
 import statuts  # noqa: E402  termine / inactif / en cours (21/12/2026)
 from desirs import section as desirs_section  # noqa: E402  categorie « Désirs & intimité »
@@ -1552,6 +1553,7 @@ def render_fiche(data):
     similaires_html = bloc_personnes(data) + bloc_similaires(data)
     _cl = "" if data.get("type") == "youtube" or droits.maison(data) else ' class="mc-fiche-texte"'
     desc_html = f"<p{_cl}>{h(desc_full).replace(chr(10), '<br>')}</p>"
+    desc_html += presentations.bloc(data)   # extrait du flux officiel (01/01/2027)
     # Origine declaree par les createurs (champ `origine` : texte + lien), ex.
     # une chaine dont les chansons viennent d'une serie de livres (02/12/2026).
     _o = data.get("origine") or {}

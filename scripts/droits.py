@@ -10,6 +10,8 @@ une fiche de PODCAST passe ici avant d'etre publiee.
    le lien restent.
 3. Texte affiche : `description_mediacritic` (le notre, prioritaire), sinon des
    phrases construites sur des faits (nom, auteur, theme, langue, rythme).
+4. Extrait court du flux officiel, cite et source, sur la fiche seulement :
+   presentations.py (decision de l'utilisateur, 01/01/2027).
 Chaines YouTube : leur presentation ne vient pas d'Apple, elle est conservee."""
 import hashlib
 import json

@@ -664,6 +664,8 @@ except (OSError, ValueError):
 # citees sur les fiches liees a la sexualite (droits.py).
 sys.path.insert(0, str(ROOT / "scripts"))
 import droits as _dr  # noqa: E402
+import presentations as _pz  # noqa: E402
+_pn, _pe = 0, []
 _tx, _pg, _ps, _pr, _npr = [], [], [], [], 0
 _FAITS = re.compile(r"(?: (?:Rythme de publication :|Le catalogue compte|À écouter :|Dernière parution relevée en|"
                     r"[\d\s]+ épisodes)[^.]{0,90}\.)*")
@@ -687,6 +689,14 @@ for _dos in ("content", "content_intl"):
         if not _f.exists():
             continue
         _h = _f.read_text(encoding="utf-8")
+        # Extrait du flux officiel : court, sans lien, source affichee, jamais sur
+        # une fiche sensible ou apres une demande de retrait, ni dans les balises.
+        if 'class="mc-presentation"' in _h:
+            _pn += 1
+            _q = _html.unescape((re.search(r'<figure class="mc-presentation" data-i18n-non><blockquote>(.*?)</blockquote>', _h, re.S) or [0, ""])[1])
+            if (not _pz.autorisee(_d) or not _q or len(_q) > _pz.MAXI or re.search(r"https?:|www\.|<", _q)
+                    or 'class="mc-presentation-source"' not in _h or _q[:60] in _html.unescape(_h.split("</head>")[0])):
+                _pe.append(_p.stem)
         if "Ce qu'en pense le public" in _h:
             _tx.append(_p.stem)
         if "Ailleurs dans l'annuaire" in _h and _dr.sexualite(_d):
@@ -702,12 +712,16 @@ for _nom, _l in (("texte d'editeur ou avis enregistre", _tx), ("presentation dif
                  ("personnes citees sur une fiche liee a la sexualite", _ps)):
     if _l:
         err(f"textes de tiers : {_nom}, {len(_l)} cas, ex. {sorted(set(_l))[:4]}")
+if _pe:
+    err(f"presentations : {len(_pe)} extrait(s) non conforme(s), ex. {sorted(_pe)[:4]}")
+else:
+    print(f"  ✓ presentations : {_pn} extraits courts des flux officiels, source et retrait affiches")
 if _pr:
     err(f"revue de presse : {len(_pr)} article(s) non conforme(s), ex. {sorted(set(_pr))[:4]}")
 else:
     print(f"  ✓ revue de presse : {_npr} article(s), source, date et lien presents")
 if not (_tx or _pg or _ps):
-    print("  ✓ textes de tiers : aucune presentation d'editeur de podcast, aucun avis d'auditeur")
+    print("  ✓ textes de tiers : aucune presentation enregistree dans les donnees, aucun avis d'auditeur")
 
 # Cle IndexNow (Bing) : sans ce fichier a la racine, tous les envois sont refuses.
 import indexnow as _in  # noqa: E402
