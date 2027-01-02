@@ -23,9 +23,9 @@
     "apple": {
       "url": "https://podcasts.apple.com/de/podcast/einschlafen-mit-tieren/id1806103911",
       "trackId": 1806103911,
-      "rating": 3.8,
-      "ratingCount": 205,
-      "episodeCount": 243,
+      "rating": 3.7,
+      "ratingCount": 209,
+      "episodeCount": 247,
       "feedUrl": "https://einschlafen-mit-tieren.podigee.io/feed/mp3"
     }
   },
@@ -61,5 +61,40 @@
       "Gedanken",
       "Seekuh"
     ]
-  }
+  },
+  "episodes_recents": [
+    {
+      "titre": "Rüsselspringer",
+      "date": "2027-01-01",
+      "audio": "https://audio.podigee-cdn.net/2671106-m-bd034dd55f8983ca549a4c3cc797ce6a.mp3?source=feed",
+      "duree": 2372
+    },
+    {
+      "titre": "Landkärtchen",
+      "date": "2026-12-30",
+      "audio": "https://audio.podigee-cdn.net/2663411-m-dbb256cf1a581c55528410d629aee605.mp3?source=feed",
+      "duree": 2139
+    },
+    {
+      "titre": "Eiderente",
+      "date": "2026-12-27",
+      "audio": "https://audio.podigee-cdn.net/2670597-m-ed80b5fe12ffd25a55248c03864bbe03.mp3?source=feed",
+      "duree": 1175
+    },
+    {
+      "titre": "Nordiberische Kreuzotter",
+      "date": "2026-12-25",
+      "audio": "https://audio.podigee-cdn.net/2670578-m-9a2138fd009615ed0b667ba9ea5584bf.mp3?source=feed",
+      "duree": 754
+    },
+    {
+      "titre": "Sonoma-Streifenhörnchen",
+      "date": "2026-12-23",
+      "audio": "https://audio.podigee-cdn.net/2670580-m-698bb547921cf401dddca010136af83d.mp3?source=feed",
+      "duree": 1112
+    }
+  ],
+  "derniere_activite": "2027-01-01",
+  "frequence_jours": 2,
+  "rafraichiLe": "2027-01-02"
 }
